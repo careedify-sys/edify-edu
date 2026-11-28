@@ -1,5 +1,24 @@
 # Fix log
 
+## 2026-11-28 · DSU: Q80 answered, fee dated, back in the answer-first block (branch fix/dsu-official, not pushed)
+
+- **Why:** Q80 held three things back for DSU: B1 fee provenance, B4's answer-first block and a dated exam row, all
+  because dsuonline.com was not proven to be DSU's own portal. The fact-checker read www.dsu.edu.in today (HTTP 200, no
+  challenge) and its "Online Degree Programs" links go to https://dsuonline.com (audits/verify/conflicts-scrape-2026-11-28.md
+  rows 16-17). With the portal confirmed, the 18 Nov figures could be re-read and dated.
+- **B2:** no change needed. lib/data.ts already had officialUrl https://dsuonline.com (B3, 18 Nov) and the profile
+  already emits sameAs for it, so check-official-urls holds its count rather than rising.
+- **B1:** dsuonline.com/online-mba re-read today with unicrawl (audits/verify/dsu-official-2026-11-28.md). "Total Fees
+  INR 1,30,000" matches the page's ₹1,30,000 and its label, and every feePlans row matches. New UNIVERSITY_PROVENANCE
+  entry: fee dated 2026-11-28; deb and naac from the 18 Nov regulator reads, which never depended on the portal; no nirf
+  entry (DSU holds no NIRF rank). feeVerifiedOn and feePlans.checkedOn moved to 2026-11-28 so the fee tile, the fee table
+  and the block all show one date. DSU left check-fee-provenance's ALLOWED_GAP_IDS and KNOWN_GAPS (both only shrink),
+  leaving ACU as the one gap.
+- **B4:** DSU is back in ANSWER_FIRST_IDS (9 hubs). Total fee ₹1,30,000, eligibility from row 8 (3-year bachelor's,
+  not less than 50% aggregate in all years, relaxation up to 45% for SC/ST/OBC), exam mode "Online" from "Online
+  Examination", each "Checked 28 Nov 2026". These are the stat grid's figures, so the block no longer contradicts it.
+- **Q80** marked resolved in QUESTIONS-FOR-RISHI.md.
+
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
 
 - **Why:** OPERATING-PLAN B4 asks for total fee, eligibility and exam mode, each with its date, above the fold on the top 10

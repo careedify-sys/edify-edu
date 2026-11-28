@@ -56,14 +56,13 @@ const QUEUE_10 = [
 
 // Frozen at B1 round 2 (2026-11-28). Remove an id when its fee is dated; never
 // add one. Adding a gap is how a dated fee could quietly become undated.
+// DSU left 2026-11-28 when Q80 was answered and its fee dated.
 const ALLOWED_GAP_IDS: ReadonlySet<string> = new Set([
-  'dayananda-sagar-university-online',
   'adichunchanagiri-university-online',
 ])
 
 // Only shrinks. Each entry names the question that unblocks it.
 const KNOWN_GAPS: Record<string, string> = {
-  'dayananda-sagar-university-online': 'Q80: dsuonline.com UNVERIFIED as DSU\'s own domain (audits/verify/b2-official-urls-2026-11-28.md)',
   'adichunchanagiri-university-online': 'Q81: which ACU MBA figure is the payable total (Q31 open since 18 Nov)',
 }
 
