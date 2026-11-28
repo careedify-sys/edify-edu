@@ -13,6 +13,7 @@ import { getExactFee, formatExactFee, formatExactFeeShort } from '@/lib/fees'
 import { getProgramSchemaOffer } from '@/lib/seo/program-schema'
 import { pageKeywords } from '@/lib/page-keywords'
 import { shouldIndexUniversity, onlinePrefix } from '@/lib/seo/mode-unverified'
+import { mbaHeadFeeToken } from '@/lib/seo/mba-fee-title-freeze'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { feePlanTableHtml, nmimsNoDistanceHtml, symbiosisDistanceAnswerHtml } from '@/lib/fee-plans'
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
@@ -58,7 +59,8 @@ export async function generateMetadata(
   // from getDisplayFee so a suppressed figure stays suppressed here too.
   // With no MBA hub, getDisplayFee falls back to the record's placeholder range.
   // Exact rupees via getExactFee (list price where a discount applies).
-  const mbaFee = liveProgs.includes('MBA') ? formatExactFeeShort(getExactFee(u, 'MBA')) : null
+  // MBA C02 head freeze for three corrected MBA fees: see lib/seo/mba-fee-title-freeze.ts.
+  const mbaFee = liveProgs.includes('MBA') ? mbaHeadFeeToken(u.id, formatExactFeeShort(getExactFee(u, 'MBA'))) : null
   const hasFee = !!mbaFee
   const feeStr = hasFee ? `MBA ${mbaFee}` : ''
   const feeSeg = hasFee ? `${feeStr}, ` : ''

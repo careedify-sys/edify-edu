@@ -1,7 +1,7 @@
 import type { University, ProgramDetail } from '@/lib/data'
 import { formatSpecList } from '@/lib/data'
 import { formatRank, preferForProgram } from '@/lib/highlight'
-import { shouldIndexUniversity } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, programmeModeDoubt } from '@/lib/seo/mode-unverified'
 import { debBasis } from '@/lib/seo/deb-basis'
 import { isExamCentre, isExamFromHome } from '@/lib/exam-mode'
 
@@ -20,6 +20,32 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
   // online delivery"). None of that is established for these records, so the
   // section is replaced wholesale rather than patched clause by clause.
   // See MODE_UNVERIFIED_UNIS in lib/seo/should-index.ts.
+  // MBA C02: a programme-level doubt (MODE_UNVERIFIED_PROGRAMMES) replaces the
+  // section too, with what the register actually shows for that programme.
+  const doubt = shouldIndexUniversity(u.id) ? programmeModeDoubt(u.id, program) : null
+  if (doubt) {
+    return (
+      <section className="rounded-xl border border-slate-200 bg-white p-6">
+        <h2 className="text-lg font-bold mb-4" style={{ color: '#0B1533' }}>
+          {cleanName} {program}{spec ? ` in ${spec}` : ''}: What We Can Confirm
+        </h2>
+        <div className="callout-warning space-y-3 text-[15px] text-slate-600 leading-relaxed">
+          <p>
+            edifyedu.in cannot confirm that {cleanName} holds UGC-DEB entitlement for this
+            {' '}{program} this session. {doubt.register}
+          </p>
+          <p>
+            A missing entry can mean the university did not apply, the list is not yet
+            updated, or the entitlement lapsed. It does not by itself mean the programme has closed.
+          </p>
+          <p>
+            Check deb.ugc.ac.in for your admission year and ask {cleanName} for its current
+            entitlement in writing before you pay anything.
+          </p>
+        </div>
+      </section>
+    )
+  }
   if (!shouldIndexUniversity(u.id)) {
     return (
       <section className="rounded-xl border border-slate-200 bg-white p-6">

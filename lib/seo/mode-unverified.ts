@@ -34,9 +34,66 @@ export const MODE_UNVERIFIED_UNIS: ReadonlySet<string> = new Set([
   'reva-university-online',
 ])
 
-/** False when the university's delivery mode is unverified. */
-export function shouldIndexUniversity(uniId: string): boolean {
-  return !MODE_UNVERIFIED_UNIS.has(uniId)
+/**
+ * MBA C02 (2026-11-28). Programme-level variant. The university itself stays
+ * indexed and keeps "Online" in every title; only the named programme's pages
+ * go noindex, leave the sitemap, lose Course JSON-LD and stop saying the
+ * programme is UGC-DEB entitled. Keyed `${uniId}|${PROGRAM}` (upper case).
+ *
+ * shobhit-university-online|MBA: the UGC-DEB register
+ * (deb.ugc.ac.in/Home/HEI_Prog_List, downloaded 2026-11-28) has no Online MBA
+ * row for Shobhit Institute of Engineering & Technology in 2025-26 or 2026-27.
+ * The last one is 2024-25, "Online (Recognised)". The only 2026-27 Shobhit row
+ * is ODL. A missing row can mean not applied, not yet published or lapsed, so
+ * this says "cannot confirm", not "closed".
+ * Sheet: audits/verify/shobhit-university-online-mba-2026-11-28.md, row 7.
+ *
+ * Clear an entry only with a DEB register row for the current session that
+ * states Online mode.
+ */
+export interface ProgrammeModeDoubt {
+  /** One sentence: what the register shows. Printed on the page and in meta. */
+  register: string
+}
+
+export const MODE_UNVERIFIED_PROGRAMMES: ReadonlyMap<string, ProgrammeModeDoubt> = new Map([
+  ['shobhit-university-online|MBA', {
+    register: 'The UGC DEB programme register shows no Online MBA entry for this university for 2025-26 or 2026-27. The last Online MBA entry is for 2024-25.',
+  }],
+])
+
+/** The programme-level doubt for this university and programme, if any. */
+export function programmeModeDoubt(uniId: string, program?: string): ProgrammeModeDoubt | null {
+  if (!program) return null
+  return MODE_UNVERIFIED_PROGRAMMES.get(`${uniId}|${program.toUpperCase()}`) ?? null
+}
+
+/**
+ * FAQ set for a programme under a programme-level doubt. Replaces the template
+ * FAQs (which say the degree is UGC-DEB approved and quote an exam mode), and so
+ * also the FAQPage JSON-LD built from them.
+ */
+export function programmeDoubtFaqs(cleanName: string, program: string, doubt: ProgrammeModeDoubt, spec?: string): { q: string; a: string }[] {
+  const what = spec ? `${program} in ${spec}` : program
+  return [
+    { q: `Is the ${cleanName} online ${what} UGC-DEB entitled this session?`,
+      a: `edifyedu.in cannot confirm that it is. ${doubt.register} Check deb.ugc.ac.in for your admission year.` },
+    { q: `Does a missing register entry mean the programme has closed?`,
+      a: `Not by itself. It can mean the university did not apply, the list is not yet updated, or the entitlement lapsed.` },
+    { q: `What should I do if I want to study at ${cleanName}?`,
+      a: `Ask the university for its current UGC-DEB entitlement for the online ${program} in writing, and check it on deb.ugc.ac.in before you pay anything.` },
+  ]
+}
+
+/**
+ * False when the university's delivery mode is unverified. With `program`,
+ * also false when that one programme's entitlement is unconfirmed
+ * (MODE_UNVERIFIED_PROGRAMMES). Title and onlinePrefix call sites never pass
+ * `program`, so a programme entry changes no title.
+ */
+export function shouldIndexUniversity(uniId: string, program?: string): boolean {
+  if (MODE_UNVERIFIED_UNIS.has(uniId)) return false
+  return programmeModeDoubt(uniId, program) === null
 }
 
 /**
@@ -54,7 +111,14 @@ export function onlinePrefix(uniId: string): string {
  * {university}" and closes "UGC-DEB approved", so each one needs the same
  * replacement rather than a per-template edit.
  */
-export function unverifiedDescription(uniName: string, program?: string): string {
+export function unverifiedDescription(uniName: string, program?: string, uniId?: string): string {
+  const doubt = uniId ? programmeModeDoubt(uniId, program) : null
+  if (doubt) {
+    // Shorter than the page copy so it fits a meta description; the full
+    // register sentence is on the page.
+    const name = uniName.replace(/\s+online\s*$/i, '')
+    return `edifyedu.in cannot confirm that ${name} holds UGC-DEB entitlement for an online ${program} this session. The UGC DEB register shows no current Online ${program} entry. Check deb.ugc.ac.in.`
+  }
   const what = program ? `an online ${program}` : 'online programmes'
   return `edifyedu.in cannot confirm that ${uniName} offers ${what}. The UGC DEB programme register does not list it, and the university advertises on-campus programmes only. Check deb.ugc.ac.in and contact the university directly.`
 }

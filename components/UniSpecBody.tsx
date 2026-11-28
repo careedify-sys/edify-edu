@@ -55,7 +55,7 @@ import RequestSyllabusCard from './RequestSyllabusCard'
 import { UniversityVideo } from './YouTubeVideo'
 import { getExactFee, formatExactFee, feeAnswerSentences } from '@/lib/fees'
 import { feeSentence, emiSentence, programmeEmiFrom, NO_PROGRAMME_EMI, programmeEligibility } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, programmeModeDoubt, programmeDoubtFaqs } from '@/lib/seo/mode-unverified'
 import { splitParagraph } from '@/lib/split-paragraphs'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeUnknown, examUnknownLine, isExamFromHome } from '@/lib/exam-mode'
 
@@ -362,7 +362,9 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
   // jobs", quotes an exam mode and promises weekend live sessions. None of that
   // is established for these records, and schemaFaqs below turns it into
   // FAQPage JSON-LD. See MODE_UNVERIFIED_UNIS in lib/seo/should-index.ts.
-  const faqs: { q: string; a: string }[] = shouldIndexUniversity(u.id) ? templateFaqs : [
+  // MBA C02: a programme-level doubt (Shobhit MBA) gets its own set.
+  const progDoubt = shouldIndexUniversity(u.id) ? programmeModeDoubt(u.id, program) : null
+  const faqs: { q: string; a: string }[] = progDoubt ? programmeDoubtFaqs(cleanName, program, progDoubt, spec) : shouldIndexUniversity(u.id) ? templateFaqs : [
     { q: `Does ${cleanName} offer an online ${program} in ${spec}?`,
       a: `edifyedu.in cannot confirm that it does. The UGC DEB programme register does not list ${cleanName}, and the university advertises on-campus programmes only on its own website. Contact the university directly and check deb.ugc.ac.in.` },
     { q: `Why does this specialisation appear on edifyedu.in?`,
@@ -372,7 +374,9 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
   ]
 
   // Use spec JSON FAQs for schema when available
-  const schemaFaqs = specJson?.sections.faqs?.length
+  // MBA C02: under a programme-level doubt the JSON FAQs (which may say the
+  // programme is UGC-DEB approved) do not reach the page or the schema.
+  const schemaFaqs = !progDoubt && specJson?.sections.faqs?.length
     ? specJson.sections.faqs.map(f => ({ q: f.question, a: f.answer }))
     : faqs
 
@@ -491,7 +495,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                   {/* Approvals */}
                   <div className="rounded-xl border border-slate-200 bg-white p-5">
                     <ApprovalBadges
-                      approvals={u.approvals} universityId={u.id}
+                      approvals={u.approvals} universityId={u.id} debUnconfirmed={!!progDoubt}
                       naac={u.naac}
                       nirf={u.nirf}
                       nirfMgt={u.nirfMgt}
@@ -655,7 +659,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                 <>
                   <div className="rounded-xl border border-slate-200 bg-white p-5">
                     <ApprovalBadges
-                      approvals={u.approvals} universityId={u.id}
+                      approvals={u.approvals} universityId={u.id} debUnconfirmed={!!progDoubt}
                       naac={u.naac}
                       nirf={u.nirf}
                       nirfMgt={u.nirfMgt}
@@ -672,7 +676,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                   <SectionWhoCanApply u={u} program={program} cleanName={cleanName} />
                   {/* Suppressed for mode-unverified universities: both sections
                       assert online delivery. See lib/seo/should-index.ts. */}
-                  {shouldIndexUniversity(u.id) && (
+                  {shouldIndexUniversity(u.id, program) && (
                     <>
                       <SectionClasses u={u} program={program} cleanName={cleanName} />
                       <SectionExams u={u} program={program} cleanName={cleanName} />

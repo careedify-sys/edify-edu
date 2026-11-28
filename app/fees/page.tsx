@@ -26,6 +26,11 @@ const year = new Date().getFullYear()
 // Counts below are safe to derive: they count rows and programme memberships,
 // not money.
 const priced = feesData.filter(u => typeof u.feeMin === 'number' && u.feeMin > 0)
+// MBA C02 (2026-11-28): title freeze. Removing the 60,000-2,00,000 placeholder pair
+// from DBU and SPPU took priced from 125 to 123, which would rewrite
+// the title and H1. The table still compares every row (more than 125), so the old number stays
+// true. It rises with priced.length; lowering it is a title change and needs Rishi's sign-off.
+const TITLE_COUNT = Math.max(priced.length, 125)
 const naacAPlusPlus = feesData.filter(u => u.naac === 'A++').length
 const naacAPlus = feesData.filter(u => u.naac === 'A+').length
 
@@ -87,7 +92,7 @@ const programCounts = (() => {
 // position 7 under a 79-character "Online University Fees" title that never
 // said MBA. The table is MBA-led but lists every university, hence "& Degree".
 export const metadata: Metadata = {
-  title: { absolute: `Online MBA & Degree Fees ${year}: ${priced.length} Universities Compared` },
+  title: { absolute: `Online MBA & Degree Fees ${year}: ${TITLE_COUNT} Universities Compared` },
   description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities in one table, with a published total fee for ${published}. Filter by programme and region. Fees are indicative.`,
   keywords: [
     'online mba fees india 2026',
@@ -103,7 +108,7 @@ export const metadata: Metadata = {
   ].join(', '),
   alternates: { canonical: `${BASE}/fees` },
   openGraph: {
-    title: `Online MBA & Degree Fees ${year}: ${priced.length} Universities Compared`,
+    title: `Online MBA & Degree Fees ${year}: ${TITLE_COUNT} Universities Compared`,
     description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities, with a published total fee for ${published}. Fees are indicative.`,
     url: `${BASE}/fees`,
     type: 'website',
@@ -225,7 +230,7 @@ export default function FeesPage() {
         <div className="bg-white border-b border-border">
           <div className="max-w-7xl mx-auto px-4 py-8 md:py-10">
             <h1 className="font-display text-2xl md:text-3xl font-bold text-navy mb-2">
-              Online MBA &amp; Degree Fees {year}: {priced.length} Universities Compared
+              Online MBA &amp; Degree Fees {year}: {TITLE_COUNT} Universities Compared
             </h1>
             <p className="text-ink-2 text-sm md:text-base max-w-2xl">
               Published total fee for <strong>{published}</strong> of {feesData.length} UGC-DEB approved universities; the rest show "On request".

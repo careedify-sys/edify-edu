@@ -4088,12 +4088,6 @@
   {
     "university_slug": "mahatma-gandhi-university-online",
     "program": "mba",
-    "spec_slug": "business-analytics",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "mahatma-gandhi-university-online",
-    "program": "mba",
     "spec_slug": "finance",
     "spec_name": ""
   },
@@ -4107,12 +4101,6 @@
     "university_slug": "mahatma-gandhi-university-online",
     "program": "mba",
     "spec_slug": "marketing",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "mahatma-gandhi-university-online",
-    "program": "mba",
-    "spec_slug": "operations",
     "spec_name": ""
   },
   {
@@ -9062,12 +9050,6 @@
   {
     "university_slug": "mahatma-gandhi-university-online",
     "program": "mba",
-    "spec_slug": "operations-management",
-    "spec_name": "Operations Management"
-  },
-  {
-    "university_slug": "mahatma-gandhi-university-online",
-    "program": "mba",
     "spec_slug": "human-resource-management",
     "spec_name": "Human Resource Management"
   },
@@ -9442,12 +9424,6 @@
     "program": "mba",
     "spec_slug": "human-resource-management",
     "spec_name": "Human Resource Management"
-  },
-  {
-    "university_slug": "desh-bhagat-university-online",
-    "program": "mba",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
   },
   {
     "university_slug": "desh-bhagat-university-online",

@@ -1,9 +1,9 @@
 {
   "note": "Fee ranges claimed identically by two or more universities. A range is two numbers; identical independent authorship is not plausible, so these are treated as bulk-authored placeholders and suppressed by lib/fees.ts rule 4d. Regenerate with scripts/build-placeholder-fee-ranges.mjs. Single values are deliberately excluded, see that script for why.",
-  "generatedAt": "2026-10-30",
+  "generatedAt": "2026-11-28",
   "minUniversities": 2,
   "rangeCount": 20,
-  "affectedRows": 78,
+  "affectedRows": 77,
   "ranges": [
     {
       "min": 48000,
@@ -72,25 +72,6 @@
       ]
     },
     {
-      "min": 60000,
-      "max": 200000,
-      "universities": [
-        "assam-don-bosco-university-online",
-        "chitkara-university-online",
-        "galgotias-university-online",
-        "gls-university-online",
-        "iift-online",
-        "mahatma-gandhi-university-online"
-      ],
-      "programmes": [
-        "B.Com",
-        "BBA",
-        "BCA",
-        "M.Com",
-        "MBA"
-      ]
-    },
-    {
       "min": 45000,
       "max": 108000,
       "universities": [
@@ -117,6 +98,24 @@
       ],
       "programmes": [
         "MA"
+      ]
+    },
+    {
+      "min": 60000,
+      "max": 200000,
+      "universities": [
+        "assam-don-bosco-university-online",
+        "chitkara-university-online",
+        "galgotias-university-online",
+        "gls-university-online",
+        "iift-online"
+      ],
+      "programmes": [
+        "B.Com",
+        "BBA",
+        "BCA",
+        "M.Com",
+        "MBA"
       ]
     },
     {

@@ -1,5 +1,95 @@
 # Fix log
 
+## 2026-11-28 · MBA C02: online MBA facts for 19 universities (branch fix/mba-facts-c02, not pushed)
+
+- **Five fees held (Q-C02-8, coordinator decision, same as C01 and C03):** setting AMET, JMI, JSS, Karunya and Lucknow
+  MBA to "Not published" took check-fee-baseline from 205 to 208 (MGU and ADBU leave rule 4a, -2; the five enter rule 4c,
+  +5). The gate forbids a rise and the baseline may not be raised, so their feeMin/feeMax, MBA pd.fees and mirrors are
+  restored byte-identical to main, with a comment saying the portal prints only per-period figures (or nothing, or a
+  conflicting header). Holding is the status quo, not a new publication; removal waits for Rishi. Their hubs keep their
+  main index state. The baseline falls 205 to 203 (MGU and ADBU).
+- **Why:** the 19 fact-checker sheets audits/verify/{id}-mba-2026-11-28.md found online MBA facts on our pages that the
+  universities do not print: totals that are our own sums or placeholders, eligibility percentages no portal states,
+  specialisations not offered, a wrong exam mode, and one MBA with no current UGC-DEB row. Only rows with status FOUND
+  and verdict DIFFERS or MISSING were applied. Rishi's 28 Nov majors rule (VIT, Bharati Vidyapeeth, Alliance in this
+  chunk) overrides the brief for their fees.
+- **Fees set (published totals, with feeBreakdown source and feePlans rows as printed):**
+  - MGU: Rs 1,00,000 total fee, Rs 25,000 per semester (cdoe.mgu.ac.in), application and exam extras.
+  - ADBU: Rs 96,000 total programme fee, full payment. The Rs 48,850 per year and Rs 25,275 per semester figures are
+    instalment plans, so they sit in feePlans only, not feeBreakdown modes (modes feed ranges as totals).
+  - Kurukshetra: Rs 1,02,000 lumpsum label and Rs 25,500 per semester (no total on the semester row), re-appear fee.
+  - DBU: feePlans Rs 1,20,000 and the Rs 30,000 x 4 semester row DBU prints, plus Rs 1,500 exam fee per semester.
+- **Fees with no portal total, HELD (see the first bullet):** Karunya Rs 1,40,000 (prints Rs 35,000 per semester
+  only), JMI Rs 50K (prints Rs 35,000 a year plus Rs 1,500), Lucknow Rs 80K (prints Rs 25,000 per semester), JSS
+  Rs 1L-2L (prints INR 1,00,000 per year), AMET Rs 2L (prints no fee). Q-C02-1. The 60000/200000 placeholder pair is removed
+  from DBU and SPPU (feeMin/feeMax 0), which changes no suppression count and no index state.
+- **SPPU held:** its Rs 1,60,880 matches nothing in order PGS/2835 (Sem-I Rs 40,600, Part-II Rs 39,600), but
+  sppu-online-mba-review says Rishi confirmed Rs 40,220 per semester on 24 Aug and its seoTitle quotes Rs 1.61L.
+  Removing it would either change a title or leave the review contradicting the data. pd.fees kept; Q-C02-3.
+- **Index state (hub diff):** MGU and ADBU now show an exact fee. Shobhit MBA went NOINDEX through the new programme
+  gate (below). No other hub of the 537 changed.
+- **Head freeze:** the MBA hub and MBA spec heads are fee-led, so the fee fixes would have rewritten 2 heads.
+  lib/seo/mba-fee-title-freeze.ts keeps the old token (MGU and ADBU fee-less) until Rishi answers Q-C02-2,
+  mirroring the BBA freeze. The same token feeds the university profile head. Two count-led titles are held too: /fees keeps "125 Universities Compared"
+  (Math.max with priced.length, which fell to 123; the table compares every row) and
+  /programs/mba/specializations/business-analytics keeps "31+" (a floor; VIT offers it per its sheet, Q-C02-7).
+- **Meta changes left in (truthful counts, listed for QA):** MGU hub and profile spec count (5+ to 3+, and the
+  profile drops "5+ specialisations"), DBU hub and profile (2+ to 1+, 6+ to 5+), /fees "published total fee for"
+  61 to 63. Freezing them would keep a false count. Shobhit MBA hub and spec pages get the "cannot confirm" meta
+  (noindex now).
+- **Manifest regeneration:** prebuild rebuilds programs-manifest.json from the Excel, which still lists MGU MBA
+  Business Analytics and Operations. scripts/build-valid-urls.js now skips any spec row whose URL is an exact source in
+  lib/data/redirects.json, so a withdrawn spec stays out after every build (only those 2 rows matched today).
+- **Eligibility as printed:** DBU 45%, JIIT 40% aggregate with all subjects cleared, JSS profession-specific, AMET
+  as printed, and Kurukshetra and ADBU with no minimum percentage published (pct 0, the Galgotias pattern). The ADBU, JIIT and
+  Kurukshetra hub JSONs said 50% and were corrected.
+- **Exam mode:** Lucknow examMode 'Exam Centre' and added to CONFIRMED_EXAM_MODE (campus, pen and paper), so it takes
+  the centre tier. Tagline and forWho no longer say "dual specialisation".
+- **Specialisations:** MGU keeps HRM, Marketing and Finance (Business Analytics and Operations Management removed);
+  DBU drops General Management. The MGU hub JSON said 5 specialisations in 9 places; now 3. Manifest rows removed, spec
+  allowlist and canonical map rebuilt, and the 12 spec URLs that left the allowlist (10 MGU incl. aliases, 2 DBU)
+  301 to their MBA hub in lib/data/redirects.json, as MUJ/MAHE MSc did. No URL was deleted without a redirect.
+  Missing specs listed in Q-C02-7 (VIT, Karunya, DBU, GNDU); no pages created (content freeze).
+- **Shobhit MBA:** the DEB register has no Online MBA row for 2025-26 or 2026-27. lib/seo/mode-unverified.ts gains
+  MODE_UNVERIFIED_PROGRAMMES ('shobhit-university-online|MBA'): shouldIndexUniversity(id, program) is false for that
+  programme only. Call sites that state entitlement pass the programme (hub and spec robots and description,
+  programme JSON-LD, Course JSON-LD, hero eyebrow and sub and DEB line, About section, FAQs, class and exam sections,
+  the UGC DEB badge ("Entitlement unconfirmed"), the Quick Facts approval row, the sample-certificate equivalence line,
+  sitemap). Title and onlinePrefix sites do not, so no title changes and the university profile is untouched. The
+  wording says "cannot confirm", not "closed", because a missing DEB row has several meanings. Q-C02-5.
+- **officialUrl:** MGU cdoe.mgu.ac.in, VIT vitonline.in, Karunya kcode.karunya.edu, JMI admission.jmi.ac.in, ADBU
+  dbuniversity.ac.in/dbucdoe, Lucknow luonlineeducation.in, AMET ametuniv.ac.in/odl-programs, GNDU gndu-online.in
+  (each linked from or on the university's own domain). Not set: SPPU (sppuef.in lists no PG programme), SRM Sikkim
+  (srmus.ac.in does not link onlinesrm.in, Q-C02-6), Kurukshetra (no MBA-specific portal row FOUND).
+- **NAAC:** SRM Sikkim A+ added to data/naac-verified.json with validTill null (NAAC Sl 353, U-0764, "SHRI RAMASAMY
+  MEMORIAL UNIVERSITY SIKKIM", cycle 1, CGPA 3.26, declared 22-09-2023). It was wrongly NOT LISTED in
+  audits/naac-audit-2026-11-19.md because that search used "SRM University Sikkim"; removed from Q42 there and in
+  QUESTIONS. No end date computed.
+- **Blogs:** the blog fee ratchet showed 5 posts gaining unverified figures once those fees left lib/data.ts. The
+  false figures were removed, not allowlisted: online-mba-uttar-pradesh-2026 (Lucknow Rs 80K, "dual specialisation"),
+  online-mba-tamil-nadu-2026 (Karunya, AMET), online-mba-karnataka-2026 (JSS), online-mba-northeast-india-2026 (ADBU
+  placeholder replaced by Rs 96,000). updatedAt bumped. Baseline went down 1771 to 1762.
+- **Mirrors:** lib/data-slim.ts and data/fees-hub-data.json updated for the 9 changed feeMin/feeMax; llms.txt checked.
+- **Deferred:** SASTRA, Ganpat (BLOCKED sheets) and Shobhit beyond the DEB point: no change. VIT fee, EMI and
+  Business Analytics; BVP Rs 1,76,000 and backlog fee: majors rule, not applied. GNDU fee (sheet NOT FOUND) unchanged.
+  JMI specialisations (row NOT FOUND) unchanged. SRM Sikkim EMI Rs 4,584 not set (emiFrom is 0, no sourced field).
+  NIRF: no changes. The UP blog still says all 14 UP universities are UGC-DEB entitled, which includes Shobhit; listed
+  for the Shobhit answer (Q-C02-5) rather than rewritten here.
+
+### Major-university fee differences (not applied)
+
+| University | Field | lib/data.ts | Portal | URL |
+|---|---|---|---|---|
+| VIT | MBA programme fee | Rs 1,60,000 | "PROGRAMME FEE ₹1,80,000"; application fee Rs 1,200; Rs 10,000 at registration | https://registration.vitonline.in/master_of_business_administration |
+| VIT | Re-examination fee | not shown | INR 1,000 per course (FAQ) | same |
+| VIT | EMI | emiFrom unchanged | no monthly figure printed | same |
+| Bharati Vidyapeeth | MBA fee | Rs 1,78,000 (Rishi-confirmed 13 Nov) | "Program Fees (Tuition + Exam fees)" Rs 1,76,000 | https://bharatividyapeethonline.com/courses/mba/ |
+| Bharati Vidyapeeth | Backlog exam fee | not shown | Rs 400 per subject, charged separately | same |
+| Bharati Vidyapeeth | EMI | emiFrom unchanged | no EMI figure printed | same |
+| Alliance | none | | no fee difference in the sheet | |
+
+A Rs 400 BVP backlog row added to feePlans earlier in this branch was reverted under the rule.
+
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
 
 - **Why:** OPERATING-PLAN B4 asks for total fee, eligibility and exam mode, each with its date, above the fold on the top 10

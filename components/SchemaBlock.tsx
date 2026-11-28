@@ -95,7 +95,8 @@ export default function SchemaBlock({ u, pd, program, programSlug, spec, specSlu
   // "Online {program}", and stamps courseMode: 'Online' on its CourseInstance.
   // That is the exact claim we cannot support, and as structured data it travels further than the visible copy. Emit the
   // breadcrumb only. See MODE_UNVERIFIED_UNIS in lib/seo/should-index.ts.
-  const emitCourse = shouldIndexUniversity(u.id)
+  // MBA C02: `program` also drops it under a programme-level doubt (Shobhit MBA).
+  const emitCourse = shouldIndexUniversity(u.id, program)
 
   return (
     <>

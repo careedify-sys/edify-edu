@@ -11,6 +11,7 @@ import { getExactFee, formatExactFeeShort } from '@/lib/fees'
 import { pageKeywords } from '@/lib/page-keywords'
 import { naacSuffix, naacSegment, naacAccredited } from '@/lib/seo/display-guards'
 import { shouldIndexUniversity, unverifiedDescription } from '@/lib/seo/mode-unverified'
+import { mbaHeadFeeToken } from '@/lib/seo/mba-fee-title-freeze'
 import { isSpecNoindexed } from '@/lib/seo/spec-noindex'
 import { debApprovedSentence } from '@/lib/seo/deb-basis'
 
@@ -48,7 +49,8 @@ export async function generateMetadata(
   // Exact rupees via getExactFee, list price for a discounted fee. This was
   // compactFee of raw pd.fees, or of the MBA-led feeMin, with no getDisplayFee
   // gate, so a suppressed or placeholder fee could still reach the title.
-  const feeExact = formatExactFeeShort(getExactFee(u, 'MBA'))
+  // Head freeze for three corrected fees: see lib/seo/mba-fee-title-freeze.ts.
+  const feeExact = mbaHeadFeeToken(u.id, formatExactFeeShort(getExactFee(u, 'MBA')))
   const fee = feeExact ?? 'UGC-DEB Approved'
   const nirfLabel = nirfForProgramme(u, 'MBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
@@ -61,9 +63,10 @@ export async function generateMetadata(
   const baseDescription = clampDescription(`Online MBA in ${spec} from ${titleName}: ${feeExact ? `${feeExact} fees` : 'fees on request'}, eligibility, syllabus and admission ${year}.${naacSuffix(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} Compare before you enrol.`)
 
   // Mode-unverified universities: see lib/seo/mode-unverified.ts.
-  const description = shouldIndexUniversity(u.id)
+  // MBA C02: passing 'MBA' also applies the programme-level doubt (Shobhit).
+  const description = shouldIndexUniversity(u.id, 'MBA')
     ? baseDescription
-    : unverifiedDescription(u.name, 'MBA')
+    : unverifiedDescription(u.name, 'MBA', u.id)
 
   return {
     title,
@@ -79,7 +82,7 @@ export async function generateMetadata(
       images: [{ url: '/og.webp', width: 1200, height: 630 }],
     },
     twitter: { card: 'summary_large_image', title, description },
-    robots: { index: shouldIndexUniversity(u.id) && !isSpecNoindexed(u.id, 'mba', canonicalSlug), follow: true },
+    robots: { index: shouldIndexUniversity(u.id, 'MBA') && !isSpecNoindexed(u.id, 'mba', canonicalSlug), follow: true },
   }
 }
 

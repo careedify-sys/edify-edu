@@ -25,6 +25,7 @@ import { resolveProgramme } from '@/lib/seo/resolve-programme'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/display-guards'
 import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
+import { mbaHeadFeeToken } from '@/lib/seo/mba-fee-title-freeze'
 import { getProgramLinks } from '@/lib/internal-links'
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
 
@@ -122,7 +123,8 @@ export async function generateMetadata(
   // Title and description fee: exact rupees from getExactFee, list price for a
   // list-vs-discount fee. getDisplayFee's compact form was parsed from
   // abbreviated pd.fees ("₹1.61L" for a ₹1,61,600 fee).
-  const feeTok = formatExactFeeShort(getExactFee(u, 'MBA'))
+  // Head freeze for three corrected fees: see lib/seo/mba-fee-title-freeze.ts.
+  const feeTok = mbaHeadFeeToken(u.id, formatExactFeeShort(getExactFee(u, 'MBA')))
   const specCount = pd?.specs?.length || 5
   const nirfLabel = nirfForProgramme(u, 'MBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
@@ -151,9 +153,10 @@ export async function generateMetadata(
   ].join(', ')
 
   // Mode-unverified universities: see lib/seo/mode-unverified.ts.
-  const description = shouldIndexUniversity(u.id)
+  // MBA C02: passing 'MBA' also applies the programme-level doubt (Shobhit).
+  const description = shouldIndexUniversity(u.id, 'MBA')
     ? baseDescription
-    : unverifiedDescription(u.name, 'MBA')
+    : unverifiedDescription(u.name, 'MBA', u.id)
 
   return {
     title,
@@ -235,12 +238,18 @@ function MBAProgramSchema({
     ],
   }
 
+  // MBA C02: programSchema says "UGC-DEB approved" and educationalProgramMode
+  // 'Online'. Neither holds where the programme's entitlement is unconfirmed
+  // (MODE_UNVERIFIED_PROGRAMMES), so emit the breadcrumb only, as SchemaBlock does.
+  const emitProgram = shouldIndexUniversity(u.id, 'MBA')
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(programSchema) }}
-      />
+      {emitProgram && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(programSchema) }}
+        />
+      )}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}

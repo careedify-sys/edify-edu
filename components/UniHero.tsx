@@ -7,7 +7,7 @@ import { getExactFee, formatExactFeeShort, formatExactFeeDetail, isLabelledFee, 
 import { TrendingUp } from 'lucide-react'
 import LOGOS_MANIFEST from '@/lib/data/logos-manifest.json'
 import RankingBadge from './RankingBadge'
-import { shouldIndexUniversity } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, programmeModeDoubt } from '@/lib/seo/mode-unverified'
 import { debBasis } from '@/lib/seo/deb-basis'
 import { programmeEligibility } from '@/lib/seo/display-guards'
 import { feeCheckedLine, debSessionLine } from '@/lib/provenance'
@@ -42,6 +42,11 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
   // word "Online" from the H1 and the approval claim from the eyebrow.
   // See lib/seo/mode-unverified.ts.
   const modeVerified = shouldIndexUniversity(u.id)
+  // MBA C02: a programme-level doubt (MODE_UNVERIFIED_PROGRAMMES, Shobhit MBA)
+  // removes the approval claim from the eyebrow, sub and DEB line only. The H1
+  // keeps the university-level gate so no heading text changes.
+  const doubt = programmeModeDoubt(u.id, program)
+  const claimOk = modeVerified && !doubt
 
   const onlinePrefix = modeVerified
     ? h1Name ?? (nameEndsOnline ? cleanName : cleanName + ' Online')
@@ -58,12 +63,14 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
 
   // A8: a university not on the UGC-DEB register shows its recorded UGC basis.
   const basis = debBasis(u.id)
-  const approvalSuffix = !modeVerified ? ' · Delivery mode unconfirmed' : basis ? ` · ${basis.badge} (${basis.badgeSub})` : ' · UGC DEB Approved'
+  const approvalSuffix = !modeVerified ? ' · Delivery mode unconfirmed' : doubt ? ' · UGC DEB entitlement unconfirmed' : basis ? ` · ${basis.badge} (${basis.badgeSub})` : ' · UGC DEB Approved'
   const eyebrow = spec
     ? `${level} · ${pd.duration || '2 Years'}${approvalSuffix}`
     : `${level} · ${specs.length > 0 ? `${specs.length} Specialisations · ` : ''}${pd.duration || '2 Years'}${approvalSuffix}`
 
-  const sub = !modeVerified
+  const sub = modeVerified && doubt
+    ? `edifyedu.in cannot confirm that ${cleanName} holds UGC-DEB entitlement for this ${program} this session. ${doubt.register} Check deb.ugc.ac.in and contact the university directly.`
+    : !modeVerified
     ? `edifyedu.in cannot confirm that ${cleanName} runs this programme online. Check deb.ugc.ac.in and contact the university directly.`
     : spec
     ? `${program} with ${spec} specialisation from ${cleanName}. ${basis ? basis.metaSentence : 'UGC DEB approved.'}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}`
@@ -127,7 +134,7 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
   // page can print a track fee, which provenance.fee does not cover.
   const feeChecked = !spec && feeValue !== FEE_COUNSELLOR_LINE ? feeCheckedLine(u, program) : null
   // B1: DEB session beside the approval, only where the eyebrow claims it.
-  const debLine = modeVerified && !basis ? debSessionLine(u, program) : null
+  const debLine = claimOk && !basis ? debSessionLine(u, program) : null
   // B4: answer-first rows (fee, eligibility, exam mode, each dated) on the MBA
   // hub of the ten queue universities. Spec pages are out of scope.
   const answerFirst = spec ? null : answerFirstRows(u, program)

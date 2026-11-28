@@ -54,7 +54,7 @@ import { UniversityVideo } from './YouTubeVideo'
 import SiblingProgrammes from './SiblingProgrammes'
 import { getSiblingProgrammes, getUniversityOverviewLink, getVerifyPage, resolveSpecHref } from '@/lib/seo/safe-internal-links'
 import { feeSentence, emiSentence, programmeEmiFrom, NO_PROGRAMME_EMI, programmeEligibility } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, programmeModeDoubt, programmeDoubtFaqs } from '@/lib/seo/mode-unverified'
 import { resolveFirstHand, fillFeeTokens } from '@/lib/first-hand'
 import FirstHandMbaSections from './FirstHandMbaSections'
 import DebIdBlock from './DebIdBlock'
@@ -232,7 +232,9 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   // degree, an exam mode and a specialisation list, and it also feeds the
   // FAQPage JSON-LD, so a wrong answer here becomes structured data. Replace the
   // whole set. See MODE_UNVERIFIED_UNIS in lib/seo/should-index.ts.
-  const faqs: { q: string; a: string }[] = shouldIndexUniversity(u.id) ? templateFaqs : [
+  // MBA C02: a programme-level doubt (Shobhit MBA) gets its own set.
+  const progDoubt = shouldIndexUniversity(u.id) ? programmeModeDoubt(u.id, program) : null
+  const faqs: { q: string; a: string }[] = progDoubt ? programmeDoubtFaqs(cleanName, program, progDoubt) : shouldIndexUniversity(u.id) ? templateFaqs : [
     { q: `Does ${cleanName} offer an online ${program}?`,
       a: `edifyedu.in cannot confirm that it does. The UGC DEB programme register does not list ${cleanName}, and the university advertises on-campus programmes only on its own website. Contact the university directly and check deb.ugc.ac.in.` },
     { q: `Why does ${cleanName} appear in the UGC list of August 2026?`,
@@ -328,7 +330,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               {/* §3 Approvals */}
               <div className="rounded-xl border border-slate-200 bg-white p-5">
                 <ApprovalBadges
-                  approvals={u.approvals} universityId={u.id}
+                  approvals={u.approvals} universityId={u.id} debUnconfirmed={!!progDoubt}
                   naac={u.naac}
                   nirf={u.nirf}
                   nirfMgt={u.nirfMgt}
@@ -396,7 +398,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                   See MODE_UNVERIFIED_UNIS in lib/seo/should-index.ts. */}
               {fh ? (
                 <FirstHandMbaSections fh={fh} part="classes" />
-              ) : shouldIndexUniversity(u.id) && (
+              ) : shouldIndexUniversity(u.id, program) && (
                 <>
                   <SectionClasses u={u} program={program} cleanName={cleanName} />
                   <SectionExams u={u} program={program} cleanName={cleanName} />

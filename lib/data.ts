@@ -4879,6 +4879,29 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   {
     id: 'mahatma-gandhi-university-online',
     logo: '/logos/university_logos/mahatma-gandhi-university-online.webp',
+    // MBA C02 (2026-11-28): cdoe.mgu.ac.in is linked from mgu.ac.in. The MBA page prints
+    // "Fee per Semester Rs. 25,000/-" and "total fee Rs. 1,00,000/-"; the total excludes the
+    // application fee (Rs 1,000; Rs 500 SC/ST) and the exam fee (Rs 500 per course). The
+    // January 2026 prospectus names three specialisations: HRM, Finance and Marketing.
+    // Sheet: audits/verify/mahatma-gandhi-university-online-mba-2026-11-28.md
+    officialUrl: 'https://cdoe.mgu.ac.in',
+    feeVerifiedOn: '2026-11-28',
+    feeBreakdown: { mba: { list: 100000, listLabel: 'total fee', perSemester: { list: 25000, listLabel: 'per semester' }, source: 'cdoe.mgu.ac.in/programmes/master-of-business-administration/, read 2026-11-28' } },
+    feePlans: {
+      mba: [{
+        id: 'standard', label: 'Online MBA',
+        rows: [
+          { mode: 'Total fee', total: 100000 },
+          { mode: 'Semester', instalment: 25000, count: 4, total: 100000 },
+        ],
+        extras: [
+          { label: 'Application fee (₹500 for SC/ST)', amount: 1000 },
+          { label: 'Examination fee', amount: 500, per: 'per course' },
+        ],
+        notes: ['MGU says the total fee does not include the application fee or the examination fee.'],
+        source: 'cdoe.mgu.ac.in MBA page, checked 2026-11-28', checkedOn: '2026-11-28',
+      }],
+    },
     name: 'Mahatma Gandhi University Online',
     abbr: 'MGU',
     city: 'Kottayam',
@@ -4891,8 +4914,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 60000,
-    feeMax: 200000,
+    feeMin: 100000,
+    feeMax: 100000,
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
@@ -4903,8 +4926,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programs: ['MBA'],
     programDetails: {
       'MBA': {
-        specs: ['Business Analytics', 'Operations Management', 'Human Resource Management', 'Marketing', 'Finance'],
-        fees: '₹60K – ₹200K',
+        specs: ['Human Resource Management', 'Marketing', 'Finance'],
+        fees: '₹1,00,000',
         duration: '2 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
         avgSalary: '',
@@ -4920,6 +4943,10 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   {
     id: 'vit-university-online',
     logo: '/logos/university_logos/vellore-institute-of-technology-logo.svg',
+    // MBA C02 (2026-11-28): vit.ac.in links "Admissions Open Now for VITOL MBA" to vitonline.in.
+    // The MBA fee is not re-dated: the page shows ₹1,80,000 in its header and ₹1,60,000 in a
+    // payment panel whose instalment dates are past (listed for Rishi).
+    officialUrl: 'https://vitonline.in',
     name: 'Vellore Institute of Technology (VIT) Online',
     abbr: 'VIST',
     city: 'Vellore',
@@ -4984,6 +5011,11 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   {
     id: 'karunya-university-online',
     logo: '/logos/university_logos/karunya-university-online.webp',
+    // MBA C02 (2026-11-28): kcode.karunya.edu is Karunya's own subdomain. Its fee page prints
+    // only "Rs.35000" per semester and no programme total, so the ₹1,40,000 total looks like our own
+    // arithmetic (4 x 35,000). The fee fields are held as on main pending Rishi (Q-C02-8, Q85).
+    // Sheet: audits/verify/karunya-university-online-mba-2026-11-28.md
+    officialUrl: 'https://kcode.karunya.edu',
     name: 'Karunya Institute of Technology and Sciences (KCODE) Online',
     abbr: 'KITS',
     city: 'Coimbatore',
@@ -5035,6 +5067,23 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     id: 'kurukshetra-university-online',
     shortName: 'Kurukshetra', // uses "Kurukshetra" in kuk.ac.in and on its own logo
     programFees: { bba: { fee: 72661 } }, // Sprint 2 verified 2026-08-04: BBA first-sem 12661 + 5 sems x 12000 = 72661
+    // MBA C02 (2026-11-28): kukonline.ac.in/online-mba prints "Lumpsum ₹1,02,000" (including a
+    // non-refundable Rs 1,000 registration fee in semester 1) and "Semester ₹25,500". No
+    // officialUrl: kuk.ac.in returned 403, so its link to kukonline.ac.in is unconfirmed.
+    // Sheet: audits/verify/kurukshetra-university-online-mba-2026-11-28.md
+    feeBreakdown: { mba: { list: 102000, listLabel: 'lumpsum', perSemester: { list: 25500, listLabel: 'per semester' }, source: 'kukonline.ac.in/online-mba, read 2026-11-28' } },
+    feePlans: {
+      mba: [{
+        id: 'standard', label: 'Online MBA',
+        rows: [
+          { mode: 'Lumpsum', total: 102000 },
+          { mode: 'Semester', instalment: 25500, count: 4 },
+        ],
+        extras: [{ label: 'Re-appear exam', amount: 500, per: 'per subject' }],
+        notes: ['KUK says the fees include a non-refundable registration fee of ₹1,000 in semester 1.'],
+        source: 'kukonline.ac.in/online-mba, checked 2026-11-28', checkedOn: '2026-11-28',
+      }],
+    },
     logo: '/logos/university_logos/kurukshetra-university-logo.svg',
     name: 'Kurukshetra University Online',
     abbr: 'KUO',
@@ -5051,8 +5100,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 102000,
     feeMax: 102000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    // MBA C02: KUK prints no minimum percentage for the online MBA.
+    eligibility: 'Bachelor’s degree from a recognised university after 10+2 (no minimum percentage published)',
+    eligibilityPct: 0,
     tagline: 'Rural and Agri-Business Marketing (unique Marketing spec) | Private Equity & Wealth Management',
     description: 'UGC DEB approved online programs from Kurukshetra University. NAAC A++ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Students wanting a NAAC A++ MBA with Rural & Agri-Business Marketing'],
@@ -5245,6 +5295,11 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   {
     id: 'jamia-millia-islamia-online',
     logo: '/logos/university_logos/jamia-millia-islamia-online.svg',
+    // MBA C02 (2026-11-28): the CDOE Prospectus 2026-27 (admission.jmi.ac.in), s.4.3.1, prints
+    // "Programme Fee (Annually)" Rs 35,000 and a one-time registration fee of Rs 1,500, and no
+    // programme total. The ₹50K figure has no source; the fee fields are held as on main pending Rishi (Q-C02-8, Q85).
+    // Sheet: audits/verify/jamia-millia-islamia-online-mba-2026-11-28.md
+    officialUrl: 'https://admission.jmi.ac.in',
     name: 'Jamia Millia Islamia (JMI) Online',
     abbr: 'JMI',
     city: '',
@@ -5537,6 +5592,26 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   {
     id: 'assam-don-bosco-university-online',
     logo: '/logos/university_logos/assam-don-bosco-university-logo.svg',
+    // MBA C02 (2026-11-28): dbuniversity.ac.in/dbucdoe/online-mba (FAQ) says "The stated total
+    // program fee is ₹96,000", or "₹48,850 per year or ₹25,275 per semester". The year and
+    // semester figures are payment plans, not totals, so they sit in feePlans only: feeBreakdown
+    // modes would turn them into a fee range. No total is computed from them.
+    // Sheet: audits/verify/assam-don-bosco-university-online-mba-2026-11-28.md
+    officialUrl: 'https://dbuniversity.ac.in/dbucdoe',
+    feeVerifiedOn: '2026-11-28',
+    feeBreakdown: { mba: { list: 96000, listLabel: 'total programme fee, full payment', source: 'dbuniversity.ac.in/dbucdoe/online-mba, read 2026-11-28' } },
+    feePlans: {
+      mba: [{
+        id: 'standard', label: 'Online MBA',
+        rows: [
+          { mode: 'Full payment', total: 96000 },
+          { mode: 'Per year', instalment: 48850 },
+          { mode: 'Per semester', instalment: 25275 },
+        ],
+        notes: ['ADBU prints the year and semester amounts as alternatives to full payment, with no total for those plans.'],
+        source: 'dbuniversity.ac.in/dbucdoe/online-mba, checked 2026-11-28', checkedOn: '2026-11-28',
+      }],
+    },
     name: 'Assam Don Bosco University Online',
     abbr: 'ADBUC',
     city: 'Guwahati',
@@ -5550,11 +5625,12 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 60000,
-    feeMax: 200000,
+    feeMin: 96000,
+    feeMax: 96000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    // MBA C02: ADBU prints "A graduate in any stream from a recognised University", no percentage.
+    eligibility: 'A graduate in any stream from a recognised university (no minimum percentage published)',
+    eligibilityPct: 0,
     tagline: 'Startup Management as dedicated subject in Sem 3 core (very rare)',
     description: 'UGC DEB approved online programs from Assam Don Bosco University. NAAC A accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Working professionals, entrepreneurs and graduates seeking flexible leadership training'],
@@ -5563,7 +5639,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programDetails: {
       'MBA': {
         specs: [{ slug: 'finance', name: 'Finance Management' }, 'Human Resource Management', 'Marketing Management', 'Operations Management', 'Project Management', 'Supply Chain Management'],
-        fees: '₹60K – ₹200K',
+        fees: '₹96,000',
         duration: '2 Yrs (max 4)',
         roles: ['Management Trainee', 'Operations Executive', 'HR Coordinator'],
         avgSalary: '',
@@ -5610,6 +5686,12 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   {
     id: 'university-of-lucknow-online',
     logo: '/logos/university_logos/university-of-lucknow-online.webp',
+    // MBA C02 (2026-11-28): lkouniv.ac.in links LUCODE to luonlineeducation.in. It prints "For MBA,
+    // students fees per semester is 25000/-" plus exam fees and no total. The ₹80,000 total is
+    // unsourced; the fee fields are held as on main pending Rishi (Q-C02-8, Q85). Students "come to the campus only once for the semester examination",
+    // written "by means of paper and pen", and choose "ANY ONE SPECIALISATION" in semester III.
+    // Sheet: audits/verify/university-of-lucknow-online-mba-2026-11-28.md
+    officialUrl: 'https://www.luonlineeducation.in',
     name: "University of Lucknow Online",
     abbr: 'ULCDO',
     city: 'Lucknow',
@@ -5620,7 +5702,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     naac: 'A++',
     ugc: true,
     approvals: ['UGC DEB', 'NAAC A++'],
-    examMode: 'Online',
+    examMode: 'Exam Centre',
     govtRecognised: true,
     psuEligible: true,
     feeMin: 60000,
@@ -5628,9 +5710,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
-    tagline: '₹80,000 total: extremely affordable NAAC A++ UGC Category-1 dual-spec MBA | Dual specialisation model',
+    tagline: 'NAAC A++ MBA with one specialisation (Marketing, Finance or HR) and pen-and-paper semester exams on campus',
     description: 'UGC DEB approved online programs from University of Lucknow. NAAC A++ accredited. Valid for corporate hiring and higher education across India.',
-    forWho: ['MBA aspirants wanting an affordable NAAC A++ dual-spec MBA'],
+    forWho: ['MBA aspirants wanting a NAAC A++ state university MBA with one specialisation'],
     notFor: ['Students wanting niche specialisations beyond Marketing/Finance/HR'],
     programs: ['MBA', 'BBA', 'B.Com', 'M.Com'],
     programDetails: {
@@ -5682,6 +5764,10 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     // BBA (Hospital & Health System Management, OEP) read 2026-10-30 from the JSS AHER course finder
     // (jssuni.edu.in, Center for Online Learning): Rs 30,000 per year for Indian nationals, 3 years,
     // examination fees excluded.
+    // MBA C02 (2026-11-28): both online MBAs print "INR 1,00,000 per year for Indian Nationals",
+    // exam fee extra, and no total. The ₹100K-₹200K range is held as on main pending Rishi (Q-C02-8, Q85, Q-C02-1).
+    // MBA eligibility is profession-specific, as printed on each course-finder page.
+    // Sheet: audits/verify/jss-university-online-mba-2026-11-28.md
     officialUrl: 'https://jssuni.edu.in',
     feeVerifiedOn: '2026-10-30',
     programFees: { bba: { fee: 90000 } },
@@ -5703,8 +5789,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    eligibility: 'Hospital Administration: a health professional graduate, or a graduate with 3 years of hospital or health care work. Pharmacy Administration: a pharmacy or health professional graduate, or a graduate with 2 years of pharmaceutical industry work',
+    eligibilityPct: 0,
     tagline: 'NAAC A++ accredited · UGC DEB approved online programs',
     description: 'UGC DEB approved online programs from JSS Academy of Higher Education & Research (JSS AHER). NAAC A++ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
@@ -5832,6 +5918,21 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     officialUrl: 'https://dbuonline.in',
     feeVerifiedOn: '2026-10-30',
     programFees: { mba: { fee: 120000 }, bcom: { fee: 78000 } },
+    // MBA C02 (2026-11-28): dbuonline.in/program/mba/ prints "INR 1,20,000 / 4 = INR 30,000/-",
+    // an exam fee of INR 1,500 per semester, "at least 45% marks", and seven specialisations with
+    // no General Management. Uni-level feeMin/feeMax were the 60,000-2,00,000 placeholder.
+    // Sheet: audits/verify/desh-bhagat-university-online-mba-2026-11-28.md
+    feePlans: {
+      mba: [{
+        id: 'standard', label: 'Online MBA',
+        rows: [
+          { mode: 'Programme fee', total: 120000 },
+          { mode: 'Semester', instalment: 30000, count: 4, total: 120000 },
+        ],
+        extras: [{ label: 'Examination fee', amount: 1500, per: 'per semester' }],
+        source: 'dbuonline.in MBA page, checked 2026-11-28', checkedOn: '2026-11-28',
+      }],
+    },
     logo: '/logos/university_logos/desh-bhagat-university-online.webp',
     name: 'Desh Bhagat University Online',
     abbr: 'DBUO',
@@ -5845,11 +5946,11 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 60000,
-    feeMax: 200000,
+    feeMin: 0,
+    feeMax: 0,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    eligibility: 'Bachelor’s degree with at least 45% marks',
+    eligibilityPct: 45,
     tagline: 'NAAC A+ accredited · UGC DEB approved online programs',
     description: 'UGC DEB approved online programs from Desh Bhagat University (DBU Online). NAAC A+ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
@@ -5858,7 +5959,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programDetails: {
       
       'MBA': {
-        specs: ['General Management', 'Finance'],
+        specs: ['Finance'],
         fees: '₹1,20,000',
         duration: '2 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
@@ -5969,6 +6070,10 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   {
     id: 'amet-university-online',
     logo: '/logos/university_logos/amet-university-online.webp',
+    // MBA C02 (2026-11-28): ametuniv.ac.in/odl-programs (main domain) prints no online MBA fee. The
+    // unsourced ₹2,00,000 is held as on main pending Rishi (Q-C02-8). Eligibility is as printed for MBA in Shipping & Logistics.
+    // Sheet: audits/verify/amet-university-online-mba-2026-11-28.md
+    officialUrl: 'https://www.ametuniv.ac.in/odl-programs',
     name: 'AMET University (Academy of Maritime Education and Training) Online',
     abbr: 'AUME',
     city: 'Chennai',
@@ -5984,8 +6089,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    eligibility: '10th + 12th + a 3-year UG degree, or a 4-year UG degree, or a seafarer’s Certificate of Competency (COC), or any degree recognised by the university (no minimum percentage published)',
+    eligibilityPct: 0,
     tagline: 'NAAC A accredited · UGC DEB approved online programs',
     description: 'UGC DEB approved online programs from AMET University (Academy of Maritime Education and Training). NAAC A accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
@@ -6030,6 +6135,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   {
     id: 'guru-nanak-dev-university-online',
     logo: '/logos/university_logos/guru-nanak-dev-university-online.webp',
+    // MBA C02 (2026-11-28): digital.gndu.ac.in links "Directorate of Online Studies" to
+    // gndu-online.in. Its MBA fee did not load in HTML, so the fee is unchanged and listed.
+    officialUrl: 'https://www.gndu-online.in',
     name: 'Guru Nanak Dev University Online',
     abbr: 'GNDUO',
     city: 'Amritsar',
@@ -6130,8 +6238,10 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 175000,
     feeMax: 175000,
     emiFrom: 5850,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    // MBA C02 (2026-11-28, audits/verify/jaypee-university-online-mba-2026-11-28.md): jiitonline.com
+    // prints "Minimum 3-year degree" and "At least 40% aggregate with all subjects cleared".
+    eligibility: 'Minimum 3-year degree from a recognised institution with at least 40% aggregate and all subjects cleared',
+    eligibilityPct: 40,
     tagline: 'Professional Ethics as standalone subject (Sem 3) | Quantitative Methods for Business + MIS in Sem 1-2 core',
     description: 'UGC DEB approved online programs from Jaypee Institute of Information Technology. NAAC A accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Marketing professionals at NAAC A tech-focused institution', 'MIS + Quantitative Methods + Digital Marketing seekers'],
@@ -6165,6 +6275,14 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   {
     id: 'savitribai-phule-pune-university-online',
     logo: '/logos/university_logos/savitribai-phule-pune-university-online.webp',
+    // MBA C02 (2026-11-28): fee order PGS/2835 prints "M.B.A. (OL) Sem-I" Rs 40,600 and "Part-II"
+    // Rs 39,600, and no programme total; ₹1,60,880 matches nothing printed. It is NOT removed: the
+    // sppu-online-mba-review title quotes Rs 1.61L and says Rishi confirmed Rs 40,220 per semester on
+    // 24 Aug 2026, so removal would change a title or contradict it. Held for Rishi (Q-C02-3). The
+    // 60000/200000 placeholder pair is removed; pd.fees still carries the held figure.
+    // The online portal cdoe.sppuef.in lists no postgraduate programme today, so the mode is
+    // treated as unverified and listed; no officialUrl is set.
+    // Sheet: audits/verify/savitribai-phule-pune-university-online-mba-2026-11-28.md
     name: 'Savitribai Phule Pune University (SPPU) Online',
     abbr: 'SPPUC',
     city: 'Ganeshkhind',
@@ -6177,8 +6295,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 60000,
-    feeMax: 200000,
+    feeMin: 0,
+    feeMax: 0,
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,

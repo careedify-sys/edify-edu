@@ -292,6 +292,11 @@ export function generateStaticParams() {
   return Object.keys(SPECS).map(spec => ({ spec }))
 }
 
+// Head-count floors from title freezes. See the note in generateMetadata.
+const SPEC_TITLE_COUNT_FLOOR: Readonly<Record<string, number>> = {
+  'business-analytics': 31,
+}
+
 // ── Metadata ─────────────────────────────────────────────────────────────────
 
 export async function generateMetadata(
@@ -300,9 +305,13 @@ export async function generateMetadata(
   const def = SPECS[params.spec]
   if (!def) return { title: 'Not Found' }
 
-  const uniCount = UNIS_SLIM.filter(u =>
+  // MBA C02 (2026-11-28) title freeze: MGU's Business Analytics was removed (not offered), which
+  // took this count from 31 to 30 and would rewrite the title and meta. "31+" stays true: VIT
+  // offers MBA Business Analytics (audits/verify/vit-university-online-mba-2026-11-28.md row 9)
+  // but is not yet in our specs (Q-C02-7). The floor never lowers a count; a title change needs Rishi.
+  const uniCount = Math.max(UNIS_SLIM.filter(u =>
     u.programs.includes('MBA') && (u as any).mbaSpecs?.some((s: string) => def.specVariantMatch(s))
-  ).length
+  ).length, SPEC_TITLE_COUNT_FLOOR[params.spec] ?? 0)
 
   // Longest form that fits 60 chars; long spec names ran to 81 with the brand suffix.
   const title = [

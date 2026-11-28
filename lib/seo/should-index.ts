@@ -44,7 +44,8 @@ export function shouldIndexProgrammeHub(
   // shouldIndexUniversity is a separate outer gate on a different axis: it asks
   // whether the university's delivery mode is verified at all.
   return {
-    shouldIndex: shouldIndexUniversity(u.id) && (hasContentJson || feeOk),
+    // MBA C02: `program` also applies MODE_UNVERIFIED_PROGRAMMES (Shobhit MBA).
+    shouldIndex: shouldIndexUniversity(u.id, program) && (hasContentJson || feeOk),
     hasContentJson,
     feeOk,
   }

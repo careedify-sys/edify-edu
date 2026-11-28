@@ -15,12 +15,12 @@ Read-only audit. No site file was changed. Site values are from origin/main 1ed2
 
 | Class | Count |
 |---|---|
-| MATCH (grade matches the NAAC row; no unsourced validTill) | 24 |
+| MATCH (grade matches the NAAC row; no unsourced validTill) | 25 |
 | UNVERIFIED VALIDITY (grade matches; naac-verified.json carries a validTill that NAAC does not print) | 68 |
 | POSSIBLY LAPSED (grade matches; declared before 19-11-2021; no newer cycle found) | 18 |
 | WRONG INSTITUTION (site or snapshot values belong to another institution's row) | 4 |
 | WRONG GRADE | 1 |
-| NOT LISTED (site states a grade; no row in the valid list) | 9 |
+| NOT LISTED (site states a grade; no row in the valid list) | 8 |
 | NO GRADE STATED (site shows no NAAC grade; NAAC row given for reference) | 19 |
 | **Total** | **143** |
 
@@ -43,7 +43,7 @@ The classes are exclusive. Each record takes the first class that applies, in th
 
 - **sharda-university-online.** The site says A+. NAAC r467 prints **grade A** with **CGPA 3.27**, and 3.27 falls in the A+ band (3.26 to 3.50). It is the only one of the 497 rows whose grade and CGPA disagree. On 10 May, 65a054c changed `data/naac-official-2025.tsv` to A+ and cited NAAC's "previous-assessment view", which I could not open. The list as published says A. This is Q45. No change until it is answered.
 
-### NOT LISTED (9)
+### NOT LISTED (8)
 
 The site states a grade, but the 14-08-2025 list and SC 220-265 have no row for the institution.
 
@@ -51,7 +51,6 @@ The site states a grade, but the 14-08-2025 list and SC 220-265 have no row for 
 - **kl-university-online (A++).** There is no Koneru Lakshmaiah Education Foundation row.
 - **bharathidasan-university-online (A+).** There is no row.
 - **savitribai-phule-pune-university-online (A++).** There is no university row. SPPU appears only as the affiliating university of colleges.
-- **srm-university-sikkim-online (A+).** There is no row. The SRM rows are SRM IST r367 and SRM University Haryana r135, and neither is this institution.
 - **alvas-college-online (A+).** There is no row in either sheet. Alva's Institute of Engineering and Technology (Colleges sheet, A+) is a different institution.
 - **op-jindal-global-university-online (A).** There is no row. r55 is O.P. Jindal University, Raigarh, Chhattisgarh (A), a different institution.
 - **bharath-university-online (A+).** There is no row.
@@ -90,7 +89,7 @@ These records were declared before 19-11-2021, and no newer cycle appears in the
   - Kolhapur is r231.
   - ajeenkya-dy-patil-university-online is r249 (A, cycle 1). The site shows no grade for it.
 - **Jain vs ARKA JAIN.** JAIN (Deemed) is r204 (A++). ARKA JAIN is r153 (A). Both match.
-- **SRM.** IST is r367. Sikkim has no row. Haryana r135 is not on the site.
+- **SRM.** IST is r367. Sikkim is Sl 353, listed as SHRI RAMASAMY MEMORIAL UNIVERSITY SIKKIM (corrected 2026-11-28). Haryana r135 is not on the site.
 - **Symbiosis.** SSODL sits under Symbiosis International (Deemed University), r228 (A++, cycle 3, 20-12-2022). This matches.
 - **Bharati Vidyapeeth.** The Pune deemed university is r226 (A++, cycle 4, 08-11-2024). This matches.
 - **Birla.** BITS Pilani is r315 (A++, cycle 4) and BIT Mesra is r149 (A, cycle 2). Both match.
@@ -144,7 +143,7 @@ The values are exact. Line numbers are at origin/main 1ed2ea6. "Approvals" means
 | kl-university-online | remove grade (:2705, :2707, :2717, :2718) | (:58) | (:500) | none | Q42 |
 | bharathidasan-university-online | remove grade (:3261, :3263, :3272, :3273) | (:63) | (:612) | none | Q42 |
 | savitribai-phule-pune-university-online | remove grade (:5992, :5994, :6004, :6017) | (:101) | (:1364) | none | Q42 |
-| srm-university-sikkim-online | remove grade (:6064, :6066, :6075, :6076, and the NAAC strings at :6098, :6120, :6141, :6156) | (:102) | (:1382) | none | Q42 |
+| srm-university-sikkim-online | no change (A+). Corrected 2026-11-28 (MBA C02): the 14-08-2025 list does have this institution as SHRI RAMASAMY MEMORIAL UNIVERSITY SIKKIM, Sl 353, U-0764, A+, cycle 1, CGPA 3.26, declared 22-09-2023. The search here used "SRM University Sikkim". Source: audits/verify/srm-university-sikkim-online-mba-2026-11-28.md row 12. | no change | no change | `{"grade":"A+","validTill":null}` | Done 2026-11-28 (MBA C02) |
 | alvas-college-online | remove grade (:6565, :6567, :6576, :6577) | (:111) | (:1544) | none | Q42 |
 | op-jindal-global-university-online | remove grade (:7861, :7864, :7873) | (:159) | (:2435) | none | Q42 |
 | bharath-university-online | remove grade (:8627, :8629, :8639) | (:148) | (:2206) | none | Q42 |
@@ -163,7 +162,7 @@ Supabase writes are outside this audit (Q48).
 
 | # | Item | Question | What's pre-filled | What stays as-is until answered |
 |---|---|---|---|---|
-| Q42 | NAAC audit: 8 NOT LISTED | NAAC's valid-accreditation list (as on 14-08-2025) and Standing Committee results 220-265 have no row for KL University (we show A++), Bharathidasan (A+), SPPU (A++), SRM Sikkim (A+), Alva's College (A+), O.P. Jindal Global (A), Bharath Institute (A+) or MDU Rohtak (A+). MDU's own homepage says A+ but gives no date. Remove the grade ("No grade on record") until a certificate or a NAAC row is found? | Fix list in audits/naac-audit-2026-11-19.md (exact lines per file). Example: https://edifyedu.in/universities/kl-university-online shows NAAC A++ | grades shown as today |
+| Q42 | NAAC audit: 7 NOT LISTED | NAAC's valid-accreditation list (as on 14-08-2025) and Standing Committee results 220-265 have no row for KL University (we show A++), Bharathidasan (A+), SPPU (A++), Alva's College (A+), O.P. Jindal Global (A), Bharath Institute (A+) or MDU Rohtak (A+). MDU's own homepage says A+ but gives no date. Remove the grade ("No grade on record") until a certificate or a NAAC row is found? | Fix list in audits/naac-audit-2026-11-19.md (exact lines per file). Example: https://edifyedu.in/universities/kl-university-online shows NAAC A++ | grades shown as today |
 | Q43 | NAAC audit: Amity | The NAAC list has no row for Amity University Uttar Pradesh (Noida). It has Amity Haryana A, Madhya Pradesh B++ and Rajasthan A+ only. Our A+ and "valid to 2027-12-31" come from a hand-entered Supabase row with no NAAC source, and amity.edu names no grade. Remove the grade, or do you hold an Amity Noida NAAC certificate we can cite? | Site shows NAAC A+ (https://edifyedu.in/universities/amity-university-online). NAAC xlsx Universities rows 131, 263 and 345 | A+ stays |
 | Q44 | NAAC audit: IIIT record | iiit-bangalore-online describes IIIT Hyderabad (name, city, DEB state Telangana), and NAAC lists IIIT Hyderabad at A++ (cycle 3, 3.51, 19-05-2023). On 13 Nov its grade was set to A+ "CGPA 3.37, valid to 20 Dec 2026". Those are IIIT Bangalore's figures (A+, cycle 2, 3.37, 21-12-2021), and NAAC prints no end date. Which institute is this record: Hyderabad (set A++) or Bangalore (keep A+ and fix name and city)? | Site shows NAAC A+ (https://edifyedu.in/universities/iiit-bangalore-online). NAAC xlsx rows 407 and 185. FIX-LOG line 1812 | A+ stays |
 | Q45 | NAAC audit: Sharda | NAAC's list prints Sharda as grade A with CGPA 3.27 (cycle 2, 17-01-2023). By NAAC's own bands 3.27 is A+. On 10 May we switched to A+ citing NAAC's previous-assessment view. Keep A+ (CGPA band), or show A as the list prints it? | Site shows NAAC A+ (https://edifyedu.in/universities/sharda-university-online). NAAC xlsx row 467 | A+ stays |
@@ -243,7 +242,7 @@ Key: rN is the Excel row in the Universities sheet of the 14-08-2025 xlsx (Sl No
 | 64 | guru-nanak-dev-university-online | A++ (5858) | same | A++ / 2029-12-20 | r294 (Sl 293), U-0376, GURU NANAK DEV UNIVERSITY | A++ / c4 / 3.85 / 20-12-2022 | UNVERIFIED VALIDITY | Grade matches. validTill = declaration + 7 years (scripts/sync-naac-from-official.js); NAAC prints no end date. |
 | 65 | jaypee-university-online | A (5943) | same | A+ / 2031-04-25 | r472 (Sl 471), U-0522, JAYPEE INSTITUTE OF INFORMATION TECHNOLOGY | A / c2 / 3.1 / 24-01-2023 | WRONG INSTITUTION | lib/data.ts A is right for JIIT Noida r472. Snapshot A+/2031-04-25 is Jaypee University of Information Technology, Waknaghat r119 (A+, c3, 3.40, 25-04-2024). ProgrammeComparisonTable prints the snapshot grade, so it shows A+ for JIIT. |
 | 66 | savitribai-phule-pune-university-online | A++ (5992) | same | no entry | none | n/a | NOT LISTED | No SPPU university row (SPPU appears only as an affiliating university of colleges). unipune.ac.in homepage names no grade. |
-| 67 | srm-university-sikkim-online | A+ (6064) | same | no entry | none | n/a | NOT LISTED | No SRM University Sikkim row. SRM rows are SRM IST r367 and SRM University Haryana r135 only; neither is this institution. |
+| 67 | srm-university-sikkim-online | A+ (6064) | same | A+ / null (added 2026-11-28) | Sl 353, U-0764, SHRI RAMASAMY MEMORIAL UNIVERSITY SIKKIM | A+ / c1 / 3.26 / 22-09-2023 | MATCH | Corrected 2026-11-28 (MBA C02): the 14-08-2025 list does have this institution as SHRI RAMASAMY MEMORIAL UNIVERSITY SIKKIM, Sl 353, U-0764, A+, cycle 1, CGPA 3.26, declared 22-09-2023. The search here used "SRM University Sikkim". Source: audits/verify/srm-university-sikkim-online-mba-2026-11-28.md row 12. |
 | 68 | sathyabama-university-online | A++ (6167) | same | A++ / 2030-05-19 | r368 (Sl 367), U-0474, SATHYABAMA INSTITUTE OF SCIENCE AND TECHNOLOGY | A++ / c3 / 3.73 / 19-05-2023 | UNVERIFIED VALIDITY | Grade matches. validTill = declaration + 7 years (scripts/sync-naac-from-official.js); NAAC prints no end date. |
 | 69 | anna-university-online | A++ (6218) | same | A++ / 2030-08-21 | r359 (Sl 358), U-0439, ANNA UNIVERSITY | A++ / c3 / 3.54 / 21-08-2023 | UNVERIFIED VALIDITY | Grade matches. validTill = declaration + 7 years (scripts/sync-naac-from-official.js); NAAC prints no end date. |
 | 70 | vels-university-online | A++ (6257) | same | no entry | r387 (Sl 386), U-0491, VELS INSTITUTE OF SCIENCE, TECHNOLOGY AND ADVANCED STUDIES(VISTAS) | A++ / c2 / 3.52 / 30-10-2024 | MATCH | Grade matches; no snapshot entry. |
