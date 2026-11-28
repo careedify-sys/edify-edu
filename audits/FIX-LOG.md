@@ -37,6 +37,55 @@
 - **Side effect to note:** the MBA hub's template title and description now carry the fee ("... MBA Fees 2026:
   ₹1,24,640 ..."), as every fee-unlocked hub does. No title string was edited by hand.
 
+## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
+
+- **Why:** OPERATING-PLAN B4 asks for total fee, eligibility and exam mode, each with its date, above the fold on the top 10
+  hubs (audits/queue-ranking-2026-11-16.md). Those three answers were spread over the stat grid and the FAQ further down,
+  and the eligibility line on the hub came from lib/data.ts strings that predate the 18 Nov sheets.
+- **What:** lib/answer-first.ts builds three rows; components/UniHero.tsx renders them as a `<dl id="answer-first">` right
+  after the H1, only on the MBA hub (no spec) of the 8 ids. No heading element, no link, small "Checked {date} by
+  edifyedu.in" text under each sourced value.
+- **Sources:** fee = University.provenance.fee value and checkedOn (B1). Eligibility = row M3 of
+  audits/verify/{id}-2026-11-18.md, reworded only for length; every number and condition kept. Exam mode = examTier
+  (B7/B7b), dated by the sheet's M6 row; centre and from-home and online tiers print a mode, unverified and unrecorded
+  print the existing counsellor or neutral line with no date.
+- **Round 2 (QA 2026-11-28-b4-answer-first-premerge.md, coordinator decision F2 option a):**
+  - DSU and ACU are out of the block, which now covers 8 hubs. Their fee had no dated source (Q80, Q81), so the block
+    said "Ask our counsellor" about 250px above the stat grid's ₹1,30,000 and ₹1,40,000 on the same screen. DSU's
+    sheet is also read from dsuonline.com, which is not confirmed as DSU's official site, so its dated "Online" exam
+    row broke the block's own rule (F3). They return when Q80 and Q81 are answered.
+  - BITS eligibility now carries sheet M3 verbatim. Round 1 dropped "Integrated First Degree" and the Maths or
+    Statistics at school level requirement for 3-year degree holders (F1).
+  - JAIN's row is labelled "Programme fee" with "plus registration and exam fees", because sheet M5 says registration
+    and the yearly exam fee sit outside the programme fee (F4). Not summed into a total.
+  - The assert script now checks the full value of every cell and was shown to fail on an injected defect.
+- **Gaps:** B4 is partly blocked on Q80 (DSU) and Q81 (ACU). Shoolini exam mode prints the counsellor line
+  (unverified tier, sheet M6 UNCLEAR, Q29).
+- **FAQPage:** not extended. The hub FAQ already asks the fee, eligibility and exam-mode questions, so a copy would
+  duplicate them.
+- **Unchanged:** titles, seoTitle, meta, the stat grid, the FAQ, lib/data.ts.
+
+## 2026-11-28 · MAHE and Amrita BBA fees, round 2: QA F1 and F2 (branch fix/bba-fees-mahe-amrita)
+
+- **Why:** QA (audits/qa/2026-11-28-bba-fees-mahe-amrita-premerge.md) failed round 1 on two problems. F1: Amrita's ₹1,41,000 is tuition only, but the hub FAQ ("Total programme fee is ₹1,41,000 across 3 Years"), 4 spec FAQs ("Total fee is ₹1,41,000"), the FeeBreakdown row "Total Program Fee" and the bare Offer price all presented it as a total. F2: MAHE's FAQ and the Course description spliced the labelled route string into the template ("Total programme fee is ₹1,80,000 BBA, 6 semesters, ...; ₹2,40,000 BBA (Honours), 8 semesters across 3 Years (Hons) / ...").
+- **General fix, not Amrita-specific (lib/fees.ts):** `isLabelledFee` is true for any breakdown with modes, a net or a listLabel. `feeAnswerSentences` writes the FAQ answer. An unlabelled fee keeps the old "Total programme fee is X across D." / "Total fee is X.". A labelled fee never says "total": each payment route is its own sentence ("The fee is ₹X (label). It is ₹Y (label)."), with no duration clause, and a list-only fee keeps its label ("The fee is ₹1,41,000 (total tuition, Indian students) across 3 Years."). Separately charged `feeExtras` are named by label only, never summed and with no rupees ("Registration fee and examination fee are charged separately."). `formatLabelledFee` does the same for the fee row and the schema. `getFeeExtras` replaces the inline MBA/BBA switch.
+- **Where:** hub FAQ and FAQPage (UniProgramBody; the question drops "total" for a labelled fee), spec FAQ and FAQPage (UniSpecBody; the Amity own-track plan answer is unchanged), the FeeBreakdown row ("Programme fee" with the label for a labelled fee), the Offer (a single labelled price now carries a description; SchemaBlock keeps that label ahead of the coupon line instead of overwriting it), and the Course/Program schema fee fragment. This changes the FAQ wording on every labelled-fee hub (LPU, Amity BBA, CU, MUJ, Uttaranchal, Marwadi, PP Savani, Bharati Vidyapeeth, JSS, Alliance, GGSIPU, MATS); figures are unchanged.
+- **MAHE duration:** `programDetails.BBA.duration` is now "3 Years (BBA, 6 semesters) / 4 Years (BBA Honours, 8 semesters)" (verify sheet rows 1-4: 6 semesters for the BBA, 8 semesters, 4 years for the Honours). The 3 years was the existing lib/data.ts value; only the "Hons" label on it was wrong. The mode label is now "BBA Honours, 8 semesters" so the parenthesised route does not nest brackets.
+- **Schema duration:** SchemaBlock and the BBA hub read the first number of `duration`. Before this, stripping every non-digit made MAHE's "3 Years (Hons) / 4 Years ..." read P34Y. The other hub templates (bca, mba, mca, [program]) still use the old parse. Listed for a follow-up, not changed here.
+- **Hero tile (after the merge of origin/main 09a30c1):** UniHero's "Total Fees" tile reads "Programme fee" for a labelled fee, with the label still underneath. Without this, Amrita's hero said "Total Fees ₹1,41,000" above "total tuition, Indian students".
+- **Heads:** no title or meta source changed. The head-tag diff is in the hand-off.
+
+## 2026-11-28 · MAHE and Amrita online BBA fees from the portals (branch fix/bba-fees-mahe-amrita)
+
+- **Why:** both BBA records carried placeholder strings that matched no published figure: MAHE `'₹168K – ₹224K'` and Amrita `'₹165K – ₹165K'` (the same string Amrita's BCA carries). getExactFee returned none for both, so the hubs showed the counsellor block while getDisplayFee still fed ₹1.68L-₹2.24L and ₹1.65L into the schema description and /fees-style tables. Source: audits/verify/bba-fees-mahe-amrita-2026-11-28.md, read on onlinemanipal.com and onlineamrita.com that day.
+- **MAHE:** `feeBreakdown.bba`, list ₹1,80,000 ("6 semesters, inclusive of all taxes"), modes ₹1,80,000 (6 semesters) and ₹2,40,000 (Honours, 8 semesters), perSemester ₹30,000. The ₹1,71,000 "full fee payment" price is left out: the page prints it under the Honours heading against the 6-semester figure, so its route is ambiguous. ₹1,500 application fee as a `feeExtras.bba` row, "charged separately", never in a total. `programDetails.BBA.fees` is now `'₹1,80,000 – ₹2,40,000'`.
+- **Amrita:** `feeBreakdown.bba`, list ₹1,41,000 labelled "total tuition, Indian students", perSemester ₹23,500. Registration ₹700 (one-time) and examination ₹2,750 per semester as `feeExtras.bba` rows, "charged separately", never added in. The foreign-national ₹1,68,000 is not used. `programDetails.BBA.fees` is now `'₹1,41,000'`.
+- **Template:** `feeExtras` gained a `bba` key and FeeBreakdown reads the extras for the page's own programme (MBA charges still print only on MBA). MAHE joins NO_UNSOURCED_FEE_COMPONENTS: its portal names no lending partner and no study-material inclusion, so those two generic lines no longer print on MAHE's fee blocks (BBA and MCA).
+- **Title and meta held:** the BBA hub and BBA specialisation templates are fee-led whenever getExactFee returns a fee, so this fix alone rewrote the head of 7 pages (2 hubs, MAHE general-management, 4 Amrita specs: "fees on request" became the figure). Found by diffing the built head tags before and after. Both ids are in `BBA_HEAD_FROZEN_FEELESS` (lib/seo/bba-fee-title-freeze.ts), read by both BBA templates, and keep the live fee-less title and description until Rishi signs off on a title change. The cost: the hub description still says "Fee structure verified by our counsellor" and the spec metas "fees on request" while the body shows the fee.
+- **Blog fee ratchet fell:** data/blog-fee-baseline.json total 1,861 to 1,848 (auto-lowered by the hook): blog figures that quoted the real portal fees now MATCH (mahe-online-bba-review 11 to 6, amrita-online-bba-review 19 to 15, and four other BBA posts).
+- **Sweep:** no non-blog page-content JSON or template carried the old MAHE or Amrita BBA figures in any notation (the ₹2,24,000 in amrita-...-mba-operations.json is the MBA Operations tuition, and pairs.ts's ₹1,65,000 is Symbiosis). lib/blog.ts was not edited; its hits are listed for the blog owner in the hand-off.
+- **Not touched:** Amrita BCA `'₹165K – ₹165K'` (BCA was not read; same placeholder string, needs its own portal read). MAHE BBA `duration` "3 Years (Hons) / 4 Years (Hons with Research)" does not match the portal's "6 semesters / 8 semesters Honours" wording; left for a verify row.
+
 ## 2026-11-28 · B7b: no exam mode without a confirmed record; "from home" only for the 11 (branch fix/b7b-default-exam-mode, stacked on fix/b7-exam-mode b677143, not pushed)
 
 - **Why:** B7 deferred item (4). 111 records (143 minus 25 confirmed minus B7's 7) carry the importer default examMode 'Online' that nobody has
