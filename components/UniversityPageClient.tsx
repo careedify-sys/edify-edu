@@ -174,7 +174,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
       q:`What specialisations are available in ${u.name} ${displayProgram}?`,
       // C01 (2026-11-28): an empty specs array means no published list (Marwadi,
       // MMU MBA). Say so rather than fall back to a stock list.
-      a: pd?.specs && pd.specs.length === 0 ? `${u.name} does not publish a ${displayProgram} specialisation list that edifyedu.in could verify. Ask the university which specialisations are open for the current session before you apply.` : `${u.name} ${displayProgram} offers specialisations including ${formatSpecList(pd?.specs, 5) || 'General, Finance, Marketing, HR'}. ${pd?.specs && pd.specs.length > 5 ? `A total of ${pd.specs.length} specialisations are available.` : ''} Specialisation choice typically happens at the time of application.`
+      a: pd?.specs && pd.specs.length === 0 ? `${u.name} does not publish ${/^[AEFHILMNORSX]/.test(displayProgram) ? 'an' : 'a'} ${displayProgram} specialisation list that edifyedu.in could verify. Ask the university which specialisations are open for the current session before you apply.` : `${u.name} ${displayProgram} offers specialisations including ${formatSpecList(pd?.specs, 5) || 'General, Finance, Marketing, HR'}. ${pd?.specs && pd.specs.length > 5 ? `A total of ${pd.specs.length} specialisations are available.` : ''} Specialisation choice typically happens at the time of application.`
     },
     {
       q:`What jobs can I get after ${u.name} ${displayProgram}?`,

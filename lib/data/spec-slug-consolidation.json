@@ -87,7 +87,6 @@
     "sgt-university-online|mba": ["data-science-ai", "international-finance-accounting-acca", "supply-chain-logistics", "cyber-security", "pharmaceutical-management"],
     "marwadi-university-online|mba": ["finance", "hr-management", "marketing", "human-resource-management"],
     "maharishi-markandeshwar-university-online|mba": ["finance", "hr-management", "marketing", "marketing-management", "human-re"],
-    "vivekananda-global-university-online|mba": ["general-management", "retail-management", "fintech"],
-    "university-of-mysore-online|mba": ["project-management"]
+    "vivekananda-global-university-online|mba": ["general-management", "retail-management", "fintech"]
   }
 }

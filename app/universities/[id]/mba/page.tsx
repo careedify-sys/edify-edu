@@ -27,6 +27,7 @@ import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/d
 import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { getProgramLinks } from '@/lib/internal-links'
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
+import { META_MBA_SPEC_COUNT } from '@/lib/seo/meta-freeze'
 
 // The review blog owns "{uni} online mba" and "{uni} online mba fees"
 // (Semrush tracking, 27 Oct 2026: blogs 4-10, hubs 33-54; Aug GSC: the blog
@@ -126,8 +127,10 @@ export async function generateMetadata(
   // C01 (2026-11-28): an empty specs array means the university publishes no
   // MBA specialisation list (Marwadi, MMU). The `|| 5` fallback would claim
   // "5+ specialisations" for them, so an empty list drops the clause instead.
-  const specCount = pd?.specs?.length || 5
-  const specClause = pd?.specs && pd.specs.length === 0 ? '' : `${specCount}+ specialisations`
+  // C01 QA F2: META_MBA_SPEC_COUNT keeps the official count origin/main printed
+  // where our spec list is shorter than the university's (lib/seo/meta-freeze.ts).
+  const specCount = META_MBA_SPEC_COUNT[u.id] ?? (pd?.specs?.length || 5)
+  const specClause = META_MBA_SPEC_COUNT[u.id] === undefined && pd?.specs && pd.specs.length === 0 ? '' : `${specCount}+ specialisations`
   const nirfLabel = nirfForProgramme(u, 'MBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
   // Sprint 1 FIX 2: fee comes from getDisplayFee (one canonical source).

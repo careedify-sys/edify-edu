@@ -3936,9 +3936,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programs: ['MBA', 'MCA', 'BBA', 'BCA', 'B.Com', 'M.Com'],
     programDetails: {
       'MBA': {
-        // C01 (2026-11-28, audits/verify/university-of-mysore-online-mba-2026-11-28.md): "Project
-        // Management" is on neither the portal nor the DEB register; its URL 301s to this hub.
-        specs: ['Logistics & Supply Chain Management', 'Operations Management', 'Human Resource Management', 'Finance', 'Marketing Management'],
+        // C01 (2026-11-28): uni-mysore.in/online-mba-degree-program, "Areas of Specialization" for the
+        // dual-specialisation MBA, lists these six, Project Management included (re-read 2026-11-28).
+        specs: ['Logistics & Supply Chain Management', 'Operations Management', 'Human Resource Management', 'Finance', 'Marketing Management', 'Project Management'],
         // Portal state 2026-11-27 and 2026-11-28 (uni-mysore.in/online-mba-degree-program;
         // audits/verify/fees-mku-mumbai-mysore-yenepoya-amitymca-2026-11-27.md): INR 62,625,
         // 92,625 and 2,02,940 with no label, under a "fee revision is currently in process"

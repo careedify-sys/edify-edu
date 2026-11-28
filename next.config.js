@@ -167,8 +167,7 @@ const nextConfig = {
       // these MBA specialisations are not offered: GLS carried a copy of SGT's
       // MBA block, SGT listed five tracks its July 2026 brochure does not,
       // Marwadi and MMU publish no MBA specialisation list at all, VGU lists
-      // three (not General, Retail or Fintech), and Mysore does not offer
-      // Project Management. The slugs are retired in
+      // three (not General, Retail or Fintech). The slugs are retired in
       // lib/data/spec-slug-consolidation.json, so they would 404. Each URL that
       // served a page or a 308 on origin/main lands on the MBA hub instead, which
       // lists what the university does offer. No new spec pages (content freeze).
@@ -248,8 +247,6 @@ const nextConfig = {
       { source: '/universities/sgt-university-online/mba/supply-chain-logistics', destination: '/universities/sgt-university-online/mba', permanent: true },
       { source: '/universities/sgt-university-online/mba/supply-chain-management', destination: '/universities/sgt-university-online/mba', permanent: true },
       { source: '/universities/sgt-university-online/mba/supply-chain-operations-management', destination: '/universities/sgt-university-online/mba', permanent: true },
-      { source: '/universities/university-of-mysore-online/mba/project-management', destination: '/universities/university-of-mysore-online/mba', permanent: true },
-      { source: '/universities/university-of-mysore-online/mba/project-management-and-leadership', destination: '/universities/university-of-mysore-online/mba', permanent: true },
       { source: '/universities/vivekananda-global-university-online/mba/fintech', destination: '/universities/vivekananda-global-university-online/mba', permanent: true },
       { source: '/universities/vivekananda-global-university-online/mba/fintech-management', destination: '/universities/vivekananda-global-university-online/mba', permanent: true },
       { source: '/universities/vivekananda-global-university-online/mba/general', destination: '/universities/vivekananda-global-university-online/mba', permanent: true },

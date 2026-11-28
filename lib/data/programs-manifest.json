@@ -8569,6 +8569,12 @@
   },
   {
     "university_slug": "university-of-mysore-online",
+    "program": "mba",
+    "spec_slug": "project-management",
+    "spec_name": "Project Management"
+  },
+  {
+    "university_slug": "university-of-mysore-online",
     "program": "mca",
     "spec_slug": "general",
     "spec_name": "General"

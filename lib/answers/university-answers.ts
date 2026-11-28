@@ -25,6 +25,7 @@ import syllabusManifest from '../data/syllabus-manifest.json'
 import { formatNirfBadge } from '../data-slim'
 import naacVerified from '../../data/naac-verified.json'
 import { provenance } from './provenance'
+import { getFeePlans } from '../fee-plans'
 
 export type QId = 'Q1' | 'Q2' | 'Q3' | 'Q4' | 'Q5' | 'Q6' | 'Q7' | 'Q8' | 'Q9' | 'Q10' | 'X'
 
@@ -299,18 +300,24 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
     else if (univ) cons.push(`Against: no NIRF Management rank. The parent institution is ranked ${univ}, which does not assess its business school.`)
     else cons.push('Against: no NIRF ranking for the parent institution.')
   }
-  if (!om.has('specCount')) {
+  // C01 QA: k === 0 means no published list (Marwadi, MMU). Say nothing about a count.
+  if (!om.has('specCount') && k > 0) {
     if (k >= 10) pros.push(`For: ${k} specialisations, a wide choice.`)
     else if (k <= 6) cons.push(`Against: ${k} specialisations, a narrow choice.`)
   }
-  if (fee.kind === 'none' && !om.has('fee')) cons.push('Against: no fee edifyedu.in can publish, so get the full fee in writing first.')
+  // C01 QA F3: a hub with a feePlan prints that fee in its own table (the same
+  // getFeePlans source FeePlanTable renders), so the con would contradict it.
+  const hubHasFeePlan = getFeePlans(u, 'MBA').length > 0
+  if (fee.kind === 'none' && !hubHasFeePlan && !om.has('fee')) cons.push('Against: no fee edifyedu.in can publish, so get the full fee in writing first.')
   cons.push(pf ? `Against: ${pf.cell.charAt(0).toLowerCase() + pf.cell.slice(1)}.` : 'Against: no placement outcome for online graduates verified by edifyedu.in.')
   const naacBit = om.has('naac') ? '' : u.naac ? ` with NAAC ${u.naac} accreditation` : ' with no NAAC grade on record'
-  const offer = om.has('specCount')
+  const offer = k === 0 && !om.has('specCount')
+    ? (feeShort ? `Its published fee is ${feeShort}.` : '')
+    : om.has('specCount')
     ? (feeShort ? `Its published fee is ${feeShort}.` : `Its specialisations are listed on its programme page.`)
     : `It offers ${k} specialisations${feeShort ? ` for ${feeShort}` : ''}.`
   const placementBit = pf ? 'Its placement offer is support, not a published outcome for online graduates' : 'edifyedu.in has verified no placement outcome for online graduates'
-  const lead = fitLead([`The ${n} online MBA is worth it if you need a UGC-DEB entitled degree${naacBit}${mgt ? ` from a parent institution ranked ${mgt}` : ''}.`, offer, `${placementBit}, so judge it on cost, approvals and fit.`], ['The points below come from data edifyedu.in holds.', 'None of them comes from a student review.'])
+  const lead = fitLead([`The ${n} online MBA is worth it if you need a UGC-DEB entitled degree${naacBit}${mgt ? ` from a parent institution ranked ${mgt}` : ''}.`, offer, `${placementBit}, so judge it on cost, approvals and fit.`].filter(Boolean), ['The points below come from data edifyedu.in holds.', 'None of them comes from a student review.'])
   return {
     key: 'worth-it', q: 'Q2', heading: `Is ${n} online MBA worth it?`,
     lead, bullets: [...pros, ...cons],

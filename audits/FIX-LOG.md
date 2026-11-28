@@ -56,13 +56,12 @@
   - The DBAOU MBA hub and mba/hr-management are now noindex, follow. No URL was deleted.
   - DBAOU's MCA, M.Com and other online programmes are unaffected. Q-C01b asks whether to rewrite the page as ODL.
 - **Fabricated specs removed. Every URL that served 200 or 308 now 301s to the university's MBA hub:**
-  - 85 next.config.js redirects, in the "C01 MBA fact-check retirements" block:
+  - 83 next.config.js redirects, in the "C01 MBA fact-check retirements" block (85 before QA round 2; the 2 Mysore ones were removed):
     - GLS 26;
     - SGT 26;
     - Marwadi 13;
     - MMU 11;
-    - VGU 7;
-    - Mysore 2.
+    - VGU 7.
   - The slugs are retired in lib/data/spec-slug-consolidation.json.
   - Per university:
     - GLS: Data Science and AI, ACCA, Supply Chain and Logistics, Cyber Security and Pharmaceutical Management were
@@ -72,7 +71,7 @@
     - Marwadi and MMU: neither publishes an MBA specialisation list, so specs are []. MMU's truncated "Human Re"
       went with them.
     - VGU: General Management, Retail Management and Fintech are not on its 12-track page.
-    - Mysore: Project Management is on neither the portal nor the DEB register.
+    - Mysore: nothing retired. The first pass said Project Management was not on the portal; that was wrong. See QA round 2 below.
   - lib/data/programs.ts resolveSpec now also returns null when an ALIAS resolves onto a retired slug. Without that,
     data-science, cybersecurity and similar slugs were accepted and then 308'd into a 404.
   - The allowlist diff touches only these six (university, MBA) pairs.
@@ -111,18 +110,40 @@
   - vels-university-online (lib/data.ts) carries the same truncated "Human Re" MBA list. It is out of scope; flagged.
 - **BLOCKED, untouched:** Guru Ghasidas, AMU and CHARUSAT. Their sheets are BLOCKED rows.
 - **Head diff, base origin/main against the tip build:**
-  - 0 titles changed. 21 removed spec pages are now 301s.
+  - 0 titles changed. 20 removed spec pages are now 308s (21 before QA round 2).
   - robots:
     - DBAOU mba and mba/hr-management went to noindex;
     - SGT mba went to index.
-  - Meta descriptions changed on 15 indexed pages. Each follows a corrected fact:
-    - the specialisation count dropped: GLS 8 to 3, SGT 8 to 3, VGU 6 to 3, Mysore 6 to 5, profile totals;
+  - Meta descriptions changed on 9 indexed pages after QA round 2 (15 before). Each follows a corrected fact:
+    - the specialisation count dropped: GLS 8 to 3 and its profile total (SGT, VGU and Mysore were reverted in QA round 2);
     - the zero-spec clause was dropped for Marwadi and MMU;
     - "Based in {city}" was added from the filled city.
   - Keywords changed on 60 pages, from city and spec data.
 - **Hidden-hub diff (shouldIndexProgrammeHub, 537 rows):**
   - DBAOU MBA went to noindex (mode gate). SGT MBA went to index (fee now real).
   - 419 indexed before and after.
+
+- **QA round 2 (audits/qa/2026-11-28-mba-facts-c01-premerge.md, FAIL F1 to F3 plus a zero-spec template):**
+  - F1, Mysore Project Management restored exactly as origin/main had it. The first pass was wrong: the main MBA page
+    (https://www.uni-mysore.in/online-mba-degree-program, robots allows it, re-read 2026-11-28) lists six
+    "Areas of Specialization" for the dual-specialisation MBA, Project Management included. The first pass read only
+    the portal menu and the DEB register, which entitles "MBA (DUAL)" with no standalone Project Management row; a
+    dual-track option fits that. Removed: the spec-slug-consolidation retirement, the 2 next.config.js redirects
+    (project-management, project-management-and-leadership) and the false wording in lib/data.ts, next.config.js, the
+    sheet row 8 (now MATCH) and this entry. The manifest row, valid-urls line, spec allowlist and canonical map for
+    Mysore MBA are back to origin/main (decoded allowlist and canonical map compared key by key).
+  - F2, the SGT and VGU hub and profile metas and the Mysore hub and profile metas are byte-identical to origin/main
+    (description, og and twitter, compared against the origin/main build). The old counts were true against the
+    official sources (SGT brochure 8, VGU 12 tracks, Mysore 6) and our lists are shorter only because the content
+    freeze stops us adding the missing tracks. lib/seo/meta-freeze.ts holds META_MBA_SPEC_COUNT (SGT 8, VGU 6) for
+    the hub count and the MBA share of the profile total, and META_CITY_FROZEN (SGT, Mysore) so their profile
+    metas do not gain "Based in". The other 9 meta changes stand.
+  - F3, the worth-it block no longer says "no fee edifyedu.in can publish" when the hub renders a fee plan.
+    The check is getFeePlans(u, MBA), the same source FeePlanTable renders. Hubs with a fee-plan table and that
+    line: origin/main 0, 4490c78 3 (SGT, MMU, Mizoram), now 0. Mysore keeps the line because it has no plan.
+  - Zero-spec: with an empty spec list the worth-it block drops the "N specialisations" con and the "offers N
+    specialisations" sentence (Marwadi now reads "Its published fee is Rs 99,000.", MMU drops the sentence). The
+    profile FAQ reads "an MBA".
 
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
 
