@@ -1,5 +1,33 @@
 # Fix log
 
+## 2026-11-28 B3 batch 27 round 3: online MBA conflicts from the official-site re-scrape
+
+Same branch, on top of ac1b5a1. Source: audits/verify/conflicts-scrape-2026-11-28.md (fact-checker, copied in), plus two polite_get reads of mine on 28 Nov: imtcdl.ac.in/two-year-pgdm (no application fee or scholarship amount printed) and jamiahamdard.ac.in (its home page links CDOE, not jamiahamdardonline.in). No title, seoTitle, h1Title or metaDescription edited. No allowlist entry. updatedAt 2026-11-28 on all 7 edited posts. Not pushed.
+
+**Scope.** Rishi narrowed batch 27 to online MBA on 28 Nov. BBA items are parked. The BBA work already committed (1deb194, ac1b5a1: Amity BBA EMI restore, Amrita and NMIMS BBA cells, Symbiosis BBA, best-online-bba) stays on the branch unreverted. DY Patil (Q73) is left alone entirely.
+
+**Why.** Under Rishi's rule, a figure the official page prints stays as printed and labelled. A figure it does not print goes.
+
+- **IMT CDL (imt-ghaziabad-online-mba-review-2026, online-mba-for-working-professionals-india).** The page prints "Programme Fee ₹1,60,000" for the two-year PGDM and No-Cost EMI from ₹8,922/month. ₹2,20,000, ₹55,000 and ₹40,000 per semester, the "older sources" table, the ₹1,500 / ₹1,100 application fee and the ₹4,400 merit scholarship are on no official page, so they are gone. Each fee mention now uses the labelled ₹1,60,000. The outbound imtcdl.ac.in link in the warning callout was removed under the no-official-links rule. lib/data.ts has no IMT record, so nothing in data disagrees.
+- **BVP (online-mba-event-management-india-2026).** The only printed figure is "Program Fees (Tuition + Exam fees) ₹1,76,000". The ₹44,000 per semester (₹1,76,000 / 4) and the "₹41,250 to ₹44,000" range are removed, and the table cell now reads "Not published". Rishi's ₹1,78,000 decision is untouched where it is used.
+- **SPPU (online-mba-pune-university-2026).** cdoe.sppuef.in/MBA-Online, linked from unipune.ac.in, prints "Fees Per Semester ₹40,220" and "Registration Fee ₹1,000". ₹15,000 per semester, ~₹60,000 total and "₹70,000 to ₹80,000 including exams" are on no official page. The fee table now lists the two printed lines, and the figures are not added up. The payback paragraph had nothing behind it and is deleted.
+- **Jamia Hamdard MBA (jamia-hamdard-mba-2026).**
+  - The 2026 CDOE PDF prints ₹25,750 under "Total Fee with Registration" and has no per-semester column. Every "per semester" claim is gone.
+  - "Rs 1.03 lakh" was 4 x 25,750 from aggregators, so it is removed. The "Real ROI Math" section went with it: it was built on that figure, and its salary and breakeven numbers had no source.
+  - The source line now names the CDOE PDF on jamiahamdard.ac.in. The "aggregator sites" sentence is gone.
+  - jamiahamdardonline.in was called "the official online portal", but the university's site does not link to it. Those mentions now point to our counsellor.
+  - The ₹500 application fee had no source and is removed.
+- **University of Mumbai (online-mba-maharashtra-2026).**
+  - Its 2026-27 CDOE list has no online MBA. The online section lists only M.A. (Sociology) and PGDSM. MMS is a professional programme, not online.
+  - "₹90K to ₹2L*", "#61", the "general fee range ₹90,000 to ₹2,00,000" sentence and the brand paragraph are removed. The row, the footnote, the section and the two city mentions now say the list shows no online MBA, so check with our counsellor.
+  - The FAQ no longer says all 8 are UGC-DEB entitled, or calls Mumbai a state option in that answer.
+  - The Shivaji cells are not touched (C4). The FAQ sentence that named both universities now names Shivaji alone, with no other change to it.
+  - The h1Title and metaDescription still say "8 universities" (Q-B27-4).
+- **LPU MBA (online-mba-lpu-review-2026).** The portal's label is "Actual Fee" (₹50,000 per semester, Semester view). "₹2,00,000 total without grant" now reads "₹2,00,000 total at actual fee". ₹2,00,000 is the lib/data.ts feeBreakdown list fee that Rishi reconfirmed on 28 Oct.
+- **Kurukshetra (Q76).** MATCH, so no change.
+
+check-blog-fees 1705 -> 1693.
+
 ## 2026-11-28 B3 batch 27 round 2: Amity EMI restored, official-site checks, NMIMS per-year figures
 
 Same branch, on top of 1deb194. No title, seoTitle, h1Title or metaDescription edited. No allowlist entry. No frozen post touched. updatedAt 2026-11-28 on every edited post. Not pushed: Rishi's 28 Nov rule is that nothing goes live until everything is fixed.
