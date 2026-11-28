@@ -312,6 +312,23 @@ for (const u of universities) {
 }
 // Invariant (c): the noindexed spec pages join the same never-both set.
 for (const u of SPEC_NOINDEX) noindexHubUrls.add(u)
+// Invariant (d), C01 2026-11-28: a programme in MODE_UNVERIFIED_PROGRAMMES
+// (lib/seo/mode-unverified.ts) emits noindex on its hub and every spec page
+// under it, whatever its fee or content JSON. Parse the set from the TS source
+// so the two cannot drift.
+{
+  const modeSrc = fs.readFileSync(path.join(ROOT, 'lib', 'seo', 'mode-unverified.ts'), 'utf8')
+  const block = modeSrc.match(/MODE_UNVERIFIED_PROGRAMMES[^=]*=\s*new Set\(\[([\s\S]*?)\]\)/)
+  if (!block) throw new Error('prune-noindex-hub-urls: MODE_UNVERIFIED_PROGRAMMES not found in lib/seo/mode-unverified.ts')
+  const keys = [...block[1].matchAll(/'([^'|]+)\|([^']+)'/g)].map(m => [m[1], m[2]])
+  if (keys.length === 0) throw new Error('prune-noindex-hub-urls: MODE_UNVERIFIED_PROGRAMMES parsed as empty')
+  const allValid = JSON.parse(fs.readFileSync(VALID_URLS, 'utf8'))
+  for (const [uni, prog] of keys) {
+    const hub = `/universities/${uni}/${prog}`
+    noindexHubUrls.add(hub)
+    for (const u of allValid) if (u.startsWith(hub + '/')) noindexHubUrls.add(u)
+  }
+}
 
 // Load programme allowlists, the middleware-404 truth. (Invariant b) Empty
 // map if any allowlist is missing; the prebuild chain (package.json) runs

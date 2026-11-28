@@ -25,7 +25,7 @@ import { GUIDES } from '@/lib/guides'
 import { CGPA_VALUES } from './tools/cgpa-calculator/[value]/data'
 import { COUPON_PAGE_SLUGS } from '@/lib/coupon-pages'
 import { RESCUED_PROGRAM_PATHS } from '@/lib/seo/rescued-pages'
-import { PROGRAMS_INDEX_ALLOWLIST, shouldIndexProgramsPath, MODE_UNVERIFIED_UNIS } from '@/lib/seo/should-index'
+import { PROGRAMS_INDEX_ALLOWLIST, shouldIndexProgramsPath, MODE_UNVERIFIED_UNIS, MODE_UNVERIFIED_PROGRAMMES } from '@/lib/seo/should-index'
 
 // MBA spec slugs that are redirect sources (Sprint 4, next.config.js).
 // Safety net: even if valid-urls.json contains stale entries, the sitemap
@@ -163,6 +163,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       if (path.startsWith('/universities/')) {
         const uniSlug = path.split('/')[2]
         if (MODE_UNVERIFIED_UNIS.has(uniSlug)) return false
+        // C01: one programme of an otherwise online university (hub and spec pages).
+        const progSeg = path.split('/')[3]
+        if (progSeg && MODE_UNVERIFIED_PROGRAMMES.has(`${uniSlug}|${progSeg}`)) return false
       }
 
       // Remove MBA spec pages whose spec slug is a redirect source

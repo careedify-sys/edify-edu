@@ -271,6 +271,22 @@ export function resolveSpec(
   programSlug: string,
   specSlug: string
 ): { slug: string; name: string } | null {
+  // C01 (2026-11-28): a retired slug stays retired when reached through an
+  // alias. Retiring GLS data-science-ai left data-science and cybersecurity
+  // resolving onto it through the alias fanout, so the allowlist accepted them
+  // and 2f redirected them to a slug that 404s. Check the RESULT, not only the
+  // requested slug.
+  const resolved = resolveSpecUnretired(uniId, programLabel, programSlug, specSlug)
+  if (resolved && SPEC_CONSOLIDATION.retired[`${uniId}|${programSlug.toLowerCase()}`]?.includes(resolved.slug)) return null
+  return resolved
+}
+
+function resolveSpecUnretired(
+  uniId: string,
+  programLabel: string,
+  programSlug: string,
+  specSlug: string
+): { slug: string; name: string } | null {
   const u = getUniversityById(uniId)
   if (!u) return null
   const pd = (u.programDetails as Record<string, { specs?: unknown[] } | undefined>)[programLabel]

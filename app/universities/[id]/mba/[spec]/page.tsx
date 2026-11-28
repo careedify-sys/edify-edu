@@ -10,7 +10,7 @@ import { getTitleName, getShortTitleName, shortenSpec, clampTitle, clampTitleSpe
 import { getExactFee, formatExactFeeShort } from '@/lib/fees'
 import { pageKeywords } from '@/lib/page-keywords'
 import { naacSuffix, naacSegment, naacAccredited } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity, unverifiedDescription } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, shouldIndexUniversityProgramme, unverifiedDescription } from '@/lib/seo/mode-unverified'
 import { isSpecNoindexed } from '@/lib/seo/spec-noindex'
 import { debApprovedSentence } from '@/lib/seo/deb-basis'
 
@@ -79,7 +79,8 @@ export async function generateMetadata(
       images: [{ url: '/og.webp', width: 1200, height: 630 }],
     },
     twitter: { card: 'summary_large_image', title, description },
-    robots: { index: shouldIndexUniversity(u.id) && !isSpecNoindexed(u.id, 'mba', canonicalSlug), follow: true },
+    // C01: shouldIndexUniversityProgramme adds the one-programme mode gate (DBAOU's ODL-only MBA).
+    robots: { index: shouldIndexUniversityProgramme(u.id, 'mba') && !isSpecNoindexed(u.id, 'mba', canonicalSlug), follow: true },
   }
 }
 

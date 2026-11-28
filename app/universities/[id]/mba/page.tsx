@@ -123,7 +123,11 @@ export async function generateMetadata(
   // list-vs-discount fee. getDisplayFee's compact form was parsed from
   // abbreviated pd.fees ("₹1.61L" for a ₹1,61,600 fee).
   const feeTok = formatExactFeeShort(getExactFee(u, 'MBA'))
+  // C01 (2026-11-28): an empty specs array means the university publishes no
+  // MBA specialisation list (Marwadi, MMU). The `|| 5` fallback would claim
+  // "5+ specialisations" for them, so an empty list drops the clause instead.
   const specCount = pd?.specs?.length || 5
+  const specClause = pd?.specs && pd.specs.length === 0 ? '' : `${specCount}+ specialisations`
   const nirfLabel = nirfForProgramme(u, 'MBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
   // Sprint 1 FIX 2: fee comes from getDisplayFee (one canonical source).
@@ -137,8 +141,8 @@ export async function generateMetadata(
       )
     : clampTitle(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${naacPhrase(u.naac, "UGC-DEB Entitled")} [Review] | edifyedu.in`))
   const baseDescription = feeTok
-    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees, ${specCount}+ specialisations${naacSegment(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} See honest review, syllabus and placement data.`)
-    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${specCount}+ specialisations${naacSegment(u.naac)}${nirfStr}. Fee structure verified by our counsellor. ${debApprovedSentence(u.id)}`)
+    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees${specClause ? `, ${specClause}` : ''}${naacSegment(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} See honest review, syllabus and placement data.`)
+    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}${specClause ? `: ${specClause}` : ''}${naacSegment(u.naac)}${nirfStr}. Fee structure verified by our counsellor. ${debApprovedSentence(u.id)}`)
 
   const keywords = [
     `${u.name} online MBA fees`,
@@ -208,7 +212,7 @@ function MBAProgramSchema({
     '@context': 'https://schema.org',
     '@type': 'EducationalOccupationalProgram',
     name: `${brand} ${onlinePrefix(u.id)}MBA`,
-    description: `${debBasis(u.id) ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${debBasis(u.id) ? ` ${debBasis(u.id)!.metaSentence}` : ''}${naacAccredited(u.naac)} ${pd.specs?.length || 0}+ specialisations${getProgramSchemaFeeFragment(u, 'MBA')}.`,
+    description: `${debBasis(u.id) ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${debBasis(u.id) ? ` ${debBasis(u.id)!.metaSentence}` : ''}${naacAccredited(u.naac)}${pd.specs?.length ? ` ${pd.specs.length}+ specialisations` : ''}${getProgramSchemaFeeFragment(u, 'MBA')}.`,
     url: pageUrl,
     provider: {
       '@type': 'CollegeOrUniversity',

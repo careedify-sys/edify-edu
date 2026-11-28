@@ -39,6 +39,34 @@ export function shouldIndexUniversity(uniId: string): boolean {
   return !MODE_UNVERIFIED_UNIS.has(uniId)
 }
 
+// One programme, not the whole university, keyed "uniId|progSlug" (progSlug as in
+// the URL: mba, bcom, ...). Use this when the university's other programmes are
+// genuinely online and only one is not, so noindexing the whole slug would hide
+// real online programmes.
+//
+// The narrow form applies only the noindex half of the university gate: the hub
+// and every spec page under it go noindex, follow and leave the sitemap. Titles,
+// headings and metas are not rewritten, so nothing else on the record moves.
+//
+// dr-babasaheb-ambedkar-open-university-online|mba (2026-11-28, C01): the DEB
+// register entitles the MBA in Open and Distance Learning mode only for 2026-27,
+// the university's own online PG list (baouonline.edu.in) has no MBA, and the
+// MBA page is headed "Post Graduate (Open & Distance Learning)" with regional
+// exam centres. Its MCA, M.Com and other online programmes are unaffected.
+// Sheet: audits/verify/dr-babasaheb-ambedkar-open-university-online-mba-2026-11-28.md
+//
+// To clear an entry, the same rule as above: a DEB register row showing Online
+// mode for that programme.
+export const MODE_UNVERIFIED_PROGRAMMES: ReadonlySet<string> = new Set([
+  'dr-babasaheb-ambedkar-open-university-online|mba',
+])
+
+/** False when the university, or this one programme of it, has an unverified delivery mode. */
+export function shouldIndexUniversityProgramme(uniId: string, program: string): boolean {
+  const progSlug = program.toLowerCase().replace(/\./g, '')
+  return shouldIndexUniversity(uniId) && !MODE_UNVERIFIED_PROGRAMMES.has(`${uniId}|${progSlug}`)
+}
+
 /**
  * "Online " for a normal university, "" for a mode-unverified one. Use inside
  * the title and schema template literals that hardcode "Online {program}":

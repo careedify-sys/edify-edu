@@ -82,6 +82,12 @@
     "sharda-university-online|mca": ["ar", "vr-and-information-security"],
     "shoolini-university-online|bba": ["bba"],
     "shoolini-university-online|bca": ["bca"],
-    "vivekananda-global-university-online|bca": ["ux-data-science-ctis-cloud-tech-info-security"]
+    "vivekananda-global-university-online|bca": ["ux-data-science-ctis-cloud-tech-info-security"],
+    "gls-university-online|mba": ["data-science-ai", "international-finance-accounting-acca", "supply-chain-logistics", "cyber-security", "pharmaceutical-management"],
+    "sgt-university-online|mba": ["data-science-ai", "international-finance-accounting-acca", "supply-chain-logistics", "cyber-security", "pharmaceutical-management"],
+    "marwadi-university-online|mba": ["finance", "hr-management", "marketing", "human-resource-management"],
+    "maharishi-markandeshwar-university-online|mba": ["finance", "hr-management", "marketing", "marketing-management", "human-re"],
+    "vivekananda-global-university-online|mba": ["general-management", "retail-management", "fintech"],
+    "university-of-mysore-online|mba": ["project-management"]
   }
 }
