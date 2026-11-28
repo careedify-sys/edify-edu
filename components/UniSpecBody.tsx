@@ -27,7 +27,7 @@ import SectionWhoCanApply from './SectionWhoCanApply'
 import SectionClasses     from './SectionClasses'
 import SectionExams       from './SectionExams'
 import SectionSyllabus    from './SectionSyllabus'
-import FeeBreakdown       from './FeeBreakdown'
+import FeeBreakdown, { hasNoPublishedPaymentPlan } from './FeeBreakdown'
 import { getFeePlans }    from '@/lib/fee-plans'
 import EMIPlans           from './EMIPlans'
 import InlineCTA          from './InlineCTA'
@@ -699,7 +699,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
 
                   <EMIPlans u={u} pd={pd} program={program} />
                   <SampleCertificate universityId={u.id} program={program} universityName={cleanName} />
-                  <AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} />
+                  <AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} />
                   <SectionPlacements pd={pd} cleanName={cleanName} program={program} />
                   <BeyondAdmissionSection cleanName={cleanName} />
                   <TopHirers pd={pd} program={program} cleanName={cleanName} />

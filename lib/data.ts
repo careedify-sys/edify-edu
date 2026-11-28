@@ -8405,6 +8405,19 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'shivaji-university-online',
+    // C4 (2026-11-28): MBA fee read from the university's own 2026-27 fee PDF
+    // (audits/verify/c4-hidden-hub-fees-2026-11-28.md, row 10). 124640 is the
+    // printed "Actual Fee" total for Part I & II; exam and eligibility fees are
+    // charged on top. The 20% concession column (100640) is held for Q84.
+    // programFees.mba carries the same figure so getDisplayFee's reference is
+    // not the shared 90000/200000 university placeholder (feeMin/feeMax left
+    // alone, per the sheet).
+    officialUrl: 'https://online.unishivaji.ac.in',
+    feeVerifiedOn: '2026-11-28',
+    programFees: { mba: { fee: 124640 } },
+    feeBreakdown: {
+      mba: { list: 124640, listLabel: 'Actual fee, Part I & II (2026-27), exam and eligibility fees extra', source: 'https://online.unishivaji.ac.in/uploads/data/2026/Fee%20Structure%202026-27.pdf' },
+    },
     logo: '/logos/university_logos/shivaji-university-online.webp',
     name: 'Shivaji University Online',
     abbr: 'SU',
@@ -8441,7 +8454,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MBA': {
         specs: ['Finance', 'Marketing', 'Human Resource Management', 'Operations Management', 'Data Science', 'Digital Marketing', 'International Business'],
-        fees: '\u20b990K \u2013 \u20b9200K',
+        fees: '\u20b91,24,640',
         duration: '2 Years',
         roles: ['Business Manager','Strategy Consultant','Operations Lead','Business Analyst','Product Manager'],
         avgSalary: '',
@@ -8544,8 +8557,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeVerifiedOn: '2026-10-30',
     programFees: { bba: { fee: 90000 }, bcom: { fee: 90000 } },
     feeBreakdown: {
-      bba: { list: 90000, listLabel: '₹15,000 × 6 semesters, plus ₹400 one-time charges', perSemester: { list: 15000 }, source: 'GGSIPU CDOE Prospectus 2026-27, section 4, read 2026-10-30' },
-      bcom: { list: 90000, listLabel: '₹15,000 × 6 semesters, plus ₹400 one-time charges', perSemester: { list: 15000 }, source: 'GGSIPU CDOE Prospectus 2026-27, section 4, read 2026-10-30' },
+      bba: { list: 90000, listLabel: '₹15,000 × 6 semesters; ₹400 one-time charges extra', perSemester: { list: 15000 }, source: 'GGSIPU CDOE Prospectus 2026-27, section 4, read 2026-10-30' },
+      bcom: { list: 90000, listLabel: '₹15,000 × 6 semesters; ₹400 one-time charges extra', perSemester: { list: 15000 }, source: 'GGSIPU CDOE Prospectus 2026-27, section 4, read 2026-10-30' },
     },
     logo: '/logos/university_logos/guru-gobind-singhindraprastha-university.svg',
     name: 'Guru Gobind Singh Indraprastha Vishwavidyalaya Online',
@@ -11147,6 +11160,10 @@ export const UNIVERSITY_PROVENANCE: Record<string, UniProvenance> = {
     deb: deb2627('audits/verify/shoolini-university-online-2026-11-18.md'),
     naac: { value: 'A+', sourceUrl: NAAC_LIST, checkedOn: '2026-11-18', session: 'Cycle 2, declared 2024-11-21', sheet: 'audits/verify/shoolini-university-online-2026-11-18.md' },
     nirf: { value: 'University #69', sourceUrl: NIRF_UNIVERSITY_2025, checkedOn: '2026-11-18', session: '2025', sheet: 'audits/verify/shoolini-university-online-2026-11-18.md' },
+  },
+  // C4 (2026-11-28): fee only. The sheet checked no DEB, NAAC or NIRF row.
+  'shivaji-university-online': {
+    fee: { value: '₹1,24,640', sourceUrl: 'https://online.unishivaji.ac.in/uploads/data/2026/Fee%20Structure%202026-27.pdf', checkedOn: '2026-11-28', sheet: 'audits/verify/c4-hidden-hub-fees-2026-11-28.md' },
   },
 }
 

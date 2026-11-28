@@ -194,7 +194,7 @@ export default function UniversitiesListClient({ cardFees }: { cardFees: CardFee
                 {(() => {
                   const feeProg = feeProgFor(u)
                   const fee = cardFee(u)?.text ?? null
-                  return <UniversityCard u={u} highlightProgram={programs[0]} programFee={fee} feeProgram={fee ? feeProg : undefined} />
+                  return <UniversityCard u={u} highlightProgram={programs[0]} programFee={fee} feeProgram={fee ? feeProg : undefined} feeLabelled={!!cardFee(u)?.labelled} />
                 })()}
               </li>
             ))}

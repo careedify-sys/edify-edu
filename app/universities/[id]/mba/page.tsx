@@ -28,6 +28,7 @@ import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/li
 import { getProgramLinks } from '@/lib/internal-links'
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
 import { durationYears as parseDurationYears } from '@/lib/seo/duration'
+import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
 
 // The review blog owns "{uni} online mba" and "{uni} online mba fees"
 // (Semrush tracking, 27 Oct 2026: blogs 4-10, hubs 33-54; Aug GSC: the blog
@@ -123,7 +124,8 @@ export async function generateMetadata(
   // Title and description fee: exact rupees from getExactFee, list price for a
   // list-vs-discount fee. getDisplayFee's compact form was parsed from
   // abbreviated pd.fees ("₹1.61L" for a ₹1,61,600 fee).
-  const feeTok = formatExactFeeShort(getExactFee(u, 'MBA'))
+  // Head freeze for a newly unlocked fee: see lib/seo/bba-fee-title-freeze.ts.
+  const feeTok = MBA_HEAD_FROZEN_FEELESS.has(u.id) ? null : formatExactFeeShort(getExactFee(u, 'MBA'))
   const specCount = pd?.specs?.length || 5
   const nirfLabel = nirfForProgramme(u, 'MBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''

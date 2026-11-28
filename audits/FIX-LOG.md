@@ -37,6 +37,125 @@
   Examination", each "Checked 28 Nov 2026". These are the stat grid's figures, so the block no longer contradicts it.
 - **Q80** marked resolved in QUESTIONS-FOR-RISHI.md.
 
+## 2026-11-28 · C4 QA round 3 rerun fix: payment step scoped to a no-payment-plan rule (branch fix/c4-shivaji-mba, not pushed)
+
+- **Why:** QA (audits/qa/2026-11-28-c4-shivaji-mba-premerge-rerun2.md) found the B2 swap ("Pay the fee as listed by
+  the university") on all 11 ids in NO_UNSOURCED_FEE_COMPONENTS, 116 pages. That set means "no lender or study
+  material named", not "no payment plan": LPU, Amrita and Vignan print payment modes on their own sites, so those
+  pages lost a true claim.
+- **F1:** the swap now follows hasNoPublishedPaymentPlan (components/FeeBreakdown.tsx): the id is in the set AND its
+  sourced feeBreakdown for that programme has no payment modes, no list/net pair, no per-semester figure, and there
+  is no feePlans table. On 2026-11-28 that is Shivaji MBA only. LPU, Amrita, Vignan and the other set members keep
+  "Semester-wise, EMI or one-shot payment" as on main.
+- **Low 1 (GGSIPU BBA and B.Com):** listLabel '₹15,000 × 6 semesters; ₹400 one-time charges extra', and
+  joinListLabel keeps a "; " tail outside the brackets: "₹90,000 (₹15,000 × 6 semesters); ₹400 one-time charges
+  extra". The ₹400 no longer reads as part of the ₹90,000. Same prospectus facts (₹200 alumni plus ₹200
+  registration, one-time), wording only.
+- **Low 2 (MATS):** a one-price label that states arithmetic ("×") now reads "For the MATS University online MBA,
+  edifyedu.in's figure is ₹1,50,000 (course fee, ₹75,000 × 2 years, 2025-26 fee structure)", so the total is not
+  credited to MATS. Shivaji keeps "lists a fee of". Answers diff: MATS Q1 only. The derived totals themselves are
+  Q87, with Rishi.
+
+## 2026-11-28 · C4 QA round 2 fixes: no "total" for a labelled fee on listings, no unsourced payment step, neutral one-fee wording (branch fix/c4-shivaji-mba, not pushed)
+
+- **Why:** QA round 2 (audits/qa/2026-11-28-c4-shivaji-mba-premerge-rerun.md) found Shivaji's fee printed as an
+  all-inclusive total on two indexed listing pages, an unsourced "Semester-wise, EMI or one-shot payment" step on
+  its hub, and a new sentence calling MATS's ₹1,50,000 "published" when MATS prints ₹75,000 a year and the total is
+  our own multiplication.
+- **Merged origin/main 5ccbe37 first.** Conflict in data/blog-fee-baseline.json only, resolved to the per-slug
+  minimum of both sides (1771); the gate then lowered it to 1770.
+- **B1, /universities and homepage cards (lib/card-fees.ts, UniversityCard):** CardFee carries `labelled` from
+  isLabelledFee, and a labelled fee's card heading reads "MBA fee" instead of "MBA total fees". Applies to every
+  labelled fee (CU, LPU, MUJ, UU, Bharati, Shivaji, MATS, GGSIPU and the BBA ones), figures unchanged.
+- **B1, /fees:** a labelled fee prints its label (formatExactFeeDetail) under the figure in the "Total Fee" column,
+  desktop and mobile. The "published total fee" count no longer counts a list-only labelled fee (one figure whose
+  label says what it covers: Shivaji's exam and eligibility fees extra, MATS's and GGSIPU's per-period arithmetic),
+  so the meta reads 59, not 62. Fees with payment modes or a list and net pair are each full published totals and
+  stay counted. Holding 61 exactly was not possible with a general rule: every rule that gives 61 singles out
+  Shivaji. The lede now says "and a labelled fee (not a total) for 3 more".
+- **B2 (AdmissionSteps):** for ids in NO_UNSOURCED_FEE_COMPONENTS (now exported from FeeBreakdown.tsx) the "Pay
+  Fees" step reads "Pay the fee as listed by the university", on hubs and spec pages. Other universities unchanged.
+- **B3:** the one-price lead now reads "lists a fee of ₹X, <label>", never "published". Chosen over scoping by
+  source because feeBreakdown.source is free text, so no field says whether the university prints the total; the
+  neutral verb is true either way, and MATS's label already states the arithmetic. Answers diff over every MBA
+  record: only Shivaji and MATS Q1 and Q2 changed.
+- **L1:** joinListLabel (lib/fees.ts) puts a label that opens with a figure in brackets: "₹90,000 (₹15,000 × 6
+  semesters, plus ₹400 one-time charges)". Used by formatExactFeeListLabelled and formatLabelledFee.
+- **L2:** the worth-it answer joins the label with a comma, so MATS no longer nests brackets.
+- **Not fixed, for Rishi:** M1, the MATS (× 2, × 3), GGSIPU (× 6) and JSS (× 3) list totals from 30 Oct are our own
+  multiplications of per-year or per-semester fees. L3, the MATS labels omit the ₹1,000 a year admission form fee.
+  Low: the frozen Shivaji hub meta says "Fee structure verified by our counsellor" although the fee came from the
+  university's PDF; it predates this branch and stays frozen. MATS's site disallows ClaudeBot, so nothing was
+  fetched from it.
+
+## 2026-11-28 · C4 QA round 1 fixes: Shivaji MBA fee labelled everywhere, heads frozen (branch fix/c4-shivaji-mba, not pushed)
+
+- **Why:** QA (audits/qa/2026-11-28-c4-shivaji-mba-premerge.md) failed 94c33d6. The hub FAQ, FAQPage schema and fee
+  table called ₹1,24,640 a total with no label, although the exam and eligibility fees are charged on top, and the
+  unlock rewrote the titles of the profile (182 impressions), the hub (380) and the finance spec page.
+- **F1:** merged origin/main 911d45c (feeAnswerSentences, the "Programme fee" labels). The hub FAQ and FAQPage now read
+  "The fee is ₹1,24,640 (Actual fee, Part I & II (2026-27), exam and eligibility fees extra) across 2 Years." No
+  "Total programme fee" or "Total Program Fee" is left on the page. Merge conflicts: blog-fee-baseline.json (took
+  main's file, the gate then lowered it 1848 to 1847) and this log (both entries kept).
+- **F2, F7 (online-mba-maharashtra-2026):** the table cell under "MBA Fee (Total)" reads "₹1,24,640 (Part I and II;
+  exam and eligibility fees extra)". Shivaji's NIRF cell "#65" was wrong: #65 on the NIRF 2025 University list is
+  Bangalore University, and Shivaji sits in the 151-200 band (QA read nirfindia.org). It now reads "151-200
+  (University)", matching the post's own prose. Mumbai's "#61" and "₹90K to ₹2L*" cells are left for batch 27.
+- **F3 (lib/answers/university-answers.ts q1):** "has more than one published price" printed for every labelled fee.
+  It now prints only when there is more than one price (payment modes, list vs net, or a published per-semester
+  figure). A list-only labelled fee reads "has one published fee: X, <label>", and its FAQ answer carries the label.
+  Answers diff over every MBA record (872 sections): only Shivaji and MATS Q1 and Q2 changed. LPU, MUJ, CU, UU and
+  Bharati keep the multi-price wording. BBA pages do not use q1.
+- **F4:** shivaji-university-online added to NO_UNSOURCED_FEE_COMPONENTS. The EMI, semester-wise and study-material
+  lines are gone. The PDF names none of them.
+- **F5 (decision, coordinator):** no title changes. MBA_HEAD_FROZEN_FEELESS (lib/seo/bba-fee-title-freeze.ts, same
+  pattern as the BBA freeze) keeps the fee out of the profile title and meta, the MBA hub title and meta, and the
+  MBA spec titles, plus the metas of the 3 indexed spec pages (digital-marketing, hr-management, operations;
+  QA had taken all 7 as noindexed). Metas on the 4 noindexed spec pages may carry the fee. Head-tag diff against a main build
+  (2,335 pages): hub robots noindex to index; /fees description and og:description 61 to 62; description and
+  og:description on the 4 noindexed Shivaji MBA spec pages. No title, canonical or h1 changed.
+- **F6:** a list-only labelled fee keeps its label in the comparison table and the spec cards (new
+  formatExactFeeListLabelled in lib/fees.ts) and in the worth-it answer. The Course schema description already
+  carried it after the merge. This also labels other list-only fees in those two places (MATS, JSS BBA, GGSIPU
+  BBA/B.Com): the labels come from their own sourced feeBreakdown entries. check-hub-fee-text stays at 0.
+
+## 2026-11-28 · C4: Shivaji University online MBA hub unlocked on the university's own published total (branch fix/c4-shivaji-mba, not pushed)
+
+- **Why:** /universities/shivaji-university-online/mba (380 impressions, 3 months to 10 Nov) was noindexed by fees rule
+  4d: its pd.fees "₹90K – ₹200K" was the placeholder range shared with Kerala MBA and Banasthali MBA, not a price.
+  The C4 sheet (audits/verify/c4-hidden-hub-fees-2026-11-28.md, row 10) found the university's 2026-27 fee PDF on
+  online.unishivaji.ac.in, which prints its own "Actual Fee" total for Part I & II: 124640. It is the only one of the
+  12 hidden hubs checked whose university publishes a total, so it is the only one unlocked; the other 7 FOUND rows
+  are per semester, per year or per instalment and wait on Q-C4-3.
+- **Changes (lib/data.ts, Shivaji record):** programDetails.MBA.fees '₹1,24,640'; feeBreakdown.mba { list 124640,
+  listLabel 'Actual fee, Part I & II (2026-27), exam and eligibility fees extra', source: the PDF }; officialUrl
+  https://online.unishivaji.ac.in; feeVerifiedOn 2026-11-28; programFees.mba { fee: 124640 }; and a fee-only
+  UNIVERSITY_PROVENANCE entry (value '₹1,24,640', checkedOn 2026-11-28, sheet committed alongside), so the MBA page
+  prints "Fee checked 28 Nov 2026 on the university portal" and check-fee-provenance holds the value to the page.
+- **Why programFees.mba too:** with only pd.fees changed, getDisplayFee compared 124640 against the university-level
+  feeMin/feeMax 90000/200000 (itself the shared placeholder) and suppressed it by rule 4b (38% off the floor). The
+  sheet says leave feeMin/feeMax alone, so programFees.mba carries the same published figure as the reference.
+  Not a derived number.
+- **Why the label says exams are extra:** the hub FAQ template prints "Total programme fee is X", and the PDF charges
+  the exam fee and the eligibility fee (Rs 300 / 500 / 1,000) on top. The label (stat tile, fee detail) keeps the
+  figure from reading as all-inclusive. Same pattern as JSS BBA ("examination fees extra").
+- **Held back:** the 20% concession column (100640, Part I & II) is not published; who it applies to is Rishi's
+  decision (Q84 / Q-C4-2). The M.Com hub stays hidden: the 2026-27 online table lists only the MBA and M.Sc. (Maths).
+- **Placeholder ranges:** regenerated with npx tsx. "₹90K – ₹200K" now lists Kerala and Banasthali only and stays in
+  the file (ratchet), so both MBA hubs stay suppressed by 4d. Leak check against the origin/main ranges file: 0
+  fee-only indexed hubs carry an old shared range (9 content-JSON hubs carry one, unchanged, and their fee is still
+  suppressed).
+- **Index state:** shouldIndexProgrammeHub over every u.programs entry, before 118 hidden, after 117. The only change
+  is shivaji-university-online|MBA leaving the hidden set.
+- **Blog correction (lib/blog.ts, online-mba-maharashtra-2026):** the post printed Shivaji at the placeholder
+  "₹90K to ₹2L" (table) and "Fee range: ₹90,000 to ₹2,00,000" (Shivaji section). Once the hub showed the real fee,
+  check-blog-fees caught the table cell as a MISMATCH (13 -> 14). Both now carry ₹1,24,640 from the same PDF, the
+  section sentence says exam and eligibility fees are separate, and updatedAt moved to 2026-11-28. The line about
+  University of Mumbai's "₹90,000 to ₹2,00,000" range was not touched. Not fixed and out of scope: the same table gives
+  Shivaji "#65" in the NIRF column while the section text says the 151-200 band.
+- **Side effect to note:** the MBA hub's template title and description now carry the fee ("... MBA Fees 2026:
+  ₹1,24,640 ..."), as every fee-unlocked hub does. No title string was edited by hand.
+
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
 
 - **Why:** OPERATING-PLAN B4 asks for total fee, eligibility and exam mode, each with its date, above the fold on the top 10

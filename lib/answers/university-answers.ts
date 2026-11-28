@@ -262,7 +262,24 @@ function q1(u: University, n: string): AnswerSection {
   } else {
     rows.push([`${n} online MBA, total programme fee`, total])
   }
-  const lead = fee.kind === 'labelled'
+  // "More than one published price" only when there is more than one: payment
+  // modes, a list vs net pair, or a published per-semester figure. A list-only
+  // labelled fee (Shivaji, MATS) is one price and states its label instead
+  // (C4 QA F3, 2026-11-28). The wording is "lists a fee of", never "published":
+  // feeBreakdown.source is free text, so nothing says whether the university
+  // prints that total, and MATS's is our own year x count (C4 QA B3).
+  const b1 = fee.kind === 'labelled' ? fee.breakdown : null
+  const onePrice = !!b1 && (b1.modes?.length ?? 0) <= 1 && !b1.net && !b1.perSemester && !!b1.listLabel
+  const oneLabel = onePrice ? b1!.listLabel!.charAt(0).toLowerCase() + b1!.listLabel!.slice(1) : ''
+  // A label that states arithmetic ("× 2 years") marks edifyedu.in's own
+  // multiplication, so the sentence must not credit the university with the
+  // total (C4 QA round 3 Low 2; Q87 is with Rishi).
+  const ownFigure = onePrice && /×/.test(b1!.listLabel!)
+  const lead = ownFigure
+    ? `For the ${n} online MBA, edifyedu.in's figure is ${total} (${oneLabel.replace(/\s*\(([^)]*)\)/, ', $1')}). Fees are indicative and change by intake, so confirm the current fee with our counsellor before you pay anything.`
+    : onePrice
+    ? `The ${n} online MBA lists a fee of ${total}, ${oneLabel}. Fees are indicative and change by intake, so confirm the current fee with our counsellor before you pay anything.`
+    : fee.kind === 'labelled'
     ? `The ${n} online MBA has more than one published price: ${total}. The table sets out each tier with its label, so you can see which figure applies to you. Fees are indicative and change by intake, so confirm the current fee with our counsellor before you pay anything.`
     : `The ${n} online MBA costs ${total} in total for the ${dur} programme, on the fee data edifyedu.in holds for it. Fees are indicative and change by intake, so confirm the current figure, and any registration or exam charge, with our counsellor before you pay.`
   return {
@@ -271,7 +288,7 @@ function q1(u: University, n: string): AnswerSection {
     table: { head: ['Fee item', 'Amount'], rows },
     notPublished: 'Not recorded on edifyedu.in: registration, examination or alumni charges outside the programme fee.',
     footnote: checked ? `Fee data last checked: ${checked}` : undefined,
-    faq: { q: `What is the total fee of ${n} online MBA?`, a: `${n} online MBA: ${total}. Fees change by intake. Talk to our counsellor for your intake’s fee.` },
+    faq: { q: `What is the total fee of ${n} online MBA?`, a: `${n} online MBA: ${total}${onePrice ? `, ${oneLabel}` : ''}. Fees change by intake. Talk to our counsellor for your intake’s fee.` },
     sources: [`lib/fees.ts getExactFee kind=${fee.kind}`], backed: true,
   }
 }
@@ -281,7 +298,14 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
   const k = specs.length
   const fee = mbaFee(u)
   const om = new Set(opts.omit ?? [])
-  const feeShort = !om.has('fee') && fee.kind !== 'none' ? formatExactFeeShort(fee) : null
+  const feeShortBare = !om.has('fee') && fee.kind !== 'none' ? formatExactFeeShort(fee) : null
+  // A list-only labelled fee is one price whose label says what it covers
+  // (Shivaji: exam and eligibility fees extra), so it keeps the label here too
+  // (C4 QA F6). Multi-price fees are unchanged.
+  const fb = fee.kind === 'labelled' ? fee.breakdown : null
+  const feeShort = feeShortBare && fb && fb.listLabel && !fb.net && (fb.modes?.length ?? 0) <= 1 && !fb.perSemester
+    ? `${feeShortBare}, ${fb.listLabel.charAt(0).toLowerCase() + fb.listLabel.slice(1)}`
+    : feeShortBare
   const mgt = om.has('nirf') ? null : nirfMgtPhrase(u), univ = om.has('nirf') ? null : nirfUnivPhrase(u)
   const pros: string[] = [], cons: string[] = []
   const pf = PLACEMENT_FACTS[u.id]

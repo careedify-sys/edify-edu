@@ -73,7 +73,7 @@ function getApprovalEntry(tag: string) {
 // university's, and the built URL 308s or 404s when they differ.
 // feeProgram names the programme programFee belongs to on listing cards, where
 // no programme chip is highlighted; it also gates the MBA-only EMI line.
-export default function UniversityCard({ u, highlightProgram, specSlug, programFee, feeProgram, href }: { u: UniversityCardData; highlightProgram?: string; specSlug?: string; programFee?: string | null; feeProgram?: string; href?: string }) {
+export default function UniversityCard({ u, highlightProgram, specSlug, programFee, feeProgram, href, feeLabelled }: { u: UniversityCardData; highlightProgram?: string; specSlug?: string; programFee?: string | null; feeProgram?: string; href?: string; feeLabelled?: boolean }) {
   const cardHref = href ?? (specSlug ? `/universities/${u.id}/mba/${specSlug}` : `/universities/${u.id}`)
   const [enquiryOpen, setEnquiryOpen] = useState(false)
 
@@ -183,7 +183,7 @@ export default function UniversityCard({ u, highlightProgram, specSlug, programF
           {/* Fees */}
           <div className="flex items-end justify-between pt-3 border-t border-slate-100">
             <div>
-              <div className="text-xs mb-0.5 text-[var(--ink-3)]">{programFee !== undefined && (feeProgram ?? highlightProgram) ? `${feeProgram ?? highlightProgram} total fees` : 'Total fees'}</div>
+              <div className="text-xs mb-0.5 text-[var(--ink-3)]">{programFee !== undefined && (feeProgram ?? highlightProgram) ? `${feeProgram ?? highlightProgram} ${programFee && feeLabelled ? 'fee' : 'total fees'}` : 'Total fees'}</div>
               <div className="uc-fee font-bold text-base">
                 {/* B3 batch 5: only a gated fee string from the server
                     (getExactFee, the profile's source) is printed. The raw

@@ -361,6 +361,38 @@ export function formatExactFee(e: ExactFee): string | null {
   return b.net ? `${listPart}; ${rupees(b.net.min, b.net.max)} ${b.net.label}` : fmtIndianFull(b.list)
 }
 
+/**
+ * A list figure followed by its label. A label that opens with a figure
+ * ("₹15,000 × 6 semesters") goes in brackets, so two rupee amounts never sit side
+ * by side and read as two prices (C4 QA L1). A part after "; " names charges
+ * outside the figure and stays outside the brackets: "₹90,000 (₹15,000 × 6
+ * semesters); ₹400 one-time charges extra" (C4 QA round 3 Low 1). A
+ * label that already holds brackets follows a comma instead, so brackets never
+ * nest. Any other label follows a space, as before.
+ */
+export function joinListLabel(fee: string, label: string): string {
+  if (/^[₹\d]/.test(label)) {
+    if (label.includes('(')) return `${fee}, ${label}`
+    const cut = label.indexOf('; ')
+    return cut > 0 ? `${fee} (${label.slice(0, cut)}); ${label.slice(cut + 2)}` : `${fee} (${label})`
+  }
+  return `${fee} ${label}`
+}
+
+/**
+ * formatExactFee, except that a list-only labelled fee (one price, no modes,
+ * no net) keeps its label: "₹1,24,640 Actual fee, Part I & II (2026-27), exam
+ * and eligibility fees extra". For cells and cards that print one figure with
+ * no room for a sentence. Every other fee prints exactly as formatExactFee
+ * (C4 QA F6, 2026-11-28).
+ */
+export function formatExactFeeListLabelled(e: ExactFee): string | null {
+  if (e.kind === 'labelled' && !e.breakdown.modes?.length && !e.breakdown.net && e.breakdown.listLabel) {
+    return joinListLabel(fmtIndianFull(e.breakdown.list), e.breakdown.listLabel)
+  }
+  return formatExactFee(e)
+}
+
 /** Per-semester fee, only where the university publishes one. Never derived from a total. */
 export function formatPublishedSemesterFee(e: ExactFee): string | null {
   if (e.kind !== 'labelled' || !e.breakdown.perSemester) return null
@@ -449,7 +481,7 @@ export function formatLabelledFee(e: ExactFee, u?: University, program?: Program
     ? b.modes.map(m => `${fmtIndianFull(m.amount)} (${m.label})`).join('; ')
     : b.net
       ? `${fmtIndianFull(b.list)} ${b.listLabel ?? 'list'}; ${rupees(b.net.min, b.net.max)} ${b.net.label}`
-      : b.listLabel ? `${fmtIndianFull(b.list)} ${b.listLabel}` : fmtIndianFull(b.list)
+      : b.listLabel ? joinListLabel(fmtIndianFull(b.list), b.listLabel) : fmtIndianFull(b.list)
   const extras = u && program ? extrasClause(u, program, '') : null
   return extras ? `${main}; ${extras}` : main
 }

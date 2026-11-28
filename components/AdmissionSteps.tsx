@@ -15,13 +15,19 @@ const STEPS = [
 // no eligibility sentence rather than a wrong one.
 const POSTGRADUATE = new Set(['MBA', 'MCA', 'M.Com', 'MA', 'MSc', 'MBA (WX)'])
 
-export default function AdmissionSteps({ program, eligibility }: { program?: string; eligibility?: string } = {}) {
+// noPaymentModes: the university's fee source names no payment plan
+// (hasNoPublishedPaymentPlan, components/FeeBreakdown.tsx), so the step makes
+// no semester-wise, EMI or one-shot claim (C4 QA B2, 2026-11-28).
+export default function AdmissionSteps({ program, eligibility, noPaymentModes }: { program?: string; eligibility?: string; noPaymentModes?: boolean } = {}) {
   const elig = program && POSTGRADUATE.has(program) ? eligibility?.trim() : undefined
+  const steps = noPaymentModes
+    ? STEPS.map(s => (s.label === 'Pay Fees' ? { ...s, desc: 'Pay the fee as listed by the university' } : s))
+    : STEPS
   return (
     <section className="rounded-xl border border-slate-200 bg-white p-6">
       <h2 className="text-lg font-bold text-navy mb-5" style={{ color: '#0B1533' }}>Admission Process</h2>
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-        {STEPS.map((s, i) => (
+        {steps.map((s, i) => (
           <div key={s.label} className="flex flex-col items-center text-center gap-2">
             <div className="relative">
               <div
