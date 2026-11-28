@@ -24,7 +24,7 @@ import SectionClasses    from './SectionClasses'
 import SectionExams      from './SectionExams'
 import SpecializationGrid from './SpecializationGrid'
 import SectionSyllabus   from './SectionSyllabus'
-import FeeBreakdown, { NO_UNSOURCED_FEE_COMPONENTS } from './FeeBreakdown'
+import FeeBreakdown, { hasNoPublishedPaymentPlan } from './FeeBreakdown'
 import { NmimsNoDistance, SymbiosisDistanceAnswer } from './FeePlanTable'
 import EMIPlans          from './EMIPlans'
 import InlineCTA         from './InlineCTA'
@@ -461,7 +461,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               <div id="admission">
                 {fh
                   ? <FirstHandMbaSections fh={fh} part="admission" eligibility={programmeEligibility(u, program)} />
-                  : <AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={NO_UNSOURCED_FEE_COMPONENTS.has(u.id)} />}
+                  : <AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} />}
               </div>
 
               {/* §13B ABC ID (generated content only) */}

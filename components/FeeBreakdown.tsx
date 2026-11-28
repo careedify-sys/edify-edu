@@ -38,6 +38,23 @@ export const NO_UNSOURCED_FEE_COMPONENTS = new Set([
   'shivaji-university-online',
 ])
 
+/**
+ * True only when the fee source is known to name no payment plan: the id is in
+ * NO_UNSOURCED_FEE_COMPONENTS AND its sourced feeBreakdown for this programme
+ * records no payment modes, no list/net pair, no published per-semester figure,
+ * and there is no feePlans table. The admission step then makes no payment-mode
+ * claim. Membership of the set alone is not enough: LPU, Amrita and Vignan are in
+ * it and do publish payment modes (C4 QA round 3 F1, 2026-11-28). On 2026-11-28
+ * this matches Shivaji's MBA only.
+ */
+export function hasNoPublishedPaymentPlan(u: University, program: Program): boolean {
+  if (!NO_UNSOURCED_FEE_COMPONENTS.has(u.id)) return false
+  const key = program.toLowerCase().replace(/\./g, '') as keyof NonNullable<University['feeBreakdown']>
+  const bd = u.feeBreakdown?.[key]
+  const plans = (u.feePlans as Record<string, unknown[]> | undefined)?.[key]
+  return !!bd && !bd.modes?.length && !bd.net && !bd.perSemester && !plans?.length
+}
+
 export default function FeeBreakdown({ u, pd, program, cleanName, headingOverride, spec }: Props) {
   // 2026-11-13: a university with a payment-mode fee plan (lib/data.ts
   // feePlans) gets that table, its "Fees checked on" date and the counsellor

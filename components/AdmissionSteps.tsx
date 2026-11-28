@@ -15,8 +15,8 @@ const STEPS = [
 // no eligibility sentence rather than a wrong one.
 const POSTGRADUATE = new Set(['MBA', 'MCA', 'M.Com', 'MA', 'MSc', 'MBA (WX)'])
 
-// noPaymentModes: the university's fee source names no payment plan (ids in
-// NO_UNSOURCED_FEE_COMPONENTS, components/FeeBreakdown.tsx), so the step makes
+// noPaymentModes: the university's fee source names no payment plan
+// (hasNoPublishedPaymentPlan, components/FeeBreakdown.tsx), so the step makes
 // no semester-wise, EMI or one-shot claim (C4 QA B2, 2026-11-28).
 export default function AdmissionSteps({ program, eligibility, noPaymentModes }: { program?: string; eligibility?: string; noPaymentModes?: boolean } = {}) {
   const elig = program && POSTGRADUATE.has(program) ? eligibility?.trim() : undefined

@@ -1,5 +1,24 @@
 # Fix log
 
+## 2026-11-28 · C4 QA round 3 rerun fix: payment step scoped to a no-payment-plan rule (branch fix/c4-shivaji-mba, not pushed)
+
+- **Why:** QA (audits/qa/2026-11-28-c4-shivaji-mba-premerge-rerun2.md) found the B2 swap ("Pay the fee as listed by
+  the university") on all 11 ids in NO_UNSOURCED_FEE_COMPONENTS, 116 pages. That set means "no lender or study
+  material named", not "no payment plan": LPU, Amrita and Vignan print payment modes on their own sites, so those
+  pages lost a true claim.
+- **F1:** the swap now follows hasNoPublishedPaymentPlan (components/FeeBreakdown.tsx): the id is in the set AND its
+  sourced feeBreakdown for that programme has no payment modes, no list/net pair, no per-semester figure, and there
+  is no feePlans table. On 2026-11-28 that is Shivaji MBA only. LPU, Amrita, Vignan and the other set members keep
+  "Semester-wise, EMI or one-shot payment" as on main.
+- **Low 1 (GGSIPU BBA and B.Com):** listLabel '₹15,000 × 6 semesters; ₹400 one-time charges extra', and
+  joinListLabel keeps a "; " tail outside the brackets: "₹90,000 (₹15,000 × 6 semesters); ₹400 one-time charges
+  extra". The ₹400 no longer reads as part of the ₹90,000. Same prospectus facts (₹200 alumni plus ₹200
+  registration, one-time), wording only.
+- **Low 2 (MATS):** a one-price label that states arithmetic ("×") now reads "For the MATS University online MBA,
+  edifyedu.in's figure is ₹1,50,000 (course fee, ₹75,000 × 2 years, 2025-26 fee structure)", so the total is not
+  credited to MATS. Shivaji keeps "lists a fee of". Answers diff: MATS Q1 only. The derived totals themselves are
+  Q87, with Rishi.
+
 ## 2026-11-28 · C4 QA round 2 fixes: no "total" for a labelled fee on listings, no unsourced payment step, neutral one-fee wording (branch fix/c4-shivaji-mba, not pushed)
 
 - **Why:** QA round 2 (audits/qa/2026-11-28-c4-shivaji-mba-premerge-rerun.md) found Shivaji's fee printed as an

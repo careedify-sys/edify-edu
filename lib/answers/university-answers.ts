@@ -271,7 +271,13 @@ function q1(u: University, n: string): AnswerSection {
   const b1 = fee.kind === 'labelled' ? fee.breakdown : null
   const onePrice = !!b1 && (b1.modes?.length ?? 0) <= 1 && !b1.net && !b1.perSemester && !!b1.listLabel
   const oneLabel = onePrice ? b1!.listLabel!.charAt(0).toLowerCase() + b1!.listLabel!.slice(1) : ''
-  const lead = onePrice
+  // A label that states arithmetic ("× 2 years") marks edifyedu.in's own
+  // multiplication, so the sentence must not credit the university with the
+  // total (C4 QA round 3 Low 2; Q87 is with Rishi).
+  const ownFigure = onePrice && /×/.test(b1!.listLabel!)
+  const lead = ownFigure
+    ? `For the ${n} online MBA, edifyedu.in's figure is ${total} (${oneLabel.replace(/\s*\(([^)]*)\)/, ', $1')}). Fees are indicative and change by intake, so confirm the current fee with our counsellor before you pay anything.`
+    : onePrice
     ? `The ${n} online MBA lists a fee of ${total}, ${oneLabel}. Fees are indicative and change by intake, so confirm the current fee with our counsellor before you pay anything.`
     : fee.kind === 'labelled'
     ? `The ${n} online MBA has more than one published price: ${total}. The table sets out each tier with its label, so you can see which figure applies to you. Fees are indicative and change by intake, so confirm the current fee with our counsellor before you pay anything.`

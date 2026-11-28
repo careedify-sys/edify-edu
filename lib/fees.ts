@@ -363,13 +363,19 @@ export function formatExactFee(e: ExactFee): string | null {
 
 /**
  * A list figure followed by its label. A label that opens with a figure
- * ("₹15,000 × 6 semesters, plus ₹400 one-time charges") goes in brackets, so two
- * rupee amounts never sit side by side and read as two prices (C4 QA L1); a
+ * ("₹15,000 × 6 semesters") goes in brackets, so two rupee amounts never sit side
+ * by side and read as two prices (C4 QA L1). A part after "; " names charges
+ * outside the figure and stays outside the brackets: "₹90,000 (₹15,000 × 6
+ * semesters); ₹400 one-time charges extra" (C4 QA round 3 Low 1). A
  * label that already holds brackets follows a comma instead, so brackets never
  * nest. Any other label follows a space, as before.
  */
 export function joinListLabel(fee: string, label: string): string {
-  if (/^[₹\d]/.test(label)) return label.includes('(') ? `${fee}, ${label}` : `${fee} (${label})`
+  if (/^[₹\d]/.test(label)) {
+    if (label.includes('(')) return `${fee}, ${label}`
+    const cut = label.indexOf('; ')
+    return cut > 0 ? `${fee} (${label.slice(0, cut)}); ${label.slice(cut + 2)}` : `${fee} (${label})`
+  }
   return `${fee} ${label}`
 }
 

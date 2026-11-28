@@ -8554,8 +8554,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeVerifiedOn: '2026-10-30',
     programFees: { bba: { fee: 90000 }, bcom: { fee: 90000 } },
     feeBreakdown: {
-      bba: { list: 90000, listLabel: '₹15,000 × 6 semesters, plus ₹400 one-time charges', perSemester: { list: 15000 }, source: 'GGSIPU CDOE Prospectus 2026-27, section 4, read 2026-10-30' },
-      bcom: { list: 90000, listLabel: '₹15,000 × 6 semesters, plus ₹400 one-time charges', perSemester: { list: 15000 }, source: 'GGSIPU CDOE Prospectus 2026-27, section 4, read 2026-10-30' },
+      bba: { list: 90000, listLabel: '₹15,000 × 6 semesters; ₹400 one-time charges extra', perSemester: { list: 15000 }, source: 'GGSIPU CDOE Prospectus 2026-27, section 4, read 2026-10-30' },
+      bcom: { list: 90000, listLabel: '₹15,000 × 6 semesters; ₹400 one-time charges extra', perSemester: { list: 15000 }, source: 'GGSIPU CDOE Prospectus 2026-27, section 4, read 2026-10-30' },
     },
     logo: '/logos/university_logos/guru-gobind-singhindraprastha-university.svg',
     name: 'Guru Gobind Singh Indraprastha Vishwavidyalaya Online',
