@@ -1,5 +1,74 @@
 # Fix log
 
+## 2026-11-28 B3 batch 27: deferred fee items from batches 25 and 26
+
+Branch fix/b3-batch-27 from origin/main 2ed4d8e. No title, seoTitle, h1Title or metaDescription edited. No allowlist entry. No frozen post touched. updatedAt 2026-11-28 on all 12 edited posts. One non-blog file is edited: app/compare/[pair]/pairs.ts, FAQ text only.
+
+**Why.** Each figure below is our own arithmetic, a placeholder, or a label that does not match the source. Facts used come from three places: lib/data.ts, audits/verify/per-semester-fees-2026-11-27.md (sheet), and earlier entries in this log.
+
+**1. Amity BBA ₹23,880 (amity-online-bba-fees-2026, amity-online-bba-review-2026).**
+- ₹1,99,000 minus ₹1,75,120 is our subtraction (sheet section B). All 6 instances are deleted: the quick answer, two "saves ₹23,880" bullets, the sticker table note, the self-pay FAQ, and the "difference between cheapest and most expensive" line.
+- lib/data.ts records the two figures as "payment modes, not a discount". So the three "sticker ₹1,99,000 reduced to ₹1,75,120 with the self-pay benefit" sentences are deleted too, and the bullets now say "semester-wise is ₹1,99,000".
+- The FAQ "Why is the Amity BBA semester-wise option more expensive than one-time?" is deleted. It said Annual and EMI receive the same reduction, which no source backs.
+
+**2. IGNOU "~₹30,900".**
+- lib/data.ts lists no IGNOU BBA, and no sheet row gives one. Batch 26 already sent the matching ₹10,300 per year to the counsellor.
+- All 19 instances are removed, across 7 posts: amity-bba-fees, online-bba-degree-india-validity, online-bba-programs, amrita-bba, lpu-bba, nmims-bba and best-online-bba-colleges.
+- The ranges anchored on it are deleted too:
+  - "Tier 3 Affordable fee range ₹30,900 to ₹1,20,000"
+  - the "Fee range" bullet
+  - the Step 1 tier ranges
+  - "₹30,900 to ₹1,99,000 vs ₹3,00,000 to ₹15,00,000"
+- online-bba-programs no longer calls IGNOU the lower-fee option.
+
+**3. JAIN HR (sheet note J1), mba-hr-management-online-india-2026.**
+- lib/data.ts JAIN MBA feePlans lists Human Resource Management at ₹1,60,000 and the dual tracks at ₹1,75,000. The post printed ₹1,96,000 and ₹49,000 for all three HR tracks; ₹49,000 is the ₹1,96,000-tier semester fee (sheet row 18).
+- Table: "₹1,60,000 (HR Management) / ₹1,75,000 (dual tracks)", with the semester cell sent to the counsellor.
+- Both fee lists now give JAIN its own figures. JAIN is taken out of the "Upper-mid tier (₹1,89,400 to ₹2,00,000)" list, with a sentence placing it below that tier. The HR & Finance pick now reads ₹1,75,000.
+
+**4. NMIMS BBA (nmims-online-bba-review-2026, and its cell in amrita-online-bba-review-2026).**
+- ₹1,80,000 is ₹30,000 × 6, and ₹1,50,000 is ₹25,000 × 6. Both are our products; lib/data.ts lists the NMIMS BBA at ₹1,41,000. The per-semester figures ₹25,000 and ₹30,000 are sheet rows 22 and 23.
+- So the post now gives:
+  - Standard: "listed at ₹1,41,000 (₹25,000 per semester on the semester plan)"
+  - BA electives: ₹30,000 per semester, with the total from the counsellor
+- Deleted:
+  - every ₹30,000 "premium" claim
+  - the annual ₹47,000 and ₹56,400 (no source)
+  - the summed ₹1,51,200 and ₹1,81,200
+  - the "saves ₹15,000 / ₹30,000" pros item
+  - the Amrita, Symbiosis and MAHE "saves ₹9,000 / ₹15,000 premium / ₹30,000 premium" sentences
+  - "matches MAHE fee tier"
+- ₹1,200 is relabelled "admission processing fee", per sheet row 22. The Symbiosis peer cell reads "application fee".
+- The amrita-bba NMIMS cell becomes "₹1,41,000 listed / BA electives ₹30,000 per semester".
+
+**5. Supply chain superlative.** "If you need lowest semester fee" became "If you want to pay semester by semester". We hold no per-semester figure for every university in that guide, so "lowest" cannot be checked. The UU and SMU figures are unchanged.
+
+**6. Symbiosis BBA extras (symbiosis-online-bba-review-2026, and compare/symbiosis-vs-nmims-bba).**
+- Sheet row 26 lists the ₹1,000 application fee and a ₹5,000 "Registration Fees" column. The post now says both, and asks the reader to confirm with the counsellor how the ₹5,000 applies to the ₹1,65,000. Whether it sits inside or on top is still open (F7).
+- The compare pair's FAQs (pairs.ts) said "Rs 1,000 registration". They now say "application fee" and mention the ₹5,000 column.
+
+**7. Amrita NIRF category (amrita-online-bba-review-2026).**
+- lib/data.ts holds nirf 8 and nirfMgt 26. This log's Supabase reconciliation confirms both: University #8, Management #26.
+- The NIRF FAQ and Fact 2 said "top tier (top 10 university category typically)". They now state both ranks with their categories.
+- No year is added, because the Amrita record carries no nirfYear.
+
+**8. Amity NIRF (best-online-bba-colleges-india-2026).** "NIRF University rank #22 nationally" now reads "NIRF 2025 rank #22 in the University category and #49 in Management". That is lib/data.ts nirf, nirfMgt and nirfYear 2025 (verify sheet 2026-11-18). The review's "#49 management" was the Management rank, not a conflict.
+
+**9. Out-of-scope flags.**
+- amity-online-bba-review-2026: NMIMS ₹1,69,200 "Business Analytics" has no source and is removed (x3). The comparison row "Total Fee (cheapest path)" is now "Listed fee (cheapest path)", and the NMIMS cell reads "₹1,41,000 listed".
+- online-mba-karnataka-2026: the "Total fee: ₹1,41,000" paragraph is VTU. lib/data.ts carries VTU MBA fees "₹141K – ₹141K" with no total label, so the text now reads "VTU lists the online MBA fee as ₹1,41,000".
+- compare/symbiosis-vs-nmims-bba: this is FAQ text in app/compare/[pair]/pairs.ts, not a template. NMIMS now reads "lists its BBA fee as Rs 1,41,000", per the record.
+
+**10. online-mba-maharashtra-2026, University of Mumbai row: NOT DONE.** fix/c4-shivaji-mba edits the Shivaji row on the line directly above it, so any edit here conflicts with C4. Per instruction, it waits until C4 lands.
+
+**Counts.** check-blog-fees 1771 -> 1729. No slug rose.
+
+**Left over (frozen metadata, for Rishi).**
+- nmims-online-bba-review-2026: the metaDescription still says "₹1,50,000 standard or ₹1,80,000 BA electives".
+- Both Amity BBA metaDescriptions still say "₹7,877 0% EMI".
+- best-online-bba-colleges-india-2026: the Amrita "EMI ₹4,375 per month" still has no verify row.
+- amity-online-bba-review-2026: the comparison table gives NMIMS NAAC "A+", while other posts give A++. Not checked here.
+
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
 
 - **Why:** OPERATING-PLAN B4 asks for total fee, eligibility and exam mode, each with its date, above the fold on the top 10
