@@ -42197,7 +42197,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
   {
     slug: 'online-mba-maharashtra-2026',
-    updatedAt: '2026-11-27',
+    updatedAt: '2026-11-28',
     title: 'Best Online MBA Universities in Maharashtra 2026',
     h1Title: 'Best Online MBA in Maharashtra: 8 Universities Compared',
     seoTitle: 'Online MBA Maharashtra 2026: Fees ₹80K to ₹3.70L | edifyedu.in',
@@ -42258,7 +42258,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <tr><td style="padding:10px"><a href="/universities/nmims-online">NMIMS Online</a></td><td>Mumbai</td><td style="text-align:center">A++</td><td style="text-align:center">#52</td><td style="text-align:right">₹1.96L to ₹2.20L</td><td>Business Mgmt, Finance, HR, IT, Marketing, Ops and Data Sciences</td></tr>
 <tr style="background:#f8fafc"><td style="padding:10px"><a href="/universities/dr-dy-patil-vidyapeeth-online">Dr. D.Y. Patil Vidyapeeth (DPU-COL)</a></td><td>Pune</td><td style="text-align:center">A++</td><td style="text-align:center">#41</td><td style="text-align:right">₹1.89L</td><td>Project Mgmt, Blockchain, AI/ML, Finance, Marketing, HR, Digital Mktg, Analytics + 7 more</td></tr>
 <tr><td style="padding:10px"><a href="/universities/bharati-vidyapeeth-university-online">Bharati Vidyapeeth</a></td><td>Pune</td><td style="text-align:center">A++</td><td style="text-align:center">#59</td><td style="text-align:right">₹1.78L</td><td>Marketing, Finance, HR, IT, Analytics, Agribusiness, Retail, Sports, Event, Hospitality + 4 more</td></tr>
-<tr style="background:#f8fafc"><td style="padding:10px"><a href="/universities/shivaji-university-online">Shivaji University</a></td><td>Kolhapur</td><td style="text-align:center">A++</td><td style="text-align:center">#65</td><td style="text-align:right">₹90K to ₹2L</td><td>Finance, Marketing, HR, Operations, Data Science, Digital Marketing, Intl Business</td></tr>
+<tr style="background:#f8fafc"><td style="padding:10px"><a href="/universities/shivaji-university-online">Shivaji University</a></td><td>Kolhapur</td><td style="text-align:center">A++</td><td style="text-align:center">#65</td><td style="text-align:right">₹1,24,640</td><td>Finance, Marketing, HR, Operations, Data Science, Digital Marketing, Intl Business</td></tr>
 <tr><td style="padding:10px"><a href="/universities/university-of-mumbai-online">University of Mumbai</a></td><td>Mumbai</td><td style="text-align:center">A++</td><td style="text-align:center">#61</td><td style="text-align:right">₹90K to ₹2L*</td><td>Confirm with counsellor</td></tr>
 <tr style="background:#f8fafc"><td style="padding:10px"><a href="/universities/datta-meghe-university-online">Datta Meghe (DMIHER)</a></td><td>Wardha</td><td style="text-align:center">A++</td><td style="text-align:center">#49</td><td style="text-align:right">₹80K</td><td>Marketing, Finance, HR</td></tr>
 <tr><td style="padding:10px"><a href="/universities/dy-patil-university-online">D.Y. Patil University, Navi Mumbai</a></td><td>Navi Mumbai</td><td style="text-align:center">A</td><td style="text-align:center">#91</td><td style="text-align:right">₹1.75L</td><td>Sales/Marketing, HR, Healthcare, Finance, Retail, Supply Chain, Intl Business, Entrepreneurship, Digital Mktg, Data Science + 1 more</td></tr>
@@ -42310,7 +42310,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
 <h3>Shivaji University, Kolhapur</h3>
 
-<p>Shivaji University holds NAAC A++ accreditation and sits in the NIRF 2025 University rank band of 151-200. The online MBA covers 7 specialisations including Data Science and Digital Marketing alongside standard Finance, Marketing, and HR tracks. Fee range: ₹90,000 to ₹2,00,000.</p>
+<p>Shivaji University holds NAAC A++ accreditation and sits in the NIRF 2025 University rank band of 151-200. The online MBA covers 7 specialisations including Data Science and Digital Marketing alongside standard Finance, Marketing, and HR tracks. Shivaji University lists an actual fee of ₹1,24,640 for Part I and II (2026-27), with the exam and eligibility fees charged separately.</p>
 
 <p>Shivaji University is a state public university. This gives it extra weight for Maharashtra government job applications, MPSC exams, and public sector hiring where a government university brand carries recognition that private deemed universities often do not match.</p>
 

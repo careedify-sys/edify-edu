@@ -1,5 +1,42 @@
 # Fix log
 
+## 2026-11-28 · C4: Shivaji University online MBA hub unlocked on the university's own published total (branch fix/c4-shivaji-mba, not pushed)
+
+- **Why:** /universities/shivaji-university-online/mba (380 impressions, 3 months to 10 Nov) was noindexed by fees rule
+  4d: its pd.fees "₹90K – ₹200K" was the placeholder range shared with Kerala MBA and Banasthali MBA, not a price.
+  The C4 sheet (audits/verify/c4-hidden-hub-fees-2026-11-28.md, row 10) found the university's 2026-27 fee PDF on
+  online.unishivaji.ac.in, which prints its own "Actual Fee" total for Part I & II: 124640. It is the only one of the
+  12 hidden hubs checked whose university publishes a total, so it is the only one unlocked; the other 7 FOUND rows
+  are per semester, per year or per instalment and wait on Q-C4-3.
+- **Changes (lib/data.ts, Shivaji record):** programDetails.MBA.fees '₹1,24,640'; feeBreakdown.mba { list 124640,
+  listLabel 'Actual fee, Part I & II (2026-27), exam and eligibility fees extra', source: the PDF }; officialUrl
+  https://online.unishivaji.ac.in; feeVerifiedOn 2026-11-28; programFees.mba { fee: 124640 }; and a fee-only
+  UNIVERSITY_PROVENANCE entry (value '₹1,24,640', checkedOn 2026-11-28, sheet committed alongside), so the MBA page
+  prints "Fee checked 28 Nov 2026 on the university portal" and check-fee-provenance holds the value to the page.
+- **Why programFees.mba too:** with only pd.fees changed, getDisplayFee compared 124640 against the university-level
+  feeMin/feeMax 90000/200000 (itself the shared placeholder) and suppressed it by rule 4b (38% off the floor). The
+  sheet says leave feeMin/feeMax alone, so programFees.mba carries the same published figure as the reference.
+  Not a derived number.
+- **Why the label says exams are extra:** the hub FAQ template prints "Total programme fee is X", and the PDF charges
+  the exam fee and the eligibility fee (Rs 300 / 500 / 1,000) on top. The label (stat tile, fee detail) keeps the
+  figure from reading as all-inclusive. Same pattern as JSS BBA ("examination fees extra").
+- **Held back:** the 20% concession column (100640, Part I & II) is not published; who it applies to is Rishi's
+  decision (Q84 / Q-C4-2). The M.Com hub stays hidden: the 2026-27 online table lists only the MBA and M.Sc. (Maths).
+- **Placeholder ranges:** regenerated with npx tsx. "₹90K – ₹200K" now lists Kerala and Banasthali only and stays in
+  the file (ratchet), so both MBA hubs stay suppressed by 4d. Leak check against the origin/main ranges file: 0
+  fee-only indexed hubs carry an old shared range (9 content-JSON hubs carry one, unchanged, and their fee is still
+  suppressed).
+- **Index state:** shouldIndexProgrammeHub over every u.programs entry, before 118 hidden, after 117. The only change
+  is shivaji-university-online|MBA leaving the hidden set.
+- **Blog correction (lib/blog.ts, online-mba-maharashtra-2026):** the post printed Shivaji at the placeholder
+  "₹90K to ₹2L" (table) and "Fee range: ₹90,000 to ₹2,00,000" (Shivaji section). Once the hub showed the real fee,
+  check-blog-fees caught the table cell as a MISMATCH (13 -> 14). Both now carry ₹1,24,640 from the same PDF, the
+  section sentence says exam and eligibility fees are separate, and updatedAt moved to 2026-11-28. The line about
+  University of Mumbai's "₹90,000 to ₹2,00,000" range was not touched. Not fixed and out of scope: the same table gives
+  Shivaji "#65" in the NIRF column while the section text says the 151-200 band.
+- **Side effect to note:** the MBA hub's template title and description now carry the fee ("... MBA Fees 2026:
+  ₹1,24,640 ..."), as every fee-unlocked hub does. No title string was edited by hand.
+
 ## 2026-11-28 · B7b: no exam mode without a confirmed record; "from home" only for the 11 (branch fix/b7b-default-exam-mode, stacked on fix/b7-exam-mode b677143, not pushed)
 
 - **Why:** B7 deferred item (4). 111 records (143 minus 25 confirmed minus B7's 7) carry the importer default examMode 'Online' that nobody has
