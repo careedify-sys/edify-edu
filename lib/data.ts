@@ -42,6 +42,9 @@ export interface ProgramDetail {
   // Entry requirement for this programme. University.eligibility describes
   // the MBA, so non-MBA pages print only this field (B3 batch 2, 2026-11-18).
   eligibility?: string
+  // Gate-only: read by scripts/lib/blog-fee-scan.mjs, never rendered. Each
+  // figure is printed on the official programme page (B3 batch 27, 2026-11-28).
+  feeVariants?: { mode: string; amount: number; discount?: string; sourceUrl: string; checkedOn: string }[]
 }
 
 export interface UniFeature {
@@ -680,6 +683,11 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         roles: ['Sales Executive', 'Marketing Trainee', 'Business Development Executive'],
         internshipType: 'Industry project and virtual internship',
         careerOutcome: 'UGC DEB approved BBA from Amity University Online, recognised for corporate hiring.',
+        feeVariants: [
+          { mode: 'Annual Fee (per year)', amount: 63020, sourceUrl: 'https://amityonline.com/bachelor-of-business-administration-online', checkedOn: '2026-11-28' },
+          { mode: '24 Months No-Cost EMI (per month)', amount: 7877, sourceUrl: 'https://amityonline.com/bachelor-of-business-administration-online', checkedOn: '2026-11-28' },
+          { mode: 'effective fee, Annual Fee and 24 Months No-Cost EMI', amount: 189050, sourceUrl: 'https://amityonline.com/bachelor-of-business-administration-online', checkedOn: '2026-11-28' },
+        ],
       },
       'BCA': {
         specs: ['Computer Applications', 'Computer Applications – Data Science', 'Computer Applications – Financial Technology & AI'],
