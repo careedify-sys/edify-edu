@@ -17,6 +17,7 @@ import { formatUniversityDisplayName } from '@/lib/format'
 import { feePlanTableHtml, nmimsNoDistanceHtml, symbiosisDistanceAnswerHtml } from '@/lib/fee-plans'
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
 import { getUniversityCover } from '@/lib/university-covers'
+import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 
 // The phrase people type for a university's online arm, where it differs from
 // the short title name. Amity's short name is "Amity", but the searches are
@@ -109,7 +110,8 @@ export async function generateMetadata(
   const t = clampTitle(title)
   const d = clampDescription(description)
 
-  return {
+  // C04 head pins: see lib/seo/c04-head-pins.ts.
+  return applyHeadPin(`/universities/${u.id}`, {
     title: t,
     description: d,
     keywords,
@@ -131,7 +133,7 @@ export async function generateMetadata(
       images: ['https://edifyedu.in/og.webp'],
     },
     robots: { index: shouldIndexUniversity(u.id), follow: true },
-  }
+  })
 }
 
 // sameAs says "this is the same entity". It is emitted only when officialUrl is

@@ -24,7 +24,8 @@ import { pageKeywords } from '@/lib/page-keywords'
 import { resolveProgramme } from '@/lib/seo/resolve-programme'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, shouldIndexProgramme, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
+import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 import { getProgramLinks } from '@/lib/internal-links'
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
 
@@ -97,7 +98,7 @@ export async function generateMetadata(
       `${u.name} online MBA reviews`,
       `${u.abbr} online MBA`,
     ].join(', ')
-    return {
+    return applyHeadPin(`/universities/${u.id}/mba`, {
       title: otitle,
       description: override.description,
       keywords: kw,
@@ -112,7 +113,7 @@ export async function generateMetadata(
       },
       twitter: { card: 'summary_large_image', title: otitle, description: override.description, images: ['https://edifyedu.in/og.png'] },
       robots: { index: shouldIndexProgrammeHub(u, 'MBA').shouldIndex, follow: true },
-    }
+    })
   }
 
   const year = new Date().getFullYear()
@@ -155,7 +156,8 @@ export async function generateMetadata(
     ? baseDescription
     : unverifiedDescription(u.name, 'MBA')
 
-  return {
+  // C04 head pins: see lib/seo/c04-head-pins.ts.
+  return applyHeadPin(`/universities/${u.id}/mba`, {
     title,
     description,
     keywords,
@@ -182,7 +184,7 @@ export async function generateMetadata(
       images: ['https://edifyedu.in/og.png'],
     },
     robots: { index: shouldIndexProgrammeHub(u, 'MBA').shouldIndex, follow: true },
-  }
+  })
 }
 
 // ── MBA JSON-LD (EducationalOccupationalProgram + BreadcrumbList) ──
@@ -267,7 +269,8 @@ export default async function OnlineMBAPage(
   const reviewOwned = !!mbaLinks?.keywordLink && !mbaLinks.keepHubTitle
   return (
     <>
-      <MBAProgramSchema u={u} pd={pd} />
+      {/* C04: no programme JSON-LD for an MBA whose online mode is unverified. */}
+      {shouldIndexProgramme(u.id, 'MBA') && <MBAProgramSchema u={u} pd={pd} />}
       <UniProgramBody
         u={u}
         program="MBA"

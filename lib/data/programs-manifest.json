@@ -10849,30 +10849,6 @@
   },
   {
     "university_slug": "graphic-era-university-online",
-    "program": "mba",
-    "spec_slug": "operations-management",
-    "spec_name": "Operations Management"
-  },
-  {
-    "university_slug": "graphic-era-university-online",
-    "program": "mba",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "graphic-era-university-online",
-    "program": "mba",
-    "spec_slug": "digital-marketing",
-    "spec_name": "Digital Marketing"
-  },
-  {
-    "university_slug": "graphic-era-university-online",
-    "program": "mba",
-    "spec_slug": "international-business",
-    "spec_name": "International Business"
-  },
-  {
-    "university_slug": "graphic-era-university-online",
     "program": "mca",
     "spec_slug": "general",
     "spec_name": "General"
@@ -10936,30 +10912,6 @@
     "program": "mba",
     "spec_slug": "human-resource-management",
     "spec_name": "Human Resource Management"
-  },
-  {
-    "university_slug": "devi-ahilya-vishwavidyalaya-online",
-    "program": "mba",
-    "spec_slug": "operations-management",
-    "spec_name": "Operations Management"
-  },
-  {
-    "university_slug": "devi-ahilya-vishwavidyalaya-online",
-    "program": "mba",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "devi-ahilya-vishwavidyalaya-online",
-    "program": "mba",
-    "spec_slug": "digital-marketing",
-    "spec_name": "Digital Marketing"
-  },
-  {
-    "university_slug": "devi-ahilya-vishwavidyalaya-online",
-    "program": "mba",
-    "spec_slug": "international-business",
-    "spec_name": "International Business"
   },
   {
     "university_slug": "madurai-kamaraj-university-online",
@@ -11308,18 +11260,6 @@
     "program": "mba",
     "spec_slug": "operations-management",
     "spec_name": "Operations Management"
-  },
-  {
-    "university_slug": "shivaji-university-online",
-    "program": "mba",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "shivaji-university-online",
-    "program": "mba",
-    "spec_slug": "digital-marketing",
-    "spec_name": "Digital Marketing"
   },
   {
     "university_slug": "shivaji-university-online",
@@ -12205,30 +12145,6 @@
   },
   {
     "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
-    "program": "mba",
-    "spec_slug": "operations-management",
-    "spec_name": "Operations Management"
-  },
-  {
-    "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
-    "program": "mba",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
-    "program": "mba",
-    "spec_slug": "digital-marketing",
-    "spec_name": "Digital Marketing"
-  },
-  {
-    "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
-    "program": "mba",
-    "spec_slug": "international-business",
-    "spec_name": "International Business"
-  },
-  {
-    "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
     "program": "mca",
     "spec_slug": "general",
     "spec_name": "General"
@@ -12524,12 +12440,6 @@
   {
     "university_slug": "guru-jambheshwar-university-online",
     "program": "mba",
-    "spec_slug": "finance",
-    "spec_name": "Finance"
-  },
-  {
-    "university_slug": "guru-jambheshwar-university-online",
-    "program": "mba",
     "spec_slug": "marketing",
     "spec_name": "Marketing"
   },
@@ -12538,30 +12448,6 @@
     "program": "mba",
     "spec_slug": "human-resource-management",
     "spec_name": "Human Resource Management"
-  },
-  {
-    "university_slug": "guru-jambheshwar-university-online",
-    "program": "mba",
-    "spec_slug": "operations-management",
-    "spec_name": "Operations Management"
-  },
-  {
-    "university_slug": "guru-jambheshwar-university-online",
-    "program": "mba",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "guru-jambheshwar-university-online",
-    "program": "mba",
-    "spec_slug": "digital-marketing",
-    "spec_name": "Digital Marketing"
-  },
-  {
-    "university_slug": "guru-jambheshwar-university-online",
-    "program": "mba",
-    "spec_slug": "international-business",
-    "spec_name": "International Business"
   },
   {
     "university_slug": "maharshi-dayanand-university-online",

@@ -1,6 +1,7 @@
 // app/universities/[id]/mba/[spec]/page.tsx
 // University MBA Specialization Page - e.g., /universities/amity-university-online/mba/marketing
 import { notFound, redirect } from 'next/navigation'
+import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 import type { Metadata } from 'next'
 import { getUniversityById } from '@/lib/data'
 import { nirfForProgramme } from '@/lib/data-slim'
@@ -10,7 +11,7 @@ import { getTitleName, getShortTitleName, shortenSpec, clampTitle, clampTitleSpe
 import { getExactFee, formatExactFeeShort } from '@/lib/fees'
 import { pageKeywords } from '@/lib/page-keywords'
 import { naacSuffix, naacSegment, naacAccredited } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity, unverifiedDescription } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, shouldIndexProgramme, unverifiedDescription } from '@/lib/seo/mode-unverified'
 import { isSpecNoindexed } from '@/lib/seo/spec-noindex'
 import { debApprovedSentence } from '@/lib/seo/deb-basis'
 
@@ -65,7 +66,8 @@ export async function generateMetadata(
     ? baseDescription
     : unverifiedDescription(u.name, 'MBA')
 
-  return {
+  // C04 head pins: see lib/seo/c04-head-pins.ts.
+  return applyHeadPin(`/universities/${u.id}/mba/${canonicalSlug}`, {
     title,
     description,
     alternates: {
@@ -79,8 +81,8 @@ export async function generateMetadata(
       images: [{ url: '/og.webp', width: 1200, height: 630 }],
     },
     twitter: { card: 'summary_large_image', title, description },
-    robots: { index: shouldIndexUniversity(u.id) && !isSpecNoindexed(u.id, 'mba', canonicalSlug), follow: true },
-  }
+    robots: { index: shouldIndexProgramme(u.id, 'MBA') && !isSpecNoindexed(u.id, 'mba', canonicalSlug), follow: true },
+  })
 }
 
 // ── Page Component ────────────────────────────────────────────────────────────

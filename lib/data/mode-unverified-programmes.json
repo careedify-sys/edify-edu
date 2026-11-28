@@ -1,0 +1,20 @@
+{
+  "note": "Programme-level mode gate (C04, 2026-11-28). A (university, programme) pair here is a programme whose online delivery or current UGC-DEB online entitlement is not established on the university's own site and the DEB register at once. Its hub and specialisation pages render with a status note, emit noindex,follow, leave the sitemap and lose Course JSON-LD. Titles, H1s and every other programme of the university are untouched; MODE_UNVERIFIED_UNIS in lib/seo/mode-unverified.ts is the university-wide version. Read by lib/seo/mode-unverified.ts and scripts/prune-noindex-hub-urls.js. Remove an entry only with a fact-checker sheet that shows both an online-mode DEB row for the current session and the university offering the programme online.",
+  "entries": {
+    "madurai-kamaraj-university-online|MBA": {
+      "status": "Madurai Kamaraj University does not offer this MBA in online mode. The UGC-DEB register for 2026-27 lists its MBA under Open and Distance Learning only, and its online programmes do not include an MBA.",
+      "checkedOn": "2026-11-28",
+      "sheet": "audits/verify/madurai-kamaraj-university-online-mba-2026-11-28.md"
+    },
+    "devi-ahilya-vishwavidyalaya-online|MBA": {
+      "status": "Devi Ahilya Vishwavidyalaya's own site lists its online programmes as coming soon and offers the MBA in Open and Distance Learning mode only, although the UGC-DEB register lists an online MBA for 2026-27. edifyedu.in cannot confirm that this MBA is open for online admission.",
+      "checkedOn": "2026-11-28",
+      "sheet": "audits/verify/devi-ahilya-vishwavidyalaya-online-mba-2026-11-28.md"
+    },
+    "university-of-mumbai-online|MBA": {
+      "status": "The University of Mumbai does not offer an MBA in online mode or any other mode. Its MBA-equivalent is the MMS, which it offers in Open and Distance Learning mode.",
+      "checkedOn": "2026-11-28",
+      "sheet": "audits/verify/university-of-mumbai-online-mba-2026-11-28.md"
+    }
+  }
+}

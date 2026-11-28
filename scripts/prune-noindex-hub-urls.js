@@ -353,6 +353,21 @@ function is404OrRedirectByAllowlist(url) {
 
 const urls = JSON.parse(fs.readFileSync(VALID_URLS, 'utf8'))
 const before = urls.length
+
+// Invariant (d), C04 2026-11-28: a (university, programme) pair in
+// lib/data/mode-unverified-programmes.json emits noindex on its hub AND every
+// spec page beneath it (lib/seo/mode-unverified.ts shouldIndexProgramme), so
+// none of those URLs may sit in valid-urls.json. Prefix match, because the
+// spec slugs come from data.ts or the manifest and are not listed here.
+const PROGRAMME_MODE_PREFIXES = Object.keys(
+  JSON.parse(fs.readFileSync(path.join(ROOT, 'lib', 'data', 'mode-unverified-programmes.json'), 'utf8')).entries,
+).map(k => {
+  const [uniId, program] = k.split('|')
+  return `/universities/${uniId}/${progSlug(program)}`
+})
+for (const u of urls) {
+  if (PROGRAMME_MODE_PREFIXES.some(p => u === p || u.startsWith(p + '/'))) noindexHubUrls.add(u)
+}
 const removedNoindex = urls.filter(u => noindexHubUrls.has(u))
 const removed404 = urls.filter(u => !noindexHubUrls.has(u) && is404OrRedirectByAllowlist(u))
 const removed = [...removedNoindex, ...removed404]

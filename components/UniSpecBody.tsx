@@ -55,7 +55,8 @@ import RequestSyllabusCard from './RequestSyllabusCard'
 import { UniversityVideo } from './YouTubeVideo'
 import { getExactFee, formatExactFee, feeAnswerSentences } from '@/lib/fees'
 import { feeSentence, emiSentence, programmeEmiFrom, NO_PROGRAMME_EMI, programmeEligibility } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, shouldIndexProgramme } from '@/lib/seo/mode-unverified'
+import ProgrammeModeNotice from './ProgrammeModeNotice'
 import { splitParagraph } from '@/lib/split-paragraphs'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeUnknown, examUnknownLine, isExamFromHome } from '@/lib/exam-mode'
 
@@ -667,12 +668,13 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                     />
                   </div>
                   <UniHighlights u={u} program={program} cleanName={cleanName} />
+                  <ProgrammeModeNotice uniId={u.id} program={program} />
                   <SectionAbout u={u} program={program} pd={pd} cleanName={cleanName} spec={spec} />
                   <UniversityVideo ids={[u.id]} pageUrl={`https://edifyedu.in/universities/${u.id}/${programSlug}/${specSlug}`} />
                   <SectionWhoCanApply u={u} program={program} cleanName={cleanName} />
                   {/* Suppressed for mode-unverified universities: both sections
                       assert online delivery. See lib/seo/should-index.ts. */}
-                  {shouldIndexUniversity(u.id) && (
+                  {shouldIndexProgramme(u.id, program) && (
                     <>
                       <SectionClasses u={u} program={program} cleanName={cleanName} />
                       <SectionExams u={u} program={program} cleanName={cleanName} />
