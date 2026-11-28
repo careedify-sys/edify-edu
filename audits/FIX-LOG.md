@@ -1,5 +1,23 @@
 # Fix log
 
+## 2026-11-28 · Schema duration parse on the bca, mba, mca and [program] hubs (branch fix/schema-duration-parse, not pushed)
+
+- **Why:** the hub pages built Course `timeToComplete` with `pd.duration.replace(/[^0-9]/g, '')`, which strips every
+  non-digit and joins the numbers that are left. "2 Years (4 Semesters)" became P24Y, "3 Years (6 Semesters)" P36Y,
+  "3 Yrs (max 5)" P35Y and "1 Year (12 Months)" P112Y. The same page's `timeRequired` and `courseWorkload` (SchemaBlock)
+  already said P2Y or P3Y, so each affected page contradicted itself in its own JSON-LD. 911d45c fixed the BBA hub and
+  SchemaBlock inline; the other four hub files still had the old parse.
+- **What:** new lib/seo/duration.ts `durationYears(duration, fallback)` reads the first number, the rule 911d45c used.
+  The bca, mba, mca and [program] hub pages, the BBA hub and SchemaBlock now all call it, so the six copies are one.
+  Fallbacks are unchanged (3 for BBA/BCA, 2 elsewhere).
+- **Proof (next start, base 911d45c against head, all 2,150 valid-urls plus 1,014 other university x programme hub
+  URLs):** 0 status changes and 0 changes to title, meta description, robots, og/twitter title and description or
+  canonical. 39 `timeToComplete` values changed and each now equals the page's own `timeRequired` and `courseWorkload`:
+  P24Y to P2Y (20), P36Y to P3Y (13), P244Y to P2Y (3), P34Y to P3Y (1, MMU BCA), P35Y to P3Y (1, ADBU BCA, a hub not
+  in valid-urls), P112Y to P1Y (1, OP Jindal MBA, "1 Year (12 Months)"). No `timeRequired` or `courseWorkload` value
+  moved. QA had counted 20; the full crawl found 39.
+- **Not touched:** CompareClient's display-only duration sort, which is not schema.
+
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
 
 - **Why:** OPERATING-PLAN B4 asks for total fee, eligibility and exam mode, each with its date, above the fold on the top 10
