@@ -6,6 +6,7 @@ import feesData from '@/data/fees-hub-data.json'
 import { naacPhrase, programmeEmiFrom } from '@/lib/seo/display-guards'
 import { getUniversityById, type Program } from '@/lib/data'
 import { getExactFee, formatExactFeeShort, type ExactFee } from '@/lib/fees'
+import { headView, headFeeMin } from '@/lib/seo/c05-head-freeze'
 
 const BASE = 'https://edifyedu.in'
 const year = new Date().getFullYear()
@@ -25,7 +26,6 @@ const year = new Date().getFullYear()
 //
 // Counts below are safe to derive: they count rows and programme memberships,
 // not money.
-const priced = feesData.filter(u => typeof u.feeMin === 'number' && u.feeMin > 0)
 const naacAPlusPlus = feesData.filter(u => u.naac === 'A++').length
 const naacAPlus = feesData.filter(u => u.naac === 'A+').length
 
@@ -76,6 +76,17 @@ const feeCells: Record<string, FeeCell> = (() => {
 // (title freeze); it still holds because the table compares every row.
 const published = feesData.filter(u => feeCells[u.id].fee !== 'On request').length
 
+// c05 head freeze (2026-11-28, lib/seo/c05-head-freeze.ts): the title, H1 and head
+// descriptions count rows as they stood before c05, until Rishi allows a head change.
+// The lede and schema below keep the live count.
+const pricedHead = feesData.filter(u => typeof u.feeMin === 'number' && headFeeMin(u.id, u.feeMin) > 0)
+const publishedHead = feesData.filter(row => {
+  const u = headView(getUniversityById(row.id))
+  if (!u) return false
+  const progs = (row.programs as string[]).includes('MBA') ? ['MBA'] : (row.programs as string[])
+  return progs.some(p => formatExactFeeShort(getExactFee(u, p as Program)) != null)
+}).length
+
 const programCounts = (() => {
   const counts: Record<string, number> = {}
   for (const u of feesData) for (const p of (u.programs || [])) counts[p] = (counts[p] || 0) + 1
@@ -87,8 +98,8 @@ const programCounts = (() => {
 // position 7 under a 79-character "Online University Fees" title that never
 // said MBA. The table is MBA-led but lists every university, hence "& Degree".
 export const metadata: Metadata = {
-  title: { absolute: `Online MBA & Degree Fees ${year}: ${priced.length} Universities Compared` },
-  description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities in one table, with a published total fee for ${published}. Filter by programme and region. Fees are indicative.`,
+  title: { absolute: `Online MBA & Degree Fees ${year}: ${pricedHead.length} Universities Compared` },
+  description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities in one table, with a published total fee for ${publishedHead}. Filter by programme and region. Fees are indicative.`,
   keywords: [
     'online mba fees india 2026',
     'online degree fees comparison',
@@ -103,8 +114,8 @@ export const metadata: Metadata = {
   ].join(', '),
   alternates: { canonical: `${BASE}/fees` },
   openGraph: {
-    title: `Online MBA & Degree Fees ${year}: ${priced.length} Universities Compared`,
-    description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities, with a published total fee for ${published}. Fees are indicative.`,
+    title: `Online MBA & Degree Fees ${year}: ${pricedHead.length} Universities Compared`,
+    description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities, with a published total fee for ${publishedHead}. Fees are indicative.`,
     url: `${BASE}/fees`,
     type: 'website',
     siteName: 'edifyedu.in',
@@ -113,7 +124,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: `Online MBA & Degree Fees ${year} | edifyedu.in`,
-    description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities, with a published total fee for ${published}. Fees are indicative.`,
+    description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities, with a published total fee for ${publishedHead}. Fees are indicative.`,
   },
   robots: { index: true, follow: true },
 }
@@ -225,7 +236,7 @@ export default function FeesPage() {
         <div className="bg-white border-b border-border">
           <div className="max-w-7xl mx-auto px-4 py-8 md:py-10">
             <h1 className="font-display text-2xl md:text-3xl font-bold text-navy mb-2">
-              Online MBA &amp; Degree Fees {year}: {priced.length} Universities Compared
+              Online MBA &amp; Degree Fees {year}: {pricedHead.length} Universities Compared
             </h1>
             <p className="text-ink-2 text-sm md:text-base max-w-2xl">
               Published total fee for <strong>{published}</strong> of {feesData.length} UGC-DEB approved universities; the rest show "On request".

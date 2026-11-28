@@ -1,4 +1,5 @@
 // app/universities/[id]/[program]/[spec]/page.tsx
+import { headView } from '@/lib/seo/c05-head-freeze'
 import { notFound, redirect, permanentRedirect } from 'next/navigation'
 import type { Metadata } from 'next'
 import { UNIVERSITIES, getUniversityById, specSlug as getSpecSlug, specName as getSpecName } from '@/lib/data'
@@ -24,7 +25,9 @@ export async function generateMetadata(
   { params }: { params: Promise<{ id: string; program: string; spec: string }> }
 ): Promise<Metadata> {
   const { id, program: programSlug, spec: specSlug } = await params
-  const u = getUniversityById(id)
+  const uReal = getUniversityById(id)
+  // Head reads the pre-c05 NAAC, city and MBA fee (lib/seo/c05-head-freeze.ts); robots read the real record.
+  const u = headView(uReal)
   const program = PM[programSlug?.toLowerCase()]
   // Soft-404 fix (2026-08-29): notFound() here, not a noindex title. This route
   // sits under app/universities/[id]/loading.tsx, so by the time the page

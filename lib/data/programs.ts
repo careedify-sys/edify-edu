@@ -212,6 +212,16 @@ const WITHDRAWN_SPEC_NAMES: Record<string, string> = {
   'jain-university-online|mba|ai-for-marketing': 'AI for Marketing',
   'jain-university-online|mba|ai-for-human-resources': 'AI for Human Resources',
   'jain-university-online|mba|ai-for-international-finance': 'AI for International Finance',
+  // c05 (2026-11-28): SAGE names none of these on any page and the DEB register has
+  // none of them (audits/verify/sage-university-online-mba-2026-11-28.md). Unlike the
+  // JAIN rows above, their URLs 301 to the MBA hub (next.config.js).
+  'sage-university-online|mba|finance': 'Finance',
+  'sage-university-online|mba|marketing': 'Marketing',
+  'sage-university-online|mba|human-resource-management': 'Human Resource Management',
+  'sage-university-online|mba|operations-management': 'Operations Management',
+  'sage-university-online|mba|data-science': 'Data Science',
+  'sage-university-online|mba|digital-marketing': 'Digital Marketing',
+  'sage-university-online|mba|international-business': 'International Business',
 }
 
 /**

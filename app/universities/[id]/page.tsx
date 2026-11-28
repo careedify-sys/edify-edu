@@ -1,5 +1,6 @@
 // app/universities/[id]/page.tsx
 // ✅ Server Component — enables SSG, per-page metadata, and optimal Lighthouse scores
+import { headView } from '@/lib/seo/c05-head-freeze'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { UNIVERSITIES, getUniversityById } from '@/lib/data'
@@ -40,7 +41,9 @@ export async function generateMetadata(
 ): Promise<Metadata> {
   const resolvedParams = params instanceof Promise ? await params : params
   const { id } = resolvedParams
-  const u = getUniversityById(id)
+  const uReal = getUniversityById(id)
+  // Head reads the pre-c05 NAAC, city and MBA fee (lib/seo/c05-head-freeze.ts); robots read the real record.
+  const u = headView(uReal)
 
   if (!u) {
     return { title: 'University Not Found' }

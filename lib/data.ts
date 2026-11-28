@@ -9573,8 +9573,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 60000,
-    feeMax: 150000,
+    // c05: 60000-150000 was the MBA placeholder range, read on no SAGE page.
+    feeMin: 0,
+    feeMax: 0,
     emiFrom: 0,
     eligibility: '50% in graduation',
     eligibilityPct: 50,
@@ -9625,13 +9626,17 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'M.Com from SAGE University advances commerce careers in finance, tax and audit.',
       },
       'MBA': {
-        specs: ['Finance', 'Marketing', 'Human Resource Management', 'Operations Management', 'Data Science', 'Digital Marketing', 'International Business'],
-        fees: '\u20b960K \u2013 \u20b9150K',
+        // c05 (2026-11-28, audits/verify/sage-university-online-mba-2026-11-28.md): none of the seven
+        // names was on any SAGE page or on the DEB register, so they were removed and
+        // their URLs 301 to the MBA hub (next.config.js). No spec is added: the register's
+        // titles would be new pages, which the content freeze forbids.
+        specs: [],
+        fees: 'Not published',
         duration: '2 Years',
         roles: ['Business Manager','Strategy Consultant','Operations Lead','Business Analyst','Product Manager'],
         avgSalary: '',
-        topCompanies: ['TCS','Infosys','Wipro','HDFC Bank','Deloitte','Amazon'],
-        internshipType: 'Virtual industry project',
+        topCompanies: [],
+        internshipType: 'Not published',
         careerOutcome: 'MBA from SAGE University is UGC DEB approved and valid for corporate hiring and government roles across India.',
       }
 
@@ -9709,8 +9714,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 66000,
     feeMax: 66000,
     emiFrom: 0,
-    eligibility: "Varies by program (10+2 for UG, Graduation for PG)",
-    eligibilityPct: 40,
+    // c05 (audits/verify/ignou-online-mba-2026-11-28.md): MBAOL eligibility as printed.
+    eligibility: "Bachelor's degree of minimum 3 years with at least 50% marks (45% for reserved category)",
+    eligibilityPct: 50,
     tagline: "Central government open university; valid for all govt jobs and PSU recruitment",
     description: "Indira Gandhi National Open University (IGNOU) is the world's largest open university and a Central Government institution established in 1985. NAAC A++ accredited with 67+ regional centres across India. Online programs are fully valid for government jobs, PSU recruitment, and higher education admissions.",
     forWho: ['Working professionals seeking affordable PG degrees', 'Students in remote areas with limited campus access', 'Government job aspirants needing a valid degree'],
@@ -9723,7 +9729,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         duration: '2 Yrs',
         roles: ['Business Analyst', 'Management Trainee', 'Operations Manager', 'Marketing Executive', 'HR Executive'],
         avgSalary: '',
-        topCompanies: ['TCS', 'Infosys', 'Wipro', 'HDFC Bank', 'ICICI Bank', 'Reliance', 'Accenture', 'Government Departments'],
+        topCompanies: [],
         internshipType: 'Industry project / practical work',
         careerOutcome: 'IGNOU MBA is valid for all private and government sector jobs. UGC DEB approved and NAAC A++ accredited.',
       },
@@ -9792,6 +9798,10 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'choudhary-charan-singh-university-online',
+    // c05 (audits/verify/choudhary-charan-singh-university-online-mba-2026-11-28.md): CDOE site, linked from
+    // ccsuniversity.ac.in. MBA totals Rs 54,200 and Rs 66,200 read there, unchanged.
+    officialUrl: 'https://www.ccsuniversitycdoe.com',
+    feeVerifiedOn: '2026-11-28',
     logo: '/logos/university_logos/choudhary-charan-singh-university-online.webp',
     name: 'Choudhary Charan Singh University Online',
     abbr: 'CCSU',
@@ -9799,9 +9809,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     state: 'Uttar Pradesh',
     region: 'North',
     nirf: 999,
-    naac: '',
+    naac: 'A++',
     ugc: true,
-    approvals: ['UGC DEB'],
+    approvals: ['UGC DEB', 'NAAC A++'],
     uniType: 'state-public',
     examMode: 'Online',
     govtRecognised: true,
@@ -9810,8 +9820,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMax: 69200,
     emiFrom: 0,
     programFees: { mba: { fee: 54200 }, mca: { fee: 62200 }, bba: { fee: 69200 }, mcom: { fee: 32200 } },
-    eligibility: 'Graduation in any discipline for PG programmes, 10+2 for UG programmes',
-    eligibilityPct: 0,
+    eligibility: "Bachelor's or master's degree in any discipline with 45% aggregate (5% relaxation for SC/ST)",
+    eligibilityPct: 45,
     tagline: 'Uttar Pradesh state university with online degrees from ₹28,200 total',
     description: 'Choudhary Charan Singh University is a state university in Meerut, Uttar Pradesh, listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it 12 programmes for online delivery. Fees are among the lowest of any state university offering online degrees: an MA costs ₹28,200 for the full two years and the BBA ₹69,200 for three, with the registration fee, exam fee and course fee all included in those totals. The MBA is offered in Marketing, HR and Finance at ₹54,200, and in Hospital Administration at ₹66,200. All fees are indicative and change between intakes, so confirm the current figure with the university before you pay, and confirm entitlement for your admission year at deb.ugc.ac.in.',
     forWho: ['Working professionals in western Uttar Pradesh and Delhi NCR who want a low-cost state-university degree', 'Candidates targeting government roles that require a UGC-entitled degree', 'Applicants who want an MBA in Hospital Administration, which few state universities offer online', 'Students who want a wide choice of MA subjects at a single low fee'],
@@ -9884,16 +9894,20 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
 
   {
     id: 'pt-sundarlal-sharma-open-university-online',
+    // c05 (audits/verify/pt-sundarlal-sharma-open-university-online-mba-2026-11-28.md): online MBA page on the
+    // university's own domain. It prints four semester fees and no total, so no MBA
+    // fee is set (Q85).
+    officialUrl: 'https://www.pssou.ac.in',
     logo: '/logos/university_logos/pt-sundarlal-sharma-open-university-online.webp',
     name: 'Pt. Sundarlal Sharma (Open) University Online',
     abbr: 'PSSOU',
-    city: '',
+    city: 'Bilaspur',
     state: 'Chhattisgarh',
     region: 'Central',
     nirf: 999,
-    naac: '',
+    naac: 'A+',
     ugc: true,
-    approvals: ['UGC DEB'],
+    approvals: ['UGC DEB', 'NAAC A+'],
     uniType: 'open',
     examMode: 'Online',
     govtRecognised: true,
@@ -9901,8 +9915,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
-    eligibility: 'Graduation in any discipline for PG programmes, 10+2 for UG programmes',
-    eligibilityPct: 0,
+    eligibility: "Bachelor's degree with 50% marks",
+    eligibilityPct: 50,
     tagline: 'Chhattisgarh state open university, UGC-DEB entitled for 12 programmes',
     description: 'Pt. Sundarlal Sharma (Open) University is the state open university of Chhattisgarh, listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it 12 programmes. Ten of those are listed on this page. The other two, Bachelor and Master of Library and Information Science, are granted but are not among the degree types this site compares. Fees for the current intake are not published on this page yet. Confirm entitlement for your admission year and programme at deb.ugc.ac.in before you enrol.',
     forWho: ['Learners in Chhattisgarh wanting a state open university degree', 'Candidates targeting government roles that require a UGC-entitled degree', 'Students who want an MA in Hindi, Sanskrit or Sociology online'],
@@ -9964,6 +9978,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'university-of-calicut-online',
+    // c05 (audits/verify/university-of-calicut-online-mba-2026-11-28.md): CDOE site, linked from uoc.ac.in.
+    // The prospectus prints semester components and no total, so no MBA fee is set (Q85).
+    officialUrl: 'https://cdoe.uoc.ac.in',
     logo: '/logos/university_logos/university-of-calicut-online.webp',
     name: 'University of Calicut Online',
     abbr: 'UOC',
@@ -9971,9 +9988,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     state: 'Kerala',
     region: 'South',
     nirf: 999,
-    naac: '',
+    naac: 'A+',
     ugc: true,
-    approvals: ['UGC DEB'],
+    approvals: ['UGC DEB', 'NAAC A+'],
     uniType: 'state-public',
     examMode: 'Online',
     govtRecognised: true,
@@ -9981,8 +9998,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
-    eligibility: 'Graduation in any discipline for PG programmes, 10+2 for UG programmes',
-    eligibilityPct: 0,
+    eligibility: "Bachelor's degree with not less than 50% aggregate marks; relaxation for SC/ST, OBC and other categories as per university rules. The rank list uses degree marks plus a CAT, CMAT, KMAT or equivalent score where the applicant has one",
+    eligibilityPct: 50,
     tagline: 'Kerala state university, UGC-DEB entitled with four-year honours BA degrees',
     description: 'University of Calicut is a state university in Kerala listed in the UGC Distance Education Bureau recognition list of August 2026, updated in September 2026, which grants it ten programmes for online delivery. Both BA grants are four-year honours degrees rather than the usual three-year BA, and the September update adds a four-year B.Com (Hons). The M.Com grant is specifically Finance and the MBA grant is specifically Human Resource Management, so no general variant of either is offered here. Fees for the current intake are not published on this page yet. Confirm entitlement for your admission year and programme at deb.ugc.ac.in before you enrol.',
     forWho: ['Learners in Kerala wanting a state-university degree online', 'Candidates who want a four-year honours BA that supports direct PhD eligibility routes', 'Applicants targeting an MA in Arabic language and literature, which few universities offer online'],
@@ -10034,16 +10051,26 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'dr-br-ambedkar-university-online',
+    // c05 (audits/verify/dr-br-ambedkar-university-online-mba-2026-11-28.md): DBRAU CDOE, linked from
+    // dbrau.ac.in. "Total Program Fee Rs. 48,500" for the MBA and for the MBA in
+    // Tourism and Travel Management, tuition, exam and registration included
+    // (Rs 24,500 in year 1, Rs 24,000 in year 2 as printed).
+    officialUrl: 'https://www.dbrauagracdoe.com',
+    feeVerifiedOn: '2026-11-28',
+    programFees: { mba: { fee: 48500 } },
+    feeBreakdown: {
+      mba: { list: 48500, listLabel: 'total programme fee, tuition, examination and registration included', source: 'https://www.dbrauagracdoe.com/online-mba.html, read 2026-11-28' },
+    },
     logo: '/logos/university_logos/dr-br-ambedkar-university-online.webp',
     name: 'Dr. B.R. Ambedkar University Online',
     abbr: 'DBRAU',
-    city: '',
+    city: 'Agra',
     state: 'Uttar Pradesh',
     region: 'North',
     nirf: 999,
-    naac: '',
+    naac: 'A+',
     ugc: true,
-    approvals: ['UGC DEB'],
+    approvals: ['UGC DEB', 'NAAC A+'],
     uniType: 'state-public',
     examMode: 'Online',
     govtRecognised: true,
@@ -10051,17 +10078,17 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
-    eligibility: 'Graduation in any discipline for PG programmes, 10+2 for UG programmes',
-    eligibilityPct: 0,
+    eligibility: 'Graduation in any stream from a recognised university with at least 45% aggregate (40% for SC, ST and OBC)',
+    eligibilityPct: 45,
     tagline: 'Uttar Pradesh state university, UGC-DEB entitled across seven degree types',
-    description: 'Dr. B.R. Ambedkar University is a state university in Uttar Pradesh listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it eight programmes for online delivery. The grant spans seven degree types and includes an MBA in Travel and Tourism Management alongside the general MBA. Fees for the current intake are not published on this page yet. Confirm entitlement for your admission year and programme at deb.ugc.ac.in before you enrol.',
+    description: 'Dr. B.R. Ambedkar University is a state university in Uttar Pradesh listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it eight programmes for online delivery. The grant spans seven degree types and includes an MBA in Travel and Tourism Management alongside the general MBA. The MBA fee is shown on the MBA page. Fees for the other programmes are not published on this page yet. Confirm entitlement for your admission year and programme at deb.ugc.ac.in before you enrol.',
     forWho: ['Working professionals in Uttar Pradesh wanting a state-university degree', 'Candidates targeting government roles that require a UGC-entitled degree', 'Applicants who want an MBA in travel and tourism, which few universities offer online'],
-    notFor: ['Applicants who need a published fee before shortlisting', 'Candidates who want a private-university placement cell'],
+    notFor: ['Candidates who want a private-university placement cell'],
     programs: ['MBA', 'MCA', 'BBA', 'BCA', 'B.Com', 'M.Com', 'MA'],
     programDetails: {
       'MBA': {
         specs: ['General', 'Travel and Tourism Management'],
-        fees: 'Not published',
+        fees: '₹48,500',
         duration: '2 Years',
         roles: ['Business Manager', 'Operations Executive', 'Tourism Manager', 'Business Analyst'],
         avgSalary: '',
@@ -10134,6 +10161,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'mohan-babu-university-online',
+    // c05 (audits/verify/mohan-babu-university-online-mba-2026-11-28.md): MBU CDOE, linked from mbu.asia.
+    // No online MBA fee is printed there.
+    officialUrl: 'https://mbuonline.asia',
     logo: '/logos/university_logos/mohan-babu-university-online.webp',
     name: 'Mohan Babu University Online',
     abbr: 'MBU',
@@ -10156,7 +10186,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     tagline: 'Andhra Pradesh private university, UGC-DEB entitled across five core degrees',
     description: 'Mohan Babu University is a private university in Andhra Pradesh listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it five programmes for online delivery. The grant covers the five core degrees most online applicants compare, B.Com, BBA, BCA, MBA and MCA, each granted as a general programme rather than a named specialisation. Fees for the current intake are not published on this page yet. Confirm entitlement for your admission year and programme at deb.ugc.ac.in before you enrol.',
     forWho: ['Working professionals in Andhra Pradesh and Telangana', 'Applicants who want the standard commerce, management and computing degrees from one university', 'Candidates targeting government roles that require a UGC-entitled degree'],
-    notFor: ['Applicants who need a published fee before shortlisting', 'Candidates who want a named MBA specialisation, since the grant is general only'],
+    notFor: ['Applicants who need a published fee before shortlisting'],
     programs: ['MBA', 'MCA', 'BBA', 'BCA', 'B.Com'],
     programDetails: {
       'MBA': {
@@ -10214,16 +10244,20 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'sri-venkateswara-university-online',
+    // c05 (audits/verify/sri-venkateswara-university-online-mba-2026-11-28.md): svuonline.in, linked from
+    // svuniversity.edu.in and svucdoe.ac.in. Its MBA page calls Rs 62,000 both the total
+    // and the yearly tuition, so no fee is set until that is settled.
+    officialUrl: 'https://www.svuonline.in',
     logo: '/logos/university_logos/sri-venkateswara-university-online.webp',
     name: 'Sri Venkateswara University Online',
     abbr: 'SVU',
-    city: '',
+    city: 'Tirupati',
     state: 'Andhra Pradesh',
     region: 'South',
     nirf: 999,
-    naac: '',
+    naac: 'A+',
     ugc: true,
-    approvals: ['UGC DEB'],
+    approvals: ['UGC DEB', 'NAAC A+'],
     uniType: 'state-public',
     examMode: 'Online',
     govtRecognised: true,
@@ -10284,16 +10318,40 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'swami-rama-himalayan-university-online',
+    // c05 (audits/verify/swami-rama-himalayan-university-online-mba-2026-11-28.md): srhuonline.com, linked
+    // from srhu.edu.in. Indian students: "Total Regular Fee ₹ 75,000", yearly payment
+    // Rs 71,000, one-time payment Rs 69,000, each printed. The fee page's "Quick
+    // Comparison" row (Rs 37,500 regular a year) contradicts its own table and is not used.
+    officialUrl: 'https://srhuonline.com',
+    feeVerifiedOn: '2026-11-28',
+    programFees: { mba: { fee: 75000 } },
+    feeBreakdown: {
+      mba: {
+        list: 75000,
+        listLabel: 'total regular fee, Indian students',
+        modes: [
+          { amount: 75000, label: 'regular fee, paid by semester' },
+          { amount: 71000, label: 'paid yearly' },
+          { amount: 69000, label: 'paid in one go' },
+        ],
+        source: 'https://srhuonline.com/fee-structure.html and /mba-ol.html, read 2026-11-28',
+      },
+    },
+    feeExtras: {
+      mba: [{ label: 'Supplementary examination fee', amount: 1000, per: 'per course, if applicable' }],
+      source: 'https://srhuonline.com/mba-ol.html, read 2026-11-28',
+      checkedOn: '2026-11-28',
+    },
     logo: '/logos/university_logos/swami-rama-himalayan-university-online.webp',
     name: 'Swami Rama Himalayan University Online',
     abbr: 'SRHU',
-    city: '',
+    city: 'Dehradun',
     state: 'Uttarakhand',
     region: 'North',
     nirf: 999,
-    naac: '',
+    naac: 'A+',
     ugc: true,
-    approvals: ['UGC DEB'],
+    approvals: ['UGC DEB', 'NAAC A+'],
     uniType: 'private',
     examMode: 'Online',
     govtRecognised: true,
@@ -10301,17 +10359,17 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
-    eligibility: 'Graduation in any discipline for PG programmes, 10+2 for UG programmes',
-    eligibilityPct: 0,
+    eligibility: "Graduation in any discipline with at least 50% marks (45% for reserved categories), or CA, CS, ICWA or CMA; with 2 years' work experience, a bachelor's degree in any discipline",
+    eligibilityPct: 50,
     tagline: 'Uttarakhand private university with four-year undergraduate degrees',
-    description: 'Swami Rama Himalayan University is a private university in Uttarakhand listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it five programmes for online delivery. All three undergraduate grants are four-year degrees rather than the usual three, and the B.Com and BBA are specifically Honours. A four-year undergraduate degree matters for postgraduate and doctoral eligibility routes under the current framework. Fees for the current intake are not published on this page yet. Confirm entitlement for your admission year and programme at deb.ugc.ac.in before you enrol.',
+    description: 'Swami Rama Himalayan University is a private university in Uttarakhand listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it five programmes for online delivery. All three undergraduate grants are four-year degrees rather than the usual three, and the B.Com and BBA are specifically Honours. A four-year undergraduate degree matters for postgraduate and doctoral eligibility routes under the current framework. The MBA fee is shown on the MBA page. Fees for the other programmes are not published on this page yet. Confirm entitlement for your admission year and programme at deb.ugc.ac.in before you enrol.',
     forWho: ['School leavers who want a four-year honours undergraduate degree online', 'Candidates planning a research or doctoral route where a four-year UG helps', 'Working professionals in Uttarakhand and the wider north'],
-    notFor: ['Applicants who need a published fee before shortlisting', 'Candidates who want to finish an undergraduate degree in three years'],
+    notFor: ['Candidates who want to finish an undergraduate degree in three years'],
     programs: ['MBA', 'MCA', 'BBA', 'BCA', 'B.Com'],
     programDetails: {
       'MBA': {
         specs: ['General'],
-        fees: 'Not published',
+        fees: '₹75,000',
         duration: '2 Years',
         roles: ['Business Manager', 'Operations Executive', 'Business Analyst', 'Marketing Manager'],
         avgSalary: '',
@@ -10364,16 +10422,25 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'central-university-tamil-nadu-online',
+    // c05 (audits/verify/central-university-tamil-nadu-online-mba-2026-11-28.md): cutnonline.in, linked from
+    // cutn.ac.in. "Total program fee: ₹81,454 (Indian students)"; the exam fee is
+    // announced at registration and sits outside that total.
+    officialUrl: 'https://www.cutnonline.in',
+    feeVerifiedOn: '2026-11-28',
+    programFees: { mba: { fee: 81454 } },
+    feeBreakdown: {
+      mba: { list: 81454, listLabel: 'total programme fee, Indian students; the exam fee is announced at registration', source: 'https://www.cutnonline.in/online-mba, read 2026-11-28' },
+    },
     logo: '/logos/university_logos/central-university-tamil-nadu-online.webp',
     name: 'Central University of Tamil Nadu Online',
     abbr: 'CUTN',
-    city: '',
+    city: 'Tiruvarur',
     state: 'Tamil Nadu',
     region: 'South',
     nirf: 999,
-    naac: '',
+    naac: 'A+',
     ugc: true,
-    approvals: ['UGC DEB', 'Central University'],
+    approvals: ['UGC DEB', 'NAAC A+', 'Central University'],
     uniType: 'central',
     examMode: 'Online',
     govtRecognised: true,
@@ -10381,17 +10448,17 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
-    eligibility: 'Graduation in any discipline',
-    eligibilityPct: 0,
+    eligibility: "Bachelor's degree from a recognised university with at least 50% marks (45% for OBC-NCL and EWS, 40% for SC, ST and PwD)",
+    eligibilityPct: 50,
     tagline: 'Central university in Tamil Nadu, UGC-DEB entitled for postgraduate study',
-    description: 'Central University of Tamil Nadu is a central university listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it four programmes for online delivery. Central universities are established by an Act of Parliament and funded directly by the union government, which is a different standing from the state and private universities that make up most of this list. Every programme in the grant is postgraduate, so there is no undergraduate route here. Fees for the current intake are not published on this page yet. Confirm entitlement for your admission year and programme at deb.ugc.ac.in before you enrol.',
+    description: 'Central University of Tamil Nadu is a central university listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it four programmes for online delivery. Central universities are established by an Act of Parliament and funded directly by the union government, which is a different standing from the state and private universities that make up most of this list. Every programme in the grant is postgraduate, so there is no undergraduate route here. The MBA fee is shown on the MBA page. Fees for the other programmes are not published on this page yet. Confirm entitlement for your admission year and programme at deb.ugc.ac.in before you enrol.',
     forWho: ['Graduates who specifically want a central university degree', 'Candidates targeting NET eligibility through an MA or M.Com', 'Applicants who want an MA in Hindi from a southern central university'],
-    notFor: ['School leavers, since the grant carries no undergraduate programme', 'Applicants who need a published fee before shortlisting'],
+    notFor: ['School leavers, since the grant carries no undergraduate programme'],
     programs: ['MBA', 'M.Com', 'MA'],
     programDetails: {
       'MBA': {
         specs: ['General'],
-        fees: 'Not published',
+        fees: '₹81,454',
         duration: '2 Years',
         roles: ['Business Manager', 'Operations Executive', 'Business Analyst', 'Administrative Officer'],
         avgSalary: '',
@@ -10790,10 +10857,15 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'bennett-university-online',
+    // c05 (audits/verify/bennett-university-online-mba-2026-11-28.md): bennettonline.com,
+    // linked from bennett.edu.in. Bennett is a major: Rishi sets its fees himself
+    // (rule of 28 Nov), so the portal's MBA fee is listed in FIX-LOG, not applied here.
+    // NAAC A+ (r469) is held too: Supabase has no Bennett record to agree with it.
+    officialUrl: 'https://www.bennettonline.com',
     logo: '/logos/university_logos/bennett-university-online.webp',
     name: 'Bennett University Online',
     abbr: 'BENNETT',
-    city: '',
+    city: 'Greater Noida',
     state: 'Uttar Pradesh',
     region: 'North',
     nirf: 999,
@@ -10807,12 +10879,12 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
-    eligibility: 'Graduation in any discipline for the MBA, 10+2 for the BBA',
-    eligibilityPct: 0,
+    eligibility: 'Graduate with minimum 50% marks',
+    eligibilityPct: 50,
     tagline: 'Uttar Pradesh private university, entitled for management degrees only',
-    description: 'Bennett University is a private university in Uttar Pradesh listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it two programmes for online delivery: a BBA and an MBA. The grant is management only, with no computing or commerce degree in it, so this is a narrow entitlement rather than a full catalogue. Both are granted as general programmes with no named specialisation. Fees for the current intake are not published on this page yet. Confirm entitlement for your admission year and programme at deb.ugc.ac.in before you enrol.',
+    description: 'Bennett University is a private university in Uttar Pradesh listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it two programmes for online delivery: a BBA and an MBA. The grant is management only, with no computing or commerce degree in it, so this is a narrow entitlement rather than a full catalogue. Both are granted under their plain titles on the register, and the online MBA page of the university lists named specialisations. Fees for the current intake are not published on this page yet. Confirm entitlement for your admission year and programme at deb.ugc.ac.in before you enrol.',
     forWho: ['Applicants who want a management degree specifically, at either undergraduate or postgraduate level', 'Working professionals in Delhi NCR and western Uttar Pradesh', 'Candidates progressing from a BBA to an MBA at the same university'],
-    notFor: ['Applicants wanting computing or commerce degrees, which this grant does not cover', 'Applicants who need a published fee before shortlisting', 'Candidates who want a named MBA specialisation, since the grant is general only'],
+    notFor: ['Applicants wanting computing or commerce degrees, which this grant does not cover', 'Applicants who need a published fee before shortlisting'],
     programs: ['MBA', 'BBA'],
     programDetails: {
       'MBA': {
@@ -10890,16 +10962,34 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'atlas-skilltech-university-online',
+    // c05 (audits/verify/atlas-skilltech-university-online-mba-2026-11-28.md): atlasonline.edu.in, linked from
+    // atlasuniversity.edu.in. Rs 62,500 a semester, total Rs 2,50,000. Registration
+    // Rs 1,000 is "over and above the tuition fees"; first-attempt exams included,
+    // Rs 400 a paper for re-attempts.
+    officialUrl: 'https://atlasonline.edu.in',
+    feeVerifiedOn: '2026-11-28',
+    programFees: { mba: { fee: 250000 } },
+    feeBreakdown: {
+      mba: { list: 250000, listLabel: 'total tuition fee, first-attempt exams included', perSemester: { list: 62500, listLabel: 'per semester' }, source: 'https://atlasonline.edu.in/online-mba, read 2026-11-28' },
+    },
+    feeExtras: {
+      mba: [
+        { label: 'Registration fee', amount: 1000, per: 'one-time, non-refundable' },
+        { label: 'Re-attempt examination fee', amount: 400, per: 'per paper' },
+      ],
+      source: 'https://atlasonline.edu.in/online-mba, read 2026-11-28',
+      checkedOn: '2026-11-28',
+    },
     logo: '/logos/university_logos/atlas-skilltech-university-online.svg',
     name: 'Atlas SkillTech University Online',
     abbr: 'ATLAS',
-    city: '',
+    city: 'Mumbai',
     state: 'Maharashtra',
     region: 'West',
     nirf: 999,
-    naac: '',
+    naac: 'A',
     ugc: true,
-    approvals: ['UGC DEB'],
+    approvals: ['UGC DEB', 'NAAC A'],
     uniType: 'private',
     examMode: 'Online',
     govtRecognised: true,
@@ -10907,17 +10997,17 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
-    eligibility: 'Graduation in any discipline for the MBA, 10+2 for the BBA',
-    eligibilityPct: 0,
+    eligibility: 'Recognised undergraduate degree with minimum 50% aggregate',
+    eligibilityPct: 50,
     tagline: 'Maharashtra private university, management degrees from the August 2026 intake',
-    description: 'Atlas SkillTech University is a private university in Maharashtra listed in the UGC Distance Education Bureau addendum of August 2026, which grants it two programmes for online delivery: a BBA and an MBA, both general. The grant is management only, with no computing or commerce degree in it. Recognition runs from the 2026-27 academic session beginning August 2026 to 2030-31, covering intakes up to January-February 2031 only, so it opens on a future intake rather than the current cycle. Fees for the current intake are not published on this page yet. Confirm entitlement for your admission year and programme at deb.ugc.ac.in before you enrol.',
+    description: 'Atlas SkillTech University is a private university in Maharashtra listed in the UGC Distance Education Bureau addendum of August 2026, which grants it two programmes for online delivery: a BBA and an MBA, both general. The grant is management only, with no computing or commerce degree in it. Recognition runs from the 2026-27 academic session beginning August 2026 to 2030-31, covering intakes up to January-February 2031 only, so it opens on a future intake rather than the current cycle. The MBA fee is shown on the MBA page. Fees for the other programmes are not published on this page yet. Confirm entitlement for your admission year and programme at deb.ugc.ac.in before you enrol.',
     forWho: ['Applicants targeting the August 2026 intake or later', 'Working professionals in Mumbai and across Maharashtra', 'Candidates who want a general management degree without a forced specialisation'],
-    notFor: ['Applicants who need to start before the August 2026 intake', 'Applicants wanting computing or commerce degrees, which this grant does not cover', 'Applicants who need a published fee before shortlisting'],
+    notFor: ['Applicants who need to start before the August 2026 intake', 'Applicants wanting computing or commerce degrees, which this grant does not cover', 'Applicants who need a published BBA fee before shortlisting'],
     programs: ['MBA', 'BBA'],
     programDetails: {
       'MBA': {
         specs: ['General'],
-        fees: 'Not published',
+        fees: '₹2,50,000',
         duration: '2 Years',
         roles: ['Business Manager', 'Operations Executive', 'Business Analyst', 'Marketing Manager'],
         avgSalary: '',
@@ -11024,16 +11114,19 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'bml-munjal-university-online',
+    // c05 (audits/verify/bml-munjal-university-online-mba-2026-11-28.md): bmuonline.org, linked from
+    // bmu.edu.in. No online MBA fee or eligibility is printed there.
+    officialUrl: 'https://bmuonline.org',
     logo: '/logos/university_logos/bml-munjal-university-online.webp',
     name: 'BML Munjal University Online',
     abbr: 'BMU',
-    city: '',
+    city: 'Gurugram',
     state: 'Haryana',
     region: 'North',
     nirf: 999,
-    naac: '',
+    naac: 'A',
     ugc: true,
-    approvals: ['UGC DEB'],
+    approvals: ['UGC DEB', 'NAAC A'],
     uniType: 'private',
     examMode: 'Online',
     govtRecognised: true,
@@ -11088,6 +11181,8 @@ export const PROGRAM_META: Record<string, { icon: string; desc: string; duration
 const DEB_REGISTER = 'https://deb.ugc.ac.in/Home/HEI_Prog_List'
 const NAAC_LIST = 'https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx'
 const NIRF_UNIVERSITY_2025 = 'https://www.nirfindia.org/Rankings/2025/UniversityRanking.html'
+const C05 = '2026-11-28'
+const c05sheet = (id: string) => `audits/verify/${id}-mba-2026-11-28.md`
 const deb2627 = (sheet: string): FactProvenance & { session: string } =>
   ({ value: 'Online', sourceUrl: DEB_REGISTER, checkedOn: '2026-11-18', session: '2026-27', sheet })
 
@@ -11136,6 +11231,31 @@ export const UNIVERSITY_PROVENANCE: Record<string, UniProvenance> = {
     deb: deb2627('audits/verify/shoolini-university-online-2026-11-18.md'),
     naac: { value: 'A+', sourceUrl: NAAC_LIST, checkedOn: '2026-11-18', session: 'Cycle 2, declared 2024-11-21', sheet: 'audits/verify/shoolini-university-online-2026-11-18.md' },
     nirf: { value: 'University #69', sourceUrl: NIRF_UNIVERSITY_2025, checkedOn: '2026-11-18', session: '2025', sheet: 'audits/verify/shoolini-university-online-2026-11-18.md' },
+  },
+  // c05 (2026-11-28): MBA sweep sheets audits/verify/<id>-mba-2026-11-28.md. DEB rows
+  // from the register fetched that day; NAAC rows from the 14-08-2025 list (row numbers
+  // in each sheet, matching audits/naac-audit-2026-11-19.md). None of these ids has a
+  // Supabase record (scripts/lib/supabase-uni-map.mjs ABSENT, or no May 2026 row). Only
+  // the four non-major universities with a published MBA total are here: a provenance record needs a fee.
+  'dr-br-ambedkar-university-online': {
+    fee: { value: '₹48,500', sourceUrl: 'https://www.dbrauagracdoe.com/online-mba.html', checkedOn: C05, sheet: c05sheet('dr-br-ambedkar-university-online') },
+    deb: { value: 'Online', sourceUrl: DEB_REGISTER, checkedOn: C05, session: '2026-27', sheet: c05sheet('dr-br-ambedkar-university-online') },
+    naac: { value: 'A+', sourceUrl: NAAC_LIST, checkedOn: C05, session: 'Cycle 3, declared 2024-11-08', sheet: c05sheet('dr-br-ambedkar-university-online') },
+  },
+  'swami-rama-himalayan-university-online': {
+    fee: { value: '₹75,000 regular fee, paid by semester; ₹71,000 paid yearly; ₹69,000 paid in one go', sourceUrl: 'https://srhuonline.com/fee-structure.html', checkedOn: C05, sheet: c05sheet('swami-rama-himalayan-university-online') },
+    deb: { value: 'Online', sourceUrl: DEB_REGISTER, checkedOn: C05, session: '2026-27', sheet: c05sheet('swami-rama-himalayan-university-online') },
+    naac: { value: 'A+', sourceUrl: NAAC_LIST, checkedOn: C05, session: 'Cycle 1, declared 2024-10-18', sheet: c05sheet('swami-rama-himalayan-university-online') },
+  },
+  'central-university-tamil-nadu-online': {
+    fee: { value: '₹81,454', sourceUrl: 'https://www.cutnonline.in/online-mba', checkedOn: C05, sheet: c05sheet('central-university-tamil-nadu-online') },
+    deb: { value: 'Online', sourceUrl: DEB_REGISTER, checkedOn: C05, session: '2026-27', sheet: c05sheet('central-university-tamil-nadu-online') },
+    naac: { value: 'A+', sourceUrl: NAAC_LIST, checkedOn: C05, session: 'Cycle 2, declared 2024-05-23', sheet: c05sheet('central-university-tamil-nadu-online') },
+  },
+  'atlas-skilltech-university-online': {
+    fee: { value: '₹2,50,000', sourceUrl: 'https://atlasonline.edu.in/online-mba', checkedOn: C05, sheet: c05sheet('atlas-skilltech-university-online') },
+    deb: { value: 'Online', sourceUrl: DEB_REGISTER, checkedOn: C05, session: '2026-27', sheet: c05sheet('atlas-skilltech-university-online') },
+    naac: { value: 'A', sourceUrl: NAAC_LIST, checkedOn: C05, session: 'Cycle 1, declared 2025-08-08', sheet: c05sheet('atlas-skilltech-university-online') },
   },
 }
 

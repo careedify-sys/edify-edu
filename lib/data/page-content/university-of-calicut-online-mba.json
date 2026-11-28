@@ -2,7 +2,7 @@
   "uniSlug": "university-of-calicut-online",
   "program": "mba",
   "sections": {
-    "tldr": "TL;DR: University of Calicut Online MBA at a glance. Newly recognised, listed in the UGC Distance Education Bureau recognition list of August 2026. State university in Kerala. The grant names one specialisation: Human Resource Management. Duration 2 Years. The fee for the current intake is not published here yet, so request it before you apply.",
+    "tldr": "TL;DR: University of Calicut Online MBA at a glance. Newly recognised, listed in the UGC Distance Education Bureau recognition list of August 2026. State university in Kerala. The grant names one specialisation: Human Resource Management. Duration 2 Years. The university publishes its fee semester by semester rather than as one total, so ask our counsellor for the current figures before you apply.",
     "ugcDeb": "University of Calicut is listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it 9 programmes for online delivery. Master of Business Administration is one of them. Under UGC rules, an online degree from an entitled university counts the same as a regular one for jobs, government recruitment and further study. Entitlement is granted intake by intake and programme by programme, so confirm the current position for your admission year at deb.ugc.ac.in rather than relying on any page, including this one.",
     "redFlags": [
       "No fee is published on this page. Any figure quoted to you by a third party should be confirmed in writing with the university before you pay.",
@@ -16,7 +16,7 @@
       },
       {
         "question": "What does the University of Calicut online MBA cost?",
-        "answer": "The fee for the current intake is not published on this page yet. The approval is recent, and the university has not published a fee we can verify. Request the current fee structure in writing before you apply, and treat any figure from a third party with caution."
+        "answer": "The university publishes its online MBA fee semester by semester rather than as one programme total, so this page does not show a total. Ask our counsellor for the current semester-wise figures, and confirm them in writing with the university before you pay."
       },
       {
         "question": "What specialisations are available?",
@@ -35,6 +35,7 @@
   "metadata": {
     "generatedAt": "2026-08-29",
     "source": "audits/ugc-deb-2026-08, UGC-DEB August 2026 recognition list and addendum",
-    "note": "No fee on record. Fee sections are deliberately absent and the page routes to the counsellor form."
+    "note": "University prints per-semester fees only; no total is set (Q85, c05 2026-11-28).",
+    "c05": "audits/verify/university-of-calicut-online-mba-2026-11-28.md"
   }
 }
