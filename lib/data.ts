@@ -10879,7 +10879,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
-    eligibility: 'Graduate with minimum 50% marks',
+    eligibility: 'Graduate with minimum 50%',
     eligibilityPct: 50,
     tagline: 'Uttar Pradesh private university, entitled for management degrees only',
     description: 'Bennett University is a private university in Uttar Pradesh listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it two programmes for online delivery: a BBA and an MBA. The grant is management only, with no computing or commerce degree in it, so this is a narrow entitlement rather than a full catalogue. Both are granted under their plain titles on the register, and the online MBA page of the university lists named specialisations. Fees for the current intake are not published on this page yet. Confirm entitlement for your admission year and programme at deb.ugc.ac.in before you enrol.',
