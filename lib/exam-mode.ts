@@ -48,6 +48,8 @@ export const CONFIRMED_EXAM_MODE: Readonly<Record<string, University['examMode']
   // audits/verify/dayananda-sagar-university-online-2026-11-18.md (row M6,
   // MATCH) reads "Online Examination" on https://dsuonline.com/online-mba/ and a
   // "Remote Proctored Online Examination" document on its mandatory disclosures.
+  // 2026-11-28: re-read, still "Online Examination"; dsuonline.com is now
+  // confirmed as DSU's portal (Q80, audits/verify/dsu-official-2026-11-28.md).
   'dayananda-sagar-university-online': 'Online',
 }
 

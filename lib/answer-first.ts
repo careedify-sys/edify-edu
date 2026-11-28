@@ -3,10 +3,12 @@
 // B4 (2026-11-28). The answer-first block at the top of an MBA hub: total fee,
 // eligibility and exam mode, each with the date it was checked. Scope: the ten
 // Phase B queue universities (audits/queue-ranking-2026-11-16.md, "Recommended
-// top 10") minus DSU and ACU, which stay out until Q80 and Q81 are answered:
-// with no dated fee the block would say "Ask our counsellor" right above the
-// stat grid's fee, and DSU's source site is unconfirmed (QA F2, F3). Every value comes from a dated source; a row without one prints the
-// counsellor line, never a default.
+// top 10") minus ACU, which stays out until Q81 is answered: with no dated fee
+// the block would say "Ask our counsellor" right above the stat grid's fee (QA
+// F2). DSU was out for the same reason plus an unconfirmed portal (F3) and came
+// back on 2026-11-28 when Q80 was answered and its MBA page was re-read
+// (audits/verify/dsu-official-2026-11-28.md). Every value comes from a dated
+// source; a row without one prints the counsellor line, never a default.
 // - Fee: University.provenance.fee (B1, lib/data.ts UNIVERSITY_PROVENANCE).
 // - Eligibility: the M3 row of the university's 18 Nov verify sheet, held here
 //   because lib/data.ts eligibility strings are older and some are templated.
@@ -22,12 +24,17 @@ export const ANSWER_FIRST_IDS: readonly string[] = [
   'bits-pilani-work-integrated-online',
   'galgotias-university-online',
   'jain-university-online',
+  'dayananda-sagar-university-online',
   'symbiosis-university-online',
   'dr-dy-patil-vidyapeeth-online',
   'amity-university-online',
   'uttaranchal-university-online',
   'shoolini-university-online',
 ]
+
+/** DSU's facts come from the 28 Nov re-read, not its 18 Nov sheet. */
+const DSU_SHEET = 'audits/verify/dsu-official-2026-11-28.md'
+const DSU_DATE = '2026-11-28'
 
 /**
  * Fee label and suffix where the sheet says the figure is not the total. JAIN
@@ -46,7 +53,7 @@ const D = '2026-11-18'
 /**
  * Online MBA eligibility as each sheet's M3 row records it from the portal.
  * BITS keeps the sheet's wording verbatim (QA F1: no condition dropped). DSU
- * and ACU are out of scope until Q80 and Q81 (see ANSWER_FIRST_IDS).
+ * is its 28 Nov row. ACU is out of scope until Q81 (see ANSWER_FIRST_IDS).
  */
 const ELIGIBILITY: Record<string, DatedFact> = {
   'bits-pilani-work-integrated-online': { value: 'B.E./B.Tech./M.Sc./Integrated First Degree, or a 3-year UG degree in Maths, Statistics, Science, Economics, Commerce or Business Management; minimum 60% aggregate; work experience 1 year (B.E./B.Tech./M.Sc.) or 2 years (3-year degree); must be employed when applying; 3-year degree holders need Maths or Statistics at school level or above', checkedOn: D, sheet: sheet('bits-pilani-work-integrated-online') },
@@ -56,14 +63,17 @@ const ELIGIBILITY: Record<string, DatedFact> = {
   'dr-dy-patil-vidyapeeth-online': { value: 'Bachelor\'s degree in any discipline with at least 50% aggregate (45% for reserved categories); no work experience required', checkedOn: D, sheet: sheet('dr-dy-patil-vidyapeeth-online') },
   'amity-university-online': { value: 'Graduation in any discipline with at least 40% marks; below 40%, an admission test is required', checkedOn: D, sheet: sheet('amity-university-online') },
   'uttaranchal-university-online': { value: 'Bachelor\'s degree of at least 3 years with 50% marks (45% for reserved categories)', checkedOn: D, sheet: sheet('uttaranchal-university-online') },
-  'shoolini-university-online': { value: 'Bachelor\'s degree of at least 3 years with 50% marks (45% reserved category, 60% international students)', checkedOn: D, sheet: sheet('shoolini-university-online') },}
+  'shoolini-university-online': { value: 'Bachelor\'s degree of at least 3 years with 50% marks (45% reserved category, 60% international students)', checkedOn: D, sheet: sheet('shoolini-university-online') },
+  'dayananda-sagar-university-online': { value: 'Bachelor\'s degree of at least 3 years with not less than 50% aggregate in all years (relaxation up to 45% for SC/ST/OBC)', checkedOn: DSU_DATE, sheet: DSU_SHEET },
+}
 
 /** The M6 (exam mode) check date, for the universities whose tier states a mode. */
 const EXAM_MODE_CHECKED: Record<string, DatedFact> = Object.fromEntries(
   ['bits-pilani-work-integrated-online', 'galgotias-university-online', 'jain-university-online',
     'symbiosis-university-online', 'dr-dy-patil-vidyapeeth-online',
     'amity-university-online', 'uttaranchal-university-online']
-    .map(id => [id, { value: 'M6', checkedOn: D, sheet: sheet(id) }]),
+    .map(id => [id, { value: 'M6', checkedOn: D, sheet: sheet(id) }])
+    .concat([['dayananda-sagar-university-online', { value: 'Online Examination', checkedOn: DSU_DATE, sheet: DSU_SHEET }]]),
 )
 
 export const ASK_COUNSELLOR = 'Ask our counsellor'

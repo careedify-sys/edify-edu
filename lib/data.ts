@@ -853,8 +853,11 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     id: 'dayananda-sagar-university-online',
     // B3 (2026-11-18): MBA fee table, application fee, CIA:SEE weighting and
     // electives read from dsuonline.com. audits/verify/dayananda-sagar-university-online-2026-11-18.md
+    // 2026-11-28: dsuonline.com confirmed as DSU's own portal (www.dsu.edu.in
+    // links its "Online Degree Programs" to it; Q80) and the MBA fee table
+    // re-read row for row. audits/verify/dsu-official-2026-11-28.md
     officialUrl: 'https://dsuonline.com',
-    feeVerifiedOn: '2026-11-18',
+    feeVerifiedOn: '2026-11-28',
     // Every line below is printed by DSU; the published Rs 1,30,000 is DSU's own
     // total, not a sum made here. The exam and processing fees sit inside the
     // semester amounts. The Rs 1,000 application fee is a separate admission step.
@@ -873,7 +876,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         ],
         extras: [{ label: 'Application fee (non-refundable)', amount: 1000, per: 'one-time' }],
         notes: ['The application fee is paid at the application step and is not part of the total fees. DSU publishes no EMI figure for the MBA.'],
-        source: 'dsuonline.com/online-mba/, read 2026-11-18', checkedOn: '2026-11-18',
+        source: 'dsuonline.com/online-mba/, read 2026-11-28', checkedOn: '2026-11-28',
       }],
     },
     // B3: DSU home-page FAQ, CIA and SEE weighted 30:70.
@@ -11080,9 +11083,12 @@ export const PROGRAM_META: Record<string, { icon: string; desc: string; duration
 
 // B1 provenance (2026-11-28). Phase B queue universities only, values copied
 // from the 18 Nov verify sheets, which record a portal read of each figure on
-// that date. A fact with no dated check is left out, never guessed. Gaps:
-// dayananda-sagar-university-online (Q80, portal domain unverified) and
+// that date. A fact with no dated check is left out, never guessed. Gap:
 // adichunchanagiri-university-online (Q81, payable MBA total unclear, Q31).
+// DSU joined 2026-11-28 once Q80 was answered: its fee is today's portal read
+// (audits/verify/dsu-official-2026-11-28.md); deb and naac are the 18 Nov
+// regulator reads, which never depended on the portal domain. DSU holds no
+// NIRF rank, so it has no nirf entry.
 // Amity has no naac entry: AUUP is absent from NAAC's valid list (Q24). BITS
 // has no deb entry: it has no DEB register rows. See check-fee-provenance.
 const DEB_REGISTER = 'https://deb.ugc.ac.in/Home/HEI_Prog_List'
@@ -11108,6 +11114,11 @@ export const UNIVERSITY_PROVENANCE: Record<string, UniProvenance> = {
     deb: deb2627('audits/verify/jain-university-online-2026-11-18.md'),
     naac: { value: 'A++', sourceUrl: NAAC_LIST, checkedOn: '2026-11-18', session: 'Cycle 2, declared 2021-12-06', sheet: 'audits/verify/jain-university-online-2026-11-18.md' },
     nirf: { value: 'University #62, Management #73', sourceUrl: NIRF_UNIVERSITY_2025, alsoSourceUrls: ['https://www.nirfindia.org/Rankings/2025/ManagementRanking.html'], checkedOn: '2026-11-18', session: '2025', sheet: 'audits/verify/jain-university-online-2026-11-18.md' },
+  },
+  'dayananda-sagar-university-online': {
+    fee: { value: '₹1,30,000', sourceUrl: 'https://dsuonline.com/online-mba', checkedOn: '2026-11-28', sheet: 'audits/verify/dsu-official-2026-11-28.md' },
+    deb: deb2627('audits/verify/dayananda-sagar-university-online-2026-11-18.md'),
+    naac: { value: 'A+', sourceUrl: NAAC_LIST, checkedOn: '2026-11-18', session: 'Cycle 1, declared 2024-03-21', sheet: 'audits/verify/dayananda-sagar-university-online-2026-11-18.md' },
   },
   'symbiosis-university-online': {
     fee: { value: '₹3,15,000–₹3,70,000', sourceUrl: 'https://ssodl.edu.in/ug-pg-fees', checkedOn: '2026-11-18', sheet: 'audits/verify/symbiosis-university-online-2026-11-18.md' },
