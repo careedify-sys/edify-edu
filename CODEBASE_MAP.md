@@ -234,6 +234,7 @@ when it has neither a page-content JSON nor a resolvable fee. Helper:
 | Add a new university | `lib/data.ts` → add to `UNIVERSITIES[]`, then `data/fees-hub-data.json` |
 | Fix a spec page title or meta | `app/universities/[id]/mba/[spec]/page.tsx` → `generateMetadata()` |
 | Add/edit rich spec page content | `lib/data/page-content/{uni-id}-{prog}-{spec}.json` |
+| Add official-site profile sections (USPs, learning, career, faculty, recognitions, hub highlights) | `data/university-profiles/{uni-id}.json`, read by `lib/university-profiles.ts`, gated by `scripts/check-university-profiles.mjs` |
 | Fix noindex on a spec page | Check `lib/data/page-content/` — if JSON missing, page is always noindexed |
 | Add a blog CTA | `lib/university-blog-cta.ts` or `components/blog-cta/` |
 | Edit navbar links | `components/Navbar.tsx` (desktop ~line 355, mobile ~line 493) |

@@ -17,6 +17,7 @@ import { formatUniversityDisplayName } from '@/lib/format'
 import { feePlanTableHtml, nmimsNoDistanceHtml, symbiosisDistanceAnswerHtml } from '@/lib/fee-plans'
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
 import { getUniversityCover } from '@/lib/university-covers'
+import { getUniversityProfile, profileHasUniversitySections } from '@/lib/university-profiles'
 
 // The phrase people type for a university's online arm, where it differs from
 // the short title name. Amity's short name is "Amity", but the searches are
@@ -241,6 +242,12 @@ export default async function UniversityPage(
     notFound()
   }
 
+  // Official-site profile. Passed only when it has something to render, so a
+  // university without a file gets byte-identical props (no "profile":null in
+  // the RSC payload).
+  const profile = getUniversityProfile(university.id)
+  const profileProp = profile && profileHasUniversitySections(profile) ? { profile } : {}
+
   return (
     <>
       <UniversitySchema u={university} />
@@ -262,6 +269,7 @@ export default async function UniversityPage(
         )]))}
         firstHand={resolveFirstHand(university)}
         cover={getUniversityCover(university.id)}
+        {...profileProp}
         specHrefs={Object.fromEntries(university.programs.flatMap(p => {
           // Same slug derivation as the chips in UniversityPageClient.
           const progSlug = p.toLowerCase().replace(/\./g, '')

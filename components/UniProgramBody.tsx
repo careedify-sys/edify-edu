@@ -10,6 +10,8 @@ import { getShortUniversityName } from '@/lib/format'
 import { COUPONS } from '@/lib/coupons'
 import type { Program } from '@/lib/data'
 import { getPageContent } from '@/lib/data/page-content'
+import { getUniversityProfile, getProgrammeProfile } from '@/lib/university-profiles'
+import { ProgrammeProfileSections } from './UniversityProfileSections'
 import { getExactFee, formatExactFee, feeAnswerSentences, isLabelledFee, FEE_COUNSELLOR_LINE } from '@/lib/fees'
 import { nirfForProgramme } from '@/lib/data-slim'
 import type { PageContent } from '@/lib/data/page-content-schema'
@@ -149,6 +151,10 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   // other university and programme renders exactly as before.
   const fh = program === 'MBA' ? resolveFirstHand(u) : undefined
   const s = content?.sections
+  // Official-site programme data (data/university-profiles/<id>.json,
+  // programmes[KEY]). null for every hub without a file, which renders as before.
+  const profProg = getProgrammeProfile(u.id, program)
+  const profDate = profProg ? getUniversityProfile(u.id)!.checkedOnText : ''
   const programBlogLinks = getProgramLinks(u.id, program.toLowerCase())
 
   // Internal-link mesh (2026-08-23). Both helpers gate on valid-urls.json, so
@@ -369,6 +375,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
 
               {/* §3C Highlights. Renders only for universities with `highlights`. */}
               <UniHighlights u={u} program={program} cleanName={cleanName} />
+              {profProg && <ProgrammeProfileSections prog={profProg} part="highlights" program={program} name={cleanName} checkedOnText={profDate} />}
 
               {/* §4 About */}
               <div id="about">
@@ -429,6 +436,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               ) : (
                 <RequestSyllabusCard uniId={u.id} uniName={cleanName} program={program} />
               )}
+              {profProg && <ProgrammeProfileSections prog={profProg} part="curriculum" program={program} name={cleanName} checkedOnText={profDate} />}
 
               {/* §10 Fees (skipped when already shown above) */}
               {!feeProminent && (
@@ -483,6 +491,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                 {fh
                   ? <FirstHandMbaSections fh={fh} part="placements" />
                   : <SectionPlacements pd={pd} cleanName={cleanName} program={program} />}
+                {profProg && profProg.careerSupport.length > 0 && <div className="mt-6"><ProgrammeProfileSections prog={profProg} part="career" program={program} name={cleanName} checkedOnText={profDate} /></div>}
               </div>
 
               {/* §14b Beyond Admission and §15 Top Hirers. Hidden on first-hand

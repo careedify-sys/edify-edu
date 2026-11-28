@@ -34,6 +34,8 @@ import { debBasis } from '@/lib/seo/deb-basis'
 import { programmeEligibility } from '@/lib/seo/display-guards'
 import { feeCheckedLine, debSessionLine } from '@/lib/provenance'
 import UniversityCover from '@/components/UniversityCover'
+import { UniversityProfileSections } from '@/components/UniversityProfileSections'
+import type { ResolvedUniversityProfile } from '@/lib/university-profiles'
 import type { UniversityCover as UniversityCoverData } from '@/lib/university-covers'
 
 const progSlug = (p: Program) => p.toLowerCase().replace(/\s+/g,'-').replace(/[^a-z0-9-]/g,'')
@@ -86,9 +88,11 @@ interface Props {
   peerFees?: Partial<Record<Program, Record<string, string | null>>>
   /** Campus photo for the hero (lib/university-covers.ts), or null when none. */
   cover?: UniversityCoverData | null
+  /** Official-site profile (data/university-profiles/). Absent for most universities. */
+  profile?: ResolvedUniversityProfile
 }
 
-export default function UniversityPageClient({ university: u, linkableProgrammes, verifyHref, programSchema, specHrefs, answerHtml, feePlanHtml, firstHand: fh, peerFees, cover }: Props) {
+export default function UniversityPageClient({ university: u, linkableProgrammes, verifyHref, programSchema, specHrefs, answerHtml, feePlanHtml, firstHand: fh, peerFees, cover, profile }: Props) {
   const [enquiryOpen, setEnquiryOpen] = useState(false)
   const [activeProgram, setActiveProgram] = useState<Program | null>(null)
   const [compareList, setCompareList] = useState<string[]>([])
@@ -491,6 +495,10 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                   ) : null}
                 </div>
               </section>
+
+              {/* Official-site profile: USPs, learning, career support, faculty,
+                  recognitions (data/university-profiles/). Nothing without a file. */}
+              {profile && <UniversityProfileSections profile={profile} name={cleanName} />}
 
               {/* Our video review (lib/videos.ts) */}
               <UniversityVideo ids={[u.id]} pageUrl={`https://edifyedu.in/universities/${u.id}`} />

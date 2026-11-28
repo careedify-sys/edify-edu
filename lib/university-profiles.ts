@@ -1,0 +1,326 @@
+// lib/university-profiles.ts
+//
+// Official-site profile data for /universities/{id} and its programme hubs.
+//
+// Source files: data/university-profiles/<id>.json. Each one is a reviewed copy
+// of a scraper sheet in audits/verify/profiles/<id>.json (schema: the 28 Nov
+// 2026 profile scrape brief) plus an optional `copy` object of short prose
+// paragraphs: { intro, usps, learning, career, faculty }.
+//
+// With no file for a university, getUniversityProfile() returns null and every
+// page renders exactly as it did before this module existed.
+//
+// Read at build time with fs, like lib/data/page-content.ts. Server-only: the
+// profile page and UniProgramBody call it and pass the result down as props.
+//
+// Validation is deliberately lossy. The page must never print a fee from this
+// data (fees are hand-set in lib/data.ts and lib/fee-plans.ts), so any item
+// whose text looks like a fee is dropped, as is any item with no source URL.
+// scripts/check-university-profiles.mjs runs the same validator and BLOCKS a
+// commit that would rely on the dropping, so a dropped item is a data bug to
+// fix, not a silent feature.
+import fs from 'fs'
+import path from 'path'
+
+// ── Raw schema (what the scraper and reviewer write) ──────────────────────────
+
+export interface ProfileSourced { value?: string | null; source?: string | null }
+export interface ProfileClaim { claim?: string | null; excerpt?: string | null; source?: string | null; kind?: string | null }
+export interface ProfilePerson { name?: string | null; designation?: string | null; qualification?: string | null; area?: string | null; programme?: string | null; source?: string | null }
+export interface ProfileRecognition { name?: string | null; value?: string | null; source?: string | null; regulatorCheck?: string | null }
+export interface ProfilePartner { name?: string | null; what?: string | null; source?: string | null }
+export interface ProfileProgramme {
+  pageUrl?: string | null
+  highlights?: ProfileClaim[] | null
+  curriculum?: ProfileClaim[] | null
+  eligibility?: ProfileSourced | null
+  duration?: ProfileSourced | null
+  examMode?: ProfileSourced | null
+  careerSupport?: ProfileClaim[] | null
+}
+export interface ProfileCopy { intro?: string | null; usps?: string | null; learning?: string | null; career?: string | null; faculty?: string | null }
+
+export interface RawUniversityProfile {
+  id: string
+  checkedOn: string
+  officialSite?: string | null
+  onlinePortal?: string | null
+  portalOfficialEvidence?: string | null
+  established?: ProfileSourced | null
+  type?: ProfileSourced | null
+  campus?: { city?: string | null; state?: string | null; source?: string | null } | null
+  leadership?: ProfilePerson[] | null
+  faculty?: ProfilePerson[] | null
+  learning?: ProfileClaim[] | null
+  careerSupport?: ProfileClaim[] | null
+  usps?: ProfileClaim[] | null
+  recognitions?: ProfileRecognition[] | null
+  partners?: ProfilePartner[] | null
+  programmes?: Record<string, ProfileProgramme> | null
+  blocked?: unknown
+  conflictsWithOurSite?: unknown
+  notes?: string | null
+  copy?: ProfileCopy | null
+}
+
+// ── Resolved shape (what the pages render). Plain JSON, safe to pass to a client component.
+
+export interface ResolvedClaim { text: string; universityClaim: boolean; source: string }
+export interface ResolvedPerson { name: string; designation: string | null; qualification: string | null; area: string | null; source: string }
+export interface ResolvedRecognition { name: string; value: string | null; source: string }
+export interface ResolvedPartner { name: string; what: string | null; source: string }
+export interface ResolvedProgramme { highlights: ResolvedClaim[]; curriculum: ResolvedClaim[]; careerSupport: ResolvedClaim[]; sourceDomains: string[] }
+export interface ResolvedCopy { intro: string | null; usps: string | null; learning: string | null; career: string | null; faculty: string | null }
+
+export interface ResolvedUniversityProfile {
+  id: string
+  checkedOn: string
+  checkedOnText: string
+  usps: ResolvedClaim[]
+  learning: ResolvedClaim[]
+  careerSupport: ResolvedClaim[]
+  people: ResolvedPerson[]
+  recognitions: ResolvedRecognition[]
+  partners: ResolvedPartner[]
+  programmes: Record<string, ResolvedProgramme>
+  copy: ResolvedCopy
+  /** Source domains behind the university-level sections, plain text. */
+  sourceDomains: string[]
+}
+
+// ── Rules ─────────────────────────────────────────────────────────────────────
+
+// A fee in any of the forms the site has seen: a ₹ or Rs or INR amount, a lakh
+// figure, or the words fee, EMI, instalment, payment plan. Salary-looking lakh
+// figures are dropped too; that is the safe side for an unreviewed number.
+const FEE_RE = /₹|\bRs\.?\s*\d|\bINR\s*\d|\d\s*(?:lakhs?|lacs?|L)\b|\bfees?\b|\bEMIs?\b|\binstal+ments?\b|\bpayment plans?\b/i
+// No visible links to official sites: a URL or bare domain in rendered text.
+// Three or more characters before the dot so "B.Com" and "M.Com" are not domains.
+const URL_RE = /https?:\/\/|www\.|\b[a-z0-9-]{3,}\.(?:com|in|edu|org|net)(?:\.in)?\b/i
+// House style.
+const EM_DASH_RE = /\u2014/
+const FILLER_RE = /\b(delve|comprehensive|testament|pivotal|landscape|navigate|robust|holistic|seamless|synergy|unlock|showcase|journey|realm)\b|in today's rapidly evolving|it is important to note|in conclusion/i
+// NAAC, NIRF and UGC-DEB already render from lib/data.ts (the Supabase-checked
+// record) in ApprovalBadges. A second, scraped copy on the same page can only
+// disagree with it, so those recognitions are never rendered from here.
+const REGULATOR_NAME_RE = /\b(NAAC|NIRF|UGC|DEB)\b/i
+
+export type ProfileProblem = { path: string; reason: string }
+
+function isSource(s: unknown): s is string {
+  return typeof s === 'string' && /^https?:\/\/[^\s/]+\.[^\s/]+/i.test(s.trim())
+}
+
+function textProblem(t: string): string | null {
+  if (FEE_RE.test(t)) return 'looks like a fee (₹/Rs/INR/lakh amount or fee/EMI/instalment wording)'
+  if (URL_RE.test(t)) return 'contains a URL or domain'
+  if (EM_DASH_RE.test(t)) return 'contains an em dash'
+  if (FILLER_RE.test(t)) return 'contains a house-style filler word'
+  return null
+}
+
+function clean(s: unknown): string | null {
+  if (typeof s !== 'string') return null
+  const t = s.replace(/\s+/g, ' ').trim()
+  return t ? t : null
+}
+
+export function sourceDomain(url: string): string | null {
+  try { return new URL(url).host.toLowerCase().replace(/^www\./, '') } catch { return null }
+}
+
+function domainsOf(sources: string[]): string[] {
+  return Array.from(new Set(sources.map(sourceDomain).filter((d): d is string => !!d))).sort()
+}
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
+function dateText(iso: string): string | null {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso)
+  if (!m) return null
+  const mo = Number(m[2])
+  if (mo < 1 || mo > 12) return null
+  return `${Number(m[3])} ${MONTHS[mo - 1]} ${m[1]}`
+}
+
+/** Digits in a career claim make it a number the university states about itself. */
+function isUniversityClaim(kind: unknown, text: string): boolean {
+  return kind === 'university-claim' || /\d/.test(text)
+}
+
+function claims(list: unknown, at: string, problems: ProfileProblem[], max = 8): ResolvedClaim[] {
+  if (list == null) return []
+  if (!Array.isArray(list)) { problems.push({ path: at, reason: 'not an array' }); return [] }
+  const out: ResolvedClaim[] = []
+  list.forEach((it: ProfileClaim, i) => {
+    const p = `${at}[${i}]`
+    const text = clean(it?.claim)
+    if (!text) { problems.push({ path: p, reason: 'empty claim' }); return }
+    if (!isSource(it?.source)) { problems.push({ path: p, reason: 'no source URL' }); return }
+    // The excerpt is never rendered, but a fee in it means the item is about a fee.
+    const bad = textProblem(text) ?? (clean(it?.excerpt) && FEE_RE.test(clean(it.excerpt)!) ? 'excerpt looks like a fee' : null)
+    if (bad) { problems.push({ path: p, reason: bad }); return }
+    out.push({ text, universityClaim: isUniversityClaim(it?.kind, text), source: it.source!.trim() })
+  })
+  if (out.length > max) problems.push({ path: at, reason: `more than ${max} items` })
+  return out.slice(0, max)
+}
+
+function people(list: unknown, at: string, problems: ProfileProblem[]): ResolvedPerson[] {
+  if (list == null) return []
+  if (!Array.isArray(list)) { problems.push({ path: at, reason: 'not an array' }); return [] }
+  const out: ResolvedPerson[] = []
+  list.forEach((it: ProfilePerson, i) => {
+    const p = `${at}[${i}]`
+    const name = clean(it?.name)
+    if (!name) { problems.push({ path: p, reason: 'empty name' }); return }
+    if (!isSource(it?.source)) { problems.push({ path: p, reason: 'no source URL' }); return }
+    const fields = { designation: clean(it?.designation), qualification: clean(it?.qualification), area: clean(it?.area) }
+    const bad = [name, ...Object.values(fields)].map(v => (v ? textProblem(v) : null)).find(Boolean)
+    if (bad) { problems.push({ path: p, reason: bad }); return }
+    out.push({ name, ...fields, source: it.source!.trim() })
+  })
+  return out
+}
+
+/**
+ * Validate a raw profile. Returns the renderable profile (invalid items dropped)
+ * and every problem found. The check script fails on any problem; the loader
+ * renders the cleaned profile and logs the problems.
+ */
+export function validateUniversityProfile(raw: unknown, expectedId?: string): { profile: ResolvedUniversityProfile | null; problems: ProfileProblem[] } {
+  const problems: ProfileProblem[] = []
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return { profile: null, problems: [{ path: '$', reason: 'not an object' }] }
+  const r = raw as RawUniversityProfile
+  if (typeof r.id !== 'string' || !r.id) problems.push({ path: 'id', reason: 'missing' })
+  else if (expectedId && r.id !== expectedId) problems.push({ path: 'id', reason: `"${r.id}" does not match file name "${expectedId}"` })
+  const checkedOnText = typeof r.checkedOn === 'string' ? dateText(r.checkedOn) : null
+  if (!checkedOnText) problems.push({ path: 'checkedOn', reason: 'missing or not YYYY-MM-DD' })
+  if (problems.length) return { profile: null, problems }
+
+  const usps = claims(r.usps, 'usps', problems)
+  const learning = claims(r.learning, 'learning', problems)
+  const careerSupport = claims(r.careerSupport, 'careerSupport', problems)
+  // Leadership first, then faculty; one list, deduped by name, at most 10.
+  const allPeople = [...people(r.leadership, 'leadership', problems), ...people(r.faculty, 'faculty', problems)]
+  const seenNames = new Set<string>()
+  const peopleOut = allPeople.filter(pp => {
+    const k = pp.name.toLowerCase()
+    if (seenNames.has(k)) return false
+    seenNames.add(k)
+    return true
+  })
+  if (peopleOut.length > 10) problems.push({ path: 'faculty', reason: 'more than 10 people with leadership' })
+
+  const recognitions: ResolvedRecognition[] = []
+  if (r.recognitions != null && !Array.isArray(r.recognitions)) problems.push({ path: 'recognitions', reason: 'not an array' })
+  ;(Array.isArray(r.recognitions) ? r.recognitions : []).forEach((it, i) => {
+    const p = `recognitions[${i}]`
+    const name = clean(it?.name)
+    if (!name) { problems.push({ path: p, reason: 'empty name' }); return }
+    if (!isSource(it?.source)) { problems.push({ path: p, reason: 'no source URL' }); return }
+    if (it?.regulatorCheck === 'DIFFERS') { problems.push({ path: p, reason: 'regulatorCheck is DIFFERS' }); return }
+    // Not a problem: rendered from lib/data.ts instead (see REGULATOR_NAME_RE).
+    if (REGULATOR_NAME_RE.test(name)) return
+    const value = clean(it?.value)
+    const bad = [name, value].map(v => (v ? textProblem(v) : null)).find(Boolean)
+    if (bad) { problems.push({ path: p, reason: bad }); return }
+    recognitions.push({ name, value, source: it.source!.trim() })
+  })
+
+  const partners: ResolvedPartner[] = []
+  if (r.partners != null && !Array.isArray(r.partners)) problems.push({ path: 'partners', reason: 'not an array' })
+  ;(Array.isArray(r.partners) ? r.partners : []).forEach((it, i) => {
+    const p = `partners[${i}]`
+    const name = clean(it?.name)
+    if (!name) { problems.push({ path: p, reason: 'empty name' }); return }
+    if (!isSource(it?.source)) { problems.push({ path: p, reason: 'no source URL' }); return }
+    const what = clean(it?.what)
+    const bad = [name, what].map(v => (v ? textProblem(v) : null)).find(Boolean)
+    if (bad) { problems.push({ path: p, reason: bad }); return }
+    partners.push({ name, what, source: it.source!.trim() })
+  })
+
+  const programmes: Record<string, ResolvedProgramme> = {}
+  if (r.programmes != null && (typeof r.programmes !== 'object' || Array.isArray(r.programmes))) problems.push({ path: 'programmes', reason: 'not an object' })
+  else for (const [key, pr] of Object.entries(r.programmes ?? {})) {
+    const at = `programmes.${key}`
+    const highlights = claims(pr?.highlights, `${at}.highlights`, problems)
+    const curriculum = claims(pr?.curriculum, `${at}.curriculum`, problems)
+    const career = claims(pr?.careerSupport, `${at}.careerSupport`, problems)
+    // eligibility, duration and examMode are not rendered: the hub already
+    // prints them from lib/data.ts, and two sources on one page can disagree.
+    if (highlights.length || curriculum.length || career.length) {
+      programmes[normaliseProgrammeKey(key)] = {
+        highlights, curriculum, careerSupport: career,
+        sourceDomains: domainsOf([...highlights, ...curriculum, ...career].map(c => c.source)),
+      }
+    }
+  }
+
+  const copy: ResolvedCopy = { intro: null, usps: null, learning: null, career: null, faculty: null }
+  if (r.copy != null) {
+    if (typeof r.copy !== 'object' || Array.isArray(r.copy)) problems.push({ path: 'copy', reason: 'not an object' })
+    else for (const k of Object.keys(copy) as (keyof ResolvedCopy)[]) {
+      const t = clean(r.copy[k])
+      if (!t) continue
+      const bad = textProblem(t)
+      if (bad) { problems.push({ path: `copy.${k}`, reason: bad }); continue }
+      copy[k] = t
+    }
+    for (const k of Object.keys(r.copy)) if (!(k in copy)) problems.push({ path: `copy.${k}`, reason: 'unknown copy field' })
+  }
+
+  const profile: ResolvedUniversityProfile = {
+    id: r.id,
+    checkedOn: r.checkedOn,
+    checkedOnText: checkedOnText!,
+    usps, learning, careerSupport,
+    people: peopleOut.slice(0, 10),
+    recognitions, partners, programmes, copy,
+    sourceDomains: domainsOf([
+      ...usps, ...learning, ...careerSupport, ...peopleOut.slice(0, 10), ...recognitions, ...partners,
+    ].map(x => x.source)),
+  }
+  return { profile, problems }
+}
+
+/** "MBA", "B.Com", "b com", "M.Sc" all map to one key. */
+export function normaliseProgrammeKey(k: string): string {
+  return k.toLowerCase().replace(/[^a-z0-9]/g, '')
+}
+
+export function profileHasUniversitySections(p: ResolvedUniversityProfile): boolean {
+  return !!(p.usps.length || p.learning.length || p.careerSupport.length || p.people.length || p.recognitions.length || p.partners.length)
+}
+
+// ── Loader ────────────────────────────────────────────────────────────────────
+
+export const PROFILE_DIR = path.join(process.cwd(), 'data', 'university-profiles')
+const cache = new Map<string, ResolvedUniversityProfile | null>()
+
+export function getUniversityProfile(id: string): ResolvedUniversityProfile | null {
+  if (cache.has(id)) return cache.get(id)!
+  // Ids come from lib/data.ts, but never let one walk out of the directory.
+  if (!/^[a-z0-9-]+$/.test(id)) { cache.set(id, null); return null }
+  const file = path.join(PROFILE_DIR, `${id}.json`)
+  if (!fs.existsSync(file)) { cache.set(id, null); return null }
+  let raw: unknown
+  try {
+    raw = JSON.parse(fs.readFileSync(file, 'utf-8'))
+  } catch (err) {
+    // Fail the build: a silent null would hide a broken file (see the 35
+    // page-content files in scripts/check-page-content-json.mjs).
+    throw new Error(`university-profiles: ${id}.json is not valid JSON: ${err instanceof Error ? err.message : err}`)
+  }
+  const { profile, problems } = validateUniversityProfile(raw, id)
+  if (problems.length) {
+    console.warn(`[university-profiles] ${id}.json: ${problems.length} item(s) dropped or invalid: ${problems.map(p => `${p.path} (${p.reason})`).join('; ')}`)
+  }
+  cache.set(id, profile)
+  return profile
+}
+
+export function getProgrammeProfile(id: string, program: string): ResolvedProgramme | null {
+  const p = getUniversityProfile(id)
+  return p?.programmes[normaliseProgrammeKey(program)] ?? null
+}

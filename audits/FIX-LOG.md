@@ -1,5 +1,35 @@
 # Fix log
 
+## 2026-11-28 · Profile enrichment: rendering side for official-site profiles (branch feat/profile-enrichment, not pushed)
+
+- **Why:** Rishi reports the university profile pages and programme hubs are thin (audits/profile-enrichment-plan-2026-11-28.md).
+  Ten scraper agents are writing official-site facts to audits/verify/profiles/<id>.json. Reviewed copies will be dropped into
+  data/university-profiles/<id>.json, and the pages need somewhere to render them that cannot leak a fee, a link to an
+  official site, or an unsourced claim.
+- **What:** lib/university-profiles.ts reads data/university-profiles/<id>.json at build time with fs (the
+  lib/data/page-content.ts pattern) and returns null with no file. Its validator drops any item with no source URL and any
+  item whose text looks like a fee (a ₹, Rs, INR or lakh amount, or fee, EMI, instalment or payment-plan wording), plus
+  URLs or domains in text, em dashes and house-style filler words. components/UniversityProfileSections.tsx renders "Why
+  students choose {name}", "Learning experience", "Career and placement support" (numbers and kind=university-claim items
+  carry "As stated by the university"), "Faculty and leadership" (name, designation, qualification; plain text), "Recognitions
+  and partners" and a "Sources checked on {date}" note that lists source domains as plain text. The hubs (UniProgramBody,
+  so MBA, BBA, MCA, BCA and [program]) render programmes[KEY] highlights after the approvals, curriculum notes after the
+  syllabus and programme career support after the placements block. Spec pages are untouched.
+- **Decisions:** NAAC, NIRF and UGC-DEB recognitions are never rendered from the profile: ApprovalBadges already prints them
+  from lib/data.ts (the Supabase-checked record) and a second scraped copy on the same page can only disagree. A recognition
+  with regulatorCheck DIFFERS is dropped. Eligibility, duration and exam mode in programmes[KEY] are not rendered for the same
+  two-sources reason. Excerpts are never rendered (they may be verbatim), only the paraphrased claim. The profile prop is
+  passed only when it has something to render, so a university without a file gets byte-identical props.
+- **Gate:** scripts/check-university-profiles.mjs (pre-commit, after check-page-content-json) runs the same validator and
+  BLOCKS any file with a problem, because the loader's silent drop would otherwise hide a bad file. It also checks the id is
+  a lib/data.ts university, every programmes key is in its programs, and the file is not the dev fixture. It runs an
+  in-process self-test first: 22 injected defects (fees in claim, excerpt and copy; missing and non-URL sources; URL and
+  domain; em dash; filler; bad date; id mismatch; DIFFERS; unoffered programme; unknown copy field; over-length list; a fee
+  leaking into the rendered profile; B.Com not read as a domain) against scripts/fixtures/university-profile-sample.json.
+- **Zero visible change without data:** no data/university-profiles/ files are committed. The built HTML of profile and hub
+  pages was diffed against an origin/main build (see the hand-off).
+- **Unchanged:** titles, metas, canonicals, robots, JSON-LD, lib/data.ts, spec pages.
+
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
 
 - **Why:** OPERATING-PLAN B4 asks for total fee, eligibility and exam mode, each with its date, above the fold on the top 10
