@@ -20,6 +20,7 @@ import { pageKeywords } from '@/lib/page-keywords'
 import { resolveProgramme } from '@/lib/seo/resolve-programme'
 import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/display-guards'
 import { formatUniversityDisplayName } from '@/lib/format'
+import { durationYears as parseDurationYears } from '@/lib/seo/duration'
 
 // Static Params (SSG). Pre-render top university+program combinations only.
 // Others are served via ISR (dynamicParams = true) on first request, then cached.
@@ -144,7 +145,7 @@ function ProgramSchema({
 }) {
   const baseUrl = 'https://edifyedu.in'
   const pageUrl = `${baseUrl}/universities/${u.id}/${programSlug}`
-  const durationYears = parseInt(pd.duration?.replace(/[^0-9]/g, '') || '2', 10) || 2
+  const durationYears = parseDurationYears(pd.duration, 2)
   const kw = pageKeywords[`${u.id}-${programSlug}`]?.join(', ') || ''
 
   const programSchema: Record<string, unknown> = {

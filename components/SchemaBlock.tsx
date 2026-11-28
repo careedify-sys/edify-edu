@@ -4,6 +4,7 @@ import type { Coupon } from '@/lib/coupons'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { getProgramSchemaOffer, getProgramSchemaFeeFragment } from '@/lib/seo/program-schema'
 import { shouldIndexUniversity } from '@/lib/seo/mode-unverified'
+import { durationYears as parseDurationYears } from '@/lib/seo/duration'
 
 interface Props {
   u: University
@@ -26,7 +27,7 @@ export default function SchemaBlock({ u, pd, program, programSlug, spec, specSlu
 
   // First number only: stripping every non-digit turned "3 Years (Hons) / 4
   // Years" into P34Y (QA 2026-11-28, MAHE BBA).
-  const durationYears = parseInt(pd.duration?.match(/\d+/)?.[0] || '2', 10) || 2
+  const durationYears = parseDurationYears(pd.duration, 2)
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',

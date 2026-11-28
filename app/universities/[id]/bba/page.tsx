@@ -22,6 +22,7 @@ import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/d
 import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { BBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
+import { durationYears as parseDurationYears } from '@/lib/seo/duration'
 
 export async function generateStaticParams() {
   return UNIVERSITIES.filter(u => u.programs.includes('BBA')).map(u => ({ id: u.id }))
@@ -100,7 +101,7 @@ function BBAProgramSchema({
   const pageUrl = `${baseUrl}/universities/${u.id}/bba`
   // First number only: stripping every non-digit turned "3 Years (Hons) / 4
   // Years" into P34Y (QA 2026-11-28, MAHE BBA).
-  const durationYears = parseInt(pd.duration?.match(/\d+/)?.[0] || '3', 10) || 3
+  const durationYears = parseDurationYears(pd.duration, 3)
   const kw = pageKeywords[`${u.id}-bba`]?.join(', ') || ''
 
   const programSchema: Record<string, unknown> = {

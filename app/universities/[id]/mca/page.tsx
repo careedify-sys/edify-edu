@@ -23,6 +23,7 @@ import { resolveProgramme } from '@/lib/seo/resolve-programme'
 import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/display-guards'
 import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { formatUniversityDisplayName } from '@/lib/format'
+import { durationYears as parseDurationYears } from '@/lib/seo/duration'
 
 export async function generateStaticParams() {
   return UNIVERSITIES.filter(u => u.programs.includes('MCA')).map(u => ({ id: u.id }))
@@ -99,7 +100,7 @@ function MCAProgramSchema({
 }) {
   const baseUrl = 'https://edifyedu.in'
   const pageUrl = `${baseUrl}/universities/${u.id}/mca`
-  const durationYears = parseInt(pd.duration?.replace(/[^0-9]/g, '') || '2', 10) || 2
+  const durationYears = parseDurationYears(pd.duration, 2)
   const kw = pageKeywords[`${u.id}-mca`]?.join(', ') || ''
 
   const programSchema: Record<string, unknown> = {

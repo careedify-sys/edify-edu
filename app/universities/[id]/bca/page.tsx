@@ -18,6 +18,7 @@ import { resolveProgramme } from '@/lib/seo/resolve-programme'
 import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/display-guards'
 import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { formatUniversityDisplayName } from '@/lib/format'
+import { durationYears as parseDurationYears } from '@/lib/seo/duration'
 
 export async function generateStaticParams() {
   return UNIVERSITIES.filter(u => u.programs.includes('BCA')).map(u => ({ id: u.id }))
@@ -93,7 +94,7 @@ function BCAProgramSchema({
 }) {
   const baseUrl = 'https://edifyedu.in'
   const pageUrl = `${baseUrl}/universities/${u.id}/bca`
-  const durationYears = parseInt(pd.duration?.replace(/[^0-9]/g, '') || '3', 10) || 3
+  const durationYears = parseDurationYears(pd.duration, 3)
   const kw = pageKeywords[`${u.id}-bca`]?.join(', ') || ''
 
   const programSchema: Record<string, unknown> = {
