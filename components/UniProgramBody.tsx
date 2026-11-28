@@ -1,6 +1,7 @@
 // UniProgramBody.tsx — full 21-section template for uni×program pages (MBA, BBA, BCA, MCA)
 // Server component; embeds client sub-components where needed.
 import Link from 'next/link'
+import type { ReactNode } from 'react'
 import { ChevronRight } from 'lucide-react'
 
 import type { University, ProgramDetail } from '@/lib/data'
@@ -155,6 +156,16 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   // programmes[KEY]). null for every hub without a file, which renders as before.
   const profProg = getProgrammeProfile(u.id, program)
   const profDate = profProg ? getUniversityProfile(u.id)!.checkedOnText : ''
+  // Each profile block rides in the JSX slot of the section it follows, so a
+  // hub with no profile renders the exact same element tree (and RSC payload)
+  // as before: no extra null children.
+  const withProfile = (node: ReactNode, part: 'highlights' | 'curriculum' | 'career') => {
+    if (!profProg) return node
+    const list = part === 'highlights' ? profProg.highlights : part === 'curriculum' ? profProg.curriculum : profProg.careerSupport
+    if (!list.length) return node
+    const block = <ProgrammeProfileSections prog={profProg} part={part} program={program} name={cleanName} checkedOnText={profDate} />
+    return <>{node}{part === 'career' ? <div className="mt-6">{block}</div> : block}</>
+  }
   const programBlogLinks = getProgramLinks(u.id, program.toLowerCase())
 
   // Internal-link mesh (2026-08-23). Both helpers gate on valid-urls.json, so
@@ -374,8 +385,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               )}
 
               {/* §3C Highlights. Renders only for universities with `highlights`. */}
-              <UniHighlights u={u} program={program} cleanName={cleanName} />
-              {profProg && <ProgrammeProfileSections prog={profProg} part="highlights" program={program} name={cleanName} checkedOnText={profDate} />}
+              {withProfile(<UniHighlights u={u} program={program} cleanName={cleanName} />, 'highlights')}
 
               {/* §4 About */}
               <div id="about">
@@ -431,12 +441,11 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                   university (BITS teaches neither Business Law nor that order).
                   Now only this university's own syllabus data renders
                   (lib/syllabus.ts); with none, the request card shows instead. */}
-              {hubSyllabus ? (
+              {withProfile(hubSyllabus ? (
                 <SectionSyllabus syllabus={hubSyllabus} program={program} universityName={cleanName} />
               ) : (
                 <RequestSyllabusCard uniId={u.id} uniName={cleanName} program={program} />
-              )}
-              {profProg && <ProgrammeProfileSections prog={profProg} part="curriculum" program={program} name={cleanName} checkedOnText={profDate} />}
+              ), 'curriculum')}
 
               {/* §10 Fees (skipped when already shown above) */}
               {!feeProminent && (
@@ -488,10 +497,9 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
 
               {/* §14 Placements */}
               <div id="placement">
-                {fh
+                {withProfile(fh
                   ? <FirstHandMbaSections fh={fh} part="placements" />
-                  : <SectionPlacements pd={pd} cleanName={cleanName} program={program} />}
-                {profProg && profProg.careerSupport.length > 0 && <div className="mt-6"><ProgrammeProfileSections prog={profProg} part="career" program={program} name={cleanName} checkedOnText={profDate} /></div>}
+                  : <SectionPlacements pd={pd} cleanName={cleanName} program={program} />, 'career')}
               </div>
 
               {/* §14b Beyond Admission and §15 Top Hirers. Hidden on first-hand
