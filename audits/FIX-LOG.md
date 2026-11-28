@@ -1,5 +1,11 @@
 # Fix log
 
+## 2026-11-28 B3 batch 27 round 5: NMIMS BBA cells use the lib/data.ts fee
+
+**Why.** Rishi has a new rule: blog text that quotes a major university's fee must match lib/data.ts, which he hard-codes himself. lib/data.ts gives NMIMS BBA as ₹1,41,000 (Q-B27-1 keeps it). The three F1 cells from round 4 (best-online-bba-colleges-india-2026 Tier 1 row, symbiosis-online-bba-review-2026, mahe-online-bba-review-2026) now read "₹1,41,000 (₹47,000 per year)". The ₹47,000 per-year figure stays only as a secondary note. The ₹56,400 BA-electives note is dropped from these cells, because lib/data.ts has no figure for it. Other posts are unchanged. Q-B27-5 is reworded to match.
+
+**Gates.** check-blog-fees 1686, unchanged, so the note passes the gate. check-blog-updated-at: 3 posts, all dated 2026-11-28.
+
 ## 2026-11-28 B3 batch 27 round 4: QA F1-F6 (audits/qa/2026-11-28-b3-batch-27-premerge.md)
 
 Same branch, on top of c9beeae. Text-only edits in lib/blog.ts, 10 posts, all at updatedAt 2026-11-28. No title, h1, seoTitle or meta changed.

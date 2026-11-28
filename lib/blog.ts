@@ -38298,7 +38298,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <tr><td>Tier 1 Premium</td><td>Symbiosis Online (SSODL)</td><td>#24</td><td>A++</td><td>₹1,65,000</td></tr>
 <tr><td>Tier 1 Premium</td><td>MAHE Online</td><td>#3</td><td>A++</td><td>₹1,80,000 / ₹2,40,000 (Honors)</td></tr>
 <tr><td>Tier 1 Premium</td><td>Amrita Online (AHEAD)</td><td>Top tier</td><td>A++</td><td>₹1,41,000</td></tr>
-<tr><td>Tier 1 Premium</td><td>NMIMS Online</td><td>Top 100</td><td>A++</td><td>₹47,000 per year / BA electives ₹56,400 per year</td></tr>
+<tr><td>Tier 1 Premium</td><td>NMIMS Online</td><td>Top 100</td><td>A++</td><td>₹1,41,000 (₹47,000 per year)</td></tr>
 <tr><td>Tier 2 Mid-Premium</td><td>Amity Online</td><td>#22</td><td>A+</td><td>₹1,75,120 one-time</td></tr>
 <tr><td>Tier 2 Mid-Premium</td><td>LPU Online</td><td>#31</td><td>A++</td><td>₹1,22,400 net</td></tr>
 <tr><td>Tier 2 Mid-Premium</td><td>Manipal University Jaipur</td><td>#101-150</td><td>A+</td><td>₹1,44,000</td></tr>
@@ -38789,7 +38789,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <tbody>
 <tr><td>MAHE Online BBA</td><td>₹1,80,000 / ₹2,40,000 (Honors)</td><td>Top 5</td><td>BBA Honors 4-year track + IoE status</td></tr>
 <tr><td><a href="/blog/symbiosis-online-bba-review-2026">Symbiosis SSODL BBA</a></td><td>₹1,65,000</td><td>#24</td><td>Mumbai-Pune corridor brand recall</td></tr>
-<tr><td><a href="/blog/nmims-online-bba-review-2026">NMIMS Online BBA</a></td><td>₹47,000 per year (3 years) / BA electives ₹56,400 per year</td><td>Top 100</td><td>Business Analytics electives in years 2-3</td></tr>
+<tr><td><a href="/blog/nmims-online-bba-review-2026">NMIMS Online BBA</a></td><td>₹1,41,000 (₹47,000 per year)</td><td>Top 100</td><td>Business Analytics electives in years 2-3</td></tr>
 <tr><td><a href="/blog/amrita-online-bba-review-2026">Amrita Online AHEAD BBA</a></td><td>₹1,41,000</td><td>Top tier</td><td>Tier 1 brand at Tier 2-equivalent fee</td></tr>
 </tbody>
 </table>
@@ -40138,7 +40138,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <tbody>
 <tr><td>Symbiosis SSODL BBA</td><td>₹1,65,000 + ₹1,000 application</td><td>#24</td><td>Mumbai-Pune corridor + Symbiosis legacy brand</td></tr>
 <tr><td><a href="/blog/mahe-online-bba-review-2026">MAHE Online BBA</a></td><td>₹1,80,000 / ₹2,40,000 (Honors)</td><td>Top 5</td><td>BBA Honors 4-year track + IoE status</td></tr>
-<tr><td><a href="/blog/nmims-online-bba-review-2026">NMIMS Online BBA</a></td><td>₹47,000 per year (3 years) / BA electives ₹56,400 per year</td><td>Top 100</td><td>Business Analytics electives in years 2-3</td></tr>
+<tr><td><a href="/blog/nmims-online-bba-review-2026">NMIMS Online BBA</a></td><td>₹1,41,000 (₹47,000 per year)</td><td>Top 100</td><td>Business Analytics electives in years 2-3</td></tr>
 <tr><td><a href="/blog/amrita-online-bba-review-2026">Amrita Online AHEAD BBA</a></td><td>₹1,41,000</td><td>Top tier</td><td>Tier 1 brand at structurally accessible fee</td></tr>
 </tbody>
 </table>
