@@ -156,10 +156,14 @@ export function ProgrammeProfileSections({ prog, part, program, name, checkedOnT
   name: string
   checkedOnText: string
 }) {
-  const order = (['highlights', 'curriculum', 'career'] as const).filter(k =>
-    (k === 'highlights' ? prog.highlights : k === 'curriculum' ? prog.curriculum : prog.careerSupport).length > 0)
+  // The programme intro (prog.copy) leads "Programme highlights", so that
+  // section renders with the intro alone.
+  const has = (k: 'highlights' | 'curriculum' | 'career') =>
+    k === 'highlights' ? prog.highlights.length > 0 || !!prog.copy
+      : (k === 'curriculum' ? prog.curriculum : prog.careerSupport).length > 0
+  const order = (['highlights', 'curriculum', 'career'] as const).filter(has)
   const items = part === 'highlights' ? prog.highlights : part === 'curriculum' ? prog.curriculum : prog.careerSupport
-  if (!items.length) return null
+  if (!has(part)) return null
   // No "Online" in the heading: onlinePrefix() withholds it for universities
   // whose delivery mode is unverified (lib/seo/mode-unverified.ts).
   const heading = part === 'highlights'
@@ -173,6 +177,9 @@ export function ProgrammeProfileSections({ prog, part, program, name, checkedOnT
   return (
     <section className={HUB_SECTION} id={`programme-${part}`}>
       <h2 className={HUB_H2} style={{ color: '#0B1533' }}>{heading}</h2>
+      {part === 'highlights' && prog.copy ? (
+        <p className="text-sm text-slate-600 leading-relaxed mb-3">{prog.copy}</p>
+      ) : null}
       {part === 'curriculum' ? (
         <p className="text-sm text-slate-600 mb-3">What the university says about how the {program} is taught.</p>
       ) : null}

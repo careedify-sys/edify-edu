@@ -28,6 +28,12 @@
   leaking into the rendered profile; B.Com not read as a domain) against scripts/fixtures/university-profile-sample.json.
 - **Zero visible change without data:** no data/university-profiles/ files are committed. The built HTML of profile and hub
   pages was diffed against an origin/main build (see the hand-off).
+- **Programme intro (coordinator addition):** `programmes.<KEY>.copy`, a 2-3 sentence writer intro, is the lead paragraph of
+  "Programme highlights" on the matching hub, and that section renders with the intro alone. It passes the same text rules
+  (no fee, URL, em dash or filler). Every field may be null: top-level copy and each of its keys, programmes.<KEY>.copy,
+  each list, and a whole programmes entry. The self-test covers the nulls and two programme-copy defects (24 in all).
+- **RSC payload:** round 1 added the hub blocks as extra JSX children, which put null entries in every hub's flight payload
+  with no data. Each block now rides in the slot of the section it follows, so a hub without a profile has the same tree.
 - **Unchanged:** titles, metas, canonicals, robots, JSON-LD, lib/data.ts, spec pages.
 
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)

@@ -162,7 +162,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   const withProfile = (node: ReactNode, part: 'highlights' | 'curriculum' | 'career') => {
     if (!profProg) return node
     const list = part === 'highlights' ? profProg.highlights : part === 'curriculum' ? profProg.curriculum : profProg.careerSupport
-    if (!list.length) return node
+    if (!list.length && !(part === 'highlights' && profProg.copy)) return node
     const block = <ProgrammeProfileSections prog={profProg} part={part} program={program} name={cleanName} checkedOnText={profDate} />
     return <>{node}{part === 'career' ? <div className="mt-6">{block}</div> : block}</>
   }

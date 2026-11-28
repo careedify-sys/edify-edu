@@ -77,6 +77,8 @@ function selfTest() {
     ['id mismatch', p => { p.id = 'another-university-online' }, 'id'],
     ['regulator DIFFERS', p => { p.recognitions[1].regulatorCheck = 'DIFFERS' }, 'recognitions[1]'],
     ['programme not offered', p => { p.programmes.MCA = p.programmes.MBA }, 'programmes.MCA'],
+    ['fee in programme copy', p => { p.programmes.MBA.copy = 'The MBA fee is low.' }, 'programmes.MBA.copy'],
+    ['programme copy not a string', p => { p.programmes.MBA.copy = 42 }, 'programmes.MBA.copy'],
     ['unknown copy field', p => { p.copy.fees = 'x' }, 'copy.fees'],
     ['too many usps', p => { p.usps = Array.from({ length: 9 }, (_, i) => ({ ...base.usps[0], claim: `FIXTURE usp ${i}` })) }, 'usps'],
   ]
@@ -90,6 +92,20 @@ function selfTest() {
       failed++
     }
   }
+  // Nulls are allowed everywhere the writers may leave a field empty.
+  const nulls = clone()
+  nulls.copy = null
+  nulls.programmes.MBA.copy = null
+  nulls.programmes.BBA = { copy: null, highlights: null, curriculum: null, careerSupport: null }
+  for (const k of ['usps', 'learning', 'careerSupport', 'faculty', 'leadership', 'recognitions', 'partners']) nulls[k] = null
+  if (checkProfile(nulls, base.id, fakeUnis).length) { console.error('  FALSE POSITIVE: null fields rejected', checkProfile(nulls, base.id, fakeUnis)); failed++ }
+  const nullCopy = clone()
+  nullCopy.copy = { intro: null, usps: null, learning: null, career: null, faculty: null }
+  if (checkProfile(nullCopy, base.id, fakeUnis).length) { console.error('  FALSE POSITIVE: null copy fields rejected'); failed++ }
+  // Programme copy renders as the highlights lead and survives validation.
+  const pc = clone()
+  pc.programmes.MBA.copy = 'FIXTURE programme intro.'
+  if (validateUniversityProfile(pc, base.id).profile?.programmes.mba?.copy !== 'FIXTURE programme intro.') { console.error('  LOST: programme copy not carried to the rendered profile'); failed++ }
   // B.Com and M.Com are programme names, not domains.
   const bcom = clone()
   bcom.usps[0].claim = 'FIXTURE: the B.Com and M.Com share one learning app.'
@@ -100,7 +116,7 @@ function selfTest() {
   const rendered = validateUniversityProfile(feeP, base.id).profile
   if (!rendered || rendered.usps.some(c => /₹/.test(c.text))) { console.error('  LEAK: a fee item survived into the rendered profile'); failed++ }
   if (failed) { console.error(`check-university-profiles --self-test: ${failed} rule(s) failed`); process.exit(1) }
-  console.log(`check-university-profiles --self-test: ${cases.length + 2} injected defects caught, clean fixture passes`)
+  console.log(`check-university-profiles --self-test: ${cases.length + 2} injected defects caught, nulls accepted, clean fixture passes`)
 }
 
 function main() {

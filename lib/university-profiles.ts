@@ -37,6 +37,8 @@ export interface ProfileProgramme {
   duration?: ProfileSourced | null
   examMode?: ProfileSourced | null
   careerSupport?: ProfileClaim[] | null
+  /** Writer prose: a 2-3 sentence programme intro, the lead of "Programme highlights". */
+  copy?: string | null
 }
 export interface ProfileCopy { intro?: string | null; usps?: string | null; learning?: string | null; career?: string | null; faculty?: string | null }
 
@@ -69,7 +71,7 @@ export interface ResolvedClaim { text: string; universityClaim: boolean; source:
 export interface ResolvedPerson { name: string; designation: string | null; qualification: string | null; area: string | null; source: string }
 export interface ResolvedRecognition { name: string; value: string | null; source: string }
 export interface ResolvedPartner { name: string; what: string | null; source: string }
-export interface ResolvedProgramme { highlights: ResolvedClaim[]; curriculum: ResolvedClaim[]; careerSupport: ResolvedClaim[]; sourceDomains: string[] }
+export interface ResolvedProgramme { copy: string | null; highlights: ResolvedClaim[]; curriculum: ResolvedClaim[]; careerSupport: ResolvedClaim[]; sourceDomains: string[] }
 export interface ResolvedCopy { intro: string | null; usps: string | null; learning: string | null; career: string | null; faculty: string | null }
 
 export interface ResolvedUniversityProfile {
@@ -247,11 +249,19 @@ export function validateUniversityProfile(raw: unknown, expectedId?: string): { 
     const highlights = claims(pr?.highlights, `${at}.highlights`, problems)
     const curriculum = claims(pr?.curriculum, `${at}.curriculum`, problems)
     const career = claims(pr?.careerSupport, `${at}.careerSupport`, problems)
+    let progCopy: string | null = null
+    if (pr?.copy != null && typeof pr.copy !== 'string') problems.push({ path: `${at}.copy`, reason: 'not a string or null' })
+    else {
+      const t = clean(pr?.copy)
+      const bad = t ? textProblem(t) : null
+      if (bad) problems.push({ path: `${at}.copy`, reason: bad })
+      else progCopy = t
+    }
     // eligibility, duration and examMode are not rendered: the hub already
     // prints them from lib/data.ts, and two sources on one page can disagree.
-    if (highlights.length || curriculum.length || career.length) {
+    if (progCopy || highlights.length || curriculum.length || career.length) {
       programmes[normaliseProgrammeKey(key)] = {
-        highlights, curriculum, careerSupport: career,
+        copy: progCopy, highlights, curriculum, careerSupport: career,
         sourceDomains: domainsOf([...highlights, ...curriculum, ...career].map(c => c.source)),
       }
     }

@@ -35,6 +35,7 @@
   "programmes": {
     "MBA": {
       "pageUrl": "https://fixture.example.edu.in/mba",
+      "copy": "FIXTURE programme intro. Two or three sentences written from the JSON only.",
       "highlights": [
         { "claim": "FIXTURE MBA highlight: capstone project in the final semester.", "excerpt": "fixture excerpt", "source": "https://fixture.example.edu.in/mba" }
       ],
