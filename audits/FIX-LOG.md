@@ -1,5 +1,50 @@
 # Fix log
 
+## 2026-11-28 · MBA facts sweep, chunk 03: 19 universities (branch fix/mba-facts-c03, not pushed)
+
+- **Why:** the 28 Nov fact-checker sheets (audits/verify/{id}-mba-2026-11-28.md, committed here) found DIFFERS or MISSING rows for 19 online MBAs: no official portal recorded, a generic "Graduation with 50% marks" eligibility that most portals do not print, wrong exam tiers, GLA spec pages for tracks GLA does not run, a truncated Vels spec ("Human Re"), and four MBAs with no 2026-27 online entitlement on deb.ugc.ac.in/Home/HEI_Prog_List. Only FOUND rows were applied. BLOCKED and UNCLEAR rows were left alone.
+- **officialUrl (schema sameAs only, never visible copy):** Anna (onlinecde.annauniv.edu), Vels (vistasonlineedu.in), IIFT (iift.ac.in programme page), BIT Mesra (bitmesra.ac.in/edudepartment/1/559), Centurion (cutmonline.in), Abdur Rahman (online.crescent-institute.edu.in), ICFAI (online.ifheindia.org), Shiv Nadar (ace.snu.edu.in), GLA (glaonline.com). Not set: Sathyabama (spam, below), Datta Meghe and TMU (main-site link not confirmed), SRM (srmist.edu.in returns 403, sheet Q1), Madras (http only, main site 403), GTU, Alva's, Kalasalingam, Jagannath (blocked).
+- **Eligibility as printed:** Anna, Vels, NIU, IIFT, Datta Meghe, Madras. NIU's 50% is gone (the portal prints no percentage). eligibilityPct is 0 where no minimum is published, 50 for IIFT and Datta Meghe. Not changed: GLA (Eligibility tab not read), Centurion (UNCLEAR).
+- **Exam tier (lib/exam-mode.ts):** Madras moves to centre (prospectus: exams at centres in Tamil Nadu; examMode in lib/data.ts is now 'Exam Centre'). TMU moves to confirmed from home. Vels, NIU, IIFT, SRM and Shiv Nadar move to unverified, so they print the counsellor line. Sathyabama was already unverified. Anna, BIT, Datta Meghe, Centurion, Abdur Rahman and ICFAI are online on their sheets but were MATCH rows, so they were not promoted.
+- **Specs:**
+  - Vels: 'Human Re' is now 'Human Resource Management'. The page stays at /mba/hr-management, and /mba/human-re now 308s to it through next.config.js. The resolver no longer serves human-re once the manifest row is regenerated, so the redirect cannot live in the allowlist alias table.
+  - GLA: glaonline.com lists 8 MBA tracks. Nine tracks it does not run were removed from lib/data.ts and retired for GLA in spec-slug-consolidation.json: Banking & Insurance, Entrepreneurship, Retail, Project, Advertising & Brand, Aviation, Oil & Gas, Media, Healthcare.
+  - resolveSpec in lib/data/programs.ts now returns null for a slug retired for that university and programme. Without that, a generic alias such as "aviation" still resolved to the manifest row, which prebuild regenerates from the workbook.
+  - The 10 retired URLs (plus retail-management) and the 19 alias slugs that used to 308 to them now 308 to /universities/gla-university-online/mba (next.config.js). None 404.
+  - General Management is kept under the standing rule even though it is not on the portal list (Q-C03-3). No spec page was created.
+  - /programs/mba/media-management had only GLA behind it. It now 308s to /programs/mba through the route's existing no-spec fallback. It was not in PROGRAMS_INDEX_ALLOWLIST and is not linked.
+- **DEB gate (new, lib/seo/mba-deb-gate.ts):** applies to Madras (ODL rows only), GTU (last online MBA row is 2024-25), Alva's (never on the register 2020-21 to 2026-27) and Shiv Nadar (listed to 2025-26, programme page gone).
+  - The MBA hub and its spec pages emit noindex, follow. The sitemap drops them. UniHero and the university page show a red callout-warning.
+  - No URL is deleted or redirected, and no title or meta changes.
+  - The REVA mode-unverified gate was not reused, because it rewrites titles and metas.
+  - None of the four is a major.
+- **Sathyabama spam:** sist.sathyabama.ac.in/odl/general.html carries hidden gambling links ("togel"/"slot", 13 matches). We never link it, and officialUrl is not set, so schema does not point at the site.
+- **Fees: nothing changed on any record.** Why:
+  - **Title effect:** IIFT ₹10,50,000, BIT "approx" ₹2,09,000, Centurion ₹1,01,000 and ICFAI ₹2,00,000 (exam fee extra) would each rewrite an indexed hub title through the fee-led template. The MBA title freeze is only on fix/c4-shivaji-mba. See Q-C03-1.
+  - **Fee baseline:** removing the unsourced figures (Sathyabama, Datta Meghe, Abdur Rahman, TMU's own sum ₹87,800, Anna, Madras) takes check-fee-baseline from 205 to 211 in a simulation. That gate may only go down, so this is stop-case (b). TMU's figure is also in its title. See Q-C03-2.
+  - **/fees title:** the shared feeMin 60000 / feeMax 200000 placeholder cannot be zeroed, because /fees counts rows with feeMin > 0 in its title. A first attempt was reverted for that reason and because verify-fees needs data/fees-hub-data.json to agree. See Q-C03-2.
+  - **Already zero:** emiFrom was 0 on all 19 records.
+  - **Vels and Shiv Nadar:** Vels is unchanged per the brief (₹1,21,400 and ₹1,23,000 are both printed, Q-C03-4). Shiv Nadar has no fee set.
+- **Major-university fee differences (not applied):** Rishi's 28 Nov rule means these were not touched. Both are listed for Rishi.
+  - SRM IST: ours is feeMin 150000 / feeMax 189000, label "₹1.89L total (₹47,250/sem)", emiFrom 6250. The portal prints "The Course Fee is ₹ 1,89,000 + GST". The semester plan is ₹52,500 x 4 = ₹2,10,000. EMI is from ₹7,042 a month. ₹47,250 a semester and the 150000 floor appear nowhere. Source: https://degrees.srmonline.in/online-mba-srm (2026-11-28).
+  - GLA: ours is feeMin 140000 / feeMax 220000, label "₹1.76L – ₹2.2L". The portal prints components only: registration ₹500, alumni ₹1,800, tuition ₹97,000, exam ₹6,000, with "a benefit of ₹4000", no grand total, and "Per Semester Fee: ₹24,250". EMI is no-cost with no amount printed. Source: https://glaonline.com/program/online-mba (2026-11-28).
+  - Neither major was DEB-gated.
+- **Not done (deferred):**
+  - Missing specs were listed, not created: Anna Business Analytics, SRM, TMU, BIT IT and Operations, ICFAI IT and Operations, Shiv Nadar HR.
+  - Vels manifest-only pages production-management and systems-management are not on the official list.
+  - Alva's NAAC is pending in Q42.
+  - Kalasalingam and Jagannath: nothing changed. GTU: DEB gate only.
+  - NIRF was not checked (nirfindia.org returned 403).
+- **Head diff vs origin/main build (2,335 base pages, 2,325 branch pages; 10 removed are the GLA retired pages and Vels human-re, now redirects):**
+  - 0 title changes.
+  - 10 pages newly noindex: Madras /mba, /mba/hr-management, /mba/operations, /mba/supply-chain-management; GTU /mba, /mba/international-business; Alva's /mba, /mba/business-analytics-pathway; Shiv Nadar /mba, /mba/data-science-and-analytics. The other gated spec pages were already noindex.
+  - Derived meta changes on indexed pages, flagged for the coordinator:
+    - GLA profile: "29+ specialisations" becomes "20+".
+    - GLA MBA hub: "16+ specialisations" becomes "7+".
+    - Vels /mba/hr-management: "HR Management" becomes "Human Resource Management".
+    - Each also appears in the og and twitter copies. They follow the data, and pinning them would keep a false count.
+- **Hidden hubs and sitemap:** sitemap goes from 2,301 to 2,282 URLs. The 19 removed are 10 DEB-gated pages and 9 GLA retired pages. Nothing was added. Noindex pages go from 442 to 451.
+
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
 
 - **Why:** OPERATING-PLAN B4 asks for total fee, eligibility and exam mode, each with its date, above the fold on the top 10

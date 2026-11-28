@@ -162,6 +162,28 @@ const nextConfig = {
       { source: '/universities/university-of-kerala-online/mba/data-science-and-business-analytics',    destination: '/universities/university-of-kerala-online/mba', permanent: true },  // 1 click, 15 impr, pos 4.53
       { source: '/universities/uttaranchal-university-online/mba/healthcare-management',            destination: '/universities/uttaranchal-university-online/mba', permanent: true },  // 1 clicks, 71 impr, pos 4.96
 
+      // ── GLA MBA tracks not offered (2026-11-28) ──────────────────────────
+      // glaonline.com/program/online-mba lists eight MBA specialisations
+      // (audits/verify/gla-university-online-mba-2026-11-28.md, row 8). These
+      // nine tracks are not among them. They are retired for GLA in
+      // lib/data/spec-slug-consolidation.json and 308 to the MBA hub, which
+      // lists what GLA does offer. retail-management is the data slug that
+      // MBA_CANONICAL_OVERRIDES served at /retail. The second line holds the
+      // alias slugs that 308ed to those tracks through spec-allowlist.json
+      // before the retirement; without them they would now 404.
+      ...['advertising-brand-management', 'aviation-management', 'banking-insurance', 'entrepreneurship',
+        'entrepreneurship-and-leadership-management', 'hospital-healthcare-management', 'hospital-management',
+        'hospital-administration', 'hospital-and-healthcare-management', 'healthcare', 'hospital-and-health-care-management',
+        'hospital-health-care-management', 'entrepreneur', 'entrepreneurship-management', 'retail-ops', 'oil-and-gas-management',
+        'project-management-and-leadership', 'banking-and-insurance', 'banking-finance', 'banking-and-financial-services',
+        'bfsi-banking-financial-services-and-insurance', 'aviation', 'entrepreneurship-innovation-management',
+        'healthcare-management', 'media-management', 'oil-gas-management', 'project-management', 'retail',
+        'retail-management'].map(s => ({ source: `/universities/gla-university-online/mba/${s}`, destination: '/universities/gla-university-online/mba', permanent: true })),
+      // Vels MBA "Human Re" was a truncated spec name with its own page at
+      // /mba/human-re. lib/data.ts now reads "Human Resource Management", served
+      // at /mba/hr-management (audits/verify/vels-university-online-mba-2026-11-28.md).
+      { source: '/universities/vels-university-online/mba/human-re', destination: '/universities/vels-university-online/mba/hr-management', permanent: true },
+
       // ── Split-parenthetical spec cleanup (2026-09-13) ────────────────────────
       // lib/data.ts held 13 specs arrays where a parenthesised list had been
       // comma-split at import, so "General (C, C++, Java, ... Software Testing)"

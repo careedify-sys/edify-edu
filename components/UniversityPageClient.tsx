@@ -22,6 +22,7 @@ import GatedContent from '@/components/GatedContent'
 import AssuredMarquee from '@/components/AssuredMarquee'
 import PreAdmissionTools from '@/components/PreAdmissionTools'
 import { shouldIndexUniversity } from '@/lib/seo/mode-unverified'
+import { mbaDebGap } from '@/lib/seo/mba-deb-gate'
 import type { SchemaOffer } from '@/lib/seo/program-schema'
 import { UniversityVideo } from '@/components/YouTubeVideo'
 import type { ResolvedFirstHand } from '@/lib/first-hand'
@@ -252,6 +253,15 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
             </div>
           </div>
         </div>
+
+        {/* MBA sweep (2026-11-28): the register has no online MBA entitlement for the current session. See lib/seo/mba-deb-gate.ts. */}
+        {u.programs.includes('MBA') && mbaDebGap(u.id) && (
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-4">
+            <div role="note" className="callout-warning rounded-lg border px-4 py-3 text-sm leading-snug" style={{ background: '#fef2f2', borderColor: '#ef4444', color: '#0f172a' }}>
+              <strong>MBA entitlement warning.</strong> {mbaDebGap(u.id)!.warning}
+            </div>
+          </div>
+        )}
 
         {/* Hero Section */}
         <div style={{background:'linear-gradient(180deg,#0a1220 0%,#0f1b2d 100%)',borderBottom:'1px solid #1e2f45'}}>

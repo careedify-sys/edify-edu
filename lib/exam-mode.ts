@@ -49,6 +49,11 @@ export const CONFIRMED_EXAM_MODE: Readonly<Record<string, University['examMode']
   // MATCH) reads "Online Examination" on https://dsuonline.com/online-mba/ and a
   // "Remote Proctored Online Examination" document on its mandatory disclosures.
   'dayananda-sagar-university-online': 'Online',
+  // MBA sweep (2026-11-28). University of Madras: the MBA 2026-27 prospectus says exams are held at centres in
+  // Tamil Nadu (audits/verify/university-of-madras-online-mba-2026-11-28.md, row 7). TMU: "Online proctored exams
+  // taken from home using a secure browser" (audits/verify/teerthanker-mahaveer-university-online-mba-2026-11-28.md, row 7).
+  'university-of-madras-online': 'Exam Centre',
+  'teerthanker-mahaveer-university-online': 'Online',
 }
 
 /**
@@ -71,6 +76,13 @@ export const UNVERIFIED_EXAM_MODE: ReadonlySet<string> = new Set([
   'mody-university-online',
   'sathyabama-university-online',
   'shoolini-university-online',
+  // MBA sweep (2026-11-28): the official MBA pages state no exam mode
+  // (audits/verify/{id}-mba-2026-11-28.md, exam-mode row NOT FOUND).
+  'vels-university-online',
+  'noida-international-university-online',
+  'iift-online',
+  'srm-institute-science-technology-online',
+  'shiv-nadar-university-online',
 ])
 
 export const isExamModeUnverified = (u: Pick<University, 'id'>) => UNVERIFIED_EXAM_MODE.has(u.id)
@@ -98,6 +110,7 @@ export const CONFIRMED_FROM_HOME: ReadonlySet<string> = new Set([
   'sikkim-manipal-university-online',
   'parul-university-online',
   'uttaranchal-university-online',
+  'teerthanker-mahaveer-university-online',
 ])
 
 /**

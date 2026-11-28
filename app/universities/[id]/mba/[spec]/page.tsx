@@ -13,6 +13,7 @@ import { naacSuffix, naacSegment, naacAccredited } from '@/lib/seo/display-guard
 import { shouldIndexUniversity, unverifiedDescription } from '@/lib/seo/mode-unverified'
 import { isSpecNoindexed } from '@/lib/seo/spec-noindex'
 import { debApprovedSentence } from '@/lib/seo/deb-basis'
+import { isMbaDebGated } from '@/lib/seo/mba-deb-gate'
 
 // ── Static Params — sourced from Excel manifest ───────────────────────────────
 export async function generateStaticParams() {
@@ -79,7 +80,7 @@ export async function generateMetadata(
       images: [{ url: '/og.webp', width: 1200, height: 630 }],
     },
     twitter: { card: 'summary_large_image', title, description },
-    robots: { index: shouldIndexUniversity(u.id) && !isSpecNoindexed(u.id, 'mba', canonicalSlug), follow: true },
+    robots: { index: shouldIndexUniversity(u.id) && !isMbaDebGated(u.id) && !isSpecNoindexed(u.id, 'mba', canonicalSlug), follow: true },
   }
 }
 

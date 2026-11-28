@@ -26,6 +26,7 @@ import { CGPA_VALUES } from './tools/cgpa-calculator/[value]/data'
 import { COUPON_PAGE_SLUGS } from '@/lib/coupon-pages'
 import { RESCUED_PROGRAM_PATHS } from '@/lib/seo/rescued-pages'
 import { PROGRAMS_INDEX_ALLOWLIST, shouldIndexProgramsPath, MODE_UNVERIFIED_UNIS } from '@/lib/seo/should-index'
+import { isMbaDebGated } from '@/lib/seo/mba-deb-gate'
 
 // MBA spec slugs that are redirect sources (Sprint 4, next.config.js).
 // Safety net: even if valid-urls.json contains stale entries, the sitemap
@@ -163,6 +164,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       if (path.startsWith('/universities/')) {
         const uniSlug = path.split('/')[2]
         if (MODE_UNVERIFIED_UNIS.has(uniSlug)) return false
+        // MBA with no 2026-27 UGC-DEB online entitlement: the hub and spec pages
+        // are noindex (lib/seo/mba-deb-gate.ts), so they leave the sitemap too.
+        if (path.split('/')[3] === 'mba' && isMbaDebGated(uniSlug)) return false
       }
 
       // Remove MBA spec pages whose spec slug is a redirect source

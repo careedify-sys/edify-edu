@@ -27,6 +27,7 @@ import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/d
 import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { getProgramLinks } from '@/lib/internal-links'
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
+import { isMbaDebGated } from '@/lib/seo/mba-deb-gate'
 
 // The review blog owns "{uni} online mba" and "{uni} online mba fees"
 // (Semrush tracking, 27 Oct 2026: blogs 4-10, hubs 33-54; Aug GSC: the blog
@@ -111,7 +112,7 @@ export async function generateMetadata(
         images: [{ url: 'https://edifyedu.in/og.png', width: 1200, height: 630, alt: `${formatUniversityDisplayName(u.name)} ${onlinePrefix(u.id)}MBA | edifyedu.in` }],
       },
       twitter: { card: 'summary_large_image', title: otitle, description: override.description, images: ['https://edifyedu.in/og.png'] },
-      robots: { index: shouldIndexProgrammeHub(u, 'MBA').shouldIndex, follow: true },
+      robots: { index: shouldIndexProgrammeHub(u, 'MBA').shouldIndex && !isMbaDebGated(u.id), follow: true },
     }
   }
 
@@ -181,7 +182,7 @@ export async function generateMetadata(
       description,
       images: ['https://edifyedu.in/og.png'],
     },
-    robots: { index: shouldIndexProgrammeHub(u, 'MBA').shouldIndex, follow: true },
+    robots: { index: shouldIndexProgrammeHub(u, 'MBA').shouldIndex && !isMbaDebGated(u.id), follow: true },
   }
 }
 
