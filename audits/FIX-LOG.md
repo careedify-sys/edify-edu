@@ -1,5 +1,36 @@
 # Fix log
 
+## 2026-11-28 · C4 QA round 1 fixes: Shivaji MBA fee labelled everywhere, heads frozen (branch fix/c4-shivaji-mba, not pushed)
+
+- **Why:** QA (audits/qa/2026-11-28-c4-shivaji-mba-premerge.md) failed 94c33d6. The hub FAQ, FAQPage schema and fee
+  table called ₹1,24,640 a total with no label, although the exam and eligibility fees are charged on top, and the
+  unlock rewrote the titles of the profile (182 impressions), the hub (380) and the finance spec page.
+- **F1:** merged origin/main 911d45c (feeAnswerSentences, the "Programme fee" labels). The hub FAQ and FAQPage now read
+  "The fee is ₹1,24,640 (Actual fee, Part I & II (2026-27), exam and eligibility fees extra) across 2 Years." No
+  "Total programme fee" or "Total Program Fee" is left on the page. Merge conflicts: blog-fee-baseline.json (took
+  main's file, the gate then lowered it 1848 to 1847) and this log (both entries kept).
+- **F2, F7 (online-mba-maharashtra-2026):** the table cell under "MBA Fee (Total)" reads "₹1,24,640 (Part I and II;
+  exam and eligibility fees extra)". Shivaji's NIRF cell "#65" was wrong: #65 on the NIRF 2025 University list is
+  Bangalore University, and Shivaji sits in the 151-200 band (QA read nirfindia.org). It now reads "151-200
+  (University)", matching the post's own prose. Mumbai's "#61" and "₹90K to ₹2L*" cells are left for batch 27.
+- **F3 (lib/answers/university-answers.ts q1):** "has more than one published price" printed for every labelled fee.
+  It now prints only when there is more than one price (payment modes, list vs net, or a published per-semester
+  figure). A list-only labelled fee reads "has one published fee: X, <label>", and its FAQ answer carries the label.
+  Answers diff over every MBA record (872 sections): only Shivaji and MATS Q1 and Q2 changed. LPU, MUJ, CU, UU and
+  Bharati keep the multi-price wording. BBA pages do not use q1.
+- **F4:** shivaji-university-online added to NO_UNSOURCED_FEE_COMPONENTS. The EMI, semester-wise and study-material
+  lines are gone. The PDF names none of them.
+- **F5 (decision, coordinator):** no title changes. MBA_HEAD_FROZEN_FEELESS (lib/seo/bba-fee-title-freeze.ts, same
+  pattern as the BBA freeze) keeps the fee out of the profile title and meta, the MBA hub title and meta, and the
+  MBA spec titles, plus the metas of the 3 indexed spec pages (digital-marketing, hr-management, operations;
+  QA had taken all 7 as noindexed). Metas on the 4 noindexed spec pages may carry the fee. Head-tag diff against a main build
+  (2,335 pages): hub robots noindex to index; /fees description and og:description 61 to 62; description and
+  og:description on the 4 noindexed Shivaji MBA spec pages. No title, canonical or h1 changed.
+- **F6:** a list-only labelled fee keeps its label in the comparison table and the spec cards (new
+  formatExactFeeListLabelled in lib/fees.ts) and in the worth-it answer. The Course schema description already
+  carried it after the merge. This also labels other list-only fees in those two places (MATS, JSS BBA, GGSIPU
+  BBA/B.Com): the labels come from their own sourced feeBreakdown entries. check-hub-fee-text stays at 0.
+
 ## 2026-11-28 · C4: Shivaji University online MBA hub unlocked on the university's own published total (branch fix/c4-shivaji-mba, not pushed)
 
 - **Why:** /universities/shivaji-university-online/mba (380 impressions, 3 months to 10 Nov) was noindexed by fees rule

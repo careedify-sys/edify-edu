@@ -10,7 +10,7 @@ import { getShortUniversityName } from '@/lib/format'
 import { COUPONS } from '@/lib/coupons'
 import type { Program } from '@/lib/data'
 import { getPageContent } from '@/lib/data/page-content'
-import { getExactFee, formatExactFee, feeAnswerSentences, isLabelledFee, FEE_COUNSELLOR_LINE } from '@/lib/fees'
+import { getExactFee, formatExactFee, formatExactFeeListLabelled, feeAnswerSentences, isLabelledFee, FEE_COUNSELLOR_LINE } from '@/lib/fees'
 import { nirfForProgramme } from '@/lib/data-slim'
 import type { PageContent } from '@/lib/data/page-content-schema'
 
@@ -411,7 +411,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                   universityId={u.id}
                   programSlug={programSlug}
                   program={program}
-                  fees={formatExactFee(getExactFee(u, program)) ?? FEE_COUNSELLOR_LINE}
+                  fees={formatExactFeeListLabelled(getExactFee(u, program)) ?? FEE_COUNSELLOR_LINE}
                   duration={pd.duration}
                   cleanName={cleanName}
                 />

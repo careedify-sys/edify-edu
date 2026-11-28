@@ -13,6 +13,7 @@ import { naacSuffix, naacSegment, naacAccredited } from '@/lib/seo/display-guard
 import { shouldIndexUniversity, unverifiedDescription } from '@/lib/seo/mode-unverified'
 import { isSpecNoindexed } from '@/lib/seo/spec-noindex'
 import { debApprovedSentence } from '@/lib/seo/deb-basis'
+import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
 
 // ── Static Params — sourced from Excel manifest ───────────────────────────────
 export async function generateStaticParams() {
@@ -49,7 +50,13 @@ export async function generateMetadata(
   // compactFee of raw pd.fees, or of the MBA-led feeMin, with no getDisplayFee
   // gate, so a suppressed or placeholder fee could still reach the title.
   const feeExact = formatExactFeeShort(getExactFee(u, 'MBA'))
-  const fee = feeExact ?? 'UGC-DEB Approved'
+  // Head freeze: see lib/seo/bba-fee-title-freeze.ts. The title is always
+  // frozen; the meta only on an indexed spec page (a noindexed page's meta may
+  // carry the fee).
+  const specIndexed = shouldIndexUniversity(u.id) && !isSpecNoindexed(u.id, 'mba', canonicalSlug)
+  const frozen = MBA_HEAD_FROZEN_FEELESS.has(u.id)
+  const fee = (frozen ? null : feeExact) ?? 'UGC-DEB Approved'
+  const metaFee = frozen && specIndexed ? null : feeExact
   const nirfLabel = nirfForProgramme(u, 'MBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
   // CTR-tuned title (2026-05-25): short uni + short spec, fee, NAAC, year. No em dash.
@@ -58,7 +65,7 @@ export async function generateMetadata(
       `${shortName} MBA ${shortSpec} ${year}: ${fee}${naacSegment(u.naac)} | edifyedu.in`,
       shortSpec,
     )
-  const baseDescription = clampDescription(`Online MBA in ${spec} from ${titleName}: ${feeExact ? `${feeExact} fees` : 'fees on request'}, eligibility, syllabus and admission ${year}.${naacSuffix(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} Compare before you enrol.`)
+  const baseDescription = clampDescription(`Online MBA in ${spec} from ${titleName}: ${metaFee ? `${metaFee} fees` : 'fees on request'}, eligibility, syllabus and admission ${year}.${naacSuffix(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} Compare before you enrol.`)
 
   // Mode-unverified universities: see lib/seo/mode-unverified.ts.
   const description = shouldIndexUniversity(u.id)
@@ -79,7 +86,7 @@ export async function generateMetadata(
       images: [{ url: '/og.webp', width: 1200, height: 630 }],
     },
     twitter: { card: 'summary_large_image', title, description },
-    robots: { index: shouldIndexUniversity(u.id) && !isSpecNoindexed(u.id, 'mba', canonicalSlug), follow: true },
+    robots: { index: specIndexed, follow: true },
   }
 }
 

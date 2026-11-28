@@ -17,6 +17,7 @@ import { formatUniversityDisplayName } from '@/lib/format'
 import { feePlanTableHtml, nmimsNoDistanceHtml, symbiosisDistanceAnswerHtml } from '@/lib/fee-plans'
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
 import { getUniversityCover } from '@/lib/university-covers'
+import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
 
 // The phrase people type for a university's online arm, where it differs from
 // the short title name. Amity's short name is "Amity", but the searches are
@@ -58,7 +59,8 @@ export async function generateMetadata(
   // from getDisplayFee so a suppressed figure stays suppressed here too.
   // With no MBA hub, getDisplayFee falls back to the record's placeholder range.
   // Exact rupees via getExactFee (list price where a discount applies).
-  const mbaFee = liveProgs.includes('MBA') ? formatExactFeeShort(getExactFee(u, 'MBA')) : null
+  // Head freeze for a newly unlocked MBA fee: see lib/seo/bba-fee-title-freeze.ts.
+  const mbaFee = liveProgs.includes('MBA') && !MBA_HEAD_FROZEN_FEELESS.has(u.id) ? formatExactFeeShort(getExactFee(u, 'MBA')) : null
   const hasFee = !!mbaFee
   const feeStr = hasFee ? `MBA ${mbaFee}` : ''
   const feeSeg = hasFee ? `${feeStr}, ` : ''

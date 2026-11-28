@@ -361,6 +361,20 @@ export function formatExactFee(e: ExactFee): string | null {
   return b.net ? `${listPart}; ${rupees(b.net.min, b.net.max)} ${b.net.label}` : fmtIndianFull(b.list)
 }
 
+/**
+ * formatExactFee, except that a list-only labelled fee (one price, no modes,
+ * no net) keeps its label: "₹1,24,640 Actual fee, Part I & II (2026-27), exam
+ * and eligibility fees extra". For cells and cards that print one figure with
+ * no room for a sentence. Every other fee prints exactly as formatExactFee
+ * (C4 QA F6, 2026-11-28).
+ */
+export function formatExactFeeListLabelled(e: ExactFee): string | null {
+  if (e.kind === 'labelled' && !e.breakdown.modes?.length && !e.breakdown.net && e.breakdown.listLabel) {
+    return `${fmtIndianFull(e.breakdown.list)} ${e.breakdown.listLabel}`
+  }
+  return formatExactFee(e)
+}
+
 /** Per-semester fee, only where the university publishes one. Never derived from a total. */
 export function formatPublishedSemesterFee(e: ExactFee): string | null {
   if (e.kind !== 'labelled' || !e.breakdown.perSemester) return null

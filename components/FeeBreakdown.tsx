@@ -33,6 +33,9 @@ const NO_UNSOURCED_FEE_COMPONENTS = new Set([
   // 2026-11-28: MAHE's BBA page publishes semester, annual and full payment and a
   // no-cost EMI, but names no lending partner and no study-material inclusion.
   'manipal-academy-higher-education-online',
+  // C4 QA F4 (2026-11-28): Shivaji's 2026-27 fee PDF prints Part I and Part I & II
+  // columns only, and names no EMI, lender or study-material inclusion.
+  'shivaji-university-online',
 ])
 
 export default function FeeBreakdown({ u, pd, program, cleanName, headingOverride, spec }: Props) {
