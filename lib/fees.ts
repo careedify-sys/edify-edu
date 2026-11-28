@@ -362,6 +362,18 @@ export function formatExactFee(e: ExactFee): string | null {
 }
 
 /**
+ * A list figure followed by its label. A label that opens with a figure
+ * ("₹15,000 × 6 semesters, plus ₹400 one-time charges") goes in brackets, so two
+ * rupee amounts never sit side by side and read as two prices (C4 QA L1); a
+ * label that already holds brackets follows a comma instead, so brackets never
+ * nest. Any other label follows a space, as before.
+ */
+export function joinListLabel(fee: string, label: string): string {
+  if (/^[₹\d]/.test(label)) return label.includes('(') ? `${fee}, ${label}` : `${fee} (${label})`
+  return `${fee} ${label}`
+}
+
+/**
  * formatExactFee, except that a list-only labelled fee (one price, no modes,
  * no net) keeps its label: "₹1,24,640 Actual fee, Part I & II (2026-27), exam
  * and eligibility fees extra". For cells and cards that print one figure with
@@ -370,7 +382,7 @@ export function formatExactFee(e: ExactFee): string | null {
  */
 export function formatExactFeeListLabelled(e: ExactFee): string | null {
   if (e.kind === 'labelled' && !e.breakdown.modes?.length && !e.breakdown.net && e.breakdown.listLabel) {
-    return `${fmtIndianFull(e.breakdown.list)} ${e.breakdown.listLabel}`
+    return joinListLabel(fmtIndianFull(e.breakdown.list), e.breakdown.listLabel)
   }
   return formatExactFee(e)
 }
@@ -463,7 +475,7 @@ export function formatLabelledFee(e: ExactFee, u?: University, program?: Program
     ? b.modes.map(m => `${fmtIndianFull(m.amount)} (${m.label})`).join('; ')
     : b.net
       ? `${fmtIndianFull(b.list)} ${b.listLabel ?? 'list'}; ${rupees(b.net.min, b.net.max)} ${b.net.label}`
-      : b.listLabel ? `${fmtIndianFull(b.list)} ${b.listLabel}` : fmtIndianFull(b.list)
+      : b.listLabel ? joinListLabel(fmtIndianFull(b.list), b.listLabel) : fmtIndianFull(b.list)
   const extras = u && program ? extrasClause(u, program, '') : null
   return extras ? `${main}; ${extras}` : main
 }

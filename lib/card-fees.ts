@@ -8,12 +8,14 @@
 // fee is left out, and the card falls back to the counsellor line.
 import { UNIVERSITIES } from './data'
 import type { Program } from './data'
-import { getExactFee, formatExactFeeShort, type ExactFee } from './fees'
+import { getExactFee, formatExactFeeShort, isLabelledFee, type ExactFee } from './fees'
 import { getResolvableProgrammes } from './seo/safe-internal-links'
 
 // text is what the card prints; min/max are the same gated rupees, used only to
 // sort and filter /universities so the controls never order by a hidden placeholder.
-export type CardFee = { text: string; min: number; max: number }
+// labelled: the fee carries a label (payment modes, list vs net, or a label on
+// what the figure covers), so the card must not call it a total (C4 QA B1).
+export type CardFee = { text: string; min: number; max: number; labelled?: boolean }
 export type CardFees = Record<string, Partial<Record<Program, CardFee>>>
 
 function bounds(e: ExactFee): { min: number; max: number } | null {
@@ -38,7 +40,7 @@ export function buildCardFees(ids?: readonly string[]): CardFees {
       const e = getExactFee(u, p)
       const text = formatExactFeeShort(e)
       const b = bounds(e)
-      if (text && b) row[p] = { text, ...b }
+      if (text && b) row[p] = { text, ...b, ...(isLabelledFee(e) ? { labelled: true } : {}) }
     }
     out[u.id] = row
   }

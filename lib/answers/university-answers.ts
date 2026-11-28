@@ -265,12 +265,14 @@ function q1(u: University, n: string): AnswerSection {
   // "More than one published price" only when there is more than one: payment
   // modes, a list vs net pair, or a published per-semester figure. A list-only
   // labelled fee (Shivaji, MATS) is one price and states its label instead
-  // (C4 QA F3, 2026-11-28).
+  // (C4 QA F3, 2026-11-28). The wording is "lists a fee of", never "published":
+  // feeBreakdown.source is free text, so nothing says whether the university
+  // prints that total, and MATS's is our own year x count (C4 QA B3).
   const b1 = fee.kind === 'labelled' ? fee.breakdown : null
   const onePrice = !!b1 && (b1.modes?.length ?? 0) <= 1 && !b1.net && !b1.perSemester && !!b1.listLabel
   const oneLabel = onePrice ? b1!.listLabel!.charAt(0).toLowerCase() + b1!.listLabel!.slice(1) : ''
   const lead = onePrice
-    ? `The ${n} online MBA has one published fee: ${total}, ${oneLabel}. Fees are indicative and change by intake, so confirm the current fee with our counsellor before you pay anything.`
+    ? `The ${n} online MBA lists a fee of ${total}, ${oneLabel}. Fees are indicative and change by intake, so confirm the current fee with our counsellor before you pay anything.`
     : fee.kind === 'labelled'
     ? `The ${n} online MBA has more than one published price: ${total}. The table sets out each tier with its label, so you can see which figure applies to you. Fees are indicative and change by intake, so confirm the current fee with our counsellor before you pay anything.`
     : `The ${n} online MBA costs ${total} in total for the ${dur} programme, on the fee data edifyedu.in holds for it. Fees are indicative and change by intake, so confirm the current figure, and any registration or exam charge, with our counsellor before you pay.`
@@ -296,7 +298,7 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
   // (C4 QA F6). Multi-price fees are unchanged.
   const fb = fee.kind === 'labelled' ? fee.breakdown : null
   const feeShort = feeShortBare && fb && fb.listLabel && !fb.net && (fb.modes?.length ?? 0) <= 1 && !fb.perSemester
-    ? `${feeShortBare} (${fb.listLabel.charAt(0).toLowerCase() + fb.listLabel.slice(1)})`
+    ? `${feeShortBare}, ${fb.listLabel.charAt(0).toLowerCase() + fb.listLabel.slice(1)}`
     : feeShortBare
   const mgt = om.has('nirf') ? null : nirfMgtPhrase(u), univ = om.has('nirf') ? null : nirfUnivPhrase(u)
   const pros: string[] = [], cons: string[] = []

@@ -24,7 +24,7 @@ interface Props {
 // Included (digital)" row instead of asserting them.
 // B3 batch 17 round 2: the six universities whose spec fees.body was swept to the factSweep line render this
 // component on those pages, and none has a source for "lending partners" or "Study Material included".
-const NO_UNSOURCED_FEE_COMPONENTS = new Set([
+export const NO_UNSOURCED_FEE_COMPONENTS = new Set([
   'vignan-university-online', 'yenepoya-university-online',
   'amrita-vishwa-vidyapeetham-online', 'arka-jain-university-online', 'chandigarh-university-online',
   'chitkara-university-online', 'kurukshetra-university-online', 'lovely-professional-university-online',

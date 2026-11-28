@@ -5,7 +5,7 @@ import FeesTableClient, { type FeeCell } from '@/components/FeesTableClient'
 import feesData from '@/data/fees-hub-data.json'
 import { naacPhrase, programmeEmiFrom } from '@/lib/seo/display-guards'
 import { getUniversityById, type Program } from '@/lib/data'
-import { getExactFee, formatExactFeeShort, type ExactFee } from '@/lib/fees'
+import { getExactFee, formatExactFeeShort, formatExactFeeDetail, isLabelledFee, type ExactFee } from '@/lib/fees'
 
 const BASE = 'https://edifyedu.in'
 const year = new Date().getFullYear()
@@ -60,6 +60,13 @@ const feeCells: Record<string, FeeCell> = (() => {
         const text = formatExactFeeShort(e)
         if (!text) continue
         cell.fee = p === 'MBA' ? text : `${text} (${p})`
+        // C4 QA B1: a labelled fee prints its label under the figure, so the
+        // "Total Fee" column never shows it bare.
+        const note = isLabelledFee(e) ? formatExactFeeDetail(e) : null
+        if (note) cell.note = note
+        // A list-only labelled fee (one figure whose label says what it covers,
+        // e.g. exam fees extra) is not counted as a "published total fee".
+        if (e.kind === 'labelled' && !e.breakdown.modes?.length && !e.breakdown.net && e.breakdown.listLabel) cell.notTotal = true
         ;[cell.sortMin, cell.sortMax] = sortBounds(e)
         break
       }
@@ -74,7 +81,8 @@ const feeCells: Record<string, FeeCell> = (() => {
 // B3 batch 12 QA F1: the descriptions, lede and schema count rows that actually show a
 // publishable fee, not rows with a raw feeMin. The title/H1 count is left as it was
 // (title freeze); it still holds because the table compares every row.
-const published = feesData.filter(u => feeCells[u.id].fee !== 'On request').length
+const published = feesData.filter(u => feeCells[u.id].fee !== 'On request' && !feeCells[u.id].notTotal).length
+const labelledOnly = feesData.filter(u => feeCells[u.id].notTotal).length
 
 const programCounts = (() => {
   const counts: Record<string, number> = {}
@@ -228,7 +236,7 @@ export default function FeesPage() {
               Online MBA &amp; Degree Fees {year}: {priced.length} Universities Compared
             </h1>
             <p className="text-ink-2 text-sm md:text-base max-w-2xl">
-              Published total fee for <strong>{published}</strong> of {feesData.length} UGC-DEB approved universities; the rest show "On request".
+              Published total fee for <strong>{published}</strong> of {feesData.length} UGC-DEB approved universities{labelledOnly > 0 ? `, and a labelled fee (not a total) for ${labelledOnly} more` : ''}; the rest show "On request".
               Filter by program, NAAC grade, or region. Fees are indicative. Talk to our counsellor before applying.
             </p>
             <div className="mt-4 flex flex-wrap gap-3">

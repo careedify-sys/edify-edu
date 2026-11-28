@@ -1,5 +1,37 @@
 # Fix log
 
+## 2026-11-28 · C4 QA round 2 fixes: no "total" for a labelled fee on listings, no unsourced payment step, neutral one-fee wording (branch fix/c4-shivaji-mba, not pushed)
+
+- **Why:** QA round 2 (audits/qa/2026-11-28-c4-shivaji-mba-premerge-rerun.md) found Shivaji's fee printed as an
+  all-inclusive total on two indexed listing pages, an unsourced "Semester-wise, EMI or one-shot payment" step on
+  its hub, and a new sentence calling MATS's ₹1,50,000 "published" when MATS prints ₹75,000 a year and the total is
+  our own multiplication.
+- **Merged origin/main 5ccbe37 first.** Conflict in data/blog-fee-baseline.json only, resolved to the per-slug
+  minimum of both sides (1771); the gate then lowered it to 1770.
+- **B1, /universities and homepage cards (lib/card-fees.ts, UniversityCard):** CardFee carries `labelled` from
+  isLabelledFee, and a labelled fee's card heading reads "MBA fee" instead of "MBA total fees". Applies to every
+  labelled fee (CU, LPU, MUJ, UU, Bharati, Shivaji, MATS, GGSIPU and the BBA ones), figures unchanged.
+- **B1, /fees:** a labelled fee prints its label (formatExactFeeDetail) under the figure in the "Total Fee" column,
+  desktop and mobile. The "published total fee" count no longer counts a list-only labelled fee (one figure whose
+  label says what it covers: Shivaji's exam and eligibility fees extra, MATS's and GGSIPU's per-period arithmetic),
+  so the meta reads 59, not 62. Fees with payment modes or a list and net pair are each full published totals and
+  stay counted. Holding 61 exactly was not possible with a general rule: every rule that gives 61 singles out
+  Shivaji. The lede now says "and a labelled fee (not a total) for 3 more".
+- **B2 (AdmissionSteps):** for ids in NO_UNSOURCED_FEE_COMPONENTS (now exported from FeeBreakdown.tsx) the "Pay
+  Fees" step reads "Pay the fee as listed by the university", on hubs and spec pages. Other universities unchanged.
+- **B3:** the one-price lead now reads "lists a fee of ₹X, <label>", never "published". Chosen over scoping by
+  source because feeBreakdown.source is free text, so no field says whether the university prints the total; the
+  neutral verb is true either way, and MATS's label already states the arithmetic. Answers diff over every MBA
+  record: only Shivaji and MATS Q1 and Q2 changed.
+- **L1:** joinListLabel (lib/fees.ts) puts a label that opens with a figure in brackets: "₹90,000 (₹15,000 × 6
+  semesters, plus ₹400 one-time charges)". Used by formatExactFeeListLabelled and formatLabelledFee.
+- **L2:** the worth-it answer joins the label with a comma, so MATS no longer nests brackets.
+- **Not fixed, for Rishi:** M1, the MATS (× 2, × 3), GGSIPU (× 6) and JSS (× 3) list totals from 30 Oct are our own
+  multiplications of per-year or per-semester fees. L3, the MATS labels omit the ₹1,000 a year admission form fee.
+  Low: the frozen Shivaji hub meta says "Fee structure verified by our counsellor" although the fee came from the
+  university's PDF; it predates this branch and stays frozen. MATS's site disallows ClaudeBot, so nothing was
+  fetched from it.
+
 ## 2026-11-28 · C4 QA round 1 fixes: Shivaji MBA fee labelled everywhere, heads frozen (branch fix/c4-shivaji-mba, not pushed)
 
 - **Why:** QA (audits/qa/2026-11-28-c4-shivaji-mba-premerge.md) failed 94c33d6. The hub FAQ, FAQPage schema and fee
