@@ -153,6 +153,13 @@
   listed. Metas are unchanged (still byte-identical to origin/main).
   The same guard drops "3+ specialisations" from the hub Course schema and SchemaBlock, and the profile
   Specialisations tile, for the SGT and VGU MBA.
+- **QA round 4 (audits/qa/2026-12-02-mba-facts-c01-premerge-rerun.md):** the hub eyebrow (UniHero) still read
+  "POSTGRADUATE · 3 Specialisations · 2 Yrs" on SGT and VGU, and the /programs listing (ProgramPageClient) and
+  /compare card (CompareClient) printed "3 Specialisations" for them and "0 Specialisations" for Marwadi and MMU.
+  isPartialMbaSpecList (lib/seo/meta-freeze.ts) now drops the count there, and a zero list drops it too. The /compare
+  card keeps the track chips under "Specialisations (partial list)". The /programs comparison table cell reads "Partial list" for them. The UniHero fallback subline no longer says
+  "Choose from N+" for a partial or empty list. Head tags unchanged against 7006b75.
+
 
 
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)

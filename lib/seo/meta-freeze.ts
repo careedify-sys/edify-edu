@@ -22,3 +22,8 @@ export const META_CITY_FROZEN = new Set<string>([
   'sgt-university-online',
   'university-of-mysore-online',
 ])
+
+// True when our MBA spec list for this university is partial, so no spec count
+// may be printed anywhere a reader sees it (C01 QA round 4).
+export const isPartialMbaSpecList = (id: string, program: string): boolean =>
+  program === 'MBA' && META_MBA_SPEC_COUNT[id] !== undefined
