@@ -26,6 +26,11 @@ import { formatNirfBadge } from '../data-slim'
 import naacVerified from '../../data/naac-verified.json'
 import { provenance } from './provenance'
 import { getFeePlans } from '../fee-plans'
+import { META_MBA_SPEC_COUNT } from '../seo/meta-freeze'
+
+// C01 QA round 3: our MBA spec list for this university is shorter than its
+// official one (SGT 8, VGU 12; lib/seo/meta-freeze.ts), so no count is printed.
+const isPartialSpecList = (u: University): boolean => META_MBA_SPEC_COUNT[u.id] !== undefined
 
 export type QId = 'Q1' | 'Q2' | 'Q3' | 'Q4' | 'Q5' | 'Q6' | 'Q7' | 'Q8' | 'Q9' | 'Q10' | 'X'
 
@@ -301,7 +306,8 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
     else cons.push('Against: no NIRF ranking for the parent institution.')
   }
   // C01 QA: k === 0 means no published list (Marwadi, MMU). Say nothing about a count.
-  if (!om.has('specCount') && k > 0) {
+  const partial = isPartialSpecList(u)
+  if (!om.has('specCount') && k > 0 && !partial) {
     if (k >= 10) pros.push(`For: ${k} specialisations, a wide choice.`)
     else if (k <= 6) cons.push(`Against: ${k} specialisations, a narrow choice.`)
   }
@@ -311,7 +317,7 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
   if (fee.kind === 'none' && !hubHasFeePlan && !om.has('fee')) cons.push('Against: no fee edifyedu.in can publish, so get the full fee in writing first.')
   cons.push(pf ? `Against: ${pf.cell.charAt(0).toLowerCase() + pf.cell.slice(1)}.` : 'Against: no placement outcome for online graduates verified by edifyedu.in.')
   const naacBit = om.has('naac') ? '' : u.naac ? ` with NAAC ${u.naac} accreditation` : ' with no NAAC grade on record'
-  const offer = k === 0 && !om.has('specCount')
+  const offer = (k === 0 || partial) && !om.has('specCount')
     ? (feeShort ? `Its published fee is ${feeShort}.` : '')
     : om.has('specCount')
     ? (feeShort ? `Its published fee is ${feeShort}.` : `Its specialisations are listed on its programme page.`)
@@ -361,6 +367,16 @@ function q5(u: University, n: string): AnswerSection | null {
   const specs = specList(u)
   if (!specs.length) return null
   const k = specs.length
+  if (isPartialSpecList(u)) {
+    return {
+      key: 'specialisations', q: 'Q5', heading: `What specialisations does ${n} online MBA offer?`,
+      lead: `${n} offers more online MBA specialisations than edifyedu.in lists. The tracks we hold are below. Confirm the full, current list with our counsellor before you apply.`,
+      bullets: specs,
+      notPublished: 'Not recorded on edifyedu.in: the full specialisation list, whether a dual specialisation is offered, or a separate fee for any track.',
+      faq: { q: `What specialisations does ${n} online MBA offer?`, a: `edifyedu.in lists some of them: ${specs.join(', ')}. ${n} offers more, so confirm the full list with our counsellor.` },
+      sources: ['lib/data.ts programDetails.MBA.specs (partial list)', 'lib/seo/meta-freeze.ts META_MBA_SPEC_COUNT'], backed: true,
+    }
+  }
   const lead = k === 1
     ? `${n} offers one specialisation in its online MBA on the programme list edifyedu.in holds: ${specs[0]}. If you want a different track, compare other universities before you apply, and confirm with our counsellor that this track is open for your intake.`
     : `${n} offers ${k} specialisations in its online MBA on the programme list edifyedu.in holds, from ${specs[0]} to ${specs[k - 1]}. The full list is below. Confirm with our counsellor that your chosen specialisation is open for your intake before you pay any fee.`

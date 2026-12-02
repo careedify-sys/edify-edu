@@ -144,6 +144,14 @@
   - Zero-spec: with an empty spec list the worth-it block drops the "N specialisations" con and the "offers N
     specialisations" sentence (Marwadi now reads "Its published fee is Rs 99,000.", MMU drops the sentence). The
     profile FAQ reads "an MBA".
+- **QA round 3 (coordinator follow-up):** the SGT and VGU MBA hubs still said "It offers 3 specialisations",
+  "Against: 3 specialisations", "offers 3 specialisations ... on the programme list edifyedu.in holds" and the FAQ
+  "3 specialisations: ...". The official counts are 8 (SGT brochure) and 12 (onlinevgu.com), so to a reader 3 is
+  false. Where META_MBA_SPEC_COUNT has an override, the worth-it block now drops the count clause and its pro/con,
+  Q5 says the university offers more than edifyedu.in lists and shows the tracks we hold, and the UniProgramBody
+  MBA FAQ lists them "among others". The frozen number is not printed in body copy, because those tracks are not
+  listed. Metas are unchanged (still byte-identical to origin/main).
+
 
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
 
