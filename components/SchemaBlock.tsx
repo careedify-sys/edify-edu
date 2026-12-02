@@ -7,6 +7,7 @@ import { formatUniversityDisplayName } from '@/lib/format'
 import { getProgramSchemaOffer, getProgramSchemaFeeFragment, closeSchemaSentence } from '@/lib/seo/program-schema'
 import { shouldIndexUniversity, shouldIndexProgramme } from '@/lib/seo/mode-unverified'
 import { durationYears as parseDurationYears } from '@/lib/seo/duration'
+import { isMbaDebGated } from '@/lib/seo/mba-deb-gate'
 // Sharda's MBA count follows its head freeze (6+, portal prints 7), C00 re-QA N2.
 import { frozenMbaSpecCount } from '@/lib/seo/spec-count-head-freeze'
 
@@ -76,7 +77,11 @@ export default function SchemaBlock({ u, pd, program, programSlug, spec, specSlu
     timeRequired: `P${durationYears}Y`,
     url: pageUrl,
     offers: {
-      ...(offer ?? { '@type': 'Offer', priceCurrency: 'INR', availability: 'https://schema.org/InStock' }),
+      // No fee on record: an Offer with only its category. It used to carry
+      // priceCurrency and availability InStock with no price, so a hub whose
+      // body says the fee is not listed still advertised a purchasable offer
+      // (Shiv Nadar MBA, hub template audit 2026-12-02, P0-3).
+      ...(offer ?? { '@type': 'Offer' }),
       url: pageUrl,
       category: 'Online Education',
       ...(offer?.['@type'] === 'Offer' && coupon ? {
@@ -104,7 +109,11 @@ export default function SchemaBlock({ u, pd, program, programSlug, spec, specSlu
   // That is the exact claim we cannot support, and as structured data it travels further than the visible copy. Emit the
   // breadcrumb only. See MODE_UNVERIFIED_UNIS in lib/seo/should-index.ts.
   // C04: also off for a programme whose mode is unverified on its own.
-  const emitCourse = shouldIndexProgramme(u.id, program)
+  // Hub template audit (2026-12-02, P0-3): also off where the MBA DEB gate
+  // applies (lib/seo/mba-deb-gate.ts). Those hubs are noindex and their body
+  // says the register has no 2026-27 online MBA entry, while the Course still
+  // stamped courseMode Online with an InStock Offer and no price.
+  const emitCourse = shouldIndexProgramme(u.id, program) && !isMbaDebGated(u.id, program)
 
   return (
     <>

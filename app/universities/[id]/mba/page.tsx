@@ -11,7 +11,6 @@
 // real HTTP 404s; this file just makes the app-side branching consistent.
 import { headView, descView } from '@/lib/seo/c05-head-freeze'
 import { naacSegmentForDescription, naacAccreditedFor } from '@/lib/seo/naac-dated'
-import { mbaMetaDebSentence, mbaModeUnconfirmed } from '@/lib/seo/meta-deb-sentence'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { UNIVERSITIES, getUniversityById } from '@/lib/data'
@@ -19,6 +18,7 @@ import { nirfForProgramme } from '@/lib/data-slim'
 import type { ProgramDetail } from '@/lib/data'
 import { getTitleName, getShortTitleName, clampTitle, clampTitleFeeLed, clampDescription } from '@/lib/seo-title'
 import { getDisplayFee, getExactFee, formatExactFeeShort } from '@/lib/fees'
+import { hubBodyPrintsFee } from '@/lib/fee-plans'
 import { shouldIndexProgrammeHub } from '@/lib/seo/should-index'
 import { getProgramSchemaOffer, getProgramSchemaFeeFragment, closeSchemaSentence } from '@/lib/seo/program-schema'
 import { MBA_SEO_OVERRIDES } from '@/lib/mba-seo-overrides'
@@ -32,7 +32,7 @@ import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 import { headProgrammeSpecCount, specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import { mbaHeadFeeToken } from '@/lib/seo/mba-fee-title-freeze'
 import { getProgramLinks } from '@/lib/internal-links'
-import { bodyDebBasis } from '@/lib/seo/deb-basis'
+import { debApprovedSentence, bodyDebBasis } from '@/lib/seo/deb-basis'
 import { durationYears as parseDurationYears } from '@/lib/seo/duration'
 import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
 import { isMbaDebGated } from '@/lib/seo/mba-deb-gate'
@@ -152,8 +152,7 @@ export async function generateMetadata(
   const nirfLabel = nirfForProgramme(u, 'MBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
   // Sprint 1 FIX 2: fee comes from getDisplayFee (one canonical source).
-  // When feeTok === false the fee is suppressed everywhere; user sees
-  // "Fee structure verified by our counsellor" and the lead CTA instead.
+  // When feeTok === false the title carries no fee (see the description note below).
   const title = reviewTitle ?? (feeTok
     ? clampTitleFeeLed(
         `${titleName} ${onlinePrefix(u.id)}MBA Fees ${year}: ${feeTok}${naacSegment(u.naac)} [Review] | edifyedu.in`,
@@ -161,12 +160,23 @@ export async function generateMetadata(
         feeTok,
       )
     : clampTitle(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${naacPhrase(u.naac, "UGC-DEB Entitled")} [Review] | edifyedu.in`))
-  // Hub facts 2026-12-02: descriptions read descView (O.P. Jindal's frozen title grade stays out
-  // of its meta) and date a grade whose computed cycle passed (lib/seo/naac-dated.ts). Titles unchanged.
+  // Hub template audit (2026-12-02), Rishi's rule of that day: a false claim
+  // may leave a description; titles stay frozen. (1) The DEB sentence follows
+  // the body's gate (debApprovedSentence with a programme), so Shiv Nadar,
+  // DBAOU and Devi Ahilya stop saying "UGC-DEB approved." over a body that
+  // says otherwise. (2) "Fee structure verified by our counsellor" claimed a
+  // verification no record backs: it goes where the body prints a fee (CUTN,
+  // whose head fee is frozen out of the title) and reads "Fee on request from
+  // our counsellor." where the body prints none. The DEB sentence goes first so
+  // that clampDescription drops the fee line, not the gate, on a long meta.
+  const debSentence = debApprovedSentence(u.id, 'UGC-DEB approved.', 'MBA')
+  // Hub facts 2026-12-02: the NAAC segment reads descView (O.P. Jindal's frozen title grade stays
+  // out of its meta) and dates a grade whose computed cycle passed (lib/seo/naac-dated.ts).
   const descNaac = naacSegmentForDescription(u.id, descView(uReal)?.naac)
+  const bodyPrintsFee = hubBodyPrintsFee(uReal, 'MBA')
   const baseDescription = feeTok
-    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees${specSeg ? `, ${specSeg}` : ''}${descNaac}${nirfStr}. ${mbaMetaDebSentence(u.id)} See honest review, syllabus and placement data.`)
-    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}${specSeg ? `: ${specSeg}` : ''}${descNaac}${nirfStr}. ${mbaModeUnconfirmed(u.id) ? '' : 'Fee structure verified by our counsellor. '}${mbaMetaDebSentence(u.id)}`)
+    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees${specSeg ? `, ${specSeg}` : ''}${descNaac}${nirfStr}. ${debSentence} See honest review, syllabus and placement data.`)
+    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}${specSeg ? `: ${specSeg}` : ''}${descNaac}${nirfStr}. ${debSentence}${bodyPrintsFee ? '' : ' Fee on request from our counsellor.'}`)
 
   const keywords = [
     `${u.name} online MBA fees`,
@@ -215,7 +225,7 @@ export async function generateMetadata(
   })
 }
 
-// ── MBA JSON-LD (EducationalOccupationalProgram + BreadcrumbList) ──
+// ── MBA JSON-LD (EducationalOccupationalProgram; the BreadcrumbList is SchemaBlock's) ──
 function MBAProgramSchema({
   u,
   pd,
@@ -257,21 +267,16 @@ function MBAProgramSchema({
 
   if (kw) programSchema.keywords = kw
 
-  const breadcrumbSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: baseUrl },
-      { '@type': 'ListItem', position: 2, name: 'Universities', item: `${baseUrl}/universities` },
-      { '@type': 'ListItem', position: 3, name: u.name, item: `${baseUrl}/universities/${u.id}` },
-      { '@type': 'ListItem', position: 4, name: 'Online MBA', item: pageUrl },
-    ],
-  }
+  // BreadcrumbList comes from components/SchemaBlock.tsx (rendered by
+  // UniProgramBody). A second copy here gave every hub two identical
+  // BreadcrumbList blocks (hub template audit 2026-12-02, P1-2).
 
   // MBA C02: programSchema says "UGC-DEB approved" and educationalProgramMode
   // 'Online'. Neither holds where the programme's entitlement is unconfirmed
   // (MODE_UNVERIFIED_PROGRAMMES), so emit the breadcrumb only, as SchemaBlock does.
-  const emitProgram = shouldIndexUniversity(u.id, 'MBA')
+  // Hub template audit (2026-12-02, P0-3): the MBA DEB gate (Shiv Nadar, GTU,
+  // Madras, Alva's) follows the body too, as SchemaBlock's Course does.
+  const emitProgram = shouldIndexUniversity(u.id, 'MBA') && !isMbaDebGated(u.id)
   return (
     <>
       {emitProgram && (
@@ -280,10 +285,6 @@ function MBAProgramSchema({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(programSchema) }}
         />
       )}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
-      />
     </>
   )
 }

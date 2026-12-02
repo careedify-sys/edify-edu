@@ -69,9 +69,19 @@ export function debBasis(uniId?: string): DebBasis | null {
 /**
  * "UGC-DEB approved." for a register-listed university, or the basis phrase
  * as a sentence for one that is not. For meta descriptions and schema prose.
+ *
+ * With `program` (hub and specialisation meta descriptions), the sentence
+ * follows the same gate as the body, bodyDebBasis: the MBA DEB gate and the
+ * programme-level mode gate. Hub template audit, 2026-12-02: Shiv Nadar's MBA
+ * meta said "UGC-DEB approved." while its body said the register has no
+ * 2026-27 entry, and the DBAOU and Devi Ahilya MBA metas said the same over a
+ * body that says the online MBA is not confirmed. Rishi's rule of 2 Dec 2026:
+ * removing a false claim from a description is allowed, only titles are
+ * frozen. No title calls this function. Without `program` (university
+ * profile metas) it reads debBasis only, as before.
  */
-export function debApprovedSentence(uniId: string | undefined, form: 'UGC-DEB approved.' | 'UGC DEB approved.' = 'UGC-DEB approved.'): string {
-  const b = debBasis(uniId)
+export function debApprovedSentence(uniId: string | undefined, form: 'UGC-DEB approved.' | 'UGC DEB approved.' = 'UGC-DEB approved.', program?: string): string {
+  const b = program ? bodyDebBasis(uniId, program) : debBasis(uniId)
   return b ? b.metaSentence : form
 }
 
@@ -116,8 +126,9 @@ export function profileDebBasis(uniId: string | undefined, program: string = 'MB
  * shows no online MBA entitlement. The programme-level mode gate counts too
  * (integ QA 2026-12-02), so a hub whose status note says the programme is not
  * confirmed online never prints an approval or an online-delivery claim.
- * Never call this from generateMetadata: titles and meta descriptions are
- * frozen and keep using debBasis.
+ * Titles never call this. Meta descriptions reach it through
+ * debApprovedSentence(id, form, program) (2 Dec 2026 rule: a false claim may
+ * leave a description; titles stay frozen).
  */
 export function bodyDebBasis(uniId: string | undefined, program: string = 'MBA'): DebBasis | null {
   return profileDebBasis(uniId, program) ?? programmeModeBasis(uniId, program)

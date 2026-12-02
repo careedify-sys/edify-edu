@@ -43,16 +43,12 @@ export const HUB_ROLLOUT: 'A' | 'D' = 'D'
 
 export const MIN_BACKED = 5
 
-// Questions the hub template FAQ already asks (UniProgramBody templateFaqs).
-// Their QuickAnswers FAQ items are not appended, so FAQPage asks each once.
-const TEMPLATE_FAQ_Q: ReadonlySet<QId> = new Set<QId>(['Q1', 'Q4', 'Q5', 'Q6', 'Q7', 'Q9'])
-
 export type ConflictKind = 'fee' | 'specCount' | 'naac' | 'nirf' | 'eligibility' | 'placements'
 export interface HubConflict { kind: ConflictKind; snippet: string }
 
 export interface HubAnswers {
   sections: AnswerSection[]
-  /** FAQ items to append to the hub's existing FAQ list and FAQPage schema. */
+  /** FAQ items to append to the hub's existing FAQ list and FAQPage schema. Never a question a section already renders. */
   faqs: { q: string; a: string }[]
   legit: { href: string; title: string } | null
   backed: number
@@ -190,8 +186,12 @@ export function getHubAnswers(u: University, rollout: 'A' | 'D' = HUB_ROLLOUT): 
   if (backed < MIN_BACKED) return null
 
   const n = displayName(u)
+  // Hub template audit (2026-12-02, P1-1): every section above renders on the
+  // hub as a question H2 with its lead, so its faq item printed the same
+  // question and the same paragraph a second time (CUTN's "worth it" answer
+  // appeared word for word twice). Section faqs are no longer appended; only
+  // questions no section renders go to the FAQ list.
   const faqs = [
-    ...sections.filter(s => s.faq && s.q !== 'X' && !TEMPLATE_FAQ_Q.has(s.q)).map(s => s.faq!),
     ...(c.has('specCount') ? [] : searchedSpecFaqs(u, n)),
     ...durationFaq(u, n),
   ]

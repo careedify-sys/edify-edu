@@ -87,16 +87,21 @@ export async function generateMetadata(
   // Hub facts 2026-12-02: the description reads descView (O.P. Jindal: title keeps its
   // frozen grade, the meta follows the record) and dates a lapsed-cycle grade (lib/seo/naac-dated.ts).
   const dNaac = descView(uReal)?.naac
+  // Hub facts QA F2 (2026-12-02): with no NAAC grade the description used to print
+  // "UGC-DEB Entitled." right before the DEB sentence ("UGC-DEB Entitled. UGC-DEB approved."
+  // on O.P. Jindal). The token repeated the DEB sentence and carried no register source of
+  // its own, so a description with no grade now prints no grade token. Titles keep naacSeg.
   const naacSegDesc = dNaac
     ? `NAAC ${naacDatedShort(u.id, dNaac) ?? dNaac}`
-    : shouldIndexUniversity(u.id) ? 'UGC-DEB Entitled' : 'Delivery Mode Unconfirmed'
+    : shouldIndexUniversity(u.id) ? '' : 'Delivery Mode Unconfirmed'
+  const descLead = [nirfForProgramme(u), naacSegDesc].filter(Boolean).join(', ')
+  const descDeb = profileMetaDebSentence(u.id)
   const mainProg = u.programs[0] || 'MBA'
   // C01 QA F2: the MBA share uses META_MBA_SPEC_COUNT where set (lib/seo/meta-freeze.ts).
   // C00: Sharda keeps its pre-C00 head count, see lib/seo/spec-count-head-freeze.ts.
   const specCount = frozenProfileSpecCount(u.id) ?? Object.entries(u.programDetails || {}).reduce((sum, [prog, pd]) => sum + (prog === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined ? META_MBA_SPEC_COUNT[u.id] : (pd?.specs?.length || 0)), 0)
   const nirfLabel = nirfForProgramme(u)
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
-  const nirfHook = nirfLabel ? ` ${nirfLabel},` : ''
   // CTR-tuned title (2026-05-25): lead with brand, fee number first, NAAC + bracket year hook.
   // Pattern: "{Uni} Online: ₹{fee} Fees, NAAC {grade} [{year} Review] | edifyedu.in"
   // Facts first: the fee and grade earn the click, the brand suffix does not.
@@ -115,12 +120,12 @@ export async function generateMetadata(
   // leaves the description's "online courses" list and is named as unconfirmed instead.
   const descProgs = mbaModeUnconfirmed(u.id) ? liveProgs.filter(p => p !== 'MBA') : liveProgs
   const descProgStr = `${descProgs.slice(0, 3).join(', ')}${descProgs.length < liveProgs.length ? '. Its MBA is not confirmed as online' : ''}`
-  let description = `${cleanName} online courses: ${descProgStr}.${hasFee ? ` ${feeStr} fees.` : ''}${nirfHook} ${naacSegDesc}. ${profileMetaDebSentence(u.id)}${specStr}${cityStr} Check ${year} eligibility, syllabus & placement data free.`
+  let description = `${cleanName} online courses: ${descProgStr}.${hasFee ? ` ${feeStr} fees.` : ''}${descLead ? ` ${descLead}.` : ''}${descDeb ? ` ${descDeb}` : ''}${specStr}${cityStr} Check ${year} eligibility, syllabus & placement data free.`
   if (description.length < 150) {
     // Same guards as the primary description. A record with few programmes and
     // no city produces a short primary string and falls through to here, which
     // is how "fees 0K, NAAC  accredited" reached the meta tags.
-    description = `${cleanName} online courses ${year}: ${descProgStr}.${hasFee ? ` ${feeStr} fees.` : ''} ${dNaac ? `NAAC ${naacDatedShort(u.id, dNaac) ?? `${dNaac} accredited`}` : 'UGC-DEB entitled'}${nirfStr}.${specStr}${cityStr} See verified fees, syllabus & honest placement data. Check eligibility free.`
+    description = `${cleanName} online courses ${year}: ${descProgStr}.${hasFee ? ` ${feeStr} fees.` : ''}${dNaac ? ` NAAC ${naacDatedShort(u.id, dNaac) ?? `${dNaac} accredited`}${nirfStr}.` : nirfLabel ? ` ${nirfLabel}.` : ''}${specStr}${cityStr} See verified fees, syllabus & honest placement data. Check eligibility free.`
   }
 
   const keywords = [

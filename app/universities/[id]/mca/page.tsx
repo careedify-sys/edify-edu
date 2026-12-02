@@ -15,6 +15,7 @@ import { nirfForProgramme } from '@/lib/data-slim'
 import type { ProgramDetail } from '@/lib/data'
 import { getTitleName, getShortTitleName, clampTitle, clampTitleFeeLed, clampDescription } from '@/lib/seo-title'
 import { getExactFee, formatExactFeeShort } from '@/lib/fees'
+import { hubBodyPrintsFee } from '@/lib/fee-plans'
 import { shouldIndexProgrammeHub } from '@/lib/seo/should-index'
 import { getProgramSchemaOffer, getProgramSchemaFeeFragment } from '@/lib/seo/program-schema'
 import { getMasterSyllabus } from '@/lib/content'
@@ -25,6 +26,7 @@ import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/d
 import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { durationYears as parseDurationYears } from '@/lib/seo/duration'
+import { bodyDebBasis } from '@/lib/seo/deb-basis'
 
 export async function generateStaticParams() {
   return UNIVERSITIES.filter(u => u.programs.includes('MCA')).map(u => ({ id: u.id }))
@@ -55,7 +57,7 @@ export async function generateMetadata(
   // list-vs-discount fee. getDisplayFee's compact form was parsed from
   // abbreviated pd.fees ("₹1.61L" for a ₹1,61,600 fee).
   const feeTok = formatExactFeeShort(getExactFee(u, 'MCA'))
-  const specCount = pd?.specs?.length || 3
+  const specCount = pd?.specs?.length || 0
   const nirfLabel = nirfForProgramme(u, 'MCA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
   const title = feeTok
@@ -65,9 +67,18 @@ export async function generateMetadata(
         feeTok,
       )
     : clampTitle(`${titleName} ${onlinePrefix(u.id)}MCA ${year}: ${naacPhrase(u.naac, "UGC-DEB Entitled")} [Review] | edifyedu.in`)
+  // Hub template audit (2026-12-02). No invented count: a hub with no
+  // specialisation list prints none (was a hardcoded fallback). The DEB
+  // sentence follows the body's gate (bodyDebBasis). "Fee structure verified by
+  // our counsellor" claimed a verification no record backs: it goes where the
+  // body prints a fee and reads "Fee on request from our counsellor." where it
+  // prints none. Titles are untouched (Rishi, 2 Dec 2026: a false claim may
+  // leave a description; titles stay frozen).
+  const debTail = bodyDebBasis(u.id, 'MCA')?.metaSentence ?? 'UGC-DEB approved.'
+  const bodyPrintsFee = hubBodyPrintsFee(uReal, 'MCA')
   const baseDescription = clampDescription(syllabus?.metaDesc || (feeTok
-    ? `${titleName} ${onlinePrefix(u.id)}MCA ${year}: ${feeTok} fees, ${specCount}+ specialisations${naacSegment(u.naac)}${nirfStr}. UGC-DEB approved. Check syllabus and eligibility free.`
-    : `${titleName} ${onlinePrefix(u.id)}MCA ${year}: ${specCount}+ specialisations${naacSegment(u.naac)}${nirfStr}. Fee structure verified by our counsellor. UGC-DEB approved.`))
+    ? `${titleName} ${onlinePrefix(u.id)}MCA ${year}: ${feeTok} fees${specCount > 0 ? `, ${specCount}+ specialisations` : ''}${naacSegment(u.naac)}${nirfStr}. ${debTail} Check syllabus and eligibility free.`
+    : `${titleName} ${onlinePrefix(u.id)}MCA ${year}${specCount > 0 ? `: ${specCount}+ specialisations` : ''}${naacSegment(u.naac)}${nirfStr}.${bodyPrintsFee ? '' : ' Fee on request from our counsellor.'} ${debTail}`))
 
   const dynamicKw = [
     `${u.name} online MCA fees`,
@@ -126,26 +137,16 @@ function MCAProgramSchema({
 
   if (kw) programSchema.keywords = kw
 
-  const breadcrumbSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: baseUrl },
-      { '@type': 'ListItem', position: 2, name: 'Universities', item: `${baseUrl}/universities` },
-      { '@type': 'ListItem', position: 3, name: u.name, item: `${baseUrl}/universities/${u.id}` },
-      { '@type': 'ListItem', position: 4, name: 'Online MCA', item: pageUrl },
-    ],
-  }
+  // BreadcrumbList comes from components/SchemaBlock.tsx (rendered by
+  // UniProgramBody). A second copy here gave every hub two identical
+  // BreadcrumbList blocks (hub template audit 2026-12-02, P1-2).
+
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(programSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
     </>
   )

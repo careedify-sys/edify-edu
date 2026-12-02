@@ -179,10 +179,67 @@
   "programmes": {
     "B.Com": {
       "pageUrl": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com.",
-      "highlights": [],
-      "curriculum": [],
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "The programme mode is stated as fully online.",
+          "excerpt": "Program Mode: Fully Online",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
+        },
+        {
+          "claim": "The programme carries 132 credits.",
+          "excerpt": "Program Credits: 132",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
+        },
+        {
+          "claim": "Teaching is in English medium.",
+          "excerpt": "English Medium",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
+        },
+        {
+          "claim": "The programme is open to citizens of any country.",
+          "excerpt": "Open to any citizen of any Country",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
+        },
+        {
+          "claim": "Semester 6 lists an internship.",
+          "excerpt": "Internship",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
+        },
+        {
+          "claim": "The course page lists commerce faculty, including Dr. Manisha Kadegiya (Head of Department & Assistant Professor in Commerce).",
+          "excerpt": "Dr. Manisha Kadegiya Head of Department & Assistant Professor in Commerce",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Financial Accounting - 1, Financial Accounting 2, Marketing Management, Gandhian Economics & Rural Development, Literature and Language - I, Writing and Presentation Skills, Introduction to Indic Knowledge Tradition.",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
+        },
+        {
+          "claim": "Semester 2: Financial Accounting - 3, Cloud Accounting - 1, Management in Digital Environment, Rural Development in India: Policies and Programmes, Practical English, Personality and Leadership Development, Curriculum for Introduction to Indic Knowledge Tradition.",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
+        },
+        {
+          "claim": "Semester 3: Cost Accounting - 1, Taxation, Managerial Economics, English and Communication, Common Employability Skills, Indic Knowledge System.",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
+        },
+        {
+          "claim": "Semester 4: Cost Accounting - 2, Cloud Accounting - 2, Taxation - 2, Indian Financial System, Fundamentals of Communication in English -1, Essential Marketing Communication, Great Epics of India: Ramayana and Mahabharata.",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
+        },
+        {
+          "claim": "Semester 5: Cost Accounting - 3, Management Accounting - 1, Auditing - 1, Financial Management, Human Research Management (as printed), English Language Comprehension, Digital Marketing & Search Engine Optimization.",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
+        },
+        {
+          "claim": "Semester 6: Cost Accounting - 2, IKS in Accounting - 1, Auditing - 2, Legal & Business Environment, Fundamentals of Communication in English - II, Internship.",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
+        }
+      ],
       "eligibility": {
-        "value": "12th pass any stream, or ITI pass with 12th English pass, or 10+2 diploma with equivalency certificate",
+        "value": "12th pass any stream, or ITI pass with 12th English pass, or 10+2 diploma with equivalency certificate (India); Class 12 / A-Levels / equivalent (international)",
         "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
       },
       "duration": {
@@ -190,10 +247,11 @@
         "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
       },
       "examMode": {
-        "value": "Online (portal: examinations are completely online)",
-        "source": "https://online.gujaratuniversity.ac.in/"
+        "value": null,
+        "source": null
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Gujarat University runs its B.Com fully online in English medium, over four years and 132 credits. Papers include Cloud Accounting, Taxation, Indian Financial System and Digital Marketing & Search Engine Optimization. The sixth semester lists an internship. Citizens of any country can apply."
     },
     "BA": {
       "pageUrl": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.COM",

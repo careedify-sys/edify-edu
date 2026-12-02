@@ -1,0 +1,112 @@
+{
+  "id": "chandigarh-university-online",
+  "checkedOn": "2026-12-02",
+  "officialSite": "https://www.cuchd.in/",
+  "onlinePortal": "https://www.onlinecu.in/",
+  "portalOfficialEvidence": "Accepted by the review coordinator on 2 Dec 2026 through the chain: the cuchd.in UGC public self-disclosure PDF (https://www.cuchd.in/new-assets/images/ugc-public-self-disclosure-document.pdf) links cuidol.in for ODL/Online programmes, and cuidol.in links https://www.onlinecu.in/ as its Online Learning (OL) programmes. See audits/verify/programmes-review-2026-12-02/rev-m.md.",
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.onlinecu.in/online-mba.php",
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "The page offers two MBA variants: one with three value-added certificates and one with a single value-added certificate.",
+          "excerpt": "3 Value-added Certificate 1 Value-added Certificate",
+          "source": "https://www.onlinecu.in/online-mba.php"
+        },
+        {
+          "claim": "The three-certificate variant adds credentials from Harvard Business Publishing, PMI and PwC.",
+          "excerpt": "Triple Industry Credentials from Harvard, PMI & PwC",
+          "source": "https://www.onlinecu.in/online-mba.php"
+        },
+        {
+          "claim": "In the three-certificate variant, PwC co-creates and teaches two MBA subjects, Financial Reporting & Analysis and Financial Management, and awards PwC-branded certificates.",
+          "excerpt": "PwC co-creates and teaches two full MBA subjects",
+          "source": "https://www.onlinecu.in/online-mba.php"
+        },
+        {
+          "claim": "The three-certificate variant includes 23 hours of PMI-aligned training and a 1-year PMI student membership.",
+          "excerpt": "23 hours of PMI-aligned training with a 1-year PMI student membership",
+          "source": "https://www.onlinecu.in/online-mba.php"
+        },
+        {
+          "claim": "Students can choose a dual specialisation.",
+          "excerpt": "Dual Specialization Options: Choose and combine subjects based on current industry needs.",
+          "source": "https://www.onlinecu.in/online-mba.php"
+        },
+        {
+          "claim": "The page lists 92 credits, 40+ live sessions, 80+ TA sessions and 20+ case studies and projects.",
+          "excerpt": "92 Credits 40+ Live Sessions 80+ TA Sessions 20+ Case Studies & Projects",
+          "source": "https://www.onlinecu.in/online-mba.php",
+          "kind": "university-claim"
+        },
+        {
+          "claim": "Faculty-led live interactive classes are used for doubt clearing through discussion.",
+          "excerpt": "Live Interactive Classes: Faculty-led sessions help clear doubts through discussion and interaction.",
+          "source": "https://www.onlinecu.in/online-mba.php"
+        },
+        {
+          "claim": "The digital learning platform gives access to notes, assessments and recorded lectures.",
+          "excerpt": "Digital Learning Platform: Provides easy access to notes, assessments, and recorded lectures online.",
+          "source": "https://www.onlinecu.in/online-mba.php"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1 (20 credits): Business, Society and Law; Financial Reporting and Analysis; Leadership & Organization Behavior; Managerial Economics; Marketing Management.",
+          "excerpt": "Business, Society and Law 4 Financial Reporting and Analysis 4",
+          "source": "https://www.onlinecu.in/online-mba.php"
+        },
+        {
+          "claim": "Semester 2 (20 credits): Strategic People Management (with a live industry project); Consumer Behaviour; Business Research Methods; Financial Management; Operations and Quality Management.",
+          "excerpt": "Strategic People Management (with Live Industry Project) 4 Consumer Behaviour 4",
+          "source": "https://www.onlinecu.in/online-mba.php"
+        },
+        {
+          "claim": "Semester 3 (28 credits): Strategy, Business and Globalization; Decision Science; four specialisation electives; Capstone Project I with a live industry project.",
+          "excerpt": "Strategy, Business and Globalization 4 Decision Science 4",
+          "source": "https://www.onlinecu.in/online-mba.php"
+        },
+        {
+          "claim": "Semester 4 (24 credits): Project Management; AI for Managers; two specialisation electives; Capstone Project II with a live industry project.",
+          "excerpt": "Project Management 4 AI for Managers 4",
+          "source": "https://www.onlinecu.in/online-mba.php"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree in any discipline from a recognised university or institution; graduates of recognised professional programmes such as CA or ICWA are also eligible.",
+        "excerpt": "Bachelor degree in any discipline from recognized University/ Institution.",
+        "source": "https://www.onlinecu.in/online-mba.php"
+      },
+      "duration": {
+        "value": "2 years, four semesters",
+        "excerpt": "a 2-year degree program consisting of four semesters",
+        "source": "https://www.onlinecu.in/online-mba.php"
+      },
+      "examMode": {
+        "value": "Online examinations through the university's Advanced Learning Management System, with an on-demand examination facility.",
+        "excerpt": "Examinations are conducted online through the Advanced Learning Management System.",
+        "source": "https://www.onlinecu.in/online-mba.php"
+      },
+      "careerSupport": [
+        {
+          "claim": "Career assistance lists end-to-end placement support, a LinkedIn masterclass, internship support, resume writing workshops, mock interviews and career coaching sessions.",
+          "excerpt": "End-to-End Placement Support LinkedIn Masterclass Internship Support Resume Writing Workshops Mock Interviews",
+          "source": "https://www.onlinecu.in/online-mba.php"
+        },
+        {
+          "claim": "The FAQ says the university offers placement assistance to help learners with career opportunities.",
+          "excerpt": "Chandigarh University offers placement assistance to help learners with career opportunities",
+          "source": "https://www.onlinecu.in/online-mba.php"
+        },
+        {
+          "claim": "The page lists career roles such as Management Trainee, Business Analyst, Financial Analyst, Operations Manager and Product Manager.",
+          "excerpt": "Career Opportunities After Online MBA",
+          "source": "https://www.onlinecu.in/online-mba.php"
+        }
+      ],
+      "copy": "Chandigarh University's online MBA takes two years over four semesters and carries 92 credits. It comes in two variants. One bundles certificates from Harvard Business Publishing, PMI and PwC, and PwC experts co-teach two finance subjects in it; the other has a single value-added certificate. Students can choose a dual specialisation, sit exams online through the learning management system, and use career services such as resume workshops and mock interviews."
+    }
+  },
+  "notes": "Programme-only profile created 2026-12-02 from audits/verify/programmes-approved-2026-12-02/chandigarh-university-online.json. No university-level sections: the university profile page renders nothing from this file."
+}

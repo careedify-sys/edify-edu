@@ -68,6 +68,194 @@ Why: none of these 17 universities publishes a programme total. Clearing our fig
 
 (Karunya appears in Q-C02-1 and Q-C02-8; JMI, JSS, Lucknow and AMET likewise.) The rows left QUESTIONS-FOR-RISHI.md with this note.
 
+### QA round 1 fixes and merge of integ 10253d2b (audits/qa/2026-12-02-hub-facts-premerge.md)
+
+- **Merge:** integ/2026-11-28 (10253d2b) merged in. app/universities/[id]/mba/page.tsx takes integ's DEB sentence (debApprovedSentence with 'MBA', which follows the body gate), its sentence order and its "Fee on request from our counsellor." rule (hubBodyPrintsFee), with this branch's record-based, dated NAAC segment (naacSegmentForDescription over descView) in place of naacSegment(u.naac). mbaMetaDebSentence is no longer used by the hub. app/universities/[id]/mba/[spec]/page.tsx keeps this branch (descGrades, mbaSpecMetaDebSentence). FIX-LOG keeps both entries; QUESTIONS takes this branch's deletions.
+- **F1, GTU copy:** lib/data.ts GTU tagline, description and careerOutcome still said the register had no GTU MBA for 2025-26 or 2026-27. Why: register row 12324 (https://deb.ugc.ac.in/Home/HEI_Prog_List, read 2026-12-02) is a 2026-27, July, Online(OL) MBA (International Business). What: the three fields now state that row and nothing more. Body fields only; no title moves.
+- **F2, profile meta "UGC-DEB Entitled. UGC-DEB approved.":** the no-NAAC fallback in app/universities/[id]/page.tsx printed "UGC-DEB Entitled" before the DEB sentence. Why: it repeated the claim and had no register source of its own. What: a description with no grade prints no grade token (titles keep naacSeg). O.P. Jindal also has no current-session register row (only 2021-22 row 1963, MBA, and 2022-23 row 53, BBA), so lib/seo/meta-deb-sentence.ts PROFILE_META_NO_CURRENT_DEB_ROW drops the approval sentence from its profile meta. Its hub and spec metas and body still say "UGC-DEB approved" (pre-existing on main; C04-Q1 kept the major's pages ungated). Universities whose profile description reached the fallback (indexed, no grade in the description view): op-jindal-global-university-online, choudhary-charan-singh-university-online, pt-sundarlal-sharma-open-university-online, university-of-calicut-online, dr-br-ambedkar-university-online, mohan-babu-university-online, sri-venkateswara-university-online, swami-rama-himalayan-university-online, central-university-tamil-nadu-online, ajeenkya-dy-patil-university-online, dr-br-ambedkar-open-university-online, srinivas-university-online, st-aloysius-university-online, sandip-university-online, atlas-skilltech-university-online, sri-siddhartha-academy-online, saveetha-university-online, bml-munjal-university-online (18). Most hold a grade that the c05 head freeze keeps out of heads.
+- **F4, layout meta fee:** app/universities/[id]/layout.tsx metadata reaches child routes with no metadata of their own (the /mca, /bba shells) and printed programs[0]'s fee as "total fees": CUHP /mca showed the MBA's Rs 96,800 while CUHP prints MCA at Rs 70,200 (https://cdoe.cuhimachal.ac.in/fees-structure, 2026-12-02); Integral /mca showed its MBA fee. A layout cannot see which programme the URL names, so the fee clause is dropped. Titles unchanged.
+- **F5, badges:** the profile badge now reads bodyDebBasis(id, 'MBA'), so Madurai Kamaraj and University of Mumbai profiles also show the red "online MBA not confirmed" badge, as DBAOU and Devi Ahilya do. Why: both are in lib/data/mode-unverified-programmes.json (MKU's MBA is ODL only, register 2026-27 row 12006; Mumbai has no MBA in any mode) and their /mba hubs already say so.
+- **Fintech floor basis:** the 7 rests on CU's separate online MBA FinTech (https://www.onlinecu.in/online-mba-fintech.php, read 2026-12-02), now cited in the code comment.
+
+#### Held titles: known stale, title freeze
+
+Rishi's 2 Dec rule: no new questions. These indexed titles print a figure or claim this branch proved wrong; the freeze holds them and the bodies, metas and schema carry the sourced value. Nothing here is decided; it waits for a title-freeze review.
+
+| Page | Title value | Sourced value | Source |
+|---|---|---|---|
+| /universities/integral-university-online/mba; profile | ₹1,10,000 | ₹67,500 total | https://iulonline.in/mba, 2026-12-02 |
+| /universities/icfai-university-online/mba; /finance, /hr-management, /marketing; profile | ₹1,20,000 | ₹2,00,000 total, exam fee extra | https://online.ifheindia.org/admissions, 2026-12-02 |
+| /universities/vels-university-online/mba; /finance, /marketing; profile | ₹1,50,000 | ₹1,21,400 (fee table total; text says ₹1,23,000) | https://www.vistasonlineedu.in/online-mba, 2026-12-02 |
+| /universities/bit-mesra-online/mba; /finance, /hr-management, /marketing; profile | ₹1,78,000 | approx ₹2,09,000 (2026 batch total expenditure) | https://bitmesra.ac.in/print_Brochure_a/105/103, 2026-12-02 |
+| /universities/op-jindal-global-university-online (profile) | NAAC A | no NAAC grade on record | OP Jindal sheet (no NAAC row); https://jgu.edu.in/rankings-and-recognitions, 2026-12-02 |
+
+Also open: Supabase needs Bennett University NAAC A+ (cycle 1, CGPA 3.48, declared 23-01-2025) and Silver Oak University NAAC A (cycle 1, CGPA 3.18, declared 06-06-2025), from NAAC's list as on 14-08-2025 (audits/naac-audit-2026-11-19.md rows 135, 138). lib/data.ts has both; this session had no Supabase write access.
+
+## 2026-12-02 · Hub template follow-up: QA advisories A1-A5 (branch fix/hub-template-followup from integ 5864faed, local only, not pushed)
+
+- **Why:** QA of the hub template fixes (audits/qa/2026-12-02-hub-template-audit-premerge.md) passed with five
+  advisories: three metas still said the fee was on request over a printed fee table, the counsellor-only filter missed
+  answers with initials in the university name, 20 hub JSONs claimed the fee "is verified case by case", llms.txt kept
+  6 bare URL lines, and 9 MBA hubs rendered 10 empty FAQ buttons. No fee, title, rank, grade or eligibility changed.
+  Head diff against the 5864faed build (heads-hubfix.json): 2,265 pages, 0 title, 0 robots, 0 canonical changes,
+  3 description changes (the A1 pages, listed below).
+- **A1, meta fee phrase:** `bodyPrintsFee` read only getExactFee(), but FeeBreakdown renders the dated FeePlanTable
+  whenever getFeePlans() has rows. New lib/fee-plans.ts `hubBodyPrintsFee(u, program)` checks both, and the MBA, BBA,
+  BCA, MCA and generic hub metas use it. " Fee on request from our counsellor." is gone from the 3 pages that print
+  their own fee table: Maharishi Markandeshwar MBA, Mizoram MBA, SGT MBA. No other meta moved.
+- **A2, abbreviation-safe splitter:** isCounsellorOnlyAnswer split at every ". ", so "offered by B.S. Abdur Rahman
+  ..." became two sentences and the second matched no deferral pattern. The splitter now ignores a full stop after a
+  single capital or a title (Dr, Mr, Prof, St, Ltd and others). Not splitting can only keep an item, never drop one.
+  The placement-support item left 9 hubs: the 8 QA named (BSA Crescent MBA; DBAOU BCA, MBA, MCA; Dr MGR MBA; D.Y. Patil
+  BBA, BCA; O.P. Jindal MBA) plus Dr D.Y. Patil Vidyapeeth MCA, the same defect. New self-test
+  scripts/check-faq-filters.mts (in the hook) replays those 8 real answers plus 3 fact-carrying controls; it fails 8 of
+  8 against the old splitter.
+- **A3, "verified case by case":** an unbacked verification claim in the TL;DR and the fee FAQ of 20 hub JSONs
+  (19 rendered hubs plus GLS B.Com, which is not prerendered). TL;DR now "For the current fee and EMI options, speak
+  with our counsellor."; the fee answer now opens with the template's own status line ("The fee for the current intake
+  is not published on this page yet.") then the counsellor line. None of the 20 hubs prints a fee
+  (hubBodyPrintsFee false for all), so the status is true, and the item keeps its place as a status, as the 2 Dec
+  entry decided. No fee figure touched.
+- **A4, llms.txt:** the 5 press lines and the "Platform URL" line are Markdown links. URL set identical (61 URLs,
+  diff empty); 0 bare URL lines remain.
+- **A5, empty FAQ buttons:** the 10 MBA content JSONs for AMU, Andhra, Anna, BITS WILP, Devi Ahilya, Jamia Hamdard,
+  Mahatma Gandhi, Shiv Nadar, SRM Sikkim and Madras store FAQs as {q, a}, not the schema's {question, answer}, so both
+  fields arrived undefined. Those 100 answers are not fact-checked (NIRF ranks, DEB claims, and check-hub-fee-text
+  only reads question/answer items), so they are NOT surfaced. UniProgramBody drops any item without a question or an
+  answer, renders no FAQ block and no "FAQs" nav link when none is left. The 9 rendered hubs (Devi Ahilya's FAQ is the
+  mode-unconfirmed set) go from 10 empty buttons to no FAQ block; no hub had an FAQPage from them. Surfacing them needs
+  a fact-check of each answer first.
+- **Checks:** npm run build exit 0. Scan of all 336 prerendered hubs: 0 empty FAQ questions, 0 counsellor-only answers
+  (8 named gone), 0 "case by case", 2,258 ld+json blocks all parse.
+
+## 2026-12-02 · Hub template fixes from the SEO, GEO and Lighthouse hub audits (branch fix/hub-template-audit, local only, not pushed)
+
+- **Why:** three audits of the integ hub build (audits/seo-hub-technical-2026-12-02.md, audits/geo-hub-citability-2026-12-02.md,
+  audits/lighthouse-hub-2026-12-02.md) found template defects that put wrong or duplicated claims into structured data
+  and meta descriptions. No fee, title, specialisation count or NIRF value changed. Head diff against log17
+  (qafinal/heads-plural.json): 2,265 pages, 0 title changes, 0 robots changes, 170 description changes (listed below).
+- **DECISION (Rishi, 2 Dec 2026):** removing a false claim from a meta description is allowed; only titles are frozen.
+  This answers Q-IF4 (DBAOU, Devi Ahilya) and covers Shiv Nadar. Marked answered in QUESTIONS-FOR-RISHI.md.
+- **What, and why each:**
+  - Video (P0-2): every mapped video is an MBA review keyed by university id, so "Watch: Our Amity Online MBA Video
+    Review" and its VideoObject printed on 12 BBA/BCA/MCA hubs. UniProgramBody renders it only when program is MBA.
+  - BreadcrumbList (P1-2): the MBA, BBA, BCA, MCA and generic programme routes each emitted their own breadcrumb as
+    well as SchemaBlock's, so 316 hubs carried two. The route copies are gone; SchemaBlock's (which handles the
+    "Online" naming) stays. Every rendered hub now has exactly one.
+  - /universities JSON-LD (P1-3): the 142-item ItemList and the /universities WebPage (speakable h1,h2) lived in
+    app/universities/layout.tsx and wrapped every hub and profile. Moved into app/universities/page.tsx.
+  - Invented count (P1 GEO 1c): the MBA `|| 5` was already gone at 049ab928. BBA/BCA kept `|| 4` and MCA `|| 3`; now
+    0, and the clause is omitted with no list. No hub currently has an empty list, so no description moved.
+  - Counsellor-only FAQ (P1-5): lib/answers/faq-filters.ts isCounsellorOnlyAnswer drops an item only when every
+    sentence is a counsellor deferral or a "no verified EMI figure" line. Gone from 229 hubs' visible FAQ and FAQPage
+    (working full-time, placement support, EMI with no figure, exam mode with no record). The fee answer that says
+    the fee is not published stays: it is a status, not a deferral.
+  - FAQ repeating QuickAnswers (P1-1): hub-answers.ts no longer appends each section's faq (the section already
+    renders the question as an H2 with the same lead, so CUTN's "worth it" paragraph printed twice), and
+    UniProgramBody drops a FAQ item whose question topic (faqTopic) a QuickAnswers H2 already answers. 0 hubs now
+    repeat a question H2 in their FAQ. CUTN's FAQ is now one item; the rest live in the H2 sections.
+  - First-person anecdote: Amity's "I have not seen a single student I enrolled ..." answers were in FAQPage. They
+    stay visible word for word; FAQBlock's new schemaOmit keeps any first-person answer out of FAQPage.
+  - Meta descriptions (GEO 2, P0-3): debApprovedSentence takes a programme and then follows bodyDebBasis, the gate
+    the hero and body use. "Fee structure verified by our counsellor" claimed a verification nothing records: dropped
+    where the body prints a fee (9 hubs, incl. CUTN), "Fee on request from our counsellor." elsewhere. The same line in
+    FeeBreakdown's no-fee box now reads the same. On the MBA hub the DEB sentence comes before the fee line, so a
+    long meta loses the fee line, not the gate.
+  - clampDescription cut at the dot inside "edifyedu.in" ("... NAAC A+. edifyedu."). It now cuts only at . ! ? followed
+    by a space or the end. No other description in the build changed because of this.
+  - Course/EOP on gated hubs (P0-3): an Offer with no price no longer carries priceCurrency and InStock (184 hubs had
+    it). Course (SchemaBlock) and EOP (MBA route) are off on MBA DEB-gated hubs (Shiv Nadar, GTU, Madras, Alva's),
+    as the body and robots already were.
+  - Accessibility (Lighthouse): mobile menu button aria-label and aria-expanded; aria-label on the lead card's state
+    and programme selects; SpecializationGrid and lead-card small text slate-400 to slate-500; hub breadcrumb label
+    #F4A024 to navy #0f172a; top bar rgba(255,255,255,0.4) to 0.7; NAAC A+ badge green-600 to green-700; CouponCard
+    footnote #94a3b8 to #64748b.
+  - llms.txt: the H1 was already there. Lighthouse's real failure was "no links": entries were "label: url" lines.
+    The generator now writes "[label](url)"; same URLs, none added, no hub URLs.
+  - Em dash: ComparisonTable printed '\u2014' for a peer with no NAAC grade (MUJ MCA and 80 more hubs). Now "Not
+    listed". 0 em dashes left in rendered hub bodies. No DY Patil page was edited by hand.
+- **Description changes (170):** 143 "Fee structure verified by our counsellor." to "Fee on request from our counsellor."
+  (51 MBA hubs also reorder it after the DEB sentence); 9 drop it because the body prints a fee (Amrita BBA, Assam Don
+  Bosco, Atlas, CUTN, DBRAU, Mahatma Gandhi, MAHE BBA, Shivaji, SRHU MBA); 18 lose "UGC-DEB approved." on gated MBA
+  pages: hubs Shiv Nadar, Madras, GTU, Alva's (now the register sentence), DBAOU and Devi Ahilya ("edifyedu.in cannot
+  confirm that this MBA is offered online."), and 12 of their specialisation pages (sentence dropped by the length
+  clamp, nothing added).
+- **Not done:** Course and EOP duplicate offer (P1-2 optional), Amity premium-track card fees (P1-4, Rishi's fees),
+  CUTN 1 vs 4 specialisations (P0-1, fact-checker), LastUpdatedStamp (Rishi), repeated in-body links (P2-1), footer
+  headings (P2-6), other contrast nodes (amber CTA button, red-500 flag labels, footer white/25). Gated MBA
+  specialisation TITLES that fall back to "UGC-DEB Approved" when no fee is shown are frozen and untouched.
+
+## 2026-12-02 · Hub answer "1 specialisation" plural (049ab928, integ/2026-11-28, local only, not pushed)
+
+- **Why:** the worth-it lead and the narrow-choice con printed "1 specialisations" on 21 integ MBA hubs. **What:**
+  lib/answers/university-answers.ts pluralises on k. QA PASS: audits/qa/2026-12-02-spec-plural.md.
+## 2026-12-02 · Programme content QA F1/F2: programme-level "Sources checked on" date, Desh Bhagat BBA copy (branch feat/programme-content-2026-12-02, local only, not pushed)
+
+- **Why (F1):** UniProgramBody printed the file-level `checkedOn` under every programme block. 39 of the 42 blocks
+  loaded today sit in files dated 28 Nov, so those hubs said "Sources checked on 28 Nov 2026" for text scraped,
+  reviewed and re-fetched on 2 Dec. For 9 blocks the named source domains were not in the 28 Nov file at all, so the
+  line was false. Bumping the file date would have made the /universities/<id> pages false instead, because the
+  university-level items were not re-checked on 2 Dec.
+- **What:** `"checkedOn": "2026-12-02"` added inside each of the 42 programme blocks changed in 30ccc050 (found by
+  diffing every programmes[KEY] between 049ab928 and 30ccc050; file-level `checkedOn` untouched).
+  lib/university-profiles.ts validates the optional programme date (YYYY-MM-DD, not in the future) and sets
+  `ResolvedProgramme.checkedOnText` to it, falling back to the file date. UniProgramBody passes
+  `profProg.checkedOnText`. Self-test gains 3 injected cases (bad format, non-string, future date) plus an
+  override and a fallback check; injected count 300 to 303.
+- **Why (F2):** the Desh Bhagat BBA copy said the plan "opens with Marketing Principles and Basic Accounting", but the
+  raw page (dbuonline_in_program_bba__f0ebf3.txt) lists Marketing Principles and Management in Semester 1 and Basic
+  Accounting in Semester 2. The copy now says exactly that.
+
+## 2026-12-02 · Official-site programme content on hubs, plus 5 small-university data corrections (branch feat/programme-content-2026-12-02, local only, not pushed)
+
+- **Why:** most BBA, MCA, B.Com and M.Com hubs had no official-site programme content, and three MBA hubs
+  (Chandigarh, TMU, MMU) had no profile file at all, so `withProfile()` in UniProgramBody rendered nothing extra
+  there. Reviewers R1, R2 and R3 checked the 2 Dec scrape item by item (excerpt verbatim in raw, 15 words or
+  fewer, live re-fetch sample, UGC-DEB Online(OL) row for every programme). Their approved blocks are in
+  audits/verify/programmes-approved-2026-12-02/, the logs in audits/verify/programmes-review-2026-12-02/rev-p1.md,
+  rev-p2.md and rev-m.md, and the raw scrape in audits/verify/programmes-2026-12-02/raw/.
+- **What (profiles):** 42 programme blocks across 27 universities merged into data/university-profiles/ for MBA, BBA, MCA, B.Com and
+  M.Com only, and only where the live key was empty (every live key was empty, so nothing was kept back). No BCA
+  key written (another session owns BCA). Graphic Era: MCA from graphic-era-university-online.json, MBA, BBA and
+  B.Com from the .r3.json, as the coordinator ruled. Eight thin programmes skipped: BRAOU M.Com, Manav Rachna
+  B.Com, Parul B.Com, St Aloysius MBA/MCA/M.Com, Calicut M.Com, VGU MCA. Banasthali and Sandip files are empty.
+- **What (new files):** chandigarh-university-online, teerthanker-mahaveer-university-online and
+  maharishi-markandeshwar-university-online are programme-only profiles (id, checkedOn, officialSite,
+  onlinePortal, portalOfficialEvidence from the approved file notes, programmes, notes). No university-level
+  arrays, so profileHasUniversitySections() is false and /universities/{id} renders as before.
+- **What (gate fixes, no new facts):** the validator caps each list at 8 items. Curriculum lists of one course per
+  item (Marwadi, NIU, Sathyabama, SGT, SRHU, Symbiosis, Uttaranchal, MSU, PSSOU) were grouped into one line per
+  semester or label from the same source, keeping every course. Chandigarh MBA highlights went 12 to 8: dropped the
+  FAQ specialisation list, case-based learning, the Harvard ManageMentor course list and the UGC-entitled line
+  (approvals already render it). En dashes in printed course names became hyphens. "Comprehensive Viva" (CSJMU B.Com,
+  CCSU BBA, TMU MBA) became "Viva", because "comprehensive" is a house-style banned word. Jamia MBA/MCA claims and
+  copy now say "UGC-DEB approved programmes" (the page heading also names AICTE; no MATCH recognition backs AICTE
+  for Jamia). MAHE B.Com highlight[0] no longer says "ACCA-accredited" (no MATCH recognition backs ACCA); the ACCA
+  exemption and training items stay.
+- **What (copy):** every new `copy` was rewritten with the humanizer:humanizer guidance (the reviewers had no Skill
+  tool): false "from X to Y" ranges removed, flatter sentence openings, "over 80 credits" made a plain "80 credits"
+  (an unattributed count), "never need to visit a campus" cut back to the item's "no campus visit is required".
+  Each copy was re-checked against that programme's approved items: no fees, no em or en dashes, no CLAUDE.md
+  banned words, no brand name.
+- **What (lib/data.ts, "small, apply" rows of rev-p1.md):**
+  - CCSU MCA eligibility (#3): programDetails.MCA.eligibility from ccsuniversitycdoe.com/masters-computer-applications-ol.html.
+  - IGNOU B.Com duration (#6): '3 Yrs' to '4 Years (48 to 96 months)', from ignou.ac.in/schools/programme/BCOMFOL.
+  - Gujarat University B.Com duration (#7): '3 Years' to '4 Years' (132 credits), from
+    online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com.
+  - Jamia Hamdard MBA eligibility (#8): University.eligibility (the MBA rule) now carries 50% (45% reserved) and
+    "work experience preferred", from jamiahamdardonline.ac.in/eligibility-criteria. eligibilityPct left at 0.
+  - Jamia Hamdard MCA eligibility (#9): programDetails.MCA.eligibility from the same page.
+  - #4 CCSU BBA duration and #5 IGNOU medium are "apply (no value change)": nothing to write. #12 BRAOU: no action.
+  - No duration feeds a hub title (generateMetadata does not read pd.duration), so none was skipped for that reason.
+- **Notes only ("MAJOR university: list only", not applied):** #1 MUJ B.Com eligibility also accepts a 10+3
+  diploma; #2 MUJ M.Com eligibility is a 10+2+3 bachelor's degree; #10 Manav Rachna B.Com is not offered online per
+  the portal (menu lists BBA, BCA, BA; /online-bcom/ 301s to a blog; last DEB row 2024-25); #11 MAHE's programme is
+  "BCom (Professional)". These are Rishi's.
+- **Scraper note:** the scraping-env toolkit's `common.py` Robots class now merges RFC 9309 groups for the same
+  user agent. It used to read only the first `User-agent: *` group, which is how Sandip's split groups looked
+  "allowed" (rev-m.md, Resolved 2). Per the coordinator, a robots re-audit of the 118 scraped hosts after the fix
+  found 0 that the old parser had wrongly cleared.
+
 ## 2026-12-02 · Integ final QA fixes: unsourced fee template lines, Hindustan internal notes (branch fix/integ-final-qa, local only, not pushed)
 
 - **Why:** the final integ QA (audits/qa/2026-12-02-integ-final.md) failed F1. C05 gave CUTN, Dr BR Ambedkar,

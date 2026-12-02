@@ -149,39 +149,146 @@
     },
     "MCA": {
       "pageUrl": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf",
-      "highlights": [],
-      "curriculum": [],
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "The PPR says the curriculum was designed with inputs from industry experts, Bloom's taxonomy and faculty knowledge.",
+          "excerpt": "designed with inputs from industry experts, Bloom’s taxonomy, and faculty knowledge",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        },
+        {
+          "claim": "Semester IV includes a 15-credit major project (MCA-4061).",
+          "excerpt": "MCA-4061 Major Project Practical 15",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        },
+        {
+          "claim": "Quantum Computing (MCA-4006) is among the listed courses.",
+          "excerpt": "MCA-4006 Quantum Computing",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        },
+        {
+          "claim": "The PPR provides one programme coordinator, one course coordinator and one course mentor per batch of 50 students.",
+          "excerpt": "1-Programme Coordinator, 1- Course Coordinator, 1-Course Mentor per batch of 50",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        },
+        {
+          "claim": "Student support covers advice before, during and after admission.",
+          "excerpt": "Advice before admission, during admission, and after admission.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        },
+        {
+          "claim": "Marks combine internal assessment through projects and assignments with an end-semester offline examination.",
+          "excerpt": "through projects and assignment writings, and b. For end semester evaluation through offline examination",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        },
+        {
+          "claim": "Audio-visual material supplements the self-learning materials.",
+          "excerpt": "The audio-visual material will supplement and complement the Self Learning",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester I: Fundamental of Computers & Emerging Technologies, Problem Solving using C, Principles of Management & Communication, Discrete Mathematics, Computer Organization & Architecture, Principles of Programming Using C Lab, Professional Communication Lab.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        },
+        {
+          "claim": "Semester II: Theory of Automata & Formal Languages, Object Oriented Programming, Operating Systems, Database Management Systems, Data Structures & Analysis of Algorithms, DBMS Lab, Object oriented and data structure lab.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        },
+        {
+          "claim": "Semester III: Computer Network, Artificial Intelligence, Software Engineering, Elective 1, Elective 2, Software Engineering Lab, Mini Project (AI / ISCL).",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        },
+        {
+          "claim": "Semester IV: Electives 3, 4 and 5, and a Major Project (15 credits).",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        },
+        {
+          "claim": "Elective pairs: Data Warehousing & Data Mining or Cloud Computing (Elective-1); Big Data or Digital Image Processing (Elective-2); Soft Computing or Software Quality Engineering (Elective-3); Neural Network or Internet of Things (Elective-4); Machine Learning or Quantum Computing (Elective-5).",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        }
+      ],
       "eligibility": {
-        "value": "Relevant undergraduate programme from a recognised university; Mathematics at 10+2 and/or graduation level",
+        "value": "Relevant undergraduate programme from a recognised university; Mathematics passed at 10+2 level and/or graduation level",
         "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
       },
       "duration": {
-        "value": "2 years, 4 semesters",
+        "value": "2 years, divided into 4 semesters",
         "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
       },
       "examMode": {
-        "value": "End-semester evaluation through offline examination, plus continuous internal assessment",
+        "value": "Continuous internal assessment through projects and assignment writing, plus end-semester evaluation through offline examination",
         "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "CSJMU's two-year online MCA ends with a 15-credit major project in semester IV. Electives come in pairs, such as Cloud Computing or Data Warehousing, and Machine Learning or Quantum Computing. Audio-visual material supplements the self-learning materials."
     },
     "BBA": {
       "pageUrl": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf",
-      "highlights": [],
-      "curriculum": [],
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "The PPR says the curriculum was designed with industry expertise, Bloom's taxonomy and faculty knowledge.",
+          "excerpt": "designed with the help of industry expertise, Bloom's taxonomy and faculty knowledge",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
+        },
+        {
+          "claim": "The PPR provides one programme coordinator, one course coordinator and one course mentor per batch of 50 students.",
+          "excerpt": "1-Programme Coordinator, 1- Course Coordinator, 1-Course Mentor per batch of 50",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
+        },
+        {
+          "claim": "Student support covers advice before, during and after admission.",
+          "excerpt": "Advice before admission, during admission, and after admission.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
+        },
+        {
+          "claim": "Marks combine internal assessment through projects and assignments with an end-semester offline examination.",
+          "excerpt": "through projects and assignment writings, and B. For end semester evaluation through offline examination",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester I: Business Economics, Basic Accounting, Business Statistics, Principles of Management, Business Ethics and Governance, Computer Applications.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
+        },
+        {
+          "claim": "Semester II: Organisational Behavior, Business Finance, Human Resource Development, Marketing Theory and Practices, Business Mathematics, Advertising Management.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
+        },
+        {
+          "claim": "Semester III: Management & Cost Accounting, Business Law, Production Management, Business Policy, Business Communication, Business Environment.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
+        },
+        {
+          "claim": "Semester IV: Supply Chain Management, Research Methodology, Specialised Accounting, Consumer Behaviour, Investment Analysis & Portfolio Management, Company Law.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
+        },
+        {
+          "claim": "Semester V: Income Tax, Marketing Communication, Entrepreneurship and small business management, Sales management, Industrial Relations & Labour Laws, Company Accounts.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
+        },
+        {
+          "claim": "Semester VI: Project Management, Goods & Service Tax, Auditing, International Trade, Strategic Management, Training and Development.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
+        }
+      ],
       "eligibility": {
         "value": "10+2 from a recognised board or AIU-recognised equivalent, any discipline",
         "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
       },
       "duration": {
-        "value": "3 years, 6 semesters",
+        "value": "3 years, divided into 6 semesters",
         "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
       },
       "examMode": {
-        "value": "End-semester evaluation through offline examination, plus continuous internal assessment",
+        "value": "Continuous internal assessment through projects and assignment writing, plus end-semester evaluation through offline examination",
         "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "The online BBA at Chhatrapati Shahu Ji Maharaj University runs for six semesters. Business Economics and Basic Accounting come first, and the last semester includes Goods & Service Tax and Strategic Management. Its Programme Project Report gives each batch of 50 students a programme coordinator, a course coordinator and a course mentor. Marks come from projects and assignments plus an offline end-semester exam."
     },
     "BCA": {
       "pageUrl": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf",
@@ -203,39 +310,142 @@
     },
     "B.Com": {
       "pageUrl": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf",
-      "highlights": [],
-      "curriculum": [],
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "The PPR says the curriculum was designed with industry expertise, Bloom's taxonomy and faculty knowledge.",
+          "excerpt": "designed with the help of industry expertise, Bloom's taxonomy and faculty knowledge",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
+        },
+        {
+          "claim": "Semester VI includes a viva.",
+          "excerpt": "C010603R Comprehensive Viva Viva 5",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
+        },
+        {
+          "claim": "The PPR provides one programme coordinator, one course coordinator and one course mentor per batch of 50 students.",
+          "excerpt": "1-Programme Coordinator, 1- Course Coordinator, 1-Course Mentor per batch of 50",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
+        },
+        {
+          "claim": "Student support covers advice before, during and after admission.",
+          "excerpt": "Advice before admission, during admission, and after admission.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
+        },
+        {
+          "claim": "End-semester evaluation is through an offline examination.",
+          "excerpt": "B. For end semester evaluation through offline examination.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester I: Business Organisation, Business Statistics, Business Communication, Introduction to Computer Application.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
+        },
+        {
+          "claim": "Semester II: Business Management, Financial Accounting, Essentials of E-Commerce, Business Economics.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
+        },
+        {
+          "claim": "Semester III: Company Law, Cost Accounting, Business Regulatory Framework, Inventory Management.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
+        },
+        {
+          "claim": "Semester IV: Income Tax Law and Accounts, Fundamentals of Marketing, Fundamentals of Entrepreneurship, Tourism and Travel Management.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
+        },
+        {
+          "claim": "Semester V: Corporate Accounting, Goods and Services Tax, Business Finance, Principles and Practices of Insurance, Monetary Theory and Banking in India.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
+        },
+        {
+          "claim": "Semester VI: Accounting for Managers, Auditing, Viva, Financial Institutions and Market, Human Resource Management, Business Ethics and Corporate Governance.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
+        }
+      ],
       "eligibility": {
         "value": "10+2 from a recognised board or AIU-recognised equivalent, any discipline",
         "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
       },
       "duration": {
-        "value": "3 years, 6 semesters",
+        "value": "3 years, divided into 6 semesters",
         "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
       },
       "examMode": {
-        "value": "End-semester evaluation through offline examination, plus continuous internal assessment",
+        "value": "Continuous internal assessment through projects and assignment writing, plus end-semester evaluation through offline examination",
         "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "CSJMU's online B.Com runs over six semesters and covers Financial Accounting, Cost Accounting, Company Law and Goods and Services Tax. The final semester includes a viva. The Programme Project Report gives each batch of 50 students a programme coordinator, a course coordinator and a course mentor."
     },
     "M.Com": {
       "pageUrl": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf",
-      "highlights": [],
-      "curriculum": [],
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "Both years include a research project or research-oriented dissertation.",
+          "excerpt": "In both years of PG program, there will be a Research Project",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf"
+        },
+        {
+          "claim": "The research project can take the form of an internship, survey, field work, research project or industrial training.",
+          "excerpt": "Research project can be done in form of Internship/Survey/Field work/Research project/ Industrial training",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf"
+        },
+        {
+          "claim": "A student who publishes a research paper on the project topic is awarded 25 marks.",
+          "excerpt": "awarded 25 marks if he publishes a research paper",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf"
+        },
+        {
+          "claim": "A minor elective from another faculty is chosen in the first year.",
+          "excerpt": "A MINOR ELECTIVE FROM OTHER FACULTY SHALL BE CHOSEN IN 1 YEAR",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf"
+        },
+        {
+          "claim": "The PPR provides one course mentor per batch of 50 students.",
+          "excerpt": "1-CourseMentorper batch of 50students",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf"
+        },
+        {
+          "claim": "Marks combine internal assessment through projects and assignments with an end-semester offline examination.",
+          "excerpt": "through projects and assignment writings, and B. For end semester evaluation through offline examination",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester I (core): Organisational Behaviour, Accounting for Managerial Decisions, Statistical Analysis, Managerial Economics.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf"
+        },
+        {
+          "claim": "Semester II: core Financial Management, Marketing Management, Human Resource Management; electives listed include Advanced Corporate Accounting and Reporting, Consumer Behaviour & Marketing Research, Talent Management; Research Project; a minor elective from another faculty.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf"
+        },
+        {
+          "claim": "Semester III: core Business Research Methodology and Strategic Management; electives listed include Indian Financial System and Financial Services, Marketing of Services and Retail Management, Organisation Development and Change Management, Corporate Tax Planning and Management, Logistics and Supply Chain Management, Industrial Relations and Labour Legislation.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf"
+        },
+        {
+          "claim": "Semester IV: core Project Management and Planning; electives listed include Management Information System, Customer Relationship Management, Training and Development, International Financial System and Management, Digital Marketing and E-Commerce, Conflict Resolution and Strategic Negotiation, Security Analysis and Portfolio Management, International Marketing, Performance and Compensation Management; Research Project.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf"
+        }
+      ],
       "eligibility": {
         "value": null,
         "source": null
       },
       "duration": {
-        "value": "2 years, 4 semesters",
+        "value": "2 years, divided into 4 semesters",
         "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf"
       },
       "examMode": {
-        "value": "End-semester evaluation through offline examination, plus continuous internal assessment",
+        "value": "Continuous internal assessment through projects and assignment writing, plus end-semester evaluation through offline examination",
         "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Research runs through both years of CSJMU's online M.Com, with a research project or research-oriented dissertation each year. The project can be an internship, a survey, field work or industrial training. A student who publishes a research paper on the topic gets 25 marks. In the first year, students also pick a minor elective from another faculty."
     }
   },
   "blocked": [],

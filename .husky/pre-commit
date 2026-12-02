@@ -218,6 +218,13 @@ echo "pre-commit: check-hub-fee-text"
 npx tsx scripts/check-hub-fee-text.mts --self-test || exit 1
 npx tsx scripts/check-hub-fee-text.mts || exit 1
 
+# Hub FAQ counsellor-only filter. An abbreviation in a university name ("B.S.",
+# "Dr.", "D.Y.", "O.P.") split one deferral sentence in two and kept 8
+# counsellor-only answers (hub template QA A2, 2026-12-02). Replays those 8 real
+# answers plus controls that carry a fact. See the script header.
+echo "pre-commit: check-faq-filters"
+npx tsx scripts/check-faq-filters.mts || exit 1
+
 # Manifest subject names split at commas inside brackets ("DevOps -1 (GIT",
 # "Jenkins", "Docker)"). See scripts/check-syllabus-manifest-brackets.mjs.
 echo "pre-commit: check-syllabus-manifest-brackets"

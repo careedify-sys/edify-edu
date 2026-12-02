@@ -265,10 +265,54 @@
     },
     "M.Com": {
       "pageUrl": "https://www.muonline.ac.in/courses/mcom",
-      "highlights": [],
-      "curriculum": [],
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "Course modules cover finance, accounting, economics and business law.",
+          "excerpt": "The program's course modules cover finance, accounting, economics, and business law.",
+          "source": "https://www.muonline.ac.in/courses/mcom"
+        },
+        {
+          "claim": "The programme is delivered fully online, with study materials on the learning management system.",
+          "excerpt": "The program is 100% online and provides up-to-date study materials on the learning management system.",
+          "source": "https://www.muonline.ac.in/courses/mcom"
+        },
+        {
+          "claim": "Recorded and live lectures are listed among the portal's features.",
+          "excerpt": "Recorded & Live Lectures",
+          "source": "https://www.muonline.ac.in/courses/mcom"
+        },
+        {
+          "claim": "The final semester includes a dissertation (MCOM-411).",
+          "excerpt": "Dissertation MCOM-411",
+          "source": "https://www.muonline.ac.in/courses/mcom"
+        },
+        {
+          "claim": "The page says the flexible format is designed for working professionals.",
+          "excerpt": "the flexible online learning format is designed for working professionals",
+          "source": "https://www.muonline.ac.in/courses/mcom"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Organization Theory and Behaviour (MCOM-101), Statistical Analysis (MCOM-102), Economic Analysis (MCOM-103), Accounting Theory and Practice (MCOM-104), Business Communication (MCOM-105).",
+          "source": "https://www.muonline.ac.in/courses/mcom"
+        },
+        {
+          "claim": "Semester 2: Financial Management and Policy (MCOM-201), Business Environment (MCOM-202), Research Methodology (MCOM-203), Marketing Management (MCOM-204), Entrepreneurship and SMEs Management (MCOM-205).",
+          "source": "https://www.muonline.ac.in/courses/mcom"
+        },
+        {
+          "claim": "Semester 3: Strategic Management (MCOM-301), Human Resource Management (MCOM-302), Management of financial institutions and services (MCOM-303), Banking Products and Services (MCOM-304), International Business (MCOM-305).",
+          "source": "https://www.muonline.ac.in/courses/mcom"
+        },
+        {
+          "claim": "Semester 4: Business Ethics and Corporate Governance (MCOM-401), Industrial Relations & Labour Enactments (MCOM-402), Security Analysis and Portfolio Management (MCOM-403), Working Capital Management (MCOM-404), Dissertation (MCOM-411).",
+          "source": "https://www.muonline.ac.in/courses/mcom"
+        }
+      ],
       "eligibility": {
-        "value": "10+2 and a commerce graduation degree from an accredited university.",
+        "value": "10+2 from a recognised board and a commerce graduation degree from an accredited university",
         "source": "https://www.muonline.ac.in/courses/mcom"
       },
       "duration": {
@@ -279,7 +323,24 @@
         "value": null,
         "source": null
       },
-      "careerSupport": []
+      "careerSupport": [
+        {
+          "claim": "Academic support and career guidance from industry experts for interview preparation is offered.",
+          "excerpt": "Get academic support and career guidance from industry experts for interview preparation.",
+          "source": "https://www.muonline.ac.in/courses/mcom"
+        },
+        {
+          "claim": "Placement assistance and recruitment are listed among the portal's features (no figures given).",
+          "excerpt": "Placement Assistance & Recruitment",
+          "source": "https://www.muonline.ac.in/courses/mcom"
+        },
+        {
+          "claim": "Job roles named include accountant, financial analyst, audit manager and tax consultant.",
+          "excerpt": "Potential Job Roles Accountant Financial Analyst Audit Manager Tax Consultant",
+          "source": "https://www.muonline.ac.in/courses/mcom"
+        }
+      ],
+      "copy": "Mangalayatan University's online M.Com covers finance, accounting, economics and business law, and the final semester includes a dissertation. Study materials are on a learning management system with recorded and live lectures. The page says the flexible format is designed for working professionals. It also lists career guidance for interview preparation and placement assistance, with no figures attached."
     },
     "MSc": {
       "pageUrl": "https://www.muonline.ac.in/courses/msc-mathematics",

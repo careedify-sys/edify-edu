@@ -1,7 +1,6 @@
 import { headView } from '@/lib/seo/c05-head-freeze'
 import type { Metadata } from 'next'
-import { getUniversityById, type Program } from '@/lib/data'
-import { getExactFee, formatExactFeeShort } from '@/lib/fees'
+import { getUniversityById } from '@/lib/data'
 import { nirfForProgramme } from '@/lib/data-slim'
 import { getTitleName } from '@/lib/seo-title'
 import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/display-guards'
@@ -202,12 +201,10 @@ export async function generateMetadata({ params }: { params: { id: string } }): 
   const seoName = getSeoName(u.id, u.name)
   const mainProg = u.programs[0] || 'MBA'
   const progTitle = PROG_TITLE[mainProg] || (shouldIndexUniversity(u.id) ? `Online ${mainProg}` : mainProg)
-  // The fee clause uses the programme this metadata describes (mainProg) through
-  // getExactFee, never the university-wide feeMin/feeMax: that pair is MBA-led and
-  // was printed as "total fees" on BBA, BCA and MCA pages that inherit this
-  // metadata. No publishable fee drops the clause; min = max prints one figure.
-  const feeStr = formatExactFeeShort(getExactFee(u, mainProg as Program))
-  const hasFee = feeStr != null
+  // Hub facts QA F4 (2026-12-02): this layout metadata reaches every child route that sets
+  // none of its own (the /mca, /bba ... shells), but a layout cannot see which programme the
+  // URL names. It printed programs[0]'s fee as "total fees", so CUHP /mca showed the MBA's
+  // Rs 96,800 (its MCA is Rs 70,200). With the programme unknown, the fee clause is dropped.
   // Falls back through NIRF then NAAC then the one thing every record has.
   const nirf = nirfForProgramme(u) ?? naacPhrase(u.naac)
 
@@ -217,7 +214,7 @@ export async function generateMetadata({ params }: { params: { id: string } }): 
   const title = `${titleName}${shouldIndexUniversity(u.id) ? ' Online' : ''} (${progStr}, Fees 2026) | edifyedu.in`
 
   // ── Description: keyword-rich, direct ────────────────────────
-  const baseDescription = `Direct Admission 2026 at ${seoName} Online. Get honest faculty reviews, actual package/placement stats${hasFee ? `, and total fees (${feeStr})` : ''}. ${nirf}${nirf.startsWith('NIRF') ? naacSegment(u.naac) : ''}. ${debApprovedSentence(u.id, 'UGC DEB approved.')} Compare syllabus and apply today!`
+  const baseDescription = `Direct Admission 2026 at ${seoName} Online. Get honest faculty reviews, actual package/placement stats. ${nirf}${nirf.startsWith('NIRF') ? naacSegment(u.naac) : ''}. ${debApprovedSentence(u.id, 'UGC DEB approved.')} Compare syllabus and apply today!`
 
   const sn = seoName.toLowerCase()
 
