@@ -2,6 +2,7 @@
 // University MBA Specialization Page - e.g., /universities/amity-university-online/mba/marketing
 import { headView } from '@/lib/seo/c05-head-freeze'
 import { notFound, redirect } from 'next/navigation'
+import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 import type { Metadata } from 'next'
 import { getUniversityById } from '@/lib/data'
 import { nirfForProgramme } from '@/lib/data-slim'
@@ -11,7 +12,7 @@ import { getTitleName, getShortTitleName, shortenSpec, clampTitle, clampTitleSpe
 import { getExactFee, formatExactFeeShort } from '@/lib/fees'
 import { pageKeywords } from '@/lib/page-keywords'
 import { naacSuffix, naacSegment, naacAccredited } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity, unverifiedDescription } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, shouldIndexProgramme, unverifiedDescription } from '@/lib/seo/mode-unverified'
 import { isSpecNoindexed } from '@/lib/seo/spec-noindex'
 import { debApprovedSentence } from '@/lib/seo/deb-basis'
 import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
@@ -56,7 +57,7 @@ export async function generateMetadata(
   // Head freeze: see lib/seo/bba-fee-title-freeze.ts. The title is always
   // frozen; the meta only on an indexed spec page (a noindexed page's meta may
   // carry the fee).
-  const specIndexed = shouldIndexUniversity(u.id) && !isSpecNoindexed(u.id, 'mba', canonicalSlug)
+  const specIndexed = shouldIndexProgramme(u.id, 'MBA') && !isSpecNoindexed(u.id, 'mba', canonicalSlug)
   const frozen = MBA_HEAD_FROZEN_FEELESS.has(u.id)
   const fee = (frozen ? null : feeExact) ?? 'UGC-DEB Approved'
   const metaFee = frozen && specIndexed ? null : feeExact
@@ -75,7 +76,8 @@ export async function generateMetadata(
     ? baseDescription
     : unverifiedDescription(u.name, 'MBA')
 
-  return {
+  // C04 head pins: see lib/seo/c04-head-pins.ts.
+  return applyHeadPin(`/universities/${u.id}/mba/${canonicalSlug}`, {
     title,
     description,
     alternates: {
@@ -90,7 +92,7 @@ export async function generateMetadata(
     },
     twitter: { card: 'summary_large_image', title, description },
     robots: { index: specIndexed, follow: true },
-  }
+  })
 }
 
 // ── Page Component ────────────────────────────────────────────────────────────

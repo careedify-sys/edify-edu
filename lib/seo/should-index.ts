@@ -22,11 +22,11 @@
 import type { University, Program } from '../data'
 import { getPageContent } from '../data/page-content'
 import { getDisplayFee } from '../fees'
-import { shouldIndexUniversity } from './mode-unverified'
+import { shouldIndexProgramme } from './mode-unverified'
 
 // The university-level gate lives in ./mode-unverified so client components can
 // import it without dragging in the fee resolver and the page-content loader.
-export { MODE_UNVERIFIED_UNIS, shouldIndexUniversity } from './mode-unverified'
+export { MODE_UNVERIFIED_UNIS, shouldIndexUniversity, shouldIndexProgramme, isProgrammeModeUnverified } from './mode-unverified'
 
 export interface IndexDecision {
   shouldIndex: boolean
@@ -44,7 +44,8 @@ export function shouldIndexProgrammeHub(
   // shouldIndexUniversity is a separate outer gate on a different axis: it asks
   // whether the university's delivery mode is verified at all.
   return {
-    shouldIndex: shouldIndexUniversity(u.id) && (hasContentJson || feeOk),
+    // shouldIndexProgramme adds the programme-level mode gate (C04) to it.
+    shouldIndex: shouldIndexProgramme(u.id, program) && (hasContentJson || feeOk),
     hasContentJson,
     feeOk,
   }

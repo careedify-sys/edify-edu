@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-02",
   "minUniversities": 2,
   "rangeCount": 20,
-  "affectedRows": 76,
+  "affectedRows": 73,
   "ranges": [
     {
       "min": 48000,
@@ -146,19 +146,6 @@
       ]
     },
     {
-      "min": 75000,
-      "max": 180000,
-      "universities": [
-        "devi-ahilya-vishwavidyalaya-online",
-        "graphic-era-university-online",
-        "jamia-hamdard-online",
-        "mody-university-online"
-      ],
-      "programmes": [
-        "MBA"
-      ]
-    },
-    {
       "min": 39000,
       "max": 97000,
       "universities": [
@@ -183,6 +170,18 @@
       ]
     },
     {
+      "min": 75000,
+      "max": 180000,
+      "universities": [
+        "graphic-era-university-online",
+        "jamia-hamdard-online",
+        "mody-university-online"
+      ],
+      "programmes": [
+        "MBA"
+      ]
+    },
+    {
       "min": 33000,
       "max": 82000,
       "universities": [
@@ -202,28 +201,6 @@
       ],
       "programmes": [
         "BA"
-      ]
-    },
-    {
-      "min": 60000,
-      "max": 150000,
-      "universities": [
-        "guru-jambheshwar-university-online",
-        "iiit-bangalore-online"
-      ],
-      "programmes": [
-        "MBA"
-      ]
-    },
-    {
-      "min": 90000,
-      "max": 200000,
-      "universities": [
-        "banasthali-vidyapith-online",
-        "university-of-kerala-online"
-      ],
-      "programmes": [
-        "MBA"
       ]
     },
     {
@@ -265,6 +242,26 @@
       ],
       "programmes": [
         "BBA"
+      ]
+    },
+    {
+      "min": 60000,
+      "max": 150000,
+      "universities": [
+        "iiit-bangalore-online"
+      ],
+      "programmes": [
+        "MBA"
+      ]
+    },
+    {
+      "min": 90000,
+      "max": 200000,
+      "universities": [
+        "university-of-kerala-online"
+      ],
+      "programmes": [
+        "MBA"
       ]
     }
   ]

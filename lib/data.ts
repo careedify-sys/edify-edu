@@ -7618,6 +7618,14 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'subharti-university-online',
+    // C04 (2026-11-28, audits/verify/subharti-university-online-mba-2026-11-28.md):
+    // the main site subharti.org links subhartionline.in as its online portal.
+    // The portal prints the MBA per semester only (Rs 30,000 "Semester Fee" on
+    // the 2025-26 fee page, "INR 32000/-* Examination Fee Included" on the home
+    // card) and no programme total. The ₹80,000 and ₹60K-₹2L figures are NOT
+    // removed: clearing them moves check-fee-baseline 205 to 206, which may not
+    // be raised (same as Mysore, FIX-LOG). Listed for Rishi (C04-Q6).
+    officialUrl: 'https://subhartionline.in',
     logo: '/logos/university_logos/subharti-university-online.webp',
     name: 'Swami Vivekanand Subharti University Online',
     abbr: 'SVSUO',
@@ -7634,8 +7642,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    // As printed on the subhartionline.in MBA card; no minimum percentage is published.
+    eligibility: 'Graduation in any discipline from a recognized university',
+    eligibilityPct: 0,
     tagline: 'NAAC A accredited · UGC DEB approved online programs',
     description: 'UGC DEB approved online programs from Swami Vivekanand Subharti University. NAAC A accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
@@ -7657,6 +7666,26 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'arka-jain-university-online',
+    // C04 (2026-11-28, audits/verify/arka-jain-university-online-mba-2026-11-28.md):
+    // arkajainuniversity.ac.in links onlineaju.ac.in as "ARKA JAIN ONLINE".
+    // onlineaju.ac.in/mba/ prints "Total Program ₹1,00,000" for the MBA and
+    // onlineaju.ac.in/mba-dual-specialization/ prints "Total Program ₹1,16,500"
+    // for the dual MBA. The old ₹1,08,500 was printed nowhere (it looked like
+    // the total plus registration and exam fees, which we never add).
+    officialUrl: 'https://onlineaju.ac.in',
+    feeVerifiedOn: '2026-11-28',
+    feePlans: {
+      mba: [{
+        id: 'standard', label: 'Online MBA',
+        rows: [
+          { mode: 'Total Program, MBA (one specialisation)', total: 100000 },
+          { mode: 'Total Program, MBA (Dual specialisation)', total: 116500 },
+        ],
+        extras: [{ label: 'Registration', amount: 2500, per: 'one-time' }, { label: 'Examination', amount: 3000, per: 'a year' }],
+        notes: ['Totals as printed on the university\'s MBA and dual MBA pages. Registration and examination fees are listed there as separate rows and are not added in here.'],
+        source: 'onlineaju.ac.in/mba/ and /mba-dual-specialization/, read 2026-11-28', checkedOn: '2026-11-28',
+      }],
+    },
     logo: '/logos/university_logos/arka-jain-university-online.webp',
     name: 'ARKA JAIN University – JGI Online (arkajain.edu.in) Online',
     abbr: 'AJUJO',
@@ -7670,8 +7699,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 108500,
-    feeMax: 108500,
+    feeMin: 100000,
+    feeMax: 100000,
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
@@ -7683,7 +7712,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programDetails: {
       'MBA': {
         specs: ['Marketing', 'Finance', 'Human Resource Management'],
-        fees: '₹1.08L',
+        fees: '₹1,00,000',
         duration: '2 Yrs',
         roles: ['Regional Sales Manager', 'Social Media Manager', 'Credit Manager', 'Accounting Manager', 'HR Manager', 'Marketing Manager'],
         avgSalary: '',
@@ -7739,6 +7768,14 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'jamia-hamdard-online',
+    // C04 (2026-11-28, audits/verify/jamia-hamdard-online-mba-2026-11-28.md): no
+    // separate online portal; CDOE and its online programmes sit on the main
+    // domain. The MBA fee is per semester only in the 1 Sept 2026 prospectus
+    // (Rs 26,250) and the CDOE 2026 sheet prints Rs 25,750 under another label.
+    // The ₹75K-₹180K placeholder stays in the fields: rule 4d already suppresses
+    // it on the hub (counsellor line), and clearing it moves check-blog-fees on 7
+    // posts that quote it (C04-Q6). Eligibility as printed: no percentage.
+    officialUrl: 'https://www.jamiahamdard.ac.in',
     logo: '/logos/university_logos/jamia-hamdard-online-logo.svg',
     name: 'Jamia Hamdard Online',
     abbr: 'JH',
@@ -7756,8 +7793,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 75000,
     feeMax: 180000,
     emiFrom: 0,
-    eligibility: '50% in graduation',
-    eligibilityPct: 50,
+    eligibility: "Bachelor's Degree in any Discipline",
+    eligibilityPct: 0,
     tagline: 'Delhi university with online programs',
     description: 'Jamia Hamdard offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A+ accredited.',
     forWho: ['Working professionals wanting a recognised degree', 'Students in New Delhi and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
@@ -7919,6 +7956,13 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    // C04 (2026-11-28, audits/verify/university-of-kerala-online-mba-2026-11-28.md):
+    // no online-MBA fee is published (CDOE prospectus 2025-26 and SDE fee sheet
+    // carry none). The ₹90K-₹200K string is a shared placeholder that rule 4d
+    // already suppresses on the hub; it stays in the fields because clearing it
+    // moves check-blog-fees (C04-Q6). officialUrl is
+    // not set: the CDOE site ideku.net is linked from keralauniversity.ac.in but
+    // answers on http only, and the field takes https only.
     feeMin: 90000,
     feeMax: 200000,
     emiFrom: 0,
@@ -7926,7 +7970,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     eligibilityPct: 50,
     tagline: 'Kerala university with online programs',
     description: 'University of Kerala offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A++ accredited.',
-    forWho: ['Working professionals wanting a recognised degree', 'Students in Kochi and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
+    forWho: ['Working professionals wanting a recognised degree', 'Students in Thiruvananthapuram and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
     notFor: ['Students needing premium B-school brand', 'Those needing IIM-level placement support'],
     programs: ['B.Com', 'BBA', 'M.Com', 'MBA'],
     programDetails: {
@@ -8063,6 +8107,13 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'op-jindal-global-university-online',
+    // C04 (2026-11-28, audits/verify/op-jindal-global-university-online-mba-2026-11-28.md):
+    // jgu.edu.in links jguonline.edu.in as "Online" under Admissions. No UGC-DEB
+    // register row after 2022-23. OP Jindal is on Rishi's major-university list
+    // (28 Nov rule), so no DEB/mode gate, no warning note and no fee edit: the
+    // DEB doubt is listed for Rishi in QUESTIONS-FOR-RISHI.md. NAAC is
+    // untouched (Q42).
+    officialUrl: 'https://jguonline.edu.in',
     logo: '/logos/university_logos/op-jindal-global-university-online.webp',
     name: 'O.P. Jindal Global University Online',
     abbr: 'JGU',
@@ -8120,11 +8171,19 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    // C04 (2026-11-28, audits/verify/graphic-era-university-online-mba-2026-11-28.md):
+    // fee fields untouched: Graphic Era is on Rishi's major-university list (28
+    // Nov rule), so its fees are his to set; the portal's Rs 40,000 per year is
+    // in FIX-LOG under "Major-university fee differences (not applied)".
+    // officialUrl is not set here, though geu.ac.in/quick-links/ugc does link geuonline.com. Specs:
+    // the scheme (July 2024 onwards) has Marketing, Finance, Human Resource,
+    // Artificial Intelligence and LSCM as major/minor groups; the four template
+    // specs it does not have were removed and redirect to the hub.
     feeMin: 75000,
     feeMax: 180000,
     emiFrom: 0,
-    eligibility: '50% in graduation',
-    eligibilityPct: 50,
+    eligibility: 'A person with 10+2+3 or its equivalent examination in any stream',
+    eligibilityPct: 0,
     tagline: 'Uttarakhand university with online programs',
     description: 'Graphic Era University offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A+ accredited.',
     forWho: ['Working professionals wanting a recognised degree', 'Students in Dehradun and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
@@ -8161,7 +8220,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'BCA from Graphic Era University builds IT fundamentals for entry-level software careers.',
       },
       'MBA': {
-        specs: ['Finance', 'Marketing', 'Human Resource Management', 'Operations Management', 'Data Science', 'Digital Marketing', 'International Business'],
+        specs: ['Finance', 'Marketing', 'Human Resource Management'],
         fees: '\u20b975K \u2013 \u20b9180K',
         duration: '2 Years',
         roles: ['Business Manager','Strategy Consultant','Operations Lead','Business Analyst','Product Manager'],
@@ -8203,14 +8262,24 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 75000,
-    feeMax: 180000,
+    // C04 (2026-11-28, audits/verify/devi-ahilya-vishwavidyalaya-online-mba-2026-11-28.md):
+    // cdoedavv.ac.in (linked from dauniv.ac.in/cdoe) shows its online programmes
+    // page as "Coming Soon!!" and offers the MBA in ODL mode only, although the
+    // DEB register lists an online MBA for 2026-27. The MBA is in
+    // lib/data/mode-unverified-programmes.json (hub and specs noindexed). The
+    // ODL fee is never used for an online hub, so the ₹75K-₹180K placeholder is
+    // gone. Specs: the ODL MBA names Marketing, Finance, Human Resource,
+    // Logistics & Supply Chain, Business Analytics and Energy Management; the
+    // four template specs it does not name were removed and redirect to the hub.
+    officialUrl: 'https://www.cdoedavv.ac.in',
+    feeMin: 0,
+    feeMax: 0,
     emiFrom: 0,
     eligibility: '50% in graduation',
     eligibilityPct: 50,
     tagline: 'Madhya Pradesh university with online programs',
     description: 'Devi Ahilya Vishwavidyalaya offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A+ accredited.',
-    forWho: ['Working professionals wanting a recognised degree', 'Students in Bhopal and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
+    forWho: ['Working professionals wanting a recognised degree', 'Students in Indore and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
     notFor: ['Students needing premium B-school brand', 'Those needing IIM-level placement support'],
     programs: ['MA', 'MBA'],
     programDetails: {
@@ -8225,8 +8294,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'MA from Devi Ahilya Vishwavidyalaya is ideal for civil services, research and education careers.',
       },
       'MBA': {
-        specs: ['Finance', 'Marketing', 'Human Resource Management', 'Operations Management', 'Data Science', 'Digital Marketing', 'International Business'],
-        fees: '\u20b975K \u2013 \u20b9180K',
+        specs: ['Finance', 'Marketing', 'Human Resource Management'],
+        fees: 'Not published',
         duration: '2 Years',
         roles: ['Business Manager','Strategy Consultant','Operations Lead','Business Analyst','Product Manager'],
         avgSalary: '',
@@ -8260,7 +8329,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     eligibilityPct: 50,
     tagline: 'Tamil Nadu university with online programs',
     description: 'Madurai Kamaraj University offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A++ accredited.',
-    forWho: ['Working professionals wanting a recognised degree', 'Students in Chennai and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
+    forWho: ['Working professionals wanting a recognised degree', 'Students in Madurai and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
     notFor: ['Students needing premium B-school brand', 'Those needing IIM-level placement support'],
     programs: ['BA', 'B.Com', 'BBA', 'MA', 'M.Com', 'BCA', 'MBA', 'MCA'],
     programDetails: {
@@ -8341,7 +8410,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     eligibilityPct: 50,
     tagline: 'Maharashtra university with online programs',
     description: 'University of Mumbai offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A++ accredited.',
-    forWho: ['Working professionals wanting a recognised degree', 'Students in Pune and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
+    forWho: ['Working professionals wanting a recognised degree', 'Students in Mumbai and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
     notFor: ['Students needing premium B-school brand', 'Those needing IIM-level placement support'],
     programs: ['MA', 'BBA', 'BCA', 'MBA', 'MCA'],
     programDetails: {
@@ -8446,7 +8515,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     eligibilityPct: 50,
     tagline: 'Maharashtra university with online programs',
     description: 'Shivaji University offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A++ accredited.',
-    forWho: ['Working professionals wanting a recognised degree', 'Students in Pune and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
+    forWho: ['Working professionals wanting a recognised degree', 'Students in Kolhapur and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
     notFor: ['Students needing premium B-school brand', 'Those needing IIM-level placement support'],
     programs: ['M.Com', 'MBA'],
     programDetails: {
@@ -8461,7 +8530,11 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'M.Com from Shivaji University advances commerce careers in finance, tax and audit.',
       },
       'MBA': {
-        specs: ['Finance', 'Marketing', 'Human Resource Management', 'Operations Management', 'Data Science', 'Digital Marketing', 'International Business'],
+        // C04 (2026-11-28, audits/verify/shivaji-university-online-mba-2026-11-28.md):
+        // electives from 2024-25 are Marketing, HRM, Financial, Production and
+        // Operations, and International Business (any two). Data Science and
+        // Digital Marketing are not offered; removed, they redirect to the hub.
+        specs: ['Finance', 'Marketing', 'Human Resource Management', 'Operations Management', 'International Business'],
         fees: '\u20b91,24,640',
         duration: '2 Years',
         roles: ['Business Manager','Strategy Consultant','Operations Lead','Business Analyst','Product Manager'],
@@ -8489,10 +8562,16 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 90000,
-    feeMax: 200000,
+    // C04 (2026-11-28, audits/verify/banasthali-vidyapith-online-mba-2026-11-28.md):
+    // banasthali.org prints the online MBA at "Rs. 1,39,000/- per annum and one
+    // time course admission fee of Rs. 10,000/-", no programme total, so the
+    // ₹90K-₹200K placeholder is gone and the hub shows the counsellor line (Q85).
+    // The application form is "(Only for women)". officialUrl is not set: the
+    // site answers on http only and the field takes https only.
+    feeMin: 0,
+    feeMax: 0,
     emiFrom: 0,
-    eligibility: '50% in graduation',
+    eligibility: "Women only. A Bachelor's degree recognised by Association of Indian Universities with a minimum of 50% aggregate marks",
     eligibilityPct: 50,
     tagline: 'Rajasthan university with online programs',
     description: 'Banasthali Vidyapith offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A++ accredited.',
@@ -8542,7 +8621,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MBA': {
         specs: ['Finance', 'Marketing', 'Human Resource Management', 'Operations Management', 'Data Science', 'Digital Marketing', 'International Business'],
-        fees: '\u20b990K \u2013 \u20b9200K',
+        fees: 'Not published',
         duration: '2 Years',
         roles: ['Business Manager','Strategy Consultant','Operations Lead','Business Analyst','Product Manager'],
         avgSalary: '',
@@ -8939,6 +9018,15 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    // C04 (2026-11-28, audits/verify/chhatrapati-shahu-ji-maharaj-university-online-mba-2026-11-28.md):
+    // CDOE sits on csjmu.ac.in/decode/. The MBA OL project report defers the fee
+    // to "CSJM University norms" and the only printed MBA fee is the ODL one. The
+    // unsourced ₹50K-₹120K range is NOT removed: clearing it moves
+    // check-fee-baseline 205 to 206, which may not be raised (C04-Q6). The same
+    // report states end-semester evaluation "through online
+    // examination" and specialisation groups Finance, Marketing and Human
+    // Resource; the four template specs it does not have redirect to the hub.
+    officialUrl: 'https://csjmu.ac.in',
     feeMin: 50000,
     feeMax: 120000,
     emiFrom: 0,
@@ -8946,7 +9034,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     eligibilityPct: 50,
     tagline: 'Uttar Pradesh university with online programs',
     description: 'Chhatrapati Shahu Ji Maharaj University offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A++ accredited.',
-    forWho: ['Working professionals wanting a recognised degree', 'Students in Lucknow and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
+    forWho: ['Working professionals wanting a recognised degree', 'Students in Kanpur and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
     notFor: ['Students needing premium B-school brand', 'Those needing IIM-level placement support'],
     programs: ['B.Com', 'BBA', 'BCA', 'M.Com', 'MBA', 'MCA'],
     programDetails: {
@@ -8991,7 +9079,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'M.Com from Chhatrapati Shahu Ji Maharaj University advances commerce careers in finance, tax and audit.',
       },
       'MBA': {
-        specs: ['Finance', 'Marketing', 'Human Resource Management', 'Operations Management', 'Data Science', 'Digital Marketing', 'International Business'],
+        specs: ['Finance', 'Marketing', 'Human Resource Management'],
         fees: '\u20b950K \u2013 \u20b9120K',
         duration: '2 Years',
         roles: ['Business Manager','Strategy Consultant','Operations Lead','Business Analyst','Product Manager'],
@@ -9048,7 +9136,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     eligibilityPct: 50,
     tagline: 'Uttar Pradesh university with online programs',
     description: 'Deen Dayal Upadhyaya Gorakhpur University offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A++ accredited.',
-    forWho: ['Working professionals wanting a recognised degree', 'Students in Lucknow and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
+    forWho: ['Working professionals wanting a recognised degree', 'Students in Gorakhpur and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
     notFor: ['Students needing premium B-school brand', 'Those needing IIM-level placement support'],
     programs: ['B.Com', 'BBA', 'MA', 'M.Com', 'MBA', 'MSc'],
     programDetails: {
@@ -9148,14 +9236,21 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 60000,
-    feeMax: 150000,
+    // C04 (2026-11-28, audits/verify/guru-jambheshwar-university-online-mba-2026-11-28.md):
+    // the July 2026 CDOE fee PDF prints the online MBA as four installments of
+    // 15000/- each and no total, so the ₹60K-₹150K placeholder is gone and the
+    // hub shows the counsellor line (Q85). The programme is titled for HR and
+    // Marketing only; the five other template specs redirect to the hub.
+    // officialUrl is not set: gjust.ac.in blocks our checker, so its link to
+    // ddegjust.ac.in could not be confirmed.
+    feeMin: 0,
+    feeMax: 0,
     emiFrom: 0,
     eligibility: '50% in graduation',
     eligibilityPct: 50,
     tagline: 'Haryana university with online programs',
     description: 'Guru Jambheshwar University of Science and Technology offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A+ accredited.',
-    forWho: ['Working professionals wanting a recognised degree', 'Students in Rohtak and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
+    forWho: ['Working professionals wanting a recognised degree', 'Students in Hisar and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
     notFor: ['Students needing premium B-school brand', 'Those needing IIM-level placement support'],
     programs: ['B.Com', 'MA', 'M.Com', 'MBA'],
     programDetails: {
@@ -9189,8 +9284,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'M.Com from Guru Jambheshwar University of Science and Technology advances commerce careers in finance, tax and audit.',
       },
       'MBA': {
-        specs: ['Finance', 'Marketing', 'Human Resource Management', 'Operations Management', 'Data Science', 'Digital Marketing', 'International Business'],
-        fees: '\u20b960K \u2013 \u20b9150K',
+        specs: ['Marketing', 'Human Resource Management'],
+        fees: 'Not published',
         duration: '2 Years',
         roles: ['Business Manager','Strategy Consultant','Operations Lead','Business Analyst','Product Manager'],
         avgSalary: '',

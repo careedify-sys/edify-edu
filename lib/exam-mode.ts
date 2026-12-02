@@ -61,6 +61,15 @@ export const CONFIRMED_EXAM_MODE: Readonly<Record<string, University['examMode']
   'mohan-babu-university-online': 'Online',
   'atlas-skilltech-university-online': 'Online',
   'bml-munjal-university-online': 'Online',
+  // C04 (2026-11-28). Jamia Hamdard: the CDOE Prospectus 2026-27 (pp.69-70)
+  // says online-programme exams are proctored "through the LMS on Qurio
+  // portal"; "from home" is not stated, so not in CONFIRMED_FROM_HOME.
+  // audits/verify/jamia-hamdard-online-mba-2026-11-28.md row 8.
+  'jamia-hamdard-online': 'Online',
+  // C04 (2026-11-28). CSJMU: the MBA OL Programme Project Report states
+  // "end semester evaluation through online examination"; location not stated.
+  // audits/verify/chhatrapati-shahu-ji-maharaj-university-online-mba-2026-11-28.md row 7.
+  'chhatrapati-shahu-ji-maharaj-university-online': 'Online',
 }
 
 /**

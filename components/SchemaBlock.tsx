@@ -3,7 +3,7 @@ import { debApprovedSentence, isOnDebRegister } from '@/lib/seo/deb-basis'
 import type { Coupon } from '@/lib/coupons'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { getProgramSchemaOffer, getProgramSchemaFeeFragment } from '@/lib/seo/program-schema'
-import { shouldIndexUniversity } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, shouldIndexProgramme } from '@/lib/seo/mode-unverified'
 import { durationYears as parseDurationYears } from '@/lib/seo/duration'
 
 interface Props {
@@ -96,7 +96,8 @@ export default function SchemaBlock({ u, pd, program, programSlug, spec, specSlu
   // "Online {program}", and stamps courseMode: 'Online' on its CourseInstance.
   // That is the exact claim we cannot support, and as structured data it travels further than the visible copy. Emit the
   // breadcrumb only. See MODE_UNVERIFIED_UNIS in lib/seo/should-index.ts.
-  const emitCourse = shouldIndexUniversity(u.id)
+  // C04: also off for a programme whose mode is unverified on its own.
+  const emitCourse = shouldIndexProgramme(u.id, program)
 
   return (
     <>

@@ -54,7 +54,8 @@ import { UniversityVideo } from './YouTubeVideo'
 import SiblingProgrammes from './SiblingProgrammes'
 import { getSiblingProgrammes, getUniversityOverviewLink, getVerifyPage, resolveSpecHref } from '@/lib/seo/safe-internal-links'
 import { feeSentence, emiSentence, programmeEmiFrom, NO_PROGRAMME_EMI, programmeEligibility } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, shouldIndexProgramme } from '@/lib/seo/mode-unverified'
+import ProgrammeModeNotice from './ProgrammeModeNotice'
 import { resolveFirstHand, fillFeeTokens } from '@/lib/first-hand'
 import FirstHandMbaSections from './FirstHandMbaSections'
 import DebIdBlock from './DebIdBlock'
@@ -370,6 +371,9 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               {/* §3C Highlights. Renders only for universities with `highlights`. */}
               <UniHighlights u={u} program={program} cleanName={cleanName} />
 
+              {/* Programme-level mode gate (C04): status note, renders only for a gated pair. */}
+              <ProgrammeModeNotice uniId={u.id} program={program} />
+
               {/* §4 About */}
               <div id="about">
                 <SectionAbout u={u} program={program} pd={pd} cleanName={cleanName} customIntro={customIntro} />
@@ -396,7 +400,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                   See MODE_UNVERIFIED_UNIS in lib/seo/should-index.ts. */}
               {fh ? (
                 <FirstHandMbaSections fh={fh} part="classes" />
-              ) : shouldIndexUniversity(u.id) && (
+              ) : shouldIndexProgramme(u.id, program) && (
                 <>
                   <SectionClasses u={u} program={program} cleanName={cleanName} />
                   <SectionExams u={u} program={program} cleanName={cleanName} />
