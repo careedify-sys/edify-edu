@@ -150,7 +150,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
     },
     {
       q:`What programs does ${u.name} offer online?`,
-      a:`${u.name} offers ${u.programs.length} online programs: ${u.programs.join(', ')}. ${displayProgram} is among the most popular. Each program has multiple specialisations.${feeText(displayProgram) ? ` The ${displayProgram} fee is ${feeText(displayProgram)}.` : ' Fees for the current intake are not published here yet, so request them before you apply.'}`
+      a:`${u.name} offers ${u.programs.length} online programs: ${u.programs.join(', ')}. ${displayProgram} is among the most popular.${u.programs.every(p => (u.programDetails?.[p]?.specs?.length || 0) > 1) ? ' Each program has multiple specialisations.' : ''}${feeText(displayProgram) ? ` The ${displayProgram} fee is ${feeText(displayProgram)}.` : ' Fees for the current intake are not published here yet, so request them before you apply.'}`
     },
     {
       q:`Is ${u.name} ${displayProgram} valid and UGC approved?`,
@@ -172,7 +172,12 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
     },
     {
       q:`What specialisations are available in ${u.name} ${displayProgram}?`,
-      a:`${u.name} ${displayProgram} offers specialisations including ${formatSpecList(pd?.specs, 5) || 'General, Finance, Marketing, HR'}. ${pd?.specs && pd.specs.length > 5 ? `A total of ${pd.specs.length} specialisations are available.` : ''} Specialisation choice typically happens at the time of application.`
+      // No invented list when the record holds none (C00 QA F3: Bharathidasan's
+      // online MBA names no specialisation; the old fallback said "General,
+      // Finance, Marketing, HR").
+      a: pd?.specs?.length
+        ? `${u.name} ${displayProgram} offers specialisations including ${formatSpecList(pd.specs, 5)}. ${pd.specs.length > 5 ? `A total of ${pd.specs.length} specialisations are available.` : ''} Specialisation choice typically happens at the time of application.`
+        : `edifyedu.in holds no named specialisation for the ${u.name} ${displayProgram}. Ask our counsellor which electives your intake offers.`
     },
     {
       q:`What jobs can I get after ${u.name} ${displayProgram}?`,
@@ -511,7 +516,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                       { label: 'Total Fees', value: feeText(displayProgram) ?? 'Contact our counsellor for current fee details', icon: '💰' },
                       { label: 'Duration', value: pd.duration, icon: '⏱️' },
                       ...(pd.avgSalary ? [{ label: 'Avg Salary', value: pd.avgSalary, icon: '📈' }] : []),
-                      { label: 'Specialisations', value: `${pd.specs.length}+`, icon: '🎯' },
+                      ...(pd.specs.length > 0 ? [{ label: 'Specialisations', value: `${pd.specs.length}+`, icon: '🎯' }] : []),
                     ].map(item => (
                       <div key={item.label} className="bg-surface-2 rounded-lg p-4 text-center">
                         <div className="text-2xl mb-1">{item.icon}</div>

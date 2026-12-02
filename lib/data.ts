@@ -751,7 +751,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMax: 200000,
     emiFrom: 0,
     // MBA sweep C00 (2026-11-28): eligibility as printed on lpuonline.com/online-mba-course (audits/verify/lovely-professional-university-online-mba-2026-11-28.md row 8). No 50% floor is published.
-    eligibility: 'Bachelor\'s degree in any discipline or equivalent, or Company Secretary (CS) from ICSI (no minimum percentage published)',
+    // C00 QA N2 (2026-12-02): the same page also prints "Completed Chartered Accountancy (CA) from Institute of Chartered Accountants of India (ICAI) or Completed Cost & Management Accountancy (CMA) from Institute of Cost Accountants of India (ICAI)" (Eligibility tab and FAQ, read 2026-12-02).
+    eligibility: 'Bachelor\'s degree in any discipline or equivalent, or Company Secretary (CS) from ICSI, or Chartered Accountancy (CA) from ICAI or Cost & Management Accountancy (CMA) from the Institute of Cost Accountants of India (no minimum percentage published)',
     eligibilityPct: 0,
     tagline: 'DUAL specialization option (e.g., Marketing + Digital Marketing) at ₹40,400/sem; UGC-DEB entitled; WES recognized',
     description: 'UGC DEB approved online programs from Lovely Professional University (LPU Online). NAAC A++ accredited. Valid for corporate hiring and higher education across India.',

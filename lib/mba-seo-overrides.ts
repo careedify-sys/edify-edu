@@ -122,7 +122,7 @@ export const MBA_SEO_OVERRIDES: Record<string, MBASeoOverride> = {
   // MAHE: no fee-strip issue on this override, kept intact.
   'manipal-academy-higher-education-online': {
     title: 'MAHE Online MBA Fees 2026: ₹2,92,000 | edifyedu.in',
-    description: 'MAHE Manipal online MBA fees ₹2,92,000 total. NAAC A++, NIRF #39 Management, UGC-DEB approved. Compare MAHE vs Amity, Symbiosis, NMIMS. Zero-commission data.',
+    description: 'MAHE Manipal online MBA fees ₹2,92,000 total. NAAC A++, UGC-DEB approved. Compare MAHE vs Amity, Symbiosis, NMIMS. Zero-commission data.',
     h1: 'MAHE Manipal Online MBA 2026: Fees, Specializations, and Review',
     intro: 'MAHE Manipal online MBA from Manipal Academy of Higher Education carries NAAC A++ accreditation and strong recognition across India\'s IT and consulting sectors. Manipal online MBA fees cover a two-year program with specializations in Finance, Marketing, HR, Business Analytics, and Digital Business. The UGC-DEB approved degree is delivered via the Online Manipal platform, with weekend sessions and on-demand recordings. edifyedu.in compares MAHE online MBA fees against Amity, Symbiosis, and NMIMS using public accreditation and NIRF data.',
   },

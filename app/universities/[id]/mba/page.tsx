@@ -27,6 +27,7 @@ import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/d
 import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { getProgramLinks } from '@/lib/internal-links'
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
+import { frozenMbaSpecCount } from '@/lib/seo/spec-count-head-freeze'
 
 // The review blog owns "{uni} online mba" and "{uni} online mba fees"
 // (Semrush tracking, 27 Oct 2026: blogs 4-10, hubs 33-54; Aug GSC: the blog
@@ -123,9 +124,14 @@ export async function generateMetadata(
   // list-vs-discount fee. getDisplayFee's compact form was parsed from
   // abbreviated pd.fees ("₹1.61L" for a ₹1,61,600 fee).
   const feeTok = formatExactFeeShort(getExactFee(u, 'MBA'))
-  const specCount = pd?.specs?.length || 5
+  // No invented default: a university with no specialisation list gets no
+  // count in its head (C00 QA F3; the old `|| 5` printed "5+" for them).
+  // Sharda keeps its pre-C00 count, see lib/seo/spec-count-head-freeze.ts.
+  const specCount = frozenMbaSpecCount(u.id) ?? (pd?.specs?.length || 0)
+  const specSeg = specCount > 0 ? `${specCount}+ specialisations` : ''
   const nirfLabel = nirfForProgramme(u, 'MBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
+  const feelessLead = [specSeg, naacSegment(u.naac).replace(/^, /, ''), nirfLabel].filter(Boolean).join(', ')
   // Sprint 1 FIX 2: fee comes from getDisplayFee (one canonical source).
   // When feeTok === false the fee is suppressed everywhere; user sees
   // "Fee structure verified by our counsellor" and the lead CTA instead.
@@ -137,8 +143,8 @@ export async function generateMetadata(
       )
     : clampTitle(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${naacPhrase(u.naac, "UGC-DEB Entitled")} [Review] | edifyedu.in`))
   const baseDescription = feeTok
-    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees, ${specCount}+ specialisations${naacSegment(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} See honest review, syllabus and placement data.`)
-    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${specCount}+ specialisations${naacSegment(u.naac)}${nirfStr}. Fee structure verified by our counsellor. ${debApprovedSentence(u.id)}`)
+    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees${specSeg ? `, ${specSeg}` : ''}${naacSegment(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} See honest review, syllabus and placement data.`)
+    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}${feelessLead ? `: ${feelessLead}` : ''}. Fee structure verified by our counsellor. ${debApprovedSentence(u.id)}`)
 
   const keywords = [
     `${u.name} online MBA fees`,

@@ -191,7 +191,7 @@ export const PAIRS: Record<string, PairConfig> = {
       { q: 'Does Chandigarh University offer PwC certification?', a: 'Yes. CU Online MBA includes triple industry certification from PwC India, PMI, and IBM. Two subjects are co-taught by PwC.' },
       { q: 'Which has more specialisations?', a: 'CU offers 25 specialisations (highest count in this tier). LPU offers 12 with dual-spec option. CU wins on variety; LPU wins on combination flexibility.' },
     ],
-    verdictA: ['PwC/PMI/IBM triple certification adds value for your resume', 'You want 26 specialisation options (highest in this tier)', 'NIRF #19 University rank matters for your employer'],
+    verdictA: ['PwC/PMI/IBM triple certification adds value for your resume', 'You want 25 specialisation options (highest in this tier)', 'NIRF #19 University rank matters for your employer'],
     verdictB: ['NAAC A++ is a priority credential', 'You want dual specialisation (two specs in one MBA)', 'AICTE approval and WES recognition matter for your career goals'],
   },
   'amity-vs-chandigarh': {
@@ -206,7 +206,7 @@ export const PAIRS: Record<string, PairConfig> = {
       { q: 'Which has more specialisations?', a: 'CU offers 25 specialisations. Amity offers fewer. CU has more variety including niche options like Disaster Management and Airlines Management.' },
     ],
     verdictA: ['QS Asia-Pacific ranking matters for international portability', 'WASC (USA) accreditation is important for global career plans', 'Your target is NCR-region employers with Amity brand recognition'],
-    verdictB: ['PwC/PMI/IBM triple certification is a resume differentiator', 'You want 26 specialisation options', 'NIRF #19 University rank edges Amitys #22'],
+    verdictB: ['PwC/PMI/IBM triple certification is a resume differentiator', 'You want 25 specialisation options', 'NIRF #19 University rank edges Amitys #22'],
   },
   'manipal-jaipur-vs-chandigarh': {
     uniA: 'manipal-university-jaipur-online',
@@ -220,7 +220,7 @@ export const PAIRS: Record<string, PairConfig> = {
       { q: 'Which has better NIRF rank?', a: 'CU has NIRF #19 University (stronger). MUJ has NIRF #58 University. CU ranks significantly higher in NIRF.' },
     ],
     verdictA: ['Budget matters', 'You value the Manipal group brand for recruiter recognition'],
-    verdictB: ['PwC/PMI/IBM triple certification matters for your resume', 'NIRF #19 University rank is a strong credential signal', 'You want 26 specialisation options vs 13'],
+    verdictB: ['PwC/PMI/IBM triple certification matters for your resume', 'NIRF #19 University rank is a strong credential signal', 'You want 25 specialisation options vs 13'],
   },
   'jain-vs-lpu': {
     uniA: 'jain-university-online',

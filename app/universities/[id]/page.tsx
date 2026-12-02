@@ -16,6 +16,7 @@ import { shouldIndexUniversity, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { feePlanTableHtml, nmimsNoDistanceHtml, symbiosisDistanceAnswerHtml } from '@/lib/fee-plans'
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
+import { frozenProfileSpecCount } from '@/lib/seo/spec-count-head-freeze'
 import { getUniversityCover } from '@/lib/university-covers'
 
 // The phrase people type for a university's online arm, where it differs from
@@ -70,7 +71,8 @@ export async function generateMetadata(
     ? `NAAC ${u.naac}`
     : shouldIndexUniversity(u.id) ? 'UGC-DEB Entitled' : 'Delivery Mode Unconfirmed'
   const mainProg = u.programs[0] || 'MBA'
-  const specCount = Object.values(u.programDetails || {}).reduce((sum, pd) => sum + (pd?.specs?.length || 0), 0)
+  // Sharda keeps its pre-C00 head count, see lib/seo/spec-count-head-freeze.ts.
+  const specCount = frozenProfileSpecCount(u.id) ?? Object.values(u.programDetails || {}).reduce((sum, pd) => sum + (pd?.specs?.length || 0), 0)
   const nirfLabel = nirfForProgramme(u)
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
   const nirfHook = nirfLabel ? ` ${nirfLabel},` : ''
