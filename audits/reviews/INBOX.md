@@ -33,14 +33,17 @@ comes from a person reading the thread.
   - mentions money in any form: ₹, Rs, INR, rupees, rupaye, lakh, lac, crore,
     thousand or hazaar/hazar/hajar after a number ("50 thousand", "fifty
     thousand"), a figure like 80k or 1.2L, any amount of 4 or more digits
-    (1,50,000 or 1000), or digits in Hindi or another script;
+    (1,50,000 or 1000), or digits in Hindi or another script. A year is
+    fine ("joined in 2024", "the 2024 batch");
   - contains a long dash;
   - mixes letters from two alphabets inside one word.
 
 ## Links
 
 Use only reddit.com, quora.com or youtube.com (youtu.be), and copy the link
-from the browser's address bar, never from an app's Share button.
+from the browser's address bar, never from an app's Share button. Mobile
+links (`m.reddit.com`, `m.youtube.com`) are fine, and so are Quora Space and
+Hindi links (`<space>.quora.com`, `hi.quora.com`).
 
 1. Reddit: the thread address, `reddit.com/r/<subreddit>/comments/...`. A
    Share-button link (`reddit.com/r/<subreddit>/s/<code>`) is rejected: open

@@ -47,6 +47,12 @@
 //  rules on the percent-decoded path, Reddit /s/ share links fail, query keys
 //  and values both checked (YouTube v, t as 42 / 42s / 1m30s, lc; Reddit
 //  none; Quora share=1). Encodings beyond these are advisory.
+//
+//  Round 5 (coordinator decisions on QA rerun3): Quora Space and language
+//  subdomains (<space>.quora.com, hi.quora.com) and m.reddit.com and
+//  m.youtube.com are allowed under the same path and query rules; qr.ae is
+//  not. A 1990-2039 year beside "batch" is a cohort, not an amount, unless a
+//  currency or amount word sits directly beside it.
 //  fields     every field present; monthYear "Month YYYY" and not in the
 //             future; addedOn YYYY-MM-DD and not in the future; sentiment one
 //             of positive/negative/mixed; platform agrees with the host;
@@ -86,9 +92,18 @@ const FIELDS = ['text', 'platform', 'community', 'url', 'monthYear', 'sentiment'
 
 // Host -> platform name it must be labelled with.
 const HOSTS = {
-  'reddit.com': 'Reddit', 'www.reddit.com': 'Reddit', 'old.reddit.com': 'Reddit',
+  'reddit.com': 'Reddit', 'www.reddit.com': 'Reddit', 'old.reddit.com': 'Reddit', 'm.reddit.com': 'Reddit',
   'quora.com': 'Quora', 'www.quora.com': 'Quora',
-  'youtube.com': 'YouTube', 'www.youtube.com': 'YouTube', 'youtu.be': 'YouTube',
+  'youtube.com': 'YouTube', 'www.youtube.com': 'YouTube', 'm.youtube.com': 'YouTube', 'youtu.be': 'YouTube',
+}
+// Quora Spaces and language sites live on subdomains (<space>.quora.com,
+// hi.quora.com) and have no www.quora.com address, so a quote from one could
+// never pass (QA rerun3, coordinator decision 2026-12-02). They get the same
+// path and query rules as www: a question or post slug, no /profile/, no
+// /answer/, only ?share=1. The qr.ae short host stays off the list.
+const QUORA_SUBDOMAIN_RE = /^[a-z0-9-]+\.quora\.com$/
+export function platformOf(host) {
+  return HOSTS[host] || (QUORA_SUBDOMAIN_RE.test(host) ? 'Quora' : undefined)
 }
 // CLAUDE.md "Competitor Blacklist", as host stems (dots and hyphens removed).
 const BLACKLIST = [
@@ -197,10 +212,26 @@ function hasAmount(text) {
   for (const m of text.matchAll(/\d[\d,]*/g)) {
     const digits = m[0].replace(/,/g, '')
     if (digits.length < 4) continue
-    if (digits.length === 4 && !m[0].includes(',') && Number(digits) >= 1990 && Number(digits) <= 2039 && !FEE_WORD_RE.test(text)) continue
+    const isYear = digits.length === 4 && !m[0].includes(',') && Number(digits) >= 1990 && Number(digits) <= 2039
+    if (isYear && !FEE_WORD_RE.test(text)) continue
+    if (isYear && batchYear(text, m.index, m[0].length)) continue
     return true
   }
   return false
+}
+
+// A year next to "batch" names a cohort, not an amount, even when the quote
+// also says "paid" or "fees" ("Paid for the 2024 batch", "batch of 2024",
+// "Jan 2025 batch"). Coordinator decision 2026-12-02 (QA rerun3). A year with
+// a currency or amount word directly beside it still counts as an amount:
+// "paid 2024", "Rs 2024", "2024 rupees", "2024 per month".
+const AMOUNT_BEFORE_RE = /(\b(paid|pay|paying|pays|fees?|cost|costs|price|emi|charged?|rs\.?|inr|rupees?)|₹)\s*$/i
+const AMOUNT_AFTER_RE = /^\s*(rupees?\b|rupaye\b|rs\b|inr\b|\/-|per\b|a\s+(month|year|sem|semester)\b|k\b|l\b|lakhs?\b|lacs?\b|thousand\b|only\b)/i
+function batchYear(text, idx, len) {
+  const before = text.slice(0, idx)
+  const after = text.slice(idx + len)
+  if (AMOUNT_BEFORE_RE.test(before) || AMOUNT_AFTER_RE.test(after)) return false
+  return /^\s+batch\b/i.test(after) || /\bbatch\s+(of\s+)?$/i.test(before)
 }
 
 function hasPhone(text) {
@@ -303,8 +334,9 @@ export function urlProblems(url, platform) {
   const flat = host.replace(/[.-]/g, '')
   const hit = BLACKLIST.find(b => flat.includes(b))
   if (hit) out.push(`url host ${host} is a blacklisted competitor (${hit})`)
-  if (!HOSTS[host]) out.push(`url host ${host} is not on the allowlist`)
-  else if (platform && HOSTS[host] !== platform) out.push(`platform "${platform}" does not match host ${host} (${HOSTS[host]})`)
+  const plat = platformOf(host)
+  if (!plat) out.push(`url host ${host} is not on the allowlist`)
+  else if (platform && plat !== platform) out.push(`platform "${platform}" does not match host ${host} (${plat})`)
   // Path rules read the decoded path, so /%40name and /user%2Fname are seen
   // as /@name and /user/name.
   let p
@@ -315,21 +347,21 @@ export function urlProblems(url, platform) {
   if (/(^|\/)@/.test(p) || /@/.test(p)) out.push('url points at a user channel')
   // Reddit app share links (/r/<sub>/s/<code>) are a redirect carrying a share
   // id tied to the sharer, not the thread.
-  if (HOSTS[host] === 'Reddit' && /\/s\//i.test(p + '/')) out.push('Reddit share link (/s/<code>); open it and copy the thread address from the browser')
+  if (plat === 'Reddit' && /\/s\//i.test(p + '/')) out.push('Reddit share link (/s/<code>); open it and copy the thread address from the browser')
   // A Quora answer permalink carries the author's name in its path
   // (/Question/answer/Rahul-Sharma-12), which would put a username in the
   // href. Only the question URL itself is accepted: quora.com/<question-slug>.
-  if (HOSTS[host] === 'Quora') {
+  if (plat === 'Quora') {
     if (/\/answers?\//i.test(p + '/')) out.push('Quora answer link carries the author name; use the question URL (quora.com/<question-slug>)')
     else if (!/^\/[^/]+\/?$/.test(p)) out.push('Quora url is not a question URL (quora.com/<question-slug>)')
   }
-  const allowed = QUERY_KEYS[HOSTS[host]] || {}
+  const allowed = QUERY_KEYS[plat] || {}
   const badKeys = [], badValues = []
   for (const [k, v] of u.searchParams) {
     if (!Object.prototype.hasOwnProperty.call(allowed, k)) badKeys.push(k)
     else if (!allowed[k].test(v)) badValues.push(`${k}=${v}`)
   }
-  if (badKeys.length) out.push(`url query key(s) not allowed for ${HOSTS[host] || host}: ${[...new Set(badKeys)].join(', ')} (allowed: ${Object.keys(allowed).join(', ') || 'none'})`)
+  if (badKeys.length) out.push(`url query key(s) not allowed for ${plat || host}: ${[...new Set(badKeys)].join(', ')} (allowed: ${Object.keys(allowed).join(', ') || 'none'})`)
   if (badValues.length) out.push(`url query value(s) not allowed: ${badValues.join(', ')}`)
   if (p === '/' || p === '') out.push('url is a home page, not a thread')
   return out
@@ -581,6 +613,19 @@ if (process.argv.includes('--self-test')) {
     ['url: YouTube t value with a name', 'query value(s) not allowed', one(d => { d.quotes[4].url = 'https://www.youtube.com/watch?v=selftest04&t=@rahul' })],
     ['url: Quora share value not 1', 'query value(s) not allowed', one(d => { d.quotes[2].url = 'https://www.quora.com/Fixture-question-about-online-MBA-selftest02?share=RahulSharma' })],
     ['url: uppercase AB_CHANNEL key', 'query key(s) not allowed', one(d => { d.quotes[4].url = 'https://www.youtube.com/watch?v=selftest04&AB_CHANNEL=RahulMBA' })],
+    // Round 5 (coordinator decisions on QA rerun3): the boundaries of the new allowances.
+    ['url: Quora qr.ae short link', 'not on the allowlist', one(d => { d.quotes[2].url = 'https://qr.ae/pKx7Yz' })],
+    ['url: Quora profile on a language subdomain', 'user profile', one(d => { d.quotes[2].url = 'https://hi.quora.com/profile/Rahul-Sharma-123' })],
+    ['url: Quora answer on a Space subdomain', 'Quora answer link', one(d => { d.quotes[2].url = 'https://onlineeducationindia.quora.com/Is-Amity-worth-it/answer/Rahul-Sharma-123' })],
+    ['url: Quora Space with a query other than share=1', 'query key(s) not allowed', one(d => { d.quotes[2].url = 'https://onlineeducationindia.quora.com/Is-Amity-worth-it?ch=10' })],
+    ['url: lookalike host ending in quora.com.<other>', 'not on the allowlist', one(d => { d.quotes[2].url = 'https://hi.quora.com.example.net/Is-Amity-worth-it' })],
+    ['url: m.youtube.com with ab_channel', 'query key(s) not allowed', one(d => { d.quotes[4].url = 'https://m.youtube.com/watch?v=selftest04&ab_channel=RahulMBA' })],
+    ['url: m.reddit.com profile', 'user profile', one(d => { d.quotes[0].url = 'https://m.reddit.com/user/rahul_mba/' })],
+    ['text: "paid 2024" beside batch', 'fee figure', one(d => { d.quotes[0].text = 'We paid 2024 for the batch kit, silly.' })],
+    ['text: "2024 rupees" beside batch', 'fee figure', one(d => { d.quotes[0].text = 'Batch kit was 2024 rupees extra.' })],
+    ['text: "2024 per month" beside batch', 'fee figure', one(d => { d.quotes[0].text = 'The batch fee is 2024 per month.' })],
+    ['text: "Rs 2024 batch"', 'fee figure', one(d => { d.quotes[0].text = 'Rs 2024 batch kit charge, silly.' })],
+    ['text: 5-digit number beside batch', 'fee figure', one(d => { d.quotes[0].text = 'Paid 20240 for the batch.' })],
     ['url: host not allowlisted', 'not on the allowlist', one(d => { d.quotes[0].url = 'https://www.facebook.com/groups/x/posts/1' })],
     ['url: blacklisted competitor', 'blacklisted competitor', one(d => { d.quotes[0].url = 'https://www.collegevidya.com/question/x/' })],
     ['url: user profile', 'user profile', one(d => { d.quotes[0].url = 'https://www.reddit.com/user/someone/comments/abc/' })],
@@ -628,6 +673,15 @@ if (process.argv.includes('--self-test')) {
     ['YouTube comment link with lc', d => { d.quotes[4].url = 'https://www.youtube.com/watch?v=selftest04&lc=UgxAbCdEf' }],
     ['YouTube t in h/m/s form', d => { d.quotes[4].url = 'https://www.youtube.com/watch?v=selftest04&t=1m30s' }],
     ['Reddit comment permalink', d => { d.quotes[0].url = 'https://www.reddit.com/r/Indian_Academia/comments/selftest01/fixture_thread/abc123/' }],
+    ['Quora Space subdomain post', d => { d.quotes[2].url = 'https://onlineeducationindia.quora.com/Is-Amity-Online-worth-it-for-working-professionals' }],
+    ['Quora Hindi site hi.quora.com', d => { d.quotes[2].url = 'https://hi.quora.com/kya-amity-online-mba-achha-hai' }],
+    ['Quora Hindi site with ?share=1', d => { d.quotes[2].url = 'https://hi.quora.com/kya-amity-online-mba-achha-hai?share=1' }],
+    ['YouTube mobile m.youtube.com', d => { d.quotes[4].url = 'https://m.youtube.com/watch?v=selftest04&t=95s' }],
+    ['Reddit mobile m.reddit.com thread', d => { d.quotes[0].url = 'https://m.reddit.com/r/Indian_Academia/comments/selftest01/fixture_thread/' }],
+    ['"Paid for the 2024 batch" (year + fee word)', d => { d.quotes[0].text = 'Paid for the 2024 batch and I regret it.' }],
+    ['"Jan 2025 batch"', d => { d.quotes[0].text = 'Joined the Jan 2025 batch, classes on weekends.' }],
+    ['"batch of 2024" with a fee word', d => { d.quotes[0].text = 'Batch of 2024 here, fees felt high.' }],
+    ['"2024 batch" with "paid off"', d => { d.quotes[0].text = 'The 2024 batch paid off for most of us.' }],
     ['Quora question with ?share=1', d => { d.quotes[2].url = 'https://www.quora.com/Fixture-question-about-online-MBA-selftest02?share=1' }],
   ]
   for (const [rule, mut] of passCases) {

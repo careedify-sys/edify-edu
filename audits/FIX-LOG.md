@@ -1,5 +1,27 @@
 # Fix log
 
+## 2026-12-02 · Student voices round 5: Quora subdomains, mobile hosts, batch years (branch feat/student-voices, local only, not pushed)
+
+- **Why:** QA rerun 3 (audits/qa/2026-12-02-student-voices-premerge-rerun3.md) found nothing harmful getting through,
+  but legitimate quotes were lost:
+  - a Quora Space post or a hi.quora.com question has no www.quora.com address, so no trimming could ever make it
+    pass;
+  - "Paid for the 2024 batch and I regret it" failed as a fee, because a year next to a fee word counted as an amount.
+
+  The coordinator decided all three items.
+- **What (scripts/check-student-voices.mjs):**
+  - `<space>.quora.com` and `hi.quora.com` (any single-label subdomain of quora.com) are Quora, under the same path and
+    query rules: a single slug, no /profile/, no /answer/, and only share=1;
+  - qr.ae stays off the list, and a lookalike such as hi.quora.com.example.net still fails;
+  - m.reddit.com and m.youtube.com get the same rules as www;
+  - a bare year from 1990 to 2039 next to "batch" ("2024 batch", "batch of 2024", "for the 2024 batch", "Jan 2025
+    batch") is not an amount, even with a fee word in the quote;
+  - a currency or amount word directly beside the year still fails it: "paid 2024", "Rs 2024", "2024 rupees", "2024
+    per month". A 5-digit number beside "batch" still fails.
+- **INBOX.md:** a year is fine; m. mobile links and Quora Space and Hindi links are fine. Two short additions only.
+- **Proof:** self-test 160 of 160 injected defects caught, and 32 of 32 must-pass quotes pass. Each new allowance has
+  must-pass and must-fail cases at its edge. The QA probe results are in the hand-off.
+
 ## 2026-12-02 · Student voices round 4: structural normalisation, fees in words, share links (branch feat/student-voices, local only, not pushed)
 
 - **Why:** QA rerun 2 (audits/qa/2026-12-02-student-voices-premerge-rerun2.md) found 30 misses and 2 over-blocks.
