@@ -193,3 +193,45 @@ Everything else in B3 passes:
 3. Optional: N2 (the Offer price for per-period fees) and N4 (the Shobhit gated BCA fee on the profile).
 
 **FAIL**
+
+## R3: re-check of 24810e4f (F1 and F2 fixes), 3 Dec 2026
+
+- **Build:**
+  - Tip 24810e4f.
+  - `npm run build` exited 0 and generated 2,239 static pages.
+  - The 11 prebuild files had line-ending changes only (`git diff --ignore-cr-at-eol` was empty). I restored them with `git checkout --`.
+  - Before building, I copied the 2,204 prerendered html files of the 853b36e0 build into the scratchpad (r3/snap853) to use as the regression baseline.
+- **Server:** `next start` on port 3135, stopped afterwards.
+- **Shared node_modules:** untouched (417 entries).
+- **Evidence:** scratchpad r3/. It holds tiles3.out, headdiff-853.txt, cmp853.json and shots/*-card.png.
+
+**1. F1 fix (PASS).** I clicked the BCA tab in Playwright.
+
+| Profile, tab | Programme card (UniversityPageClient.tsx:552) | Fee strip (GatedContent.tsx:92) | Stat tile (:361) |
+|---|---|---|---|
+| DBAOU, BCA | "FEES ₹7,500 per semester" | "Fee ₹7,500 per semester" | "FEE ₹7,500 per semester" |
+| Gujarat, BCA | "FEES ₹13,125 first year; ₹12,000 a year from the second year" | "Fee ₹13,125 first year; ₹12,000 a year from the second year" | "FEE ₹13,125 for the first year" |
+
+- **Screenshots:** r3/shots/dr-babasaheb-ambedkar-open-university-online-BCA-card.png and gujarat-university-online-BCA-card.png.
+- **Fee strip evidence:** the strip sits inside the gated card, and a screenshot showed only its lower half (the email form), not the strip. Its label is therefore taken from the rendered DOM text instead (tiles3.out).
+
+**2. Controls (PASS).**
+- **Mysore, BCA:** the fee is a whole-programme total, not per-period. The card reads "TOTAL FEES ₹52,875", the strip "Total Fee ₹52,875" and the stat tile "TOTAL FEE ₹52,875".
+- **Amity, MBA:** unchanged. The card reads "TOTAL FEES ₹2,07,000–₹2,25,000" and the strip "Total Fee ₹2,07,000–₹2,25,000", with EMI from ₹8,906/mo.
+- **MATS, BCA:** the fee is suppressed. The card, strip and stat tile all read "Total Fee(s): Contact our counsellor for current fee details".
+- **Screenshots:** r3/shots/university-of-mysore-online-BCA-card.png, amity-university-online-MBA-card.png and mats-university-online-BCA-card.png.
+
+**3. F2 fix (PASS).**
+- `git rev-parse 24810e4f:lib/blog.ts` and `f7805686:lib/blog.ts` both return cb90a460bb22778031694744daa8ee1adbc50598, so lib/blog.ts is byte-identical to integ.
+- The rendered /blog/online-mba-uttar-pradesh-2026 reads "Last updated 2 December 2026" with `"dateModified":"2026-12-02"`.
+- Its visible text and JSON-LD dump is identical to the integ f7805686 dump from R2 (r2/vd/base).
+
+**4. Regression vs the 853b36e0 build (PASS).**
+- **Heads:** all 2,204 prerendered pages compared on title, description, robots, canonical, og:title, og:description and H1, with 0 differences.
+- **Visible text and JSON-LD:** exactly 1 page differs, /blog/online-mba-uttar-pradesh-2026, which is the intended date restore. JSON-LD differs on no other page.
+- **Profile pages:** all unchanged in the prerendered html. The F1 labels render only after the tab click.
+- **Snapshot-only files:** the snapshot also holds 10 html files the new build lacks: the DBAOU, Gujarat, Jamia and Mysore /bcom, /mcom, /ba, /ma and /msc pages. These are runtime ISR caches written while R2's Playwright session browsed the server, not build output. The R2 build listed exactly 2,204 files.
+
+**R3 verdict: PASS.** F1 and F2 are fixed, and nothing else changed vs 853b36e0. N1 to N4 from R2 remain open and do not block the merge.
+
+**PASS**
