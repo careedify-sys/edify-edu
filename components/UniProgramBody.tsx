@@ -59,6 +59,8 @@ import { resolveFirstHand, fillFeeTokens } from '@/lib/first-hand'
 import FirstHandMbaSections from './FirstHandMbaSections'
 import DebIdBlock from './DebIdBlock'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeUnknown, examUnknownLine } from '@/lib/exam-mode'
+import StudentVoices from './StudentVoices'
+import { getStudentVoicesFor } from '@/lib/student-voices'
 
 interface Props {
   u: University
@@ -508,6 +510,10 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                   </Link>
                 </section>
               </div>
+
+              {/* §16B What students say online. Hand-pasted forum quotes for this
+                  programme only (lib/student-voices.ts); renders nothing without data. */}
+              <StudentVoices quotes={getStudentVoicesFor(u.id, program)} name={cleanName} />
 
               {/* §17 Red Flags. Skipped entirely when the JSON sets hidden */}
               {fh ? (

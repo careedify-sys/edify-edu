@@ -1,5 +1,36 @@
 # Fix log
 
+## 2026-12-02 · "What students say online" pipeline, renders nothing yet (branch feat/student-voices, local only, not pushed)
+
+- **Why:** Rishi approved showing what students say about a university on Reddit and similar platforms. Reddit and
+  Quora disallow bots in robots.txt, so nothing is scraped: Rishi or his team paste threads by hand into
+  audits/reviews/INBOX.md. Forum comments are opinions, can name people, can quote fees we have not verified, and
+  can come from agencies. Each of those is a reputational or legal problem the moment it is live, and a reviewer
+  reading JSON will not count words or spot a handle, so every rule Rishi approved is enforced in a gate rather than
+  left to care.
+- **What:** data/student-voices/<universityId>.json (none yet), lib/student-voices.ts (fs loader at build time,
+  returns null with no file, throws on a file that does not parse so a broken file never looks like "no data"),
+  components/StudentVoices.tsx (quote in quotation marks, then "Platform, community, Month Year" linking the thread
+  with rel="nofollow ugc noopener noreferrer" target="_blank", then the fixed not-verified note; no usernames,
+  avatars, stars, scores or structured data). The profile shows every quote; a programme hub shows only the quotes
+  tagged with that programme.
+- **Gate:** scripts/check-student-voices.mjs in .husky/pre-commit, with --self-test (clean fixture passes, 33
+  injected defects each caught). Rules: 15 words max; no u/ or @ handles, emails, phones, URLs, fee figures or em/en
+  dashes in the text; https thread URL on the reddit/quora/youtube allowlist, never a competitor from the CLAUDE.md
+  blacklist, never a user profile, platform matching the host; monthYear and addedOn present and not in the future;
+  university id exists and programme is one it offers or "general"; balance per rendered view (profile and each
+  hub): 3+ quotes need a negative or mixed one, 4+ allow at most 70% positive; no duplicate url+text; the fixture
+  marker never in data/; no Review, AggregateRating or ratingValue in the component or loader.
+- **Decision:** balance is checked per hub view as well as per university. The rule as written is per university,
+  but a hub shows only the quotes for its programme, so a university could pass with its criticism tagged "general"
+  while its MBA hub showed praise only. Stricter than the brief, never looser.
+- **Fixture:** scripts/fixtures/student-voices/amity-university-online.json, invented text and thread ids, marked
+  _selfTestFixture. scripts/ is excluded from tsconfig and the loader only reads data/, so it never ships.
+- **Proof:** with no data files, origin/main and the branch build to identical visible text, head and JSON-LD on every
+  /universities page. With the fixture copied in as Amity, the section rendered and the HTML held no Review or
+  AggregateRating; the fixture was then removed.
+- **Unchanged:** titles, meta, schema, lib/data.ts. Nothing pushed.
+
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
 
 - **Why:** OPERATING-PLAN B4 asks for total fee, eligibility and exam mode, each with its date, above the fold on the top 10

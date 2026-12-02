@@ -27,6 +27,8 @@ import { UniversityVideo } from '@/components/YouTubeVideo'
 import type { ResolvedFirstHand } from '@/lib/first-hand'
 import { stripLinks } from '@/lib/link-markup'
 import FirstHandUniversitySections from '@/components/FirstHandUniversitySections'
+import StudentVoices from '@/components/StudentVoices'
+import type { StudentVoice } from '@/lib/student-voices'
 import { FirstHandText } from '@/components/FirstHandShared'
 import OwnerMbaSentence from '@/components/OwnerMbaSentence'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeConfirmed, isExamModeUnknown, examUnknownLine, isExamFromHome, EXAM_ONLINE_LINE } from '@/lib/exam-mode'
@@ -86,9 +88,11 @@ interface Props {
   peerFees?: Partial<Record<Program, Record<string, string | null>>>
   /** Campus photo for the hero (lib/university-covers.ts), or null when none. */
   cover?: UniversityCoverData | null
+  /** Hand-pasted forum quotes, every programme plus general (lib/student-voices.ts), or null. */
+  studentVoices?: StudentVoice[] | null
 }
 
-export default function UniversityPageClient({ university: u, linkableProgrammes, verifyHref, programSchema, specHrefs, answerHtml, feePlanHtml, firstHand: fh, peerFees, cover }: Props) {
+export default function UniversityPageClient({ university: u, linkableProgrammes, verifyHref, programSchema, specHrefs, answerHtml, feePlanHtml, firstHand: fh, peerFees, cover, studentVoices }: Props) {
   const [enquiryOpen, setEnquiryOpen] = useState(false)
   const [activeProgram, setActiveProgram] = useState<Program | null>(null)
   const [compareList, setCompareList] = useState<string[]>([])
@@ -607,6 +611,9 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
 
               {/* First-hand: classes, exams, student tools, what students say, admission */}
               {fh && <FirstHandUniversitySections fh={fh} part="life" />}
+
+              {/* What students say online. Renders nothing without data. */}
+              <StudentVoices quotes={studentVoices} name={cleanName} />
 
               {/* Sample Degree Certificate — only shown for universities with configured SVGs */}
               {SAMPLE_DEGREES[u.id] && (() => {
