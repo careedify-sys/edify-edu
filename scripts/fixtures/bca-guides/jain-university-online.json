@@ -1,0 +1,63 @@
+{
+  "id": "jain-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/jain-university-online-2026-11-18.md",
+  "fixture": true,
+  "sections": {
+    "overview": {
+      "text": "Fixture overview for layout testing only. This paragraph stands in for the two to four sentences a writer drafts from official sources. It never ships to a live page.",
+      "sources": ["https://onlinejain.com/online-bca"]
+    },
+    "structure": {
+      "text": "Fixture structure lead. The programme runs over 3 years in six semesters.",
+      "items": [
+        { "label": "Duration", "value": "3 years, 6 semesters", "source": "https://onlinejain.com/online-bca" },
+        { "label": "Exam mode", "value": "Fixture exam mode value", "source": "https://onlinejain.com/online-bca" },
+        { "label": "Credits", "value": "Fixture credit count", "source": "https://onlinejain.com/online-bca" },
+        { "label": "Project", "value": "Fixture final-semester project line", "source": "https://onlinejain.com/online-bca" }
+      ],
+      "sources": ["https://onlinejain.com/online-bca"]
+    },
+    "syllabus": [
+      { "semester": 1, "subjects": ["Fixture subject: programming fundamentals", "Fixture subject: digital logic", "Fixture subject: office packages", "Fixture subject: communication skills"], "source": "https://onlinejain.com/online-bca" },
+      { "semester": 2, "subjects": ["Fixture subject: data structures", "Fixture subject: web development with ASP.NET", "Fixture subject: database systems"], "source": "https://onlinejain.com/online-bca" }
+    ],
+    "learning": {
+      "text": "Fixture learning lead, standing in for what the university says about delivery.",
+      "items": [
+        { "text": "Fixture learning item: recorded lectures on the learning platform.", "source": "https://onlinejain.com/online-bca" },
+        { "text": "Fixture learning item: live sessions with faculty each week.", "source": "https://onlinejain.com/online-bca" }
+      ]
+    },
+    "specialisations": [
+      { "name": "Computer Science & IT", "specSlug": "computer-science-it", "text": "Fixture description of the Computer Science and IT track, one or two sentences long.", "source": "https://onlinejain.com/online-bca" },
+      { "name": "Cloud Computing", "specSlug": null, "text": "Fixture description of the Cloud Computing track.", "source": "https://onlinejain.com/online-bca" },
+      { "name": "Fixture Elective Track", "specSlug": null, "text": "Fixture track the university lists that has no page here yet.", "source": "https://onlinejain.com/online-bca", "notOnSite": true }
+    ],
+    "eligibility": {
+      "text": "Fixture eligibility line: a pass in Class 12 from a recognised board, as the university prints it.",
+      "source": "https://onlinejain.com/online-bca"
+    },
+    "fit": {
+      "suits": [
+        { "text": "Fixture fit line: you finished Class 12 and want a degree you can study around work.", "basis": "eligibility" },
+        { "text": "Fixture fit line: you can give six semesters of steady study time.", "basis": "structure" }
+      ],
+      "skip": [
+        { "text": "Fixture skip line: you want exams at a campus centre.", "basis": "examMode" },
+        { "text": "Fixture skip line: you want a syllabus heavy on hardware.", "basis": "syllabus" }
+      ]
+    },
+    "careers": {
+      "text": "Fixture careers lead, standing in for the roles the university lists.",
+      "roles": ["Software developer", "Web developer", "IT support analyst"],
+      "support": [
+        { "text": "Fixture support item: resume workshops for final-semester learners.", "source": "https://onlinejain.com/online-bca" }
+      ]
+    },
+    "faqs": [
+      { "q": "How long is the fixture BCA?", "a": "Fixture answer: 3 years across 6 semesters.", "source": "https://onlinejain.com/online-bca" },
+      { "q": "Does the fixture BCA have a project?", "a": "Fixture answer: yes, a final-semester project.", "source": "https://onlinejain.com/online-bca" }
+    ]
+  }
+}

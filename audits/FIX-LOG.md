@@ -1,5 +1,41 @@
 # Fix log
 
+## 2026-12-02 · BCA guide pipeline: data/bca-guides, BcaGuideSections, check-bca-guides gate (branch claude/bca-enrichment-8ae5aa, local only, not pushed)
+
+- **Why:** the BCA inventory (audits/bca-inventory-2026-12-02.md) found 57 BCA hubs and 142 spec pages that hold
+  no eligibility, no syllabus and no specialisation detail, with 72-85% of their text shared word for word. The
+  fact-checkers are writing official-source verify sheets per university (audits/verify/<id>-online-bca-2026-12.md,
+  audits/verify/bca/<id>.json). This adds the place those facts go and the gate that keeps them honest, without
+  touching any page that has no guide file.
+- **What:**
+  - lib/bca-guides.ts: loader and validator for data/bca-guides/<id>.json (sections overview, structure, syllabus,
+    learning, specialisations, eligibility, fit, careers, faqs; each optional). Lossy at runtime, blocking in the gate.
+    Text rules reuse every lib/university-profiles.ts rule through a new export, sharedProfileTextProblem (no NAAC
+    grade and no MATCH-backed body on record, so any NAAC/AICTE/NBA mention fails), plus package/CTC/LPA/per annum
+    figures, placement percentages, job promises, the old brand name, Furthermore-style starters and paragraph length
+    (4 sentences; spec text and FAQ answers 3). Sources must sit on the university's own domains (profile
+    officialSite/onlinePortal/programmes.*.pageUrl, lib/data.ts officialUrl, or an officialDomains entry that the
+    verify sheet names) or on deb.ugc.ac.in, ugc.gov.in, naac.gov.in. Specialisations must be in lib/data.ts
+    programDetails.BCA.specs unless flagged notOnSite (text only, no link, listed by the gate). Duration must agree with
+    lib/data.ts. Fit bullets must name a section the file has.
+  - components/BcaGuideSections.tsx: one block per section, each ending with the profile SourcesNote (date and plain
+    domains, no links). Learning and career support carry "As stated by the university".
+  - UniProgramBody (BCA hubs) and UniSpecBody (BCA spec pages, generic branch only): every block rides in a
+    commented "[BCA guide slot]" through withBca(), the same no-extra-children contract as withProfile(). The guide
+    syllabus renders only when the hub has no manifest syllabus. Guide FAQs append to the FAQ list (deduped on question
+    text) and so reach the one FAQPage that FAQBlock emits. Hidden where the content JSON is hidden: mode-unverified
+    university, programme doubt, delivery unconfirmed.
+  - Duplicate rule: on a BCA hub with a guide, the profile's "curriculum notes" give way to the guide's learning
+    section and the profile's career list gives way to careers.support (foldProfileForBcaGuide). Suppressing rather than
+    folding means one fact never shows twice, and the profile sources note is recomputed from what is left.
+  - scripts/check-bca-guides.mjs with an in-memory self-test (66 injected defects, 2 warnings, 10 controls), wired into
+    .husky/pre-commit after check-university-profiles. Fixture: scripts/fixtures/bca-guides/jain-university-online.json
+    ("fixture": true, which the gate refuses under data/).
+- **Proof:** a baseline build before the change and a build after it, with no guide files, gave identical HTML and RSC
+  for 3 non-BCA hubs, 3 BCA hubs and 3 BCA spec pages once the buildId and asset hashes were normalised.
+- **Not done here:** no real data/bca-guides files (the writers make them from the verify sheets). No titles, metas,
+  robots or canonicals changed.
+
 ## 2026-12-02 · Integ final QA fixes: unsourced fee template lines, Hindustan internal notes (branch fix/integ-final-qa, local only, not pushed)
 
 - **Why:** the final integ QA (audits/qa/2026-12-02-integ-final.md) failed F1. C05 gave CUTN, Dr BR Ambedkar,

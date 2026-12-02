@@ -69,6 +69,9 @@ import { META_MBA_SPEC_COUNT } from '@/lib/seo/meta-freeze'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeUnknown, examUnknownLine } from '@/lib/exam-mode'
 import StudentVoices from './StudentVoices'
 import { getStudentVoicesFor } from '@/lib/student-voices'
+// BCA guide (2026-12-02): data/bca-guides/<id>.json, BCA hubs only.
+import { getBcaGuide, foldProfileForBcaGuide, appendBcaGuideFaqs } from '@/lib/bca-guides'
+import BcaGuideSections, { bcaPartsHaveData, type BcaGuidePart } from './BcaGuideSections'
 
 interface Props {
   u: University
@@ -161,7 +164,13 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   const s = content?.sections
   // Official-site programme data (data/university-profiles/<id>.json,
   // programmes[KEY]). null for every hub without a file, which renders as before.
-  const profProg = getProgrammeProfile(u.id, program)
+  // [BCA guide slot] data/bca-guides/<id>.json (lib/bca-guides.ts). BCA hubs
+  // only; hidden in the cases that hide the content JSON (mode-unverified
+  // university, programme doubt, delivery unconfirmed). null without a file.
+  const bcaGuide = program === 'BCA' && shouldIndexProgramme(u.id, program) && !bodyDebBasis(u.id, program)?.deliveryUnconfirmed ? getBcaGuide(u.id) : null
+  // With a guide, the profile's curriculum notes and career list give way to the
+  // guide's learning and careers.support (one fact never shows twice).
+  const profProg = foldProfileForBcaGuide(getProgrammeProfile(u.id, program), bcaGuide)
   const profDate = profProg ? getUniversityProfile(u.id)!.checkedOnText : ''
   // Each profile block rides in the JSX slot of the section it follows, so a
   // hub with no profile renders the exact same element tree (and RSC payload)
@@ -172,6 +181,15 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
     if (!list.length && !(part === 'highlights' && profProg.copy)) return node
     const block = <ProgrammeProfileSections prog={profProg} part={part} program={program} name={cleanName} checkedOnText={profDate} />
     return <>{node}{part === 'career' ? <div className="mt-6">{block}</div> : block}</>
+  }
+  // [BCA guide slot] Same contract as withProfile: no guide, or no data for
+  // these parts, returns the node untouched, so the tree is unchanged.
+  const withBca = (node: ReactNode, after: BcaGuidePart[], before: BcaGuidePart[] = []) => {
+    if (!bcaGuide || !bcaPartsHaveData(bcaGuide, [...before, ...after])) return node
+    const render = (parts: BcaGuidePart[]) => bcaPartsHaveData(bcaGuide, parts)
+      ? <BcaGuideSections guide={bcaGuide} parts={parts} cleanName={cleanName} specLinks={specLinks} specBase={`/universities/${u.id}/${programSlug}`} />
+      : null
+    return <>{render(before)}{node}{render(after)}</>
   }
   const programBlogLinks = getProgramLinks(u.id, program.toLowerCase())
 
@@ -307,9 +325,11 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   // Some content-JSON FAQ items have no question; FAQBlock filters them, so
   // guard here too (f.q can be undefined at runtime despite the type).
   const askedQ = new Set(baseFaqs.map(f => (f.q ?? '').trim().toLowerCase()))
-  const shownFaqs = hubAnswers
+  // [BCA guide slot] guide FAQs go last, deduped on question text; FAQBlock
+  // emits them in the page's single FAQPage. Same list back without a guide.
+  const shownFaqs = appendBcaGuideFaqs(hubAnswers
     ? [...baseFaqs, ...hubAnswers.faqs.filter(f => !askedQ.has(f.q.trim().toLowerCase()))]
-    : baseFaqs
+    : baseFaqs, bcaGuide?.faqs?.items)
 
   return (
     <>
@@ -418,12 +438,12 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               {/* Programme-level mode gate (C04): status note, renders only for a gated pair. */}
               <ProgrammeModeNotice uniId={u.id} program={program} />
 
-              {/* §4 About */}
-              <div id="about">
+              {/* §4 About. [BCA guide slot] overview + fit follow it. */}
+              {withBca(<div id="about">
                 <SectionAbout u={u} program={program} pd={pd} cleanName={cleanName} customIntro={customIntro} />
                 {program === 'MBA' && u.id === 'nmims-online' && <NmimsNoDistance />}
                 {program === 'MBA' && u.id === 'symbiosis-university-online' && <SymbiosisDistanceAnswer />}
-              </div>
+              </div>, ['overview', 'fit'])}
 
               {/* §4A Our video review (lib/videos.ts) */}
               <UniversityVideo ids={[u.id]} pageUrl={`https://edifyedu.in/universities/${u.id}/${programSlug}`} />
@@ -451,8 +471,8 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                 </>
               )}
 
-              {/* §8 Specializations */}
-              {specLinks.length > 0 && (
+              {/* §8 Specializations. [BCA guide slot] the guide's specialisations follow. */}
+              {withBca(specLinks.length > 0 && (
                 <div id="specialisations">
                 <SpecializationGrid
                   specs={specLinks}
@@ -464,7 +484,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                   cleanName={cleanName}
                 />
                 </div>
-              )}
+              ), ['specialisations'])}
               {fh && <FirstHandMbaSections fh={fh} part="specAdvice" />}
 
               {/* §9 Syllabus. A9 (2026-11-18): this was SectionCoreSubjects, one
@@ -472,11 +492,14 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                   university (BITS teaches neither Business Law nor that order).
                   Now only this university's own syllabus data renders
                   (lib/syllabus.ts); with none, the request card shows instead. */}
-              {withProfile(hubSyllabus ? (
+              {/* [BCA guide slot] structure (and the guide syllabus, only when the
+                  hub has no manifest syllabus, so two syllabi never disagree)
+                  before; learning after. */}
+              {withBca(withProfile(hubSyllabus ? (
                 <SectionSyllabus syllabus={hubSyllabus} program={program} universityName={cleanName} />
               ) : (
                 <RequestSyllabusCard uniId={u.id} uniName={cleanName} program={program} />
-              ), 'curriculum')}
+              ), 'curriculum'), ['learning'], hubSyllabus ? ['structure'] : ['structure', 'syllabus'])}
 
               {/* §10 Fees (skipped when already shown above) */}
               {!feeProminent && (
@@ -506,10 +529,11 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               {fh && <FirstHandMbaSections fh={fh} part="scholarships" />}
 
               {/* §13 Admission */}
+              {/* [BCA guide slot] eligibility as printed follows the steps. */}
               <div id="admission">
-                {fh
+                {withBca(fh
                   ? <FirstHandMbaSections fh={fh} part="admission" eligibility={programmeEligibility(u, program)} />
-                  : <AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} deliveryUnconfirmed={modeUnconfirmed} />}
+                  : <AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} deliveryUnconfirmed={modeUnconfirmed} />, ['eligibility'])}
               </div>
 
               {/* §13B ABC ID (generated content only) */}
@@ -528,9 +552,10 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
 
               {/* §14 Placements */}
               <div id="placement">
-                {withProfile(fh
+                {/* [BCA guide slot] careers follow the placement block. */}
+                {withBca(withProfile(fh
                   ? <FirstHandMbaSections fh={fh} part="placements" />
-                  : <SectionPlacements pd={pd} cleanName={cleanName} program={program} deliveryUnconfirmed={modeUnconfirmed} />, 'career')}
+                  : <SectionPlacements pd={pd} cleanName={cleanName} program={program} deliveryUnconfirmed={modeUnconfirmed} />, 'career'), ['careers'])}
               </div>
 
               {/* §14b Beyond Admission and §15 Top Hirers. Hidden on first-hand
@@ -607,7 +632,8 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
 
               {/* §20 FAQs */}
               <div id="faqs">
-                <FAQBlock faqs={shownFaqs} linkMarkup={!!fh} title={`${cleanName} ${shouldIndexUniversity(u.id) ? 'Online ' : ''}${program} FAQs`} />
+                {/* [BCA guide slot] sources note for the guide FAQs. */}
+                {withBca(<FAQBlock faqs={shownFaqs} linkMarkup={!!fh} title={`${cleanName} ${shouldIndexUniversity(u.id) ? 'Online ' : ''}${program} FAQs`} />, ['faqSources'])}
               </div>
 
               {/* §21 Last Updated */}

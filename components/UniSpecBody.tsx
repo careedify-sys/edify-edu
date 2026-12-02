@@ -60,6 +60,9 @@ import { shouldIndexUniversity, shouldIndexProgramme, programmeModeDoubt, progra
 import ProgrammeModeNotice from './ProgrammeModeNotice'
 import { splitParagraph } from '@/lib/split-paragraphs'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeUnknown, examUnknownLine, isExamFromHome } from '@/lib/exam-mode'
+// BCA guide (2026-12-02): data/bca-guides/<id>.json, BCA spec pages only.
+import { getBcaGuide, appendBcaGuideFaqs, bcaGuideSpecFor, bcaGuideFaqsForSpec } from '@/lib/bca-guides'
+import BcaGuideSections, { bcaPartsHaveData, type BcaGuidePart } from './BcaGuideSections'
 
 // ── Inline bold renderer: converts **text** → <strong> at render time ─────────
 
@@ -383,6 +386,17 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
     ? specJson.sections.faqs.map(f => ({ q: f.question, a: f.answer }))
     : faqs
 
+  // [BCA guide slot] Generic branch of BCA spec pages only, hidden where the
+  // hub hides it (lib/seo/mode-unverified.ts, delivery unconfirmed). Without a
+  // guide, or without data for a part, withBca returns the node untouched.
+  const bcaGuide = program === 'BCA' && !specJson && shouldIndexProgramme(u.id, program) && !bodyDebBasis(u.id, program)?.deliveryUnconfirmed ? getBcaGuide(u.id) : null
+  const bcaSpecEntry = bcaGuideSpecFor(bcaGuide, specSlug, spec)
+  const withBca = (node: React.ReactNode, after: BcaGuidePart[]) => {
+    if (!bcaGuide || !bcaPartsHaveData(bcaGuide, after, bcaSpecEntry)) return node
+    return <>{node}<BcaGuideSections guide={bcaGuide} parts={after} cleanName={cleanName} spec={spec} specEntry={bcaSpecEntry} /></>
+  }
+  const bcaSpecFaqs = bcaGuideFaqsForSpec(bcaGuide, spec)
+
   // Curriculum deep dive section (generic path only)
   const CurriculumDive = () => {
     if (!specContent) return null
@@ -679,7 +693,8 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                   </div>
                   <UniHighlights u={u} program={program} cleanName={cleanName} />
                   <ProgrammeModeNotice uniId={u.id} program={program} />
-                  <SectionAbout u={u} program={program} pd={pd} cleanName={cleanName} spec={spec} />
+                  {/* [BCA guide slot] this spec's guide entry follows About. */}
+                  {withBca(<SectionAbout u={u} program={program} pd={pd} cleanName={cleanName} spec={spec} />, ['specEntry'])}
                   <UniversityVideo ids={[u.id]} pageUrl={`https://edifyedu.in/universities/${u.id}/${programSlug}/${specSlug}`} />
                   <SectionWhoCanApply u={u} program={program} cleanName={cleanName} />
                   {/* Suppressed for mode-unverified universities: both sections
@@ -694,11 +709,12 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                   {/* §8 — Curriculum Deep Dive (replaces SpecializationGrid) */}
                   <CurriculumDive />
 
-                  {syllabus && (['sem1','sem2','sem3','sem4','sem56','coreSpec','research','capstone'] as const).some(k => !!(syllabus as any)[k]) ? (
+                  {/* [BCA guide slot] programme structure follows the syllabus. */}
+                  {withBca(syllabus && (['sem1','sem2','sem3','sem4','sem56','coreSpec','research','capstone'] as const).some(k => !!(syllabus as any)[k]) ? (
                     <SectionSyllabus syllabus={syllabus} program={program} universityName={cleanName} />
                   ) : (
                     <RequestSyllabusCard uniId={u.id} uniName={cleanName} program={program} />
-                  )}
+                  ), ['structure'])}
 
                   <FeeBreakdown u={u} pd={pd} program={program} cleanName={cleanName} spec={specSlug} />
 
@@ -711,7 +727,8 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
 
                   <EMIPlans u={u} pd={pd} program={program} />
                   <SampleCertificate universityId={u.id} program={program} universityName={cleanName} />
-                  <AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} deliveryUnconfirmed={!!bodyDebBasis(u.id, program)?.deliveryUnconfirmed} />
+                  {/* [BCA guide slot] eligibility as printed follows the steps. */}
+                  {withBca(<AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} deliveryUnconfirmed={!!bodyDebBasis(u.id, program)?.deliveryUnconfirmed} />, ['eligibility'])}
                   <SectionPlacements pd={pd} cleanName={cleanName} program={program} deliveryUnconfirmed={!!bodyDebBasis(u.id, program)?.deliveryUnconfirmed} />
                   <BeyondAdmissionSection cleanName={cleanName} />
                   <TopHirers pd={pd} program={program} cleanName={cleanName} />
@@ -750,7 +767,8 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                     variant="primary"
                   />
 
-                  <FAQBlock faqs={faqs} title={`${cleanName} ${shouldIndexUniversity(u.id) ? 'Online ' : ''}${program} FAQs`} />
+                  {/* [BCA guide slot] programme-wide guide FAQs appended (deduped), then their sources note. */}
+                  {withBca(<FAQBlock faqs={appendBcaGuideFaqs(faqs, bcaSpecFaqs)} title={`${cleanName} ${shouldIndexUniversity(u.id) ? 'Online ' : ''}${program} FAQs`} />, bcaSpecFaqs.length ? ['faqSources'] : [])}
                   {siblingSpecBlock}
                   {keywordLinkBlock}
 

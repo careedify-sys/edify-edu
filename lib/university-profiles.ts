@@ -389,6 +389,27 @@ function naacProblem(t: string): string | null {
   return wrong ? `states NAAC ${wrong} but lib/data.ts has ${recordNaac}` : null
 }
 
+/**
+ * BCA guides (lib/bca-guides.ts) reuse every text rule above with no per-file
+ * context: no NAAC grade on record (so any NAAC mention fails), no
+ * MATCH-backed accreditor (so AICTE, NBA, SAQS and "accredited" fail) and no
+ * legal-name mask. The module-level context is saved and restored, so a call
+ * in the middle of validateUniversityProfile cannot change its result.
+ */
+export function sharedProfileTextProblem(t: string): string | null {
+  const saved = { recordNaac, backedBodies, currentId }
+  recordNaac = null
+  backedBodies = new Set()
+  currentId = null
+  try {
+    return textProblem(t)
+  } finally {
+    recordNaac = saved.recordNaac
+    backedBodies = saved.backedBodies
+    currentId = saved.currentId
+  }
+}
+
 /** Copy prose: the text rules, plus every marketing count must be attributed. */
 function copyProblem(t: string): string | null {
   const bad = textProblem(t)
