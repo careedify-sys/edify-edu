@@ -144,7 +144,8 @@ export async function generateMetadata(
   // C00: Sharda keeps its pre-C00 count (lib/seo/spec-count-head-freeze.ts).
   // No invented default: an empty or missing list gets no count (C00 QA F3 and
   // C01 both dropped the old `|| 5`, which printed "5+" for them).
-  const specCount = META_MBA_SPEC_COUNT[u.id] ?? frozenMbaSpecCount(u.id) ?? (pd?.specs?.length || 0)
+  // Hub facts 2026-12-02: the spec-count floor (CUTN 4, Shiv Nadar 4, GLA 8) as in the schema below.
+  const specCount = META_MBA_SPEC_COUNT[u.id] ?? frozenMbaSpecCount(u.id) ?? headProgrammeSpecCount(u.id, 'MBA', pd?.specs?.length || 0)
   const specSeg = specCount > 0 ? `${specCount}+ specialisations` : ''
   const nirfLabel = nirfForProgramme(u, 'MBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''

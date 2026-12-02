@@ -2690,7 +2690,6 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     region: 'West',
     nirf: 52,
     nirfMgt: 24,
-    nirfEng: 55,
     naac: 'A++',
     ugc: true,
     approvals: ['UGC DEB', 'NAAC A++', 'AICTE', 'WES Recognised'],

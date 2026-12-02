@@ -25,6 +25,27 @@
 /** Head floor for "{n}+ specialisations" on /universities/{id}/{programme}. */
 const PROGRAMME_HEAD_FLOOR: ReadonlyMap<string, number> = new Map([
   ['desh-bhagat-university-online|MBA', 2],
+  // Hub facts 2026-12-02 (audits/verify/hub-contradictions-2026-12-02.md, cases
+  // 1, 6 and 8). Our spec lists are shorter than, or differ from, the official
+  // ones, and the content freeze bars adding specs (each adds a spec route).
+  ['central-university-tamil-nadu-online|MBA', 4],
+  ['shiv-nadar-university-online|MBA', 4],
+  ['gla-university-online|MBA', 8],
+])
+
+// Hub facts 2026-12-02: where the verify sheet names the official list, the body
+// prints that list and its count instead of hiding the count (the DBU wording,
+// "lists more", is for a list we cannot name). Names as the university prints
+// them, read 2026-12-02:
+//   CUTN   https://www.cutnonline.in/online-mba (Semester 3 Discipline Specific Electives)
+//   SNU    https://ace.snu.edu.in/mba-online-admission/ ("4 SPECIALIZATIONS")
+//   GLA    https://glaonline.com/program/online-mba (SPECIALIZATIONS block and FAQ)
+// lib/data.ts keeps its specs (CUTN 'General', SNU 3, GLA 7) because those arrays
+// drive spec routes; replace them after 9 Jan 2027 and delete these entries.
+const OFFICIAL_SPEC_NAMES: ReadonlyMap<string, readonly string[]> = new Map([
+  ['central-university-tamil-nadu-online|MBA', ['Marketing', 'Finance', 'Operations Management', 'Human Resource Management']],
+  ['shiv-nadar-university-online|MBA', ['Data Science and Analytics', 'Digital Finance', 'Human Resources', 'Marketing']],
+  ['gla-university-online|MBA', ['Banking and Financial Services', 'Business Analytics', 'Operations Management', 'Supply Chain Management', 'Finance Management', 'Human Resource Management', 'Information Technology Management', 'Marketing Management']],
 ])
 
 /** Head floor for the profile meta's total "{n}+ specialisations". */
@@ -43,4 +64,9 @@ export function headProfileSpecCount(uniId: string, live: number): number {
 /** True when our spec list for this programme is shorter than the university's own list. */
 export function specCountBelowOfficial(uniId: string, program: string): boolean {
   return PROGRAMME_HEAD_FLOOR.has(`${uniId}|${program}`)
+}
+
+/** The university's own specialisation list, when a verify sheet names it; else undefined. */
+export function officialSpecNames(uniId: string, program: string): readonly string[] | undefined {
+  return OFFICIAL_SPEC_NAMES.get(`${uniId}|${program}`)
 }

@@ -43,9 +43,9 @@ export const MBA_SEO_OVERRIDES: Record<string, MBASeoOverride> = {
   // Fees 2026". "MUJ" frees enough room to carry the range.
   'manipal-university-jaipur-online': {
     title: 'MUJ Online MBA Fees 2026: ₹1,84,000 | edifyedu.in',
-    description: 'Manipal University Jaipur online MBA fees: ₹1,84,000 list, ₹1,56,400 after the 15% discount, EMI from ₹6,517. 13 specialisations, NAAC A+, UGC-DEB.',
+    description: 'Manipal University Jaipur online MBA fees: ₹1,84,000 list, ₹1,56,400 after the 15% discount, EMI from ₹6,517. 14 specialisations, NAAC A+, UGC-DEB.',
     h1: 'Manipal University Jaipur (MUJ) Online MBA 2026: Fees, Specialisations and Honest Review',
-    intro: 'For the January 2027 batch, the Manipal University Jaipur (MUJ) online MBA lists at ₹1,84,000, or ₹46,000 a semester. A 15% discount brings the total to ₹1,56,400, with EMI from ₹6,517 a month. The programme holds NAAC A+ accreditation, UGC-DEB approval and a NIRF Management rank of #81, with 13 specialisations including Finance, Analytics and Data Science, and BFSI. edifyedu.in compares public UGC/NAAC/NIRF data, with no paid rankings. Talk to our counsellor for your intake’s fee.',
+    intro: 'For the January 2027 batch, the Manipal University Jaipur (MUJ) online MBA lists at ₹1,84,000, or ₹46,000 a semester. A 15% discount brings the total to ₹1,56,400, with EMI from ₹6,517 a month. The programme holds NAAC A+ accreditation, UGC-DEB approval and a NIRF Management rank of #81, with 14 specialisations including Finance, Analytics and Data Science, and BFSI. edifyedu.in compares public UGC/NAAC/NIRF data, with no paid rankings. Talk to our counsellor for your intake’s fee.',
   },
   'lovely-professional-university-online': {
     title: 'LPU Online MBA Fees 2026: ₹2,00,000 | edifyedu.in',

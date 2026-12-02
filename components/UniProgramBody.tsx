@@ -1,6 +1,6 @@
 // UniProgramBody.tsx — full 21-section template for uni×program pages (MBA, BBA, BCA, MCA)
 // Server component; embeds client sub-components where needed.
-import { specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
+import { specCountBelowOfficial, officialSpecNames } from '@/lib/seo/spec-count-floor'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
 import { ChevronRight } from 'lucide-react'
@@ -230,7 +230,10 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
         : `Yes. ${cleanName} is UGC-DEB approved. UGC-DEB approved online degrees are recognised as equivalent to on-campus degrees for higher education and government recruitment.` },
     ...(specs.length ? [{ q: `What specialisations does ${cleanName} offer in ${program}?`,
       // MBA C02 F1: where our list is shorter than the university's, print no count.
-      a: specCountBelowOfficial(u.id, program)
+      // Hub facts 2026-12-02: the official list where a verify sheet names it (lib/seo/spec-count-floor.ts).
+      a: officialSpecNames(u.id, program)
+        ? `${officialSpecNames(u.id, program)!.length} specialisations: ${formatSpecList([...officialSpecNames(u.id, program)!])}.`
+        : specCountBelowOfficial(u.id, program)
         ? `Specialisations with a page on edifyedu.in: ${formatSpecList(specs)}. ${cleanName} lists more, so confirm the current list with the university.`
         // C01 QA round 3: a partial MBA list (lib/seo/meta-freeze.ts) prints no count.
         : program === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined

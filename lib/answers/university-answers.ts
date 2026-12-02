@@ -28,6 +28,7 @@ import { provenance } from './provenance'
 import { mbaDebGap } from '../seo/mba-deb-gate'
 import { getFeePlans } from '../fee-plans'
 import { META_MBA_SPEC_COUNT } from '../seo/meta-freeze'
+import { officialSpecNames } from '../seo/spec-count-floor'
 
 // C01 QA round 3: our MBA spec list for this university is shorter than its
 // official one (SGT 8, VGU 12; lib/seo/meta-freeze.ts), so no count is printed.
@@ -136,6 +137,10 @@ export function fitLead(core: string[], optional: string[] = [], max = 60): stri
 }
 
 function specList(u: University): string[] {
+  // Hub facts 2026-12-02: the official list where a verify sheet names it
+  // (CUTN, Shiv Nadar, GLA; lib/seo/spec-count-floor.ts).
+  const official = officialSpecNames(u.id, 'MBA')
+  if (official) return [...official]
   return (u.programDetails.MBA?.specs ?? []).map(specName)
 }
 function hasSpec(u: University, re: RegExp): string | null {
@@ -340,7 +345,8 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
   if (!om.has('specCount') && k > 0 && !partial) {
     if (k >= 10) pros.push(`For: ${k} specialisations, a wide choice.`)
     // k === 0: no specialisation list (Bharathidasan names none, C00). Say nothing rather than "0 specialisations".
-    else if (k >= 1 && k <= 6) cons.push(`Against: ${k} specialisation${k === 1 ? "" : "s"}, a narrow choice.`)
+    // Hub facts 2026-12-02: no "narrow choice" con from an official list (case 1, CUTN).
+    else if (k >= 1 && k <= 6 && !officialSpecNames(u.id, 'MBA')) cons.push(`Against: ${k} specialisation${k === 1 ? "" : "s"}, a narrow choice.`)
   }
   // C01 QA F3: a hub with a feePlan prints that fee in its own table (the same
   // getFeePlans source FeePlanTable renders), so the con would contradict it.

@@ -66,7 +66,7 @@ export const PAIRS: Record<string, PairConfig> = {
     faqs: [
       { q: 'Is Amity or NMIMS better ranked in NIRF 2025?', a: 'NMIMS holds NIRF #24 Management rank. Amity holds NIRF #22 University rank. Both are strong. NMIMS is better positioned in the Management category specifically.' },
       { q: 'What is the fee difference between Amity and NMIMS online MBA?', a: 'Amity standard MBA costs Rs 2,25,000 (semester-wise, Rs 56,300/sem) or Rs 2,07,000 (one-time payment). NMIMS costs Rs 2,20,000 (semester-wise, Rs 55,000/sem) or Rs 1,96,000 (one-time). On a like-for-like semester basis, both are nearly identical.' },
-      { q: 'Does Amity offer specialisations that NMIMS does not?', a: 'Yes. Amity offers many specialisations including Healthcare, Hospitality, Insurance, and Retail. NMIMS offers 5-6 focused tracks. Amity has broader choice; NMIMS has deeper focus.' },
+      { q: 'Does Amity offer specialisations that NMIMS does not?', a: 'Yes. Amity offers many specialisations including Healthcare, Hospitality, Insurance, and Retail. NMIMS offers 7 focused tracks. Amity has broader choice; NMIMS has deeper focus.' },
       { q: 'Which has better placements: Amity or NMIMS?', a: 'NMIMS has stronger Mumbai-centric BFSI recruiter connections. Amity has a larger pan-India alumni network. For Mumbai finance roles, NMIMS. For NCR and broad management, Amity.' },
       { q: 'Is Amity MBA valued more than NMIMS by employers?', a: 'Both are well-recognised. NMIMS carries stronger weight specifically in Mumbai financial services. Amity has broader geographic recognition due to 500+ hiring partners across India.' },
     ],
@@ -111,11 +111,11 @@ export const PAIRS: Record<string, PairConfig> = {
     faqs: [
       { q: 'Is MUJ or NMIMS better for online MBA Finance?', a: 'NMIMS has NIRF #24 Management rank and stronger Mumbai BFSI recruiter connections. MUJ is more affordable. For pure finance careers in Mumbai, NMIMS. For value, MUJ.' },
       { q: 'What is the fee difference?', a: 'MUJ costs Rs 1,84,000 (Rs 1,56,400 with upfront discount). NMIMS costs Rs 1,96,000 to Rs 2,20,000.' },
-      { q: 'Which has more specialisations?', a: 'MUJ offers 13 specialisations. NMIMS offers 5-6. MUJ has broader choice; NMIMS is more focused.' },
+      { q: 'Which has more specialisations?', a: 'MUJ offers 14 specialisations. NMIMS offers 7. MUJ has broader choice; NMIMS is more focused.' },
       { q: 'Does NMIMS have better brand recognition?', a: 'NMIMS has stronger recognition specifically in Mumbai financial services. MUJ benefits from the Manipal group brand which is stronger in South India and healthcare sectors.' },
       { q: 'Are both UGC-DEB approved?', a: 'Yes. Both are UGC-DEB approved, NAAC accredited, and legally equivalent. Government and private sector employers accept both.' },
     ],
-    verdictA: ['Budget is your priority: MUJ lists at Rs 1,84,000 (Rs 1,56,400 after the 15% discount) against NMIMS at Rs 1,96,000 to Rs 2,20,000', 'You want broader spec variety (13 vs 5-6)'],
+    verdictA: ['Budget is your priority: MUJ lists at Rs 1,84,000 (Rs 1,56,400 after the 15% discount) against NMIMS at Rs 1,96,000 to Rs 2,20,000', 'You want broader spec variety (14 vs 7)'],
     verdictB: ['Mumbai BFSI is your target market', 'NIRF Management #24 rank matters for your employer', 'You prefer deeper curriculum focus over broad choice'],
   },
 
@@ -175,7 +175,7 @@ export const PAIRS: Record<string, PairConfig> = {
       { q: 'Is LPU or MUJ better for online MBA?', a: 'LPU has NAAC A++ and dual-specialisation option. MUJ has the Manipal group brand. Both are UGC-DEB approved and AICTE recognised.' },
       { q: 'What is the fee difference?', a: 'LPU costs Rs 1,61,600 to Rs 2,00,000. MUJ costs Rs 1,56,400 (upfront) to Rs 1,84,000.' },
       { q: 'Is Coursera access included in the MUJ fee?', a: 'MUJ lists Coursera access as an optional add-on, not included in the programme fee.' },
-      { q: 'Which has more specialisations?', a: 'MUJ offers 13 specialisations. LPU offers 12 specialisations but allows dual-spec combinations. For unique spec count, MUJ leads slightly. For combination flexibility, LPU leads.' },
+      { q: 'Which has more specialisations?', a: 'MUJ offers 14 specialisations. LPU offers 12 specialisations but allows dual-spec combinations. For unique spec count, MUJ leads slightly. For combination flexibility, LPU leads.' },
     ],
     verdictA: ['You want dual specialisation (two specs in one MBA)', 'NAAC A++ grade matters to your employer', 'AICTE approval is important for your sector'],
     verdictB: ['You want the Manipal group brand on your degree', 'You qualify for MUJs 15% upfront discount'],
@@ -220,7 +220,7 @@ export const PAIRS: Record<string, PairConfig> = {
       { q: 'Which has better NIRF rank?', a: 'CU has NIRF #19 University (stronger). MUJ has NIRF #58 University. CU ranks significantly higher in NIRF.' },
     ],
     verdictA: ['Budget matters', 'You value the Manipal group brand for recruiter recognition'],
-    verdictB: ['PwC/PMI/IBM triple certification matters for your resume', 'NIRF #19 University rank is a strong credential signal', 'You want 25 specialisation options vs 13'],
+    verdictB: ['PwC/PMI/IBM triple certification matters for your resume', 'NIRF #19 University rank is a strong credential signal', 'You want 25 specialisation options vs 14'],
   },
   'jain-vs-lpu': {
     uniA: 'jain-university-online',
@@ -341,11 +341,11 @@ export const PAIRS: Record<string, PairConfig> = {
     faqs: [
       { q: 'Are MUJ and Sikkim Manipal the same university?', a: 'No. Manipal University Jaipur and Sikkim Manipal University are separate universities. Both sit in the Manipal group and both run their online MBA on Online Manipal, but each is accredited separately and each issues its own degree. Both hold NAAC A+ and both are UGC-DEB entitled for online delivery.' },
       { q: 'Which online MBA costs less, MUJ or SMU?', a: 'SMU costs less. The Side-by-Side table above shows both programme fees from our data, and the MUJ fee table on its review page shows the 15% discount MUJ offers. Talk to our counsellor for your intake’s fee.' },
-      { q: 'Which has more MBA specialisations?', a: 'MUJ lists 13 specialisations, including Analytics and Data Science, Digital Marketing and Project Management. SMU lists 6: Marketing, Finance, Human Resource Management, Systems (IT Management), Operations and Supply Chain Management, and Healthcare.' },
+      { q: 'Which has more MBA specialisations?', a: 'MUJ lists 14 specialisations, including Analytics and Data Science, Digital Marketing and Project Management. SMU lists 6: Marketing, Finance, Human Resource Management, Systems (IT Management), Operations and Supply Chain Management, and Healthcare.' },
       { q: 'Does either hold a NIRF rank?', a: 'Manipal University Jaipur holds NIRF 2025 University #58 and Management #81 in its own name. Sikkim Manipal University holds no NIRF rank in 2025. Check both on nirfindia.org.' },
       { q: 'How different is the syllabus?', a: 'The syllabus table on this page lists the core papers we hold for semesters 1 and 2 at each university. Semesters 3 and 4 depend on the specialisation you pick at either university.' },
     ],
-    verdictA: ['You want a wider choice of specialisations (13 against 6)', 'A NIRF rank in the university’s own name matters to you (MUJ: University #58, Management #81)', 'Analytics, digital marketing or project management is the track you want'],
+    verdictA: ['You want a wider choice of specialisations (14 against 6)', 'A NIRF rank in the university’s own name matters to you (MUJ: University #58, Management #81)', 'Analytics, digital marketing or project management is the track you want'],
     verdictB: ['The lower fee decides it', 'One of SMU’s six tracks, such as Healthcare or Systems (IT Management), covers your goal', 'You want the Manipal group name at the lowest fee in the group'],
   },
   'amity-vs-manipal-jaipur-mca': {
