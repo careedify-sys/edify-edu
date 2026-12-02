@@ -57,11 +57,6 @@
       "source": "https://online.nmims.edu/about"
     },
     {
-      "claim": "On-campus immersion programme and bootcamp (marked with an asterisk on the portal).",
-      "excerpt": "On-Campus Immersion Program & Bootcamp*",
-      "source": "https://online.nmims.edu/"
-    },
-    {
       "claim": "Dedicated student success team via ticketing tool, callback or chat (Mon-Sat, 9 AM-7 PM).",
       "excerpt": "Dedicated student success team",
       "source": "https://online.nmims.edu/programs/hub/mba-online"
@@ -143,11 +138,6 @@
       "source": "https://online.nmims.edu/programs/hub/mba-online"
     },
     {
-      "claim": "Awards listed include 'Best University Giving Online Degree' (Entrepreneur India, Jan 2022).",
-      "excerpt": "Best University Giving Online Degree",
-      "source": "https://online.nmims.edu/about/awards"
-    },
-    {
       "claim": "Enterprise programmes: customised and employee-education programmes for companies.",
       "excerpt": "Choose from a range of programs or tailor them to suit your business needs.",
       "source": "https://online.nmims.edu/"
@@ -179,7 +169,7 @@
       "pageUrl": "https://online.nmims.edu/programs/hub/mba-online",
       "highlights": [
         {
-          "claim": "Specialisations shown on the hub: Marketing, Business Management, Operations and Data Sciences, Information Technology Management, Business Analytics (Finance and HR listed in the earlier verify sheet).",
+          "claim": "Specialisations shown on the hub: Marketing, Business Management, Operations and Data Sciences, Information Technology Management, Business Analytics.",
           "excerpt": "MBA (Operations and Data Sciences)",
           "source": "https://online.nmims.edu/programs/hub/mba-online"
         },

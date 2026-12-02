@@ -138,18 +138,6 @@
       "value": "Permission for MBA and MCA via distance and online (portal claim)",
       "source": "https://www.muonline.ac.in/accrediations.php",
       "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "AIU",
-      "value": "Member of the Association of Indian Universities (portal claim)",
-      "source": "https://www.muonline.ac.in/accrediations.php",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "State Act",
-      "value": "UP Act No. 32 of 2006",
-      "source": "https://www.muonline.ac.in/accrediations.php",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [],

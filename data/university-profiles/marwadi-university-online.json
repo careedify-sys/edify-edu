@@ -159,18 +159,6 @@
       "value": "Online MBA and MCA AICTE-approved (portal)",
       "source": "https://marwadiuniversity.online/",
       "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "Centre of Excellence (Gujarat)",
-      "value": "State Government status",
-      "source": "https://marwadiuniversity.online/status-accreditation/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "Outlook I Care",
-      "value": "Amongst Top 50 State Private Universities, 2021",
-      "source": "https://marwadiuniversity.online/about-us/",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [
@@ -372,7 +360,7 @@
   "reviewedOn": "2026-11-28",
   "approvedItemCount": 35,
   "copy": {
-    "intro": "Based in Rajkot, Gujarat, Marwadi University is a state private university. Online learners attend weekend live sessions taught by university faculty and get 400+ hours of recorded lectures for self-paced study.",
+    "intro": "Based in Rajkot, Gujarat, Marwadi University is a state private university. Online learners attend weekend live sessions taught by university faculty, and the university states they get 400+ hours of recorded lectures for self-paced study.",
     "usps": "Marwadi holds NAAC A+ for 2023-2028. Online MBA learners can use the campus labs, a library of 50,000+ books and campus events, and the university lists an MoU with ICAI.",
     "learning": "Live sessions run on weekends, with recorded lectures and 24/7 academic support through the LMS and a mobile app in between. Learners choose their own schedule for online proctored exams.",
     "career": null,

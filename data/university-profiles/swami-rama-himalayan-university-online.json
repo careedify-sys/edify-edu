@@ -57,11 +57,6 @@
   ],
   "usps": [
     {
-      "claim": "NAAC 'A+' grade, as stated by the university.",
-      "excerpt": "accredited with an 'A+' Grade",
-      "source": "https://srhuonline.com/"
-    },
-    {
       "claim": "Concurrent (dual) degree programme route offered.",
       "excerpt": "Concurrent Degree Program",
       "source": "https://srhuonline.com/"
@@ -239,7 +234,7 @@
   "thin": false,
   "copy": {
     "intro": "Swami Rama Himalayan University sits at Swami Ram Nagar, Jolly Grant, in Dehradun, and the UGC-DEB register lists it as a private university. Its online MBA, MCA and four-year honours degrees in BBA, BCA and B.Com mix live classes, recorded lectures, case studies and projects. Learners study at their own pace.",
-    "usps": "SRHU holds a NAAC A+ grade and offers a concurrent dual-degree route. Students move up to the next semester even with pending courses, though they must still clear them within the maximum duration.",
+    "usps": "SRHU offers a concurrent dual-degree route. Students move up to the next semester even with pending courses, though they must still clear them within the maximum duration.",
     "learning": "Continuous internal assessment runs entirely online through the LMS and counts for 30% of the final score. To sit the end-semester exam, students must complete at least 75% of programme activities, including classes, assignments and discussions.",
     "career": "Degree-with-internship variants let students add internships alongside study. SRHU also offers a separate Work-Linked MBA that comes with a work opportunity at admission.",
     "faculty": null

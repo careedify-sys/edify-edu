@@ -1,5 +1,136 @@
 # Fix log
 
+## 2026-12-02 · Profile enrichment QA round 2: rankings, style, NAAC and grounding (branch feat/profile-enrichment, not pushed)
+
+- **Why:** QA failed 5b7d44c (audits/qa/2026-12-02-profile-enrichment-premerge.md). Profiles rendered QS, THE, AACSB, WES,
+  IoE, NIRF and Outlook-ICARE claims that no regulator check confirmed, every rendered recognition row was NOT CHECKED,
+  six universities stated a NAAC grade that lib/data.ts does not hold (so the page contradicted its own badge block),
+  and reviewer notes such as "(per the prior verify sheet)" reached readers. The gate let all of it through.
+- **Scope correction:** the earlier entry said 296 pages. The real footprint is **395 pages**: 296 prerendered
+  (103 profiles, 81 MBA, 45 BBA, 39 MCA, 28 BCA hubs) plus 99 ISR hubs under app/universities/[id]/[program]
+  (dynamicParams = true) that render on first request and never appear in a static diff.
+- **Gate (stricter only, lib/university-profiles.ts + scripts/check-university-profiles.mjs):**
+  - recognitions render only when regulatorCheck is MATCH; AICTE/NAAC/NIRF/UGC-DEB rows never render from a profile.
+  - any rendered text fails on QS, THE, Times Higher, AACSB, WASC, AMBA, EQUIS, NIRF, IoE / Institution of Eminence,
+    ICARE, Outlook, I-Gauge, ACBSP, IACBE, WES, rank/ranked/ranking, No. 1. Acronyms are case-sensitive so "the",
+    "outlook" and "Ambala" pass; run on all 103 files with no false hits.
+  - top/best, salary/hike, internal reviewer notes, and en dashes as well as em dashes.
+  - a NAAC grade in profile text must equal lib/data.ts; with no grade on record, profile text may not mention NAAC.
+  - a marketing count in copy prose ("450+", "over 1,700") needs an attribution in the same sentence.
+  - self-test grew to 44 injected defects plus a false-positive check; QA's silver-oak injections (fee, unsourced,
+    QS claim, NOT CHECKED QS recognition, NIRF rank claim) now each exit 1.
+- **Data (176 changes):** 124 removed (77 NOT CHECKED recognitions across 43 universities, 36 ranking/accreditor items,
+  5 top/best, 1 salary, 1 reviewer note, 3 NAAC items, 1 Lucknow exam item); 45 rewritten, each only deleting the
+  offending clause or adding "the university states" (19 reviewer notes, 9 copy counts, 6 NAAC copy, 4 grounding,
+  2 top/best, 2 en dashes, 1 salary, 1 ranking, 1 Lucknow copy); 7 backing items re-added with QA-fetched excerpts of
+  15 words or fewer and no em dash (Amity, BML Munjal, CCSU, MGU, NorthCap, OPJGU, Subharti).
+- **Lucknow:** lib/data.ts (and integ 907e984) says examMode Online; the portal says one campus visit per semester for a
+  pen-and-paper exam. lib/data.ts untouched; the exam claim is out of the profile until C02 merges, then re-add it from
+  audits/verify/profiles-final/university-of-lucknow-online.json.
+- **NAAC:** ATLAS A, Bennett A+, BML Munjal A, CU Tamil Nadu A+, Silver Oak A and SRHU A+ are out of profile text until
+  lib/data.ts carries them (QUESTIONS Q87). The recognitions note "Approvals and the NAAC grade are shown from our records
+  at the top of this page" now renders only when a NAAC badge renders; the career footnote only when an item is marked.
+- **Changes other than the 77 recognition rows:**
+  - amity-university-online | careerSupport[4] | rewritten | top/best | "University states 450+ top hiring partners." -> "University states 450+ hiring partners."
+  - amrita-vishwa-vidyapeetham-online | usps[3] | removed | top/best | "Access to a startup incubator that received the National Award for Best Startup Incubator (2017)."
+  - central-university-tamil-nadu-online | usps[0] | removed | NAAC not on record | "One of India's youngest central universities, with NAAC A+."
+  - centurion-university-online | usps[3] | removed | top/best | "University cites NITI Aayog naming Centurion-Gram Tarang a best-practice reference for Odisha (2016)."
+  - gla-university-online | usps[3] | removed | ranking/accreditor | "The portal lists WES recognition for GLA Online degrees, membership of IAU and IACBE accreditation fo...
+  - graphic-era-university-online | usps[0] | removed | ranking/accreditor | "The university says it placed among the top 50 universities in India in NIRF 2025."
+  - icfai-university-online | programmes.MBA.careerSupport[0] | rewritten | top/best | "Resume, interview and networking workshops plus access to IFHE's industry network (...
+  - iift-online | usps[1] | removed | ranking/accreditor | "AACSB accreditation granted on 17 November 2021 (institution-level)."
+  - jain-university-online | usps[2] | removed | ranking/accreditor | "Accredited by WES and recognised in the USA and Canada."
+  - jamia-millia-islamia-online | usps[0] | removed | ranking/accreditor | "Ranked 4th among universities in NIRF 2025."
+  - jaypee-university-online | careerSupport[0] | removed | top/best | "Placement assurance support for the top 100 learners, based on performance criteria."
+  - jss-university-online | usps[1] | removed | ranking/accreditor | "No entrance exam ranking is used for admission."
+  - kalinga-institute-industrial-technology-online | usps[3] | removed | ranking/accreditor | "Ranked 184th in THE Asia University Rankings 2025."
+  - kalinga-institute-industrial-technology-online | usps[2] | removed | ranking/accreditor | "In the 501-550 band of Times Higher Education World University Ranking 2027."
+  - kalinga-institute-industrial-technology-online | usps[1] | removed | ranking/accreditor | "Placed at rank 294 in QS World University Rankings: Asia 2026 (Asia ranking,...
+  - kalinga-institute-industrial-technology-online | usps[0] | removed | ranking/accreditor | "Ranked 17th among Indian universities in NIRF 2025 (University category), pe...
+  - kl-university-online | usps[2] | removed | ranking/accreditor | "Portal says it was rated Diamond under QS I-Gauge in 2021."
+  - kl-university-online | usps[0] | removed | ranking/accreditor | "Portal cites NIRF 2025 rank 26 in the University category."
+  - lovely-professional-university-online | usps[4] | removed | ranking/accreditor | "THE World University Rankings 2027: 4th among Indian universities (portal claim)."
+  - lovely-professional-university-online | usps[2] | removed | ranking/accreditor | "Portal says online-mode degrees are recognised by WES for higher studies in Canada an...
+  - lovely-professional-university-online | usps[1] | removed | ranking/accreditor | "NIRF 2025: 31st among all universities in India."
+  - manav-rachna-online | usps[2] | removed | ranking/accreditor | "Portal lists WES recognition."
+  - manav-rachna-online | usps[1] | removed | ranking/accreditor | "Portal says MRIIRS ranks 96 in NIRF 2025 University rankings."
+  - manipal-academy-higher-education-online | usps[3] | removed | ranking/accreditor | "Degrees evaluated by WES, ICAS of Canada and IQAS."
+  - manipal-academy-higher-education-online | usps[0] | removed | ranking/accreditor | "MAHE holds Institution of Eminence status and NAAC A++."
+  - manipal-university-jaipur-online | usps[3] | removed | ranking/accreditor | "Degrees evaluated by WES, ICAS of Canada and IQAS; member of ACU."
+  - manipal-university-jaipur-online | usps[1] | removed | ranking/accreditor | "Portal says MUJ is rated 5-Star for online learning by QS Stars."
+  - mizoram-university-online | usps[2] | removed | ranking/accreditor | "University states NIRF rank 82 in the University category, 2025."
+  - mohan-babu-university-online | usps[0] | removed | ranking/accreditor | "Main site lists QS-IGauge Diamond band and QS I-GAUGE IOH certification 2025-26."
+  - nmims-online | programmes.MBA.highlights[0] | rewritten | reviewer note | "Specialisations shown on the hub: Marketing, Business Management, Operations and Data Scienc...
+  - nmims-online | usps[4] | removed | top/best | "Awards listed include 'Best University Giving Online Degree' (Entrepreneur India, Jan 2022)."
+  - nmims-online | learning[4] | removed | reviewer note | "On-campus immersion programme and bootcamp (marked with an asterisk on the portal)."
+  - noida-international-university-online | usps[1] | removed | ranking/accreditor | "Memberships and recognitions listed: United Nations Academic Impact, WES, NAAC, AACSB...
+  - op-jindal-global-university-online | usps[2] | removed | ranking/accreditor | "JGU states it holds AACSB International accreditation."
+  - op-jindal-global-university-online | usps[1] | removed | ranking/accreditor | "JGU states it ranked first private university in India in OUTLOOK-ICARE 2024, fourth yea...
+  - op-jindal-global-university-online | usps[0] | removed | ranking/accreditor | "JGU states it is an Institution of Eminence, one of only four private institutions with ...
+  - parul-university-online | faculty[1] | rewritten | en/em dash | designation "Program Coordinator (MBA – Online) & Assistant Professor" -> "Program Coordinator (MBA Onl...
+  - parul-university-online | faculty[3] | rewritten | en/em dash | designation "Program Coordinator (BBA – Online) & Assistant Professor" -> "Program Coordinator (BBA Onl...
+  - parul-university-online | usps[3] | removed | ranking/accreditor | "Top 50 in NIRF Innovation Rankings 2023 (formerly ARIIA), per the university."
+  - parul-university-online | usps[2] | removed | ranking/accreditor | "QS I-GAUGE overall rating DIAMOND, per the university."
+  - shiv-nadar-university-online | usps[3] | removed | ranking/accreditor | "Shiv Nadar states it became the youngest university recognised as an Institution of Eminence (...
+  - shiv-nadar-university-online | careerSupport[0] | removed | ranking/accreditor | "Graduates gain alumni status of Shiv Nadar Institution of Eminence."
+  - shoolini-university-online | usps[0] | removed | ranking/accreditor | "The university says QS and THE World University Rankings 2023-24 ranked it No.1 private universi...
+  - sikkim-manipal-university-online | usps[3] | removed | ranking/accreditor | "Degrees evaluated by World Education Services (WES)."
+  - silver-oak-university-online | usps[0] | removed | NAAC not on record | "Holds NAAC Grade 'A' accreditation (university statement)."
+  - srm-institute-science-technology-online | usps[1] | removed | ranking/accreditor | "The university describes the MBA as WES-recognised."
+  - subharti-university-online | usps[1] | removed | ranking/accreditor | "The university says it ranks among the top 10% of universities in THE Impact Rankings 2026."
+  - swami-rama-himalayan-university-online | usps[0] | removed | NAAC not on record | "NAAC 'A+' grade, as stated by the university."
+  - university-of-calicut-online | programmes.MBA.highlights[1] | rewritten | reviewer note | "Intake up to 500 (prospectus, per the prior verify sheet)." -> "Intake up to...
+  - university-of-lucknow-online | programmes.MBA.highlights[0] | rewritten | reviewer note | "2026-27 structure has three specialisation groups (Financial Management, Mar...
+  - upes-online | faculty[0] | rewritten | reviewer note | qualification "Dr. (title only; degree not stated)" -> null
+  - upes-online | faculty[1] | rewritten | reviewer note | qualification "Dr. (title only; degree not stated)" -> null
+  - upes-online | faculty[2] | rewritten | reviewer note | qualification "Dr. (title only; degree not stated)" -> null
+  - upes-online | programmes.MBA.highlights[1] | rewritten | reviewer note | "January and July intakes (from the exam-cycle table, per the prior verify sheet)." -> "Januar...
+  - upes-online | careerSupport[3] | removed | salary/hike | "45% average salary hike, per an alumni survey (asterisked)."
+  - upes-online | usps[1] | removed | top/best | "46 faculty recognised among the world's top 2% researchers by Stanford."
+  - upes-online | usps[0] | removed | ranking/accreditor | "The portal says UPES is ranked the No. 1 private university in India in academic reputation."
+  - uttaranchal-university-online | faculty[0] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - uttaranchal-university-online | faculty[1] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - uttaranchal-university-online | faculty[2] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - uttaranchal-university-online | faculty[3] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - uttaranchal-university-online | faculty[4] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - uttaranchal-university-online | faculty[5] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - uttaranchal-university-online | faculty[6] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - uttaranchal-university-online | faculty[7] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - vels-university-online | careerSupport[1] | rewritten | salary/hike | "Access to a job portal. The page states this does not guarantee a job, salary or promotion." -> ...
+  - vignan-university-online | learning[4] | rewritten | reviewer note | "Pre-recorded video lectures, live interactive sessions and weekend mentoring sessions (per the 18...
+  - vit-university-online | faculty[0] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - vit-university-online | faculty[1] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - vivekananda-global-university-online | programmes.MBA.highlights[0] | rewritten | reviewer note | "Choose from 12 specialisations, including MBA-DFAA (Digital Finance ...
+  - atlas-skilltech-university-online | copy.intro | rewritten | NAAC not on record | ", and a NAAC 'A' grade." -> "."
+  - bennett-university-online | copy.intro | rewritten | NAAC not on record | "It holds NAAC A+ and UGC entitlement, and its" -> "It holds UGC entitlement, and its"
+  - bml-munjal-university-online | copy.intro | rewritten | NAAC not on record | "It holds a NAAC A grade, and its online MBA" -> "Its online MBA"
+  - central-university-tamil-nadu-online | copy.intro | rewritten | NAAC not on record | " central universities and holds NAAC A+." -> " central universities."
+  - silver-oak-university-online | copy.usps | rewritten | NAAC not on record | "Silver Oak states it holds NAAC Grade 'A' accreditation, and its online portal cites" -> "...
+  - swami-rama-himalayan-university-online | copy.usps | rewritten | NAAC not on record | "SRHU holds a NAAC A+ grade and offers" -> "SRHU offers"
+  - jss-university-online | copy.usps | rewritten | ranking/accreditor | "Admission does not use entrance exam rankings. " -> ""
+  - bharathidasan-university-online | programmes.BBA.copy | rewritten | count without attribution | "It adds 10+ industry masterclasses" -> "The university states it adds ...
+  - choudhary-charan-singh-university-online | copy.usps | rewritten | count without attribution | "CCSU leans on a legacy of over 55 years and on its UGC-entitled program...
+  - dr-babasaheb-ambedkar-open-university-online | copy.usps | rewritten | count without attribution | "Its network spans 7 regional centres" -> "The university states its...
+  - guru-kashi-university-online | copy.usps | rewritten | count without attribution | "The campus covers 100+ acres" -> "The university states its campus covers 100+ acres"
+  - ignou-online | copy.usps | rewritten | count without attribution | "Scale is IGNOU's headline: over 69 regional centres" -> "Scale is IGNOU's headline: the university ...
+  - manipal-academy-higher-education-online | copy.career | rewritten | count without attribution | "Learners also get over 1,700 self-paced skill modules." -> "The univer...
+  - marwadi-university-online | copy.intro | rewritten | count without attribution | "taught by university faculty and get 400+ hours" -> "taught by university faculty, an...
+  - mohan-babu-university-online | copy.intro | rewritten | count without attribution | "Its online programmes combine weekend live sessions with more than 400 hours" -> "...
+  - northcap-university-online | copy.intro | rewritten | count without attribution | "Online learners get 300+ video lectures" -> "The university states online learners g...
+  - amity-university-online | copy.usps | rewritten | grounding (QA section 6) | "AI and industry certifications are built into the degree, and live industry projects earn...
+  - guru-kashi-university-online | copy.intro | rewritten | grounding (QA section 6): LMS claim unbacked | "Online learners use an e-learning LMS and the GKU Online mobile...
+  - symbiosis-university-online | copy.faculty | rewritten | grounding (QA section 6): Kanade not in faculty list | " such as Dr. Sneha Kumari and Dr. Shantanu Kanade run"...
+  - symbiosis-university-online | copy.intro | rewritten | grounding (QA section 6): intro repeated the learning bullets | "Its online school, SSODL, runs programmes 100% ...
+  - university-of-lucknow-online | learning | removed | exam mode conflicts with lib/data.ts (re-add after C02) | "Students visit the campus once per six-month semester fo...
+  - university-of-lucknow-online | copy.learning | rewritten | exam mode conflicts with lib/data.ts (re-add after C02) | " at six subjects per semester, with one campus vi...
+  - amity-university-online | usps | re-added | grounding (QA section 6) | "An AI certification is embedded in the degree." excerpt "Boost your skills with Certification i...
+  - bml-munjal-university-online | programmes.MBA.curriculum | re-added | grounding (QA section 6) | "Year 1 includes Business Statistics and Spreadsheets, Managerial Econ...
+  - choudhary-charan-singh-university-online | programmes.MBA.highlights | re-added | grounding (QA section 6) | "Includes a summer training report with viva-voce (Sem III...
+  - mahatma-gandhi-university-online | programmes.MBA.careerSupport | re-added | grounding (QA section 6) | "Semester 2 includes an internship with a viva voce." excerpt "...
+  - northcap-university-online | programmes.B.Com.curriculum | re-added | grounding (QA section 6) | "Includes Financial Accounting, Income Tax, Banking, Cost Accounting, ...
+  - op-jindal-global-university-online | programmes.MBA.highlights | re-added | grounding (QA section 6) | "Curriculum runs on two verticals, business management and analy...
+  - subharti-university-online | learning | re-added | grounding (QA section 6) | "The portal links its own LMS." excerpt "lms.subhartidde.com"
+
 ## 2026-12-02 · Profile data load: 103 final profiles into data/university-profiles (branch feat/profile-enrichment, not pushed)
 
 - **Why:** the profile pages and hubs are thin (audits/profile-enrichment-plan-2026-11-28.md). The 103 reviewed profiles in

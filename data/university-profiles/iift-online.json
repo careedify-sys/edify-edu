@@ -133,11 +133,6 @@
       "source": "https://www.iift.ac.in/programme/mba-international-business-online"
     },
     {
-      "claim": "AACSB accreditation granted on 17 November 2021 (institution-level).",
-      "excerpt": "granted the prestigious AACSB Accreditation on 17th November, 2021",
-      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
-    },
-    {
       "claim": "The prospectus says NAAC recognised IIFT as a Grade A+ institution.",
       "excerpt": "recognized IIFT as Grade \"A+\" institution in 2024",
       "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
@@ -165,12 +160,6 @@
       "value": "Online MBA (International Business); Aug 2026 DEB list shows MBA (International Business) for IIFT",
       "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
       "regulatorCheck": "MATCH"
-    },
-    {
-      "name": "AACSB",
-      "value": "Accredited 17 Nov 2021",
-      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [],

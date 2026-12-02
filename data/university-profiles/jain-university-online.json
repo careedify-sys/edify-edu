@@ -111,11 +111,6 @@
       "source": "https://onlinejain.com/"
     },
     {
-      "claim": "Accredited by WES and recognised in the USA and Canada.",
-      "excerpt": "Accredited by WES and recognized in the USA and Canada",
-      "source": "https://onlinejain.com/"
-    },
-    {
       "claim": "5-star rating from Karnataka State Higher Education Council under KSURF.",
       "excerpt": "Awarded 5 Star Rating by Karnataka State Higher Education Council under KSURF",
       "source": "https://onlinejain.com/"
@@ -148,24 +143,6 @@
       "name": "AICTE",
       "value": "BBA, MBA, BCA, MCA approved",
       "source": "https://onlinejain.com/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "WES",
-      "value": "Accredited by WES",
-      "source": "https://onlinejain.com/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "KSURF",
-      "value": "5 Star Rating, Karnataka State Higher Education Council",
-      "source": "https://onlinejain.com/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "ACCA",
-      "value": "MBA International Finance elective accredited by ACCA, UK",
-      "source": "https://onlinejain.com/online-mba",
       "regulatorCheck": "NOT CHECKED"
     }
   ],

@@ -160,11 +160,6 @@
   ],
   "usps": [
     {
-      "claim": "The university says QS and THE World University Rankings 2023-24 ranked it No.1 private university in India.",
-      "excerpt": "Ranked No.1 Private University in India by both QS and THE",
-      "source": "https://shoolini.online/mba.php"
-    },
-    {
       "claim": "Subject areas are chosen as any two (major and minor) from 16 MBA areas.",
       "excerpt": "Pick any two subject areas",
       "source": "https://shoolini.online/mba.php"
@@ -192,18 +187,6 @@
       "value": "A+ (NAAC 2024)",
       "source": "https://shoolini.online/",
       "regulatorCheck": "MATCH"
-    },
-    {
-      "name": "QS / THE",
-      "value": "No.1 private university in India, QS and THE 2023-24 (university claim)",
-      "source": "https://shoolini.online/mba.php",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "THE Impact Rankings",
-      "value": "Global Top 200 University, THE Impact Rankings 2022 (university claim)",
-      "source": "https://shoolini.online/",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [

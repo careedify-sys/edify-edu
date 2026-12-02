@@ -128,12 +128,6 @@
       "regulatorCheck": "MATCH"
     },
     {
-      "name": "QS",
-      "value": "QS I-GAUGE Diamond Rating",
-      "source": "https://bmuonline.org/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
       "name": "NIRF",
       "value": "77th in Management (university claim)",
       "source": "https://bmuonline.org/",
@@ -168,7 +162,13 @@
           "source": "https://bmuonline.org/programs"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "Year 1 includes Business Statistics and Spreadsheets, Managerial Economics, and Managerial and Financial Accounting.",
+          "excerpt": "business statistics & spreadsheets managerial economics managerial & financial accounting",
+          "source": "https://bmuonline.org/programs"
+        }
+      ],
       "eligibility": {
         "value": "NOT FOUND (not printed on programme page)",
         "source": null
@@ -198,7 +198,7 @@
   "reviewedOn": "2026-11-28",
   "approvedItemCount": 33,
   "copy": {
-    "intro": "BML Munjal University is a private university set up under the Haryana Private Universities Act, 2014, and part of the Hero Group legacy. It holds a NAAC A grade, and its online MBA is on the DEB register for 2026-27. Teaching combines live sessions, recorded lectures and personalised academic support on an LMS.",
+    "intro": "BML Munjal University is a private university set up under the Haryana Private Universities Act, 2014, and part of the Hero Group legacy. Its online MBA is on the DEB register for 2026-27. Teaching combines live sessions, recorded lectures and personalised academic support on an LMS.",
     "usps": "The portal states 50+ industry and academic partnerships. Across the whole university, it states 3000+ students and 15+ programmes.",
     "learning": "Learners work hands-on with Excel analytics, SQL, dashboards and financial analysis, and case studies use real datasets from Indian and international brands. Every course maps to programme outcomes.",
     "career": null,

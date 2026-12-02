@@ -27,7 +27,7 @@
   ],
   "recognitions": [
     { "name": "NAAC", "value": "A+ (fixture)", "source": "https://fixture.example.edu.in/approvals", "regulatorCheck": "MATCH" },
-    { "name": "Fixture Accreditation Body", "value": "Member (fixture)", "source": "https://fixture.example.edu.in/approvals", "regulatorCheck": "NOT CHECKED" }
+    { "name": "Fixture Accreditation Body", "value": "Member (fixture)", "source": "https://fixture.example.edu.in/approvals", "regulatorCheck": "MATCH" }
   ],
   "partners": [
     { "name": "Fixture Partner Co", "what": "certification", "source": "https://fixture.example.edu.in/partners" }

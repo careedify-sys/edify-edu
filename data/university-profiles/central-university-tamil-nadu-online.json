@@ -62,11 +62,6 @@
   ],
   "usps": [
     {
-      "claim": "One of India's youngest central universities, with NAAC A+.",
-      "excerpt": "Study at one of India's youngest Central Universities with NAAC A+",
-      "source": "https://www.cutnonline.in/"
-    },
-    {
       "claim": "MBA covers rural business: agribusiness, microfinance and rural development.",
       "excerpt": "Explore emerging opportunities in agribusiness, microfinance, rural and development.",
       "source": "https://www.cutnonline.in/online-mba"
@@ -208,7 +203,7 @@
   "reviewedOn": "2026-11-28",
   "approvedItemCount": 19,
   "copy": {
-    "intro": "Central University of Tamil Nadu sits in Thiruvarur and comes under the Central Universities Act, 2009. It describes itself as one of India's youngest central universities and holds NAAC A+. Online study is self-paced, built on recorded lectures and assessments rather than a fixed class timetable.",
+    "intro": "Central University of Tamil Nadu sits in Thiruvarur and comes under the Central Universities Act, 2009. It describes itself as one of India's youngest central universities. Online study is self-paced, built on recorded lectures and assessments rather than a fixed class timetable.",
     "usps": "The MBA has a rural business angle, covering agribusiness, microfinance and rural development. It also puts Business Intelligence into Semester 1.",
     "learning": "LMS access and study material start once admission is confirmed. Coursework mixes projects and case studies, and credit-based MOOCs add to the MBA.",
     "career": "Resume help, interview preparation and career mentoring are on offer, according to the university. Learners also get an Internshala student account to look for internships.",

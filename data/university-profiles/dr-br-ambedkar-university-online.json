@@ -114,12 +114,6 @@
       "value": "Portal: NAAC Grade 'A+'. NAAC list (as on 14-08-2025): A+, cycle 3, CGPA 3.33, declared 08-11-2024",
       "source": "https://www.dbrauagracdoe.com/about.html",
       "regulatorCheck": "MATCH"
-    },
-    {
-      "name": "AIU",
-      "value": "Logo listed under 'Recognized & Accredited'; no detail printed",
-      "source": "https://www.dbrauagracdoe.com/",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [],

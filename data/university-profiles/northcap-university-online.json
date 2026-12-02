@@ -101,12 +101,6 @@
       "value": "Grade A",
       "source": "https://www.ncuonline.edu.in/about-ncu/",
       "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "AIU / ACU / BCI",
-      "value": "Member of AIU and ACU (UK); recognised by BCI",
-      "source": "https://www.ncuonline.edu.in/about-ncu/",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [
@@ -161,7 +155,13 @@
           "source": "https://www.ncuonline.edu.in/programme/b-com/"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "Includes Financial Accounting, Income Tax, Banking, Cost Accounting, Auditing, Microfinance, electives, a viva voce and a major project.",
+          "excerpt": "Income Tax",
+          "source": "https://www.ncuonline.edu.in/programme/b-com/"
+        }
+      ],
       "eligibility": {
         "value": "10+2 with minimum 40% marks (homepage eligibility block)",
         "source": "https://www.ncuonline.edu.in/"
@@ -197,7 +197,7 @@
   "reviewedOn": "2026-11-28",
   "approvedItemCount": 22,
   "copy": {
-    "intro": "The NorthCap University is a private university in Sector 23-A, Gurugram, and its portal dates its teaching to 1996. Online learners get 300+ video lectures, live classes and mentoring sessions, delivered on the Canvas LMS.",
+    "intro": "The NorthCap University is a private university in Sector 23-A, Gurugram, and its portal dates its teaching to 1996. The university states online learners get 300+ video lectures, live classes and mentoring sessions, delivered on the Canvas LMS.",
     "usps": "Learners get options for dual degrees, credit transfer and multiple exits. Community service courses run through the BBA and B.Com, and the university holds a convocation once a year for its ODL and online graduates.",
     "learning": "MOOC courses are part of the curriculum, and the university e-library opens remotely through a VPN. Course coordinators and 24x7 doubt-clearing support back up the live sessions.",
     "career": null,

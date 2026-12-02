@@ -44,11 +44,6 @@
   "careerSupport": [],
   "usps": [
     {
-      "claim": "Holds NAAC Grade 'A' accreditation (university statement).",
-      "excerpt": "holds a Grade 'A' accreditation from NAAC",
-      "source": "https://silveroakuni.ac.in/about"
-    },
-    {
       "claim": "Large student network: 25,000+ peers, as printed on the online portal.",
       "excerpt": "Join a diverse student network of 25,000+ peers",
       "source": "https://ol.silveroakuni.ac.in/",
@@ -267,7 +262,7 @@
   "thin": false,
   "copy": {
     "intro": "Silver Oak University is a state private university in Gota, Ahmedabad, under the Gujarat Private Universities Act, 2009. Its online portal carries subject-wise video lectures made by the university's own faculty.",
-    "usps": "Silver Oak states it holds NAAC Grade 'A' accreditation, and its online portal cites a student network of 25,000+ peers.",
+    "usps": "Silver Oak's online portal cites a student network of 25,000+ peers.",
     "learning": "Study is self-paced, aimed at working professionals and remote learners. E-books, e-journals and research databases from the digital library open through the same portal.",
     "career": null,
     "faculty": null

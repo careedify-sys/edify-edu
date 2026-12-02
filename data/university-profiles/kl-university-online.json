@@ -67,18 +67,8 @@
   ],
   "usps": [
     {
-      "claim": "Portal cites NIRF 2025 rank 26 in the University category.",
-      "excerpt": "NIRF 2025 Rankings - #26 in University",
-      "source": "https://kluonline.edu.in/"
-    },
-    {
       "claim": "Portal says UGC and MHRD declared it a Category 1 Institution in 2019.",
       "excerpt": "In 2019, the UGC and MHRD declared this institution a Category 1 Institution.",
-      "source": "https://kluonline.edu.in/"
-    },
-    {
-      "claim": "Portal says it was rated Diamond under QS I-Gauge in 2021.",
-      "excerpt": "ranked Diamond by QS under QS I-Gauge in 2021",
       "source": "https://kluonline.edu.in/"
     },
     {
@@ -97,12 +87,6 @@
     {
       "name": "NIRF",
       "value": "#26 University 2025 (portal claim)",
-      "source": "https://kluonline.edu.in/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "QS",
-      "value": "QS I-Gauge Diamond 2021 (portal claim)",
       "source": "https://kluonline.edu.in/",
       "regulatorCheck": "NOT CHECKED"
     },

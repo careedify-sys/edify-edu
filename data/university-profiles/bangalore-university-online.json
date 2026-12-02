@@ -68,12 +68,6 @@
       "regulatorCheck": "MATCH"
     },
     {
-      "name": "QS",
-      "value": "QS University Rankings: BRICS 2016, 151st (university claim, 2016)",
-      "source": "https://www.ddebubonline.in/index.html",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
       "name": "UGC-DEB",
       "value": "Programmes stated as UGC entitled",
       "source": "https://www.ddebubonline.in/faq.html",

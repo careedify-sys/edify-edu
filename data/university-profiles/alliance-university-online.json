@@ -187,18 +187,6 @@
       "value": "UGC Entitled",
       "source": "https://allianceonline.edu.in/",
       "regulatorCheck": "MATCH"
-    },
-    {
-      "name": "QS I-GAUGE",
-      "value": "Diamond Rating in Management studies",
-      "source": "https://allianceonline.edu.in/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "SIRO (DSIR)",
-      "value": "Recognised as a Scientific and Industrial Research Organisation by DSIR, Ministry of Science and Technology",
-      "source": "https://allianceonline.edu.in/",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [

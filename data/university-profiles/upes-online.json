@@ -33,7 +33,7 @@
     {
       "name": "Dr. Kabir Sharma",
       "designation": "Program Lead, Master's Degree Programs",
-      "qualification": "Dr. (title only; degree not stated)",
+      "qualification": null,
       "area": "Finance, taxation, development economics",
       "programme": "MBA",
       "source": "https://upesonline.ac.in/"
@@ -41,7 +41,7 @@
     {
       "name": "Dr. Arvind Kumar Jain",
       "designation": "Program Lead, Undergraduate Programs",
-      "qualification": "Dr. (title only; degree not stated)",
+      "qualification": null,
       "area": "Marketing",
       "programme": "centre",
       "source": "https://upesonline.ac.in/"
@@ -49,7 +49,7 @@
     {
       "name": "Dr. Ishteyaq Ahmad",
       "designation": "Program Lead, Certifications Programs",
-      "qualification": "Dr. (title only; degree not stated)",
+      "qualification": null,
       "area": "Artificial Intelligence, Machine Learning",
       "programme": "centre",
       "source": "https://upesonline.ac.in/"
@@ -120,12 +120,6 @@
       "source": "https://upesonline.ac.in/"
     },
     {
-      "claim": "45% average salary hike, per an alumni survey (asterisked).",
-      "excerpt": "45% Average Salary Hike* (As per Alumni survey)",
-      "kind": "university-claim",
-      "source": "https://upesonline.ac.in/online-mba"
-    },
-    {
       "claim": "800+ recruiters and 12000+ career transitions.",
       "excerpt": "800+ Recruiters 12000+ Career Transitions",
       "kind": "university-claim",
@@ -139,17 +133,6 @@
     }
   ],
   "usps": [
-    {
-      "claim": "The portal says UPES is ranked the No. 1 private university in India in academic reputation.",
-      "excerpt": "ranked the No. 1 private university in academic reputation in India",
-      "source": "https://upesonline.ac.in/rankings-and-accreditations"
-    },
-    {
-      "claim": "46 faculty recognised among the world's top 2% researchers by Stanford.",
-      "excerpt": "46 faculty recognized as the world's Top 2% researchers by Stanford",
-      "source": "https://upesonline.ac.in/online-mba",
-      "kind": "university-claim"
-    },
     {
       "claim": "Faculty include PhDs, industry experts and researchers from IITs, IIMs and Ivy League institutes.",
       "excerpt": "Esteemed faculty from IITs, IIMs and Ivy League",
@@ -190,18 +173,6 @@
       "value": "2025: 45 University, 36 Management, 18 Law, 43 Engineering (university's own claim)",
       "source": "https://upesonline.ac.in/rankings-and-accreditations",
       "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "QS",
-      "value": "QS World 2025: 801-850 band; QS Asia 2026: 163rd in Asia (university's own claim)",
-      "source": "https://upesonline.ac.in/rankings-and-accreditations",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "THE",
-      "value": "THE World University Rankings 2026: 501-600 band, 5th in India (university's own claim)",
-      "source": "https://upesonline.ac.in/rankings-and-accreditations",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [],
@@ -215,7 +186,7 @@
           "source": "https://upesonline.ac.in/"
         },
         {
-          "claim": "January and July intakes (from the exam-cycle table, per the prior verify sheet).",
+          "claim": "January and July intakes.",
           "excerpt": "December (July intake), June (Jan intake)",
           "source": "https://upesonline.ac.in/online-mba-finance-management"
         }

@@ -29,7 +29,7 @@
     },
     {
       "name": "Mr. Ruturaj Doshi",
-      "designation": "Program Coordinator (MBA – Online) & Assistant Professor",
+      "designation": "Program Coordinator (MBA Online) & Assistant Professor",
       "qualification": null,
       "area": null,
       "programme": "MBA",
@@ -45,7 +45,7 @@
     },
     {
       "name": "Dr. Jitendra Patoliya",
-      "designation": "Program Coordinator (BBA – Online) & Assistant Professor",
+      "designation": "Program Coordinator (BBA Online) & Assistant Professor",
       "qualification": null,
       "area": null,
       "programme": "BBA",
@@ -157,16 +157,6 @@
       "source": "https://paruluniversity.online/"
     },
     {
-      "claim": "QS I-GAUGE overall rating DIAMOND, per the university.",
-      "excerpt": "Overall Rating – DIAMOND Awarded by QS I-GAUGE",
-      "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
-    },
-    {
-      "claim": "Top 50 in NIRF Innovation Rankings 2023 (formerly ARIIA), per the university.",
-      "excerpt": "All India TOP 50 Innovation Ranking (NIRF Innovation Rankings 2023",
-      "source": "https://paruluniversity.online/"
-    },
-    {
       "claim": "Free add-on certifications with the MBA: Export-Import Management (Beginner), GST, Project Management, Excel for Beginner.",
       "excerpt": "Free add-on certifications",
       "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
@@ -193,18 +183,6 @@
     {
       "name": "NIRF",
       "value": "Top 50, NIRF Innovation Rankings 2023 (category Innovation)",
-      "source": "https://paruluniversity.online/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "QS I-GAUGE",
-      "value": "Overall Rating DIAMOND",
-      "source": "https://paruluniversity.online/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "GSIRF",
-      "value": "4/5 stars among top universities, Government of Gujarat",
       "source": "https://paruluniversity.online/",
       "regulatorCheck": "NOT CHECKED"
     },

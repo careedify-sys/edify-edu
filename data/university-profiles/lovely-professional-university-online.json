@@ -133,23 +133,8 @@
       "source": "https://www.lpuonline.com/approval-and-recognitions"
     },
     {
-      "claim": "NIRF 2025: 31st among all universities in India.",
-      "excerpt": "ranked Lovely Professional University 31st",
-      "source": "https://www.lpuonline.com/approval-and-recognitions"
-    },
-    {
-      "claim": "Portal says online-mode degrees are recognised by WES for higher studies in Canada and the USA.",
-      "excerpt": "duly recognised by World Education Services (WES)",
-      "source": "https://www.lpuonline.com/approval-and-recognitions"
-    },
-    {
       "claim": "MBA and MCA in online mode are AICTE-approved (2022-27), per the portal.",
       "excerpt": "MBA and MCA Programs offered in LPU Online are duly approved by AICTE",
-      "source": "https://www.lpuonline.com/approval-and-recognitions"
-    },
-    {
-      "claim": "THE World University Rankings 2027: 4th among Indian universities (portal claim).",
-      "excerpt": "ranked 4th amongst Top Universities of India",
       "source": "https://www.lpuonline.com/approval-and-recognitions"
     },
     {
@@ -180,18 +165,6 @@
     {
       "name": "AICTE",
       "value": "Online MBA and MCA approved 2022-27 (portal claim)",
-      "source": "https://www.lpuonline.com/approval-and-recognitions",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "WES",
-      "value": "Online-mode degree recognised (portal claim)",
-      "source": "https://www.lpuonline.com/approval-and-recognitions",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "THE",
-      "value": "WUR 2027 4th in India; Impact Rankings 2025 2nd in India, global band 101-200",
       "source": "https://www.lpuonline.com/approval-and-recognitions",
       "regulatorCheck": "NOT CHECKED"
     }

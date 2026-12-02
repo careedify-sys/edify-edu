@@ -37,8 +37,8 @@ const FIXTURE = join(ROOT, 'scripts', 'fixtures', 'university-profile-sample.jso
 
 /** All problems for one parsed file, including the lib/data.ts cross-checks. */
 function checkProfile(raw, fileId, universities) {
-  const { problems } = validateUniversityProfile(raw, fileId)
   const u = universities.find(x => x.id === fileId)
+  const { problems } = validateUniversityProfile(raw, fileId, { naac: u?.naac ?? null })
   if (!u) problems.push({ path: 'id', reason: `no university "${fileId}" in lib/data.ts` })
   else if (raw && typeof raw === 'object' && raw.programmes && typeof raw.programmes === 'object') {
     const offered = new Set(u.programs.map(normaliseProgrammeKey))
@@ -51,7 +51,7 @@ function checkProfile(raw, fileId, universities) {
 
 function selfTest() {
   const base = JSON.parse(readFileSync(FIXTURE, 'utf-8'))
-  const fakeUnis = [{ id: base.id, programs: ['MBA', 'BBA'] }]
+  const fakeUnis = [{ id: base.id, programs: ['MBA', 'BBA'], naac: 'A+' }]
   const clone = () => JSON.parse(JSON.stringify(base))
   const clean = checkProfile(clone(), base.id, fakeUnis)
   if (clean.length) {
@@ -79,6 +79,26 @@ function selfTest() {
     ['programme not offered', p => { p.programmes.MCA = p.programmes.MBA }, 'programmes.MCA'],
     ['fee in programme copy', p => { p.programmes.MBA.copy = 'The MBA fee is low.' }, 'programmes.MBA.copy'],
     ['programme copy not a string', p => { p.programmes.MBA.copy = 42 }, 'programmes.MBA.copy'],
+    // QA 2026-12-02 section 7: these three passed the gate before.
+    ['QS claim', p => { p.usps[0].claim = 'Ranked in QS Asia University Rankings 2026.' }, 'usps[0]'],
+    ['NOT CHECKED QS recognition', p => { p.recognitions.push({ name: 'QS', value: 'QS Asia 2026', source: 'https://fixture.example.edu.in/approvals', regulatorCheck: 'NOT CHECKED' }) }, 'recognitions[2]'],
+    ['NIRF rank claim', p => { p.usps[0].claim = 'NIRF 2025 rank 12.' }, 'usps[0]'],
+    ['THE in learning', p => { p.learning[0].claim = 'Placed in the THE Impact table for 2025.' }, 'learning[0]'],
+    ['AACSB in copy', p => { p.copy.intro = 'The business school is AACSB accredited.' }, 'copy.intro'],
+    ['IoE in partner', p => { p.partners[0].what = 'Institution of Eminence status' }, 'partners[0]'],
+    ['No. 1 claim', p => { p.usps[1].claim = 'No. 1 private university for learners.' }, 'usps[1]'],
+    ['WES in programme copy', p => { p.programmes.MBA.copy = 'The degree is WES recognised.' }, 'programmes.MBA.copy'],
+    ['MATCH QS recognition still a ranking', p => { p.recognitions[1] = { name: 'QS Stars', value: '5 stars', source: 'https://fixture.example.edu.in/approvals', regulatorCheck: 'MATCH' } }, 'recognitions[1]'],
+    ['top wording', p => { p.careerSupport[0].claim = 'Top recruiters visit every year.' }, 'careerSupport[0]'],
+    ['best wording', p => { p.copy.usps = 'Best University award winner.' }, 'copy.usps'],
+    ['salary', p => { p.careerSupport[0].claim = 'Average salary rose after the course.' }, 'careerSupport[0]'],
+    ['hike', p => { p.careerSupport[0].claim = 'Learners report a 45% hike.' }, 'careerSupport[0]'],
+    ['reviewer note', p => { p.programmes.MBA.highlights[0].claim = 'Intake up to 500 (per the prior verify sheet).' }, 'programmes.MBA.highlights[0]'],
+    ['reviewer note in qualification', p => { p.faculty[0].qualification = 'Dr. (title only; degree not stated)' }, 'faculty[0]'],
+    ['en dash', p => { p.faculty[0].designation = 'Program Coordinator (MBA – Online)' }, 'faculty[0]'],
+    ['NAAC grade differs from lib/data.ts', p => { p.usps[0].claim = 'Holds a NAAC A++ grade.' }, 'usps[0]'],
+    ['NAAC grade before NAAC differs', p => { p.copy.intro = 'An A++ grade from NAAC.' }, 'copy.intro'],
+    ['unattributed count in copy', p => { p.copy.career = 'Learners reach 450+ hiring partners.' }, 'copy.career'],
     ['unknown copy field', p => { p.copy.fees = 'x' }, 'copy.fees'],
     ['too many usps', p => { p.usps = Array.from({ length: 9 }, (_, i) => ({ ...base.usps[0], claim: `FIXTURE usp ${i}` })) }, 'usps'],
   ]
@@ -106,6 +126,18 @@ function selfTest() {
   const pc = clone()
   pc.programmes.MBA.copy = 'FIXTURE programme intro.'
   if (validateUniversityProfile(pc, base.id).profile?.programmes.mba?.copy !== 'FIXTURE programme intro.') { console.error('  LOST: programme copy not carried to the rendered profile'); failed++ }
+  // No NAAC on record: any NAAC mention blocks.
+  const noNaac = clone()
+  noNaac.usps[0].claim = 'Accredited by NAAC.'
+  if (!checkProfile(noNaac, base.id, [{ ...fakeUnis[0], naac: '' }]).some(x => x.path === 'usps[0]')) { console.error('  MISSED NAAC mention with no grade on record'); failed++ }
+  // Words that must NOT trip the new rules.
+  const ok = clone()
+  ok.usps[0].claim = 'FIXTURE: the outlook for the course is that learners in Ambala rank-and-file roles'.replace(' rank-and-file', '')
+  ok.learning[0].claim = 'Holds a NAAC A+ grade, and the university states 100+ partners.'
+  ok.copy.career = 'The university states it has 450+ hiring partners.'
+  ok.copy.learning = 'Learners use the app on a desktop and a laptop.'
+  const okProbs = checkProfile(ok, base.id, fakeUnis)
+  if (okProbs.length) { console.error('  FALSE POSITIVE on reader-safe text:', okProbs); failed++ }
   // B.Com and M.Com are programme names, not domains.
   const bcom = clone()
   bcom.usps[0].claim = 'FIXTURE: the B.Com and M.Com share one learning app.'
@@ -116,7 +148,7 @@ function selfTest() {
   const rendered = validateUniversityProfile(feeP, base.id).profile
   if (!rendered || rendered.usps.some(c => /₹/.test(c.text))) { console.error('  LEAK: a fee item survived into the rendered profile'); failed++ }
   if (failed) { console.error(`check-university-profiles --self-test: ${failed} rule(s) failed`); process.exit(1) }
-  console.log(`check-university-profiles --self-test: ${cases.length + 2} injected defects caught, nulls accepted, clean fixture passes`)
+  console.log(`check-university-profiles --self-test: ${cases.length + 3} injected defects caught, nulls and reader-safe text accepted, clean fixture passes`)
 }
 
 function main() {

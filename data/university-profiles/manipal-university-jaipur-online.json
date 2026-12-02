@@ -160,19 +160,9 @@
       "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
     },
     {
-      "claim": "Portal says MUJ is rated 5-Star for online learning by QS Stars.",
-      "excerpt": "Rated 5-Star for Online Learning by QS Stars",
-      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
-    },
-    {
       "claim": "MBA offers super (one elective) or dual (two electives) specialisation from 14 listed electives.",
       "excerpt": "Online MBA with Super/Dual Specialization",
       "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur"
-    },
-    {
-      "claim": "Degrees evaluated by WES, ICAS of Canada and IQAS; member of ACU.",
-      "excerpt": "Member of ACU",
-      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
     },
     {
       "claim": "A CDOE faculty member runs a MOOC course, AI in Accounting, which the portal calls widely popular.",
@@ -194,26 +184,8 @@
       "regulatorCheck": "MATCH"
     },
     {
-      "name": "QS Stars",
-      "value": "5-Star for Online Learning (portal claim)",
-      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
       "name": "AICTE",
       "value": "'AICTE Norms Compliant'",
-      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "WES",
-      "value": "Degrees evaluated by World Education Services",
-      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "ACU / ICAS / IQAS / ZAQA",
-      "value": "Member of ACU; degrees evaluated by ICAS, IQAS; Zambia Qualifications Authority listed",
       "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur",
       "regulatorCheck": "NOT CHECKED"
     }

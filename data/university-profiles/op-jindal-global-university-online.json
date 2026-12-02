@@ -158,70 +158,12 @@
   ],
   "usps": [
     {
-      "claim": "JGU states it is an Institution of Eminence, one of only four private institutions with the status.",
-      "excerpt": "JGU is 1 of the only 4 private institutions in India",
-      "source": "https://jguonline.edu.in/"
-    },
-    {
-      "claim": "JGU states it ranked first private university in India in OUTLOOK-ICARE 2024, fourth year running.",
-      "excerpt": "First & Best Private University in India",
-      "source": "https://jguonline.edu.in/"
-    },
-    {
-      "claim": "JGU states it holds AACSB International accreditation.",
-      "excerpt": "awarded the prestigious AACSB International Accreditation",
-      "source": "https://jguonline.edu.in/"
-    },
-    {
       "claim": "The MBA in Business Analytics is a one-year, 72-credit programme in four terms.",
       "excerpt": "The year is divided into four terms",
       "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
     }
   ],
-  "recognitions": [
-    {
-      "name": "Institution of Eminence",
-      "value": "Institution of Eminence, Ministry of Education",
-      "source": "https://jguonline.edu.in/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "AACSB",
-      "value": "AACSB International accreditation (university statement)",
-      "source": "https://jguonline.edu.in/program/mba-in-business-analytics",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "DASCA",
-      "value": "MBA in Business Analytics accredited by the Data Science Council of America (university statement)",
-      "source": "https://jguonline.edu.in/program/mba-in-business-analytics",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "QS",
-      "value": "No.1 Private University in India, QS World University Rankings 2023",
-      "source": "https://jgu.edu.in/rankings-and-recognitions",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "OUTLOOK-ICARE",
-      "value": "First private university in India, 2024, fourth consecutive year",
-      "source": "https://jguonline.edu.in/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "WDSAI",
-      "value": "Programmes approved by the World Data Science & AI Initiative",
-      "source": "https://jguonline.edu.in/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "ISO",
-      "value": "ISO 14001:2015 and ISO 50001:2018",
-      "source": "https://jguonline.edu.in/",
-      "regulatorCheck": "NOT CHECKED"
-    }
-  ],
+  "recognitions": [],
   "partners": [
     {
       "name": "upGrad",
@@ -256,6 +198,11 @@
         {
           "claim": "One-year MBA in Business Analytics built for working professionals.",
           "excerpt": "This One Year MBA is built for working professionals",
+          "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+        },
+        {
+          "claim": "Curriculum runs on two verticals, business management and analytics, with core and elective courses.",
+          "excerpt": "organised along two verticals",
           "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
         },
         {

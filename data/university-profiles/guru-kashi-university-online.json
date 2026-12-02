@@ -93,12 +93,6 @@
       "value": "Portal publishes UGC commission list 2026 and programmes recognised by the Commission (PDFs)",
       "source": "https://gkuonline.in/",
       "regulatorCheck": "MATCH"
-    },
-    {
-      "name": "AIU",
-      "value": "Portal approvals page shows a letter issued by AIU",
-      "source": "https://www.gku.ac.in/about-gku/approvals-accreditations",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [],
@@ -175,8 +169,8 @@
   "reviewedOn": "2026-11-28",
   "approvedItemCount": 25,
   "copy": {
-    "intro": "Guru Kashi University is a private university at Talwandi Sabo, Bathinda. The Balaji Education Trust founded it in 2011 under a Punjab Act, and the university reports NAAC A++. Online learners use an e-learning LMS and the GKU Online mobile app.",
-    "usps": "The portal lists its online programmes as UGC entitled and publishes the commission list and recognition letters. The campus covers 100+ acres near Takht Sri Damdama Sahib.",
+    "intro": "Guru Kashi University is a private university at Talwandi Sabo, Bathinda. The Balaji Education Trust founded it in 2011 under a Punjab Act, and the university reports NAAC A++. Online learners use the GKU Online mobile app.",
+    "usps": "The portal lists its online programmes as UGC entitled and publishes the commission list and recognition letters. The university states its campus covers 100+ acres near Takht Sri Damdama Sahib.",
     "learning": "Experienced educators and industry professionals teach interactive classes using digital tools. Assessment mixes continuous work with final examinations.",
     "career": null,
     "faculty": "S. Gurlabh Singh Sidhu is Chancellor and Prof. (Dr.) J. S. Dhiman is Pro Vice Chancellor."

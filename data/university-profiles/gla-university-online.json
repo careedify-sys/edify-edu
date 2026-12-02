@@ -106,11 +106,6 @@
       "source": "https://glaonline.com/program/online-mba"
     },
     {
-      "claim": "The portal lists WES recognition for GLA Online degrees, membership of IAU and IACBE accreditation for programmes.",
-      "excerpt": "WES (World Education Services) recognizes GLA Online degrees",
-      "source": "https://glaonline.com/about-us/recognitions-accreditations"
-    },
-    {
       "claim": "The portal describes a Greater Noida industry-integrated, fully flexible campus.",
       "excerpt": "Greater Noida Industry Integrated Fully Flexible Campus",
       "source": "https://glaonline.com/about-us/overview"
@@ -132,24 +127,6 @@
     {
       "name": "AICTE",
       "value": "Portal states AICTE approval (scope not stated)",
-      "source": "https://glaonline.com/about-us/recognitions-accreditations",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "WES",
-      "value": "Portal: 'WES Approved'",
-      "source": "https://glaonline.com/about-us/recognitions-accreditations",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "IACBE",
-      "value": "Portal: programmes accredited by IACBE (USA); which programmes not stated",
-      "source": "https://glaonline.com/about-us/recognitions-accreditations",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "IAU",
-      "value": "Portal: member of IAU",
       "source": "https://glaonline.com/about-us/recognitions-accreditations",
       "regulatorCheck": "NOT CHECKED"
     }

@@ -63,7 +63,7 @@
     {
       "name": "Dr. Murugavel R",
       "designation": "Professor & HoD",
-      "qualification": "Dr. (degree not stated)",
+      "qualification": null,
       "area": "",
       "programme": "MBA",
       "source": "https://vitonline.in/mba/"
@@ -71,7 +71,7 @@
     {
       "name": "Dr. Sakthi Srinivasan K",
       "designation": "Professor",
-      "qualification": "Dr. (degree not stated)",
+      "qualification": null,
       "area": "",
       "programme": "MBA",
       "source": "https://vitonline.in/mba/"

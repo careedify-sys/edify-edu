@@ -173,7 +173,13 @@
         "value": "Online; objective / MCQ based semester-end exams and internal assessments",
         "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/"
       },
-      "careerSupport": [],
+      "careerSupport": [
+        {
+          "claim": "Semester 2 includes an internship with a viva voce.",
+          "excerpt": "Internship and Comprehensive viva voce",
+          "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/"
+        }
+      ],
       "copy": "MGU's online MBA runs 24 months across four semesters, with eight courses each semester. Students specialise in HR, Finance or Marketing, and the course includes an internship, ERP and Business Analytics, and project work in the final semester."
     }
   },

@@ -34,6 +34,11 @@
       "claim": "Student support through email and helplines.",
       "excerpt": "Dedicated Student Support through email & helplines",
       "source": "https://subhartionline.in/"
+    },
+    {
+      "claim": "The portal links its own LMS.",
+      "excerpt": "lms.subhartidde.com",
+      "source": "https://subhartionline.in/"
     }
   ],
   "careerSupport": [],
@@ -42,11 +47,6 @@
       "claim": "Experienced faculty and mentors (no names published).",
       "excerpt": "Experienced Faculty & Mentors",
       "source": "https://subhartionline.in/"
-    },
-    {
-      "claim": "The university says it ranks among the top 10% of universities in THE Impact Rankings 2026.",
-      "excerpt": "Ranked among the top 10% universities",
-      "source": "https://subharti.org/"
     }
   ],
   "recognitions": [
@@ -61,12 +61,6 @@
       "value": "NAAC 'A' Accredited",
       "source": "https://subharti.org/",
       "regulatorCheck": "MATCH"
-    },
-    {
-      "name": "THE Impact Rankings",
-      "value": "Top 10% (THE Impact Rankings 2026, university claim)",
-      "source": "https://subharti.org/",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [],

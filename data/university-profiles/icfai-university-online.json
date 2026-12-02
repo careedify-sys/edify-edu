@@ -224,18 +224,6 @@
       "value": "Home page: '#39 on Overall basis ... for its MBA Program, NIRF Ranking 2024' (as printed by the university)",
       "source": "https://online.ifheindia.org/",
       "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "SAQS (AMDISA)",
-      "value": "Accredited by SAQS",
-      "source": "https://online.ifheindia.org/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "ACU / AIU",
-      "value": "Member",
-      "source": "https://online.ifheindia.org/about-us",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [
@@ -285,7 +273,7 @@
       },
       "careerSupport": [
         {
-          "claim": "Resume, interview and networking workshops plus access to IFHE's industry network (see top-level careerSupport).",
+          "claim": "Resume, interview and networking workshops plus access to IFHE's industry network.",
           "excerpt": "we also strive to provide career and placement support services",
           "source": "https://online.ifheindia.org/career"
         }

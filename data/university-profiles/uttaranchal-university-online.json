@@ -28,7 +28,7 @@
     {
       "name": "Dr. Archana Saxena",
       "designation": "Professor",
-      "qualification": "Dr. (degree not stated)",
+      "qualification": null,
       "area": "",
       "programme": "MBA",
       "source": "https://www.onlineuu.in/faculty.php"
@@ -36,7 +36,7 @@
     {
       "name": "Dr. Sameer Dev Sharma",
       "designation": "Professor",
-      "qualification": "Dr. (degree not stated)",
+      "qualification": null,
       "area": "",
       "programme": "MBA",
       "source": "https://www.onlineuu.in/faculty.php"
@@ -44,7 +44,7 @@
     {
       "name": "Dr. Shailesh Chamola",
       "designation": "Professor",
-      "qualification": "Dr. (degree not stated)",
+      "qualification": null,
       "area": "",
       "programme": "MBA",
       "source": "https://www.onlineuu.in/faculty.php"
@@ -52,7 +52,7 @@
     {
       "name": "Dr. Megha Aggarwal",
       "designation": "Professor",
-      "qualification": "Dr. (degree not stated)",
+      "qualification": null,
       "area": "",
       "programme": "MBA",
       "source": "https://www.onlineuu.in/faculty.php"
@@ -60,7 +60,7 @@
     {
       "name": "Dr. Farman Ali",
       "designation": "Associate Professor",
-      "qualification": "Dr. (degree not stated)",
+      "qualification": null,
       "area": "",
       "programme": "MBA",
       "source": "https://www.onlineuu.in/faculty.php"
@@ -68,7 +68,7 @@
     {
       "name": "Dr. Ishteyaaq Ahmad",
       "designation": "Associate Professor",
-      "qualification": "Dr. (degree not stated)",
+      "qualification": null,
       "area": "",
       "programme": "MBA",
       "source": "https://www.onlineuu.in/faculty.php"
@@ -76,7 +76,7 @@
     {
       "name": "Dr. Saurabh Pratap Singh Rathore",
       "designation": "Associate Professor",
-      "qualification": "Dr. (degree not stated)",
+      "qualification": null,
       "area": "",
       "programme": "MBA",
       "source": "https://www.onlineuu.in/faculty.php"
@@ -84,7 +84,7 @@
     {
       "name": "Dr. Anil Singh Chauhan",
       "designation": "Director & Professor (BBA, BCA & BA)",
-      "qualification": "Dr. (degree not stated)",
+      "qualification": null,
       "area": "",
       "programme": "centre",
       "source": "https://www.onlineuu.in/faculty.php"

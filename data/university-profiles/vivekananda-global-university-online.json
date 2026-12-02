@@ -188,18 +188,6 @@
       "value": "AICTE Approved (portal)",
       "source": "https://onlinevgu.com/about",
       "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "WES",
-      "value": "WES Canada recognised (portal claim)",
-      "source": "https://onlinevgu.com/about",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "AIU",
-      "value": "AIU member (portal claim)",
-      "source": "https://onlinevgu.com/about",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [
@@ -219,7 +207,7 @@
       "pageUrl": "https://onlinevgu.com/programs/online-mba",
       "highlights": [
         {
-          "claim": "Choose from 12 specialisations, including MBA-DFAA (Digital Finance and Accounting Analytics), HRM, Finance, Marketing, Digital Marketing, Agri Business and IT Management (list per the prior verify sheet).",
+          "claim": "Choose from 12 specialisations, including MBA-DFAA (Digital Finance and Accounting Analytics), HRM, Finance, Marketing, Digital Marketing, Agri Business and IT Management.",
           "excerpt": "Choose from 12 specialisations",
           "source": "https://onlinevgu.com/programs/online-mba"
         },

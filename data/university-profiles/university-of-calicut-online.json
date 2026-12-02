@@ -58,12 +58,6 @@
       "value": "University category 89th position, 2024 (university's own table)",
       "source": "https://uoc.ac.in/index.php/about/ranking-and-accreditation",
       "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "QS",
-      "value": "QS Asia University Rank 601-620, 2025 (university's own table; Asia, not World)",
-      "source": "https://uoc.ac.in/index.php/about/ranking-and-accreditation",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [],
@@ -77,7 +71,7 @@
           "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/09/MBAProspectusfinal.pdf"
         },
         {
-          "claim": "Intake up to 500 (prospectus, per the prior verify sheet).",
+          "claim": "Intake up to 500.",
           "excerpt": "Intake up to 500",
           "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/09/MBAProspectusfinal.pdf"
         }

@@ -63,44 +63,11 @@
     }
   ],
   "careerSupport": [],
-  "usps": [
-    {
-      "claim": "Ranked 17th among Indian universities in NIRF 2025 (University category), per the university's own page.",
-      "excerpt": "ranked 17th among Indian Universities",
-      "source": "https://kiit.ac.in/about/ranking-recognition/"
-    },
-    {
-      "claim": "Placed at rank 294 in QS World University Rankings: Asia 2026 (Asia ranking, not World).",
-      "excerpt": "placed in the rank of 294 in QS World University Rankings: Asia 2026",
-      "source": "https://kiit.ac.in/about/ranking-recognition/"
-    },
-    {
-      "claim": "In the 501-550 band of Times Higher Education World University Ranking 2027.",
-      "excerpt": "retaining its position in the cohort of 501-550",
-      "source": "https://kiit.ac.in/about/ranking-recognition/"
-    },
-    {
-      "claim": "Ranked 184th in THE Asia University Rankings 2025.",
-      "excerpt": "184th in Asia in the Times Higher Education (THE) Asia University Rankings 2025",
-      "source": "https://kiit.ac.in/about/ranking-recognition/"
-    }
-  ],
+  "usps": [],
   "recognitions": [
     {
       "name": "NIRF",
       "value": "17th, University category, 2025 (university's own claim)",
-      "source": "https://kiit.ac.in/about/ranking-recognition/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "QS",
-      "value": "QS World University Rankings: Asia 2026, rank 294",
-      "source": "https://kiit.ac.in/about/ranking-recognition/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "THE",
-      "value": "World University Ranking 2027 band 501-550; Asia 2025 rank 184",
       "source": "https://kiit.ac.in/about/ranking-recognition/",
       "regulatorCheck": "NOT CHECKED"
     }

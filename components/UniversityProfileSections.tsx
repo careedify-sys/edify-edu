@@ -39,7 +39,9 @@ export function SourcesNote({ checkedOnText, domains, className = 'text-xs text-
   )
 }
 
-export function UniversityProfileSections({ profile: p, name }: { profile: ResolvedUniversityProfile; name: string }) {
+// hasNaacBadge: true only when ApprovalBadges prints a NAAC pill on this page, so
+// the recognitions note never points at a grade that is not there (QA 2026-12-02).
+export function UniversityProfileSections({ profile: p, name, hasNaacBadge = false }: { profile: ResolvedUniversityProfile; name: string; hasNaacBadge?: boolean }) {
   const showWhy = p.usps.length > 0 || !!p.copy.intro
   return (
     <>
@@ -65,9 +67,11 @@ export function UniversityProfileSections({ profile: p, name }: { profile: Resol
           <h2 className={H2}>Career and placement support</h2>
           {p.copy.career ? <p className={P}>{p.copy.career}</p> : null}
           <ClaimList items={p.careerSupport} tone="#B8892A" />
-          <p className="text-xs text-ink-3 mt-4 mb-0">
-            Items marked &ldquo;{CLAIM_LABEL}&rdquo; are figures the university publishes about itself. edifyedu.in has not audited them.
-          </p>
+          {p.careerSupport.some(c => c.universityClaim) ? (
+            <p className="text-xs text-ink-3 mt-4 mb-0">
+              Items marked &ldquo;{CLAIM_LABEL}&rdquo; are figures the university publishes about itself. edifyedu.in has not audited them.
+            </p>
+          ) : null}
         </section>
       )}
 
@@ -104,7 +108,7 @@ export function UniversityProfileSections({ profile: p, name }: { profile: Resol
         <section className="card-lg p-6" id="recognitions-partners">
           <h2 className={H2}>Recognitions and partners</h2>
           <p className={P}>
-            As listed on the university&apos;s own website. Approvals and the NAAC grade are shown from our records at the top of this page.
+            As listed on the university&apos;s own website.{hasNaacBadge ? ' Approvals and the NAAC grade are shown from our records at the top of this page.' : ''}
           </p>
           <div className="grid sm:grid-cols-2 gap-6">
             {p.recognitions.length > 0 && (

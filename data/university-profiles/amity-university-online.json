@@ -149,7 +149,7 @@
       "source": "https://amityonline.com/"
     },
     {
-      "claim": "University states 450+ top hiring partners.",
+      "claim": "University states 450+ hiring partners.",
       "excerpt": "450+ Top hiring partners",
       "kind": "university-claim",
       "source": "https://amityonline.com/"
@@ -173,6 +173,11 @@
       "source": "https://amityonline.com/about-us"
     },
     {
+      "claim": "An AI certification is embedded in the degree.",
+      "excerpt": "Boost your skills with Certification in AI",
+      "source": "https://amityonline.com/"
+    },
+    {
       "claim": "Live industry projects with project certifications.",
       "excerpt": "Earn project certifications and build a recruiter-ready portfolio",
       "source": "https://amityonline.com/"
@@ -182,30 +187,6 @@
     {
       "name": "UGC-DEB",
       "value": "UGC-entitled online degree, equivalent to on-campus programs",
-      "source": "https://amityonline.com/master-of-business-administration-online",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "WASC",
-      "value": "Accredited by the Western Association of Schools and Colleges (WASC), per the university (exclusivity claim not verified, so not repeated)",
-      "source": "https://amityonline.com/master-of-business-administration-online",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "QAA (UK)",
-      "value": "Accredited by the UK's Quality Assurance Agency",
-      "source": "https://amityonline.com/master-of-business-administration-online",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "WES",
-      "value": "Degrees recognized by World Education Services (WES) Canada & USA",
-      "source": "https://amityonline.com/master-of-business-administration-online",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "QS",
-      "value": "QS Ranked Online MBA, top 10 in Asia Pacific, 2024",
       "source": "https://amityonline.com/master-of-business-administration-online",
       "regulatorCheck": "NOT CHECKED"
     }
@@ -434,7 +415,7 @@
   "approvedItemCount": 56,
   "copy": {
     "intro": "Amity Online is the online wing of Amity University, chaired by Mr. Ajit Chauhan. The university states a learner community of 250,000+ across 150+ countries. An AI learning companion, Prof. AMI 3.0, helps learners with assignments and doubts.",
-    "usps": "Amity leans on industry tie-ins. AI and industry certifications are built into the degree, and live industry projects earn project certifications.",
+    "usps": "Amity leans on industry tie-ins. An AI certification is embedded in the degree, and learners can earn industry credentials alongside it. Live industry projects earn project certifications.",
     "learning": "Learners study at their own pace through video lessons, visual explainers and practice exercises, with AI summaries and note tools on the platform. Orientations, meetups and convocation take place at Amity campuses across India.",
     "career": "Career services include an AI resume builder, job matching, mock interviews and 1-on-1 sessions with certified career coaches. The university states it gives 100% placement assistance and has 450+ hiring partners.",
     "faculty": "Founder President Dr. Ashok K. Chauhan heads the leadership list, and the faculty named below include Deputy Directors Dr. Coral Jasmine Barboza and Dr. Divya Bansal."

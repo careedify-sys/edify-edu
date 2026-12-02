@@ -171,11 +171,6 @@
   ],
   "usps": [
     {
-      "claim": "MAHE holds Institution of Eminence status and NAAC A++.",
-      "excerpt": "NAAC A++ rating and prestigious Institution of Eminence (IoE) recognition",
-      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
-    },
-    {
       "claim": "Online MBA integrates the IRM (UK) Level-1 Enterprise Risk Management certification.",
       "excerpt": "integrated with the Level-1 Enterprise Risk Management (ERM) certification",
       "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
@@ -184,11 +179,6 @@
       "claim": "Online MBA is designed for working professionals; portal says over 80% of learners are working professionals.",
       "excerpt": "over 80% of learners are working professionals",
       "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
-    },
-    {
-      "claim": "Degrees evaluated by WES, ICAS of Canada and IQAS.",
-      "excerpt": "Degrees Evaluated by - World Education Services",
-      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
     },
     {
       "claim": "BCom (Professional) is ACCA-accredited.",
@@ -215,26 +205,8 @@
       "regulatorCheck": "MATCH"
     },
     {
-      "name": "Institution of Eminence",
-      "value": "IoE status",
-      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
       "name": "AICTE",
       "value": "AICTE Approved Programs (portal)",
-      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "WES",
-      "value": "Degrees evaluated by World Education Services",
-      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "ICAS / IQAS",
-      "value": "Degrees evaluated by ICAS of Canada and IQAS",
       "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education",
       "regulatorCheck": "NOT CHECKED"
     }
@@ -435,7 +407,7 @@
     "intro": "MAHE, in Manipal, Karnataka, runs its online programmes through the Directorate of Online Education. Learners get recorded video lectures, interactive forums and weekend live classes on the LMS.",
     "usps": "MAHE holds a NAAC A++ grade. The portal says over 80% of its online MBA learners are working professionals, and it describes the online BCom (Professional) as ACCA-accredited.",
     "learning": "Programmes follow Learning Experience Design principles, according to the Director of Online Education, and come with Coursera access. The MBA asks for 15 to 20 hours a week across 92 credits.",
-    "career": "MAHE lists placement assistance, an AI-powered placement portal with mock interviews, and placement drives and job fairs. Learners also get over 1,700 self-paced skill modules.",
+    "career": "MAHE lists placement assistance, an AI-powered placement portal with mock interviews, and placement drives and job fairs. The university states learners also get over 1,700 self-paced skill modules.",
     "faculty": "Dr. Sharath Kumar Rao K is Vice-chancellor of MAHE, and Dr. Manojkumar Nagasampige directs its Directorate of Online Education. The faculty below come from the Manipal Institute of Management, the Manipal School of Commerce and Economics, TAPMI and other MAHE schools."
   }
 }

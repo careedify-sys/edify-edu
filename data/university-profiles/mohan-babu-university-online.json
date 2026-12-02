@@ -67,11 +67,6 @@
   ],
   "usps": [
     {
-      "claim": "Main site lists QS-IGauge Diamond band and QS I-GAUGE IOH certification 2025-26.",
-      "excerpt": "QS-IGauge: Diamond Band",
-      "source": "https://www.mbu.asia/mbu-rankings-accreditations-recognized-excellence/"
-    },
-    {
       "claim": "MBA curriculum includes Essentials of Cyber Security, Design Thinking, ESG and a capstone project.",
       "excerpt": "DESIGN THINKING FOR BUSINESS",
       "source": "https://mbuonline.asia/online-mba.html"
@@ -83,12 +78,6 @@
       "value": "Portal makes recognition claims; DEB register lists MBU online MBA 2026-27",
       "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
       "regulatorCheck": "MATCH"
-    },
-    {
-      "name": "QS I-GAUGE",
-      "value": "Diamond band; IOH certified 2025-26",
-      "source": "https://www.mbu.asia/mbu-rankings-accreditations-recognized-excellence/",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [],
@@ -258,7 +247,7 @@
   "reviewedOn": "2026-11-28",
   "approvedItemCount": 21,
   "copy": {
-    "intro": "Tirupati is home to Mohan Babu University, a private university in Andhra Pradesh. Its online programmes combine weekend live sessions with more than 400 hours of recorded video. Exams are proctored online with AI-powered live monitoring.",
+    "intro": "Tirupati is home to Mohan Babu University, a private university in Andhra Pradesh. The university states its online programmes combine weekend live sessions with more than 400 hours of recorded video. Exams are proctored online with AI-powered live monitoring.",
     "usps": null,
     "learning": "Course material, assignments and university notices all sit on the LMS. MBA teaching adds case studies, simulations and industry-driven projects.",
     "career": "The portal lists academic guidance and career counselling among its student support services. MBA students also take an Aptitude Training course in semester one.",

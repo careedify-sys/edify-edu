@@ -62,11 +62,6 @@
       "source": "https://www.luonlineeducation.in/"
     },
     {
-      "claim": "Students visit the campus once per six-month semester for a pen-and-paper semester exam.",
-      "excerpt": "come to the campus only once for the semester examination",
-      "source": "https://www.luonlineeducation.in/"
-    },
-    {
       "claim": "An induction programme is held for the July 2026 batch.",
       "excerpt": "Induction Program July 2026",
       "source": "https://www.luonlineeducation.in/"
@@ -116,7 +111,7 @@
       "pageUrl": "https://www.luonlineeducation.in/Photo/Syllabus/MBA%20COURSE%20STRUCTURE.pdf",
       "highlights": [
         {
-          "claim": "2026-27 structure has three specialisation groups (Financial Management, Marketing, Human Resource) and students pick one in Semester III (per the prior verify sheet's read of the PDF).",
+          "claim": "2026-27 structure has three specialisation groups (Financial Management, Marketing, Human Resource) and students pick one in Semester III.",
           "excerpt": "ANY ONE SPECIALISATION",
           "source": "https://www.luonlineeducation.in/Photo/Syllabus/MBA%20COURSE%20STRUCTURE.pdf"
         }
@@ -231,7 +226,7 @@
   "copy": {
     "intro": "The University of Lucknow, a state university with a NAAC A++ grade, dates its establishment to late 1920. Its online programmes, run by LUCODE, cover B.Com, BBA, M.Com, MBA, several MA subjects and MSW.",
     "usps": "The university's main claim is equivalence: online degrees count the same as its regular ones. It aims the programmes at students who cannot join a regular course or attend campus often.",
-    "learning": "Material, PDFs and videos are all online, and mentors answer queries online too. The syllabus matches the regular programmes at six subjects per semester, with one campus visit per semester for the written exam.",
+    "learning": "Material, PDFs and videos are all online, and mentors answer queries online too. The syllabus matches the regular programmes at six subjects per semester.",
     "career": null,
     "faculty": "Smt. Anandiben Patel is Chancellor and Prof. Jai Prakash Saini is Vice-Chancellor. Prof. Piyush Bhargava directs LUCODE, with Prof. Geetika Tandon Kapoor as deputy director."
   }

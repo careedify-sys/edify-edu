@@ -498,7 +498,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
 
               {/* Official-site profile: USPs, learning, career support, faculty,
                   recognitions (data/university-profiles/). Nothing without a file. */}
-              {profile && <UniversityProfileSections profile={profile} name={cleanName} />}
+              {profile && <UniversityProfileSections profile={profile} name={cleanName} hasNaacBadge={!!u.naac && u.naac !== 'NA'} />}
 
               {/* Our video review (lib/videos.ts) */}
               <UniversityVideo ids={[u.id]} pageUrl={`https://edifyedu.in/universities/${u.id}`} />

@@ -140,11 +140,6 @@
       "source": "https://degrees.srmonline.in/online-mba-srm"
     },
     {
-      "claim": "The university describes the MBA as WES-recognised.",
-      "excerpt": "WES-recognized Online MBA Degree",
-      "source": "https://degrees.srmonline.in/online-mba-srm"
-    },
-    {
       "claim": "UGC-entitled with an AICTE-approved curriculum (university wording).",
       "excerpt": "UGC-Entitled & AICTE-Approved Degree",
       "source": "https://degrees.srmonline.in/online-mba-srm"
@@ -166,12 +161,6 @@
       "name": "AICTE",
       "value": "'Recognized by AICTE and UGC entitled' (portal wording)",
       "source": "https://www.srmonline.in/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "WES",
-      "value": "WES-recognised online MBA (university claim)",
-      "source": "https://degrees.srmonline.in/online-mba-srm",
       "regulatorCheck": "NOT CHECKED"
     },
     {

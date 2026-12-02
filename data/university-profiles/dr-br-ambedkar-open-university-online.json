@@ -161,18 +161,6 @@
       "value": "Home page says NAAC accredited with 'A' Grade. NAAC list (as on 14-08-2025): A, cycle 1, CGPA 3.12, declared 02-08-2023",
       "source": "https://www.braou.ac.in/",
       "regulatorCheck": "MATCH"
-    },
-    {
-      "name": "NCTE",
-      "value": "Listed under accreditations on the home page (detail not read)",
-      "source": "https://www.braou.ac.in/accreditationViewMoreData?type=NCTE",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "RCI",
-      "value": "Listed under accreditations on the home page (detail not read)",
-      "source": "https://www.braou.ac.in/accreditationViewMoreData?type=RCI",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [

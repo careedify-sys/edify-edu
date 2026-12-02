@@ -42,14 +42,7 @@
       "source": "https://ace.snu.edu.in/mba-online-admission/"
     }
   ],
-  "careerSupport": [
-    {
-      "claim": "Graduates gain alumni status of Shiv Nadar Institution of Eminence.",
-      "excerpt": "Gain the coveted alumni status of Shiv Nadar Institute of Eminence",
-      "kind": "service",
-      "source": "https://ace.snu.edu.in/mba-online-admission/"
-    }
-  ],
+  "careerSupport": [],
   "usps": [
     {
       "claim": "Two-year MBA in online mode with a campus residency, designed for working professionals.",
@@ -66,21 +59,9 @@
       "claim": "Curriculum emphasises digital transformation, entrepreneurship and business strategy.",
       "excerpt": "skills for managing digital transformation, entrepreneurship, and business strategy",
       "source": "https://ace.snu.edu.in/mba-online-admission/"
-    },
-    {
-      "claim": "Shiv Nadar states it became the youngest university recognised as an Institution of Eminence (3 Aug 2022).",
-      "excerpt": "became the youngest university to be recognized as an Institution of Eminence",
-      "source": "https://snu.edu.in/home/"
     }
   ],
-  "recognitions": [
-    {
-      "name": "Institution of Eminence",
-      "value": "Recognised by the Ministry of Education, 3 August 2022",
-      "source": "https://snu.edu.in/home/",
-      "regulatorCheck": "NOT CHECKED"
-    }
-  ],
+  "recognitions": [],
   "partners": [],
   "programmes": {
     "MBA": {

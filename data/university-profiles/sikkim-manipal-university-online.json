@@ -159,11 +159,6 @@
       "source": "https://www.smu.edu.in/about-sikkim-manipal-university.php"
     },
     {
-      "claim": "Degrees evaluated by World Education Services (WES).",
-      "excerpt": "Degrees Evaluated by - World Education Services",
-      "source": "https://www.onlinemanipal.com/institution/sikkim-manipal-university"
-    },
-    {
       "claim": "Flexible completion: the two-year MBA can be finished at the learner's pace within a maximum of 4 years.",
       "excerpt": "complete the degree at their own pace in a maximum of 4 years",
       "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
@@ -181,12 +176,6 @@
       "value": "A+",
       "source": "https://www.onlinemanipal.com/institution/sikkim-manipal-university",
       "regulatorCheck": "MATCH"
-    },
-    {
-      "name": "WES",
-      "value": "Degrees evaluated by World Education Services",
-      "source": "https://www.onlinemanipal.com/institution/sikkim-manipal-university",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [],

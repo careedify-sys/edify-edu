@@ -75,11 +75,6 @@
       "source": "https://niuonline.edu.in/programme-detail/mba/"
     },
     {
-      "claim": "Memberships and recognitions listed: United Nations Academic Impact, WES, NAAC, AACSB Business Education Alliance.",
-      "excerpt": "AACSB Business Education Alliance",
-      "source": "https://niuonline.edu.in/"
-    },
-    {
       "claim": "NAAC A+ with 3.44 in the first cycle.",
       "excerpt": "3.44 out of 4 with Grade A+ in its first NAAC accreditation cycle",
       "source": "https://niu.edu.in/"
@@ -112,24 +107,6 @@
       "value": "A+, 3.44, first cycle",
       "source": "https://niu.edu.in/",
       "regulatorCheck": "MATCH"
-    },
-    {
-      "name": "WES",
-      "value": "Listed under Memberships/Recognition & Approvals",
-      "source": "https://niuonline.edu.in/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "AACSB",
-      "value": "AACSB Business Education Alliance (membership, not accreditation)",
-      "source": "https://niuonline.edu.in/",
-      "regulatorCheck": "NOT CHECKED"
-    },
-    {
-      "name": "UNAI",
-      "value": "United Nations Academic Impact membership",
-      "source": "https://niuonline.edu.in/",
-      "regulatorCheck": "NOT CHECKED"
     }
   ],
   "partners": [],

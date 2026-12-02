@@ -21,6 +21,7 @@
 // fix, not a silent feature.
 import fs from 'fs'
 import path from 'path'
+import { getUniversityById } from './data'
 
 // ── Raw schema (what the scraper and reviewer write) ──────────────────────────
 
@@ -100,12 +101,37 @@ const FEE_RE = /₹|\bRs\.?\s*\d|\bINR\s*\d|\d\s*(?:lakhs?|lacs?|L)\b|\bfees?\b|
 // Three or more characters before the dot so "B.Com" and "M.Com" are not domains.
 const URL_RE = /https?:\/\/|www\.|\b[a-z0-9-]{3,}\.(?:com|in|edu|org|net)(?:\.in)?\b/i
 // House style.
-const EM_DASH_RE = /\u2014/
+const EM_DASH_RE = /[\u2013\u2014]/
 const FILLER_RE = /\b(delve|comprehensive|testament|pivotal|landscape|navigate|robust|holistic|seamless|synergy|unlock|showcase|journey|realm)\b|in today's rapidly evolving|it is important to note|in conclusion/i
 // NAAC, NIRF and UGC-DEB already render from lib/data.ts (the Supabase-checked
 // record) in ApprovalBadges. A second, scraped copy on the same page can only
 // disagree with it, so those recognitions are never rendered from here.
-const REGULATOR_NAME_RE = /\b(NAAC|NIRF|UGC|DEB)\b/i
+const REGULATOR_NAME_RE = /\b(AICTE|NAAC|NIRF|UGC|DEB)\b/i
+// Rankings and accreditor or recognition-body names, in ANY rendered text. QA
+// (audits/qa/2026-12-02-profile-enrichment-premerge.md) found 31 universities
+// rendering QS, THE, AACSB, WASC, IoE, NIRF, Outlook-ICARE, I-Gauge, WES and
+// IACBE claims that no regulator check confirmed. Acronyms are case-sensitive so
+// "the", "outlook" and "Ambala" do not match; checked against all 103 files.
+const RANK_RE = /\b(QS|THE|AACSB|WASC|AMBA|EQUIS|NIRF|IoE|ICARE|ACBSP|IACBE|WES|Outlook|OUTLOOK)\b|Times Higher|Institution of Eminence|I-?Gauge|\b[Rr]ank(?:s|ed|ings?)?\b|\bNo\.?\s?1\b/
+// Superlatives (house style), salary claims and internal reviewer notes.
+const TOP_BEST_RE = /\b(top|best)\b/i
+const SALARY_RE = /\b(salar(?:y|ies)|hikes?)\b/i
+const REVIEWER_NOTE_RE = /verify sheet|\bnot opened\b|\bnot read\b|\btitle only\b|\bsee top-level\b|\basterisk(?:ed)?\b|\bnot repeated\b|\bnot verified\b|\bper the (?:prior|earlier)\b|\bnot World\b|\bNOC linked\b|\bdegree not stated\b/i
+// A NAAC grade token next to "NAAC" (either order).
+const NAAC_GRADE_AFTER = /NAAC[^.;]{0,30}?(?<![\w+])(A\+\+|A\+|A|B\+\+|B\+|B|C)(?![\w+])/g
+const NAAC_GRADE_BEFORE = /(?<![\w+])(A\+\+|A\+|B\+\+|B\+)(?![\w+])[^.;]{0,30}?NAAC/g
+// A marketing count in copy prose ("450+ partners", "over 1,700 modules") must
+// carry an attribution in the same sentence. QA found six stated as plain fact.
+// "10+2" is an eligibility, not a count; durations ("over 24 months") are not
+// counts either. Percentages are left out: most are assessment weightings.
+const COPY_COUNT_RE = /\d[\d,]*\s?\+(?!\s?\d)|\b(?:over|more than)\s+\d[\d,]*(?![\d,])(?!\s*(?:months?|weeks?|days?|semesters?)\b)/i
+const ATTRIBUTION_RE = /\b(?:states?|stated|says?|said|reports?|claims?|advertises|lists|describes|cites|puts|account|count|according|calls|pitches|points)\b/i
+
+// The university's NAAC grade in lib/data.ts, set for the duration of one
+// validateUniversityProfile call. Profile text may state a NAAC grade only when
+// it equals this; with none on record, profile text may not mention NAAC at all,
+// because the approvals block on the same page shows no grade (QA section 5).
+let recordNaac: string | null = null
 
 export type ProfileProblem = { path: string; reason: string }
 
@@ -118,6 +144,28 @@ function textProblem(t: string): string | null {
   if (URL_RE.test(t)) return 'contains a URL or domain'
   if (EM_DASH_RE.test(t)) return 'contains an em dash'
   if (FILLER_RE.test(t)) return 'contains a house-style filler word'
+  if (RANK_RE.test(t)) return 'mentions a ranking or an accreditor (QS, THE, AACSB, NIRF, IoE, WES, rank, No. 1 ...)'
+  if (TOP_BEST_RE.test(t)) return 'uses top/best wording'
+  if (SALARY_RE.test(t)) return 'mentions salary or a hike'
+  if (REVIEWER_NOTE_RE.test(t)) return 'contains an internal reviewer note'
+  return naacProblem(t)
+}
+
+function naacProblem(t: string): string | null {
+  if (!/\bNAAC\b/i.test(t)) return null
+  if (!recordNaac) return 'mentions NAAC but lib/data.ts has no NAAC grade for this university'
+  const grades = [...t.matchAll(NAAC_GRADE_AFTER), ...t.matchAll(NAAC_GRADE_BEFORE)].map(m => m[1])
+  const wrong = grades.find(g => g !== recordNaac)
+  return wrong ? `states NAAC ${wrong} but lib/data.ts has ${recordNaac}` : null
+}
+
+/** Copy prose: the text rules, plus every marketing count must be attributed. */
+function copyProblem(t: string): string | null {
+  const bad = textProblem(t)
+  if (bad) return bad
+  for (const sentence of t.split(/(?<=[.!?])\s+/)) {
+    if (COPY_COUNT_RE.test(sentence) && !ATTRIBUTION_RE.test(sentence)) return `count without "the university states" attribution: "${sentence.slice(0, 80)}"`
+  }
   return null
 }
 
@@ -189,7 +237,8 @@ function people(list: unknown, at: string, problems: ProfileProblem[]): Resolved
  * and every problem found. The check script fails on any problem; the loader
  * renders the cleaned profile and logs the problems.
  */
-export function validateUniversityProfile(raw: unknown, expectedId?: string): { profile: ResolvedUniversityProfile | null; problems: ProfileProblem[] } {
+export function validateUniversityProfile(raw: unknown, expectedId?: string, ctx: { naac?: string | null } = {}): { profile: ResolvedUniversityProfile | null; problems: ProfileProblem[] } {
+  recordNaac = ctx.naac || null
   const problems: ProfileProblem[] = []
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return { profile: null, problems: [{ path: '$', reason: 'not an object' }] }
   const r = raw as RawUniversityProfile
@@ -220,9 +269,11 @@ export function validateUniversityProfile(raw: unknown, expectedId?: string): { 
     const name = clean(it?.name)
     if (!name) { problems.push({ path: p, reason: 'empty name' }); return }
     if (!isSource(it?.source)) { problems.push({ path: p, reason: 'no source URL' }); return }
-    if (it?.regulatorCheck === 'DIFFERS') { problems.push({ path: p, reason: 'regulatorCheck is DIFFERS' }); return }
-    // Not a problem: rendered from lib/data.ts instead (see REGULATOR_NAME_RE).
+    // AICTE, NAAC, NIRF and UGC-DEB render from lib/data.ts (ApprovalBadges), never from here.
     if (REGULATOR_NAME_RE.test(name)) return
+    // Anything else renders only when a regulator check confirmed it. QA found
+    // all 114 rendered rows were NOT CHECKED, so the list was unconfirmed.
+    if (it?.regulatorCheck !== 'MATCH') { problems.push({ path: p, reason: `regulatorCheck is ${it?.regulatorCheck ?? 'missing'}, not MATCH` }); return }
     const value = clean(it?.value)
     const bad = [name, value].map(v => (v ? textProblem(v) : null)).find(Boolean)
     if (bad) { problems.push({ path: p, reason: bad }); return }
@@ -253,7 +304,7 @@ export function validateUniversityProfile(raw: unknown, expectedId?: string): { 
     if (pr?.copy != null && typeof pr.copy !== 'string') problems.push({ path: `${at}.copy`, reason: 'not a string or null' })
     else {
       const t = clean(pr?.copy)
-      const bad = t ? textProblem(t) : null
+      const bad = t ? copyProblem(t) : null
       if (bad) problems.push({ path: `${at}.copy`, reason: bad })
       else progCopy = t
     }
@@ -273,7 +324,7 @@ export function validateUniversityProfile(raw: unknown, expectedId?: string): { 
     else for (const k of Object.keys(copy) as (keyof ResolvedCopy)[]) {
       const t = clean(r.copy[k])
       if (!t) continue
-      const bad = textProblem(t)
+      const bad = copyProblem(t)
       if (bad) { problems.push({ path: `copy.${k}`, reason: bad }); continue }
       copy[k] = t
     }
@@ -322,7 +373,7 @@ export function getUniversityProfile(id: string): ResolvedUniversityProfile | nu
     // page-content files in scripts/check-page-content-json.mjs).
     throw new Error(`university-profiles: ${id}.json is not valid JSON: ${err instanceof Error ? err.message : err}`)
   }
-  const { profile, problems } = validateUniversityProfile(raw, id)
+  const { profile, problems } = validateUniversityProfile(raw, id, { naac: getUniversityById(id)?.naac ?? null })
   if (problems.length) {
     console.warn(`[university-profiles] ${id}.json: ${problems.length} item(s) dropped or invalid: ${problems.map(p => `${p.path} (${p.reason})`).join('; ')}`)
   }
