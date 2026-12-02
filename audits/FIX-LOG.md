@@ -429,6 +429,10 @@ Branch fix/b3-batch-27 from origin/main 2ed4d8e. No title, seoTitle, h1Title or 
   main title and meta through
   applyHeadPin in the university, MBA hub and MBA spec generateMetadata. Same pattern as bba-fee-title-freeze.ts.
   The heads keep the old figures until Rishi answers C04-Q2 (ARKA) and C04-Q5.
+- **/fees title count (found at the integ merge head diff):** /fees counts universities with feeMin > 0 in its
+  title and H1. Setting DAVV, Banasthali and GJUST feeMin to 0 moved that frozen count (125 to 122 on integ), and
+  the 17-university head diff did not cover /fees. c04HeadFeeMin in lib/seo/c04-head-pins.ts feeds their pre-C04
+  feeMin to that count only; the table and body use the corrected data (C04-Q5).
 - **Unchanged on purpose:** IIIT Bangalore (Q44), OP Jindal NAAC (Q42), MATS (Q87), DDU and Mody beyond forWho (sheets
   BLOCKED), NIRF everywhere, NAAC end dates, titles, metas on indexed pages.
 

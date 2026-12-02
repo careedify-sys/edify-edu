@@ -7,6 +7,7 @@ import { naacPhrase, programmeEmiFrom } from '@/lib/seo/display-guards'
 import { getUniversityById, type Program } from '@/lib/data'
 import { getExactFee, formatExactFeeShort, formatExactFeeDetail, isLabelledFee, type ExactFee } from '@/lib/fees'
 import { headView, headFeeMin } from '@/lib/seo/c05-head-freeze'
+import { c04HeadFeeMin } from '@/lib/seo/c04-head-pins'
 
 const BASE = 'https://edifyedu.in'
 const year = new Date().getFullYear()
@@ -93,7 +94,7 @@ const labelledOnly = feesData.filter(u => feeCells[u.id].notTotal).length
 // c05 head freeze (2026-11-28, lib/seo/c05-head-freeze.ts): the title, H1 and head
 // descriptions count rows as they stood before c05, until Rishi allows a head change.
 // The lede and schema below keep the live count.
-const pricedHead = feesData.filter(u => typeof u.feeMin === 'number' && headFeeMin(u.id, u.feeMin) > 0)
+const pricedHead = feesData.filter(u => typeof u.feeMin === 'number' && headFeeMin(u.id, c04HeadFeeMin(u.id, u.feeMin)) > 0)
 const publishedHead = feesData.filter(row => {
   const u = headView(getUniversityById(row.id))
   if (!u) return false
