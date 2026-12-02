@@ -1,5 +1,42 @@
 # Fix log
 
+## 2026-12-02 · Hub template follow-up: QA advisories A1-A5 (branch fix/hub-template-followup from integ 5864faed, local only, not pushed)
+
+- **Why:** QA of the hub template fixes (audits/qa/2026-12-02-hub-template-audit-premerge.md) passed with five
+  advisories: three metas still said the fee was on request over a printed fee table, the counsellor-only filter missed
+  answers with initials in the university name, 20 hub JSONs claimed the fee "is verified case by case", llms.txt kept
+  6 bare URL lines, and 9 MBA hubs rendered 10 empty FAQ buttons. No fee, title, rank, grade or eligibility changed.
+  Head diff against the 5864faed build (heads-hubfix.json): 2,265 pages, 0 title, 0 robots, 0 canonical changes,
+  3 description changes (the A1 pages, listed below).
+- **A1, meta fee phrase:** `bodyPrintsFee` read only getExactFee(), but FeeBreakdown renders the dated FeePlanTable
+  whenever getFeePlans() has rows. New lib/fee-plans.ts `hubBodyPrintsFee(u, program)` checks both, and the MBA, BBA,
+  BCA, MCA and generic hub metas use it. " Fee on request from our counsellor." is gone from the 3 pages that print
+  their own fee table: Maharishi Markandeshwar MBA, Mizoram MBA, SGT MBA. No other meta moved.
+- **A2, abbreviation-safe splitter:** isCounsellorOnlyAnswer split at every ". ", so "offered by B.S. Abdur Rahman
+  ..." became two sentences and the second matched no deferral pattern. The splitter now ignores a full stop after a
+  single capital or a title (Dr, Mr, Prof, St, Ltd and others). Not splitting can only keep an item, never drop one.
+  The placement-support item left 9 hubs: the 8 QA named (BSA Crescent MBA; DBAOU BCA, MBA, MCA; Dr MGR MBA; D.Y. Patil
+  BBA, BCA; O.P. Jindal MBA) plus Dr D.Y. Patil Vidyapeeth MCA, the same defect. New self-test
+  scripts/check-faq-filters.mts (in the hook) replays those 8 real answers plus 3 fact-carrying controls; it fails 8 of
+  8 against the old splitter.
+- **A3, "verified case by case":** an unbacked verification claim in the TL;DR and the fee FAQ of 20 hub JSONs
+  (19 rendered hubs plus GLS B.Com, which is not prerendered). TL;DR now "For the current fee and EMI options, speak
+  with our counsellor."; the fee answer now opens with the template's own status line ("The fee for the current intake
+  is not published on this page yet.") then the counsellor line. None of the 20 hubs prints a fee
+  (hubBodyPrintsFee false for all), so the status is true, and the item keeps its place as a status, as the 2 Dec
+  entry decided. No fee figure touched.
+- **A4, llms.txt:** the 5 press lines and the "Platform URL" line are Markdown links. URL set identical (61 URLs,
+  diff empty); 0 bare URL lines remain.
+- **A5, empty FAQ buttons:** the 10 MBA content JSONs for AMU, Andhra, Anna, BITS WILP, Devi Ahilya, Jamia Hamdard,
+  Mahatma Gandhi, Shiv Nadar, SRM Sikkim and Madras store FAQs as {q, a}, not the schema's {question, answer}, so both
+  fields arrived undefined. Those 100 answers are not fact-checked (NIRF ranks, DEB claims, and check-hub-fee-text
+  only reads question/answer items), so they are NOT surfaced. UniProgramBody drops any item without a question or an
+  answer, renders no FAQ block and no "FAQs" nav link when none is left. The 9 rendered hubs (Devi Ahilya's FAQ is the
+  mode-unconfirmed set) go from 10 empty buttons to no FAQ block; no hub had an FAQPage from them. Surfacing them needs
+  a fact-check of each answer first.
+- **Checks:** npm run build exit 0. Scan of all 336 prerendered hubs: 0 empty FAQ questions, 0 counsellor-only answers
+  (8 named gone), 0 "case by case", 2,258 ld+json blocks all parse.
+
 ## 2026-12-02 · Hub template fixes from the SEO, GEO and Lighthouse hub audits (branch fix/hub-template-audit, local only, not pushed)
 
 - **Why:** three audits of the integ hub build (audits/seo-hub-technical-2026-12-02.md, audits/geo-hub-citability-2026-12-02.md,

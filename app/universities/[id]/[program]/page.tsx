@@ -15,6 +15,7 @@ import type { Program, ProgramDetail } from '@/lib/data'
 import UniProgramBody from '@/components/UniProgramBody'
 import { getTitleName, getShortTitleName, clampTitle, clampTitleFeeLed, clampDescription } from '@/lib/seo-title'
 import { getExactFee, formatExactFeeShort } from '@/lib/fees'
+import { hubBodyPrintsFee } from '@/lib/fee-plans'
 import { shouldIndexProgrammeHub } from '@/lib/seo/should-index'
 import { getProgramSchemaOffer, getProgramSchemaFeeFragment } from '@/lib/seo/program-schema'
 import { pageKeywords } from '@/lib/page-keywords'
@@ -97,7 +98,7 @@ export async function generateMetadata(
   // prints none. Titles are untouched (Rishi, 2 Dec 2026: a false claim may
   // leave a description; titles stay frozen).
   const debTail = bodyDebBasis(u.id, program)?.metaSentence ?? 'UGC-DEB approved.'
-  const bodyPrintsFee = !!formatExactFeeShort(getExactFee(uReal, program))
+  const bodyPrintsFee = hubBodyPrintsFee(uReal, program)
   const specSeg = specCount > 0 ? `, ${specCount}+ specialisations` : ''
   let description = feeTok
     ? `${titleName} Online ${program} ${year}: ${feeTok} fees${specSeg}${naacSegment(u.naac)}${nirfStr}. ${debTail} See honest review and syllabus.`

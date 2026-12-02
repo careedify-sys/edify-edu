@@ -15,6 +15,7 @@ import { nirfForProgramme } from '@/lib/data-slim'
 import type { ProgramDetail } from '@/lib/data'
 import { getTitleName, getShortTitleName, clampTitle, clampTitleFeeLed, clampDescription } from '@/lib/seo-title'
 import { getExactFee, formatExactFeeShort } from '@/lib/fees'
+import { hubBodyPrintsFee } from '@/lib/fee-plans'
 import { shouldIndexProgrammeHub } from '@/lib/seo/should-index'
 import { getProgramSchemaOffer, getProgramSchemaFeeFragment } from '@/lib/seo/program-schema'
 import { getMasterSyllabus } from '@/lib/content'
@@ -74,7 +75,7 @@ export async function generateMetadata(
   // prints none. Titles are untouched (Rishi, 2 Dec 2026: a false claim may
   // leave a description; titles stay frozen).
   const debTail = bodyDebBasis(u.id, 'MCA')?.metaSentence ?? 'UGC-DEB approved.'
-  const bodyPrintsFee = !!formatExactFeeShort(getExactFee(uReal, 'MCA'))
+  const bodyPrintsFee = hubBodyPrintsFee(uReal, 'MCA')
   const baseDescription = clampDescription(syllabus?.metaDesc || (feeTok
     ? `${titleName} ${onlinePrefix(u.id)}MCA ${year}: ${feeTok} fees${specCount > 0 ? `, ${specCount}+ specialisations` : ''}${naacSegment(u.naac)}${nirfStr}. ${debTail} Check syllabus and eligibility free.`
     : `${titleName} ${onlinePrefix(u.id)}MCA ${year}${specCount > 0 ? `: ${specCount}+ specialisations` : ''}${naacSegment(u.naac)}${nirfStr}.${bodyPrintsFee ? '' : ' Fee on request from our counsellor.'} ${debTail}`))

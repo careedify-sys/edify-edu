@@ -26,9 +26,22 @@ const NO_FACT_SENTENCE: readonly RegExp[] = [
   /^emi options are confirmed once the university publishes\b/i,
 ]
 
+// A full stop after an initial or a title does not end a sentence. Splitting
+// there turned "Our counsellor can confirm ... offered by B.S. Abdur Rahman"
+// into two sentences, the second matched no pattern, and 8 counsellor-only
+// answers survived (hub template QA A2, 2026-12-02: B.S., Dr., D.Y., O.P.).
+// Not splitting can only keep an item, never drop one, so a missed sentence
+// end is the safe failure.
+const SENTENCE_SPLIT = /(?<!\b(?:[A-Z]|Dr|Mr|Mrs|Ms|Prof|St|Sr|Jr|Ltd|Pvt|Co|No|Nos|Govt|Univ|Inst|Dept|vs|etc)\.)(?<=[.!?])\s+/
+
+/** The answer cut into sentences, abbreviation-safe (exported for the self-test). */
+export function splitAnswerSentences(answer: string | undefined): string[] {
+  return (answer ?? '').split(SENTENCE_SPLIT).map(s => s.trim()).filter(Boolean)
+}
+
 /** True when no sentence of the answer states a fact (see the header). */
 export function isCounsellorOnlyAnswer(answer: string | undefined): boolean {
-  const sentences = (answer ?? '').split(/(?<=[.!?])\s+/).map(s => s.trim()).filter(Boolean)
+  const sentences = splitAnswerSentences(answer)
   return sentences.length > 0 && sentences.every(s => NO_FACT_SENTENCE.some(r => r.test(s)))
 }
 

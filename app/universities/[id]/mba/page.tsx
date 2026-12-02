@@ -17,6 +17,7 @@ import { nirfForProgramme } from '@/lib/data-slim'
 import type { ProgramDetail } from '@/lib/data'
 import { getTitleName, getShortTitleName, clampTitle, clampTitleFeeLed, clampDescription } from '@/lib/seo-title'
 import { getDisplayFee, getExactFee, formatExactFeeShort } from '@/lib/fees'
+import { hubBodyPrintsFee } from '@/lib/fee-plans'
 import { shouldIndexProgrammeHub } from '@/lib/seo/should-index'
 import { getProgramSchemaOffer, getProgramSchemaFeeFragment, closeSchemaSentence } from '@/lib/seo/program-schema'
 import { MBA_SEO_OVERRIDES } from '@/lib/mba-seo-overrides'
@@ -167,7 +168,7 @@ export async function generateMetadata(
   // our counsellor." where the body prints none. The DEB sentence goes first so
   // that clampDescription drops the fee line, not the gate, on a long meta.
   const debSentence = debApprovedSentence(u.id, 'UGC-DEB approved.', 'MBA')
-  const bodyPrintsFee = !!formatExactFeeShort(getExactFee(uReal, 'MBA'))
+  const bodyPrintsFee = hubBodyPrintsFee(uReal, 'MBA')
   const baseDescription = feeTok
     ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees${specSeg ? `, ${specSeg}` : ''}${naacSegment(u.naac)}${nirfStr}. ${debSentence} See honest review, syllabus and placement data.`)
     : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}${specSeg ? `: ${specSeg}` : ''}${naacSegment(u.naac)}${nirfStr}. ${debSentence}${bodyPrintsFee ? '' : ' Fee on request from our counsellor.'}`)

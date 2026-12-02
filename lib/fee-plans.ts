@@ -14,7 +14,7 @@
 // one format.
 
 import { UNIVERSITIES, getUniversityById, SCDL_PGDBA, type FeePlan, type University, type Program } from './data'
-import { getDisplayFee } from './fees'
+import { getDisplayFee, getExactFee, formatExactFeeShort } from './fees'
 import { resolveFirstHand } from './first-hand'
 import ugcExtract from './data/ugc-deb-extract.json'
 import { shouldIndexUniversity } from './seo/mode-unverified'
@@ -48,6 +48,20 @@ export function getFeePlans(u: University, program: Program | string = 'MBA', sp
   if (own.length) return own
   const dflt = plans.find(p => !p.specs?.length)
   return dflt ? [dflt] : []
+}
+
+/**
+ * True when the hub body prints a fee for this programme: either the dated
+ * payment-mode table (FeeBreakdown renders FeePlanTable whenever getFeePlans
+ * returns rows) or the exact-fee rows. The hub metas use it to decide whether
+ * to say "Fee on request from our counsellor.". Before 2026-12-02 they read
+ * getExactFee only, so Maharishi Markandeshwar, Mizoram and SGT MBA printed a
+ * dated fee table under a meta saying the fee was on request (hub template
+ * QA A1).
+ */
+export function hubBodyPrintsFee(u: University, program: Program | string): boolean {
+  if (getFeePlans(u, program).length) return true
+  return !!formatExactFeeShort(getExactFee(u, program as Program))
 }
 
 /** ISO date the fees were checked, from the default track. null when undated. */

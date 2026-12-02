@@ -320,6 +320,12 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
     ? [...baseFaqs.filter(notRepeated), ...hubAnswers.faqs.filter(f => !askedQ.has(f.q.trim().toLowerCase()))]
     : baseFaqs
   ).filter(f => !isCounsellorOnlyAnswer(f.a))
+    // Hub template QA A5 (2026-12-02): ten MBA content JSONs store their FAQs
+    // as {q, a}, not the schema's {question, answer}, so both fields arrived
+    // undefined and the hub rendered 10 empty buttons. Those answers are not
+    // fact-checked, so they are not surfaced here; an item with no question or
+    // no answer is dropped, and a hub left with none renders no FAQ block.
+    .filter(f => !!f.q?.trim() && !!f.a?.trim())
 
   return (
     <>
@@ -358,7 +364,8 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
           { id: 'admission', label: 'Admission' },
           { id: 'placement', label: 'Placement' },
           { id: 'reviews', label: 'Reviews' },
-          { id: 'faqs', label: 'FAQs' },
+          // No link when the FAQ block is not rendered (hub template QA A5).
+          ...(shownFaqs.length > 0 ? [{ id: 'faqs', label: 'FAQs' }] : []),
         ]} />
 
         {/* NAAC below B++ warning (CLAUDE.md), driven by u.naac */}
@@ -620,9 +627,11 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               {hubAnswers && <QuickAnswers answers={hubAnswers} />}
 
               {/* §20 FAQs */}
-              <div id="faqs">
-                <FAQBlock faqs={shownFaqs} linkMarkup={!!fh} schemaOmit={shownFaqs.filter(f => isFirstPersonAnswer(f.a)).map(f => f.q)} title={`${cleanName} ${shouldIndexUniversity(u.id) ? 'Online ' : ''}${program} FAQs`} />
-              </div>
+              {shownFaqs.length > 0 && (
+                <div id="faqs">
+                  <FAQBlock faqs={shownFaqs} linkMarkup={!!fh} schemaOmit={shownFaqs.filter(f => isFirstPersonAnswer(f.a)).map(f => f.q)} title={`${cleanName} ${shouldIndexUniversity(u.id) ? 'Online ' : ''}${program} FAQs`} />
+                </div>
+              )}
 
               {/* §21 Last Updated */}
               <LastUpdatedStamp program={program} universityId={u.id} />

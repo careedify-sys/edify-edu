@@ -14,6 +14,7 @@ import { nirfForProgramme } from '@/lib/data-slim'
 import type { ProgramDetail } from '@/lib/data'
 import { getTitleName, getShortTitleName, clampTitle, clampTitleFeeLed, clampDescription } from '@/lib/seo-title'
 import { getExactFee, formatExactFeeShort } from '@/lib/fees'
+import { hubBodyPrintsFee } from '@/lib/fee-plans'
 import { shouldIndexProgrammeHub } from '@/lib/seo/should-index'
 import { getProgramSchemaOffer, getProgramSchemaFeeFragment } from '@/lib/seo/program-schema'
 import UniProgramBody from '@/components/UniProgramBody'
@@ -73,7 +74,7 @@ export async function generateMetadata(
   // prints none. Titles are untouched (Rishi, 2 Dec 2026: a false claim may
   // leave a description; titles stay frozen).
   const debTail = bodyDebBasis(u.id, 'BBA')?.metaSentence ?? 'UGC-DEB approved 3-year degree.'
-  const bodyPrintsFee = !!formatExactFeeShort(getExactFee(uReal, 'BBA'))
+  const bodyPrintsFee = hubBodyPrintsFee(uReal, 'BBA')
   const baseDescription = feeTok
     ? clampDescription(`${titleName} ${onlinePrefix(u.id)}BBA ${year}: ${feeTok} fees${specCount > 0 ? `, ${specCount}+ specialisations` : ''}${naacSegment(u.naac)}${nirfStr}. ${debTail}`)
     : clampDescription(`${titleName} ${onlinePrefix(u.id)}BBA ${year}${specCount > 0 ? `: ${specCount}+ specialisations` : ''}${naacSegment(u.naac)}${nirfStr}.${bodyPrintsFee ? '' : ' Fee on request from our counsellor.'} ${debTail}`)
