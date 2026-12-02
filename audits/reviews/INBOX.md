@@ -34,7 +34,8 @@ comes from a person reading the thread.
     thousand or hazaar/hazar/hajar after a number ("50 thousand", "fifty
     thousand"), a figure like 80k or 1.2L, any amount of 4 or more digits
     (1,50,000 or 1000), or digits in Hindi or another script. A year is
-    fine ("joined in 2024", "the 2024 batch");
+    fine ("joined in 2024", "the 2024-26 batch"), but in a comment about
+    paying or fees, only a batch year passes ("paid for the 2024 batch");
   - contains a long dash;
   - mixes letters from two alphabets inside one word.
 

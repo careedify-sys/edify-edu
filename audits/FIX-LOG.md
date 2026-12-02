@@ -1,5 +1,28 @@
 # Fix log
 
+## 2026-12-02 · Student voices round 6: comma after a year, batch year ranges (branch feat/student-voices, local only, not pushed)
+
+- **Why:** QA rerun 4 (audits/qa/2026-12-02-student-voices-premerge-rerun4.md) failed ordinary writing.
+  - "Joined in 2024, exams were fair." failed as a fee. hasAmount read numbers with `\d[\d,]*`, so the comma after
+    the year was captured, "2024," stopped looking like a year, and it counted as an amount. INBOX.md promises
+    that a year is fine, so people will paste exactly this.
+  - "Paid for the 2023-2025 batch" and "2024-26 batch" also failed, because the batch exemption only knew single
+    years.
+- **What (scripts/check-student-voices.mjs):**
+  - hasAmount reads `\d+(?:,\d+)*`, so a comma counts only between digits. "1,50,000" and "150,000" still fail,
+    including with a trailing comma.
+  - A year range written as one unit (2023-2025, 2024-26, 2023/25) beside "batch" is a cohort, and both years are
+    skipped. The same rule as single years applies: a currency or amount word directly beside the range still
+    fails it ("paid 2024-26 per month", "Rs 2024-26", "2024-26 rupees").
+  - The first year of a range is never exempted on its own, so "batch of 2023-25 per month" cannot pass on the
+    2023 alone.
+- **INBOX.md:** the year line now says that in a comment about paying or fees, only a batch year passes.
+- **Not changed (outside the ruling):** "Paid fees in 2024, joined the batch late" still fails. The year is not
+  beside "batch" and the quote has fee words. Passing it would need a new exemption for "in <year>", which nobody
+  has decided.
+- **Proof:** self-test 167 of 167 injected defects caught, and 39 of 39 must-pass quotes pass. The QA probe results
+  are in the hand-off.
+
 ## 2026-12-02 · Student voices round 5: Quora subdomains, mobile hosts, batch years (branch feat/student-voices, local only, not pushed)
 
 - **Why:** QA rerun 3 (audits/qa/2026-12-02-student-voices-premerge-rerun3.md) found nothing harmful getting through,

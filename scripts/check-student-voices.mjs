@@ -209,12 +209,25 @@ const DASH_RE = /[–—]/
  * passes and "paid 2024 per month" does not.
  */
 function hasAmount(text) {
-  for (const m of text.matchAll(/\d[\d,]*/g)) {
+  // Year ranges beside "batch" ("2023-2025 batch", "2024-26 batch", "batch of
+  // 2023-25") name a cohort: both years in the range are skipped below.
+  const cohort = []
+  const rangeStarts = new Set()
+  for (const r of text.matchAll(YEAR_RANGE_IN_TEXT_RE)) {
+    rangeStarts.add(r.index)
+    if (batchYear(text, r.index, r[0].length)) cohort.push([r.index, r.index + r[0].length])
+  }
+  // \d+(?:,\d+)* rather than \d[\d,]*: a comma after a year ("Joined in 2024,
+  // exams were fair.") is punctuation, not digit grouping (QA rerun4).
+  for (const m of text.matchAll(/\d+(?:,\d+)*/g)) {
     const digits = m[0].replace(/,/g, '')
     if (digits.length < 4) continue
+    if (cohort.some(([a, b]) => m.index >= a && m.index < b)) continue
     const isYear = digits.length === 4 && !m[0].includes(',') && Number(digits) >= 1990 && Number(digits) <= 2039
     if (isYear && !FEE_WORD_RE.test(text)) continue
-    if (isYear && batchYear(text, m.index, m[0].length)) continue
+    // The first year of a range is judged as the whole range (above), so "batch
+    // of 2023-25 per month" cannot pass on the 2023 alone.
+    if (isYear && !rangeStarts.has(m.index) && batchYear(text, m.index, m[0].length)) continue
     return true
   }
   return false
@@ -224,7 +237,9 @@ function hasAmount(text) {
 // also says "paid" or "fees" ("Paid for the 2024 batch", "batch of 2024",
 // "Jan 2025 batch"). Coordinator decision 2026-12-02 (QA rerun3). A year with
 // a currency or amount word directly beside it still counts as an amount:
-// "paid 2024", "Rs 2024", "2024 rupees", "2024 per month".
+// "paid 2024", "Rs 2024", "2024 rupees", "2024 per month". Round 6 extends
+// this to a year range written as one unit (2023-2025, 2024-26, 2023/25).
+const YEAR_RANGE_IN_TEXT_RE = /\b(?:199\d|20[0-3]\d)\s*[-/]\s*(?:199\d|20[0-3]\d|\d{2})\b/g
 const AMOUNT_BEFORE_RE = /(\b(paid|pay|paying|pays|fees?|cost|costs|price|emi|charged?|rs\.?|inr|rupees?)|₹)\s*$/i
 const AMOUNT_AFTER_RE = /^\s*(rupees?\b|rupaye\b|rs\b|inr\b|\/-|per\b|a\s+(month|year|sem|semester)\b|k\b|l\b|lakhs?\b|lacs?\b|thousand\b|only\b)/i
 function batchYear(text, idx, len) {
@@ -626,6 +641,14 @@ if (process.argv.includes('--self-test')) {
     ['text: "2024 per month" beside batch', 'fee figure', one(d => { d.quotes[0].text = 'The batch fee is 2024 per month.' })],
     ['text: "Rs 2024 batch"', 'fee figure', one(d => { d.quotes[0].text = 'Rs 2024 batch kit charge, silly.' })],
     ['text: 5-digit number beside batch', 'fee figure', one(d => { d.quotes[0].text = 'Paid 20240 for the batch.' })],
+    // Round 6 (QA rerun4): comma after a year, year ranges beside "batch".
+    ['text: "1,50,000," with a trailing comma', 'fee figure', one(d => { d.quotes[0].text = 'Fees were 1,50,000, regret it.' })],
+    ['text: "150,000," with a trailing comma', 'fee figure', one(d => { d.quotes[0].text = 'It came to 150,000, regret it.' })],
+    ['text: "paid 2024-26 per month"', 'fee figure', one(d => { d.quotes[0].text = 'We paid 2024-26 per month for the batch.' })],
+    ['text: "Rs 2024-26"', 'fee figure', one(d => { d.quotes[0].text = 'Rs 2024-26 for the batch kit.' })],
+    ['text: year range beside "rupees"', 'fee figure', one(d => { d.quotes[0].text = 'Batch fee was 2024-26 rupees.' })],
+    ['text: "batch of 2023-25 per month"', 'fee figure', one(d => { d.quotes[0].text = 'Batch of 2023-25 per month, silly.' })],
+    ['text: "paid 2023-2025" beside batch', 'fee figure', one(d => { d.quotes[0].text = 'Paid 2023-2025 for the batch kit.' })],
     ['url: host not allowlisted', 'not on the allowlist', one(d => { d.quotes[0].url = 'https://www.facebook.com/groups/x/posts/1' })],
     ['url: blacklisted competitor', 'blacklisted competitor', one(d => { d.quotes[0].url = 'https://www.collegevidya.com/question/x/' })],
     ['url: user profile', 'user profile', one(d => { d.quotes[0].url = 'https://www.reddit.com/user/someone/comments/abc/' })],
@@ -682,6 +705,13 @@ if (process.argv.includes('--self-test')) {
     ['"Jan 2025 batch"', d => { d.quotes[0].text = 'Joined the Jan 2025 batch, classes on weekends.' }],
     ['"batch of 2024" with a fee word', d => { d.quotes[0].text = 'Batch of 2024 here, fees felt high.' }],
     ['"2024 batch" with "paid off"', d => { d.quotes[0].text = 'The 2024 batch paid off for most of us.' }],
+    ['"Joined in 2024, exams were fair."', d => { d.quotes[0].text = 'Joined in 2024, exams were fair.' }],
+    ['"In 2025, support got better."', d => { d.quotes[0].text = 'In 2025, support got better.' }],
+    ['"Graduated March 2024, no job help at all."', d => { d.quotes[0].text = 'Graduated March 2024, no job help at all.' }],
+    ['"Batch 2024, paid on EMI without issues."', d => { d.quotes[0].text = 'Batch 2024, paid on EMI without issues.' }],
+    ['"Paid for the 2023-2025 batch"', d => { d.quotes[0].text = 'Paid for the 2023-2025 batch and regret it.' }],
+    ['"Paid for the 2024-26 batch"', d => { d.quotes[0].text = 'Paid for the 2024-26 batch and regret it.' }],
+    ['"batch of 2023-25" with a fee word', d => { d.quotes[0].text = 'Batch of 2023-25 here, fees felt high.' }],
     ['Quora question with ?share=1', d => { d.quotes[2].url = 'https://www.quora.com/Fixture-question-about-online-MBA-selftest02?share=1' }],
   ]
   for (const [rule, mut] of passCases) {
