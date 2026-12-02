@@ -281,6 +281,20 @@ export function resolveSpec(
   programSlug: string,
   specSlug: string
 ): { slug: string; name: string } | null {
+  // MBA sweep (2026-11-28). A retired slug must not come back as the TARGET of
+  // an alias fan-out either: GLA retired aviation-management, but "aviation"
+  // still fanned out to the manifest row and resolved to it.
+  const r = resolveSpecUnchecked(uniId, programLabel, programSlug, specSlug)
+  if (r && SPEC_CONSOLIDATION.retired[`${uniId}|${programSlug.toLowerCase()}`]?.includes(r.slug)) return null
+  return r
+}
+
+function resolveSpecUnchecked(
+  uniId: string,
+  programLabel: string,
+  programSlug: string,
+  specSlug: string
+): { slug: string; name: string } | null {
   const u = getUniversityById(uniId)
   if (!u) return null
   const pd = (u.programDetails as Record<string, { specs?: unknown[] } | undefined>)[programLabel]

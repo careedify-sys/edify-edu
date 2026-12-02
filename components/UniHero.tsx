@@ -8,10 +8,11 @@ import { TrendingUp } from 'lucide-react'
 import LOGOS_MANIFEST from '@/lib/data/logos-manifest.json'
 import RankingBadge from './RankingBadge'
 import { shouldIndexUniversity } from '@/lib/seo/mode-unverified'
-import { debBasis } from '@/lib/seo/deb-basis'
+import { bodyDebBasis } from '@/lib/seo/deb-basis'
 import { programmeEligibility } from '@/lib/seo/display-guards'
 import { feeCheckedLine, debSessionLine } from '@/lib/provenance'
 import { answerFirstRows } from '@/lib/answer-first'
+import { mbaDebGap } from '@/lib/seo/mba-deb-gate'
 
 interface Props {
   u: University
@@ -57,8 +58,11 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
   const h1 = customH1 || generatedH1
 
   // A8: a university not on the UGC-DEB register shows its recorded UGC basis.
-  const basis = debBasis(u.id)
-  const approvalSuffix = !modeVerified ? ' · Delivery mode unconfirmed' : basis ? ` · ${basis.badge} (${basis.badgeSub})` : ' · UGC DEB Approved'
+  // C03 QA F2: an MBA DEB-gated page prints the gap, never "UGC DEB approved".
+  const basis = bodyDebBasis(u.id, program)
+  // MBA sweep (2026-11-28): no 2026-27 UGC-DEB online MBA entitlement found. See lib/seo/mba-deb-gate.ts.
+  const debGap = mbaDebGap(u.id, program)
+  const approvalSuffix = !modeVerified ? ' · Delivery mode unconfirmed' : debGap ? ' · UGC-DEB entitlement not found' : basis ? ` · ${basis.badge} (${basis.badgeSub})` : ' · UGC DEB Approved'
   const eyebrow = spec
     ? `${level} · ${pd.duration || '2 Years'}${approvalSuffix}`
     : `${level} · ${specs.length > 0 ? `${specs.length} Specialisations · ` : ''}${pd.duration || '2 Years'}${approvalSuffix}`
@@ -210,6 +214,12 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
               </div>
             ))}
           </dl>
+        )}
+
+        {debGap && (
+          <div role="note" className="callout-warning rounded-lg border mb-4 max-w-3xl px-4 py-3 text-[13px] leading-snug" style={{ background: 'rgba(239,68,68,0.12)', borderColor: '#ef4444', color: '#fff' }}>
+            <strong>Entitlement warning.</strong> {debGap.warning}
+          </div>
         )}
 
         {/* Ranking badges */}

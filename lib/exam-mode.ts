@@ -70,6 +70,12 @@ export const CONFIRMED_EXAM_MODE: Readonly<Record<string, University['examMode']
   // "end semester evaluation through online examination"; location not stated.
   // audits/verify/chhatrapati-shahu-ji-maharaj-university-online-mba-2026-11-28.md row 7.
   'chhatrapati-shahu-ji-maharaj-university-online': 'Online',
+  // MBA sweep (2026-11-28). University of Madras: the MBA 2026-27 prospectus says exams are held at centres in
+  // Tamil Nadu (audits/verify/university-of-madras-online-mba-2026-11-28.md, row 7). TMU: "Online proctored exams
+  // taken from home using a secure browser", on the home page https://www.tmuonline.ac.in/ (re-read by QA
+  // 2026-11-28; audits/verify/teerthanker-mahaveer-university-online-mba-2026-11-28.md, row 7).
+  'university-of-madras-online': 'Exam Centre',
+  'teerthanker-mahaveer-university-online': 'Online',
 }
 
 /**
@@ -92,6 +98,13 @@ export const UNVERIFIED_EXAM_MODE: ReadonlySet<string> = new Set([
   'mody-university-online',
   'sathyabama-university-online',
   'shoolini-university-online',
+  // MBA sweep (2026-11-28): the official MBA pages state no exam mode
+  // (audits/verify/{id}-mba-2026-11-28.md, exam-mode row NOT FOUND).
+  'vels-university-online',
+  'noida-international-university-online',
+  'iift-online',
+  'srm-institute-science-technology-online',
+  'shiv-nadar-university-online',
 ])
 
 export const isExamModeUnverified = (u: Pick<University, 'id'>) => UNVERIFIED_EXAM_MODE.has(u.id)
@@ -122,6 +135,7 @@ export const CONFIRMED_FROM_HOME: ReadonlySet<string> = new Set([
   // c05 (2026-11-28): BMU's MBA FAQ says exams are taken from home or office
   // (audits/verify/bml-munjal-university-online-mba-2026-11-28.md, row 6).
   'bml-munjal-university-online',
+  'teerthanker-mahaveer-university-online',
 ])
 
 /**

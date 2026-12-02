@@ -16,6 +16,7 @@ import { shouldIndexUniversity, shouldIndexProgramme, unverifiedDescription } fr
 import { isSpecNoindexed } from '@/lib/seo/spec-noindex'
 import { debApprovedSentence } from '@/lib/seo/deb-basis'
 import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
+import { isMbaDebGated } from '@/lib/seo/mba-deb-gate'
 
 // ── Static Params — sourced from Excel manifest ───────────────────────────────
 export async function generateStaticParams() {
@@ -91,7 +92,7 @@ export async function generateMetadata(
       images: [{ url: '/og.webp', width: 1200, height: 630 }],
     },
     twitter: { card: 'summary_large_image', title, description },
-    robots: { index: specIndexed, follow: true },
+    robots: { index: specIndexed && !isMbaDebGated(u.id), follow: true },
   })
 }
 

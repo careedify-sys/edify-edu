@@ -18,7 +18,10 @@
 // To add a university here you need the register check AND the stated basis
 // from a verify sheet. Absence from the register alone is not a basis.
 //
-// No imports: client components (UniHero, ApprovalBadges) read this too.
+// No heavy imports: client components (UniHero, ApprovalBadges) read this too.
+// ./mba-deb-gate is import-free as well.
+
+import { mbaDebBasis } from './mba-deb-gate'
 
 export interface DebBasis {
   /** Badge title, replaces "UGC DEB". */
@@ -62,5 +65,27 @@ export function debBasis(uniId?: string): DebBasis | null {
  */
 export function debApprovedSentence(uniId: string | undefined, form: 'UGC-DEB approved.' | 'UGC DEB approved.' = 'UGC-DEB approved.'): string {
   const b = debBasis(uniId)
+  return b ? b.metaSentence : form
+}
+
+/**
+ * Body copy and body JSON-LD only (C03 QA F2, 2026-12-02). debBasis plus the
+ * per-programme MBA DEB gate in ./mba-deb-gate: a gated university's MBA pages
+ * must not say "UGC DEB approved" while the same page warns that the register
+ * shows no online MBA entitlement. Never call this from generateMetadata:
+ * titles and meta descriptions are frozen and keep using debBasis.
+ */
+export function bodyDebBasis(uniId: string | undefined, program: string = 'MBA'): DebBasis | null {
+  return debBasis(uniId) ?? mbaDebBasis(uniId, program)
+}
+
+/** isOnDebRegister for body copy: also false on an MBA DEB-gated page. */
+export function isOnDebRegisterBody(uniId: string | undefined, program: string = 'MBA'): boolean {
+  return bodyDebBasis(uniId, program) === null
+}
+
+/** debApprovedSentence for body JSON-LD: the gap's neutral sentence on a gated MBA page. */
+export function bodyDebApprovedSentence(uniId: string | undefined, program: string = 'MBA', form: 'UGC-DEB approved.' | 'UGC DEB approved.' = 'UGC-DEB approved.'): string {
+  const b = bodyDebBasis(uniId, program)
   return b ? b.metaSentence : form
 }

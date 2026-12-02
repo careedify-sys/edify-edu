@@ -28,9 +28,10 @@ import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/d
 import { shouldIndexUniversity, shouldIndexProgramme, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 import { getProgramLinks } from '@/lib/internal-links'
-import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
+import { debApprovedSentence, bodyDebBasis } from '@/lib/seo/deb-basis'
 import { durationYears as parseDurationYears } from '@/lib/seo/duration'
 import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
+import { isMbaDebGated } from '@/lib/seo/mba-deb-gate'
 
 // The review blog owns "{uni} online mba" and "{uni} online mba fees"
 // (Semrush tracking, 27 Oct 2026: blogs 4-10, hubs 33-54; Aug GSC: the blog
@@ -117,7 +118,7 @@ export async function generateMetadata(
         images: [{ url: 'https://edifyedu.in/og.png', width: 1200, height: 630, alt: `${formatUniversityDisplayName(u.name)} ${onlinePrefix(u.id)}MBA | edifyedu.in` }],
       },
       twitter: { card: 'summary_large_image', title: otitle, description: override.description, images: ['https://edifyedu.in/og.png'] },
-      robots: { index: shouldIndexProgrammeHub(uReal, 'MBA').shouldIndex, follow: true },
+      robots: { index: shouldIndexProgrammeHub(uReal, 'MBA').shouldIndex && !isMbaDebGated(u.id), follow: true },
     })
   }
 
@@ -189,7 +190,7 @@ export async function generateMetadata(
       description,
       images: ['https://edifyedu.in/og.png'],
     },
-    robots: { index: shouldIndexProgrammeHub(uReal, 'MBA').shouldIndex, follow: true },
+    robots: { index: shouldIndexProgrammeHub(uReal, 'MBA').shouldIndex && !isMbaDebGated(u.id), follow: true },
   })
 }
 
@@ -216,7 +217,7 @@ function MBAProgramSchema({
     '@context': 'https://schema.org',
     '@type': 'EducationalOccupationalProgram',
     name: `${brand} ${onlinePrefix(u.id)}MBA`,
-    description: `${debBasis(u.id) ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${debBasis(u.id) ? ` ${debBasis(u.id)!.metaSentence}` : ''}${naacAccredited(u.naac)} ${pd.specs?.length || 0}+ specialisations${getProgramSchemaFeeFragment(u, 'MBA')}.`,
+    description: `${bodyDebBasis(u.id, 'MBA') ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${bodyDebBasis(u.id, 'MBA') ? ` ${bodyDebBasis(u.id, 'MBA')!.metaSentence}` : ''}${naacAccredited(u.naac)} ${pd.specs?.length || 0}+ specialisations${getProgramSchemaFeeFragment(u, 'MBA')}.`,
     url: pageUrl,
     provider: {
       '@type': 'CollegeOrUniversity',

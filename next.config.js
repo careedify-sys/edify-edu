@@ -167,6 +167,31 @@ const nextConfig = {
       // row 8), so lib/data.ts carries none. Every spec URL and alias under the hub
       // lands on the hub, in one hop, instead of on a page about a track SAGE may not run.
       { source: '/universities/sage-university-online/mba/:spec',                                   destination: '/universities/sage-university-online/mba', permanent: true },
+      // ── GLA MBA tracks not offered (2026-11-28) ──────────────────────────
+      // glaonline.com/program/online-mba lists eight MBA specialisations
+      // (audits/verify/gla-university-online-mba-2026-11-28.md, row 8). These
+      // nine tracks are not among them. They are retired for GLA in
+      // lib/data/spec-slug-consolidation.json and 308 to the MBA hub, which
+      // lists what GLA does offer. retail-management is the data slug that
+      // MBA_CANONICAL_OVERRIDES served at /retail. The second line holds the
+      // alias slugs that 308ed to those tracks through spec-allowlist.json
+      // before the retirement; without them they would now 404.
+      ...['advertising-brand-management', 'aviation-management', 'banking-insurance', 'entrepreneurship',
+        'entrepreneurship-and-leadership-management', 'hospital-healthcare-management', 'hospital-management',
+        'hospital-administration', 'hospital-and-healthcare-management', 'healthcare', 'hospital-and-health-care-management',
+        'hospital-health-care-management', 'entrepreneur', 'entrepreneurship-management', 'retail-ops', 'oil-and-gas-management',
+        'project-management-and-leadership', 'banking-and-insurance', 'aviation', 'entrepreneurship-innovation-management',
+        'healthcare-management', 'media-management', 'oil-gas-management', 'project-management', 'retail',
+        'retail-management'].map(s => ({ source: `/universities/gla-university-online/mba/${s}`, destination: '/universities/gla-university-online/mba', permanent: true })),
+      // C03 QA advisory (2 Dec): these three alias slugs mean banking and
+      // financial services, which GLA does offer, so they 308 to that live spec
+      // page in one hop rather than to the hub.
+      ...['banking-finance', 'banking-and-financial-services', 'bfsi-banking-financial-services-and-insurance']
+        .map(s => ({ source: `/universities/gla-university-online/mba/${s}`, destination: '/universities/gla-university-online/mba/banking-financial-services', permanent: true })),
+      // Vels MBA "Human Re" was a truncated spec name with its own page at
+      // /mba/human-re. lib/data.ts now reads "Human Resource Management", served
+      // at /mba/hr-management (audits/verify/vels-university-online-mba-2026-11-28.md).
+      { source: '/universities/vels-university-online/mba/human-re', destination: '/universities/vels-university-online/mba/hr-management', permanent: true },
 
       // ── Split-parenthetical spec cleanup (2026-09-13) ────────────────────────
       // lib/data.ts held 13 specs arrays where a parenthesised list had been

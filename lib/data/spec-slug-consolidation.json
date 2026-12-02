@@ -71,12 +71,16 @@
     "shoolini-university-online|msc": {
       "msc-data-science": "m-sc-data-science"
     },
+    "vels-university-online|mba": {
+      "human-re": "hr-management"
+    },
     "vignan-university-online|mca": {
       "computer-science-it": "computer-science-and-it"
     }
   },
   "retired": {
     "dy-patil-university-online|bca": ["bca"],
+    "gla-university-online|mba": ["advertising-brand-management", "aviation-management", "banking-insurance", "entrepreneurship", "healthcare-management", "media-management", "oil-gas-management", "project-management", "retail", "retail-management"],
     "gls-university-online|bba": ["public"],
     "karnataka-state-open-university-online|mcom": ["marketing-management-and-human"],
     "sharda-university-online|mca": ["ar", "vr-and-information-security"],

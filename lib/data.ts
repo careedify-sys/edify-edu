@@ -6400,6 +6400,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'anna-university-online',
+    // Official online portal, confirmed 2026-11-28 (audits/verify/anna-university-online-mba-2026-11-28.md): linked from annauniv.edu as "ODL/Online Programs".
+    officialUrl: 'https://onlinecde.annauniv.edu',
     logo: '/logos/university_logos/anna-university-online.webp',
     name: 'Anna University Online',
     abbr: 'AUDE',
@@ -6418,8 +6420,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    // MBA eligibility as printed on the official programme page (audits/verify/anna-university-online-mba-2026-11-28.md).
+    eligibility: "Any bachelor's degree, plus Anna University's online entrance examination (OEET); allotment by marks in the qualifying examination (no minimum percentage published)",
+    eligibilityPct: 0,
     tagline: 'NAAC A++ accredited · UGC DEB approved online programs',
     description: 'UGC DEB approved online programs from Anna University. NAAC A++ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
@@ -6442,6 +6445,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'vels-university-online',
+    // Official online portal, confirmed 2026-11-28 (audits/verify/vels-university-online-mba-2026-11-28.md): linked from vistas.ac.in as "Online Education".
+    officialUrl: 'https://www.vistasonlineedu.in',
     logo: '/logos/university_logos/vels-university-online.webp',
     name: 'Vels Institute of Science, Technology & Advanced Online',
     abbr: 'VISTA',
@@ -6458,8 +6463,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    // MBA eligibility as printed on the official programme page (audits/verify/vels-university-online-mba-2026-11-28.md).
+    eligibility: "Bachelor's degree in any discipline from a recognised university or institution (no minimum percentage published)",
+    eligibilityPct: 0,
     tagline: 'NAAC A++ accredited · UGC DEB approved online programs',
     description: 'UGC DEB approved online programs from Vels Institute of Science, Technology & Advanced. NAAC A++ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
@@ -6467,7 +6473,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programs: ['MBA', 'BBA'],
     programDetails: {
       'MBA': {
-        specs: ['Marketing Management', 'Finance', 'Human Re'],
+        specs: ['Marketing Management', 'Finance', 'Human Resource Management'],
         fees: '₹1,50,000',
         duration: '2 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
@@ -6580,8 +6586,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 118000,
     feeMax: 118000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    // MBA eligibility as printed on the official programme page (audits/verify/noida-international-university-online-mba-2026-11-28.md).
+    eligibility: "Bachelor's degree in any discipline, or equivalent (no minimum percentage published)",
+    eligibilityPct: 0,
     tagline: 'Agri Business specialisation (very rare in online MBA)',
     description: 'UGC DEB approved online programs from Noida International University. NAAC A+ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['MBA aspirants wanting Dual Specialisation across diverse domains including rare'],
@@ -6628,6 +6635,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'iift-online',
+    // Official online portal, confirmed 2026-11-28 (audits/verify/iift-online-mba-2026-11-28.md): programme page on iift.ac.in, linked from its home menu.
+    officialUrl: 'https://www.iift.ac.in/programme/mba-international-business-online',
     logo: '/logos/university_logos/iift-online.webp',
     name: 'Indian Institute of Foreign Trade (IIFT) Online',
     abbr: 'IIFT',
@@ -6646,7 +6655,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
+    // MBA eligibility as printed on the official programme page (audits/verify/iift-online-mba-2026-11-28.md).
+    eligibility: "Recognised bachelor's degree of at least 3 years with minimum 50% marks (45% for SC, ST and PWD), and minimum one year of work experience",
     eligibilityPct: 50,
     tagline: 'India\'s premier international trade institute under Ministry of Commerce. NIRF #17 Management. Est. 1963 by GoI.',
     description: 'Indian Institute of Foreign Trade (IIFT), New Delhi. Govt of India institute under Ministry of Commerce & Industry. NAAC A+ accredited. India\'s authority on international business and trade education since 1963.',
@@ -6689,8 +6699,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
-    tagline: 'NAAC A+ accredited · UGC DEB approved online programs',
-    description: 'UGC DEB approved online programs from Gujarat Technological University (GTU). NAAC A+ accredited. Valid for corporate hiring and higher education across India.',
+    tagline: 'NAAC A+ accredited · check UGC-DEB entitlement before you apply',
+    description: 'MBA from Gujarat Technological University (GTU). NAAC A+ accredited. The UGC-DEB register has no GTU MBA entry for 2025-26 or 2026-27, so confirm the current entitlement with GTU before you apply.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
     notFor: ['Those needing on-campus experience', 'Students below minimum eligibility marks'],
     programs: ['MBA'],
@@ -6703,7 +6713,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         avgSalary: '',
         topCompanies: ['TCS', 'Infosys', 'Wipro', 'HDFC Bank'],
         internshipType: 'Industry project and virtual internship',
-        careerOutcome: 'UGC DEB approved MBA from Gujarat Technological University (GTU), recognised for corporate hiring.',
+        careerOutcome: 'MBA from Gujarat Technological University (GTU). Confirm its current UGC-DEB entitlement with GTU before you apply.',
       }
     },
     color: '#2563EB',
@@ -6712,6 +6722,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'bit-mesra-online',
+    // Official online portal, confirmed 2026-11-28 (audits/verify/bit-mesra-online-mba-2026-11-28.md): Centre of Distance Education page, linked from the bitmesra.ac.in home page as "Online Programs".
+    officialUrl: 'https://bitmesra.ac.in/edudepartment/1/559',
     logo: '/logos/university_logos/bit-mesra-online.webp',
     name: 'Birla Institute of Technology (BIT) Mesra Online',
     abbr: 'BITM',
@@ -6773,8 +6785,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
-    tagline: 'NAAC A+ accredited · UGC DEB approved online programs',
-    description: 'UGC DEB approved online programs from Alva\'s College (Autonomous) - ACU Online. NAAC A+ accredited. Valid for corporate hiring and higher education across India.',
+    tagline: 'NAAC A+ accredited · not on the UGC-DEB register',
+    description: 'MBA listed under Alva\'s College (Autonomous) - ACU Online. NAAC A+ accredited. Alva\'s College does not appear on the UGC-DEB register, so confirm which university awards this MBA before you apply.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
     notFor: ['Those needing on-campus experience', 'Students below minimum eligibility marks'],
     programs: ['MBA'],
@@ -6787,7 +6799,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         avgSalary: '',
         topCompanies: ['TCS', 'Infosys', 'Wipro', 'HDFC Bank'],
         internshipType: 'Industry project and virtual internship',
-        careerOutcome: 'UGC DEB approved MBA from Alva\'s College (Autonomous) - ACU, recognised for corporate hiring.',
+        careerOutcome: 'MBA listed under Alva\'s College (Autonomous) - ACU. Confirm which university awards it, and its UGC-DEB entitlement, before you apply.',
       }
     },
     color: '#2563EB',
@@ -6810,7 +6822,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
+    // MBA eligibility as printed on the official programme page (audits/verify/datta-meghe-university-online-mba-2026-11-28.md).
+    eligibility: "Graduation with at least 50% marks (45% for reserved categories) and a qualifying score in DMIHER CET, MAH-MBA CET, CAT, CMAT, MAT or another national or state management entrance test",
     eligibilityPct: 50,
     tagline: 'NAAC A++ accredited · UGC DEB approved online programs',
     description: 'UGC DEB approved online programs from Datta Meghe Institute of Higher Education & R. NAAC A++ accredited. Valid for corporate hiring and higher education across India.',
@@ -6848,6 +6861,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'centurion-university-online',
+    // Official online portal, confirmed 2026-11-28 (audits/verify/centurion-university-online-mba-2026-11-28.md): cutm.ac.in links "Online" to cuedu.in, which 301-redirects to cutmonline.in.
+    officialUrl: 'https://cutmonline.in',
     logo: '/logos/university_logos/centurion-university.svg',
     name: 'Centurion University of Technology and Management Online',
     abbr: 'CUTM',
@@ -6995,6 +7010,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'bs-abdur-rahman-university-online',
+    // Official online portal, confirmed 2026-11-28 (audits/verify/bs-abdur-rahman-university-online-mba-2026-11-28.md): linked from crescent.education as "ONLINE EDUCATION".
+    officialUrl: 'https://online.crescent-institute.edu.in',
     logo: '/logos/university_logos/crescent-logo.png',
     name: 'B.S. Abdur Rahman Crescent Institute of Science and Technology Online',
     abbr: 'BARCI',
@@ -7186,16 +7203,18 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     naac: 'A++',
     ugc: true,
     approvals: ['UGC DEB', 'NAAC A++', 'NIRF #38 (University)'],
-    examMode: 'Online',
+    // MBA 2026-27 prospectus: "examinations are conducted at various centres within Tamilnadu" (audits/verify/university-of-madras-online-mba-2026-11-28.md).
+    examMode: 'Exam Centre',
     govtRecognised: true,
     psuEligible: true,
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
-    tagline: 'NAAC A++ accredited · UGC DEB approved online programs',
-    description: 'UGC DEB approved online programs from University of Madras. NAAC A++ accredited. Valid for corporate hiring and higher education across India.',
+    // MBA eligibility as printed on the official programme page (audits/verify/university-of-madras-online-mba-2026-11-28.md).
+    eligibility: "A pass in any bachelor's or master's degree of the University of Madras or a UGC/AIU-recognised university, or a professional degree (Engineering, Technology, Medicine, Architecture, Law), or a professional accountancy, cost and works or company secretary qualification (no minimum percentage published)",
+    eligibilityPct: 0,
+    tagline: 'NAAC A++ accredited · MBA in distance (ODL) mode',
+    description: 'MBA from University of Madras, offered in distance (ODL) mode through its Institute of Distance Education. NAAC A++ accredited.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
     notFor: ['Those needing on-campus experience', 'Students below minimum eligibility marks'],
     programs: ['MBA'],
@@ -7208,7 +7227,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         avgSalary: '',
         topCompanies: ['TCS', 'Infosys', 'Wipro', 'HDFC Bank'],
         internshipType: 'Industry project and virtual internship',
-        careerOutcome: 'UGC DEB approved MBA from University of Madras, recognised for corporate hiring.',
+        careerOutcome: 'MBA from University of Madras, offered in distance (ODL) mode through its Institute of Distance Education.',
       }
     },
     color: '#1B4FBE',
@@ -7377,6 +7396,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'icfai-university-online',
+    // Official online portal, confirmed 2026-11-28 (audits/verify/icfai-university-online-mba-2026-11-28.md): linked from ifheindia.org as "Online MBA".
+    officialUrl: 'https://online.ifheindia.org',
     logo: '/logos/university_logos/icfai-university-online.svg',
     name: 'ICFAI Foundation for Higher Education Online',
     abbr: 'IFHEO',
@@ -7417,6 +7438,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'shiv-nadar-university-online',
+    // Official online portal, confirmed 2026-11-28 (audits/verify/shiv-nadar-university-online-mba-2026-11-28.md): Academy of Continuing Education, linked from snu.edu.in.
+    officialUrl: 'https://ace.snu.edu.in',
     logo: '/logos/university_logos/shiv-nadar-university-online.svg',
     name: 'Shiv Nadar University Online',
     abbr: 'SNUE',
@@ -7435,8 +7458,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
-    tagline: 'NAAC A accredited · UGC DEB approved online programs',
-    description: 'UGC DEB approved online programs from Shiv Nadar University. NAAC A accredited. Valid for corporate hiring and higher education across India.',
+    tagline: 'NAAC A accredited · check UGC-DEB entitlement before you apply',
+    description: 'MBA from Shiv Nadar University. NAAC A accredited. The UGC-DEB register lists its online MBA up to 2025-26 with no entry for 2026-27, so confirm the current entitlement before you apply.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
     notFor: ['Those needing on-campus experience', 'Students below minimum eligibility marks'],
     programs: ['MBA'],
@@ -7449,7 +7472,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         avgSalary: '',
         topCompanies: ['TCS', 'Infosys', 'Wipro', 'HDFC Bank'],
         internshipType: 'Industry project and virtual internship',
-        careerOutcome: 'UGC DEB approved MBA from Shiv Nadar University, recognised for corporate hiring.',
+        careerOutcome: 'MBA from Shiv Nadar University. Confirm its 2026-27 UGC-DEB entitlement before you apply.',
       }
     },
     color: '#0891B2',
@@ -7457,6 +7480,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'gla-university-online',
+    // Official online portal, confirmed 2026-11-28 (audits/verify/gla-university-online-mba-2026-11-28.md): linked from gla.ac.in.
+    officialUrl: 'https://glaonline.com',
     programFees: { bba: { fee: 99800 }, bca: { fee: 99800 }, mca: { fee: 94300 } }, // Sprint 2 verified 2026-08-04: BBA/BCA 99800 (tuition 88500 + exam 9000 + alumni 1800 + reg 500). MCA 94300 (tuition 86000 + exam 6000 + alumni 1800 + reg 500)
     logo: '/logos/university_logos/gla-mathura-online-logo.webp',
     name: 'GLA University Online',
@@ -7484,7 +7509,13 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programs: ['MBA', 'MCA', 'BBA', 'BCA', 'B.Com'],
     programDetails: {
       'MBA': {
-        specs: ['Finance & Accounting', 'Marketing & Sales', 'Human Resource Management', 'Operations Management', 'IT & Systems', 'Logistics & SCM', 'Banking & Insurance', 'Entrepreneurship', 'Retail Management', 'Project Management', 'Advertising & Brand Management', 'Aviation Management', 'Oil & Gas Management', 'Media Management', 'Healthcare Management', 'General Management'],
+        // 2026-11-28 (audits/verify/gla-university-online-mba-2026-11-28.md, row 8): glaonline.com lists
+        // Banking and Financial Services, Business Analytics, Operations, Supply Chain, Finance, HRM, IT and
+        // Marketing. Nine tracks it does not offer were removed (Banking & Insurance, Entrepreneurship, Retail,
+        // Project, Advertising & Brand, Aviation, Oil & Gas, Media, Healthcare); their URLs 308 to the MBA hub
+        // (next.config.js) and are retired in spec-slug-consolidation.json. General Management is kept by
+        // standing rule (never remove General); it is not on the portal list, see QUESTIONS-FOR-RISHI.
+        specs: ['Finance & Accounting', 'Marketing & Sales', 'Human Resource Management', 'Operations Management', 'IT & Systems', 'Logistics & SCM', 'General Management'],
         fees: '₹1.76L – ₹2.2L',
         duration: '2 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Executive'],
