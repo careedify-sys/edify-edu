@@ -30,8 +30,13 @@ const NO_FACT_SENTENCE: readonly RegExp[] = [
 // there turned "Our counsellor can confirm ... offered by B.S. Abdur Rahman"
 // into two sentences, the second matched no pattern, and 8 counsellor-only
 // answers survived (hub template QA A2, 2026-12-02: B.S., Dr., D.Y., O.P.).
-// Not splitting can only keep an item, never drop one, so a missed sentence
-// end is the safe failure.
+//
+// Not splitting is NOT safe on its own. The deferral patterns are anchored at
+// the start only, so when the split is declined after "Pvt. Ltd.", "Category
+// A." or "etc.", the next sentence is glued onto the deferral, the merged
+// sentence still matches, and the fact in it is dropped with the item (QA B1,
+// 2026-12-02). isPureDeferral therefore re-reads every merged sentence with a
+// plain split and keeps the item when any later piece carries a fact.
 const SENTENCE_SPLIT = /(?<!\b(?:[A-Z]|Dr|Mr|Mrs|Ms|Prof|St|Sr|Jr|Ltd|Pvt|Co|No|Nos|Govt|Univ|Inst|Dept|vs|etc)\.)(?<=[.!?])\s+/
 
 /** The answer cut into sentences, abbreviation-safe (exported for the self-test). */
@@ -39,10 +44,28 @@ export function splitAnswerSentences(answer: string | undefined): string[] {
   return (answer ?? '').split(SENTENCE_SPLIT).map(s => s.trim()).filter(Boolean)
 }
 
+// The plain split, every ". " a sentence end. Used only to look inside a
+// sentence the abbreviation-safe split kept whole.
+const PLAIN_SPLIT = /(?<=[.!?])\s+/
+
+// A piece after a declined split carries a fact when it holds a number, a
+// rupee amount, a regulator name, or reads as its own clause (a finite verb).
+// A name tail such as "Abdur Rahman for this programme." has none of these.
+const FACT_PIECE = /\d|₹|\bRs\b|\b(?:UGC|DEB|NAAC|NIRF|AICTE)\b|\b(?:is|are|was|were|has|have|had|runs?|takes?|lasts?|costs?|offers?|includes?|requires?|needs?|gives?|can|will|must|may|does|do)\b/i
+
+const isDeferral = (s: string) => NO_FACT_SENTENCE.some(r => r.test(s))
+
+/** A sentence that is a deferral and holds no further sentence with a fact. */
+function isPureDeferral(sentence: string): boolean {
+  if (!isDeferral(sentence)) return false
+  const [, ...rest] = sentence.split(PLAIN_SPLIT).map(p => p.trim()).filter(Boolean)
+  return rest.every(p => isDeferral(p) || !FACT_PIECE.test(p))
+}
+
 /** True when no sentence of the answer states a fact (see the header). */
 export function isCounsellorOnlyAnswer(answer: string | undefined): boolean {
   const sentences = splitAnswerSentences(answer)
-  return sentences.length > 0 && sentences.every(s => NO_FACT_SENTENCE.some(r => r.test(s)))
+  return sentences.length > 0 && sentences.every(isPureDeferral)
 }
 
 // 3. isFirstPersonAnswer. Rishi's counselling anecdotes ("I have not seen a

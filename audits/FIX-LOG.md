@@ -1,5 +1,25 @@
 # Fix log
 
+## 2026-12-02 · FAQ filter B1: a declined split could drop a fact (branch fix/faq-filter-b1 from integ 9042c4d7, local only, not pushed)
+
+- **Why:** QA of the hub template follow-up (audits/qa/2026-12-02-hub-template-followup-premerge.md, advisory B1)
+  showed that the A2 entry below was wrong to say "Not splitting can only keep an item, never drop one." The
+  deferral patterns are anchored at the start only. When the abbreviation-safe splitter declines a split after
+  "Pvt. Ltd.", "Category A." or "etc.", the next sentence is glued onto the deferral, the merged sentence still
+  matches, and the whole item is dropped, fact included. Example: "Our counsellor can confirm placement support with
+  partner XYZ Pvt. Ltd. The programme runs for 2 years." No rendered hub hit this, but the self-test had no control
+  for that direction, so a future fee or DEB sentence could have vanished silently.
+- **Fix (lib/answers/faq-filters.ts):** a sentence now counts as a deferral only when it is a PURE deferral. Every
+  sentence the safe split kept whole is re-read with a plain split at each ". ", and the item is kept when any later
+  piece carries a fact: a digit, Rs or ₹, UGC/DEB/NAAC/NIRF/AICTE, or a finite verb (a clause of its own). A name tail
+  such as "Abdur Rahman for this programme." has none of these, so the 8 A2 drops still drop. The code comment that
+  repeated the false claim is corrected.
+- **Test:** scripts/check-faq-filters.mts gains 3 MUST_KEEP controls, the QA B1 probe cases. Against the 9042c4d7
+  filter it fails 3 of 3 ("answer with a fact dropped"); with the fix it passes, 8 dropped and 6 kept. The QA probe
+  (qf/split-probe.mts) now reports 0 misses of 8.
+- **Scope:** no content, fee, title or data file touched. Expected and checked: 0 head changes and 0 FAQ count
+  changes per hub against the 9042c4d7 build.
+
 ## 2026-12-02 · Hub template follow-up: QA advisories A1-A5 (branch fix/hub-template-followup from integ 5864faed, local only, not pushed)
 
 - **Why:** QA of the hub template fixes (audits/qa/2026-12-02-hub-template-audit-premerge.md) passed with five
