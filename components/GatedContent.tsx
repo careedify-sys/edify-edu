@@ -15,6 +15,8 @@ interface GatedContentProps {
    * counsellor fallback as the profile's Total Fees tile.
    */
   feeLabel?: string | null
+  /** BCA final QA F1 (2026-12-03): the fee is per semester or per year, so the card must not call it a total. */
+  feePerPeriod?: boolean
   emiFrom?: number
 }
 
@@ -32,7 +34,7 @@ const FEE_FALLBACK = 'Contact our counsellor for current fee details'
 
 export default function GatedContent({
   universityName, programName = 'MBA',
-  hints = DEFAULT_HINTS, feeLabel, emiFrom,
+  hints = DEFAULT_HINTS, feeLabel, feePerPeriod, emiFrom,
 }: GatedContentProps) {
   const [unlocked, setUnlocked] = useState(false)
   const [submitError, setSubmitError] = useState(false)
@@ -89,7 +91,7 @@ export default function GatedContent({
 
         <div style={{ padding: '12px 20px', display: 'flex', gap: 20, flexWrap: 'wrap', borderBottom: '1px solid #F1F5F9', background: 'var(--surface-2)', }}>
           {[
-            { icon: '💰', label: 'Total Fee', value: feeLabel || FEE_FALLBACK },
+            { icon: '💰', label: feePerPeriod && feeLabel ? 'Fee' : 'Total Fee', value: feeLabel || FEE_FALLBACK },
             emiFrom ? { icon: '🏦', label: 'EMI from', value: `₹${emiFrom.toLocaleString()}/mo` } : null,
             { icon: '🔒', label: 'Details', value: 'See below' },
           ].filter(Boolean).map((s: any) => (

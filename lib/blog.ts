@@ -41428,7 +41428,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
   },
   {
     slug: 'online-mba-uttar-pradesh-2026',
-    updatedAt: '2026-12-03',
+    updatedAt: '2026-12-02',
     title: 'Best Online MBA Universities in Uttar Pradesh 2026',
     h1Title: 'Best Online MBA in Uttar Pradesh: 14 Universities Compared',
     seoTitle: 'Best Online MBA in UP 2026: 14 Universities, Fees ₹28K to ₹5L | edifyedu.in',

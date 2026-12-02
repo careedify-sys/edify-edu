@@ -1,5 +1,11 @@
 # Fix log
 
+## 2026-12-03 · BCA final QA r2 F1: two more profile tiles called a per-period fee a total; UP MBA blog date restored (local only, not pushed)
+
+- **F1:** on the profile BCA tab, the programme card (components/UniversityPageClient.tsx, "Total Fees") and the GatedContent fee strip ("Total Fee") printed "₹7,500 per semester" (DBAOU) and the Gujarat first-year/yearly figures under a Total label. WHY: cfb584ec fixed only the stat tile. Both now read "Fee(s)" when programSchema.perPeriod is set. Non-per-period programmes keep the exact label as before, and only the 8 per-period BCA records change.
+- **F2:** online-mba-uttar-pradesh-2026 updatedAt goes back to 2026-12-02. WHY: its content came unchanged from integ, so a 3 Dec date would claim an update the post did not get. The merge commit needed the bump only because the gate saw integ's content change for the first time. This commit changes the date alone, with no content.
+- **Noted, not changed:** the BCA hub Offer JSON-LD carries the per-period amount as price, with the period in description (DBAOU "7500", "₹7,500 (per semester)"). Shobhit's profile shows its sourced ₹75,000 BCA fee while its BCA hub is noindexed by the DEB gate. DAVV /mba "holds NAAC A+" is an integ item, not BCA.
+
 ## 2026-12-03 · Merge integ/2026-11-28 (f7805686: hub facts 0a865cfd, FAQ-filter fix, prune CRLF fix) into claude/bca-enrichment-8ae5aa (local only, not pushed)
 
 - **SectionAbout:** integ dated past-cycle NAAC grades (naacDatedGrade); the BCA branch splits the NAAC paragraph into a BCA form with no credibility clause. Both branches of that split now use the dated wording, so a lapsed grade never reads "holds" on BCA either. The spec sentence takes integ's officialSpecNames list and keeps the BCA rule of no capstone clause (no BCA source).

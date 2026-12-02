@@ -549,7 +549,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                   
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-6">
                     {[
-                      { label: 'Total Fees', value: feeText(displayProgram) ?? 'Contact our counsellor for current fee details', icon: '💰' },
+                      { label: feePerPeriod(displayProgram) ? 'Fees' : 'Total Fees', value: feeText(displayProgram) ?? 'Contact our counsellor for current fee details', icon: '💰' },
                       { label: 'Duration', value: pd.duration, icon: '⏱️' },
                       ...(pd.avgSalary ? [{ label: 'Avg Salary', value: pd.avgSalary, icon: '📈' }] : []),
                       // C01 QA round 3: a partial MBA list (lib/seo/meta-freeze.ts) gets no count tile.
@@ -800,6 +800,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                   universityName={u.name}
                   programName={displayProgram}
                   feeLabel={feeText(displayProgram)}
+                  feePerPeriod={feePerPeriod(displayProgram)}
                   emiFrom={emiShown(displayProgram) ? u.emiFrom : 0}
                   hints={[
                     // A9: the 25% merit waiver and the referral/early-bird line
