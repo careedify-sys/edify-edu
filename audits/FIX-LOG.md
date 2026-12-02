@@ -68,7 +68,7 @@
 - **R1:** the lpu-vs-chandigarh body under the "12 vs 25" H2 now says Chandigarh offers 25 online MBA specialisations (it said 26).
 - **R2:** the online-mba-uttar-pradesh-2026 table row for Mangalayatan now prints ₹67,000 and "4 (Marketing, Finance, HR, Operations)", as the portal lists them (it printed ₹67K to ₹2.41L and 8 specs).
 - **N1:** the two generic "Strategic HR" track mentions in mba-hr-management-online-india-2026 are gone, since no university in the index now holds that track.
-- **N2:** the Sharda profile Specialisations tile follows the head freeze (6+) so the page no longer shows 5+ against a 15+ and 6+ head; the portal prints 7.
+- **N2:** the Sharda profile Specialisations tile follows the head freeze (6+) so the page no longer shows 5+ against a 15+ and 6+ head; the portal prints 7. The Sharda hub follows it too: the hero badge, the worth-it answer and both JSON-LD descriptions print 6, and the hub page-content JSON drops its "5 specialisations" counts (introduced in C00 round 0) for count-free wording. The Q5 list answer still says 5 "on the programme list edifyedu.in holds", which is true of our list.
 
 ### Major-university fee differences (not applied)
 

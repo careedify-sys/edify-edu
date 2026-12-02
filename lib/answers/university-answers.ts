@@ -25,6 +25,7 @@ import syllabusManifest from '../data/syllabus-manifest.json'
 import { formatNirfBadge } from '../data-slim'
 import naacVerified from '../../data/naac-verified.json'
 import { provenance } from './provenance'
+import { frozenMbaSpecCount } from '@/lib/seo/spec-count-head-freeze'
 
 export type QId = 'Q1' | 'Q2' | 'Q3' | 'Q4' | 'Q5' | 'Q6' | 'Q7' | 'Q8' | 'Q9' | 'Q10' | 'X'
 
@@ -278,7 +279,8 @@ function q1(u: University, n: string): AnswerSection {
 
 function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
   const specs = specList(u)
-  const k = specs.length
+  // Sharda follows its head freeze (6, portal prints 7), C00 re-QA N2.
+  const k = frozenMbaSpecCount(u.id) ?? specs.length
   const fee = mbaFee(u)
   const om = new Set(opts.omit ?? [])
   const feeShort = !om.has('fee') && fee.kind !== 'none' ? formatExactFeeShort(fee) : null

@@ -12,6 +12,8 @@ import { debBasis } from '@/lib/seo/deb-basis'
 import { programmeEligibility } from '@/lib/seo/display-guards'
 import { feeCheckedLine, debSessionLine } from '@/lib/provenance'
 import { answerFirstRows } from '@/lib/answer-first'
+// Sharda's MBA count follows its head freeze (6, portal prints 7), C00 re-QA N2.
+import { frozenMbaSpecCount } from '@/lib/seo/spec-count-head-freeze'
 
 interface Props {
   u: University
@@ -61,7 +63,7 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
   const approvalSuffix = !modeVerified ? ' · Delivery mode unconfirmed' : basis ? ` · ${basis.badge} (${basis.badgeSub})` : ' · UGC DEB Approved'
   const eyebrow = spec
     ? `${level} · ${pd.duration || '2 Years'}${approvalSuffix}`
-    : `${level} · ${specs.length > 0 ? `${specs.length} Specialisations · ` : ''}${pd.duration || '2 Years'}${approvalSuffix}`
+    : `${level} · ${specs.length > 0 ? `${(program === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? specs.length} Specialisations · ` : ''}${pd.duration || '2 Years'}${approvalSuffix}`
 
   const sub = !modeVerified
     ? `edifyedu.in cannot confirm that ${cleanName} runs this programme online. Check deb.ugc.ac.in and contact the university directly.`
