@@ -128,20 +128,34 @@ const SCRIPT_RE = new RegExp('[\\p{Script=Cyrillic}\\p{Script=Greek}]', 'u')
 const RANK_RE = /\b(QS|THE|AACSB|WASC|AMBA|EQUIS|NIRF|ICARE|ACBSP|IACBE|WES|Outlook|OUTLOOK)\b|Times Higher|I-?Gauge|\b[Rr]ank(?:s|ed|ings?)?\b/
 // Multi-word ranking names and "number one" forms in ANY case, with hyphens,
 // dots or spaces inside: India Today, Institution(s) of Eminence, I-o-E, IOE,
-// I.o.E., #1, #1st, No.1st, no1, number-1. Any leftover "eminence" fails too.
-// "No. 1" / "No 1" after a syllabus noun ("Paper No. 1", "Module No 1") is a
-// numbering, not a claim (QA rerun 4); everywhere else it still fails.
-// QA rerun 5 added assignment, lab and case study to the numbering nouns.
-const RANK_CI_RE = /india[\s-]*today|institutions?[\s-]+of[\s-]+eminence|\bI[\s.-]?o[\s.-]?E\b|\beminence\b|(?:#|\bnumber)[\s-]*1(?:st)?\b|(?<!\b(?:paper|module|unit|course|semester|sem|term|part|section|block|volume|assignment|lab|case[\s-]+study)\s+)\bno\.?[\s-]*1(?:st)?\b/i
-// QA rerun 6: the rerun-5 override that failed "No. 1" + an institution noun
-// even after a numbering noun is dropped, because it blocked syllabus titles
-// ("Unit No. 1 Online University Systems", "Paper No 1 School Management").
+// I.o.E., #1, #1st, number-1. Any leftover "eminence" fails too.
+const RANK_CI_RE = /india[\s-]*today|institutions?[\s-]+of[\s-]+eminence|\bI[\s.-]?o[\s.-]?E\b|\beminence\b|(?:#|\bnumber)[\s-]*1(?:st)?\b/i
+// "No. 1" (QA rerun 7): the English word "no" before a number is not a claim
+// ("no 1-year exit", "no 1:1 mentoring", "no 1st-year internship"). So "No"
+// must be capitalised or "no" must carry a dot, and the 1 must not run on
+// into a hyphen, colon or slash. "No. 1" / "no. 1" after a numbering noun
+// ("Paper No. 1", "Module No 1", "Form no. 1") is a numbering, not a claim
+// (QA reruns 4, 5 and 7; "form" added in rerun 7 for "Form no. 1 of the kit").
+const NO1_RE = /(?:\bNo\.?|\bno\.)\s?1(?:st)?\b(?![-:/])/g
+const NUMBERING_NOUN_BEFORE_RE = /\b(?:paper|module|unit|course|semester|sem|term|part|section|block|volume|assignment|lab|case[\s-]+study|form)\s+$/i
+function no1Claim(t: string): boolean {
+  NO1_RE.lastIndex = 0
+  let m: RegExpExecArray | null
+  while ((m = NO1_RE.exec(t))) {
+    if (!NUMBERING_NOUN_BEFORE_RE.test(t.slice(0, m.index))) return true
+  }
+  return false
+}
 // A possessive or article before "No. 1" always fails ("India's No. 1",
-// "the No 1", "a No. 1"). The override survives only in lower-case running
-// prose, which a Title Case syllabus title never is: "Term No 1 online
-// university in the state" still fails.
+// "the No 1", "a No. 1"), even after a numbering noun.
 const NO1_POSSESSIVE_RE = /(?:'s|\bthe|\ban?)\s+no\.?[\s-]*1(?:st)?\b/i
-const NO1_CLAIM_RE = /\b[Nn]o\.?[\s-]*1(?:st)?\s+(?:(?:online|private|state|deemed|central)\s+)*(?:universit(?:y|ies)|institutes?|institutions?|colleges?|schools?|b-schools?|choice|providers?|destination|brand)\b/
+// "No. 1" + an institution or choice noun (QA reruns 5 to 7). A lower-case
+// "no" respects the numbering exemption ("module no 1 online university
+// systems" passes, since it never reaches here). A capital "No" followed by a
+// lower-case institution noun is claim styling, not a title, so "Term No 1
+// online university in the state" still fails; Title Case syllabus titles
+// ("Unit No. 1 Online University Systems") pass.
+const NO1_CLAIM_RE = /\bNo\.?[\s-]*1(?:st)?\s+(?:(?:online|private|state|deemed|central)\s+)*(?:universit(?:y|ies)|institutes?|institutions?|colleges?|schools?|b-schools?|choice|providers?|destination|brand)\b/
 // Placement and rating claims with no "rank" word (QA rerun 4): "Placed 12th",
 // "positioned 3rd", "ranked 5th", "Rated 4.5 stars", "secured 5th position".
 const PLACED_RATED_RE = /\b(?:placed|positioned|ranked)\s+\d+(?:st|nd|rd|th)\b|\brated\s+\d(?:\.\d)?\s*(?:stars?|out\s+of|\/)|\b(?:secured|bagged|achieved|got)\s+(?:the\s+)?\d+(?:st|nd|rd|th)\s+(?:position|place|spot|rank)\b/i
@@ -152,27 +166,30 @@ const RATED_GRADE_RE = /\b(?:rated|Rated|RATED)\s+[A-D]{1,3}\+*(?![a-z])/
 const RATED_GRADE_PLUS_RE = /\brated\s+[a-d]{1,3}\++/i
 // A score out of 5 or 10 is a rating claim only near rating or review wording,
 // in either order, within 30 characters and no sentence break (QA rerun 6):
-// "Learners rate the MBA 4.5/5", "a 4.2 out of 5 rating". Grading and syllabus
-// counts ("CGPA 5.0/10", "3 out of 5 electives") pass: a score with an exempt
-// noun within two words either side is not a rating.
-const SCORE_NUM = String.raw`\b\d(?:\.\d)?\s*(?:out\s+of|\/)\s*(?:5|10)\b`
-const SCORE_WORD = String.raw`\b(?:rat(?:e|es|ed|ing|ings)|review(?:s|ed)?|stars?|scored\s+by)\b`
-const SCORE_WORD_FIRST_RE = new RegExp(SCORE_WORD + String.raw`[^.;!?]{0,30}?` + '(' + SCORE_NUM + ')', 'gi')
-const SCORE_NUM_FIRST_RE = new RegExp('(' + SCORE_NUM + ')' + String.raw`[^.;!?]{0,30}?` + SCORE_WORD, 'gi')
-const SCORE_EXEMPT_BEFORE_RE = /\b(?:c?gpa|grade[\s-]+points?|marks?|credits?|electives?|modules?|courses?|papers?|attempts?|weeks?)\b\W*(?:\w+\W+){0,2}$/i
-const SCORE_EXEMPT_AFTER_RE = /^\W*(?:\w+\W+){0,2}?(?:c?gpa|grade[\s-]+points?|marks?|credits?|electives?|modules?|courses?|papers?|attempts?|weeks?)\b/i
+// "Learners rate the MBA 4.5/5", "a 4.2 out of 5 rating". QA rerun 7 added
+// satisfaction, feedback, score and review-site names to the wording.
+// Grading and syllabus counts pass: a score with an exempt noun (CGPA, marks,
+// credits, electives, scale, range ...) within two words either side is not a
+// rating, and nor is either end of a range ("from 1/5 to 5/5").
+const SCORE_NUM_RE = /\b\d(?:\.\d)?\s*(?:out\s+of|\/)\s*(?:5|10)\b/g
+const SCORE_WORD = String.raw`\b(?:rat(?:e|es|ed|ing|ings)|review(?:s|ed)?|stars?|scored\s+by|satisfaction|feedback|scores?|trustpilot|google|glassdoor|mouthshut|justdial)\b`
+const SCORE_WORD_BEFORE_RE = new RegExp(SCORE_WORD + String.raw`[^.;!?]{0,30}$`, 'i')
+const SCORE_WORD_AFTER_RE = new RegExp(String.raw`^[^.;!?]{0,30}?` + SCORE_WORD, 'i')
+const SCORE_EXEMPT_NOUN = String.raw`(?:c?gpa|grade[\s-]+points?|marks?|credits?|electives?|modules?|courses?|papers?|attempts?|weeks?|scales?|ranges?)`
+const SCORE_EXEMPT_BEFORE_RE = new RegExp(String.raw`\b` + SCORE_EXEMPT_NOUN + String.raw`\b\W*(?:\w+\W+){0,2}$`, 'i')
+const SCORE_EXEMPT_AFTER_RE = new RegExp(String.raw`^\W*(?:\w+\W+){0,2}?` + SCORE_EXEMPT_NOUN + String.raw`\b`, 'i')
+const SCORE_RANGE_BEFORE_RE = /\d\s*(?:(?:out\s+of|\/)\s*\d+)?\s+to\s+$/i
+const SCORE_RANGE_AFTER_RE = /^\s+to\s+\d/i
 function scoreClaim(t: string): boolean {
-  for (const re of [SCORE_WORD_FIRST_RE, SCORE_NUM_FIRST_RE]) {
-    re.lastIndex = 0
-    let m: RegExpExecArray | null
-    while ((m = re.exec(t))) {
-      const num = m[1]
-      const at = m.index + m[0].indexOf(num)
-      const before = t.slice(0, at)
-      const after = t.slice(at + num.length)
-      if (!SCORE_EXEMPT_BEFORE_RE.test(before) && !SCORE_EXEMPT_AFTER_RE.test(after)) return true
-      re.lastIndex = m.index + 1
-    }
+  SCORE_NUM_RE.lastIndex = 0
+  let m: RegExpExecArray | null
+  while ((m = SCORE_NUM_RE.exec(t))) {
+    const before = t.slice(0, m.index)
+    const after = t.slice(m.index + m[0].length)
+    if (!SCORE_WORD_BEFORE_RE.test(before) && !SCORE_WORD_AFTER_RE.test(after)) continue
+    if (SCORE_EXEMPT_BEFORE_RE.test(before) || SCORE_EXEMPT_AFTER_RE.test(after)) continue
+    if (SCORE_RANGE_BEFORE_RE.test(before) || SCORE_RANGE_AFTER_RE.test(after)) continue
+    return true
   }
   return false
 }
@@ -330,7 +347,7 @@ function textProblem(raw: string, confirmedRow = false): string | null {
   if (EM_DASH_RE.test(t)) return 'contains an em dash'
   if (FILLER_RE.test(t)) return 'contains a house-style filler word'
   const unmasked = maskLegalName(t)
-  if (RANK_RE.test(unmasked) || RANK_CI_RE.test(unmasked) || NO1_POSSESSIVE_RE.test(unmasked) || NO1_CLAIM_RE.test(unmasked) || PLACED_RATED_RE.test(unmasked) || RATED_GRADE_RE.test(unmasked) || RATED_GRADE_PLUS_RE.test(unmasked) || scoreClaim(unmasked)) return 'mentions a ranking or an accreditor (QS, THE, AACSB, NIRF, IoE, WES, India Today, rank, No. 1, placed 12th, rated A+ ...)'
+  if (RANK_RE.test(unmasked) || RANK_CI_RE.test(unmasked) || no1Claim(unmasked) || NO1_POSSESSIVE_RE.test(unmasked) || NO1_CLAIM_RE.test(unmasked) || PLACED_RATED_RE.test(unmasked) || RATED_GRADE_RE.test(unmasked) || RATED_GRADE_PLUS_RE.test(unmasked) || scoreClaim(unmasked)) return 'mentions a ranking or an accreditor (QS, THE, AACSB, NIRF, IoE, WES, India Today, rank, No. 1, placed 12th, rated A+ ...)'
   const competitor = competitorNamed(t)
   if (competitor) return `names a blacklisted competitor (${competitor})`
   for (const r of ACCREDITOR_RULES) {

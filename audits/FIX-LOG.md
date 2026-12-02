@@ -1,5 +1,35 @@
 # Fix log
 
+## 2026-12-02 · Profile enrichment QA rerun 7: "no" + number is not "No. 1"; score wording (branch feat/profile-enrichment, not pushed)
+
+- **Why:** QA rerun 7 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun7.md, sweep scratchpad/qape8/inj8.mts) failed
+  on (c) only. The case-insensitive RANK_CI_RE branch `no.?[s-]*1` read the English word "no" before a number as
+  "No. 1", so "no 1-year exit option", "no 1:1 mentoring" and "no 1st-year internship" failed. Profiles often say what a
+  programme does not offer, so this blocks realistic copy.
+- **Gate (lib/university-profiles.ts), gate only, no data change:**
+  - The "no 1" branch moved out of RANK_CI_RE into no1Claim(). It uses `(?:No.?|no.)s?1(?:st)?(?![-:/])`
+    (case-sensitive). The numbering-noun exemption is kept, as a case-insensitive check on the text before.
+  - "form" is added to the numbering nouns, for "Form no. 1 of the admission kit".
+  - NO1_POSSESSIVE_RE is unchanged.
+  - NO1_CLAIM_RE now needs a capital "No". A lower-case "no" after a numbering noun is exempt ("module no 1 online
+    university systems"). Capital "No" plus a lower-case institution noun still fails ("Term No 1 online university",
+    inj6). Title Case syllabus titles pass.
+  - scoreClaim:
+    - Rewritten to test every score, not only the one nearest the rating word.
+    - "scale" and "range" added to the exempt nouns. Either end of a range ("from 1/5 to 5/5") is exempt.
+    - satisfaction, feedback and score added to the rating words. So are the review sites Trustpilot, Google,
+      Glassdoor, MouthShut and Justdial, which inj8 needs ("4.6/5 on Trustpilot").
+  - A lower-case "no" with no dot ("no1", "no 1") is no longer a claim, by this design.
+- **Tests:**
+  - Every inj8 row and every rerun-7 row is in the self-test, plus the coordinator's list. Must pass: "no 1-year",
+    "no 1:1", "no 1st-year", "Form no. 1", "rating scale from 1/5 to 5/5", the lower-case module title. Must fail:
+    "No. 1 online university", "no.1 university", "India's No. 1", "the No 1 choice", satisfaction 4.5/5, feedback
+    4.6/5.
+  - Self-test: 296 defects, 121 controls. 103 files clean.
+  - inj3 100/0, inj4 85/0, inj5 87/0, inj6 70/0, inj7 34/0 and inj8 34/0 wrong.
+  - End to end on silver-oak: the three "no 1" sentences exit 0, and "Learner satisfaction is 4.5/5" and "No. 1 online
+    university in Gujarat" exit 1. The file was restored.
+
 ## 2026-12-02 · Profile enrichment QA rerun 6: score, No. 1 and record rules narrowed (branch feat/profile-enrichment, not pushed)
 
 - **Why:** QA rerun 6 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun6.md, sweep scratchpad/qape7/inj7.mts)
