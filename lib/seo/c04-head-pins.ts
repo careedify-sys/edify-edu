@@ -39,7 +39,7 @@ export const C04_HEAD_PINS: Readonly<Record<string, HeadPin>> = {
     // Q-IG2 and hub facts (2026-12-02): MBA not confirmed online; NAAC grade dated (lib/seo/naac-dated.ts).
     // Hub facts QA (2026-12-03): the MA is on the UGC-DEB register for the 2026-27 July online session
     // (rows 12476 MA Economics, 12477 MA Sociology; deb.ugc.ac.in/Home/HEI_Prog_List, read 2026-12-02).
-    description: "Devi Ahilya Vishwavidyalaya online courses: MA. UGC-DEB lists its online MA for 2026-27; its MBA is not confirmed as online. NAAC A+ (2019 cycle). Based in Indore.",
+    description: "Devi Ahilya Vishwavidyalaya online courses: MA. UGC-DEB lists its online MA for 2026-27; its MBA is not confirmed as online. NAAC A+ (2019 cycle).",
   },
   "/universities/graphic-era-university-online": {
     description: "Graphic Era University online courses: B.Com, BBA, BCA. NIRF #48 University, NAAC A+. UGC-DEB approved. 25+ specialisations. Based in Dehradun.",

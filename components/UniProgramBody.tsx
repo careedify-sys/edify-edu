@@ -247,7 +247,11 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
         : `${specs.length} specialisation${specs.length === 1 ? '' : 's'}: ${formatSpecList(specs)}.` }] : []),
     { q: `Is ${cleanName} NAAC accredited?`,
       // Hub facts 2026-12-02: dated wording where our computed cycle date has passed (lib/seo/naac-dated.ts).
-      a: u.naac && naacDatedGrade(u.id, u.naac) ? `${cleanName} was graded NAAC ${naacDatedGrade(u.id, u.naac)}.${nirfLabel ? ` It holds a ${nirfLabel} rank.` : ''}` : u.naac ? `Yes. ${cleanName} holds NAAC ${u.naac} accreditation${nirfSuffix}.` : `${cleanName} is UGC-DEB entitled for online delivery. No NAAC grade is published on this page yet, so confirm the current grade at naac.gov.in.` },
+      a: u.naac && naacDatedGrade(u.id, u.naac) ? `${cleanName} was graded NAAC ${naacDatedGrade(u.id, u.naac)}.${nirfLabel ? ` It holds a ${nirfLabel} rank.` : ''}` : u.naac ? `Yes. ${cleanName} holds NAAC ${u.naac} accreditation${nirfSuffix}.` // Hub facts QA R2 (2026-12-03): the no-grade answer claimed DEB entitlement even where
+      // the body gate says otherwise (O.P. Jindal's MBA: register row 1963, 2021-22 only). Where
+      // bodyDebBasis holds, it uses the neutral wording of UniSpecBody's NAAC answer.
+      : bodyDebBasis(u.id, program) ? `No NAAC grade is published on this page yet. Check the current grade at naac.gov.in.`
+      : `${cleanName} is UGC-DEB entitled for online delivery. No NAAC grade is published on this page yet, so confirm the current grade at naac.gov.in.` },
     // B3 batch 2: non-MBA pages printed the MBA rule (u.eligibility). They now
     // print a programme-level rule or drop the question.
     ...(program === 'MBA'
