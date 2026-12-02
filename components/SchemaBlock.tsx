@@ -3,7 +3,7 @@ import { bodyDebApprovedSentence as debApprovedSentenceFor, isOnDebRegisterBody 
 import { META_MBA_SPEC_COUNT } from '@/lib/seo/meta-freeze'
 import type { Coupon } from '@/lib/coupons'
 import { formatUniversityDisplayName } from '@/lib/format'
-import { getProgramSchemaOffer, getProgramSchemaFeeFragment } from '@/lib/seo/program-schema'
+import { getProgramSchemaOffer, getProgramSchemaFeeFragment, closeSchemaSentence } from '@/lib/seo/program-schema'
 import { shouldIndexUniversity, shouldIndexProgramme } from '@/lib/seo/mode-unverified'
 import { durationYears as parseDurationYears } from '@/lib/seo/duration'
 // Sharda's MBA count follows its head freeze (6+, portal prints 7), C00 re-QA N2.
@@ -60,7 +60,9 @@ export default function SchemaBlock({ u, pd, program, programSlug, spec, specSlu
     name: spec ? `${brand} Online ${program}: ${spec} Specialisation` : `${brand} Online ${program}`,
     description: spec
       ? `Online ${program} with ${spec} specialisation from ${brand}.${u.naac ? ` NAAC ${u.naac} accredited,` : ''} ${debApprovedSentenceFor(u.id, program, 'UGC DEB approved.')} Admissions open for ${year}.`
-      : `${isOnDebRegisterBody(u.id, program) ? 'UGC DEB approved ' : ''}Online ${program} from ${brand}.${isOnDebRegisterBody(u.id, program) ? '' : ` ${debApprovedSentenceFor(u.id, program)}`}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}${program === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined ? '' : ((program === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? pd.specs?.length) ? ` ${(program === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? pd.specs?.length}+ specialisations` : ' No named specialisations'}${getProgramSchemaFeeFragment(u, program as Program)}.`,
+      // integ QA 2026-12-02: closeSchemaSentence, because a dropped count clause
+      // left "NAAC A+ accredited.." on the SGT, VGU, MMU and SAGE MBA hubs.
+      : closeSchemaSentence(`${isOnDebRegisterBody(u.id, program) ? 'UGC DEB approved ' : ''}Online ${program} from ${brand}.${isOnDebRegisterBody(u.id, program) ? '' : ` ${debApprovedSentenceFor(u.id, program)}`}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}${program === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined ? '' : ((program === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? pd.specs?.length) ? ` ${(program === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? pd.specs?.length}+ specialisations` : ' No named specialisations'}${getProgramSchemaFeeFragment(u, program as Program)}`),
     provider: {
       '@type': 'CollegeOrUniversity',
       name: u.name,

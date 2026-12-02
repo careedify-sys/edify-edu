@@ -247,8 +247,13 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
       a: `Approach the university directly for its current programme options and admission process. Confirm the delivery mode and the UGC position in writing before you pay anything.` },
   ]
 
+  // integ QA 2026-12-02: a programme whose online mode is not confirmed
+  // (lib/data/mode-unverified-programmes.json) skips the content JSON's TL;DR,
+  // UGC-DEB section and FAQs, which were written as an approved online MBA.
+  // The template FAQs above already follow bodyDebBasis.
+  const modeUnconfirmed = !!bodyDebBasis(u.id, program)?.deliveryUnconfirmed
   // Use content JSON FAQs for schema when available — keeps visible content and structured data in sync
-  const jsonFaqs = s?.faqs?.length
+  const jsonFaqs = s?.faqs?.length && !modeUnconfirmed
     ? s.faqs.map(f => ({ q: f.question, a: f.answer }))
     : null
   // First-hand hubs: fee tokens in the JSON ({{fee:mba/standard/one-time}}) are
@@ -268,7 +273,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   // page's single FAQPage), skipping any question the list already asks.
   // Selection and the conflict rule: lib/answers/hub-answers.ts.
   const hubAnswers = program === 'MBA' ? getHubAnswers(u) : null
-  const baseFaqs = fhFaqs ?? (s?.faqs?.length ? s.faqs.map(f => ({ q: f.question, a: f.answer })) : faqs)
+  const baseFaqs = fhFaqs ?? (s?.faqs?.length && !modeUnconfirmed ? s.faqs.map(f => ({ q: f.question, a: f.answer })) : faqs)
   // Some content-JSON FAQ items have no question; FAQBlock filters them, so
   // guard here too (f.q can be undefined at runtime despite the type).
   const askedQ = new Set(baseFaqs.map(f => (f.q ?? '').trim().toLowerCase()))
@@ -319,7 +324,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
         <NaacGradeWarning u={u} cleanName={cleanName} />
 
         {/* TL;DR block (generated content only) */}
-        {s?.tldr && (
+        {s?.tldr && !modeUnconfirmed && (
           <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-5">
             <div className="rounded-xl border border-amber-200 bg-amber-50 px-5 py-3">
               <span className="text-xs font-black text-amber-700 uppercase tracking-wide mr-2">TL;DR</span>
@@ -362,7 +367,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               </div>
 
               {/* §3B UGC-DEB (generated content only) */}
-              {s?.ugcDeb?.body && (
+              {s?.ugcDeb?.body && !modeUnconfirmed && (
                 <section className="rounded-xl border border-slate-200 bg-white p-6">
                   <h2 className="text-lg font-bold mb-3" style={{ color: '#0B1533' }}>
                     {s.ugcDeb.heading || `${cleanName} Online ${program}: UGC-DEB Approval Status`}
@@ -474,7 +479,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               <div id="admission">
                 {fh
                   ? <FirstHandMbaSections fh={fh} part="admission" eligibility={programmeEligibility(u, program)} />
-                  : <AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} />}
+                  : <AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} deliveryUnconfirmed={modeUnconfirmed} />}
               </div>
 
               {/* §13B ABC ID (generated content only) */}

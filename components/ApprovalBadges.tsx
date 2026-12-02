@@ -6,7 +6,7 @@
  * Used across University detail page sidebar, Specialization page header, and University cards.
  */
 
-import { bodyDebBasis } from '@/lib/seo/deb-basis'
+import { bodyDebBasis, profileDebBasis } from '@/lib/seo/deb-basis'
 
 interface ApprovalBadgesProps {
   approvals?: string[]
@@ -205,7 +205,7 @@ export default function ApprovalBadges({
   highlight,
   layout = 'row',
   universityId,
-  program = 'MBA',
+  program,
 }: ApprovalBadgesProps) {
   const isColumn = layout === 'column'
 
@@ -232,7 +232,10 @@ export default function ApprovalBadges({
     : { display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }
 
   const ugcDef = BADGE_DEFS.find(d => d.key === 'UGC DEB')!
-  const basis = bodyDebBasis(universityId, program)
+  // Hub and specialisation pages pass their programme and follow the
+  // programme-level mode gate. The profile passes none and keeps the MBA-led
+  // profile basis it printed before (integ QA 2026-12-02, Q-IG2).
+  const basis = program ? bodyDebBasis(universityId, program) : profileDebBasis(universityId, 'MBA')
   const aicteDef = BADGE_DEFS.find(d => d.key === 'AICTE')!
   const naacDef = BADGE_DEFS.find(d => d.key === 'NAAC')!
   const nirfDef = BADGE_DEFS.find(d => d.key === 'NIRF')!

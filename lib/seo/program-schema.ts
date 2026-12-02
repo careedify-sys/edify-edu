@@ -76,3 +76,13 @@ export function getProgramSchemaFeeFragment(
   const text = isLabelledFee(e) ? formatLabelledFee(e, u, program) : formatExactFee(e)
   return text ? `, fees ${text}` : ''
 }
+
+/**
+ * Ends schema prose with exactly one full stop. The MBA count clause can be
+ * dropped (lib/seo/meta-freeze.ts), which left the NAAC fragment's own "." as
+ * the last character and the template's closing "." after it: "NAAC A+
+ * accredited.." on four MBA hubs (integ QA 2026-12-02).
+ */
+export function closeSchemaSentence(text: string): string {
+  return text.endsWith('.') ? text : `${text}.`
+}

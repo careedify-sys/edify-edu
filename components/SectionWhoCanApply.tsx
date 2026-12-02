@@ -2,6 +2,7 @@ import type { University } from '@/lib/data'
 import { CheckCircle, XCircle } from 'lucide-react'
 import { getFirstHand } from '@/lib/data/first-hand'
 import { programmeEligibility } from '@/lib/seo/display-guards'
+import { bodyDebBasis } from '@/lib/seo/deb-basis'
 
 interface Props {
   u: University
@@ -46,7 +47,10 @@ export default function SectionWhoCanApply({ u, program, cleanName, hideLists = 
   // forWho/notFor, so its other programme hubs use the programme defaults
   // rather than print MBA copy on, say, the MCA page.
   const ownLists = program === 'MBA' || !getFirstHand(u.id)
-  const forWho = ownLists && u.forWho?.length ? u.forWho : defaults.forWho
+  // integ QA 2026-12-02: no "UGC DEB approved degree" fit line on a programme
+  // whose online mode is not confirmed (lib/data/mode-unverified-programmes.json).
+  const modeUnconfirmed = !!bodyDebBasis(u.id, program)?.deliveryUnconfirmed
+  const forWho = (ownLists && u.forWho?.length ? u.forWho : defaults.forWho).filter(w => !modeUnconfirmed || !/UGC[- ]?DEB/i.test(w))
   const notFor = ownLists && u.notFor?.length ? u.notFor : defaults.notFor
 
   // No eligibility and no lists would leave an empty card.

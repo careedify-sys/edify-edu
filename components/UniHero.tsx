@@ -65,13 +65,19 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
   const basis = bodyDebBasis(u.id, program)
   // MBA sweep (2026-11-28): no 2026-27 UGC-DEB online MBA entitlement found. See lib/seo/mba-deb-gate.ts.
   const debGap = mbaDebGap(u.id, program)
-  const approvalSuffix = !modeVerified ? ' · Delivery mode unconfirmed' : debGap ? ' · UGC-DEB entitlement not found' : basis ? ` · ${basis.badge} (${basis.badgeSub})` : ' · UGC DEB Approved'
+  // integ QA 2026-12-02: a programme in lib/data/mode-unverified-programmes.json
+  // (DBAOU, Devi Ahilya MBA) keeps its H1, which C04 froze with the title, but
+  // the eyebrow and sub line make no approval or online-delivery claim.
+  const deliveryUnconfirmed = !modeVerified || !!basis?.deliveryUnconfirmed
+  const approvalSuffix = deliveryUnconfirmed ? ' · Delivery mode unconfirmed' : debGap ? ' · UGC-DEB entitlement not found' : basis ? ` · ${basis.badge} (${basis.badgeSub})` : ' · UGC DEB Approved'
   const eyebrow = spec
     ? `${level} · ${pd.duration || '2 Years'}${approvalSuffix}`
     : `${level} · ${specs.length > 0 && !isPartialMbaSpecList(u.id, program) ? `${(program === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? specs.length} Specialisations · ` : ''}${pd.duration || '2 Years'}${approvalSuffix}`
 
   const sub = !modeVerified
     ? `edifyedu.in cannot confirm that ${cleanName} runs this programme online. Check deb.ugc.ac.in and contact the university directly.`
+    : deliveryUnconfirmed
+    ? `edifyedu.in cannot confirm that ${cleanName} runs this ${program} online. Talk to our counsellor before you apply.`
     : spec
     ? `${program} with ${spec} specialisation from ${cleanName}. ${basis ? basis.metaSentence : 'UGC DEB approved.'}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}`
     : (cleanCareerOutcome(pd.careerOutcome || '') || `Advance your career with an Online ${program} from ${cleanName}. ${specs.length > 0 && !isPartialMbaSpecList(u.id, program) ? `Choose from ${specs.length}+ industry-relevant specialisations. ` : ''}Study while working.`)

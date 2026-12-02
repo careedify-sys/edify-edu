@@ -19,7 +19,9 @@ export default function QuickFactsCard({ u, pd, program }: Props) {
   const basis = bodyDebBasis(u.id, program)
   const facts = [
     { icon: Clock, label: 'Duration', value: pd.duration || '2 Years' },
-    { icon: Monitor, label: 'Classes', value: 'Online' },
+    // integ QA 2026-12-02: no "Classes Online" row for a programme whose online
+    // delivery is not confirmed (lib/data/mode-unverified-programmes.json).
+    ...(basis?.deliveryUnconfirmed ? [] : [{ icon: Monitor, label: 'Classes', value: 'Online' }]),
     ...(isExamModeConfirmed(u) ? [{ icon: FileText, label: 'Exams', value: isExamCentre(u) ? 'At exam centres' : u.examMode }] : []),
     ...(u.naac ? [{ icon: Award, label: 'NAAC Grade', value: u.naac }] : []),
     ...((u as any).nirfMgt && (u as any).nirfMgt > 0 && (u as any).nirfMgt < 200 ? [{ icon: BarChart2, label: 'NIRF Management', value: `#${(u as any).nirfMgt}${u.nirfYear ? ` (${u.nirfYear})` : ''}` }] : u.nirf > 0 && u.nirf < 500 ? [{ icon: BarChart2, label: 'NIRF University', value: `#${u.nirf}${u.nirfYear ? ` (${u.nirfYear})` : ''}` }] : []),

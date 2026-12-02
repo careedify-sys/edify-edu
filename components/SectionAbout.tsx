@@ -2,7 +2,7 @@ import type { University, ProgramDetail } from '@/lib/data'
 import { formatSpecList } from '@/lib/data'
 import { formatRank, preferForProgram } from '@/lib/highlight'
 import { shouldIndexUniversity } from '@/lib/seo/mode-unverified'
-import { debBasis } from '@/lib/seo/deb-basis'
+import { debBasis, bodyDebBasis } from '@/lib/seo/deb-basis'
 import { mbaDebGap } from '@/lib/seo/mba-deb-gate'
 import { isExamCentre, isExamFromHome } from '@/lib/exam-mode'
 
@@ -42,6 +42,32 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
           <p>
             Contact {cleanName} directly and check deb.ugc.ac.in for the position that applies
             to your admission year before you act on anything here.
+          </p>
+        </div>
+      </section>
+    )
+  }
+
+  // integ QA 2026-12-02: the same treatment for one programme in
+  // lib/data/mode-unverified-programmes.json (DBAOU, Devi Ahilya MBA). The
+  // status note renders just above this section, so the section restates no
+  // fact of its own beyond the NAAC grade, which is the university's.
+  if (bodyDebBasis(u.id, program)?.deliveryUnconfirmed) {
+    return (
+      <section className="rounded-xl border border-slate-200 bg-white p-6">
+        <h2 className="text-lg font-bold mb-4" style={{ color: '#0B1533' }}>
+          {cleanName} {program}{spec ? ` in ${spec}` : ''}: What We Can Confirm
+        </h2>
+        <div className="space-y-3 text-[15px] text-slate-600 leading-relaxed">
+          <p>
+            edifyedu.in cannot confirm that {cleanName} runs this {program} online, so this
+            section does not describe its delivery, approval or study format. The note above
+            sets out what edifyedu.in found.
+          </p>
+          <p>
+            {u.naac ? `The university holds NAAC ${u.naac} accreditation. ` : ''}Confirm the
+            delivery mode and the UGC-DEB entitlement for your admission year in writing before
+            you apply.
           </p>
         </div>
       </section>

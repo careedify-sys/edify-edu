@@ -19,9 +19,10 @@
 // from a verify sheet. Absence from the register alone is not a basis.
 //
 // No heavy imports: client components (UniHero, ApprovalBadges) read this too.
-// ./mba-deb-gate is import-free as well.
+// ./mba-deb-gate is import-free as well, and ./mode-unverified imports one JSON file.
 
 import { mbaDebBasis } from './mba-deb-gate'
+import { programmeModeEntry } from './mode-unverified'
 
 export interface DebBasis {
   /** Badge title, replaces "UGC DEB". */
@@ -35,6 +36,12 @@ export interface DebBasis {
   /** One closing sentence for meta descriptions and schema prose. */
   metaSentence: string
   checkedOn: string
+  /**
+   * True when the programme's online delivery itself is not confirmed
+   * (lib/data/mode-unverified-programmes.json). Body copy then drops every
+   * "online classes" claim as well as the approval claim.
+   */
+  deliveryUnconfirmed?: boolean
 }
 
 export const NOT_ON_DEB_REGISTER: Readonly<Record<string, DebBasis>> = {
@@ -69,14 +76,51 @@ export function debApprovedSentence(uniId: string | undefined, form: 'UGC-DEB ap
 }
 
 /**
+ * The programme-level mode gate (C04, lib/data/mode-unverified-programmes.json)
+ * in DebBasis shape. integ QA 2026-12-02: the DBAOU and Devi Ahilya MBA hubs
+ * were noindexed with a status note that says the MBA is not confirmed online,
+ * while the hero, Quick Facts, overview and FAQ on the same page still said
+ * "UGC DEB Approved" and "Classes Online". The sentence is the note itself, so
+ * no new fact is introduced. The DEB wording stays neutral because the entries
+ * differ: DBAOU has an ODL-only register row, Devi Ahilya has an online row but
+ * no open online admission.
+ */
+export function programmeModeBasis(uniId: string | undefined, program: string = 'MBA'): DebBasis | null {
+  const e = uniId ? programmeModeEntry(uniId, program) : null
+  if (!e) return null
+  return {
+    badge: 'UGC-DEB',
+    badgeSub: `online ${program} not confirmed`,
+    short: `not confirmed as an online ${program}`,
+    sentence: e.status,
+    metaSentence: `edifyedu.in cannot confirm that this ${program} is offered online.`,
+    checkedOn: e.checkedOn,
+    deliveryUnconfirmed: true,
+  }
+}
+
+/**
+ * The university profile's body basis: debBasis plus the MBA DEB gate, without
+ * the programme-level mode gate. The profile is indexed and its copy is outside
+ * the integ mode-gate fix (QUESTIONS-FOR-RISHI.md Q-IG2), so it keeps exactly
+ * what it printed before. Hub and specialisation pages use bodyDebBasis.
+ */
+export function profileDebBasis(uniId: string | undefined, program: string = 'MBA'): DebBasis | null {
+  return debBasis(uniId) ?? mbaDebBasis(uniId, program)
+}
+
+/**
  * Body copy and body JSON-LD only (C03 QA F2, 2026-12-02). debBasis plus the
  * per-programme MBA DEB gate in ./mba-deb-gate: a gated university's MBA pages
  * must not say "UGC DEB approved" while the same page warns that the register
- * shows no online MBA entitlement. Never call this from generateMetadata:
- * titles and meta descriptions are frozen and keep using debBasis.
+ * shows no online MBA entitlement. The programme-level mode gate counts too
+ * (integ QA 2026-12-02), so a hub whose status note says the programme is not
+ * confirmed online never prints an approval or an online-delivery claim.
+ * Never call this from generateMetadata: titles and meta descriptions are
+ * frozen and keep using debBasis.
  */
 export function bodyDebBasis(uniId: string | undefined, program: string = 'MBA'): DebBasis | null {
-  return debBasis(uniId) ?? mbaDebBasis(uniId, program)
+  return profileDebBasis(uniId, program) ?? programmeModeBasis(uniId, program)
 }
 
 /** isOnDebRegister for body copy: also false on an MBA DEB-gated page. */

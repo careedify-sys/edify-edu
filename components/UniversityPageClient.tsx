@@ -33,7 +33,7 @@ import FirstHandUniversitySections from '@/components/FirstHandUniversitySection
 import { FirstHandText } from '@/components/FirstHandShared'
 import OwnerMbaSentence from '@/components/OwnerMbaSentence'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeConfirmed, isExamModeUnknown, examUnknownLine, isExamFromHome, EXAM_ONLINE_LINE } from '@/lib/exam-mode'
-import { bodyDebBasis } from '@/lib/seo/deb-basis'
+import { profileDebBasis } from '@/lib/seo/deb-basis'
 import { programmeEligibility } from '@/lib/seo/display-guards'
 import { feeCheckedLine, debSessionLine } from '@/lib/provenance'
 import UniversityCover from '@/components/UniversityCover'
@@ -115,7 +115,9 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
   // Not on the UGC-DEB register (lib/seo/deb-basis.ts): every "UGC DEB
   // approved" line below prints the recorded basis instead. A8, 2026-11-18.
   // C03 QA F2: the MBA DEB gate counts too, so a gated MBA never reads "UGC DEB approved".
-  const basis = bodyDebBasis(u.id, displayProgram)
+  // integ QA 2026-12-02: profileDebBasis leaves out the programme-level mode
+  // gate, so the indexed profile prints what it did before (Q-IG2).
+  const basis = profileDebBasis(u.id, displayProgram)
   // A9 (2026-11-18): the scholarship card said "Save up to ₹20,000 - ₹40,000"
   // on every university. Only u.mbaScholarships (published, with a source)
   // may name a figure; otherwise the card asks rather than claims.

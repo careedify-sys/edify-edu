@@ -1,5 +1,38 @@
 # Fix log
 
+## 2026-12-02 · Programme mode gate reaches the MBA body copy (branch fix/integ-mode-gate-copy, off integ 2efbd3fa, not pushed)
+
+- **Why:** the C01 post-merge QA (audits/qa/2026-12-02-mba-facts-c01-postmerge.md, item 2) failed the DBAOU MBA hub. C04's
+  programme-level gate (lib/data/mode-unverified-programmes.json) noindexed the hub and printed a note saying the MBA is
+  not confirmed online, but the hero eyebrow ("UGC DEB Approved"), hero sub line, approval badge, overview ("recognised
+  by UGC DEB", "live and recorded sessions"), Quick Facts ("Classes Online", "Approval UGC DEB") and the validity FAQ
+  ("Yes ... is UGC-DEB approved") still asserted both claims on the same page. Devi Ahilya's MBA hub had the same
+  contradiction. Every one of those surfaces read the university-level shouldIndexUniversity or the C03 MBA DEB gate,
+  and neither knows about a programme-level entry.
+- **One mechanism, not four:** lib/seo/deb-basis.ts gains programmeModeBasis, which turns a JSON entry into the same
+  DebBasis shape the C03 gate uses (sentence = the entry's own status text, so no new fact), plus a
+  deliveryUnconfirmed flag. bodyDebBasis now returns it, so the badge, Quick Facts approval row, validity FAQ (and its
+  FAQPage JSON-LD), sample-certificate copy and schema prose follow without new code. Only the surfaces that claim
+  online delivery read the flag: UniHero (eyebrow "Delivery mode unconfirmed", the wording the REVA gate already uses,
+  and a neutral sub line), QuickFactsCard (no Classes row), SectionAbout (a "What We Can Confirm" section, the REVA
+  pattern), SectionWhoCanApply (drops the "UGC DEB approved degree" fit line), AdmissionSteps (no LMS/live-session
+  promise), the spec FAQ "Can I work while doing ...", and UniProgramBody, which skips the content JSON TL;DR, UGC-DEB
+  section and FAQs (Devi Ahilya's JSON was written as an approved online MBA).
+- **Kept as is on purpose:** titles, H1s and meta descriptions (frozen; C04 kept H1s with titles, and C03 keeps metas
+  on debBasis). The indexed university profiles: profileDebBasis is the old bodyDebBasis and UniversityPageClient and
+  the profile's ApprovalBadges (no program prop) use it, so neither profile moves (Q-IG2). Madurai Kamaraj and Mumbai
+  have entries too, but their MBA hubs already 404.
+- **"accredited..":** SchemaBlock and the MBA hub's EducationalOccupationalProgram closed their prose with a literal "."
+  after the NAAC fragment's own "." when C01's partial-list guard dropped the count clause. New closeSchemaSentence in
+  lib/seo/program-schema.ts adds the full stop only when missing. At 2efbd3fa it fired on SGT and VGU (4 blocks); MMU and
+  SAGE no longer carried it after the C00 merge.
+- **Proof (base 2efbd3fa against this branch, both built, next start):** 2,996 URLs (sitemap plus every /universities
+  link in the build) fetched from both, 0 status changes, 0 title/description/robots/canonical/og/twitter changes. JSON-LD
+  or text changed only on the DBAOU and Devi Ahilya MBA hubs and their 6 spec pages, the SGT and VGU MBA hubs (full stop
+  only), plus the second commit's post and Sharda hub. On the 8 gated pages: 0 "UGC DEB Approved", 0 "Classes Online", 0
+  "recognised by UGC DEB", 0 "is UGC-DEB approved", 0 live-session lines; status note present once; titles identical.
+  /fees still "125 Universities Compared" and "published total fee for 59".
+
 ## 2026-12-02 · Merge C01 (f90272d) into integ/2026-11-28 (local, not pushed)
 
 - **Why one mode gate:** C01 shipped its own programme gate (MODE_UNVERIFIED_PROGRAMMES in lib/seo/mode-unverified.ts) for

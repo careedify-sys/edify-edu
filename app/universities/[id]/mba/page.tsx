@@ -18,7 +18,7 @@ import type { ProgramDetail } from '@/lib/data'
 import { getTitleName, getShortTitleName, clampTitle, clampTitleFeeLed, clampDescription } from '@/lib/seo-title'
 import { getDisplayFee, getExactFee, formatExactFeeShort } from '@/lib/fees'
 import { shouldIndexProgrammeHub } from '@/lib/seo/should-index'
-import { getProgramSchemaOffer, getProgramSchemaFeeFragment } from '@/lib/seo/program-schema'
+import { getProgramSchemaOffer, getProgramSchemaFeeFragment, closeSchemaSentence } from '@/lib/seo/program-schema'
 import { MBA_SEO_OVERRIDES } from '@/lib/mba-seo-overrides'
 import UniProgramBody from '@/components/UniProgramBody'
 import { pageKeywords } from '@/lib/page-keywords'
@@ -225,7 +225,8 @@ function MBAProgramSchema({
     '@context': 'https://schema.org',
     '@type': 'EducationalOccupationalProgram',
     name: `${brand} ${onlinePrefix(u.id)}MBA`,
-    description: `${bodyDebBasis(u.id, 'MBA') ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${bodyDebBasis(u.id, 'MBA') ? ` ${bodyDebBasis(u.id, 'MBA')!.metaSentence}` : ''}${naacAccredited(u.naac)}${META_MBA_SPEC_COUNT[u.id] !== undefined ? '' : (frozenMbaSpecCount(u.id) ?? pd.specs?.length) ? ` ${frozenMbaSpecCount(u.id) ?? pd.specs?.length}+ specialisations` : ' No named specialisations'}${getProgramSchemaFeeFragment(u, 'MBA')}.`,
+    // integ QA 2026-12-02: closeSchemaSentence ends it with one full stop ("accredited.." before).
+    description: closeSchemaSentence(`${bodyDebBasis(u.id, 'MBA') ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${bodyDebBasis(u.id, 'MBA') ? ` ${bodyDebBasis(u.id, 'MBA')!.metaSentence}` : ''}${naacAccredited(u.naac)}${META_MBA_SPEC_COUNT[u.id] !== undefined ? '' : (frozenMbaSpecCount(u.id) ?? pd.specs?.length) ? ` ${frozenMbaSpecCount(u.id) ?? pd.specs?.length}+ specialisations` : ' No named specialisations'}${getProgramSchemaFeeFragment(u, 'MBA')}`),
     url: pageUrl,
     provider: {
       '@type': 'CollegeOrUniversity',

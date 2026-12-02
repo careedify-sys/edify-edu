@@ -44,7 +44,7 @@ export const MODE_UNVERIFIED_UNIS: ReadonlySet<string> = new Set([
 // note from the JSON. The only import is that JSON, which is client-safe.
 import MODE_UNVERIFIED_PROGRAMMES_RAW from '../data/mode-unverified-programmes.json'
 
-interface ProgrammeModeEntry { status: string; checkedOn: string; sheet: string }
+export interface ProgrammeModeEntry { status: string; checkedOn: string; sheet: string }
 const PROGRAMME_ENTRIES = (MODE_UNVERIFIED_PROGRAMMES_RAW as { entries: Record<string, ProgrammeModeEntry> }).entries
 
 /** True when this (university, programme) pair is in lib/data/mode-unverified-programmes.json. */
@@ -55,6 +55,11 @@ export function isProgrammeModeUnverified(uniId: string, program: string): boole
 /** The status note for a gated pair, or null. Program is the label: 'MBA'. */
 export function programmeModeStatus(uniId: string, program: string): string | null {
   return isProgrammeModeUnverified(uniId, program) ? PROGRAMME_ENTRIES[`${uniId}|${program}`].status : null
+}
+
+/** The full JSON entry for a gated pair (status, checkedOn, sheet), or null. */
+export function programmeModeEntry(uniId: string, program: string): ProgrammeModeEntry | null {
+  return isProgrammeModeUnverified(uniId, program) ? PROGRAMME_ENTRIES[`${uniId}|${program}`] : null
 }
 
 /** False when the university or this programme of it has an unverified mode. */

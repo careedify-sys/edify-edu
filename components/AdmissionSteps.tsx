@@ -18,11 +18,14 @@ const POSTGRADUATE = new Set(['MBA', 'MCA', 'M.Com', 'MA', 'MSc', 'MBA (WX)'])
 // noPaymentModes: the university's fee source names no payment plan
 // (hasNoPublishedPaymentPlan, components/FeeBreakdown.tsx), so the step makes
 // no semester-wise, EMI or one-shot claim (C4 QA B2, 2026-11-28).
-export default function AdmissionSteps({ program, eligibility, noPaymentModes }: { program?: string; eligibility?: string; noPaymentModes?: boolean } = {}) {
+// deliveryUnconfirmed: the programme is in lib/data/mode-unverified-programmes.json,
+// so the last step makes no LMS or live-session claim (integ QA 2026-12-02).
+export default function AdmissionSteps({ program, eligibility, noPaymentModes, deliveryUnconfirmed }: { program?: string; eligibility?: string; noPaymentModes?: boolean; deliveryUnconfirmed?: boolean } = {}) {
   const elig = program && POSTGRADUATE.has(program) ? eligibility?.trim() : undefined
-  const steps = noPaymentModes
+  const steps = (noPaymentModes
     ? STEPS.map(s => (s.label === 'Pay Fees' ? { ...s, desc: 'Pay the fee as listed by the university' } : s))
-    : STEPS
+    : STEPS)
+    .map(s => (deliveryUnconfirmed && s.label === 'Attend Class' ? { ...s, desc: 'Confirm the start date and study mode with the university' } : s))
   return (
     <section className="rounded-xl border border-slate-200 bg-white p-6">
       <h2 className="text-lg font-bold text-navy mb-5" style={{ color: '#0B1533' }}>Admission Process</h2>
