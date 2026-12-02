@@ -107,23 +107,45 @@ const FILLER_RE = /\b(delve|comprehensive|testament|pivotal|landscape|navigate|r
 // record) in ApprovalBadges. A second, scraped copy on the same page can only
 // disagree with it, so those recognitions are never rendered from here.
 const REGULATOR_NAME_RE = /\b(AICTE|NAAC|NIRF|UGC|DEB)\b/i
+// Every rule below runs on norm(t), never on the raw string (QA rerun 3,
+// 2026-12-02). NFKC folds fullwidth letters and digits (fullwidth AICTE, a
+// fullwidth #1) to ASCII; removing \p{Cf} drops soft hyphens, zero-width
+// characters, the word joiner and the BOM, so AICTE split by a zero-width space
+// is read as AICTE. Cyrillic and Greek letters then fail outright (SCRIPT_RE in
+// textProblem), because a homoglyph A survives NFKC. Devanagari and curly quotes
+// are untouched. The full NAAC name becomes NAAC so the NAAC rules see it.
+// Built with new RegExp: the app tsconfig target rejects the u flag on a literal.
+const FORMAT_CHAR_RE = new RegExp('\\p{Cf}', 'gu')
+function norm(t: string): string {
+  return t.normalize('NFKC').replace(FORMAT_CHAR_RE, '').replace(/National Assessment and Accreditation Council/gi, 'NAAC')
+}
+const SCRIPT_RE = new RegExp('[\\p{Script=Cyrillic}\\p{Script=Greek}]', 'u')
 // Rankings and accreditor or recognition-body names, in ANY rendered text. QA
 // (audits/qa/2026-12-02-profile-enrichment-premerge.md) found 31 universities
 // rendering QS, THE, AACSB, WASC, IoE, NIRF, Outlook-ICARE, I-Gauge, WES and
 // IACBE claims that no regulator check confirmed. Acronyms are case-sensitive so
 // "the", "outlook" and "Ambala" do not match; checked against all 103 files.
-const RANK_RE = /\b(QS|THE|AACSB|WASC|AMBA|EQUIS|NIRF|IoE|ICARE|ACBSP|IACBE|WES|Outlook|OUTLOOK)\b|Times Higher|I-?Gauge|\b[Rr]ank(?:s|ed|ings?)?\b|\bNo\.?\s?1\b/
-// Multi-word ranking names in ANY case and with hyphens (QA rerun 2,
-// 2026-12-02: "INDIA TODAY", "India-Today", "IOE", "I.o.E.", "institutions of
-// eminence" all passed the case-sensitive RANK_RE). Any leftover "eminence"
-// fails too, so "was granted eminence" cannot ride beside the masked name.
-const RANK_CI_RE = /india[\s-]*today|institutions?[\s-]+of[\s-]+eminence|\bI\.?o\.?E\b|\beminence\b/i
+const RANK_RE = /\b(QS|THE|AACSB|WASC|AMBA|EQUIS|NIRF|ICARE|ACBSP|IACBE|WES|Outlook|OUTLOOK)\b|Times Higher|I-?Gauge|\b[Rr]ank(?:s|ed|ings?)?\b/
+// Multi-word ranking names and "number one" forms in ANY case, with hyphens,
+// dots or spaces inside: India Today, Institution(s) of Eminence, I-o-E, IOE,
+// I.o.E., #1, #1st, No.1st, no1, number-1. Any leftover "eminence" fails too.
+const RANK_CI_RE = /india[\s-]*today|institutions?[\s-]+of[\s-]+eminence|\bI[\s.-]?o[\s.-]?E\b|\beminence\b|(?:#|\bno\.?|\bnumber)[\s-]*1(?:st)?\b/i
 // One university's legal name contains "Institution of Eminence". The portal
-// uses it as a name (ace.snu.edu.in, checked 2026-12-02). Only the exact
-// restored sentence form is masked, case-sensitive, and only when a full stop
-// ends the sentence right after the name. Any following "status",
-// "designation", "-status" or other word means no mask, so RANK_CI_RE fails it.
-const LEGAL_NAME_RE = /\balumni status of Shiv Nadar Institution of Eminence(?=\.(?:\s|$))/g
+// uses it as a name (ace.snu.edu.in, checked 2026-12-02). The mask applies
+// only in the shiv-nadar-university-online file, only to whole sentences that
+// end "alumni status of Shiv Nadar Institution of Eminence." (case-sensitive),
+// and only when EVERY sentence of the item is such a sentence. One extra
+// sentence of any kind ("That Status came from the MoE in 2022.") leaves the
+// whole item unmasked, so RANK_CI_RE fails it.
+const LEGAL_NAME_ID = 'shiv-nadar-university-online'
+const LEGAL_NAME_SENTENCE_RE = /^[^.;!?]*\balumni status of Shiv Nadar Institution of Eminence\.$/
+const LEGAL_NAME = 'Shiv Nadar Institution of Eminence'
+function maskLegalName(t: string): string {
+  if (currentId !== LEGAL_NAME_ID) return t
+  const sentences = t.split(/(?<=[.!?;])\s+/)
+  if (!sentences.every(s => LEGAL_NAME_SENTENCE_RE.test(s))) return t
+  return sentences.map(s => s.replace(LEGAL_NAME, 'the university')).join(' ')
+}
 // Accreditor and approval-body claims (QA rerun 2026-12-02): AICTE, NBA, SAQS
 // and ACCA as an accreditor. Each fails in rendered text unless a
 // recognition naming that body carries regulatorCheck MATCH (see backedBodies).
@@ -140,24 +162,44 @@ const ACCREDITOR_RULES: { body: string; text: RegExp; name: RegExp }[] = [
 const ACCREDITED_RE = /\baccredit(?:ed|ation|s)?\b/i
 // Superlatives (house style), salary claims and internal reviewer notes.
 const TOP_BEST_RE = /\b(top|best)\b/i
-// "Leading", "renowned" style superlatives. "leading to" (a degree) is a route, not praise.
-const SUPERLATIVE_RE = /\b(?:leading(?!\s+to\b)|renowned|eminent|prestigious|reputed|premier|world[\s-]?class|finest|foremost|acclaimed|esteemed|elite|unparalleled|unmatched|coveted|largest|pioneer(?:s|ing)?|number[\s-]+one|no\.?\s?1)\b|#\s?1\b/i
-// A NAAC sentence may say "accredited" about NAAC only. QA rerun 2 got
-// "Accredited by NAAC and AMDISA", "NAAC-accredited and ABET accredited" and
-// "Re-accredited by NAAC, and accredited by IAO" through. Bodies UGC and DEB
-// are the regulator, not accreditors, and pass; a MATCH-backed body passes.
-function naacSentenceAccreditorProblem(s: string): string | null {
-  const ok = (b: string) => /^(?:NAAC|UGC|DEB|UGC-DEB)$/i.test(b) || ACCREDITOR_RULES.some(r => backedBodies.has(r.body) && r.name.test(b))
-  const words = (s.replace(/National Assessment and Accreditation Council/gi, 'NAAC').match(/accredit/gi) || []).length
-  if (words > 1) return 'a NAAC sentence says "accredited" twice, so it names a second accreditor'
-  const checks = [
-    /\baccredit\w*\s+(?:by|from)\s+(?:the\s+)?([A-Z][\w-]*)/g,
-    /\bNAAC\b[^.;,]{0,25}?\s(?:and|&)\s+(?:by\s+)?(?:the\s+)?([A-Z][A-Za-z-]+)/g,
-    /,\s*(?:and\s+)?by\s+(?:the\s+)?([A-Z][\w-]*)/g,
-    /\b([A-Z][A-Z&]{1,})[\s-]+accredit/g,
-  ]
-  for (const re of checks) for (const m of Array.from(s.matchAll(re))) {
-    if (!ok(m[1]) && !/^(?:A|B|C|Grade|UGC-entitled)$/.test(m[1])) return `a NAAC sentence also credits ${m[1]} as an accreditor, and no MATCH recognition backs it`
+// "Leading", "renowned" style superlatives. "leading to" (a degree) is a route,
+// not praise; "1st semester" is a term, but "1st choice" is a claim.
+const SUPERLATIVE_RE = /\b(?:leading(?!\s+to\b)|renowned|eminent|prestigious|reputed|premier|world[\s-]?class|finest|foremost|acclaimed|esteemed|elite|unparalleled|unmatched|coveted|largest|pioneer(?:s|ing)?|number[\s-]+one|numero[\s-]+uno|(?:1st|first)[\s-]+choice)\b/i
+// A NAAC sentence may credit NAAC only. Captured tokens count as a second
+// accreditor only when they look like a body: an all-caps acronym, or a phrase
+// with a body noun. "Karnataka", "JAIN runs" and "the University Grants
+// Commission lists it" are not accreditor claims (QA rerun 3 false positives).
+// UGC and DEB are the regulator; a MATCH-backed body passes.
+const BODY_NOUN_RE = /\b(?:Accreditation|Board|Council|Agency|Organi[sz]ation|Association|Commission|Society|Service|Bureau|Authority|Network|Institute|Alliance|Federation|System)\b/
+const TOKEN = String.raw`([A-Za-z][\w&-]*(?:\s+(?:of|for|and|[A-Z][\w-]*))*)`
+const NAAC_CHAIN_RES: { re: RegExp; anyToken: boolean }[] = [
+  // "accredited by X" / "accreditation from the X"
+  { re: new RegExp(String.raw`\b[Aa]ccredit\w*\s+(?:by|from)\s+(?:the\s+)?` + TOKEN, 'g'), anyToken: false },
+  // "NAAC ... and X" / "plus X" / "also X", close to NAAC
+  { re: new RegExp(String.raw`\bNAAC\b[^.;,]{0,25}?\s(?:and|&|plus|also)\s+(?:by\s+|from\s+)?(?:the\s+)?` + TOKEN, 'g'), anyToken: false },
+  // a list after a comma: ", AMDISA and ABET", ", AMDISA too", ", also IACBE"
+  { re: new RegExp(String.raw`,\s*(?:and\s+|also\s+)?(?:by\s+|from\s+)?(?:the\s+)?` + TOKEN + String.raw`(?=\s*(?:,|\.|;|\(|\)|$|\band\b|\btoo\b|\balso\b))`, 'g'), anyToken: false },
+  // "and by X" / "and from X": any token at all, in any case ("and by amdisa")
+  { re: /\band\s+(?:by|from)\s+(?:the\s+)?([\w&-]+)/gi, anyToken: true },
+  // "AMDISA-accredited", "ABET accredited"
+  { re: /\b([A-Z][A-Z&]{1,})[\s-]+accredit/g, anyToken: false },
+]
+// Programme names in a list ("its online MBA, MCA, BBA, BCA and MA") are not bodies.
+const PROGRAMME_ACRONYM_RE = /^(?:MBA|MCA|BBA|BCA|BA|MA|BSC|MSC|BCOM|MCOM|PGDM|PGDBA|PHD|BTECH|MTECH|LLB|LLM|BED|MED|UG|PG)$/i
+function naacSentenceAccreditorProblem(sentence: string): string | null {
+  const s = sentence.replace(/University Grants Commission/g, 'UGC')
+  const allowed = (b: string) => /^(?:NAAC|UGC|DEB|UGC-DEB)$/i.test(b) || ACCREDITOR_RULES.some(r => backedBodies.has(r.body) && r.name.test(b))
+  const looksLikeBody = (b: string) => {
+    const first = b.split(/\s+/)[0]
+    if (PROGRAMME_ACRONYM_RE.test(first)) return false
+    return /^[A-Z][A-Z&-]{1,}$/.test(first) || BODY_NOUN_RE.test(b)
+  }
+  if ((s.match(/accredit/gi) || []).length > 1) return 'a NAAC sentence says "accredited" twice, so it names a second accreditor'
+  for (const { re, anyToken } of NAAC_CHAIN_RES) for (const m of Array.from(s.matchAll(re))) {
+    const tok = m[1].trim()
+    const first = tok.split(/\s+/)[0]
+    if (allowed(first) || allowed(tok)) continue
+    if (anyToken || looksLikeBody(tok)) return `a NAAC sentence also credits ${tok} as an accreditor, and no MATCH recognition backs it`
   }
   return null
 }
@@ -181,6 +223,8 @@ let recordNaac: string | null = null
 // Accreditor bodies backed by a recognition with regulatorCheck MATCH, set per
 // validateUniversityProfile call like recordNaac.
 let backedBodies: Set<string> = new Set()
+// The profile id being validated; the Shiv Nadar name mask applies only there.
+let currentId: string | null = null
 
 export type ProfileProblem = { path: string; reason: string }
 
@@ -190,13 +234,15 @@ function isSource(s: unknown): s is string {
 
 // confirmedRow: a recognition row that already passed regulatorCheck MATCH. Its
 // own name may be an accreditation body ("National Board of Accreditation").
-function textProblem(t: string, confirmedRow = false): string | null {
+function textProblem(raw: string, confirmedRow = false): string | null {
+  const t = norm(raw)
+  if (SCRIPT_RE.test(t)) return 'contains a Cyrillic or Greek letter (possible homoglyph)'
   if (FEE_RE.test(t)) return 'looks like a fee (₹/Rs/INR/lakh amount or fee/EMI/instalment wording)'
   if (URL_RE.test(t)) return 'contains a URL or domain'
   if (EM_DASH_RE.test(t)) return 'contains an em dash'
   if (FILLER_RE.test(t)) return 'contains a house-style filler word'
-  const unmasked = t.replace(LEGAL_NAME_RE, 'alumni status of the university')
-  if (RANK_RE.test(unmasked) || RANK_CI_RE.test(unmasked)) return 'mentions a ranking or an accreditor (QS, THE, AACSB, NIRF, IoE, WES, rank, No. 1 ...)'
+  const unmasked = maskLegalName(t)
+  if (RANK_RE.test(unmasked) || RANK_CI_RE.test(unmasked)) return 'mentions a ranking or an accreditor (QS, THE, AACSB, NIRF, IoE, WES, India Today, rank, No. 1 ...)'
   for (const r of ACCREDITOR_RULES) {
     if (r.text.test(t) && !backedBodies.has(r.body)) return `names ${r.body} as an accreditor or approver, and no recognition with regulatorCheck MATCH backs it`
   }
@@ -211,12 +257,14 @@ function textProblem(t: string, confirmedRow = false): string | null {
     return 'says "accredited" outside a NAAC statement or a MATCH-backed accreditor'
   }
   if (TOP_BEST_RE.test(t)) return 'uses top/best wording'
-  if (SUPERLATIVE_RE.test(t)) return 'uses a superlative (leading, renowned, reputed, prestigious ...)'
+  if (SUPERLATIVE_RE.test(t)) return 'uses a superlative (leading, renowned, reputed, largest, pioneer, number one ...)'
   if (SALARY_RE.test(t)) return 'mentions salary or a hike'
   if (REVIEWER_NOTE_RE.test(t)) return 'contains an internal reviewer note'
   return naacProblem(t)
 }
 
+// t is already norm()-ed by textProblem, so a fullwidth or zero-width-split NAAC
+// is read as NAAC and its grade is compared with lib/data.ts.
 function naacProblem(t: string): string | null {
   if (!/\bNAAC\b/i.test(t)) return null
   if (!recordNaac) return 'mentions NAAC but lib/data.ts has no NAAC grade for this university'
@@ -238,7 +286,10 @@ function copyProblem(t: string): string | null {
 
 function clean(s: unknown): string | null {
   if (typeof s !== 'string') return null
-  const t = s.replace(/\s+/g, ' ').trim()
+  // JS \s includes U+FEFF, so a BOM inside a word ("Ind<BOM>ia") would turn
+  // into a space here and dodge norm(). Drop it first; other \p{Cf} characters
+  // are not \s and reach norm() intact.
+  const t = s.replace(/﻿/g, '').replace(/\s+/g, ' ').trim()
   return t ? t : null
 }
 
@@ -307,6 +358,9 @@ function people(list: unknown, at: string, problems: ProfileProblem[]): Resolved
 export function validateUniversityProfile(raw: unknown, expectedId?: string, ctx: { naac?: string | null } = {}): { profile: ResolvedUniversityProfile | null; problems: ProfileProblem[] } {
   recordNaac = ctx.naac || null
   backedBodies = new Set()
+  // The file's own id (the check script passes the file name); falls back to the
+  // id inside the JSON only when no expected id is given.
+  currentId = expectedId ?? (raw && typeof raw === 'object' && typeof (raw as { id?: unknown }).id === 'string' ? (raw as { id: string }).id : null)
   const problems: ProfileProblem[] = []
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return { profile: null, problems: [{ path: '$', reason: 'not an object' }] }
   const r = raw as RawUniversityProfile

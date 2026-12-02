@@ -1,5 +1,51 @@
 # Fix log
 
+## 2026-12-02 · Profile enrichment QA round 5: structural gate hardening (branch feat/profile-enrichment, not pushed)
+
+- **Why:** QA rerun 3 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun3.md) showed that four rounds of added
+  regexes still left whole classes of evasion open. 51 of 85 cases in scratchpad/qape4/inj4.mts passed: homoglyphs
+  (Cyrillic/Greek A, C, T, E, omicron), fullwidth letters and "#1", zero-width characters and soft hyphens inside words,
+  "I-o-E", NAAC comma chains ("Accredited by NAAC, AMDISA and ABET"), "and from AMDISA", "#1st" and "No.1st". Seven of
+  them exited 0 end to end. A fullwidth or homoglyph NAAC also skipped the NAAC-equals-lib/data.ts check, so a wrong
+  grade could render. The round-4 NAAC rule also rejected three legitimate sentences (Karnataka, "the University
+  Grants Commission lists it", the full NAAC name). This round fixes the input before any rule reads it, instead of
+  adding more patterns.
+- **Structural changes (lib/university-profiles.ts):**
+  - `norm()` runs once at the top of textProblem, and every rule reads its output, naacProblem included. It applies
+    NFKC (so fullwidth letters and digits fold to ASCII), removes `\p{Cf}` (U+00AD, U+200B to U+200F, U+2060, U+FEFF),
+    and folds "National Assessment and Accreditation Council" to NAAC.
+  - `clean()` drops U+FEFF before collapsing whitespace. JS `\s` includes the BOM, so "Ind<BOM>ia" had become
+    "Ind ia" and slipped past norm(). That was the cause of the last two inj4 misses on the first run.
+  - Any Cyrillic or Greek letter fails, since homoglyphs survive NFKC. Devanagari and curly quotes pass; 0 of 103
+    files contain Cyrillic or Greek.
+  - Ranking patterns, case-insensitive: `(?:#|\bno\.?|\bnumber)[\s-]*1(?:st)?\b` and `\bI[\s.-]?o[\s.-]?E\b`, plus
+    India Today, Institution(s) of Eminence and any leftover "eminence". The case-sensitive `No.1` and `IoE` entries left
+    RANK_RE. "numero uno" and "1st/first choice" joined the superlatives; "1st semester" still passes.
+  - Shiv Nadar mask: tied to the shiv-nadar-university-online file id, which the check script and the page loader both
+    pass. It applies only when EVERY sentence of the item ends "alumni status of Shiv Nadar Institution of Eminence."
+    (case-sensitive). Any other sentence in the same item ("That Status came from the MoE in 2022.", "status.") leaves
+    the whole item unmasked, so it fails. The same sentence in any other university's file fails.
+  - NAAC chains: in a sentence that names NAAC and says accredited, a second body fails when it follows "accredited
+    by/from", "NAAC ... and/plus/also", a comma list (", AMDISA and ABET", ", AMDISA too"), or "and by"/"and from"
+    (any token, any case: "and by amdisa"). A captured token counts as a body only when its first word is an all-caps
+    acronym that is not a programme name (MBA, MCA, BBA ...), or the phrase carries a body noun (Board, Council,
+    Agency, Service, Association ...). So Karnataka, "JAIN runs" and "the University Grants Commission lists it" pass,
+    and so does Assam Don Bosco's real intro ("NAAC 'A' accreditation, and UGC-DEB has approved its online MBA, MCA,
+    BBA, BCA and MA"). That sentence was a false hit on the first draft, which is why programme names are excluded.
+- **Self-test (scripts/check-university-profiles.mjs):** 152 injected defects and 19 reader-safe controls. Every inj4
+  MISS and every inj4 control was added, run against the fixture with NAAC A+, with no NAAC record, and under the
+  shiv-nadar id. The legal-name control moved out of the generic fixture, where it now correctly fails, into the
+  shiv-nadar-id cases.
+- **Results:** inj3.mts 100 cases and inj4.mts 85 cases, 0 not as expected; all 103 files clean. Eight end-to-end
+  injections through the real gate each exited 1, and every file was restored: Cyrillic AICTE, fullwidth AICTE,
+  India+ZWSP+Today, I+ZWSP+oE, "Accredited by NAAC, AMDISA and ABET" and "accreditation from NAAC (A++) and from AMDISA"
+  on jain, "#1st", and the Shiv Nadar sentence in silver-oak. The page loader still renders the Shiv Nadar item.
+- **Build note:** the first build failed with "This regular expression flag is only available when targeting 'es6' or
+  later": the app tsconfig rejects a `u` flag on a regex literal. The two Unicode regexes (`\p{Cf}`, the script test)
+  are now built with `new RegExp(..., 'u')`, and the build passes. tsx had not caught it, so the self-test alone is
+  not proof the app compiles.
+- **No data change.**
+
 ## 2026-12-02 · Profile enrichment QA round 4: gate regex gaps (branch feat/profile-enrichment, not pushed)
 
 - **Why:** QA rerun 2 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun2.md) found the round-3 gate weaker than its

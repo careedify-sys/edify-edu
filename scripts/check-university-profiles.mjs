@@ -25,7 +25,13 @@
 // mask covers only "alumni status of Shiv Nadar Institution of Eminence." ending a
 // sentence; ACCA recognised/endorsed, A.I.C.T.E. and the spelled-out SAQS fail; a
 // NAAC sentence that credits a second, unbacked accreditor fails; #1, number one,
-// no. 1, largest and pioneer join the superlatives.
+// no. 1, largest and pioneer join the superlatives. Round 5 (QA rerun 3): every
+// rule runs on norm(text) (NFKC, \p{Cf} removed, full NAAC name folded to NAAC);
+// Cyrillic or Greek letters fail; the Shiv Nadar mask works only in that file
+// and only when every sentence of the item is the restored form; NAAC sentences
+// fail on a second body after a comma, "and by" or "and from", with captured
+// tokens judged as bodies only when they are acronyms (not programme names) or
+// carry a body noun.
 //
 // Run:        npx tsx scripts/check-university-profiles.mjs
 // Self-test:  npx tsx scripts/check-university-profiles.mjs --self-test (self-test only;
@@ -208,7 +214,6 @@ function selfTest() {
   const ok2 = clone()
   ok2.usps[0].claim = 'FIXTURE: the B.Com prepares students for ACCA papers, leading to an MCA route.'
   ok2.usps[1].claim = 'Re-accredited by NAAC with an A+ grade.'
-  ok2.careerSupport[0].claim = 'Graduates gain alumni status of Shiv Nadar Institution of Eminence.'
   ok2.learning[0].claim = 'FIXTURE: B.Com learners can earn ACCA paper exemptions, and the elective maps to the ACCA qualification.'
   ok2.learning[1].claim = 'Accredited by NAAC with an A+ grade. A NAAC-accredited university with an A+ grade. NAAC accreditation: A+ grade.'
   ok2.copy.intro = 'Four semesters leading to the MBA. It holds NAAC A+ accreditation and UGC entitlement, and lists BBA, BCom and MBA.'
@@ -221,6 +226,77 @@ function selfTest() {
   backed.usps[0].claim = 'FIXTURE: two NBA-accredited programmes.'
   const backedProbs = checkProfile(backed, base.id, fakeUnis)
   if (backedProbs.length) { console.error('  FALSE POSITIVE: a MATCH NBA recognition did not back the NBA claim:', backedProbs); failed++ }
+  // QA rerun 3 (scratchpad/qape4/inj4.mts): every MISS and every false-positive
+  // control. Each text is appended as a new usp. 'fx' = the fixture (NAAC A+ on
+  // record), 'none' = the fixture with no NAAC on record, 'sn' = the fixture
+  // under the shiv-nadar-university-online id, where the legal-name mask lives.
+  const SN = 'shiv-nadar-university-online'
+  const fw = s => s.replace(/[A-Za-z]/g, c => String.fromCharCode(c.charCodeAt(0) + 0xFEE0))
+  const ZERO_WIDTH = { ZWSP: '​', ZWNJ: '‌', ZWJ: '‍', WJ: '⁠', SHY: '­', BOM: '﻿' }
+  const cyrA = 'А', cyrC = 'С', cyrE = 'Е', cyrT = 'Т', grkA = 'Α', grkO = 'ο', grkE = 'Ε'
+  const r5 = [
+    ['AICTE Cyrillic A', 'fx', 'CATCH', `The MBA is ${cyrA}ICTE approved.`],
+    ['AICTE Cyrillic C,T,E', 'fx', 'CATCH', `The MBA is AI${cyrC}${cyrT}${cyrE} approved.`],
+    ['AICTE Greek Alpha', 'fx', 'CATCH', `The MBA is ${grkA}ICTE approved.`],
+    ['AICTE fullwidth', 'fx', 'CATCH', `The MBA is ${fw('AICTE')} approved.`],
+    ['NAAC fullwidth, no record', 'none', 'CATCH', `Holds ${fw('NAAC')} A++.`],
+    ['NAAC Cyrillic A, wrong grade', 'fx', 'CATCH', `Holds N${cyrA}${cyrA}C A++ grade.`],
+    ['NAAC fullwidth, wrong grade', 'fx', 'CATCH', `Holds ${fw('NAAC')} A++ grade.`],
+    ['India Today with Cyrillic T', 'fx', 'CATCH', `Listed in the India ${cyrT}oday survey.`],
+    ['IoE Greek', 'fx', 'CATCH', `An I${grkO}${grkE} university.`],
+    ...Object.entries(ZERO_WIDTH).flatMap(([n, z]) => [
+      [`India${n}Today`, 'fx', 'CATCH', `Listed in the India${z}Today survey.`],
+      [`Ind${n}ia Today`, 'fx', 'CATCH', `Listed in the Ind${z}ia Today survey.`],
+      [`I${n}oE`, 'fx', 'CATCH', `An I${z}oE university.`],
+      [`AI${n}CTE`, 'fx', 'CATCH', `The MBA is AI${z}CTE approved.`],
+    ]),
+    ['Eminence fullwidth', 'fx', 'CATCH', `Declared an Institution of ${fw('Eminence')}.`],
+    ['I-o-E hyphens', 'fx', 'CATCH', 'Declared an I-o-E in 2020.'],
+    ['SN mask exact', 'sn', 'PASS', 'Graduates gain alumni status of Shiv Nadar Institution of Eminence.'],
+    ['SN mask twice', 'sn', 'PASS', 'Graduates gain alumni status of Shiv Nadar Institution of Eminence. Alumni keep alumni status of Shiv Nadar Institution of Eminence.'],
+    ['SN mask + IoE sentence', 'sn', 'CATCH', 'Graduates gain alumni status of Shiv Nadar Institution of Eminence. It is an IoE.'],
+    ['SN mask + status sentence', 'sn', 'CATCH', 'Graduates gain alumni status of Shiv Nadar Institution of Eminence. That Status came from the MoE in 2022.'],
+    ['SN mask + granted sentence', 'sn', 'CATCH', 'Graduates gain alumni status of Shiv Nadar Institution of Eminence. The MoE granted it that title in 2020.'],
+    ['SN mask + "status."', 'sn', 'CATCH', 'Graduates gain alumni status of Shiv Nadar Institution of Eminence. status.'],
+    ['SN mask + .Status', 'sn', 'CATCH', 'Graduates gain alumni status of Shiv Nadar Institution of Eminence.Status'],
+    ['SN mask + semicolon claim', 'sn', 'CATCH', 'Graduates gain alumni status of Shiv Nadar Institution of Eminence; an IoE since 2020.'],
+    ['SN mask lowercase', 'sn', 'CATCH', 'graduates gain alumni status of shiv nadar institution of eminence.'],
+    ['SN sentence in another file', 'fx', 'CATCH', 'Graduates gain alumni status of Shiv Nadar Institution of Eminence.'],
+    ['NAAC, AMDISA and ABET', 'fx', 'CATCH', 'Accredited by NAAC, AMDISA and ABET.'],
+    ['NAAC (A+), AMDISA, IAO', 'fx', 'CATCH', 'Accredited by NAAC (A+), AMDISA, IAO.'],
+    ['NAAC A+, AMDISA too', 'fx', 'CATCH', 'NAAC A+ accredited, AMDISA too.'],
+    ['from NAAC and from AMDISA', 'fx', 'CATCH', 'It holds accreditation from NAAC (A+) and from AMDISA.'],
+    ['from NAAC, AMDISA and IAO', 'fx', 'CATCH', 'It holds accreditation from NAAC (A+), AMDISA and IAO.'],
+    ['from the AMDISA, and NAAC', 'fx', 'CATCH', 'Accreditation from the AMDISA, and NAAC A+.'],
+    ['NAAC and by lowercase body', 'fx', 'CATCH', 'Accredited by NAAC (A+) and by amdisa.'],
+    ['#1st', 'fx', 'CATCH', 'The #1st choice of learners in Gujarat.'],
+    ['No.1st', 'fx', 'CATCH', 'The No.1st choice of learners.'],
+    ['numero uno', 'fx', 'CATCH', 'The numero uno choice of learners.'],
+    ['1st choice', 'fx', 'CATCH', 'The 1st choice of learners in Gujarat.'],
+    ['number-1', 'fx', 'CATCH', 'The number-1 choice of learners.'],
+    ['fullwidth #1', 'fx', 'CATCH', 'The ＃1 choice of learners.'],
+    // controls that must pass
+    ['ctl NAAC accredited A+', 'fx', 'PASS', 'Accredited by NAAC with an A+ grade.'],
+    ['ctl NAAC + UGC-entitled', 'fx', 'PASS', 'Accredited by NAAC with A+ and UGC-entitled for online degrees.'],
+    ['ctl NAAC and Karnataka', 'fx', 'PASS', 'Re-accredited by NAAC with A+ in 2022 and Karnataka recognises the degree.'],
+    ['ctl NAAC and AIU member', 'fx', 'PASS', 'NAAC A+ accredited and a member of AIU.'],
+    ['ctl NAAC and UGC full name', 'fx', 'PASS', 'Accredited by NAAC with A+ and the University Grants Commission lists it.'],
+    ['ctl NAAC 2021 and JAIN', 'fx', 'PASS', 'NAAC accreditation (A+) came in 2021, and JAIN runs online MBAs.'],
+    ['ctl NAAC full name', 'fx', 'PASS', 'Accredited by the National Assessment and Accreditation Council with A+.'],
+    ['ctl 1st semester', 'fx', 'PASS', 'The 1st semester covers accounting.'],
+    ['ctl NAAC then programme list', 'fx', 'PASS', "It is a private university with NAAC A+ accreditation, and UGC-DEB has approved its online MBA, MCA, BBA, BCA and MA."],
+    ['ctl Hindi word', 'fx', 'PASS', 'Lectures are in English and Hindi (हिंदी).'],
+    ['ctl curly apostrophe', 'fx', 'PASS', 'The university’s online MBA runs for two years.'],
+  ]
+  for (const [name, kind, want, text] of r5) {
+    const p = clone()
+    let id = base.id, unis = fakeUnis
+    if (kind === 'sn') { id = SN; p.id = SN; unis = [{ ...fakeUnis[0], id: SN }] }
+    if (kind === 'none') unis = [{ ...fakeUnis[0], naac: '' }]
+    p.usps.push({ claim: text, excerpt: 'FIXTURE', source: 'https://fixture.example.edu.in/about' })
+    const got = checkProfile(p, id, unis).length ? 'CATCH' : 'PASS'
+    if (got !== want) { console.error(`  ${want === 'CATCH' ? 'MISSED' : 'FALSE POSITIVE'} ${name}: wanted ${want}, got ${got}`); failed++ }
+  }
   // B.Com and M.Com are programme names, not domains.
   const bcom = clone()
   bcom.usps[0].claim = 'FIXTURE: the B.Com and M.Com share one learning app.'
@@ -231,7 +307,7 @@ function selfTest() {
   const rendered = validateUniversityProfile(feeP, base.id).profile
   if (!rendered || rendered.usps.some(c => /₹/.test(c.text))) { console.error('  LEAK: a fee item survived into the rendered profile'); failed++ }
   if (failed) { console.error(`check-university-profiles --self-test: ${failed} rule(s) failed`); process.exit(1) }
-  console.log(`check-university-profiles --self-test: ${cases.length + 3} injected defects caught, nulls and reader-safe text accepted, clean fixture passes`)
+  console.log(`check-university-profiles --self-test: ${cases.length + 3 + r5.filter(c => c[2] === 'CATCH').length} injected defects caught, ${r5.filter(c => c[2] === 'PASS').length + 6} reader-safe controls accepted, clean fixture passes`)
 }
 
 function main() {
