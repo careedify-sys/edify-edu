@@ -340,7 +340,7 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
   if (!om.has('specCount') && k > 0 && !partial) {
     if (k >= 10) pros.push(`For: ${k} specialisations, a wide choice.`)
     // k === 0: no specialisation list (Bharathidasan names none, C00). Say nothing rather than "0 specialisations".
-    else if (k >= 1 && k <= 6) cons.push(`Against: ${k} specialisations, a narrow choice.`)
+    else if (k >= 1 && k <= 6) cons.push(`Against: ${k} specialisation${k === 1 ? "" : "s"}, a narrow choice.`)
   }
   // C01 QA F3: a hub with a feePlan prints that fee in its own table (the same
   // getFeePlans source FeePlanTable renders), so the con would contradict it.
@@ -354,7 +354,7 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
     ? (feeShort ? `Its published fee is ${feeShort}.` : `Its specialisations are listed on its programme page.`)
     : k === 0
       ? `edifyedu.in holds no named specialisation for it${feeShort ? `, and its published fee is ${feeShort}` : ''}.`
-      : `It offers ${k} specialisations${feeShort ? ` for ${feeShort}` : ''}.`
+      : `It offers ${k} specialisation${k === 1 ? "" : "s"}${feeShort ? ` for ${feeShort}` : ''}.`
   const placementBit = pf ? 'Its placement offer is support, not a published outcome for online graduates' : 'edifyedu.in has verified no placement outcome for online graduates'
   const lead = fitLead([debGap ? `The UGC-DEB register shows no 2026-27 online MBA entitlement for ${n}, so confirm the entitlement in writing before you weigh it.` : `The ${n} online MBA is worth it if you need a UGC-DEB entitled degree${naacBit}${mgt ? ` from a parent institution ranked ${mgt}` : ''}.`, offer, `${placementBit}, so judge it on cost, approvals and fit.`].filter(Boolean), ['The points below come from data edifyedu.in holds.', 'None of them comes from a student review.'])
   return {
