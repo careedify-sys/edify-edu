@@ -1,5 +1,25 @@
 # Fix log
 
+## 2026-12-02 · Integ final QA fixes: unsourced fee template lines, Hindustan internal notes (branch fix/integ-final-qa, local only, not pushed)
+
+- **Why:** the final integ QA (audits/qa/2026-12-02-integ-final.md) failed F1. C05 gave CUTN, Dr BR Ambedkar,
+  SRHU and Atlas their first MBA fee, so FeeBreakdown's template lines started rendering on 9 pages:
+  "Payment is accepted semester-wise or in full. EMI available through lending partners." and a
+  "Study Material: Included (digital)" row. No source backs them. CUTN names no EMI or lender and charges study
+  material at Rs 2,000 a semester with no format; the Dr BR Ambedkar sheet says EMI "None published", so the line
+  contradicted our own sheet; SRHU and Atlas sheets say nothing on study material.
+- **What:** the four ids (checked against lib/data.ts) join NO_UNSOURCED_FEE_COMPONENTS in components/FeeBreakdown.tsx.
+  The fee rows still render; the lede now says to confirm the payment schedule with the counsellor. No new sourced
+  line was added (Atlas's sourced no-cost EMI stays out for now). Side effect, intended: CUTN and Dr BR Ambedkar have
+  a feeBreakdown with no modes, so hasNoPublishedPaymentPlan is now true and the admission step says "Pay the fee as
+  listed by the university" instead of a semester-wise/EMI claim. SRHU (modes) and Atlas (perSemester) keep the
+  generic step.
+- **Why (advisory):** the Hindustan profile faculty table printed internal research notes as copy:
+  "Assistant Professor not stated" (area: "not stated" for Mr. Zubin Simon Jacob) and "Executive Director (CODE
+  director message)". Removed the area field and the parenthetical. No designation invented.
+- **Not touched:** GLA 7 vs 8 specialisations, Shiv Nadar tick, major-uni figures, DBAOU/Devi Ahilya meta. These
+  went to Rishi as Q-IF1 to Q-IF4. No fees, no titles.
+
 ## 2026-12-02 · Student voices round 6: comma after a year, batch year ranges (branch feat/student-voices, local only, not pushed)
 
 - **Why:** QA rerun 4 (audits/qa/2026-12-02-student-voices-premerge-rerun4.md) failed ordinary writing.

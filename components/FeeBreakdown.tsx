@@ -36,6 +36,14 @@ export const NO_UNSOURCED_FEE_COMPONENTS = new Set([
   // C4 QA F4 (2026-11-28): Shivaji's 2026-27 fee PDF prints Part I and Part I & II
   // columns only, and names no EMI, lender or study-material inclusion.
   'shivaji-university-online',
+  // Integ final QA F1 (2026-12-02): C05 gave these four their first MBA fee, so
+  // the template lender and study-material lines began to render. CUTN names no
+  // EMI or lender and charges study material separately; Dr BR Ambedkar's sheet
+  // says EMI "None published"; SRHU and Atlas sheets back nothing on study material.
+  'central-university-tamil-nadu-online',
+  'dr-br-ambedkar-university-online',
+  'swami-rama-himalayan-university-online',
+  'atlas-skilltech-university-online',
 ])
 
 /**
