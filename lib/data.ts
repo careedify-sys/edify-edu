@@ -8517,8 +8517,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     // jgu.edu.in links jguonline.edu.in as "Online" under Admissions. No UGC-DEB
     // register row after 2022-23. OP Jindal is on Rishi's major-university list
     // (28 Nov rule), so no DEB/mode gate, no warning note and no fee edit: the
-    // DEB doubt is listed for Rishi in QUESTIONS-FOR-RISHI.md. NAAC is
-    // untouched (Q42).
+    // DEB doubt is listed for Rishi in QUESTIONS-FOR-RISHI.md. NAAC grade
+    // dropped 2026-12-02 (see naac below).
     officialUrl: 'https://jguonline.edu.in',
     logo: '/logos/university_logos/op-jindal-global-university-online.webp',
     name: 'O.P. Jindal Global University Online',
@@ -8527,10 +8527,12 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     state: 'Haryana',
     region: 'North',
     nirf: 999,
-    naac: 'A',
+    // Hub facts 2026-12-02: NAAC grade dropped. NAAC's list (as on 14-08-2025) has no row for
+    // O.P. Jindal Global University (the A row is O.P. Jindal University, Raigarh); Supabase has none.
+    naac: '',
     highlightExtra: '1-Year MBA',
     ugc: true,
-    approvals: ['UGC Recognised', 'NAAC A', 'Institution of Eminence (MoE)', 'AACSB (Business School)', 'QS 5 Star'],
+    approvals: ['UGC Recognised', 'Institution of Eminence (MoE)', 'AACSB (Business School)', 'QS 5 Star'],
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
@@ -8539,7 +8541,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
-    tagline: '1-year fully online MBA from an Institution of Eminence with an AACSB-accredited business school. NAAC A grade.',
+    tagline: '1-year fully online MBA from an Institution of Eminence with an AACSB-accredited business school.',
     description: 'O.P. Jindal Global University (JGU), Sonipat. Institution of Eminence declared by Ministry of Education. Its business school, Jindal Global Business School, is AACSB accredited. Runs a 1-year fully online MBA. QS 5 Star rated.',
     forWho: ['Working professionals seeking accelerated 1-year MBA', 'Career switchers wanting an AACSB-accredited business school', 'Entrepreneurs wanting globally recognised MBA fast'],
     notFor: ['Those wanting traditional 2-year MBA pace', 'Students needing campus placement drives'],
