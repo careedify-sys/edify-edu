@@ -1,5 +1,19 @@
 # Fix log
 
+## 2026-12-02 · Profile enrichment QA round 7: record claims (branch feat/profile-enrichment, not pushed)
+
+- **Why:** the Hindustan profile carried "University holds an International Book of Records entry for most online
+  lessons completed", repeated in copy.usps. A record claim is a superlative even when attributed to the portal, and
+  the brief bans superlatives. No rule caught "Book of Records", Limca, Guinness, "record for" or "most ... completed".
+- **Data:** hindustan-institute-technology-online usps[3] dropped, and the matching copy.usps sentence removed. copy.usps
+  now reads "HITS holds a NAAC A+ grade and worked with Coursera to build Honours, Minors and value-added certificates.",
+  backed by usps[2] (NAAC A+, equal to lib/data.ts) and usps[1] (Coursera). Logged in edit-log.tsv.
+- **Gate:** new RECORD_CLAIM_RE in lib/university-profiles.ts, run after SUPERLATIVE_RE on the normalised text: "book of
+  record(s)", Limca, Guinness, "record(s) for", and "most" plus one to four words plus "completed". "Record" alone stays
+  legal so "recorded lectures", "pre-recorded videos" and "a record of attendance" still pass.
+- **Tests:** 10 new self-test defects and 4 controls (225 defects, 35 controls). 103 files clean; inj3 100/0, inj4 85/0,
+  inj5 87/0 wrong. No rule loosened.
+
 ## 2026-12-02 · Profile enrichment QA round 6: plain-ASCII superlatives, placement claims, competitor names (branch feat/profile-enrichment, not pushed)
 
 - **Why:** QA rerun 4 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun4.md) failed on rules (b) and (c) only. Five

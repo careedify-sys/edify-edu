@@ -190,6 +190,10 @@ const TOP_BEST_RE = /\b(?:top(?![\s-]?up\b)|best)\b/i
 // "Leading", "renowned" style superlatives. "leading to" (a degree) is a route,
 // not praise; "1st semester" is a term, but "1st choice" is a claim.
 const SUPERLATIVE_RE = /\b(?:leading(?!\s+to\b)|renowned|eminent|prestigious|reputed|premier|world[\s-]?class|finest|foremost|acclaimed|esteemed|elite|unparalleled|unmatched|coveted|largest|pioneer(?:s|ing)?|number[\s-]+one|numero[\s-]+uno|(?:1st|first)[\s-]+choice|biggest|greatest|highest|most[\s-]+trusted|unrivall?ed|second[\s-]+to[\s-]+none)\b/i
+// Record claims are superlatives even when attributed (QA round 7, Hindustan
+// "International Book of Records entry for most online lessons completed").
+// "recorded lectures" must stay legal, so "record" only fails before "for".
+const RECORD_CLAIM_RE = /\bbook[\s-]+of[\s-]+records?\b|\b(?:limca|guinness)\b|\brecords?[\s-]+for\b|\bmost[\s-]+(?:[a-z]+[\s-]+){1,4}completed\b/i
 // A NAAC sentence may credit NAAC only. Captured tokens count as a second
 // accreditor only when they look like a body: an all-caps acronym, or a phrase
 // with a body noun. "Karnataka", "JAIN runs" and "the University Grants
@@ -285,6 +289,7 @@ function textProblem(raw: string, confirmedRow = false): string | null {
   }
   if (TOP_BEST_RE.test(t)) return 'uses top/best wording'
   if (SUPERLATIVE_RE.test(t)) return 'uses a superlative (leading, renowned, reputed, largest, pioneer, number one ...)'
+  if (RECORD_CLAIM_RE.test(t)) return 'claims a record (Book of Records, Limca, Guinness, record for, most ... completed)'
   if (SALARY_RE.test(t)) return 'mentions salary or a hike'
   if (REVIEWER_NOTE_RE.test(t)) return 'contains an internal reviewer note'
   return naacProblem(t)

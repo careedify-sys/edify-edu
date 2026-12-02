@@ -170,11 +170,6 @@
       "claim": "The portal home announces NAAC A+ for the university.",
       "excerpt": "HITS has attained the prestigious NAAC A+ grade",
       "source": "https://code.hindustanuniv.ac.in/"
-    },
-    {
-      "claim": "University holds an International Book of Records entry for most online lessons completed.",
-      "excerpt": "HIGHEST NUMBER OF ONLINE LESSONS COMPLETED",
-      "source": "https://code.hindustanuniv.ac.in/about-hits/"
     }
   ],
   "recognitions": [
@@ -406,7 +401,7 @@
   "approvedItemCount": 65,
   "copy": {
     "intro": "Based in Chennai, HITS is a deemed-to-be university and part of the Hindustan Group of Institutions. Its online programmes follow a blended, flipped-classroom model, with pre-recorded videos for self-study and live online sessions.",
-    "usps": "HITS holds a NAAC A+ grade and worked with Coursera to build Honours, Minors and value-added certificates. The portal also mentions an International Book of Records entry for the most online lessons completed.",
+    "usps": "HITS holds a NAAC A+ grade and worked with Coursera to build Honours, Minors and value-added certificates.",
     "learning": "Every module has interactive live sessions, and pre-recorded videos cover self-study in between. Students can also take Coursera courses for two credits a semester, and all teaching and assessment is in English.",
     "career": "HITS says it has over 100 hiring partners, and its MBA page offers placement assistance. Sessions with industry experts and a student counselling page round out the support.",
     "faculty": "Dr. Anand Jacob Verghese is Chancellor and Dr. Aby Sam is Executive Director, and the faculty below teach on the online programmes."
