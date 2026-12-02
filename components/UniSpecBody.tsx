@@ -61,7 +61,7 @@ import ProgrammeModeNotice from './ProgrammeModeNotice'
 import { splitParagraph } from '@/lib/split-paragraphs'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeUnknown, examUnknownLine, isExamFromHome } from '@/lib/exam-mode'
 // BCA guide (2026-12-02): data/bca-guides/<id>.json, BCA spec pages only.
-import { getBcaGuide, appendBcaGuideFaqs, bcaGuideSpecFor, bcaGuideFaqsForSpec, getBcaProfileEligibility, bcaExamLine } from '@/lib/bca-guides'
+import { getBcaGuide, appendBcaGuideFaqs, bcaGuideSpecFor, bcaGuideFaqsForSpec, getBcaProfileEligibility, bcaExamLine, bcaGuideBacksLiveSessions } from '@/lib/bca-guides'
 import BcaGuideSections, { bcaPartsHaveData, BcaEligibilityBlock, type BcaGuidePart } from './BcaGuideSections'
 
 // ── Inline bold renderer: converts **text** → <strong> at render time ─────────
@@ -712,7 +712,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                       assert online delivery. See lib/seo/should-index.ts. */}
                   {shouldIndexProgramme(u.id, program) && (
                     <>
-                      <SectionClasses u={u} program={program} cleanName={cleanName} examLine={bcaExam} />
+                      <SectionClasses u={u} program={program} cleanName={cleanName} examLine={bcaExam} liveBacked={isBca ? bcaGuideBacksLiveSessions(shouldIndexProgramme(u.id, program) && !bodyDebBasis(u.id, program)?.deliveryUnconfirmed ? getBcaGuide(u.id) : null) : undefined} />
                       <SectionExams u={u} program={program} cleanName={cleanName} examLine={bcaExam} />
                     </>
                   )}

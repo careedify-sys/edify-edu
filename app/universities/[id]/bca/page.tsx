@@ -85,11 +85,13 @@ export async function generateMetadata(
   ].join(', ')
 
   // Mode-unverified universities: see lib/seo/mode-unverified.ts.
-  const description = shouldIndexUniversity(u.id)
+  // BCA final QA B1 (2026-12-03), as MBA C02: passing 'BCA' also applies the
+  // programme-level doubt (GLS, Shobhit), so a gated hub carries no approval claim.
+  const description = shouldIndexUniversity(u.id, 'BCA')
     ? baseDescription
-    : unverifiedDescription(u.name, 'BCA')
+    : unverifiedDescription(u.name, 'BCA', u.id)
 
-  // BCA fact fixes (2026-12-02): head pins keep the 840bb450 title and meta (lib/seo/bca-factfix-head-pins.ts).
+  // BCA fact fixes (2026-12-02): title pins keep the 840bb450 title (lib/seo/bca-factfix-head-pins.ts).
   return applyHeadPin(`/universities/${u.id}/bca`, {
     title,
     description,

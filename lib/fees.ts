@@ -423,6 +423,11 @@ export function formatExactFeeShort(e: ExactFee): string | null {
   if (e.kind === 'none') return null
   if (e.kind === 'exact') return formatExactFee(e)
   const b = e.breakdown
+  // BCA final QA B3/N1 (2026-12-03): a per-period fee shows one period, named,
+  // never a span across two periods ("₹19,500–₹39,000" was per semester and
+  // per year) and never a bare figure that a "Total Fee" slot reads as a total.
+  const period = perPeriodFee(e)
+  if (period) return `${fmtIndianFull(period.amount)} ${period.phrase}`
   if (b.modes?.length) {
     const a = b.modes.map(m => m.amount)
     return rupees(Math.min(...a), Math.max(...a))
@@ -478,6 +483,35 @@ const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
  */
 export function isLabelledFee(e: ExactFee): boolean {
   return e.kind === 'labelled' && !!(e.breakdown.modes?.length || e.breakdown.net || e.breakdown.listLabel)
+}
+
+// A payment-mode label that names a period, not a programme total.
+// "semester-wise (₹20,400 × 6 semesters)" and "yearly payment" are totals under
+// a payment plan and do not match.
+const PERIOD_LABEL_RE = /\b(per (?:semester|year|annum)|first year|a year)\b/i
+
+/**
+ * BCA final QA B3 (2026-12-03). A labelled fee whose every payment mode is a
+ * per-period amount (per semester, per year, first year): the university
+ * publishes no programme total, so no "Total Fee" slot, total-fee count or
+ * cheapest-first sort may use it. Returns the first mode, which is the figure
+ * the record leads with, and its period as a phrase. null for every other fee.
+ * At 2026-12-03 only eight BCA records match; no MBA, BBA or MCA fee does.
+ */
+export function perPeriodFee(e: ExactFee): { amount: number; phrase: string } | null {
+  if (e.kind !== 'labelled') return null
+  const modes = e.breakdown.modes
+  if (!modes?.length || !modes.every(m => PERIOD_LABEL_RE.test(m.label))) return null
+  const m = PERIOD_LABEL_RE.exec(modes[0].label)![1].toLowerCase()
+  const phrase = m === 'per semester' ? 'per semester'
+    : m === 'first year' ? 'for the first year'
+    : m === 'a year' ? 'a year'
+    : 'per year'
+  return { amount: modes[0].amount, phrase }
+}
+
+export function isPerPeriodFee(e: ExactFee): boolean {
+  return perPeriodFee(e) !== null
 }
 
 /**

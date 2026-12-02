@@ -147,9 +147,12 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
   const feeValue = specOneTime
     ? inr(specOneTime)
     : formatExactFeeShort(exactFee) ?? FEE_COUNSELLOR_LINE
-  const feeDetail = specOneTime
+  const feeDetail0 = specOneTime
     ? `one-time payment, this track${specSemester ? `; ${inr(specSemester)} paid by semester` : ''}`
     : formatExactFeeDetail(exactFee)
+  // BCA final QA B3: a one-period fee's short form already carries its period
+  // ("₹7,500 per semester"), so the same line is not repeated under it.
+  const feeDetail = feeDetail0 === feeValue ? null : feeDetail0
 
   // B1: the date the shown MBA fee was read on the portal, hub only. A spec
   // page can print a track fee, which provenance.fee does not cover.

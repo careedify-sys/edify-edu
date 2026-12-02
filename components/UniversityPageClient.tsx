@@ -75,7 +75,8 @@ interface Props {
    */
   // feeCompact: full exact fee text (getExactFee, discounts labelled); feeShort:
   // one exact token for tight spots (list price where a discount applies).
-  programSchema: Partial<Record<Program, { offer: SchemaOffer | null; feeCompact: string | null; feeShort: string | null }>>
+  // perPeriod (BCA final QA B3): the fee is per semester or per year, not a programme total.
+  programSchema: Partial<Record<Program, { offer: SchemaOffer | null; feeCompact: string | null; feeShort: string | null; perPeriod?: boolean }>>
   /**
    * Specialisation chip hrefs keyed "{programSlug}/{slug}", resolved on the
    * server by resolveSpecHref. Slugifying the display name linked 308 aliases
@@ -112,6 +113,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
   // MBA-led, so a BCA tab quoted the MBA range.
   const feeText = (p: Program) => programSchema[p]?.feeCompact ?? null
   const feeShort = (p: Program) => programSchema[p]?.feeShort ?? null
+  const feePerPeriod = (p: Program) => !!programSchema[p]?.perPeriod
   // B3 batch 4: u.emiFrom is the MBA EMI. Show it only on the MBA tab, and only
   // when the page also shows that fee; beside the counsellor line it had no fee behind it.
   const emiShown = (p: Program) => p === 'MBA' && u.emiFrom > 0 && !!feeText(p)
@@ -160,7 +162,12 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
     },
     {
       q:`What is the total fee for ${u.name} ${displayProgram}?`,
-      a:`${feeText(displayProgram) ? `The total fee for ${u.name} ${displayProgram} is ${feeText(displayProgram)} for the complete program.${displayProgram === 'MBA' && u.emiFrom > 0 ? ` EMI options start from ₹${u.emiFrom.toLocaleString()} per month.` : ''}` : `${u.name} has not published a fee for ${displayProgram} on this page yet. Request the current intake fee in writing before you apply.`} Semester-wise payment is available. Scholarships and bank tie-ups may reduce the final cost, so fill the form to check what you qualify for.`
+      // BCA final QA B3 (2026-12-03): a per-period fee is never called the total for
+      // the complete program, and on BCA the unsourced semester-wise payment and
+      // bank tie-up lines are dropped. Other programmes print exactly as before.
+      a: displayProgram === 'BCA'
+        ? `${feeText(displayProgram) ? (feePerPeriod(displayProgram) ? `${u.name} publishes the ${displayProgram} fee per period, not as a programme total: ${feeText(displayProgram)}.` : `The total fee for ${u.name} ${displayProgram} is ${feeText(displayProgram)} for the complete program.`) : `${u.name} has not published a fee for ${displayProgram} on this page yet. Request the current intake fee in writing before you apply.`} Confirm the full fee for the whole programme, and how it can be paid, with the university before you apply.`
+        : `${feeText(displayProgram) ? `The total fee for ${u.name} ${displayProgram} is ${feeText(displayProgram)} for the complete program.${displayProgram === 'MBA' && u.emiFrom > 0 ? ` EMI options start from ₹${u.emiFrom.toLocaleString()} per month.` : ''}` : `${u.name} has not published a fee for ${displayProgram} on this page yet. Request the current intake fee in writing before you apply.`} Semester-wise payment is available. Scholarships and bank tie-ups may reduce the final cost, so fill the form to check what you qualify for.`
     },
     {
       q:`What programs does ${u.name} offer online?`,
@@ -351,7 +358,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                 {/* Quick Stats */}
                 <div className="flex flex-wrap gap-3 mb-3">
                   {[
-                    { label: 'Total Fee', value: feeShort(displayProgram) ?? 'Contact our counsellor for current fee details' },
+                    { label: feePerPeriod(displayProgram) ? 'Fee' : 'Total Fee', value: feeShort(displayProgram) ?? 'Contact our counsellor for current fee details' },
                     ...(emiShown(displayProgram) ? [{ label: 'EMI from', value: `₹${u.emiFrom.toLocaleString()}/mo` }] : []),
                     { label: 'Duration', value: pd?.duration || '2 Years' },
                     { label: 'Exam Mode', value: isExamModeUnknown(u) ? 'Ask our counsellor' : u.examMode },

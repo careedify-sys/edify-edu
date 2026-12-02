@@ -8,7 +8,7 @@
 // fee is left out, and the card falls back to the counsellor line.
 import { UNIVERSITIES } from './data'
 import type { Program } from './data'
-import { getExactFee, formatExactFeeShort, isLabelledFee, type ExactFee } from './fees'
+import { getExactFee, formatExactFeeShort, isLabelledFee, isPerPeriodFee, type ExactFee } from './fees'
 import { getResolvableProgrammes } from './seo/safe-internal-links'
 
 // text is what the card prints; min/max are the same gated rupees, used only to
@@ -38,6 +38,10 @@ export function buildCardFees(ids?: readonly string[]): CardFees {
     // so the profile prints no MBA row and the card must not either.
     for (const p of getResolvableProgrammes(u)) {
       const e = getExactFee(u, p)
+      // BCA final QA B3 (2026-12-03): a per-semester or per-year fee would sort and
+      // filter /universities as if it were a programme total. Leave it out; the
+      // card falls back to the counsellor line, as with no published fee.
+      if (isPerPeriodFee(e)) continue
       const text = formatExactFeeShort(e)
       const b = bounds(e)
       if (text && b) row[p] = { text, ...b, ...(isLabelledFee(e) ? { labelled: true } : {}) }

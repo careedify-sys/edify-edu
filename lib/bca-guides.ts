@@ -544,7 +544,10 @@ export function validateBcaGuide(raw: unknown, expectedId: string, ctx: BcaGuide
     const textOk = backed ? t : null
     const rolesOk = backed ? roles : []
     srcs.forEach(s => cite(s, textOk, ...rolesOk))
-    if (textOk || rolesOk.length || support.length) careers = { text: textOk, roles: rolesOk, support, domains: domainsOf([...srcs, ...supSrcs]) }
+    // BCA final QA N7 (2026-12-03): roles are general BCA roles, not taken from the
+    // university, so the sources note names only the pages behind careers.text and
+    // careers.support. With roles alone the note is not printed.
+    if (textOk || rolesOk.length || support.length) careers = { text: textOk, roles: rolesOk, support, domains: domainsOf([...(textOk ? srcs : []), ...supSrcs]) }
   }
 
   // fit: no sources of its own; each bullet names the section it rests on.
@@ -811,4 +814,18 @@ export function bcaEligibilityAnswer(id: string, cleanName: string, guide: Resol
 export function bcaExamLine(u: { id: string }, guide: ResolvedBcaGuide | null): string {
   const v = guide?.examMode?.value
   return v ? `${v}${/[.)]$/.test(v) ? '' : '.'}` : examUnknownLine(u)
+}
+
+/**
+ * BCA final QA N2 (2026-12-03): true when the guide's sourced learning section
+ * says the BCA has live sessions. SectionClasses prints its "Live online
+ * sessions with faculty" line on a BCA page only then. A guide with no learning
+ * section, or one that says there are no live classes, does not back the line
+ * (DBAOU's guide says the page mentions no live online classes).
+ */
+export function bcaGuideBacksLiveSessions(guide: ResolvedBcaGuide | null): boolean {
+  const l = guide?.learning
+  if (!l) return false
+  const t = [l.text ?? '', ...l.items].join(' ')
+  return /\blive\b/i.test(t) && !/\bno live\b/i.test(t)
 }

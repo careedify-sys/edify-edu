@@ -5,7 +5,7 @@ import FeesTableClient, { type FeeCell } from '@/components/FeesTableClient'
 import feesData from '@/data/fees-hub-data.json'
 import { naacPhrase, programmeEmiFrom } from '@/lib/seo/display-guards'
 import { getUniversityById, type Program } from '@/lib/data'
-import { getExactFee, formatExactFeeShort, formatExactFeeDetail, isLabelledFee, type ExactFee } from '@/lib/fees'
+import { getExactFee, formatExactFeeShort, formatExactFeeDetail, isLabelledFee, isPerPeriodFee, type ExactFee } from '@/lib/fees'
 import { headView, headFeeMin } from '@/lib/seo/c05-head-freeze'
 import { c04HeadFeeMin } from '@/lib/seo/c04-head-pins'
 
@@ -64,6 +64,11 @@ const feeCells: Record<string, FeeCell> = (() => {
         : (row.programs as string[])
       for (const p of progs) {
         const e = getExactFee(u, p as Program)
+        // BCA final QA B3 (2026-12-03): a per-semester or per-year fee is not a
+        // programme total, so it never fills this "Total Fee" column, the
+        // published-total count or the cheapest-first sort. The row falls
+        // through to the next programme, or "On request", as before it existed.
+        if (isPerPeriodFee(e)) continue
         const text = formatExactFeeShort(e)
         if (!text) continue
         cell.fee = p === 'MBA' ? text : `${text} (${p})`

@@ -14,6 +14,7 @@ import { naacSuffix, naacSegment, naacAccredited } from '@/lib/seo/display-guard
 import { shouldIndexUniversity, shouldIndexProgramme, unverifiedDescription } from '@/lib/seo/mode-unverified'
 import { isSpecNoindexed } from '@/lib/seo/spec-noindex'
 import { formatUniversityDisplayName } from '@/lib/format'
+import { bodyDebBasis } from '@/lib/seo/deb-basis'
 
 // ── Static Params — sourced from Excel manifest ───────────────────────────────
 export async function generateStaticParams() {
@@ -61,8 +62,12 @@ export async function generateMetadata(
     `${shortName} BCA ${shortSpec} ${year}: ${fee}${naacSegment(u.naac)} | edifyedu.in`,
     shortSpec,
   )
-  const description = shouldIndexUniversity(u.id) ? clampDescription(`${formatUniversityDisplayName(u.name)} Online BCA in ${spec} ${year}: ${feeExact ? `${feeExact} fees` : 'fees on request'}${naacSegment(u.naac)}${nirfStr}. UGC-DEB approved 3-year degree. Check syllabus, eligibility & career scope free.`) : unverifiedDescription(u.name, 'BCA')
-  // BCA fact fixes (2026-12-02): head pins keep the 840bb450 title and meta (lib/seo/bca-factfix-head-pins.ts).
+  // BCA final QA B1 (2026-12-03): the DEB sentence follows the body's gate, as
+  // the hub meta does (bodyDebBasis), and 'BCA' applies the programme-level
+  // doubt, so a gated BCA spec page makes no approval claim. Unchanged elsewhere.
+  const debTail = bodyDebBasis(u.id, 'BCA')?.metaSentence ?? 'UGC-DEB approved 3-year degree.'
+  const description = shouldIndexUniversity(u.id, 'BCA') ? clampDescription(`${formatUniversityDisplayName(u.name)} Online BCA in ${spec} ${year}: ${feeExact ? `${feeExact} fees` : 'fees on request'}${naacSegment(u.naac)}${nirfStr}. ${debTail} Check syllabus, eligibility & career scope free.`) : unverifiedDescription(u.name, 'BCA', u.id)
+  // BCA fact fixes (2026-12-02): title pins keep the 840bb450 title (lib/seo/bca-factfix-head-pins.ts).
   return applyHeadPin(`/universities/${u.id}/bca/${canonicalSlug}`, {
     title,
     description,

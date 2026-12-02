@@ -186,6 +186,9 @@ export default function BcaGuideSections({ guide: g, parts, cleanName, specLinks
                     ))}
                   </div>
                 )}
+                {g.careers.roles.length > 0 && (
+                  <p className="text-xs text-slate-500 -mt-2 mb-4">Roles are general BCA roles, not taken from the university.</p>
+                )}
                 {g.careers.support.length > 0 && (
                   <>
                     <h3 className="text-sm font-bold text-slate-700 mb-1">Career support</h3>

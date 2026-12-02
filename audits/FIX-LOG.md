@@ -1,5 +1,85 @@
 # Fix log
 
+## 2026-12-03 · BCA final pre-merge QA fixes: B1 description pins, B2 our own fee sums in titles, B3 per-period fees shown as totals (branch claude/bca-enrichment-8ae5aa, local only, not pushed)
+
+- **Why:** audits/qa/2026-12-03-bca-final-premerge.md failed the branch on three blockers. Each one put a claim on a
+  page that no source backs: a counsellor verification nobody recorded, a fee total we computed ourselves, and a
+  per-semester or per-year fee printed as the programme total. Built against b65d982d; /fees and 2,204 prerendered
+  pages compared before and after.
+- **B1, description pins (lib/seo/bca-factfix-head-pins.ts):**
+  - Rishi's freeze covers titles, not meta descriptions. The 53 description pins had brought back integ's retired
+    "Fee structure verified by our counsellor", spec counts the data no longer has (GLA "3+", LPU "3+", GLS "3+") and
+    "UGC-DEB approved" on the GLS and Shobhit hubs that R6 gated.
+  - The file now holds title pins only: 19 paths. Descriptions follow the current template, which counts the current
+    spec list and uses the hub template audit's fee wording.
+  - BCA hub and spec metas call shouldIndexUniversity(u.id, 'BCA') and unverifiedDescription(u.name, 'BCA', u.id), the
+    mechanism the MBA C02 pages use. The GLS and Shobhit hubs now print the DEB-entitlement sentence.
+  - The spec meta's fixed "UGC-DEB approved 3-year degree." now reads bodyDebBasis, as the hub meta does. KSOU
+    /bca/computer-applications drops the approval claim; its noindex is unchanged.
+  - The profile descriptions that were pinned now carry the current specialisation count. Examples: Assam Don Bosco
+    13+ (was 14+), Jamia 26+ (was 32+), Mody 35+ (was 41+). These are descriptions, not titles.
+  - Proof over all 138 BCA pages:
+    - 0 heads or bodies say "verified by our counsellor";
+    - 0 heads on GLS, Shobhit or KSOU pages say "UGC-DEB approved";
+    - every hub description that prints "N+ specialisations" matches programDetails.BCA.specs.length in lib/data.ts.
+- **B2, our own fee sums (rule R2 and Rishi's "100% correct" rule outrank the title freeze for a fee figure):**
+  - **MATS:** the hub, ai-ml and data-science title pins are removed. MATS has no BCA fee in the data (suppressed in
+    A+B+C), so these titles take the template's no-fee form. The 8 MATS BCA descriptions now read "fees on request".
+  - **SPPU:** the hub and /bca/general title pins are removed. The template then read programDetails.BCA.fees
+    '₹1,31,160', which is 3 x ₹43,720 (SPPU sheet row R2).
+    - Blanking that string in lib/data.ts flipped the SPPU BCA hub to noindex, because getDisplayFee reads it.
+    - Instead, lib/seo/c05-head-freeze.ts has BCA_HEAD_DERIVED_FEE, which hides the string from the head view only.
+      Robots, the body and the sitemap read the real record, and the hub stays indexed.
+    - The template cannot label a per-year period in a title, so the no-fee form is used.
+  - **Deliberate title changes (wrong fee figure):**
+    - /universities/mats-university-online/bca: "MATS University Online BCA Fees 2026: ₹90,000 | edifyedu.in" to
+      "MATS University Online BCA 2026 | edifyedu.in"
+    - /universities/mats-university-online/bca/ai-ml: "MATS University BCA AI & ML 2026: ₹90,000 | edifyedu.in" to
+      "MATS University BCA AI & ML 2026 | edifyedu.in"
+    - /universities/mats-university-online/bca/data-science: "MATS University BCA Data Science 2026: ₹90,000 |
+      edifyedu.in" to "MATS University BCA Data Science 2026 | edifyedu.in"
+    - /universities/savitribai-phule-pune-university-online/bca: "SPPU Online BCA Fees 2026: ₹1,31,160 | edifyedu.in"
+      to "SPPU Online BCA 2026: NAAC A++ [Review] | edifyedu.in"
+    - /universities/savitribai-phule-pune-university-online/bca/general: "SPPU BCA General 2026: ₹1,31,160, NAAC A++ |
+      edifyedu.in" to "SPPU BCA General 2026: UGC-DEB Approved | edifyedu.in"
+    - No other title on the site changed (2,204 prerendered pages compared).
+  - No gate blocked these changes.
+- **B3, per-period fees shown as totals:**
+  - lib/fees.ts perPeriodFee and isPerPeriodFee cover a labelled fee whose every payment mode is per semester, per year
+    or first year. At this date that is 8 BCA records and no MBA, BBA or MCA fee: DBAOU, Jamia, Assam Don Bosco,
+    CHARUSAT, VGU, SPPU, Gujarat and Hindustan.
+  - formatExactFeeShort now prints one period, named: "₹7,500 per semester", "₹39,000 per year", "₹13,125 for the
+    first year". It no longer builds a span across two periods (N1: Hindustan ₹19,500 to ₹39,000, Gujarat ₹12,000 to
+    ₹13,125).
+  - UniHero no longer repeats that line under the figure.
+  - Titles are not affected: the head view has no BCA fee for these 8.
+  - /fees (app/fees/page.tsx): a per-period fee never fills the "Total Fee" column, the count or the sort. The row
+    falls through to "On request", as on integ. "Published total fee for 63" goes back to 62, in the lede and in the
+    CollectionPage description. The frozen title, H1 and head description are unchanged (61).
+  - The profile "All Programs" sidebar prints the period. The profile programSchema carries perPeriod (only when
+    true), so on the BCA tab:
+    - the stat tile reads "Fee", not "Total Fee";
+    - the fee FAQ says the fee is published per period, not as a programme total;
+    - on BCA, the unsourced "Semester-wise payment is available" and "Scholarships and bank tie-ups" lines are
+      replaced by a line asking the reader to confirm the full fee and payment with the university.
+    - Other programmes' FAQ text is unchanged.
+  - lib/card-fees.ts: a per-period fee is left out of the /universities card fees. It would otherwise sort and filter
+    as a programme total under the BCA filter. The card shows the counsellor line instead.
+- **N2:** SectionClasses prints "Live online sessions with faculty" on a BCA page only when the guide's sourced
+  learning section mentions live sessions (bcaGuideBacksLiveSessions). That covers 68 of 138 BCA pages, down from
+  132. DBAOU and CHARUSAT no longer print it.
+- **N7:** roles are general BCA roles, so the careers sources note now names only the pages behind careers.text and
+  careers.support. With roles alone, no note prints. A line under the roles says "Roles are general BCA roles, not
+  taken from the university." It shows on 45 hubs.
+- **Unchanged outside BCA:** after the build, 9 non-BCA pages differ in visible text, and only in intended places:
+  - /fees: the count, and the Gujarat, CHARUSAT, DBAOU, Hindustan and Jamia rows now read "On request";
+  - 8 university profiles: the BCA row of the "All Programs" sidebar now names its period.
+  - JSON-LD differs only on /fees (the count). No robots value changed anywhere. No page was added or removed.
+- **Not done here (flag):**
+  - lib/blog.ts:3377 has a table row "Savitribai Phule Pune University | Rs 1,31,160", which is the same derived
+    sum. It is blog copy under the fee gate and the content freeze, so it is left for the blog fee sweep.
+  - SPPU BBA '₹1,25,160' may be a similar sum. It is BBA and outside this item.
+
 ## 2026-12-03 · Merge integ/2026-11-28 (fcfc6a1e) into the BCA branch; last 9 Q-BCA rows closed by rule (local only, not pushed)
 
 - **Why the merge:** the MBA session landed the hub template audit, programme content and FAQ filters on integ. The BCA

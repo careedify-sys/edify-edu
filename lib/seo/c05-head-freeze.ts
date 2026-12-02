@@ -68,9 +68,24 @@ function withoutBcaFee(u: University): University {
 }
 
 /** The record as the head templates saw it before c05. Titles, descriptions and keywords only. */
+// BCA final QA B2 (2026-12-03): programDetails.BCA.fees strings that are our own
+// sums, not a published total. With feeBreakdown.bca removed above, the head
+// templates fell back to them: SPPU '₹1,31,160' is 3 x ₹43,720 (SPPU sheet row
+// R2). The head sees no BCA fee for these, so the title and meta take the
+// template's no-fee form. Head only: the body and the robots gate
+// (getDisplayFee reads pd.fees) keep the real record, so indexing is unchanged.
+const BCA_HEAD_DERIVED_FEE: ReadonlySet<string> = new Set(['savitribai-phule-pune-university-online'])
+
+function withoutBcaPdFee(u: University): University {
+  const pd = u.programDetails?.['BCA']
+  if (!pd) return u
+  return { ...u, programDetails: { ...u.programDetails, BCA: { ...pd, fees: 'Not published' } } }
+}
+
 export function headView<T extends University | undefined | null>(u0: T): T {
   if (!u0) return u0
-  const u = (BCA_FEE_ADDED_20261202.has(u0.id) ? withoutBcaFee(u0) : u0) as NonNullable<T>
+  const u1 = (BCA_FEE_ADDED_20261202.has(u0.id) ? withoutBcaFee(u0) : u0) as NonNullable<T>
+  const u = (BCA_HEAD_DERIVED_FEE.has(u1.id) ? withoutBcaPdFee(u1) : u1) as NonNullable<T>
   const b = BEFORE_C05[u.id]
   if (!b) return u as T
   const v: University = { ...u }

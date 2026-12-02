@@ -10,7 +10,7 @@ import UniversityPageClient from '@/components/UniversityPageClient'
 import { getResolvableProgrammes, getVerifyPage, resolveSpecHref } from '@/lib/seo/safe-internal-links'
 import { getTitleName, clampTitle, clampDescription } from '@/lib/seo-title'
 import { resolveFirstHand } from '@/lib/first-hand'
-import { getExactFee, formatExactFee, formatExactFeeShort } from '@/lib/fees'
+import { getExactFee, formatExactFee, formatExactFeeShort, isPerPeriodFee } from '@/lib/fees'
 import { getProgramSchemaOffer } from '@/lib/seo/program-schema'
 import { pageKeywords } from '@/lib/page-keywords'
 import { shouldIndexUniversity, onlinePrefix } from '@/lib/seo/mode-unverified'
@@ -273,7 +273,8 @@ export default async function UniversityPage(
         linkableProgrammes={getResolvableProgrammes(university)}
         verifyHref={getVerifyPage(university.id)}
         programSchema={Object.fromEntries(university.programs.map(p => {
-          return [p, { offer: getProgramSchemaOffer(university, p), feeCompact: formatExactFee(getExactFee(university, p)), feeShort: formatExactFeeShort(getExactFee(university, p)) }]
+          // BCA final QA B3: perPeriod only when true, so other programmes serialise as before.
+          return [p, { offer: getProgramSchemaOffer(university, p), feeCompact: formatExactFee(getExactFee(university, p)), feeShort: formatExactFeeShort(getExactFee(university, p)), ...(isPerPeriodFee(getExactFee(university, p)) ? { perPeriod: true } : {}) }]
         }))}
         peerFees={Object.fromEntries(university.programs.map(p => [p, Object.fromEntries(
           // Same peer pick as the client's "Other universities" card (getPeerUniversitiesSlim is deterministic).

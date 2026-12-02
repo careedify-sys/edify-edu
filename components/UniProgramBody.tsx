@@ -71,7 +71,7 @@ import { isExamCentre, EXAM_CENTRE_LINE, isExamModeUnknown, examUnknownLine } fr
 import StudentVoices from './StudentVoices'
 import { getStudentVoicesFor } from '@/lib/student-voices'
 // BCA guide (2026-12-02): data/bca-guides/<id>.json, BCA hubs only.
-import { getBcaGuide, foldProfileForBcaGuide, appendBcaGuideFaqs, getBcaProfileEligibility, bcaEligibilityAnswer, bcaExamLine } from '@/lib/bca-guides'
+import { getBcaGuide, foldProfileForBcaGuide, appendBcaGuideFaqs, getBcaProfileEligibility, bcaEligibilityAnswer, bcaExamLine, bcaGuideBacksLiveSessions } from '@/lib/bca-guides'
 import BcaGuideSections, { bcaPartsHaveData, BcaEligibilityBlock, type BcaGuidePart } from './BcaGuideSections'
 
 interface Props {
@@ -495,7 +495,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                 <FirstHandMbaSections fh={fh} part="classes" />
               ) : shouldIndexProgramme(u.id, program) && (
                 <>
-                  <SectionClasses u={u} program={program} cleanName={cleanName} examLine={bcaExam} />
+                  <SectionClasses u={u} program={program} cleanName={cleanName} examLine={bcaExam} liveBacked={isBca ? bcaGuideBacksLiveSessions(bcaGuide) : undefined} />
                   <SectionExams u={u} program={program} cleanName={cleanName} examLine={bcaExam} />
                 </>
               )}
