@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-02",
   "note": "Per-slug count of unverified blog fee figures (MISMATCH+SUPPRESSED+ORPHAN+UNRESOLVED). Ratchet blocks any per-slug increase and any figure in a new post. See scripts/check-blog-fees.mjs. Bumped 2026-08-07 for v2b extractor (tightened parenthetical + bucket-range rules; a few previously-MATCH rows now UNRESOLVED).",
-  "totalUnverified": 1762,
+  "totalUnverified": 1761,
   "perSlug": {
     "amity-online-mba-hr-worth-it": 2,
     "is-online-mba-worth-it-2026": 0,
@@ -152,7 +152,7 @@
     "chandigarh-online-bba-review-2026": 2,
     "muj-online-bba-review-2026": 0,
     "online-mba-uttar-pradesh-2026": 29,
-    "online-mba-tamil-nadu-2026": 47,
+    "online-mba-tamil-nadu-2026": 46,
     "online-mba-maharashtra-2026": 11,
     "online-mba-karnataka-2026": 16,
     "online-mba-northeast-india-2026": 5,

@@ -1,5 +1,6 @@
 // app/universities/[id]/page.tsx
 // ✅ Server Component — enables SSG, per-page metadata, and optimal Lighthouse scores
+import { headProfileSpecCount } from '@/lib/seo/spec-count-floor'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { UNIVERSITIES, getUniversityById } from '@/lib/data'
@@ -72,7 +73,8 @@ export async function generateMetadata(
     ? `NAAC ${u.naac}`
     : shouldIndexUniversity(u.id) ? 'UGC-DEB Entitled' : 'Delivery Mode Unconfirmed'
   const mainProg = u.programs[0] || 'MBA'
-  const specCount = Object.values(u.programDetails || {}).reduce((sum, pd) => sum + (pd?.specs?.length || 0), 0)
+  // F1 floor: see lib/seo/spec-count-floor.ts.
+  const specCount = headProfileSpecCount(u.id, Object.values(u.programDetails || {}).reduce((sum, pd) => sum + (pd?.specs?.length || 0), 0))
   const nirfLabel = nirfForProgramme(u)
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
   const nirfHook = nirfLabel ? ` ${nirfLabel},` : ''

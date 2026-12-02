@@ -1,5 +1,6 @@
 'use client'
 
+import { specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import Image from 'next/image'
 import type { University, ProgramDetail, Program } from '@/lib/data'
 import { cleanCareerOutcome, getProgramLevel } from '@/lib/format'
@@ -66,7 +67,8 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
   const approvalSuffix = !modeVerified ? ' · Delivery mode unconfirmed' : doubt ? ' · UGC DEB entitlement unconfirmed' : basis ? ` · ${basis.badge} (${basis.badgeSub})` : ' · UGC DEB Approved'
   const eyebrow = spec
     ? `${level} · ${pd.duration || '2 Years'}${approvalSuffix}`
-    : `${level} · ${specs.length > 0 ? `${specs.length} Specialisations · ` : ''}${pd.duration || '2 Years'}${approvalSuffix}`
+    // F1: no count below the university's own count; singular for one.
+    : `${level} · ${specs.length > 0 && !specCountBelowOfficial(u.id, program) ? `${specs.length} Specialisation${specs.length === 1 ? '' : 's'} · ` : ''}${pd.duration || '2 Years'}${approvalSuffix}`
 
   const sub = modeVerified && doubt
     ? `edifyedu.in cannot confirm that ${cleanName} holds UGC-DEB entitlement for this ${program} this session. ${doubt.register} Check deb.ugc.ac.in and contact the university directly.`
@@ -74,7 +76,7 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
     ? `edifyedu.in cannot confirm that ${cleanName} runs this programme online. Check deb.ugc.ac.in and contact the university directly.`
     : spec
     ? `${program} with ${spec} specialisation from ${cleanName}. ${basis ? basis.metaSentence : 'UGC DEB approved.'}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}`
-    : (cleanCareerOutcome(pd.careerOutcome || '') || `Advance your career with an Online ${program} from ${cleanName}. Choose from ${specs.length}+ industry-relevant specialisations. Study while working.`)
+    : (cleanCareerOutcome(pd.careerOutcome || '') || `Advance your career with an Online ${program} from ${cleanName}. ${specCountBelowOfficial(u.id, program) ? '' : `Choose from ${specs.length}+ industry-relevant specialisations. `}Study while working.`)
 
   // MBA reads u.eligibility, the string the body and FAQ print, so the tile
   // cannot disagree with them (Amity said "Grad + 50%" here and 40% below).

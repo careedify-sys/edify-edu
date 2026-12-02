@@ -18,6 +18,7 @@
 // guessing a fee. A table that admits what it does not know is the only thing
 // here a competitor cannot copy.
 
+import { specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import Link from 'next/link'
 import { getUniversitiesByProgram, getSpecs, type Program, type University } from '@/lib/data'
 import { getExactFee, formatExactFee } from '@/lib/fees'
@@ -65,7 +66,8 @@ export default function ProgrammeComparisonTable({
       // page exists to link to. Never fall back to a guessed slug: it would
       // send the reader to another institution's page.
       const verifySlug = (verifySlugMap as Record<string, string>)[u.id] ?? null
-      return { u, naac, nirf, fee, specCount: specs.length, verifySlug }
+      // F1: a count below the university's own count is not printed.
+      return { u, naac, nirf, fee, specCount: specCountBelowOfficial(u.id, program) ? 0 : specs.length, verifySlug }
     })
     // Best-evidenced first: a Management rank, then any rank, then grade, then name.
     .sort((a, b) => {

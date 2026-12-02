@@ -2,6 +2,24 @@
 
 ## 2026-11-28 · MBA C02: online MBA facts for 19 universities (branch fix/mba-facts-c02, not pushed)
 
+- **QA fixes (2026-12-02, audits/qa/2026-11-28-mba-facts-c02-premerge.md):**
+  - F1, DBU spec counts. dbuonline.in lists 7 MBA specialisations; removing General Management left 1 in our data, and the
+    other six wait for Q-C02-7 (content freeze). New lib/seo/spec-count-floor.ts holds the heads at their old counts,
+    which stay true (hub "2+", profile "6+", program JSON-LD "2+"), like SPEC_TITLE_COUNT_FLOOR. Body copy prints no
+    count below the official one for a floored programme: the hero eyebrow and fallback sub, the hub FAQ (now "Specialisations
+    with a page on edifyedu.in ... lists more"), the profile stat tile, the programme comparison table, the /programs list
+    and /compare. The eyebrow and FAQ now say "1 Specialisation" in the singular for every university. Remove the entry when
+    Q-C02-7 adds the specs.
+  - F2, MGU and ADBU JSONs still said "talk to our counsellor for the current fee" / "does not yet hold a verified fee"
+    beside a shown fee. tldr, about, fees.body, red flags and the fee FAQs now state the printed totals with the indicative
+    note; ADBU describes its three printed options and sums nothing; MGU FAQ 9 says both list 3 specialisations (it said
+    MGU offers more), its admission step says 3 tracks (said 5), and its tldr/about say NAAC A++ as lib/data.ts and the
+    hero do (said A). Gated fields carry only figures getExactFee returns. A sweep of all 60 MBA hub JSONs for fee-less
+    wording beside a shown fee (detector proven on the old MGU file, 2 hits) finds only DY Patil and NIU, which state
+    their fee and then say to confirm it, so they are left.
+  - F3, integ C4 counts a labelled fee with only list + listLabel as "not a total". MGU, ADBU and KUK print a programme
+    total, so each breakdown now carries that total as its single mode. Display and head tokens are unchanged.
+  - N1, the Tamil Nadu post no longer credits Vels with an unsourced range ("Vels lists ₹35K to ₹1.4L" removed).
 - **Five fees held (Q-C02-8, coordinator decision, same as C01 and C03):** setting AMET, JMI, JSS, Karunya and Lucknow
   MBA to "Not published" took check-fee-baseline from 205 to 208 (MGU and ADBU leave rule 4a, -2; the five enter rule 4c,
   +5). The gate forbids a rise and the baseline may not be raised, so their feeMin/feeMax, MBA pd.fees and mirrors are

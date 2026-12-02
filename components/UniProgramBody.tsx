@@ -1,5 +1,6 @@
 // UniProgramBody.tsx — full 21-section template for uni×program pages (MBA, BBA, BCA, MCA)
 // Server component; embeds client sub-components where needed.
+import { specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import Link from 'next/link'
 import { ChevronRight } from 'lucide-react'
 
@@ -205,7 +206,10 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
         ? `${debBasis(u.id)!.sentence} Confirm in writing that the ${program} meets the recognition your employer or recruiter asks for.`
         : `Yes. ${cleanName} is UGC-DEB approved. UGC-DEB approved online degrees are recognised as equivalent to on-campus degrees for higher education and government recruitment.` },
     ...(specs.length ? [{ q: `What specialisations does ${cleanName} offer in ${program}?`,
-      a: `${specs.length} specialisations: ${formatSpecList(specs)}.` }] : []),
+      // F1: where our list is shorter than the university's, print no count.
+      a: specCountBelowOfficial(u.id, program)
+        ? `Specialisations with a page on edifyedu.in: ${formatSpecList(specs)}. ${cleanName} lists more, so confirm the current list with the university.`
+        : `${specs.length} specialisation${specs.length === 1 ? '' : 's'}: ${formatSpecList(specs)}.` }] : []),
     { q: `Is ${cleanName} NAAC accredited?`,
       a: u.naac ? `Yes. ${cleanName} holds NAAC ${u.naac} accreditation${nirfSuffix}.` : `${cleanName} is UGC-DEB entitled for online delivery. No NAAC grade is published on this page yet, so confirm the current grade at naac.gov.in.` },
     // B3 batch 2: non-MBA pages printed the MBA rule (u.eligibility). They now

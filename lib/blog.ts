@@ -41798,7 +41798,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
   {
     slug: 'online-mba-tamil-nadu-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'Best Online MBA Universities in Tamil Nadu 2026',
     h1Title: 'Best Online MBA in Tamil Nadu: 16 Universities Compared',
     seoTitle: 'Best Online MBA in Tamil Nadu 2026: 16 Universities Compared',
@@ -42079,7 +42079,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
 <p>Vels Institute of Science, Technology and Advanced Studies is a NAAC A++ deemed university in Pallavaram, near Chennai. It offers online MBA with specialisations in Marketing Management, Finance, and Human Resource Management.</p>
 
-<p>Vels lists ₹35K to ₹1.4L. The Pallavaram location gives Vels better Chennai metro recognition than some of the smaller-town deemed universities. A reasonable mid-budget option for Chennai-based candidates who want an A++ tag without the ₹1.5L+ premium of SRM or VIT. <a href="/universities/vels-university-online" class="ilink">Compare Vels Online</a>.</p>
+<p>The Pallavaram location gives Vels better Chennai metro recognition than some of the smaller-town deemed universities. A reasonable mid-budget option for Chennai-based candidates who want an A++ tag without the ₹1.5L+ premium of SRM or VIT. <a href="/universities/vels-university-online" class="ilink">Compare Vels Online</a>.</p>
 
 <h3>Dr. MGR Educational and Research Institute Online</h3>
 <p><strong>NAAC A+ | MBA ₹1,41,000 | Chennai</strong></p>

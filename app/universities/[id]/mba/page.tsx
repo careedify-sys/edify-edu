@@ -25,6 +25,7 @@ import { resolveProgramme } from '@/lib/seo/resolve-programme'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/display-guards'
 import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
+import { headProgrammeSpecCount } from '@/lib/seo/spec-count-floor'
 import { mbaHeadFeeToken } from '@/lib/seo/mba-fee-title-freeze'
 import { getProgramLinks } from '@/lib/internal-links'
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
@@ -125,7 +126,8 @@ export async function generateMetadata(
   // abbreviated pd.fees ("₹1.61L" for a ₹1,61,600 fee).
   // Head freeze for three corrected fees: see lib/seo/mba-fee-title-freeze.ts.
   const feeTok = mbaHeadFeeToken(u.id, formatExactFeeShort(getExactFee(u, 'MBA')))
-  const specCount = pd?.specs?.length || 5
+  // F1 floor: see lib/seo/spec-count-floor.ts.
+  const specCount = headProgrammeSpecCount(u.id, 'MBA', pd?.specs?.length || 5)
   const nirfLabel = nirfForProgramme(u, 'MBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
   // Sprint 1 FIX 2: fee comes from getDisplayFee (one canonical source).
@@ -211,7 +213,7 @@ function MBAProgramSchema({
     '@context': 'https://schema.org',
     '@type': 'EducationalOccupationalProgram',
     name: `${brand} ${onlinePrefix(u.id)}MBA`,
-    description: `${debBasis(u.id) ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${debBasis(u.id) ? ` ${debBasis(u.id)!.metaSentence}` : ''}${naacAccredited(u.naac)} ${pd.specs?.length || 0}+ specialisations${getProgramSchemaFeeFragment(u, 'MBA')}.`,
+    description: `${debBasis(u.id) ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${debBasis(u.id) ? ` ${debBasis(u.id)!.metaSentence}` : ''}${naacAccredited(u.naac)} ${headProgrammeSpecCount(u.id, 'MBA', pd.specs?.length || 0)}+ specialisations${getProgramSchemaFeeFragment(u, 'MBA')}.`,
     url: pageUrl,
     provider: {
       '@type': 'CollegeOrUniversity',

@@ -1,5 +1,6 @@
 'use client'
 
+import { specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import { useState, useEffect, useRef } from 'react'
 import Link from 'next/link'
 import { BookOpen, Star, Users, TrendingUp, ArrowRight } from 'lucide-react'
@@ -327,7 +328,7 @@ export default function ProgramPageClient({ program, programSlug, universities, 
                   <div className="mt-2 flex flex-wrap gap-3 text-sm text-ink-2">
                     <div className="flex items-center gap-1.5">
                       <BookOpen size={14} className="text-amber" />
-                      <span>{u.programDetails?.[program]?.specs?.length || 0} Specialisations</span>
+                      <span>{specCountBelowOfficial(u.id, program) ? 'Specialisations' : `${u.programDetails?.[program]?.specs?.length || 0} Specialisations`}</span>
                     </div>
                     <div className="flex items-center gap-1.5">
                       <Star size={14} className="text-amber" />
@@ -374,7 +375,7 @@ export default function ProgramPageClient({ program, programSlug, universities, 
                   <td className="py-3 font-semibold text-navy">{u.name}</td>
                   <td className="py-3 text-right font-bold text-amber-text">{programFees[u.id] ?? 'On request'}</td>
                   <td className="py-3 text-right text-ink-2">{/* B3 batch 18: EMI only beside a published fee (programFees is getExactFee). */}{program === 'MBA' && u.emiFrom > 0 && programFees[u.id] ? `₹${u.emiFrom.toLocaleString()}` : 'On request'}</td>
-                  <td className="py-3 text-right text-ink-3">{u.programDetails?.[program]?.specs?.length || '—'}</td>
+                  <td className="py-3 text-right text-ink-3">{specCountBelowOfficial(u.id, program) ? 'n/a' : (u.programDetails?.[program]?.specs?.length || 'n/a')}</td>
                 </tr>
               ))}
             </tbody>

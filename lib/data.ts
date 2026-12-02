@@ -4886,7 +4886,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     // Sheet: audits/verify/mahatma-gandhi-university-online-mba-2026-11-28.md
     officialUrl: 'https://cdoe.mgu.ac.in',
     feeVerifiedOn: '2026-11-28',
-    feeBreakdown: { mba: { list: 100000, listLabel: 'total fee', perSemester: { list: 25000, listLabel: 'per semester' }, source: 'cdoe.mgu.ac.in/programmes/master-of-business-administration/, read 2026-11-28' } },
+    // QA F3: a single total mode, so /fees counts the printed total as a published total.
+    feeBreakdown: { mba: { list: 100000, listLabel: 'total fee', modes: [{ amount: 100000, label: 'total fee' }], perSemester: { list: 25000, listLabel: 'per semester' }, source: 'cdoe.mgu.ac.in/programmes/master-of-business-administration/, read 2026-11-28' } },
     feePlans: {
       mba: [{
         id: 'standard', label: 'Online MBA',
@@ -5071,7 +5072,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     // non-refundable Rs 1,000 registration fee in semester 1) and "Semester ₹25,500". No
     // officialUrl: kuk.ac.in returned 403, so its link to kukonline.ac.in is unconfirmed.
     // Sheet: audits/verify/kurukshetra-university-online-mba-2026-11-28.md
-    feeBreakdown: { mba: { list: 102000, listLabel: 'lumpsum', perSemester: { list: 25500, listLabel: 'per semester' }, source: 'kukonline.ac.in/online-mba, read 2026-11-28' } },
+    // QA F3: a single total mode, so /fees counts the printed lumpsum as a published total.
+    feeBreakdown: { mba: { list: 102000, listLabel: 'lumpsum', modes: [{ amount: 102000, label: 'lumpsum' }], perSemester: { list: 25500, listLabel: 'per semester' }, source: 'kukonline.ac.in/online-mba, read 2026-11-28' } },
     feePlans: {
       mba: [{
         id: 'standard', label: 'Online MBA',
@@ -5599,7 +5601,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     // Sheet: audits/verify/assam-don-bosco-university-online-mba-2026-11-28.md
     officialUrl: 'https://dbuniversity.ac.in/dbucdoe',
     feeVerifiedOn: '2026-11-28',
-    feeBreakdown: { mba: { list: 96000, listLabel: 'total programme fee, full payment', source: 'dbuniversity.ac.in/dbucdoe/online-mba, read 2026-11-28' } },
+    // QA F3: a single total mode, so /fees counts the stated total as a published total.
+    feeBreakdown: { mba: { list: 96000, listLabel: 'total programme fee, full payment', modes: [{ amount: 96000, label: 'total programme fee, full payment' }], source: 'dbuniversity.ac.in/dbucdoe/online-mba, read 2026-11-28' } },
     feePlans: {
       mba: [{
         id: 'standard', label: 'Online MBA',
