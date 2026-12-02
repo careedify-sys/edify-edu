@@ -107,6 +107,686 @@
 | Alliance | none | | no fee difference in the sheet | |
 
 A Rs 400 BVP backlog row added to feePlans earlier in this branch was reverted under the rule.
+## 2026-12-02 · Merge C01 (f90272d) into integ/2026-11-28 (local, not pushed)
+
+- **Why one mode gate:** C01 shipped its own programme gate (MODE_UNVERIFIED_PROGRAMMES in lib/seo/mode-unverified.ts) for
+  DBAOU's ODL-only MBA, and C04 shipped lib/data/mode-unverified-programmes.json for the same job. Two lists for one rule
+  drift. DBAOU|MBA is now an entry in the C04 JSON (status from
+  audits/verify/dr-babasaheb-ambedkar-open-university-online-mba-2026-11-28.md), and the C01 set,
+  shouldIndexUniversityProgramme and its prune-script parser were dropped in the merge.
+- **What moves with the fold:** robots and sitemap output are the same as keeping both gates (DBAOU MBA hub and every
+  MBA spec page noindex,follow and out of the sitemap). The C04 gate also prints its status note on the DBAOU MBA hub
+  and drops the MBA Course JSON-LD there, which the narrower C01 gate did not do. Titles and metas do not move.
+- **Conflicts resolved:** the mode gates in app/sitemap.ts, lib/seo/should-index.ts and the MBA spec page take integ's
+  C04 and C03 gates (shouldIndexProgramme, isMbaDebGated). The MBA hub keeps MBA_HEAD_FROZEN_FEELESS for feeTok, then
+  the C01 META_MBA_SPEC_COUNT specCount and specClause. The schemas keep integ's body DEB basis plus the C01
+  partial-list guard. resolveSpec keeps integ's retired-result check (the same rule as C01's). next.config.js and
+  spec-slug-consolidation are the union. spec-allowlist, url-canonical-map, valid-urls and placeholder-fee-ranges were
+  rebuilt by their builders. sitemap-lastmod is a three-way key merge with no true conflicts. Baselines take the lower
+  value and the hook recomputes them. QUESTIONS is the union by id; Q86 keeps integ's text because C01 did not edit it.
+
+## 2026-11-28 · Schema duration parse on the bca, mba, mca and [program] hubs (branch fix/schema-duration-parse, not pushed)
+
+- **Why:** the hub pages built Course `timeToComplete` with `pd.duration.replace(/[^0-9]/g, '')`, which strips every
+  non-digit and joins the numbers that are left. "2 Years (4 Semesters)" became P24Y, "3 Years (6 Semesters)" P36Y,
+  "3 Yrs (max 5)" P35Y and "1 Year (12 Months)" P112Y. The same page's `timeRequired` and `courseWorkload` (SchemaBlock)
+  already said P2Y or P3Y, so each affected page contradicted itself in its own JSON-LD. 911d45c fixed the BBA hub and
+  SchemaBlock inline; the other four hub files still had the old parse.
+- **What:** new lib/seo/duration.ts `durationYears(duration, fallback)` reads the first number, the rule 911d45c used.
+  The bca, mba, mca and [program] hub pages, the BBA hub and SchemaBlock now all call it, so the six copies are one.
+  Fallbacks are unchanged (3 for BBA/BCA, 2 elsewhere).
+- **Proof (next start, base 911d45c against head, all 2,150 valid-urls plus 1,014 other university x programme hub
+  URLs):** 0 status changes and 0 changes to title, meta description, robots, og/twitter title and description or
+  canonical. 39 `timeToComplete` values changed and each now equals the page's own `timeRequired` and `courseWorkload`:
+  P24Y to P2Y (20), P36Y to P3Y (13), P244Y to P2Y (3), P34Y to P3Y (1, MMU BCA), P35Y to P3Y (1, ADBU BCA, a hub not
+  in valid-urls), P112Y to P1Y (1, OP Jindal MBA, "1 Year (12 Months)"). No `timeRequired` or `courseWorkload` value
+  moved. QA had counted 20; the full crawl found 39.
+- **Not touched:** CompareClient's display-only duration sort, which is not schema.
+
+## 2026-11-28 · DSU: Q80 answered, fee dated, back in the answer-first block (branch fix/dsu-official, not pushed)
+
+- **Why:** Q80 held three things back for DSU: B1 fee provenance, B4's answer-first block and a dated exam row, all
+  because dsuonline.com was not proven to be DSU's own portal. The fact-checker read www.dsu.edu.in today (HTTP 200, no
+  challenge) and its "Online Degree Programs" links go to https://dsuonline.com (audits/verify/conflicts-scrape-2026-11-28.md
+  rows 16-17). With the portal confirmed, the 18 Nov figures could be re-read and dated.
+- **B2:** no change needed. lib/data.ts already had officialUrl https://dsuonline.com (B3, 18 Nov) and the profile
+  already emits sameAs for it, so check-official-urls holds its count rather than rising.
+- **B1:** dsuonline.com/online-mba re-read today with unicrawl (audits/verify/dsu-official-2026-11-28.md). "Total Fees
+  INR 1,30,000" matches the page's ₹1,30,000 and its label, and every feePlans row matches. New UNIVERSITY_PROVENANCE
+  entry: fee dated 2026-11-28; deb and naac from the 18 Nov regulator reads, which never depended on the portal; no nirf
+  entry (DSU holds no NIRF rank). feeVerifiedOn and feePlans.checkedOn moved to 2026-11-28 so the fee tile, the fee table
+  and the block all show one date. DSU left check-fee-provenance's ALLOWED_GAP_IDS and KNOWN_GAPS (both only shrink),
+  leaving ACU as the one gap.
+- **B4:** DSU is back in ANSWER_FIRST_IDS (9 hubs). Total fee ₹1,30,000, eligibility from row 8 (3-year bachelor's,
+  not less than 50% aggregate in all years, relaxation up to 45% for SC/ST/OBC), exam mode "Online" from "Online
+  Examination", each "Checked 28 Nov 2026". These are the stat grid's figures, so the block no longer contradicts it.
+- **Q80** marked resolved in QUESTIONS-FOR-RISHI.md.
+
+## 2026-11-28 · C4 QA round 3 rerun fix: payment step scoped to a no-payment-plan rule (branch fix/c4-shivaji-mba, not pushed)
+
+- **Why:** QA (audits/qa/2026-11-28-c4-shivaji-mba-premerge-rerun2.md) found the B2 swap ("Pay the fee as listed by
+  the university") on all 11 ids in NO_UNSOURCED_FEE_COMPONENTS, 116 pages. That set means "no lender or study
+  material named", not "no payment plan": LPU, Amrita and Vignan print payment modes on their own sites, so those
+  pages lost a true claim.
+- **F1:** the swap now follows hasNoPublishedPaymentPlan (components/FeeBreakdown.tsx): the id is in the set AND its
+  sourced feeBreakdown for that programme has no payment modes, no list/net pair, no per-semester figure, and there
+  is no feePlans table. On 2026-11-28 that is Shivaji MBA only. LPU, Amrita, Vignan and the other set members keep
+  "Semester-wise, EMI or one-shot payment" as on main.
+- **Low 1 (GGSIPU BBA and B.Com):** listLabel '₹15,000 × 6 semesters; ₹400 one-time charges extra', and
+  joinListLabel keeps a "; " tail outside the brackets: "₹90,000 (₹15,000 × 6 semesters); ₹400 one-time charges
+  extra". The ₹400 no longer reads as part of the ₹90,000. Same prospectus facts (₹200 alumni plus ₹200
+  registration, one-time), wording only.
+- **Low 2 (MATS):** a one-price label that states arithmetic ("×") now reads "For the MATS University online MBA,
+  edifyedu.in's figure is ₹1,50,000 (course fee, ₹75,000 × 2 years, 2025-26 fee structure)", so the total is not
+  credited to MATS. Shivaji keeps "lists a fee of". Answers diff: MATS Q1 only. The derived totals themselves are
+  Q87, with Rishi.
+
+## 2026-11-28 · C4 QA round 2 fixes: no "total" for a labelled fee on listings, no unsourced payment step, neutral one-fee wording (branch fix/c4-shivaji-mba, not pushed)
+
+- **Why:** QA round 2 (audits/qa/2026-11-28-c4-shivaji-mba-premerge-rerun.md) found Shivaji's fee printed as an
+  all-inclusive total on two indexed listing pages, an unsourced "Semester-wise, EMI or one-shot payment" step on
+  its hub, and a new sentence calling MATS's ₹1,50,000 "published" when MATS prints ₹75,000 a year and the total is
+  our own multiplication.
+- **Merged origin/main 5ccbe37 first.** Conflict in data/blog-fee-baseline.json only, resolved to the per-slug
+  minimum of both sides (1771); the gate then lowered it to 1770.
+- **B1, /universities and homepage cards (lib/card-fees.ts, UniversityCard):** CardFee carries `labelled` from
+  isLabelledFee, and a labelled fee's card heading reads "MBA fee" instead of "MBA total fees". Applies to every
+  labelled fee (CU, LPU, MUJ, UU, Bharati, Shivaji, MATS, GGSIPU and the BBA ones), figures unchanged.
+- **B1, /fees:** a labelled fee prints its label (formatExactFeeDetail) under the figure in the "Total Fee" column,
+  desktop and mobile. The "published total fee" count no longer counts a list-only labelled fee (one figure whose
+  label says what it covers: Shivaji's exam and eligibility fees extra, MATS's and GGSIPU's per-period arithmetic),
+  so the meta reads 59, not 62. Fees with payment modes or a list and net pair are each full published totals and
+  stay counted. Holding 61 exactly was not possible with a general rule: every rule that gives 61 singles out
+  Shivaji. The lede now says "and a labelled fee (not a total) for 3 more".
+- **B2 (AdmissionSteps):** for ids in NO_UNSOURCED_FEE_COMPONENTS (now exported from FeeBreakdown.tsx) the "Pay
+  Fees" step reads "Pay the fee as listed by the university", on hubs and spec pages. Other universities unchanged.
+- **B3:** the one-price lead now reads "lists a fee of ₹X, <label>", never "published". Chosen over scoping by
+  source because feeBreakdown.source is free text, so no field says whether the university prints the total; the
+  neutral verb is true either way, and MATS's label already states the arithmetic. Answers diff over every MBA
+  record: only Shivaji and MATS Q1 and Q2 changed.
+- **L1:** joinListLabel (lib/fees.ts) puts a label that opens with a figure in brackets: "₹90,000 (₹15,000 × 6
+  semesters, plus ₹400 one-time charges)". Used by formatExactFeeListLabelled and formatLabelledFee.
+- **L2:** the worth-it answer joins the label with a comma, so MATS no longer nests brackets.
+- **Not fixed, for Rishi:** M1, the MATS (× 2, × 3), GGSIPU (× 6) and JSS (× 3) list totals from 30 Oct are our own
+  multiplications of per-year or per-semester fees. L3, the MATS labels omit the ₹1,000 a year admission form fee.
+  Low: the frozen Shivaji hub meta says "Fee structure verified by our counsellor" although the fee came from the
+  university's PDF; it predates this branch and stays frozen. MATS's site disallows ClaudeBot, so nothing was
+  fetched from it.
+
+## 2026-11-28 · C4 QA round 1 fixes: Shivaji MBA fee labelled everywhere, heads frozen (branch fix/c4-shivaji-mba, not pushed)
+
+- **Why:** QA (audits/qa/2026-11-28-c4-shivaji-mba-premerge.md) failed 94c33d6. The hub FAQ, FAQPage schema and fee
+  table called ₹1,24,640 a total with no label, although the exam and eligibility fees are charged on top, and the
+  unlock rewrote the titles of the profile (182 impressions), the hub (380) and the finance spec page.
+- **F1:** merged origin/main 911d45c (feeAnswerSentences, the "Programme fee" labels). The hub FAQ and FAQPage now read
+  "The fee is ₹1,24,640 (Actual fee, Part I & II (2026-27), exam and eligibility fees extra) across 2 Years." No
+  "Total programme fee" or "Total Program Fee" is left on the page. Merge conflicts: blog-fee-baseline.json (took
+  main's file, the gate then lowered it 1848 to 1847) and this log (both entries kept).
+- **F2, F7 (online-mba-maharashtra-2026):** the table cell under "MBA Fee (Total)" reads "₹1,24,640 (Part I and II;
+  exam and eligibility fees extra)". Shivaji's NIRF cell "#65" was wrong: #65 on the NIRF 2025 University list is
+  Bangalore University, and Shivaji sits in the 151-200 band (QA read nirfindia.org). It now reads "151-200
+  (University)", matching the post's own prose. Mumbai's "#61" and "₹90K to ₹2L*" cells are left for batch 27.
+- **F3 (lib/answers/university-answers.ts q1):** "has more than one published price" printed for every labelled fee.
+  It now prints only when there is more than one price (payment modes, list vs net, or a published per-semester
+  figure). A list-only labelled fee reads "has one published fee: X, <label>", and its FAQ answer carries the label.
+  Answers diff over every MBA record (872 sections): only Shivaji and MATS Q1 and Q2 changed. LPU, MUJ, CU, UU and
+  Bharati keep the multi-price wording. BBA pages do not use q1.
+- **F4:** shivaji-university-online added to NO_UNSOURCED_FEE_COMPONENTS. The EMI, semester-wise and study-material
+  lines are gone. The PDF names none of them.
+- **F5 (decision, coordinator):** no title changes. MBA_HEAD_FROZEN_FEELESS (lib/seo/bba-fee-title-freeze.ts, same
+  pattern as the BBA freeze) keeps the fee out of the profile title and meta, the MBA hub title and meta, and the
+  MBA spec titles, plus the metas of the 3 indexed spec pages (digital-marketing, hr-management, operations;
+  QA had taken all 7 as noindexed). Metas on the 4 noindexed spec pages may carry the fee. Head-tag diff against a main build
+  (2,335 pages): hub robots noindex to index; /fees description and og:description 61 to 62; description and
+  og:description on the 4 noindexed Shivaji MBA spec pages. No title, canonical or h1 changed.
+- **F6:** a list-only labelled fee keeps its label in the comparison table and the spec cards (new
+  formatExactFeeListLabelled in lib/fees.ts) and in the worth-it answer. The Course schema description already
+  carried it after the merge. This also labels other list-only fees in those two places (MATS, JSS BBA, GGSIPU
+  BBA/B.Com): the labels come from their own sourced feeBreakdown entries. check-hub-fee-text stays at 0.
+
+## 2026-11-28 · C4: Shivaji University online MBA hub unlocked on the university's own published total (branch fix/c4-shivaji-mba, not pushed)
+
+- **Why:** /universities/shivaji-university-online/mba (380 impressions, 3 months to 10 Nov) was noindexed by fees rule
+  4d: its pd.fees "₹90K – ₹200K" was the placeholder range shared with Kerala MBA and Banasthali MBA, not a price.
+  The C4 sheet (audits/verify/c4-hidden-hub-fees-2026-11-28.md, row 10) found the university's 2026-27 fee PDF on
+  online.unishivaji.ac.in, which prints its own "Actual Fee" total for Part I & II: 124640. It is the only one of the
+  12 hidden hubs checked whose university publishes a total, so it is the only one unlocked; the other 7 FOUND rows
+  are per semester, per year or per instalment and wait on Q-C4-3.
+- **Changes (lib/data.ts, Shivaji record):** programDetails.MBA.fees '₹1,24,640'; feeBreakdown.mba { list 124640,
+  listLabel 'Actual fee, Part I & II (2026-27), exam and eligibility fees extra', source: the PDF }; officialUrl
+  https://online.unishivaji.ac.in; feeVerifiedOn 2026-11-28; programFees.mba { fee: 124640 }; and a fee-only
+  UNIVERSITY_PROVENANCE entry (value '₹1,24,640', checkedOn 2026-11-28, sheet committed alongside), so the MBA page
+  prints "Fee checked 28 Nov 2026 on the university portal" and check-fee-provenance holds the value to the page.
+- **Why programFees.mba too:** with only pd.fees changed, getDisplayFee compared 124640 against the university-level
+  feeMin/feeMax 90000/200000 (itself the shared placeholder) and suppressed it by rule 4b (38% off the floor). The
+  sheet says leave feeMin/feeMax alone, so programFees.mba carries the same published figure as the reference.
+  Not a derived number.
+- **Why the label says exams are extra:** the hub FAQ template prints "Total programme fee is X", and the PDF charges
+  the exam fee and the eligibility fee (Rs 300 / 500 / 1,000) on top. The label (stat tile, fee detail) keeps the
+  figure from reading as all-inclusive. Same pattern as JSS BBA ("examination fees extra").
+- **Held back:** the 20% concession column (100640, Part I & II) is not published; who it applies to is Rishi's
+  decision (Q84 / Q-C4-2). The M.Com hub stays hidden: the 2026-27 online table lists only the MBA and M.Sc. (Maths).
+- **Placeholder ranges:** regenerated with npx tsx. "₹90K – ₹200K" now lists Kerala and Banasthali only and stays in
+  the file (ratchet), so both MBA hubs stay suppressed by 4d. Leak check against the origin/main ranges file: 0
+  fee-only indexed hubs carry an old shared range (9 content-JSON hubs carry one, unchanged, and their fee is still
+  suppressed).
+- **Index state:** shouldIndexProgrammeHub over every u.programs entry, before 118 hidden, after 117. The only change
+  is shivaji-university-online|MBA leaving the hidden set.
+- **Blog correction (lib/blog.ts, online-mba-maharashtra-2026):** the post printed Shivaji at the placeholder
+  "₹90K to ₹2L" (table) and "Fee range: ₹90,000 to ₹2,00,000" (Shivaji section). Once the hub showed the real fee,
+  check-blog-fees caught the table cell as a MISMATCH (13 -> 14). Both now carry ₹1,24,640 from the same PDF, the
+  section sentence says exam and eligibility fees are separate, and updatedAt moved to 2026-11-28. The line about
+  University of Mumbai's "₹90,000 to ₹2,00,000" range was not touched. Not fixed and out of scope: the same table gives
+  Shivaji "#65" in the NIRF column while the section text says the 151-200 band.
+- **Side effect to note:** the MBA hub's template title and description now carry the fee ("... MBA Fees 2026:
+  ₹1,24,640 ..."), as every fee-unlocked hub does. No title string was edited by hand.
+
+## 2026-11-28 B3 batch 27 round 5: NMIMS BBA cells use the lib/data.ts fee
+
+**Why.** Rishi has a new rule: blog text that quotes a major university's fee must match lib/data.ts, which he hard-codes himself. lib/data.ts gives NMIMS BBA as ₹1,41,000 (Q-B27-1 keeps it). The three F1 cells from round 4 (best-online-bba-colleges-india-2026 Tier 1 row, symbiosis-online-bba-review-2026, mahe-online-bba-review-2026) now read "₹1,41,000 (₹47,000 per year)". The ₹47,000 per-year figure stays only as a secondary note. The ₹56,400 BA-electives note is dropped from these cells, because lib/data.ts has no figure for it. Other posts are unchanged. Q-B27-5 is reworded to match.
+
+**Gates.** check-blog-fees 1686, unchanged, so the note passes the gate. check-blog-updated-at: 3 posts, all dated 2026-11-28.
+
+## 2026-11-28 B3 batch 27 round 4: QA F1-F6 (audits/qa/2026-11-28-b3-batch-27-premerge.md)
+
+Same branch, on top of c9beeae. Text-only edits in lib/blog.ts, 10 posts, all at updatedAt 2026-11-28. No title, h1, seoTitle or meta changed.
+
+**Why.** QA found that round 2 and 3 had removed some of the derived or unsourced figures, but not every copy of them, and that two new sentences made claims nobody had checked. The rule is unchanged: a figure the official page prints stays, printed and labelled as printed. A figure we derived (a product, a sum or a ranking across universities) goes. A figure whose basis is unclear is shown with its label only, and nothing is compared against it.
+
+- **F1 NMIMS BBA.** The derived ₹1,50,000 / ₹1,80,000 pair (from an old 3 x 50,000 and 3 x 60,000) was still in three peer tables: best-online-bba-colleges-india-2026 (Tier 1 row), symbiosis-online-bba-review-2026 and mahe-online-bba-review-2026. They now show the printed per-year figures, ₹47,000 per year / BA electives ₹56,400 per year, in the wording amrita-online-bba-review-2026 already uses. Nothing is multiplied into a total. The frozen nmims-online-bba-review-2026 meta still carries the pair, so it gets a question row (Q-B27-5) and the meta is not touched.
+- **F2 Jamia Hamdard (jamia-hamdard-mba-2026).** Round 3 removed the Rs 500 application fee from the FAQ only. The admission step still said it, so it is now gone from the steps too. "Four payments total over 2 years" asserted a per-semester schedule that no source prints, so the step now says to pay any remaining fees on the schedule our counsellor confirms. Three passages treated Rs 25,750 as the whole programme cost: "undercuts most alternatives", "is hard to beat", and the table row against the campus MBA's "Approximately Rs 5.20 lakh". The sheet (conflicts-scrape row 7) shows the same heading meant one semester plus registration in 2024, so those comparisons rested on a guess. The FAQ now says the list does not say what the figure covers and points to the counsellor. The government-job item keeps only NIRF, NAAC and UGC-DEB. The table row is removed. "At Rs 1 lakh-ish budget", a leftover of the 1.03 lakh figure, is removed as well. The neutral fee FAQ and the body paragraph that print Rs 25,750 with its label are unchanged. Q-B27-6 asks Rishi for the basis.
+- **F3 Maharashtra (online-mba-maharashtra-2026).** University of Mumbai has no online MBA in its 2026-27 CDOE list, but the body still counted it. The counts now come from the rows in the post's own table: 8 rows, of which 7 offer an online MBA. NAAC on those 7: A++ 5 (Symbiosis, NMIMS, DPU, Datta Meghe, Shivaji), A+ 1 (Bharati), A 1 (DY Patil Navi Mumbai). The short answer, the table H2, the NAAC sentence and list, and the final-word line are changed to match. "...above Datta Meghe and the two state universities" compared a fee against Mumbai, so it now reads "above Datta Meghe". The Shivaji and Mumbai table rows are untouched, so the C4 conflict resolution QA described still applies. The frozen h1 and meta stay under Q-B27-4.
+- **F4 VTU (online-mba-karnataka-2026).** "VTU lists the online MBA fee as ₹1,41,000" claimed that VTU's site prints the figure. vtuonline.ac.in is robots-blocked and nobody has checked it (Q-B27-3). The sentence now says to confirm VTU's current online MBA fee with our counsellor, and makes no source claim.
+- **F5 IMT (imt-ghaziabad-online-mba-review-2026).** "It costs less than Symbiosis SSODL, NMIMS, MAHE and Amity Online" was our own cross-university ranking. It now reads "IMT CDL lists a ₹1,60,000 Programme Fee.", which QA re-fetched on imtcdl.ac.in. I scanned the batch diff for any other new "cheaper / lowest / less than / hard to beat / undercut" sentence. The two Jamia ones are fixed above. The rest compare one university's own printed options (Amity one-time against semester-wise) or place a printed fee in a tier (JAIN HR, which QA passed), and stay.
+- **F6 Rs 1.03 lakh (4 x 25,750).** This figure is removed from online-mba-delhi-ncr-2026 (the FAQ and the fee bullet, which now keep the data.ts range and point to the counsellor for the MBA fee) and from best-online-mba-colleges-india-2026 (the ilink). It was also in a fourth place: distance-mba-meaning-what-is-it-2026 showed "(₹1.03L)" in a link label and ₹1,03,000 in a fee cell. Because it is the same derived figure, it goes too: the cell now reads "Ask our counsellor". A search of lib/, app/, components/ and data/ finds no ₹1.03L, 1.03 lakh or 1,03,000.
+
+**Gates.** check-blog-fees 1693 -> 1686 (delhi-ncr 19->17, best-online-mba 40->39, mahe-bba 5->3, symbiosis-bba 8->6). No slug rose, and the baseline was lowered by the hook. Salaries 1543 / ext 47, unchanged. Em dash OK.
+
+## 2026-11-28 B3 batch 27 round 3: online MBA conflicts from the official-site re-scrape
+
+Same branch, on top of ac1b5a1. Source: audits/verify/conflicts-scrape-2026-11-28.md (fact-checker, copied in), plus two polite_get reads of mine on 28 Nov: imtcdl.ac.in/two-year-pgdm (no application fee or scholarship amount printed) and jamiahamdard.ac.in (its home page links CDOE, not jamiahamdardonline.in). No title, seoTitle, h1Title or metaDescription edited. No allowlist entry. updatedAt 2026-11-28 on all 7 edited posts. Not pushed.
+
+**Scope.** Rishi narrowed batch 27 to online MBA on 28 Nov. BBA items are parked. The BBA work already committed (1deb194, ac1b5a1: Amity BBA EMI restore, Amrita and NMIMS BBA cells, Symbiosis BBA, best-online-bba) stays on the branch unreverted. DY Patil (Q73) is left alone entirely.
+
+**Why.** Under Rishi's rule, a figure the official page prints stays as printed and labelled. A figure it does not print goes.
+
+- **IMT CDL (imt-ghaziabad-online-mba-review-2026, online-mba-for-working-professionals-india).** The page prints "Programme Fee ₹1,60,000" for the two-year PGDM and No-Cost EMI from ₹8,922/month. ₹2,20,000, ₹55,000 and ₹40,000 per semester, the "older sources" table, the ₹1,500 / ₹1,100 application fee and the ₹4,400 merit scholarship are on no official page, so they are gone. Each fee mention now uses the labelled ₹1,60,000. The outbound imtcdl.ac.in link in the warning callout was removed under the no-official-links rule. lib/data.ts has no IMT record, so nothing in data disagrees.
+- **BVP (online-mba-event-management-india-2026).** The only printed figure is "Program Fees (Tuition + Exam fees) ₹1,76,000". The ₹44,000 per semester (₹1,76,000 / 4) and the "₹41,250 to ₹44,000" range are removed, and the table cell now reads "Not published". Rishi's ₹1,78,000 decision is untouched where it is used.
+- **SPPU (online-mba-pune-university-2026).** cdoe.sppuef.in/MBA-Online, linked from unipune.ac.in, prints "Fees Per Semester ₹40,220" and "Registration Fee ₹1,000". ₹15,000 per semester, ~₹60,000 total and "₹70,000 to ₹80,000 including exams" are on no official page. The fee table now lists the two printed lines, and the figures are not added up. The payback paragraph had nothing behind it and is deleted.
+- **Jamia Hamdard MBA (jamia-hamdard-mba-2026).**
+  - The 2026 CDOE PDF prints ₹25,750 under "Total Fee with Registration" and has no per-semester column. Every "per semester" claim is gone.
+  - "Rs 1.03 lakh" was 4 x 25,750 from aggregators, so it is removed. The "Real ROI Math" section went with it: it was built on that figure, and its salary and breakeven numbers had no source.
+  - The source line now names the CDOE PDF on jamiahamdard.ac.in. The "aggregator sites" sentence is gone.
+  - jamiahamdardonline.in was called "the official online portal", but the university's site does not link to it. Those mentions now point to our counsellor.
+  - The ₹500 application fee had no source and is removed.
+- **University of Mumbai (online-mba-maharashtra-2026).**
+  - Its 2026-27 CDOE list has no online MBA. The online section lists only M.A. (Sociology) and PGDSM. MMS is a professional programme, not online.
+  - "₹90K to ₹2L*", "#61", the "general fee range ₹90,000 to ₹2,00,000" sentence and the brand paragraph are removed. The row, the footnote, the section and the two city mentions now say the list shows no online MBA, so check with our counsellor.
+  - The FAQ no longer says all 8 are UGC-DEB entitled, or calls Mumbai a state option in that answer.
+  - The Shivaji cells are not touched (C4). The FAQ sentence that named both universities now names Shivaji alone, with no other change to it.
+  - The h1Title and metaDescription still say "8 universities" (Q-B27-4).
+- **LPU MBA (online-mba-lpu-review-2026).** The portal's label is "Actual Fee" (₹50,000 per semester, Semester view). "₹2,00,000 total without grant" now reads "₹2,00,000 total at actual fee". ₹2,00,000 is the lib/data.ts feeBreakdown list fee that Rishi reconfirmed on 28 Oct.
+- **Kurukshetra (Q76).** MATCH, so no change.
+
+check-blog-fees 1705 -> 1693.
+
+## 2026-11-28 B3 batch 27 round 2: Amity EMI restored, official-site checks, NMIMS per-year figures
+
+Same branch, on top of 1deb194. No title, seoTitle, h1Title or metaDescription edited. No allowlist entry. No frozen post touched. updatedAt 2026-11-28 on every edited post. Not pushed: Rishi's 28 Nov rule is that nothing goes live until everything is fixed.
+
+**Why.** Rishi's other 28 Nov rule: before changing, keeping or deleting a figure that conflicts with our data, check it on the official site. Keep it as printed if the site prints it; remove it if not. Round 1 deleted Amity figures the portal does print, and wrote NMIMS as "listed at ₹1,41,000", which NMIMS does not print. Both are corrected here. Each check is in audits/verify/batch27-scrape-checks-2026-11-28.md and audits/verify/amity-bba-emi-2026-11-28.md (copied from the fact-checker run).
+
+**1. Amity BBA, restored (amity-online-bba-fees-2026, amity-online-bba-review-2026, best-online-bba-colleges-india-2026).**
+- The BBA page prints "24 Months No-Cost EMI", ₹7,877/month, "0% Interest", an Annual Fee of ₹63,020, and an effective fee of ₹1,89,050 for both plans (Amity sheet rows 1-13). These come back, as printed and labelled.
+- Wording is "Amity lists an effective fee of ₹1,89,050". No "₹63,020 x 3" or "₹7,877 x 24": that would be our arithmetic again.
+- The EMI FAQ answer is now only "Amity's BBA page lists the EMI as 0% interest; confirm lender terms with our counsellor."
+- The "processing fee (typically 1-2%)" sentence is deleted. The lender and processing fee sit behind an enquiry form (Amity sheet row 14), so nothing official backs it.
+- ₹23,880 stays removed: it is our subtraction.
+
+**2. Gate data for the restored figures: `feeVariants`, gate-only.**
+- Added an optional `feeVariants` field to `ProgramDetail` in lib/data.ts. Amity BBA carries three: Annual Fee ₹63,020, 24 Months No-Cost EMI ₹7,877, effective fee ₹1,89,050. Each has sourceUrl https://amityonline.com/bachelor-of-business-administration-online and checkedOn 2026-11-28.
+- Why this field: scripts/lib/blog-fee-scan.mjs already reads `pd.feeVariants`, and no template does. `feePlans` is typed MBA-only and `feeBreakdown` modes print on the hub, so either would put new text on the Amity BBA hub. This one changes the gate and nothing a visitor sees.
+- Today the scanner reads these sentences as non-fee (per year, per month, "effective fee"). They do not add to the count either way; the variants make them MATCH if the classifier ever counts them.
+
+**3. NMIMS BBA, per-year figures restored.**
+- NMIMS prints Annual Payment (3 years) INR 47,000 / 56,400 with Business Analytics electives, Semester INR 25,000 / 30,000, and an Admission Processing Fee of ₹1,200. It prints no programme total.
+- Round 1 removed ₹47,000 and ₹56,400 and wrote "listed at ₹1,41,000". That was wrong: ₹1,41,000 is 3 x 47,000. The NMIMS review now uses the printed per-year and per-semester figures and says NMIMS does not print a programme total.
+- ₹1,50,000 / ₹1,80,000 (best-online-bba-colleges-india-2026) and ₹1,69,200 (3 x 56,400) match nothing on the page. They are replaced with the per-year figures in amity-online-bba-fees-2026, amity-online-bba-review-2026, amrita-online-bba-review-2026, online-bba-degree-india-validity-2026, online-bba-programs-india-2026 and best-online-bba-colleges-india-2026, and in compare/symbiosis-vs-nmims-bba (pairs.ts). The "Save ₹5,920-₹34,120 versus Amity" sentence and the best-bba "Tier 1 Premium fee range ₹1,41,000 to ₹2,40,000" sentence are deleted: both are our arithmetic.
+- Lone ₹1,41,000 elsewhere is lib/data.ts NMIMS BBA `fees` and stays until Rishi answers Q-B27-1.
+
+**4. JAIN HR semester figures sourced.** onlinejain.com prints HRM Pay Semesterly ₹40,000 and the HR dual tracks ₹43,750. The mba-hr JAIN semester cell now reads "₹40,000 (HR Management) / ₹43,750 (dual tracks)", which matches the per-semester table.
+
+**5. IGNOU.** The online programme list has no BBA, so the removed "~₹30,900" had nothing behind it. The best-bba IGNOU paragraph now says IGNOU's online programme list shows no BBA. The domain name was dropped from that sentence, under the no-official-links rule. Other posts that still describe an IGNOU online BBA are Q-B27-2.
+
+**6. Blocked, so kept from lib/data.ts.** vtuonline.ac.in and the nirfindia.org ranking pages disallow the fetch in robots.txt. VTU ₹1,41,000 and the Amrita/Amity NIRF ranks stay as lib/data.ts and the Supabase reconciliation give them. data.ts VTU officialUrl points to marwadiuniversity.online (Q-B27-3).
+
+**Left as they are, flagged.**
+- metaDescriptions, per the brief: nmims-online-bba-review-2026 still says "₹1,50,000 standard or ₹1,80,000 BA electives". Amity BBA metas match the portal.
+- Item 10 of round 1 (Maharashtra, University of Mumbai cells) waits for fix/c4-shivaji-mba.
+- amity-online-bba-fees-2026: "approximately ₹500-800 per subject" re-attempt fee and the "₹1,20,000-₹2,00,000" budget range have no source. Both are out of this batch's scope.
+
+check-blog-fees 1729 -> 1705.
+
+## 2026-11-28 B3 batch 27: deferred fee items from batches 25 and 26
+
+Branch fix/b3-batch-27 from origin/main 2ed4d8e. No title, seoTitle, h1Title or metaDescription edited. No allowlist entry. No frozen post touched. updatedAt 2026-11-28 on all 12 edited posts. One non-blog file is edited: app/compare/[pair]/pairs.ts, FAQ text only.
+
+**Why.** Each figure below is our own arithmetic, a placeholder, or a label that does not match the source. Facts used come from three places: lib/data.ts, audits/verify/per-semester-fees-2026-11-27.md (sheet), and earlier entries in this log.
+
+**1. Amity BBA ₹23,880 (amity-online-bba-fees-2026, amity-online-bba-review-2026).**
+- ₹1,99,000 minus ₹1,75,120 is our subtraction (sheet section B). All 6 instances are deleted: the quick answer, two "saves ₹23,880" bullets, the sticker table note, the self-pay FAQ, and the "difference between cheapest and most expensive" line.
+- lib/data.ts records the two figures as "payment modes, not a discount". So the three "sticker ₹1,99,000 reduced to ₹1,75,120 with the self-pay benefit" sentences are deleted too, and the bullets now say "semester-wise is ₹1,99,000".
+- The FAQ "Why is the Amity BBA semester-wise option more expensive than one-time?" is deleted. It said Annual and EMI receive the same reduction, which no source backs.
+
+**2. IGNOU "~₹30,900".**
+- lib/data.ts lists no IGNOU BBA, and no sheet row gives one. Batch 26 already sent the matching ₹10,300 per year to the counsellor.
+- All 19 instances are removed, across 7 posts: amity-bba-fees, online-bba-degree-india-validity, online-bba-programs, amrita-bba, lpu-bba, nmims-bba and best-online-bba-colleges.
+- The ranges anchored on it are deleted too:
+  - "Tier 3 Affordable fee range ₹30,900 to ₹1,20,000"
+  - the "Fee range" bullet
+  - the Step 1 tier ranges
+  - "₹30,900 to ₹1,99,000 vs ₹3,00,000 to ₹15,00,000"
+- online-bba-programs no longer calls IGNOU the lower-fee option.
+
+**3. JAIN HR (sheet note J1), mba-hr-management-online-india-2026.**
+- lib/data.ts JAIN MBA feePlans lists Human Resource Management at ₹1,60,000 and the dual tracks at ₹1,75,000. The post printed ₹1,96,000 and ₹49,000 for all three HR tracks; ₹49,000 is the ₹1,96,000-tier semester fee (sheet row 18).
+- Table: "₹1,60,000 (HR Management) / ₹1,75,000 (dual tracks)", with the semester cell sent to the counsellor.
+- Both fee lists now give JAIN its own figures. JAIN is taken out of the "Upper-mid tier (₹1,89,400 to ₹2,00,000)" list, with a sentence placing it below that tier. The HR & Finance pick now reads ₹1,75,000.
+
+**4. NMIMS BBA (nmims-online-bba-review-2026, and its cell in amrita-online-bba-review-2026).**
+- ₹1,80,000 is ₹30,000 × 6, and ₹1,50,000 is ₹25,000 × 6. Both are our products; lib/data.ts lists the NMIMS BBA at ₹1,41,000. The per-semester figures ₹25,000 and ₹30,000 are sheet rows 22 and 23.
+- So the post now gives:
+  - Standard: "listed at ₹1,41,000 (₹25,000 per semester on the semester plan)"
+  - BA electives: ₹30,000 per semester, with the total from the counsellor
+- Deleted:
+  - every ₹30,000 "premium" claim
+  - the annual ₹47,000 and ₹56,400 (no source)
+  - the summed ₹1,51,200 and ₹1,81,200
+  - the "saves ₹15,000 / ₹30,000" pros item
+  - the Amrita, Symbiosis and MAHE "saves ₹9,000 / ₹15,000 premium / ₹30,000 premium" sentences
+  - "matches MAHE fee tier"
+- ₹1,200 is relabelled "admission processing fee", per sheet row 22. The Symbiosis peer cell reads "application fee".
+- The amrita-bba NMIMS cell becomes "₹1,41,000 listed / BA electives ₹30,000 per semester".
+
+**5. Supply chain superlative.** "If you need lowest semester fee" became "If you want to pay semester by semester". We hold no per-semester figure for every university in that guide, so "lowest" cannot be checked. The UU and SMU figures are unchanged.
+
+**6. Symbiosis BBA extras (symbiosis-online-bba-review-2026, and compare/symbiosis-vs-nmims-bba).**
+- Sheet row 26 lists the ₹1,000 application fee and a ₹5,000 "Registration Fees" column. The post now says both, and asks the reader to confirm with the counsellor how the ₹5,000 applies to the ₹1,65,000. Whether it sits inside or on top is still open (F7).
+- The compare pair's FAQs (pairs.ts) said "Rs 1,000 registration". They now say "application fee" and mention the ₹5,000 column.
+
+**7. Amrita NIRF category (amrita-online-bba-review-2026).**
+- lib/data.ts holds nirf 8 and nirfMgt 26. This log's Supabase reconciliation confirms both: University #8, Management #26.
+- The NIRF FAQ and Fact 2 said "top tier (top 10 university category typically)". They now state both ranks with their categories.
+- No year is added, because the Amrita record carries no nirfYear.
+
+**8. Amity NIRF (best-online-bba-colleges-india-2026).** "NIRF University rank #22 nationally" now reads "NIRF 2025 rank #22 in the University category and #49 in Management". That is lib/data.ts nirf, nirfMgt and nirfYear 2025 (verify sheet 2026-11-18). The review's "#49 management" was the Management rank, not a conflict.
+
+**9. Out-of-scope flags.**
+- amity-online-bba-review-2026: NMIMS ₹1,69,200 "Business Analytics" has no source and is removed (x3). The comparison row "Total Fee (cheapest path)" is now "Listed fee (cheapest path)", and the NMIMS cell reads "₹1,41,000 listed".
+- online-mba-karnataka-2026: the "Total fee: ₹1,41,000" paragraph is VTU. lib/data.ts carries VTU MBA fees "₹141K – ₹141K" with no total label, so the text now reads "VTU lists the online MBA fee as ₹1,41,000".
+- compare/symbiosis-vs-nmims-bba: this is FAQ text in app/compare/[pair]/pairs.ts, not a template. NMIMS now reads "lists its BBA fee as Rs 1,41,000", per the record.
+
+**10. online-mba-maharashtra-2026, University of Mumbai row: NOT DONE.** fix/c4-shivaji-mba edits the Shivaji row on the line directly above it, so any edit here conflicts with C4. Per instruction, it waits until C4 lands.
+
+**Counts.** check-blog-fees 1771 -> 1729. No slug rose.
+
+**Left over (frozen metadata, for Rishi).**
+- nmims-online-bba-review-2026: the metaDescription still says "₹1,50,000 standard or ₹1,80,000 BA electives".
+- Both Amity BBA metaDescriptions still say "₹7,877 0% EMI".
+- best-online-bba-colleges-india-2026: the Amrita "EMI ₹4,375 per month" still has no verify row.
+- amity-online-bba-review-2026: the comparison table gives NMIMS NAAC "A+", while other posts give A++. Not checked here.
+
+## 2026-11-28 · c05: MBA facts for 17 universities from the 28 Nov fact-checker sheets (branch fix/mba-facts-c05, not pushed)
+
+- **Why:** the 28 Nov sheets (audits/verify/<id>-mba-2026-11-28.md, committed here) read each university's own MBA page and the UGC-DEB and NAAC lists. Where the page and the sheet disagreed, the site was printing either nothing (fee, officialUrl, NAAC, city, eligibility were blank on most of the August 2026 DEB records) or something no official source supports (Sage's fee range, specs and hirers; "granted as a general programme, with no named specialisation" on universities whose own MBA page names specialisations). Only FOUND rows were applied; MATCH rows were left; BLOCKED and UNCLEAR rows changed nothing.
+- **Rules applied:** a fee is set only when the portal prints one programme total, with its exact label and the source URL in feeBreakdown and UNIVERSITY_PROVENANCE; per-semester or per-year parts are never summed (those go to C05-Q3 / Q85). officialUrl only where the university's main domain links the portal or the portal is on its own domain (check-official-urls green). NAAC only where the grade is on naac.gov.in's list, stored as the verified grades are (lib/data.ts naac plus the 'NAAC X' badge, data/naac-verified.json with validTill null, the data-slim and fees-hub mirrors); no end dates computed (Q46). Exam-mode tiers moved only where the sheet confirms. Eligibility wording as printed. No NIRF change. No title change.
+- **Major-university rule (Rishi, 28 Nov):** Bennett is the only major in c05. Its fee, feeBreakdown, programFees, feeExtras, provenance entry and fee wording in the hub JSON were reverted to origin/main. Its NAAC A+ is on the NAAC list (r469) but Supabase has no Bennett record, so the NAAC list, lib/data and Supabase do not all agree, and it was held. The DEB/mode noindex gate was not touched for it.
+
+### Per university
+
+- **Sage (sage-university-online):** removed our MBA fee range (Rs 60K to Rs 150K; feeMin/feeMax 0, fees "Not published"), all 7 MBA specialisations, the hirer list and the internship type. No official source supports any of them, and the 60,000 to 150,000 range was shared with other universities (placeholder fingerprint). The 7 spec URLs now 301 to /universities/sage-university-online/mba (next.config.js, one wildcard rule), and the names are in WITHDRAWN_SPEC_NAMES so the hub shows no spec tiles. data/placeholder-fee-ranges.json regenerated (77 rows), spec-allowlist regenerated, /mba/data-science removed from valid-urls.json. NAAC A+ belongs to SAGE University Indore, our record is Bhopal: not added (C05-Q1). Hub was hidden and stays hidden.
+- **IGNOU:** eligibility as printed ("Bachelor's degree of minimum 3 years with at least 50% marks (45% for reserved category)"), hirer list removed. Rs 66,000 is our own sum (Q70): left as it is. Spec names question C05-Q2.
+- **CCSU (choudhary-charan-singh):** officialUrl www.ccsuniversitycdoe.com, NAAC A++, eligibility as printed. Fee MATCH, unchanged. Spec and spelling questions C05-Q7.
+- **PSSOU:** officialUrl www.pssou.ac.in, city Bilaspur, NAAC A+, eligibility, exam mode Online. Per-semester fees only: no total set (C05-Q3).
+- **Calicut:** officialUrl cdoe.uoc.ac.in, NAAC A+, eligibility as printed (with the CAT/CMAT/KMAT rank-list sentence), exam mode Online. Per-semester fees only (C05-Q3). City left blank (C05-Q11).
+- **DBRAU (dr-br-ambedkar):** officialUrl www.dbrauagracdoe.com, MBA fee Rs 48,500 labelled "total programme fee, tuition, examination and registration included", city Agra, NAAC A+, eligibility. Spec and name questions C05-Q8.
+- **MBU (mohan-babu):** officialUrl mbuonline.asia, exam mode Online, spec FAQ names the 3 electives, the "no named specialisation" notFor removed. NAAC blank (brochure claim not on the NAAC list, C05-Q9).
+- **SVU (sri-venkateswara):** officialUrl www.svuonline.in, city Tirupati, NAAC A+, spec FAQ. Fee held: the portal says both "for the entire program" and "per year" (C05-Q4).
+- **SRHU (swami-rama-himalayan):** officialUrl srhuonline.com, fee Rs 75,000 "total regular fee, Indian students" with the published yearly (Rs 71,000) and one-go (Rs 69,000) routes and the Rs 1,000 supplementary exam fee as a separate charge, city Dehradun, NAAC A+, eligibility, spec FAQ. Yearly figures conflict (C05-Q6).
+- **CUTN (central-university-tamil-nadu):** officialUrl www.cutnonline.in, fee Rs 81,454 "total programme fee, Indian students; the exam fee is announced at registration", city Tiruvarur, NAAC A+, eligibility, spec FAQ.
+- **Bennett (major):** officialUrl www.bennettonline.com, city Greater Noida, eligibility "Graduate with minimum 50%" as printed (QA A2, re-fetched 28 Nov: the page prints no "marks"), spec FAQ and description now say the university names specialisations, the "named MBA specialisation" notFor removed. Fee and NAAC not applied (see below and C05-Q12).
+- **Atlas (atlas-skilltech):** officialUrl atlasonline.edu.in, fee Rs 2,50,000 "total tuition fee, first-attempt exams included" with Rs 62,500 per semester as printed, Rs 1,000 registration and Rs 400 per paper re-attempt as separate charges, city Mumbai, NAAC A, eligibility, exam mode Online, spec FAQ (C05-Q13).
+- **BMU (bml-munjal):** officialUrl bmuonline.org, city Gurugram, NAAC A, exam mode Online and from home. No fee or eligibility printed on the portal.
+- **St Aloysius:** nothing changed. The portal is not linked from staloysius.edu.in and its fees do not reconcile (C05-Q5).
+- **Silver Oak, Srinivas, Sandip:** BLOCKED (no readable portal). Nothing changed, including their NAAC and DEB rows (C05-Q10).
+
+### Specialisation differences (listed, not built: content freeze to 9 Jan 2027)
+
+- CUTN: Marketing, Finance, Operations Management, Human Resource Management.
+- SRHU: 9 specialisations with single, dual and capstone options.
+- SVU: Marketing, Finance, Human Resource Management.
+- Bennett: Sales and Marketing, Finance, Logistics and Supply Chain Management, Human Resource Management, Media Management, Business Analytics.
+- Atlas: Business Analytics, Finance, Marketing as singles, plus 9 duals.
+- MBU: Finance, Marketing, HR electives (choose two); also mentions Entrepreneurship and Business Analytics.
+- CCSU: no general track; International Business elective group. DBRAU: Marketing, Finance, Human Resources, Operations not on our record. IGNOU: our 5 spec pages use ODL names, MBAOL names none. Sage: all 7 removed (see above).
+
+### Major-university fee differences (not applied)
+
+| University | lib/data.ts (unchanged) | Portal | Source |
+|---|---|---|---|
+| Bennett University Online, MBA | "Not published" (no programFees, no feeBreakdown) | Programme fee Rs 2,10,000; Rs 52,500 a semester; Rs 1,05,000 a year; Rs 1,500 application fee; Rs 800 exam fee per attempt per course; "EMI Starting Rs 8,334" | https://www.bennettonline.com/program/mba/ (read 2026-11-28) |
+
+### Redirects added
+
+- `/universities/sage-university-online/mba/:spec` -> `/universities/sage-university-online/mba` (301, next.config.js).
+
+### Baselines (ratchets went down only)
+
+- data/fee-mismatch-baseline.json totalSuppressed 205 -> 201 (DBRAU, SRHU, CUTN and Atlas MBA now publish a total; auto-lowered by the hook).
+- data/city-state-baseline.json noCity 42 -> 34.
+
+### Head freeze (lib/seo/c05-head-freeze.ts)
+
+- **Why:** the head templates print the NAAC grade, the MBA fee, the city (keywords, profile description) and the MBA spec count. With the real record, 58 titles and about 114 descriptions changed across the profiles, every programme hub and spec page of the ten universities, /fees ("125 Universities Compared" would become 124) and /programs/mba/specializations/hr-management ("65+" would become "64+", Sage's HR spec went). Titles may not change and indexed metas stay as they are.
+- **What:** `headView(u)` returns the record with the pre-c05 naac, city, MBA fee fields and Sage's fee range and spec list; every `generateMetadata` under app/universities/[id] reads it. Hub robots read the real record (`shouldIndexProgrammeHub(uReal, ...)`); spec and profile robots read only the id. /fees counts its title, H1 and head descriptions with `headFeeMin` and `headView`; its lede and schema keep the live counts. The programme spec page counts with `headMbaSpecs`. Remove an id from BEFORE_C05 once Rishi allows the head change (C05-Q15).
+- **QA F2 (28 Nov): frozen heads that still print a figure c05 removed as unsourced.** Listed in C05-Q15 so Rishi answers them in one row; heads not changed. Sage MBA hub meta/og/twitter "7+ specialisations" (live 0); Sage profile meta "31+ specialisations" (live 24+); /fees title, og title and H1 "125 Universities Compared" (live 124, through headFeeMin); /programs/mba/specializations/hr-management title/meta/og/twitter "65+" (live 64+, through headMbaSpecs). Why: the freeze keeps titles still, but it means these heads carry counts we no longer stand behind, and only Rishi can trade the title freeze against that.
+- **QA F1, merge into integ/2026-11-28 (28 Nov):** C4 made `published` skip list-only labelled fees (notTotal). `publishedHead` now uses the same rule (one shared `isListOnlyLabelled` in app/fees/page.tsx), applied to `headView(u)`, so the /fees meta, og and twitter keep "59" on integ. Why: without it the head counted the 3 labelled rows already on integ and said 62 while the lede and schema said 60. lib/data.ts: no record was changed by both sides (Shivaji fee and provenance from C4 kept as-is, c05 records as-is); placeholder-fee-ranges.json, spec-allowlist and url-canonical-map regenerated with their builders; fee-mismatch baseline left to the hook; QUESTIONS union (Q86 kept with integ's 28 Nov answer, no id collisions).
+- **Sage values in the module** are the old head inputs only, held so the head does not move; they are not shown anywhere and are not facts.
+- data/placeholder-fee-ranges.json regenerated: affectedRows 78 -> 77 (Sage MBA left the 60,000 to 150,000 range).
+- lib/data/spec-allowlist.json and lib/data/url-canonical-map.json regenerated for Sage (builders, no hand edits).
+
+### Checks
+
+- Full .husky/pre-commit: pass (run on the commit). check-gsc-404s needed a local copy of audit-data/Pages.csv (gitignored, not committed).
+- `npm run build`: exit 0, 2,363 static pages.
+- Head tags (every title, meta, canonical and alternate in .next/server/app) against origin/main 5ccbe37: 0 changed on 2,328 pages; 7 pages gone, the Sage MBA spec pages, which now 301 to the hub.
+- Hidden-hub set (shouldIndexProgrammeHub over 537 hubs): 118 hidden before and after, no change. feeOk flips false -> true for the DBRAU, SRHU, CUTN and Atlas MBA hubs, which were already indexed through their content JSON.
+
+## 2026-11-28 · C04: MBA facts for 17 universities from the 28 Nov verify sheets (branch fix/mba-facts-c04, not pushed)
+
+- **Why:** the 17 sheets at audits/verify/<id>-mba-2026-11-28.md read each university's own MBA page and the UGC-DEB
+  register. The site carried a shared 7-spec template, placeholder fee ranges and template eligibility on most of these
+  records, none of it printed by the university. Only rows marked FOUND were applied. Under Rishi's 28 Nov rule, the
+  majors in this chunk (OP Jindal, IIIT Bangalore, Graphic Era) keep every fee field as it is.
+- **Fees (small universities only):** a placeholder or our own sum was removed and the hub shows the counsellor line
+  (feeMin/feeMax 0, MBA fees 'Not published', the existing convention) where the portal prints no programme total:
+  DAVV, Banasthali, GJUST. Their rows were already suppressed by rule 4d, so check-fee-baseline stays at 205.
+  Jamia Hamdard (portal prints Rs 26,250 per semester only, Q85) and Kerala keep their placeholder fields: rule 4d
+  already suppresses both on the hub (counsellor line, unchanged), and clearing the fields made check-blog-fees
+  fail on 7 posts that quote Jamia's Rs 75K to Rs 1.80L (jamia-hamdard-mba-2026 +10, six others +1 or +2). The
+  blog ratchet is not raised and the posts are not reworded here (C04-Q6).
+  NOT removed, STOP-CASE (b): Subharti (Rs 80,000, portal prints Rs 30,000 per semester only) and CSJMU (Rs 50K to
+  Rs 1.20L, portal prints no online MBA fee). Their rows pass rule 1 today, so clearing them takes check-fee-baseline
+  from 205 to 207 and the hook blocked the first commit. The baseline is not raised (same call as Mysore, 205 to
+  206); both fee fields are back as on main and C04-Q6 asks Rishi.
+  ARKA JAIN now carries the printed totals: Rs 1,00,000 (MBA) and Rs 1,16,500 (dual MBA) in feePlans, with
+  registration Rs 2,500 one-time and exam Rs 3,000 a year as separate extras. The old Rs 1,08,500 was our own sum of
+  those parts and is printed nowhere. Shivaji fees were not touched (branch fix/c4-shivaji-mba owns them).
+  The 3 ARKA content JSONs (hub, finance, marketing) said Rs 1,08,500 in 15 places and "all-inclusive"; they now
+  say Rs 1,00,000 and that registration and exam fees are listed separately (check-hub-fee-text caught the hub).
+  The frozen review post and its internal-links label still say Rs 1,08,500 (C04-Q2).
+  QA round (2 Dec): the hub JSON's unbacked "EMI through partner NBFCs" claims (EMI section, FAQs 2 and 10) now say
+  the MBA page publishes no EMI plan, and "seeking a NIRF-ranked online MBA" lost "NIRF-ranked" (the same tldr says
+  not listed in NIRF 2025). Neither sat in a frozen head.
+- **officialUrl (https, confirmed portal only):** Subharti, ARKA, Jamia Hamdard, DAVV, CSJMU, OP Jindal. Not set for
+  Kerala (CDOE is http only), Banasthali (http only), GJUST (main-site link blocked), GEU (not set
+  here; QA on 2 Dec found geuonline.com linked from geu.ac.in/quick-links/ugc, so it can be set as a follow-up), DDU
+  and Mody (robots or bot check, sheet not readable).
+- **Eligibility as printed:** Subharti, Jamia Hamdard, GEU, Banasthali (women only, 50%).
+- **Specs the portal does not offer:** removed from lib/data.ts, retired in spec-slug-consolidation.json, and every
+  old URL plus its aliases 301s to the MBA hub (next.config.js, one regex-group entry per university). GEU, DAVV and
+  CSJMU keep Finance, Marketing, HRM; GJUST keeps Marketing, HRM; Shivaji keeps Finance, Marketing, HRM, Operations,
+  International Business. Specs the portal offers that have no page (GEU AI and LSCM, DAVV LSCM, Business Analytics,
+  Energy Management, Subharti IT Management, ARKA's extra tracks) were NOT created (content freeze). Jamia,
+  Banasthali, Kerala, DDU, Mody and MATS keep their specs: the sheet row is NOT FOUND or BLOCKED, not DIFFERS.
+- **Programme-level mode gate (new, lib/data/mode-unverified-programmes.json):** MKU (MBA is ODL only), DAVV (own
+  site says online is "coming soon"), Mumbai (no MBA; MMS is ODL). DAVV's hub and spec pages render with a red
+  callout-warning, emit noindex,follow, leave the sitemap and lose Course JSON-LD. No URL is deleted. MKU and Mumbai
+  have no MBA programDetails, so their /mba hubs already 404 (before C04 too) and no callout renders there; their
+  entries are defensive. Their profile pages still list MBA (C04-Q7).
+  scripts/prune-noindex-hub-urls.js now reads the file (invariant d), proven by its --check failing on the three hub
+  URLs before the prune. OP Jindal is NOT in the file: it is a major, so its DEB doubt goes to Rishi instead.
+- **Exam mode:** Jamia Hamdard and CSJMU move to CONFIRMED_EXAM_MODE 'Online' (sheet rows FOUND).
+- **forWho cities from lib/data.ts city:** Kerala, DAVV, MKU, Mumbai, DDU, Shivaji, CSJMU, GJUST.
+- **Head pins (lib/seo/c04-head-pins.ts):** the fee and spec fixes feed fee-led titles and spec-count metas. The
+  head diff against an origin/main build showed 1 title change (ARKA university page, after the CSJMU revert) and
+  11 meta changes on indexed pages, which the no-title/no-meta rule forbids, so those 11 paths keep their exact
+  main title and meta through
+  applyHeadPin in the university, MBA hub and MBA spec generateMetadata. Same pattern as bba-fee-title-freeze.ts.
+  The heads keep the old figures until Rishi answers C04-Q2 (ARKA) and C04-Q5.
+- **/fees title count (found at the integ merge head diff):** /fees counts universities with feeMin > 0 in its
+  title and H1. Setting DAVV, Banasthali and GJUST feeMin to 0 moved that frozen count (125 to 122 on integ), and
+  the 17-university head diff did not cover /fees. c04HeadFeeMin in lib/seo/c04-head-pins.ts feeds their pre-C04
+  feeMin to that count only; the table and body use the corrected data (C04-Q5).
+- **Unchanged on purpose:** IIIT Bangalore (Q44), OP Jindal NAAC (Q42), MATS (Q87), DDU and Mody beyond forWho (sheets
+  BLOCKED), NIRF everywhere, NAAC end dates, titles, metas on indexed pages.
+
+### Major-university fee differences (not applied)
+
+| University | Site (lib/data.ts) | Portal | URL | Read |
+|---|---|---|---|---|
+| Graphic Era | MBA Rs 75K to Rs 180K (feeMin 75000, feeMax 180000) | Rs 40,000 per year, no programme total printed | https://geuonline.com/mba/ | 2026-11-28 |
+| OP Jindal | MBA fees as on main | Business Analytics MBA Rs 2,00,000 matches; the 7-spec MBA fee is printed only on upgrad.com, not on a JGU page; no EMI amount printed | https://jguonline.edu.in | 2026-11-28 |
+| IIIT Bangalore | MBA Rs 60K to Rs 150K | No online MBA at IIIT Hyderabad or IIIT Bangalore (Q44) | sheet iiit-bangalore-online-mba-2026-11-28.md | 2026-11-28 |
+
+OP Jindal DEB doubt (gate not applied, major): no UGC-DEB programme register row after 2022-23. Listed for Rishi.
+
+## 2026-12-02 · C03 QA fixes: DEB gate reaches valid-urls, gated pages stop claiming approval (branch fix/mba-facts-c03, not pushed)
+
+- **Why:** QA (audits/qa/2026-11-28-mba-facts-c03-premerge.md) failed C03 on two findings. F1: the 10 MBA URLs the DEB gate noindexes were still in lib/data/valid-urls.json, shouldIndexProgrammeHub still returned true for the 4 hubs, and check-sitemap-noindex-drift printed OK because it could not see the gate. F2: the same pages that print the entitlement warning told readers, in body copy and JSON-LD, that the MBA is UGC-DEB approved.
+- **F1, valid-urls:** scripts/prune-noindex-hub-urls.js has an invariant (d). It reads the ids in MBA_NOT_DEB_ENTITLED from lib/seo/mba-deb-gate.ts as text and treats /universities/{id}/mba and every /universities/{id}/mba/{spec} as noindex, in both the prune and --check modes. It fails loudly if the block cannot be found. Proof: on the 134b4fd valid-urls.json the --check now prints "FAIL: 10 URL(s) are in valid-urls.json AND would emit robots noindex" and exits 1. After the prebuild it passes. valid-urls.json lost exactly those 10 URLs (2140 to 2130) and nothing else.
+- **F1, should-index:** shouldIndexProgrammeHub now returns false for a gated university's MBA. Callers that ask whether a hub is indexable (/programs/mba lists, hub answers, internal links) now get the same answer as the robots tag. The robots lines keep their own isMbaDebGated term, so the merge note about the spec robots line still applies.
+- **F2:** lib/seo/deb-basis.ts has body-only helpers: bodyDebBasis, isOnDebRegisterBody and bodyDebApprovedSentence. They return the BITS-style basis, or the MBA gap built by mbaDebBasis in lib/seo/mba-deb-gate.ts. The gap uses the gate's own warning plus a new neutral schemaSentence for each university. These templates now use the helpers: UniHero, ApprovalBadges, QuickFactsCard, SectionAbout, UniProgramBody (the FAQ, the verify link, the DEB ID block), UniSpecBody (the FAQ and the generic "UGC DEB-approved degree" bullet), UniversityPageClient (FAQs, Course schema, the hero line), SchemaBlock (Course descriptions), SampleCertificate, RequestSampleCertCard, RedFlagsBlock, the MBA hub programme schema and the profile organisation schema. lib/answers/university-answers.ts drops the verdict "For: UGC-DEB entitled" line and the Q4 equivalence block, and rewrites the Q2 lead and the Q9 approvals answer for a gated university. The Madras and Shiv Nadar MBA content JSONs, and the tagline, description and MBA careerOutcome of the 4 records in lib/data.ts, no longer claim approval. They say what the register shows, as the gate's sheets record it. generateMetadata is untouched: no title or meta changed (head diff against 134b4fd: 0 changes on 2,325 pages). The frozen metas that still say "UGC-DEB approved" are Q-C03-5.
+- **Follow-up (coordinator, 2 Dec):** whoCanApply in the Madras and Shiv Nadar MBA content JSONs said "graduation with 50% marks", which contradicts the C03 eligibility. Madras now prints the prospectus rule that lib/data.ts carries (any bachelor's or master's, a professional degree, or an accountancy, cost and works or company secretary qualification, with no minimum percentage published). Shiv Nadar now prints the rule its sheet records as printed (row 6, MATCH with lib/data.ts): a bachelor's degree or equivalent with at least 50% or an equivalent CGPA, or an ICAI, ICSI or ICWAI qualification. Its work-experience FAQ was updated to match. The Madras hero sentence "The fee is among the lowest for any NAAC A++ online MBA in India" is removed: it was a fee superlative with nothing behind it, and it is body copy only, not a title or meta. Still in the copy, not changed: "at a very low fee" (Madras TL;DR) and "NAAC A++ at a low fee" (Madras verdict).
+- **Follow-up (re-QA, 2 Dec):** removed the unsourced fee comparisons from the Madras and Shiv Nadar MBA content JSONs. Madras: "at a very low fee" (TL;DR), "broader functional range than most public universities at this fee point" (about), "a notable differentiator at this fee point" (specialisations), "NAAC A++ at a low fee" and "a rare differentiator at this fee level" (verdict), and the comparison with Anna in the comparisons block and FAQ 8. That comparison read "~Rs 1,50,000 fee ... much higher fee" and "much lower fee", but Anna's Rs 1,50,000 is the figure C03 found unsourced (Q-C03-2). Shiv Nadar: "at a mid-to-premium fee range" (TL;DR), "Premium fee is acceptable" (verdict) and "among the higher fee points for online MBAs" (fee FAQ). Body copy only. No title or meta changed.
+- **Minor:** the SRM emiFrom figure above is corrected (the record holds 0, not 6250). /universities/vels-university-online/mba/human-re is gone from lib/data/spec-noindex-urls.json (count 685). It is a redirect source now, and the file has no builder. The 3 GLA alias slugs banking-finance, banking-and-financial-services and bfsi-banking-financial-services-and-insurance now 308 in one hop to /universities/gla-university-online/mba/banking-financial-services, a 200 indexed page with a self-canonical, and no longer to the hub. The TMU exam-mode comment and sheet row 7 now cite the tmuonline.ac.in home page. The Q-C03-1 wording now says the title freeze is on integ and covers Shivaji only.
+
+## 2026-11-28 · MBA facts sweep, chunk 03: 19 universities (branch fix/mba-facts-c03, not pushed)
+
+- **Why:** the 28 Nov fact-checker sheets (audits/verify/{id}-mba-2026-11-28.md, committed here) found DIFFERS or MISSING rows for 19 online MBAs: no official portal recorded, a generic "Graduation with 50% marks" eligibility that most portals do not print, wrong exam tiers, GLA spec pages for tracks GLA does not run, a truncated Vels spec ("Human Re"), and four MBAs with no 2026-27 online entitlement on deb.ugc.ac.in/Home/HEI_Prog_List. Only FOUND rows were applied. BLOCKED and UNCLEAR rows were left alone.
+- **officialUrl (schema sameAs only, never visible copy):** Anna (onlinecde.annauniv.edu), Vels (vistasonlineedu.in), IIFT (iift.ac.in programme page), BIT Mesra (bitmesra.ac.in/edudepartment/1/559), Centurion (cutmonline.in), Abdur Rahman (online.crescent-institute.edu.in), ICFAI (online.ifheindia.org), Shiv Nadar (ace.snu.edu.in), GLA (glaonline.com). Not set: Sathyabama (spam, below), Datta Meghe and TMU (main-site link not confirmed), SRM (srmist.edu.in returns 403, sheet Q1), Madras (http only, main site 403), GTU, Alva's, Kalasalingam, Jagannath (blocked).
+- **Eligibility as printed:** Anna, Vels, NIU, IIFT, Datta Meghe, Madras. NIU's 50% is gone (the portal prints no percentage). eligibilityPct is 0 where no minimum is published, 50 for IIFT and Datta Meghe. Not changed: GLA (Eligibility tab not read), Centurion (UNCLEAR).
+- **Exam tier (lib/exam-mode.ts):** Madras moves to centre (prospectus: exams at centres in Tamil Nadu; examMode in lib/data.ts is now 'Exam Centre'). TMU moves to confirmed from home. Vels, NIU, IIFT, SRM and Shiv Nadar move to unverified, so they print the counsellor line. Sathyabama was already unverified. Anna, BIT, Datta Meghe, Centurion, Abdur Rahman and ICFAI are online on their sheets but were MATCH rows, so they were not promoted.
+- **Specs:**
+  - Vels: 'Human Re' is now 'Human Resource Management'. The page stays at /mba/hr-management, and /mba/human-re now 308s to it through next.config.js. The resolver no longer serves human-re once the manifest row is regenerated, so the redirect cannot live in the allowlist alias table.
+  - GLA: glaonline.com lists 8 MBA tracks. Nine tracks it does not run were removed from lib/data.ts and retired for GLA in spec-slug-consolidation.json: Banking & Insurance, Entrepreneurship, Retail, Project, Advertising & Brand, Aviation, Oil & Gas, Media, Healthcare.
+  - resolveSpec in lib/data/programs.ts now returns null for a slug retired for that university and programme. Without that, a generic alias such as "aviation" still resolved to the manifest row, which prebuild regenerates from the workbook.
+  - The 10 retired URLs (plus retail-management) and the 19 alias slugs that used to 308 to them now 308 to /universities/gla-university-online/mba (next.config.js). None 404.
+  - General Management is kept under the standing rule even though it is not on the portal list (Q-C03-3). No spec page was created.
+  - /programs/mba/media-management had only GLA behind it. It now 308s to /programs/mba through the route's existing no-spec fallback. It was not in PROGRAMS_INDEX_ALLOWLIST and is not linked.
+- **DEB gate (new, lib/seo/mba-deb-gate.ts):** applies to Madras (ODL rows only), GTU (last online MBA row is 2024-25), Alva's (never on the register 2020-21 to 2026-27) and Shiv Nadar (listed to 2025-26, programme page gone).
+  - The MBA hub and its spec pages emit noindex, follow. The sitemap drops them. UniHero and the university page show a red callout-warning.
+  - No URL is deleted or redirected, and no title or meta changes.
+  - The REVA mode-unverified gate was not reused, because it rewrites titles and metas.
+  - None of the four is a major.
+- **Sathyabama spam:** sist.sathyabama.ac.in/odl/general.html carries hidden gambling links ("togel"/"slot", 13 matches). We never link it, and officialUrl is not set, so schema does not point at the site.
+- **Fees: nothing changed on any record.** Why:
+  - **Title effect:** IIFT ₹10,50,000, BIT "approx" ₹2,09,000, Centurion ₹1,01,000 and ICFAI ₹2,00,000 (exam fee extra) would each rewrite an indexed hub title through the fee-led template. The MBA title freeze is only on fix/c4-shivaji-mba. See Q-C03-1.
+  - **Fee baseline:** removing the unsourced figures (Sathyabama, Datta Meghe, Abdur Rahman, TMU's own sum ₹87,800, Anna, Madras) takes check-fee-baseline from 205 to 211 in a simulation. That gate may only go down, so this is stop-case (b). TMU's figure is also in its title. See Q-C03-2.
+  - **/fees title:** the shared feeMin 60000 / feeMax 200000 placeholder cannot be zeroed, because /fees counts rows with feeMin > 0 in its title. A first attempt was reverted for that reason and because verify-fees needs data/fees-hub-data.json to agree. See Q-C03-2.
+  - **Already zero:** emiFrom was 0 on all 19 records.
+  - **Vels and Shiv Nadar:** Vels is unchanged per the brief (₹1,21,400 and ₹1,23,000 are both printed, Q-C03-4). Shiv Nadar has no fee set.
+- **Major-university fee differences (not applied):** Rishi's 28 Nov rule means these were not touched. Both are listed for Rishi.
+  - SRM IST: ours is feeMin 150000 / feeMax 189000, label "₹1.89L total (₹47,250/sem)", emiFrom 0 (corrected 2 Dec from "6250", which the record never held; C03 QA). The portal prints "The Course Fee is ₹ 1,89,000 + GST". The semester plan is ₹52,500 x 4 = ₹2,10,000. EMI is from ₹7,042 a month. ₹47,250 a semester and the 150000 floor appear nowhere. Source: https://degrees.srmonline.in/online-mba-srm (2026-11-28).
+  - GLA: ours is feeMin 140000 / feeMax 220000, label "₹1.76L – ₹2.2L". The portal prints components only: registration ₹500, alumni ₹1,800, tuition ₹97,000, exam ₹6,000, with "a benefit of ₹4000", no grand total, and "Per Semester Fee: ₹24,250". EMI is no-cost with no amount printed. Source: https://glaonline.com/program/online-mba (2026-11-28).
+  - Neither major was DEB-gated.
+- **Not done (deferred):**
+  - Missing specs were listed, not created: Anna Business Analytics, SRM, TMU, BIT IT and Operations, ICFAI IT and Operations, Shiv Nadar HR.
+  - Vels manifest-only pages production-management and systems-management are not on the official list.
+  - Alva's NAAC is pending in Q42.
+  - Kalasalingam and Jagannath: nothing changed. GTU: DEB gate only.
+  - NIRF was not checked (nirfindia.org returned 403).
+- **Head diff vs origin/main build (2,335 base pages, 2,325 branch pages; 10 removed are the GLA retired pages and Vels human-re, now redirects):**
+  - 0 title changes.
+  - 10 pages newly noindex: Madras /mba, /mba/hr-management, /mba/operations, /mba/supply-chain-management; GTU /mba, /mba/international-business; Alva's /mba, /mba/business-analytics-pathway; Shiv Nadar /mba, /mba/data-science-and-analytics. The other gated spec pages were already noindex.
+  - Derived meta changes on indexed pages, flagged for the coordinator:
+    - GLA profile: "29+ specialisations" becomes "20+".
+    - GLA MBA hub: "16+ specialisations" becomes "7+".
+    - Vels /mba/hr-management: "HR Management" becomes "Human Resource Management".
+    - Each also appears in the og and twitter copies. They follow the data, and pinning them would keep a false count.
+- **Hidden hubs and sitemap:** sitemap goes from 2,301 to 2,282 URLs. The 19 removed are 10 DEB-gated pages and 9 GLA retired pages. Nothing was added. Noindex pages go from 442 to 451.
+
+## 2026-11-28 · C01: MBA fact-check sheets for 16 universities (branch fix/mba-facts-c01, not pushed)
+
+- **Why:** the 28 Nov fact-checker sheets (audits/verify/{id}-mba-2026-11-28.md, copied into this branch) compared each
+  MBA record with the official portal, the DEB register and the NAAC list. They found:
+  - fees that were our own sums;
+  - GLS carrying a copy of SGT's MBA block;
+  - specialisations no portal offers, and a truncated "Human Re";
+  - eligibility rules no university prints;
+  - one MBA (DBAOU) that is distance-only.
+  Pages were publishing all of these.
+- **Fees set from a published total** (feePlans, so no title moves; pd.fees written in K form for the same reason):
+  - SGT: Rs 1,41,000 "Program Total Fees", Rs 35,000 per semester. Source: July 2026 brochure.
+  - Mizoram: two tracks. Rs 54,050 (Marketing, Finance, Entrepreneurship) and Rs 56,690 (Big Data Analytics,
+    Logistics and SCM), with the printed semester split.
+  - Marwadi: Rs 99,000 one-time, Rs 30,000 per semester.
+  - PP Savani: Rs 1,20,000 one-time, Rs 32,500 per semester.
+  - MMU: Rs 1,40,000 total, Rs 35,000 per semester, plus Rs 500 registration.
+  - Not summed or multiplied anywhere.
+- **Fees NOT removed: STOP-CASE (b).**
+  - Six figures have no published source:
+    - GLS Rs 1,90,000 (our 4 x 47,500);
+    - VGU Rs 1,50,000 (our sum of Rs 37,500 per semester);
+    - DR MGR Rs 1,36,000 to Rs 1,41,000 (no fee printed);
+    - Mysore Rs 1,60,000;
+    - CUHP Rs 38,000;
+    - DBAOU Rs 30,000.
+  - Setting them to "Not published" adds six rule 4c suppressions, and check-fee-baseline went from 205 to 210.
+  - The ratchet may not rise, so all six are back at their origin/main values, with comments in lib/data.ts.
+  - Same precedent as Mysore on 27 Nov. Q-C01a asks Rishi; Q68 and Q85 also cover parts of this.
+  - The baseline now falls to 204 because SGT's fee is real.
+  - Consequence: the GLS hub and profile titles still carry the derived Rs 1,90,000.
+  - CUHP's Rs 96,800 was not set, because the table labels it "only for July 2025 session".
+  - DR MGR feeMin/feeMax and the fees-hub row are unchanged for the same reason.
+- **Major-university fee differences (not applied):** Rishi's 28 Nov rule.
+  - Andhra University is on the major list, so its fee fields stay as he set them. The feePlans edit made earlier in
+    this batch was reverted.
+  - Portal (https://onlineausde.andhrauniversity.edu.in/programme-detail/mba, read 2026-11-28, Indian fees):
+    - Total Rs 62,200.
+    - Semester 1 Rs 16,300; semesters 2 to 4 Rs 15,300 each.
+    - Each semester includes a programme fee of Rs 14,300 and an exam fee of Rs 1,000. Semester 1 adds Rs 1,000
+      registration.
+  - lib/data.ts: pd.fees '₹62,200', which matches the total. feeMin/feeMax 60000/200000 is the shared placeholder
+    range. No semester breakdown is shown.
+  - Only officialUrl was added for Andhra. That is not a fee field.
+  - No other university in this chunk is on the major list.
+- **Mode (DBAOU):**
+  - The DEB register entitles the MBA in ODL mode only, and baouonline.edu.in lists no online MBA.
+  - New per-programme gate MODE_UNVERIFIED_PROGRAMMES in lib/seo/mode-unverified.ts. It covers the noindex half of
+    the university gate only, so titles and metas are untouched. It feeds:
+    - shouldIndexProgrammeHub;
+    - the spec page robots;
+    - app/sitemap.ts;
+    - scripts/prune-noindex-hub-urls.js, which parses the set from the TS file.
+  - The DBAOU MBA hub and mba/hr-management are now noindex, follow. No URL was deleted.
+  - DBAOU's MCA, M.Com and other online programmes are unaffected. Q-C01b asks whether to rewrite the page as ODL.
+- **Fabricated specs removed. Every URL that served 200 or 308 now 301s to the university's MBA hub:**
+  - 83 next.config.js redirects, in the "C01 MBA fact-check retirements" block (85 before QA round 2; the 2 Mysore ones were removed):
+    - GLS 26;
+    - SGT 26;
+    - Marwadi 13;
+    - MMU 11;
+    - VGU 7.
+  - The slugs are retired in lib/data/spec-slug-consolidation.json.
+  - Per university:
+    - GLS: Data Science and AI, ACCA, Supply Chain and Logistics, Cyber Security and Pharmaceutical Management were
+      SGT's. GLS keeps Finance, Marketing and HR. The roles and recruiter list (SGT's) were dropped. The "GUDO" abbr
+      became "GLS", and the tagline was made generic.
+    - SGT: the same five are not in its July 2026 brochure.
+    - Marwadi and MMU: neither publishes an MBA specialisation list, so specs are []. MMU's truncated "Human Re"
+      went with them.
+    - VGU: General Management, Retail Management and Fintech are not on its 12-track page.
+    - Mysore: nothing retired. The first pass said Project Management was not on the portal; that was wrong. See QA round 2 below.
+  - lib/data/programs.ts resolveSpec now also returns null when an ALIAS resolves onto a retired slug. Without that,
+    data-science, cybersecurity and similar slugs were accepted and then 308'd into a 404.
+  - The allowlist diff touches only these six (university, MBA) pairs.
+  - backfill-manifest-from-data dropped the 17 matching programs-manifest rows.
+- **Zero-spec guards** (only Marwadi and MMU have an empty MBA list):
+  - The MBA hub meta drops the "N+ specialisations" clause instead of the old `|| 5` fallback.
+  - The Course schema in the hub and SchemaBlock drops the "0+ specialisations" text.
+  - UniversityPageClient shows "Not published" in the spec tile.
+  - Its FAQ says no list was verified, instead of the stock "General, Finance, Marketing, HR".
+  - That stock fallback still fires for programmes whose specs field is absent. Logged as follow-up, not changed here.
+- **Eligibility and duration as printed:**
+  - The "no minimum percentage published" form, with eligibilityPct 0, on Mysore, MMU, VGU, DR MGR, SGT and CUHP.
+    MMU's 50% rule was unpublished and is removed.
+  - The DR MGR MBA content JSON dropped its 50% sentences.
+  - DR MGR duration is "2 Years (4 Semesters)". The "extendable up to 4 years" wording had no source.
+  - VGU exam mode is left alone because its pages contradict each other.
+- **Records:**
+  - officialUrl added for Hindustan, DBAOU, GLS, MMU, Mizoram (no trailing slash, per check-official-urls), VGU,
+    DR MGR, Andhra, SGT and CUHP. Mysore's was not added, because the portal linkage is unverified.
+  - city from the NAAC address for DBAOU, Marwadi, PPSU, Mysore, GLS, MMU, SGT and CUHP.
+  - SGT region moved from Central to North (Haryana).
+  - PPSU MBA roles drop a truncated "Supply".
+  - lib/data-slim.ts and data/fees-hub-data.json were synced. check-city-state lowered its own baseline to 34 / 1.
+- **GLS official site spam:**
+  - The onlineglsuniversity.ac.in MBA page carries injected "replica watches" spam text. Nothing from it was copied.
+  - Rishi may want to tell GLS (Q-C01c).
+- **Not changed:**
+  - Hindustan fee and specs. Three conflicting official fee figures (Q-C01d).
+  - NAAC and NIRF on every record.
+  - DR MGR tagline, description, internshipType and topCompanies. The "8-week project" and "Strategic HRM" claims
+    are NOT FOUND rows; a follow-up should remove them.
+  - Missing official specialisations, which the content freeze to 9 Jan 2027 rules out: SGT 5, VGU 9, Andhra 6,
+    Mizoram HRM, DBAOU HRM, PPSU LSCM and General, DR MGR 2 (the sheet conflicts, 6 vs 8).
+  - MMU "maximum 4 years" duration.
+  - Mysore's data-science-and-business-analytics spec URL, which comes from a manifest row and is not on its sheet.
+  - vels-university-online (lib/data.ts) carries the same truncated "Human Re" MBA list. It is out of scope; flagged.
+- **BLOCKED, untouched:** Guru Ghasidas, AMU and CHARUSAT. Their sheets are BLOCKED rows.
+- **Head diff, base origin/main against the tip build:**
+  - 0 titles changed. 20 removed spec pages are now 308s (21 before QA round 2).
+  - robots:
+    - DBAOU mba and mba/hr-management went to noindex;
+    - SGT mba went to index.
+  - Meta descriptions changed on 9 indexed pages after QA round 2 (15 before). Each follows a corrected fact:
+    - the specialisation count dropped: GLS 8 to 3 and its profile total (SGT, VGU and Mysore were reverted in QA round 2);
+    - the zero-spec clause was dropped for Marwadi and MMU;
+    - "Based in {city}" was added from the filled city.
+  - Keywords changed on 60 pages, from city and spec data.
+- **Hidden-hub diff (shouldIndexProgrammeHub, 537 rows):**
+  - DBAOU MBA went to noindex (mode gate). SGT MBA went to index (fee now real).
+  - 419 indexed before and after.
+
+- **QA round 2 (audits/qa/2026-11-28-mba-facts-c01-premerge.md, FAIL F1 to F3 plus a zero-spec template):**
+  - F1, Mysore Project Management restored exactly as origin/main had it. The first pass was wrong: the main MBA page
+    (https://www.uni-mysore.in/online-mba-degree-program, robots allows it, re-read 2026-11-28) lists six
+    "Areas of Specialization" for the dual-specialisation MBA, Project Management included. The first pass read only
+    the portal menu and the DEB register, which entitles "MBA (DUAL)" with no standalone Project Management row; a
+    dual-track option fits that. Removed: the spec-slug-consolidation retirement, the 2 next.config.js redirects
+    (project-management, project-management-and-leadership) and the false wording in lib/data.ts, next.config.js, the
+    sheet row 8 (now MATCH) and this entry. The manifest row, valid-urls line, spec allowlist and canonical map for
+    Mysore MBA are back to origin/main (decoded allowlist and canonical map compared key by key).
+  - F2, the SGT and VGU hub and profile metas and the Mysore hub and profile metas are byte-identical to origin/main
+    (description, og and twitter, compared against the origin/main build). The old counts were true against the
+    official sources (SGT brochure 8, VGU 12 tracks, Mysore 6) and our lists are shorter only because the content
+    freeze stops us adding the missing tracks. lib/seo/meta-freeze.ts holds META_MBA_SPEC_COUNT (SGT 8, VGU 6) for
+    the hub count and the MBA share of the profile total, and META_CITY_FROZEN (SGT, Mysore) so their profile
+    metas do not gain "Based in". The other 9 meta changes stand.
+  - F3, the worth-it block no longer says "no fee edifyedu.in can publish" when the hub renders a fee plan.
+    The check is getFeePlans(u, MBA), the same source FeePlanTable renders. Hubs with a fee-plan table and that
+    line: origin/main 0, 4490c78 3 (SGT, MMU, Mizoram), now 0. Mysore keeps the line because it has no plan.
+  - Zero-spec: with an empty spec list the worth-it block drops the "N specialisations" con and the "offers N
+    specialisations" sentence (Marwadi now reads "Its published fee is Rs 99,000.", MMU drops the sentence). The
+    profile FAQ reads "an MBA".
+- **QA round 3 (coordinator follow-up):** the SGT and VGU MBA hubs still said "It offers 3 specialisations",
+  "Against: 3 specialisations", "offers 3 specialisations ... on the programme list edifyedu.in holds" and the FAQ
+  "3 specialisations: ...". The official counts are 8 (SGT brochure) and 12 (onlinevgu.com), so to a reader 3 is
+  false. Where META_MBA_SPEC_COUNT has an override, the worth-it block now drops the count clause and its pro/con,
+  Q5 says the university offers more than edifyedu.in lists and shows the tracks we hold, and the UniProgramBody
+  MBA FAQ lists them "among others". The frozen number is not printed in body copy, because those tracks are not
+  listed. Metas are unchanged (still byte-identical to origin/main).
+  The same guard drops "3+ specialisations" from the hub Course schema and SchemaBlock, and the profile
+  Specialisations tile, for the SGT and VGU MBA.
+- **QA round 4 (audits/qa/2026-12-02-mba-facts-c01-premerge-rerun.md):** the hub eyebrow (UniHero) still read
+  "POSTGRADUATE · 3 Specialisations · 2 Yrs" on SGT and VGU, and the /programs listing (ProgramPageClient) and
+  /compare card (CompareClient) printed "3 Specialisations" for them and "0 Specialisations" for Marwadi and MMU.
+  isPartialMbaSpecList (lib/seo/meta-freeze.ts) now drops the count there, and a zero list drops it too. The /compare
+  card keeps the track chips under "Specialisations (partial list)". The /programs/mba comparison table (components/ProgrammeComparisonTable.tsx, round 4b; the ProgramPageClient table is not the one that renders there) reads "Partial list" for them. The UniHero fallback subline no longer says
+  "Choose from N+" for a partial or empty list. Head tags unchanged against 7006b75.
+
+
 
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
 

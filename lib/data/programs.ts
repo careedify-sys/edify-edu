@@ -212,6 +212,16 @@ const WITHDRAWN_SPEC_NAMES: Record<string, string> = {
   'jain-university-online|mba|ai-for-marketing': 'AI for Marketing',
   'jain-university-online|mba|ai-for-human-resources': 'AI for Human Resources',
   'jain-university-online|mba|ai-for-international-finance': 'AI for International Finance',
+  // c05 (2026-11-28): SAGE names none of these on any page and the DEB register has
+  // none of them (audits/verify/sage-university-online-mba-2026-11-28.md). Unlike the
+  // JAIN rows above, their URLs 301 to the MBA hub (next.config.js).
+  'sage-university-online|mba|finance': 'Finance',
+  'sage-university-online|mba|marketing': 'Marketing',
+  'sage-university-online|mba|human-resource-management': 'Human Resource Management',
+  'sage-university-online|mba|operations-management': 'Operations Management',
+  'sage-university-online|mba|data-science': 'Data Science',
+  'sage-university-online|mba|digital-marketing': 'Digital Marketing',
+  'sage-university-online|mba|international-business': 'International Business',
 }
 
 /**
@@ -266,6 +276,20 @@ export function resolveSpecName(
  * (43 drift groups, 28 uncovered before this pass).
  */
 export function resolveSpec(
+  uniId: string,
+  programLabel: string,
+  programSlug: string,
+  specSlug: string
+): { slug: string; name: string } | null {
+  // MBA sweep (2026-11-28). A retired slug must not come back as the TARGET of
+  // an alias fan-out either: GLA retired aviation-management, but "aviation"
+  // still fanned out to the manifest row and resolved to it.
+  const r = resolveSpecUnchecked(uniId, programLabel, programSlug, specSlug)
+  if (r && SPEC_CONSOLIDATION.retired[`${uniId}|${programSlug.toLowerCase()}`]?.includes(r.slug)) return null
+  return r
+}
+
+function resolveSpecUnchecked(
   uniId: string,
   programLabel: string,
   programSlug: string,

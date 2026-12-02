@@ -59,7 +59,7 @@ type Sort = 'fee-asc' | 'fee-desc' | 'nirf' | 'naac'
  * getExactFee (B3 batch 12). The JSON feeStr/emiStr are no longer printed:
  * they formatted the raw feeMin/feeMax placeholders. A row with no
  * publishable fee sorts last. */
-export type FeeCell = { fee: string; emi: string; sortMin: number | null; sortMax: number | null }
+export type FeeCell = { fee: string; emi: string; sortMin: number | null; sortMax: number | null; note?: string; notTotal?: boolean }
 
 const LAST = Number.MAX_SAFE_INTEGER
 
@@ -204,7 +204,7 @@ export default function FeesTableClient({ cells }: { cells: Record<string, FeeCe
                       )}
                     </div>
                   </td>
-                  <td className="px-3 py-3 text-right font-semibold text-navy">{cell(u.id).fee}</td>
+                  <td className="px-3 py-3 text-right font-semibold text-navy">{cell(u.id).fee}{cell(u.id).note && <div className="text-[11px] font-normal text-ink-3">{cell(u.id).note}</div>}</td>
                   <td className="px-3 py-3 text-right text-ink-2">{cell(u.id).emi}</td>
                   <td className="px-3 py-3 text-right">
                     <ViewLink
@@ -239,6 +239,7 @@ export default function FeesTableClient({ cells }: { cells: Record<string, FeeCe
             <div className="flex items-center justify-between text-sm">
               <div>
                 <div className="font-bold text-navy">{cell(u.id).fee}</div>
+                {cell(u.id).note && <div className="text-[11px] text-ink-3">{cell(u.id).note}</div>}
                 <div className="text-xs text-ink-3">{cell(u.id).emi === 'Not published' ? 'EMI not published' : `EMI from ${cell(u.id).emi}`}</div>
               </div>
               <div className="text-right">

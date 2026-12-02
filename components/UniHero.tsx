@@ -2,6 +2,7 @@
 
 import { specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import Image from 'next/image'
+import { isPartialMbaSpecList } from '@/lib/seo/meta-freeze'
 import type { University, ProgramDetail, Program } from '@/lib/data'
 import { cleanCareerOutcome, getProgramLevel } from '@/lib/format'
 import { getExactFee, formatExactFeeShort, formatExactFeeDetail, isLabelledFee, FEE_COUNSELLOR_LINE } from '@/lib/fees'
@@ -9,10 +10,11 @@ import { TrendingUp } from 'lucide-react'
 import LOGOS_MANIFEST from '@/lib/data/logos-manifest.json'
 import RankingBadge from './RankingBadge'
 import { shouldIndexUniversity, programmeModeDoubt } from '@/lib/seo/mode-unverified'
-import { debBasis } from '@/lib/seo/deb-basis'
+import { bodyDebBasis } from '@/lib/seo/deb-basis'
 import { programmeEligibility } from '@/lib/seo/display-guards'
 import { feeCheckedLine, debSessionLine } from '@/lib/provenance'
 import { answerFirstRows } from '@/lib/answer-first'
+import { mbaDebGap } from '@/lib/seo/mba-deb-gate'
 
 interface Props {
   u: University
@@ -63,12 +65,16 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
   const h1 = customH1 || generatedH1
 
   // A8: a university not on the UGC-DEB register shows its recorded UGC basis.
-  const basis = debBasis(u.id)
-  const approvalSuffix = !modeVerified ? ' · Delivery mode unconfirmed' : doubt ? ' · UGC DEB entitlement unconfirmed' : basis ? ` · ${basis.badge} (${basis.badgeSub})` : ' · UGC DEB Approved'
+  // C03 QA F2: an MBA DEB-gated page prints the gap, never "UGC DEB approved".
+  const basis = bodyDebBasis(u.id, program)
+  // MBA sweep (2026-11-28): no 2026-27 UGC-DEB online MBA entitlement found. See lib/seo/mba-deb-gate.ts.
+  const debGap = mbaDebGap(u.id, program)
+  const approvalSuffix = !modeVerified ? ' · Delivery mode unconfirmed' : doubt ? ' · UGC DEB entitlement unconfirmed' : debGap ? ' · UGC-DEB entitlement not found' : basis ? ` · ${basis.badge} (${basis.badgeSub})` : ' · UGC DEB Approved'
+  // MBA C02 F1 and C01: no count below the university's own count; singular for one.
+  const showSpecCount = specs.length > 0 && !specCountBelowOfficial(u.id, program) && !isPartialMbaSpecList(u.id, program)
   const eyebrow = spec
     ? `${level} · ${pd.duration || '2 Years'}${approvalSuffix}`
-    // F1: no count below the university's own count; singular for one.
-    : `${level} · ${specs.length > 0 && !specCountBelowOfficial(u.id, program) ? `${specs.length} Specialisation${specs.length === 1 ? '' : 's'} · ` : ''}${pd.duration || '2 Years'}${approvalSuffix}`
+    : `${level} · ${showSpecCount ? `${specs.length} Specialisation${specs.length === 1 ? '' : 's'} · ` : ''}${pd.duration || '2 Years'}${approvalSuffix}`
 
   const sub = modeVerified && doubt
     ? `edifyedu.in cannot confirm that ${cleanName} holds UGC-DEB entitlement for this ${program} this session. ${doubt.register} Check deb.ugc.ac.in and contact the university directly.`
@@ -76,7 +82,7 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
     ? `edifyedu.in cannot confirm that ${cleanName} runs this programme online. Check deb.ugc.ac.in and contact the university directly.`
     : spec
     ? `${program} with ${spec} specialisation from ${cleanName}. ${basis ? basis.metaSentence : 'UGC DEB approved.'}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}`
-    : (cleanCareerOutcome(pd.careerOutcome || '') || `Advance your career with an Online ${program} from ${cleanName}. ${specCountBelowOfficial(u.id, program) ? '' : `Choose from ${specs.length}+ industry-relevant specialisations. `}Study while working.`)
+    : (cleanCareerOutcome(pd.careerOutcome || '') || `Advance your career with an Online ${program} from ${cleanName}. ${showSpecCount ? `Choose from ${specs.length}+ industry-relevant specialisations. ` : ''}Study while working.`)
 
   // MBA reads u.eligibility, the string the body and FAQ print, so the tile
   // cannot disagree with them (Amity said "Grad + 50%" here and 40% below).
@@ -219,6 +225,12 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
               </div>
             ))}
           </dl>
+        )}
+
+        {debGap && (
+          <div role="note" className="callout-warning rounded-lg border mb-4 max-w-3xl px-4 py-3 text-[13px] leading-snug" style={{ background: 'rgba(239,68,68,0.12)', borderColor: '#ef4444', color: '#fff' }}>
+            <strong>Entitlement warning.</strong> {debGap.warning}
+          </div>
         )}
 
         {/* Ranking badges */}

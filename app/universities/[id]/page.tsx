@@ -1,6 +1,6 @@
 // app/universities/[id]/page.tsx
 // ✅ Server Component — enables SSG, per-page metadata, and optimal Lighthouse scores
-import { headProfileSpecCount } from '@/lib/seo/spec-count-floor'
+import { headView } from '@/lib/seo/c05-head-freeze'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { UNIVERSITIES, getUniversityById } from '@/lib/data'
@@ -18,7 +18,11 @@ import { mbaHeadFeeToken } from '@/lib/seo/mba-fee-title-freeze'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { feePlanTableHtml, nmimsNoDistanceHtml, symbiosisDistanceAnswerHtml } from '@/lib/fee-plans'
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
+import { mbaDebBasis } from '@/lib/seo/mba-deb-gate'
+import { META_MBA_SPEC_COUNT, META_CITY_FROZEN } from '@/lib/seo/meta-freeze'
 import { getUniversityCover } from '@/lib/university-covers'
+import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
+import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 
 // The phrase people type for a university's online arm, where it differs from
 // the short title name. Amity's short name is "Amity", but the searches are
@@ -42,7 +46,9 @@ export async function generateMetadata(
 ): Promise<Metadata> {
   const resolvedParams = params instanceof Promise ? await params : params
   const { id } = resolvedParams
-  const u = getUniversityById(id)
+  const uReal = getUniversityById(id)
+  // Head reads the pre-c05 NAAC, city and MBA fee (lib/seo/c05-head-freeze.ts); robots read the real record.
+  const u = headView(uReal)
 
   if (!u) {
     return { title: 'University Not Found' }
@@ -60,8 +66,9 @@ export async function generateMetadata(
   // from getDisplayFee so a suppressed figure stays suppressed here too.
   // With no MBA hub, getDisplayFee falls back to the record's placeholder range.
   // Exact rupees via getExactFee (list price where a discount applies).
+  // Head freeze for a newly unlocked MBA fee: see lib/seo/bba-fee-title-freeze.ts.
   // MBA C02 head freeze for three corrected MBA fees: see lib/seo/mba-fee-title-freeze.ts.
-  const mbaFee = liveProgs.includes('MBA') ? mbaHeadFeeToken(u.id, formatExactFeeShort(getExactFee(u, 'MBA'))) : null
+  const mbaFee = liveProgs.includes('MBA') && !MBA_HEAD_FROZEN_FEELESS.has(u.id) ? mbaHeadFeeToken(u.id, formatExactFeeShort(getExactFee(u, 'MBA'))) : null
   const hasFee = !!mbaFee
   const feeStr = hasFee ? `MBA ${mbaFee}` : ''
   const feeSeg = hasFee ? `${feeStr}, ` : ''
@@ -73,8 +80,8 @@ export async function generateMetadata(
     ? `NAAC ${u.naac}`
     : shouldIndexUniversity(u.id) ? 'UGC-DEB Entitled' : 'Delivery Mode Unconfirmed'
   const mainProg = u.programs[0] || 'MBA'
-  // F1 floor: see lib/seo/spec-count-floor.ts.
-  const specCount = headProfileSpecCount(u.id, Object.values(u.programDetails || {}).reduce((sum, pd) => sum + (pd?.specs?.length || 0), 0))
+  // C01 QA F2: the MBA share uses META_MBA_SPEC_COUNT where set (lib/seo/meta-freeze.ts).
+  const specCount = Object.entries(u.programDetails || {}).reduce((sum, [prog, pd]) => sum + (prog === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined ? META_MBA_SPEC_COUNT[u.id] : (pd?.specs?.length || 0)), 0)
   const nirfLabel = nirfForProgramme(u)
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
   const nirfHook = nirfLabel ? ` ${nirfLabel},` : ''
@@ -90,7 +97,7 @@ export async function generateMetadata(
     `${head} | edifyedu.in`,
   ].find(c => c.length <= 60) ?? head
   const specStr = specCount > 3 ? ` ${specCount}+ specialisations.` : ''
-  const cityStr = u.city && u.city !== 'Online' ? ` Based in ${u.city}.` : ''
+  const cityStr = u.city && u.city !== 'Online' && !META_CITY_FROZEN.has(u.id) ? ` Based in ${u.city}.` : ''
   // CTR-tuned description: numeric facts first, no "Compare/Explore" lead, micro-CTA at end.
   let description = `${cleanName} online courses: ${progStr}.${hasFee ? ` ${feeStr} fees.` : ''}${nirfHook} ${naacSeg}. ${debApprovedSentence(u.id)}${specStr}${cityStr} Check ${year} eligibility, syllabus & placement data free.`
   if (description.length < 150) {
@@ -113,7 +120,8 @@ export async function generateMetadata(
   const t = clampTitle(title)
   const d = clampDescription(description)
 
-  return {
+  // C04 head pins: see lib/seo/c04-head-pins.ts.
+  return applyHeadPin(`/universities/${u.id}`, {
     title: t,
     description: d,
     keywords,
@@ -135,7 +143,7 @@ export async function generateMetadata(
       images: ['https://edifyedu.in/og.webp'],
     },
     robots: { index: shouldIndexUniversity(u.id), follow: true },
-  }
+  })
 }
 
 // sameAs says "this is the same entity". It is emitted only when officialUrl is
@@ -181,7 +189,7 @@ function UniversitySchema({ u }: { u: NonNullable<ReturnType<typeof getUniversit
         // 2026-11-16). sameAs points at the official portal where we hold one
         // that belongs to this university alone (see schemaSameAs).
         ...(schemaSameAs(u.officialUrl) ? { sameAs: schemaSameAs(u.officialUrl) } : {}),
-        description: `${u.name} ${debBasis(u.id) ? `offers work-integrated online programmes. ${debBasis(u.id)!.metaSentence}` : 'is a UGC DEB approved university offering online degrees.'}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}${u.nirf < 200 ? ` NIRF #${u.nirf} University.` : ''}`,
+        description: `${u.name} ${debBasis(u.id) ? `offers work-integrated online programmes. ${debBasis(u.id)!.metaSentence}` : u.programs.includes('MBA') && mbaDebBasis(u.id) ? `offers an MBA. ${mbaDebBasis(u.id)!.metaSentence}` : 'is a UGC DEB approved university offering online degrees.'}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}${u.nirf < 200 ? ` NIRF #${u.nirf} University.` : ''}`,
         ...(kw ? { keywords: kw } : {}),
         // Omit a field we do not have rather than inventing one. This used to
         // read `u.city !== 'Online' ? u.city : u.name.split(' ')[0]`, which

@@ -24,6 +24,7 @@ import { getUniversitiesByProgram, getSpecs, type Program, type University } fro
 import { getExactFee, formatExactFee } from '@/lib/fees'
 import { hubResolves, isLinkable } from '@/lib/seo/safe-internal-links'
 import naacSnapshot from '@/data/naac-verified.json'
+import { isPartialMbaSpecList } from '@/lib/seo/meta-freeze'
 import verifySlugMap from '@/lib/data/verify-slug-map.json'
 
 const GRADES: Record<string, number> = { 'A++': 0, 'A+': 1, A: 2, 'B++': 3, 'B+': 4, B: 5, C: 6 }
@@ -172,7 +173,7 @@ export default function ProgrammeComparisonTable({
                     <span className="text-xs text-ink-3">Not ranked</span>
                   )}
                 </td>
-                <td className="px-3 py-3 text-center text-ink-2">{specCount || <span className="text-xs text-ink-3">n/a</span>}</td>
+                <td className="px-3 py-3 text-center text-ink-2">{isPartialMbaSpecList(u.id, program) ? 'Partial list' : (specCount || <span className="text-xs text-ink-3">n/a</span>)}</td>
                 <td className="px-3 py-3 text-right">
                   {fee
                     ? <span className="font-semibold text-navy">{fee}</span>

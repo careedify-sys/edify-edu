@@ -1,10 +1,12 @@
-import { headProgrammeSpecCount } from '@/lib/seo/spec-count-floor'
+import { headProgrammeSpecCount, specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import type { University, ProgramDetail, Program } from '@/lib/data'
-import { debApprovedSentence, isOnDebRegister } from '@/lib/seo/deb-basis'
+import { bodyDebApprovedSentence as debApprovedSentenceFor, isOnDebRegisterBody } from '@/lib/seo/deb-basis'
+import { META_MBA_SPEC_COUNT } from '@/lib/seo/meta-freeze'
 import type { Coupon } from '@/lib/coupons'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { getProgramSchemaOffer, getProgramSchemaFeeFragment } from '@/lib/seo/program-schema'
-import { shouldIndexUniversity } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, shouldIndexProgramme } from '@/lib/seo/mode-unverified'
+import { durationYears as parseDurationYears } from '@/lib/seo/duration'
 
 interface Props {
   u: University
@@ -27,7 +29,7 @@ export default function SchemaBlock({ u, pd, program, programSlug, spec, specSlu
 
   // First number only: stripping every non-digit turned "3 Years (Hons) / 4
   // Years" into P34Y (QA 2026-11-28, MAHE BBA).
-  const durationYears = parseInt(pd.duration?.match(/\d+/)?.[0] || '2', 10) || 2
+  const durationYears = parseDurationYears(pd.duration, 2)
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -56,8 +58,8 @@ export default function SchemaBlock({ u, pd, program, programSlug, spec, specSlu
     '@type': 'Course',
     name: spec ? `${brand} Online ${program}: ${spec} Specialisation` : `${brand} Online ${program}`,
     description: spec
-      ? `Online ${program} with ${spec} specialisation from ${brand}.${u.naac ? ` NAAC ${u.naac} accredited,` : ''} ${debApprovedSentence(u.id, 'UGC DEB approved.')} Admissions open for ${year}.`
-      : `${isOnDebRegister(u.id) ? 'UGC DEB approved ' : ''}Online ${program} from ${brand}.${isOnDebRegister(u.id) ? '' : ` ${debApprovedSentence(u.id)}`}${u.naac ? ` NAAC ${u.naac} accredited.` : ''} ${headProgrammeSpecCount(u.id, program, pd.specs?.length || 0)}+ specialisations${getProgramSchemaFeeFragment(u, program as Program)}.`,
+      ? `Online ${program} with ${spec} specialisation from ${brand}.${u.naac ? ` NAAC ${u.naac} accredited,` : ''} ${debApprovedSentenceFor(u.id, program, 'UGC DEB approved.')} Admissions open for ${year}.`
+      : `${isOnDebRegisterBody(u.id, program) ? 'UGC DEB approved ' : ''}Online ${program} from ${brand}.${isOnDebRegisterBody(u.id, program) ? '' : ` ${debApprovedSentenceFor(u.id, program)}`}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}${specCountBelowOfficial(u.id, program) ? ` ${headProgrammeSpecCount(u.id, program, pd.specs?.length || 0)}+ specialisations` : pd.specs?.length && !(program === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined) ? ` ${pd.specs.length}+ specialisations` : ''}${getProgramSchemaFeeFragment(u, program as Program)}.`,
     provider: {
       '@type': 'CollegeOrUniversity',
       name: u.name,
@@ -96,8 +98,8 @@ export default function SchemaBlock({ u, pd, program, programSlug, spec, specSlu
   // "Online {program}", and stamps courseMode: 'Online' on its CourseInstance.
   // That is the exact claim we cannot support, and as structured data it travels further than the visible copy. Emit the
   // breadcrumb only. See MODE_UNVERIFIED_UNIS in lib/seo/should-index.ts.
-  // MBA C02: `program` also drops it under a programme-level doubt (Shobhit MBA).
-  const emitCourse = shouldIndexUniversity(u.id, program)
+  // C04: also off for a programme whose mode is unverified on its own.
+  const emitCourse = shouldIndexProgramme(u.id, program)
 
   return (
     <>

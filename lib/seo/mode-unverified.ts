@@ -11,7 +11,7 @@
 // out of the sitemap, loses its Course JSON-LD, and renders a status note
 // instead of programme marketing copy.
 //
-// This module deliberately has NO imports. lib/seo/should-index.ts pulls in the
+// This module deliberately has NO code imports (one JSON data file, below). lib/seo/should-index.ts pulls in the
 // fee resolver and the page-content loader, which are server-only; client
 // components such as UniHero need the gate too, so the set lives here on its
 // own and should-index re-exports it.
@@ -94,6 +94,38 @@ export function programmeDoubtFaqs(cleanName: string, program: string, doubt: Pr
 export function shouldIndexUniversity(uniId: string, program?: string): boolean {
   if (MODE_UNVERIFIED_UNIS.has(uniId)) return false
   return programmeModeDoubt(uniId, program) === null
+}
+
+// Programme-level gate (C04, 2026-11-28). MODE_UNVERIFIED_UNIS takes a whole
+// university out, drops "Online" from every title and rewrites every meta. That
+// is right for REVA, which offers nothing online, and wrong for a university
+// whose other online programmes are real but whose MBA is not (Madurai Kamaraj,
+// University of Mumbai), not open yet (Devi Ahilya) or has no current DEB row
+// (O.P. Jindal). These pairs keep their titles; the hub and its spec pages go
+// noindex,follow, leave the sitemap, lose Course JSON-LD and show the status
+// note from the JSON. The only import is that JSON, which is client-safe.
+import MODE_UNVERIFIED_PROGRAMMES_RAW from '../data/mode-unverified-programmes.json'
+
+interface ProgrammeModeEntry { status: string; checkedOn: string; sheet: string }
+const PROGRAMME_ENTRIES = (MODE_UNVERIFIED_PROGRAMMES_RAW as { entries: Record<string, ProgrammeModeEntry> }).entries
+
+/** True when this (university, programme) pair is in lib/data/mode-unverified-programmes.json. */
+export function isProgrammeModeUnverified(uniId: string, program: string): boolean {
+  return Object.prototype.hasOwnProperty.call(PROGRAMME_ENTRIES, `${uniId}|${program}`)
+}
+
+/** The status note for a gated pair, or null. Program is the label: 'MBA'. */
+export function programmeModeStatus(uniId: string, program: string): string | null {
+  return isProgrammeModeUnverified(uniId, program) ? PROGRAMME_ENTRIES[`${uniId}|${program}`].status : null
+}
+
+/**
+ * False when the university or this programme of it has an unverified mode.
+ * One gate over both programme lists: C02's MODE_UNVERIFIED_PROGRAMMES (through
+ * shouldIndexUniversity with `program`) and C04's JSON entries above.
+ */
+export function shouldIndexProgramme(uniId: string, program: string): boolean {
+  return shouldIndexUniversity(uniId, program) && !isProgrammeModeUnverified(uniId, program)
 }
 
 /**

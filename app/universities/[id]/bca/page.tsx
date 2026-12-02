@@ -3,6 +3,7 @@
 // Task 3 slice 3b (2026-08-18): metadata and page component both branch on
 // resolveProgramme('bca'). See MBA route for the full class-A defect this
 // closes. Edge middleware /bca path (section 2d) turns class-A into HTTP 404.
+import { headView } from '@/lib/seo/c05-head-freeze'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { UNIVERSITIES, getUniversityById } from '@/lib/data'
@@ -18,6 +19,7 @@ import { resolveProgramme } from '@/lib/seo/resolve-programme'
 import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/display-guards'
 import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { formatUniversityDisplayName } from '@/lib/format'
+import { durationYears as parseDurationYears } from '@/lib/seo/duration'
 
 export async function generateStaticParams() {
   return UNIVERSITIES.filter(u => u.programs.includes('BCA')).map(u => ({ id: u.id }))
@@ -35,7 +37,9 @@ export async function generateMetadata(
   // Middleware section 2d/2e also 404s these at the edge; this is the
   // app-side half of the same invariant.
   if (r.kind === 'not-found') notFound()
-  const u = r.university
+  const uReal = r.university
+  // Head reads the pre-c05 NAAC, city and MBA fee (lib/seo/c05-head-freeze.ts); robots read the real record.
+  const u = headView(uReal)
   const pd: ProgramDetail = r.pd
 
   const year = new Date().getFullYear()
@@ -80,7 +84,7 @@ export async function generateMetadata(
     alternates: { canonical: `https://edifyedu.in/universities/${u.id}/bca` },
     openGraph: { title, description, type: 'website', images: [{ url: 'https://edifyedu.in/og.png', width: 1200, height: 630 }] },
     twitter: { card: 'summary', title, description, images: ['https://edifyedu.in/og.png'] },
-    robots: { index: shouldIndexProgrammeHub(u, 'BCA').shouldIndex, follow: true },
+    robots: { index: shouldIndexProgrammeHub(uReal, 'BCA').shouldIndex, follow: true },
   }
 }
 
@@ -93,7 +97,7 @@ function BCAProgramSchema({
 }) {
   const baseUrl = 'https://edifyedu.in'
   const pageUrl = `${baseUrl}/universities/${u.id}/bca`
-  const durationYears = parseInt(pd.duration?.replace(/[^0-9]/g, '') || '3', 10) || 3
+  const durationYears = parseDurationYears(pd.duration, 3)
   const kw = pageKeywords[`${u.id}-bca`]?.join(', ') || ''
 
   const programSchema: Record<string, unknown> = {

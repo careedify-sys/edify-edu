@@ -25,7 +25,11 @@ import { GUIDES } from '@/lib/guides'
 import { CGPA_VALUES } from './tools/cgpa-calculator/[value]/data'
 import { COUPON_PAGE_SLUGS } from '@/lib/coupon-pages'
 import { RESCUED_PROGRAM_PATHS } from '@/lib/seo/rescued-pages'
-import { PROGRAMS_INDEX_ALLOWLIST, shouldIndexProgramsPath, MODE_UNVERIFIED_UNIS, shouldIndexUniversity } from '@/lib/seo/should-index'
+import { PROGRAMS_INDEX_ALLOWLIST, shouldIndexProgramsPath, MODE_UNVERIFIED_UNIS, isProgrammeModeUnverified, shouldIndexUniversity } from '@/lib/seo/should-index'
+import { isMbaDebGated } from '@/lib/seo/mba-deb-gate'
+
+// URL segment to programDetails label, for the programme-level mode gate (C04).
+const PROG_SEG_LABEL: Record<string, string> = { mba: 'MBA', mca: 'MCA', bba: 'BBA', bca: 'BCA', bcom: 'B.Com', mcom: 'M.Com', ba: 'BA', ma: 'MA', msc: 'MSc', bsc: 'BSc' }
 
 // MBA spec slugs that are redirect sources (Sprint 4, next.config.js).
 // Safety net: even if valid-urls.json contains stale entries, the sitemap
@@ -168,6 +172,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         // leave the sitemap too. The university profile and other hubs stay.
         const progSlug = path.split('/')[3]
         if (progSlug && !shouldIndexUniversity(uniSlug, progSlug)) return false
+        // Programme-level gate (C04): the hub and its spec pages emit noindex.
+        const progSeg = path.split('/')[3]
+        if (progSeg && isProgrammeModeUnverified(uniSlug, PROG_SEG_LABEL[progSeg] ?? progSeg)) return false
+        // MBA with no 2026-27 UGC-DEB online entitlement: the hub and spec pages
+        // are noindex (lib/seo/mba-deb-gate.ts), so they leave the sitemap too.
+        if (path.split('/')[3] === 'mba' && isMbaDebGated(uniSlug)) return false
       }
 
       // Remove MBA spec pages whose spec slug is a redirect source

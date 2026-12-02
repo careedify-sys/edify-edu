@@ -1,5 +1,5 @@
 import type { University, Program } from '@/lib/data'
-import { getExactFee, formatExactFee } from '@/lib/fees'
+import { getExactFee, formatExactFeeListLabelled } from '@/lib/fees'
 import { formatNirfBadge } from '@/lib/data-slim'
 import Link from 'next/link'
 import { CheckCircle, XCircle, Minus } from 'lucide-react'
@@ -30,7 +30,7 @@ function nirfCell(uni: University, program: string): string {
 // Was uni.feeMin, which is MBA-led, so BBA and BCA pages compared MBA fees.
 function feeCell(uni: University, program: string): string {
   // Exact rupees, discounts labelled (getExactFee), not getDisplayFee's compact form.
-  return formatExactFee(getExactFee(uni, program as Program)) ?? 'Contact our counsellor for current fee details'
+  return formatExactFeeListLabelled(getExactFee(uni, program as Program)) ?? 'Contact our counsellor for current fee details'
 }
 
 function naacWeight(naac: string): number {

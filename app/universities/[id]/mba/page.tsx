@@ -9,6 +9,7 @@
 // bare-noindex shell. Both now agree on the same resolver result.
 // Edge middleware /mba path (section 2d) is what actually turns those into
 // real HTTP 404s; this file just makes the app-side branching consistent.
+import { headView } from '@/lib/seo/c05-head-freeze'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { UNIVERSITIES, getUniversityById } from '@/lib/data'
@@ -24,11 +25,16 @@ import { pageKeywords } from '@/lib/page-keywords'
 import { resolveProgramme } from '@/lib/seo/resolve-programme'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
-import { headProgrammeSpecCount } from '@/lib/seo/spec-count-floor'
+import { shouldIndexUniversity, isProgrammeModeUnverified, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
+import { applyHeadPin } from '@/lib/seo/c04-head-pins'
+import { headProgrammeSpecCount, specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import { mbaHeadFeeToken } from '@/lib/seo/mba-fee-title-freeze'
 import { getProgramLinks } from '@/lib/internal-links'
-import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
+import { debApprovedSentence, bodyDebBasis } from '@/lib/seo/deb-basis'
+import { durationYears as parseDurationYears } from '@/lib/seo/duration'
+import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
+import { isMbaDebGated } from '@/lib/seo/mba-deb-gate'
+import { META_MBA_SPEC_COUNT } from '@/lib/seo/meta-freeze'
 
 // The review blog owns "{uni} online mba" and "{uni} online mba fees"
 // (Semrush tracking, 27 Oct 2026: blogs 4-10, hubs 33-54; Aug GSC: the blog
@@ -78,7 +84,9 @@ export async function generateMetadata(
   // Middleware section 2d/2e also 404s these at the edge; this is the
   // app-side half of the same invariant.
   if (r.kind === 'not-found') notFound()
-  const u = r.university
+  const uReal = r.university
+  // Head reads the pre-c05 NAAC, city and MBA fee (lib/seo/c05-head-freeze.ts); robots read the real record.
+  const u = headView(uReal)
 
   // Final-sprint FIX 2: overrides bypassed when getDisplayFee flags the
   // data as inconsistent. This prevents a static override string from
@@ -99,7 +107,7 @@ export async function generateMetadata(
       `${u.name} online MBA reviews`,
       `${u.abbr} online MBA`,
     ].join(', ')
-    return {
+    return applyHeadPin(`/universities/${u.id}/mba`, {
       title: otitle,
       description: override.description,
       keywords: kw,
@@ -113,8 +121,8 @@ export async function generateMetadata(
         images: [{ url: 'https://edifyedu.in/og.png', width: 1200, height: 630, alt: `${formatUniversityDisplayName(u.name)} ${onlinePrefix(u.id)}MBA | edifyedu.in` }],
       },
       twitter: { card: 'summary_large_image', title: otitle, description: override.description, images: ['https://edifyedu.in/og.png'] },
-      robots: { index: shouldIndexProgrammeHub(u, 'MBA').shouldIndex, follow: true },
-    }
+      robots: { index: shouldIndexProgrammeHub(uReal, 'MBA').shouldIndex && !isMbaDebGated(u.id), follow: true },
+    })
   }
 
   const year = new Date().getFullYear()
@@ -124,10 +132,16 @@ export async function generateMetadata(
   // Title and description fee: exact rupees from getExactFee, list price for a
   // list-vs-discount fee. getDisplayFee's compact form was parsed from
   // abbreviated pd.fees ("₹1.61L" for a ₹1,61,600 fee).
-  // Head freeze for three corrected fees: see lib/seo/mba-fee-title-freeze.ts.
-  const feeTok = mbaHeadFeeToken(u.id, formatExactFeeShort(getExactFee(u, 'MBA')))
-  // F1 floor: see lib/seo/spec-count-floor.ts.
-  const specCount = headProgrammeSpecCount(u.id, 'MBA', pd?.specs?.length || 5)
+  // Head freeze for a newly unlocked fee: see lib/seo/bba-fee-title-freeze.ts.
+  // MBA C02 head freeze for three corrected fees: see lib/seo/mba-fee-title-freeze.ts.
+  const feeTok = MBA_HEAD_FROZEN_FEELESS.has(u.id) ? null : mbaHeadFeeToken(u.id, formatExactFeeShort(getExactFee(u, 'MBA')))
+  // C01 (2026-11-28): an empty specs array means the university publishes no
+  // MBA specialisation list (Marwadi, MMU). The `|| 5` fallback would claim
+  // "5+ specialisations" for them, so an empty list drops the clause instead.
+  // C01 QA F2: META_MBA_SPEC_COUNT keeps the official count origin/main printed
+  // where our spec list is shorter than the university's (lib/seo/meta-freeze.ts).
+  const specCount = META_MBA_SPEC_COUNT[u.id] ?? (pd?.specs?.length || 5)
+  const specClause = META_MBA_SPEC_COUNT[u.id] === undefined && pd?.specs && pd.specs.length === 0 ? '' : `${specCount}+ specialisations`
   const nirfLabel = nirfForProgramme(u, 'MBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
   // Sprint 1 FIX 2: fee comes from getDisplayFee (one canonical source).
@@ -141,8 +155,8 @@ export async function generateMetadata(
       )
     : clampTitle(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${naacPhrase(u.naac, "UGC-DEB Entitled")} [Review] | edifyedu.in`))
   const baseDescription = feeTok
-    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees, ${specCount}+ specialisations${naacSegment(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} See honest review, syllabus and placement data.`)
-    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${specCount}+ specialisations${naacSegment(u.naac)}${nirfStr}. Fee structure verified by our counsellor. ${debApprovedSentence(u.id)}`)
+    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees${specClause ? `, ${specClause}` : ''}${naacSegment(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} See honest review, syllabus and placement data.`)
+    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}${specClause ? `: ${specClause}` : ''}${naacSegment(u.naac)}${nirfStr}. Fee structure verified by our counsellor. ${debApprovedSentence(u.id)}`)
 
   const keywords = [
     `${u.name} online MBA fees`,
@@ -160,7 +174,8 @@ export async function generateMetadata(
     ? baseDescription
     : unverifiedDescription(u.name, 'MBA', u.id)
 
-  return {
+  // C04 head pins: see lib/seo/c04-head-pins.ts.
+  return applyHeadPin(`/universities/${u.id}/mba`, {
     title,
     description,
     keywords,
@@ -186,8 +201,8 @@ export async function generateMetadata(
       description,
       images: ['https://edifyedu.in/og.png'],
     },
-    robots: { index: shouldIndexProgrammeHub(u, 'MBA').shouldIndex, follow: true },
-  }
+    robots: { index: shouldIndexProgrammeHub(uReal, 'MBA').shouldIndex && !isMbaDebGated(u.id), follow: true },
+  })
 }
 
 // ── MBA JSON-LD (EducationalOccupationalProgram + BreadcrumbList) ──
@@ -200,7 +215,7 @@ function MBAProgramSchema({
 }) {
   const baseUrl = 'https://edifyedu.in'
   const pageUrl = `${baseUrl}/universities/${u.id}/mba`
-  const durationYears = parseInt(pd.duration?.replace(/[^0-9]/g, '') || '2', 10) || 2
+  const durationYears = parseDurationYears(pd.duration, 2)
   const kw = pageKeywords[`${u.id}-mba`]?.join(', ') || ''
 
   // Sprint 3 Task 6: strip trailing " Online" from u.name before composing
@@ -213,7 +228,7 @@ function MBAProgramSchema({
     '@context': 'https://schema.org',
     '@type': 'EducationalOccupationalProgram',
     name: `${brand} ${onlinePrefix(u.id)}MBA`,
-    description: `${debBasis(u.id) ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${debBasis(u.id) ? ` ${debBasis(u.id)!.metaSentence}` : ''}${naacAccredited(u.naac)} ${headProgrammeSpecCount(u.id, 'MBA', pd.specs?.length || 0)}+ specialisations${getProgramSchemaFeeFragment(u, 'MBA')}.`,
+    description: `${bodyDebBasis(u.id, 'MBA') ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${bodyDebBasis(u.id, 'MBA') ? ` ${bodyDebBasis(u.id, 'MBA')!.metaSentence}` : ''}${naacAccredited(u.naac)}${specCountBelowOfficial(u.id, 'MBA') ? ` ${headProgrammeSpecCount(u.id, 'MBA', pd.specs?.length || 0)}+ specialisations` : pd.specs?.length && META_MBA_SPEC_COUNT[u.id] === undefined ? ` ${pd.specs.length}+ specialisations` : ''}${getProgramSchemaFeeFragment(u, 'MBA')}.`,
     url: pageUrl,
     provider: {
       '@type': 'CollegeOrUniversity',
@@ -278,7 +293,10 @@ export default async function OnlineMBAPage(
   const reviewOwned = !!mbaLinks?.keywordLink && !mbaLinks.keepHubTitle
   return (
     <>
-      <MBAProgramSchema u={u} pd={pd} />
+      {/* C04: no programme JSON-LD for an MBA whose online mode is unverified.
+          The C02 programme doubt (Shobhit) is handled inside MBAProgramSchema,
+          which keeps the breadcrumb and drops only the programme schema. */}
+      {shouldIndexUniversity(u.id) && !isProgrammeModeUnverified(u.id, 'MBA') && <MBAProgramSchema u={u} pd={pd} />}
       <UniProgramBody
         u={u}
         program="MBA"

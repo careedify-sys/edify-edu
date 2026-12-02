@@ -256,8 +256,8 @@ export const PAIRS: Record<string, PairConfig> = {
     program: 'BBA',
     defaultSpec: 'general',
     faqs: [
-      { q: 'Is Symbiosis or NMIMS better for online BBA?', a: 'Symbiosis SSODL BBA costs Rs 1,65,000 total (+ Rs 1,000 registration, separate). NMIMS BBA costs Rs 1,41,000. Both are NAAC A++ and UGC-DEB approved. Symbiosis has stronger Pune academic heritage; NMIMS has Mumbai brand value.' },
-      { q: 'What is the Symbiosis SSODL BBA fee?', a: 'Symbiosis SSODL BBA total fee is Rs 1,65,000 across 3 years (6 semesters), plus Rs 1,000 one-time registration billed separately. Fees are indicative and change by intake. Confirm the current fee with our counsellor before enrolling.' },
+      { q: 'Is Symbiosis or NMIMS better for online BBA?', a: 'Symbiosis SSODL lists its BBA at Rs 1,65,000 (+ Rs 1,000 application fee, separate). NMIMS lists its BBA at Rs 47,000 per year for 3 years, or Rs 25,000 per semester. Both are NAAC A++ and UGC-DEB approved. Symbiosis has stronger Pune academic heritage; NMIMS has Mumbai brand value.' },
+      { q: 'What is the Symbiosis SSODL BBA fee?', a: 'Symbiosis SSODL lists the BBA fee as Rs 1,65,000 across 3 years (6 semesters), plus a Rs 1,000 one-time application fee billed separately. Its fee table also shows a Rs 5,000 registration fee in its own column; confirm how it applies with our counsellor. Fees are indicative and change by intake. Confirm the current fee with our counsellor before enrolling.' },
       { q: 'Does NMIMS offer online BBA?', a: 'Yes. NMIMS offers online BBA. Confirm current fees with our counsellor or the NMIMS online portal directly.' },
       { q: 'Which has a higher NIRF Management rank?', a: 'NMIMS holds NIRF #24 Management in 2025 in its own name. SSODL holds no NIRF Management rank: Management #11 is the rank of SIBM Pune, a constituent school of Symbiosis International, which itself holds NIRF 2025 University #24.' },
     ],

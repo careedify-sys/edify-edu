@@ -1,7 +1,7 @@
 import type { University, ProgramDetail } from '@/lib/data'
 import { Clock, Monitor, Award, BarChart2, GraduationCap, CheckCircle, FileText } from 'lucide-react'
 import { isExamCentre, isExamModeConfirmed } from '@/lib/exam-mode'
-import { debBasis } from '@/lib/seo/deb-basis'
+import { bodyDebBasis } from '@/lib/seo/deb-basis'
 import { programmeModeDoubt } from '@/lib/seo/mode-unverified'
 
 interface Props {
@@ -17,7 +17,7 @@ interface Props {
 // confirms u.examMode (A9 QA advisory). The Approval row prints the recorded basis
 // for a university that is not on the UGC-DEB register (A8).
 export default function QuickFactsCard({ u, pd, program }: Props) {
-  const basis = debBasis(u.id)
+  const basis = bodyDebBasis(u.id, program)
   const facts = [
     { icon: Clock, label: 'Duration', value: pd.duration || '2 Years' },
     { icon: Monitor, label: 'Classes', value: 'Online' },

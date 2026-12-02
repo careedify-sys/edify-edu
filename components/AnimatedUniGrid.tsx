@@ -56,7 +56,7 @@ export default function AnimatedUniGrid({ unis, cardFees }: Props) {
           >
             {(() => {
               const fee = cardFees?.[u.id]?.MBA?.text ?? null
-              return <UniversityCard u={u} programFee={fee} feeProgram={fee ? 'MBA' : undefined} />
+              return <UniversityCard u={u} programFee={fee} feeProgram={fee ? 'MBA' : undefined} feeLabelled={!!cardFees?.[u.id]?.MBA?.labelled} />
             })()}
           </div>
         ))}

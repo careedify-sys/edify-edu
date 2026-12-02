@@ -3,6 +3,7 @@ import { formatSpecList } from '@/lib/data'
 import { formatRank, preferForProgram } from '@/lib/highlight'
 import { shouldIndexUniversity, programmeModeDoubt } from '@/lib/seo/mode-unverified'
 import { debBasis } from '@/lib/seo/deb-basis'
+import { mbaDebGap } from '@/lib/seo/mba-deb-gate'
 import { isExamCentre, isExamFromHome } from '@/lib/exam-mode'
 
 interface Props {
@@ -79,6 +80,8 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
 
   // A8: a university not on the UGC-DEB register states its recorded basis.
   const basis = debBasis(u.id)
+  // C03 QA F2: an MBA DEB-gated page drops the approval clause and states the gap.
+  const debGap = mbaDebGap(u.id, program)
 
   const isPostgrad = ['MBA', 'MCA', 'M.Com', 'MA', 'MSc'].includes(program)
   const isIT       = ['MCA', 'BCA'].includes(program)
@@ -91,10 +94,12 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
         {spec ? (
           <>
             <p>
-              {cleanName} offers an Online {program} with {spec} specialisation, {basis ? 'run under UGC approval as an Institution of Eminence' : 'approved by UGC DEB'} and accredited NAAC {u.naac}. The {yearsText} program is designed for working professionals and fresh graduates who want to build expertise in {spec.toLowerCase()} without stepping away from work.
+              {cleanName} offers an Online {program} with {spec} specialisation, {debGap ? '' : `${basis ? 'run under UGC approval as an Institution of Eminence' : 'approved by UGC DEB'} and `}accredited NAAC {u.naac}. The {yearsText} program is designed for working professionals and fresh graduates who want to build expertise in {spec.toLowerCase()} without stepping away from work.
             </p>
             <p>
-              {basis
+              {debGap
+                ? debGap.warning
+                : basis
                 ? basis.sentence
                 : `The degree carries the same institutional weight as an on-campus ${program} and is valid for private sector employers, government recruitment portals, and further postgraduate studies. UGC DEB approval means the degree meets Indian regulatory standards for distance and online education.`}
             </p>
@@ -105,11 +110,11 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
               <p>{customIntro}</p>
             ) : (
               <p>
-                {cleanName} runs an Online {program} program {basis ? 'under UGC approval as an Institution of Eminence' : 'recognised by UGC DEB'}, designed for working professionals and fresh graduates aiming for careers in {isIT ? 'software development, data science, and IT management' : 'business management, finance, and leadership'}. The {yearsText} program is delivered through live and recorded sessions on an online platform{isExamCentre(u) ? ', with end-semester exams taken in person at designated centres' : isExamFromHome(u) ? ', with no mandatory campus visits' : ''}.
+                {cleanName} runs an Online {program} program{debGap ? '' : ` ${basis ? 'under UGC approval as an Institution of Eminence' : 'recognised by UGC DEB'}`}, designed for working professionals and fresh graduates aiming for careers in {isIT ? 'software development, data science, and IT management' : 'business management, finance, and leadership'}. The {yearsText} program is delivered through live and recorded sessions on an online platform{isExamCentre(u) ? ', with end-semester exams taken in person at designated centres' : isExamFromHome(u) ? ', with no mandatory campus visits' : ''}.
               </p>
             )}
             <p>
-              {u.naac ? `The university holds NAAC ${u.naac} accreditation` : 'The university is UGC-DEB entitled for online delivery'}
+              {u.naac ? `The university holds NAAC ${u.naac} accreditation` : debGap ? 'The university has no NAAC grade on record here' : 'The university is UGC-DEB entitled for online delivery'}
               {(() => { const r = formatRank(u, preferForProgram(program)); return r.rank !== null ? ` and a ${r.label} rank` : '' })()}, giving the {program} degree strong institutional credibility with employers.
               {u.psuEligible ? ' The degree is also eligible for PSU recruitment portals.' : ''}
             </p>

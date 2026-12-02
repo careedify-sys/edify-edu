@@ -52,7 +52,34 @@ export const CONFIRMED_EXAM_MODE: Readonly<Record<string, University['examMode']
   // audits/verify/dayananda-sagar-university-online-2026-11-18.md (row M6,
   // MATCH) reads "Online Examination" on https://dsuonline.com/online-mba/ and a
   // "Remote Proctored Online Examination" document on its mandatory disclosures.
+  // 2026-11-28: re-read, still "Online Examination"; dsuonline.com is now
+  // confirmed as DSU's portal (Q80, audits/verify/dsu-official-2026-11-28.md).
   'dayananda-sagar-university-online': 'Online',
+  // c05 (2026-11-28): each from its audits/verify/<id>-mba-2026-11-28.md exam row.
+  // PSSOU: "online proctored examinations" (/mba_program). Calicut: Scheme B
+  // end-semester exams are online (MBA prospectus, section 4). MBU: online exams
+  // with "AI-powered live monitoring" (mbuonline.asia). ATLAS: "online, remotely
+  // proctored term-end examinations". BMU: online through the LMS, from home or office.
+  'pt-sundarlal-sharma-open-university-online': 'Online',
+  'university-of-calicut-online': 'Online',
+  'mohan-babu-university-online': 'Online',
+  'atlas-skilltech-university-online': 'Online',
+  'bml-munjal-university-online': 'Online',
+  // C04 (2026-11-28). Jamia Hamdard: the CDOE Prospectus 2026-27 (pp.69-70)
+  // says online-programme exams are proctored "through the LMS on Qurio
+  // portal"; "from home" is not stated, so not in CONFIRMED_FROM_HOME.
+  // audits/verify/jamia-hamdard-online-mba-2026-11-28.md row 8.
+  'jamia-hamdard-online': 'Online',
+  // C04 (2026-11-28). CSJMU: the MBA OL Programme Project Report states
+  // "end semester evaluation through online examination"; location not stated.
+  // audits/verify/chhatrapati-shahu-ji-maharaj-university-online-mba-2026-11-28.md row 7.
+  'chhatrapati-shahu-ji-maharaj-university-online': 'Online',
+  // MBA sweep (2026-11-28). University of Madras: the MBA 2026-27 prospectus says exams are held at centres in
+  // Tamil Nadu (audits/verify/university-of-madras-online-mba-2026-11-28.md, row 7). TMU: "Online proctored exams
+  // taken from home using a secure browser", on the home page https://www.tmuonline.ac.in/ (re-read by QA
+  // 2026-11-28; audits/verify/teerthanker-mahaveer-university-online-mba-2026-11-28.md, row 7).
+  'university-of-madras-online': 'Exam Centre',
+  'teerthanker-mahaveer-university-online': 'Online',
 }
 
 /**
@@ -75,6 +102,13 @@ export const UNVERIFIED_EXAM_MODE: ReadonlySet<string> = new Set([
   'mody-university-online',
   'sathyabama-university-online',
   'shoolini-university-online',
+  // MBA sweep (2026-11-28): the official MBA pages state no exam mode
+  // (audits/verify/{id}-mba-2026-11-28.md, exam-mode row NOT FOUND).
+  'vels-university-online',
+  'noida-international-university-online',
+  'iift-online',
+  'srm-institute-science-technology-online',
+  'shiv-nadar-university-online',
 ])
 
 export const isExamModeUnverified = (u: Pick<University, 'id'>) => UNVERIFIED_EXAM_MODE.has(u.id)
@@ -102,6 +136,10 @@ export const CONFIRMED_FROM_HOME: ReadonlySet<string> = new Set([
   'sikkim-manipal-university-online',
   'parul-university-online',
   'uttaranchal-university-online',
+  // c05 (2026-11-28): BMU's MBA FAQ says exams are taken from home or office
+  // (audits/verify/bml-munjal-university-online-mba-2026-11-28.md, row 6).
+  'bml-munjal-university-online',
+  'teerthanker-mahaveer-university-online',
 ])
 
 /**

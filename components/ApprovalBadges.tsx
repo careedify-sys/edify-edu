@@ -6,7 +6,7 @@
  * Used across University detail page sidebar, Specialization page header, and University cards.
  */
 
-import { debBasis } from '@/lib/seo/deb-basis'
+import { bodyDebBasis } from '@/lib/seo/deb-basis'
 
 interface ApprovalBadgesProps {
   approvals?: string[]
@@ -26,6 +26,9 @@ interface ApprovalBadgesProps {
   // MBA C02: programme-level DEB doubt (lib/seo/mode-unverified.ts). The UGC DEB
   // pill then says the entitlement is unconfirmed instead of "Govt Approved".
   debUnconfirmed?: boolean
+  // C03 QA F2: the programme the badges sit beside. An MBA DEB-gated
+  // university (lib/seo/mba-deb-gate.ts) shows the gap, not "UGC DEB".
+  program?: string
 }
 
 interface BadgeDef {
@@ -206,6 +209,7 @@ export default function ApprovalBadges({
   layout = 'row',
   universityId,
   debUnconfirmed = false,
+  program = 'MBA',
 }: ApprovalBadgesProps) {
   const isColumn = layout === 'column'
 
@@ -232,7 +236,7 @@ export default function ApprovalBadges({
     : { display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }
 
   const ugcDef = BADGE_DEFS.find(d => d.key === 'UGC DEB')!
-  const basis = debBasis(universityId)
+  const basis = bodyDebBasis(universityId, program)
   const aicteDef = BADGE_DEFS.find(d => d.key === 'AICTE')!
   const naacDef = BADGE_DEFS.find(d => d.key === 'NAAC')!
   const nirfDef = BADGE_DEFS.find(d => d.key === 'NIRF')!

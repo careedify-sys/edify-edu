@@ -8515,12 +8515,6 @@
   },
   {
     "university_slug": "marwadi-university-online",
-    "program": "mba",
-    "spec_slug": "human-resource-management",
-    "spec_name": "Human Resource Management"
-  },
-  {
-    "university_slug": "marwadi-university-online",
     "program": "mca",
     "spec_slug": "general",
     "spec_name": "General"
@@ -8659,36 +8653,6 @@
   },
   {
     "university_slug": "gls-university-online",
-    "program": "mba",
-    "spec_slug": "data-science-ai",
-    "spec_name": "Data Science & AI"
-  },
-  {
-    "university_slug": "gls-university-online",
-    "program": "mba",
-    "spec_slug": "international-finance-accounting-acca",
-    "spec_name": "International Finance & Accounting (ACCA)"
-  },
-  {
-    "university_slug": "gls-university-online",
-    "program": "mba",
-    "spec_slug": "supply-chain-logistics",
-    "spec_name": "Supply Chain & Logistics"
-  },
-  {
-    "university_slug": "gls-university-online",
-    "program": "mba",
-    "spec_slug": "cyber-security",
-    "spec_name": "Cyber Security"
-  },
-  {
-    "university_slug": "gls-university-online",
-    "program": "mba",
-    "spec_slug": "pharmaceutical-management",
-    "spec_name": "Pharmaceutical Management"
-  },
-  {
-    "university_slug": "gls-university-online",
     "program": "bba",
     "spec_slug": "fintech-ai",
     "spec_name": "FinTech & AI"
@@ -8734,18 +8698,6 @@
     "program": "bcom",
     "spec_slug": "applied-finance",
     "spec_name": "Applied Finance"
-  },
-  {
-    "university_slug": "maharishi-markandeshwar-university-online",
-    "program": "mba",
-    "spec_slug": "marketing-management",
-    "spec_name": "Marketing Management"
-  },
-  {
-    "university_slug": "maharishi-markandeshwar-university-online",
-    "program": "mba",
-    "spec_slug": "human-re",
-    "spec_name": "Human Re"
   },
   {
     "university_slug": "maharishi-markandeshwar-university-online",
@@ -8804,26 +8756,8 @@
   {
     "university_slug": "vivekananda-global-university-online",
     "program": "mba",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
-  },
-  {
-    "university_slug": "vivekananda-global-university-online",
-    "program": "mba",
     "spec_slug": "digital-marketing",
     "spec_name": "Digital Marketing"
-  },
-  {
-    "university_slug": "vivekananda-global-university-online",
-    "program": "mba",
-    "spec_slug": "retail-management",
-    "spec_name": "Retail Management"
-  },
-  {
-    "university_slug": "vivekananda-global-university-online",
-    "program": "mba",
-    "spec_slug": "fintech",
-    "spec_name": "Fintech"
   },
   {
     "university_slug": "vivekananda-global-university-online",
@@ -8962,36 +8896,6 @@
     "program": "mba",
     "spec_slug": "human-resource-management",
     "spec_name": "Human Resource Management"
-  },
-  {
-    "university_slug": "sgt-university-online",
-    "program": "mba",
-    "spec_slug": "data-science-ai",
-    "spec_name": "Data Science & AI"
-  },
-  {
-    "university_slug": "sgt-university-online",
-    "program": "mba",
-    "spec_slug": "international-finance-accounting-acca",
-    "spec_name": "International Finance & Accounting (ACCA)"
-  },
-  {
-    "university_slug": "sgt-university-online",
-    "program": "mba",
-    "spec_slug": "supply-chain-logistics",
-    "spec_name": "Supply Chain & Logistics"
-  },
-  {
-    "university_slug": "sgt-university-online",
-    "program": "mba",
-    "spec_slug": "cyber-security",
-    "spec_name": "Cyber Security"
-  },
-  {
-    "university_slug": "sgt-university-online",
-    "program": "mba",
-    "spec_slug": "pharmaceutical-management",
-    "spec_name": "Pharmaceutical Management"
   },
   {
     "university_slug": "sgt-university-online",
@@ -9668,8 +9572,8 @@
   {
     "university_slug": "vels-university-online",
     "program": "mba",
-    "spec_slug": "human-re",
-    "spec_name": "Human Re"
+    "spec_slug": "human-resource-management",
+    "spec_name": "Human Resource Management"
   },
   {
     "university_slug": "vels-university-online",
@@ -10000,60 +9904,6 @@
     "program": "mba",
     "spec_slug": "logistics-scm",
     "spec_name": "Logistics & SCM"
-  },
-  {
-    "university_slug": "gla-university-online",
-    "program": "mba",
-    "spec_slug": "banking-insurance",
-    "spec_name": "Banking & Insurance"
-  },
-  {
-    "university_slug": "gla-university-online",
-    "program": "mba",
-    "spec_slug": "entrepreneurship",
-    "spec_name": "Entrepreneurship"
-  },
-  {
-    "university_slug": "gla-university-online",
-    "program": "mba",
-    "spec_slug": "retail-management",
-    "spec_name": "Retail Management"
-  },
-  {
-    "university_slug": "gla-university-online",
-    "program": "mba",
-    "spec_slug": "project-management",
-    "spec_name": "Project Management"
-  },
-  {
-    "university_slug": "gla-university-online",
-    "program": "mba",
-    "spec_slug": "advertising-brand-management",
-    "spec_name": "Advertising & Brand Management"
-  },
-  {
-    "university_slug": "gla-university-online",
-    "program": "mba",
-    "spec_slug": "aviation-management",
-    "spec_name": "Aviation Management"
-  },
-  {
-    "university_slug": "gla-university-online",
-    "program": "mba",
-    "spec_slug": "oil-gas-management",
-    "spec_name": "Oil & Gas Management"
-  },
-  {
-    "university_slug": "gla-university-online",
-    "program": "mba",
-    "spec_slug": "media-management",
-    "spec_name": "Media Management"
-  },
-  {
-    "university_slug": "gla-university-online",
-    "program": "mba",
-    "spec_slug": "healthcare-management",
-    "spec_name": "Healthcare Management"
   },
   {
     "university_slug": "gla-university-online",
@@ -10825,30 +10675,6 @@
   },
   {
     "university_slug": "graphic-era-university-online",
-    "program": "mba",
-    "spec_slug": "operations-management",
-    "spec_name": "Operations Management"
-  },
-  {
-    "university_slug": "graphic-era-university-online",
-    "program": "mba",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "graphic-era-university-online",
-    "program": "mba",
-    "spec_slug": "digital-marketing",
-    "spec_name": "Digital Marketing"
-  },
-  {
-    "university_slug": "graphic-era-university-online",
-    "program": "mba",
-    "spec_slug": "international-business",
-    "spec_name": "International Business"
-  },
-  {
-    "university_slug": "graphic-era-university-online",
     "program": "mca",
     "spec_slug": "general",
     "spec_name": "General"
@@ -10912,30 +10738,6 @@
     "program": "mba",
     "spec_slug": "human-resource-management",
     "spec_name": "Human Resource Management"
-  },
-  {
-    "university_slug": "devi-ahilya-vishwavidyalaya-online",
-    "program": "mba",
-    "spec_slug": "operations-management",
-    "spec_name": "Operations Management"
-  },
-  {
-    "university_slug": "devi-ahilya-vishwavidyalaya-online",
-    "program": "mba",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "devi-ahilya-vishwavidyalaya-online",
-    "program": "mba",
-    "spec_slug": "digital-marketing",
-    "spec_name": "Digital Marketing"
-  },
-  {
-    "university_slug": "devi-ahilya-vishwavidyalaya-online",
-    "program": "mba",
-    "spec_slug": "international-business",
-    "spec_name": "International Business"
   },
   {
     "university_slug": "madurai-kamaraj-university-online",
@@ -11284,18 +11086,6 @@
     "program": "mba",
     "spec_slug": "operations-management",
     "spec_name": "Operations Management"
-  },
-  {
-    "university_slug": "shivaji-university-online",
-    "program": "mba",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "shivaji-university-online",
-    "program": "mba",
-    "spec_slug": "digital-marketing",
-    "spec_name": "Digital Marketing"
   },
   {
     "university_slug": "shivaji-university-online",
@@ -12181,30 +11971,6 @@
   },
   {
     "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
-    "program": "mba",
-    "spec_slug": "operations-management",
-    "spec_name": "Operations Management"
-  },
-  {
-    "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
-    "program": "mba",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
-    "program": "mba",
-    "spec_slug": "digital-marketing",
-    "spec_name": "Digital Marketing"
-  },
-  {
-    "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
-    "program": "mba",
-    "spec_slug": "international-business",
-    "spec_name": "International Business"
-  },
-  {
-    "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
     "program": "mca",
     "spec_slug": "general",
     "spec_name": "General"
@@ -12500,12 +12266,6 @@
   {
     "university_slug": "guru-jambheshwar-university-online",
     "program": "mba",
-    "spec_slug": "finance",
-    "spec_name": "Finance"
-  },
-  {
-    "university_slug": "guru-jambheshwar-university-online",
-    "program": "mba",
     "spec_slug": "marketing",
     "spec_name": "Marketing"
   },
@@ -12514,30 +12274,6 @@
     "program": "mba",
     "spec_slug": "human-resource-management",
     "spec_name": "Human Resource Management"
-  },
-  {
-    "university_slug": "guru-jambheshwar-university-online",
-    "program": "mba",
-    "spec_slug": "operations-management",
-    "spec_name": "Operations Management"
-  },
-  {
-    "university_slug": "guru-jambheshwar-university-online",
-    "program": "mba",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "guru-jambheshwar-university-online",
-    "program": "mba",
-    "spec_slug": "digital-marketing",
-    "spec_name": "Digital Marketing"
-  },
-  {
-    "university_slug": "guru-jambheshwar-university-online",
-    "program": "mba",
-    "spec_slug": "international-business",
-    "spec_name": "International Business"
   },
   {
     "university_slug": "maharshi-dayanand-university-online",
@@ -13402,48 +13138,6 @@
     "program": "mcom",
     "spec_slug": "e-commerce",
     "spec_name": "E-Commerce"
-  },
-  {
-    "university_slug": "sage-university-online",
-    "program": "mba",
-    "spec_slug": "finance",
-    "spec_name": "Finance"
-  },
-  {
-    "university_slug": "sage-university-online",
-    "program": "mba",
-    "spec_slug": "marketing",
-    "spec_name": "Marketing"
-  },
-  {
-    "university_slug": "sage-university-online",
-    "program": "mba",
-    "spec_slug": "human-resource-management",
-    "spec_name": "Human Resource Management"
-  },
-  {
-    "university_slug": "sage-university-online",
-    "program": "mba",
-    "spec_slug": "operations-management",
-    "spec_name": "Operations Management"
-  },
-  {
-    "university_slug": "sage-university-online",
-    "program": "mba",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "sage-university-online",
-    "program": "mba",
-    "spec_slug": "digital-marketing",
-    "spec_name": "Digital Marketing"
-  },
-  {
-    "university_slug": "sage-university-online",
-    "program": "mba",
-    "spec_slug": "international-business",
-    "spec_name": "International Business"
   },
   {
     "university_slug": "choudhary-charan-singh-university-online",

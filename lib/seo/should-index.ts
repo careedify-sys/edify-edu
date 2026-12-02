@@ -22,11 +22,12 @@
 import type { University, Program } from '../data'
 import { getPageContent } from '../data/page-content'
 import { getDisplayFee } from '../fees'
-import { shouldIndexUniversity } from './mode-unverified'
+import { shouldIndexProgramme } from './mode-unverified'
+import { isMbaDebGated } from './mba-deb-gate'
 
 // The university-level gate lives in ./mode-unverified so client components can
 // import it without dragging in the fee resolver and the page-content loader.
-export { MODE_UNVERIFIED_UNIS, shouldIndexUniversity } from './mode-unverified'
+export { MODE_UNVERIFIED_UNIS, shouldIndexUniversity, shouldIndexProgramme, isProgrammeModeUnverified } from './mode-unverified'
 
 export interface IndexDecision {
   shouldIndex: boolean
@@ -43,9 +44,14 @@ export function shouldIndexProgrammeHub(
   // The hasContentJson || feeOk rule below is unchanged and must stay an OR.
   // shouldIndexUniversity is a separate outer gate on a different axis: it asks
   // whether the university's delivery mode is verified at all.
+  // The MBA DEB gate (./mba-deb-gate) is a third outer gate, on the same axis
+  // as shouldIndexUniversity but for one programme. It lives here as well as on
+  // the robots line so every caller that asks "is this hub indexable" (internal
+  // links, /programs/mba lists, hub answers, scripts/prune-noindex-hub-urls.js
+  // invariant d) gets the same answer the page's robots tag gives (C03 QA F1).
   return {
-    // MBA C02: `program` also applies MODE_UNVERIFIED_PROGRAMMES (Shobhit MBA).
-    shouldIndex: shouldIndexUniversity(u.id, program) && (hasContentJson || feeOk),
+    // shouldIndexProgramme adds the programme-level mode gates (C02 Shobhit MBA, C04 JSON) to it.
+    shouldIndex: shouldIndexProgramme(u.id, program) && !isMbaDebGated(u.id, program) && (hasContentJson || feeOk),
     hasContentJson,
     feeOk,
   }

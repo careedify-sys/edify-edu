@@ -11,7 +11,7 @@ import { getShortUniversityName } from '@/lib/format'
 import { COUPONS } from '@/lib/coupons'
 import type { Program } from '@/lib/data'
 import { getPageContent } from '@/lib/data/page-content'
-import { getExactFee, formatExactFee, feeAnswerSentences, isLabelledFee, FEE_COUNSELLOR_LINE } from '@/lib/fees'
+import { getExactFee, formatExactFee, formatExactFeeListLabelled, feeAnswerSentences, isLabelledFee, FEE_COUNSELLOR_LINE } from '@/lib/fees'
 import { nirfForProgramme } from '@/lib/data-slim'
 import type { PageContent } from '@/lib/data/page-content-schema'
 
@@ -25,7 +25,7 @@ import SectionClasses    from './SectionClasses'
 import SectionExams      from './SectionExams'
 import SpecializationGrid from './SpecializationGrid'
 import SectionSyllabus   from './SectionSyllabus'
-import FeeBreakdown      from './FeeBreakdown'
+import FeeBreakdown, { hasNoPublishedPaymentPlan } from './FeeBreakdown'
 import { NmimsNoDistance, SymbiosisDistanceAnswer } from './FeePlanTable'
 import EMIPlans          from './EMIPlans'
 import InlineCTA         from './InlineCTA'
@@ -48,17 +48,19 @@ import QuickAnswers      from './QuickAnswers'
 import { getHubAnswers } from '@/lib/answers/hub-answers'
 import RequestSyllabusCard from './RequestSyllabusCard'
 import { getManifestCoreSyllabus } from '@/lib/syllabus'
-import { debBasis, isOnDebRegister } from '@/lib/seo/deb-basis'
+import { bodyDebBasis, isOnDebRegisterBody } from '@/lib/seo/deb-basis'
 import { getProgramLinks } from '@/lib/internal-links'
 import ProgramBlogLinks from './ProgramBlogLinks'
 import { UniversityVideo } from './YouTubeVideo'
 import SiblingProgrammes from './SiblingProgrammes'
 import { getSiblingProgrammes, getUniversityOverviewLink, getVerifyPage, resolveSpecHref } from '@/lib/seo/safe-internal-links'
 import { feeSentence, emiSentence, programmeEmiFrom, NO_PROGRAMME_EMI, programmeEligibility } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity, programmeModeDoubt, programmeDoubtFaqs } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, shouldIndexProgramme, programmeModeDoubt, programmeDoubtFaqs } from '@/lib/seo/mode-unverified'
+import ProgrammeModeNotice from './ProgrammeModeNotice'
 import { resolveFirstHand, fillFeeTokens } from '@/lib/first-hand'
 import FirstHandMbaSections from './FirstHandMbaSections'
 import DebIdBlock from './DebIdBlock'
+import { META_MBA_SPEC_COUNT } from '@/lib/seo/meta-freeze'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeUnknown, examUnknownLine } from '@/lib/exam-mode'
 
 interface Props {
@@ -202,13 +204,16 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
       a: `${feeAnswer ?? feeSentence(null, '', false)} ${emiSentence(programmeEmiFrom(u, program), program === 'MBA' ? undefined : NO_PROGRAMME_EMI)}` },
     { q: `Is the ${program} degree from ${cleanName} valid?`,
       // A8: a university not on the UGC-DEB register states its recorded basis.
-      a: debBasis(u.id)
-        ? `${debBasis(u.id)!.sentence} Confirm in writing that the ${program} meets the recognition your employer or recruiter asks for.`
+      a: bodyDebBasis(u.id, program)
+        ? `${bodyDebBasis(u.id, program)!.sentence} Confirm in writing that the ${program} meets the recognition your employer or recruiter asks for.`
         : `Yes. ${cleanName} is UGC-DEB approved. UGC-DEB approved online degrees are recognised as equivalent to on-campus degrees for higher education and government recruitment.` },
     ...(specs.length ? [{ q: `What specialisations does ${cleanName} offer in ${program}?`,
-      // F1: where our list is shorter than the university's, print no count.
+      // MBA C02 F1: where our list is shorter than the university's, print no count.
       a: specCountBelowOfficial(u.id, program)
         ? `Specialisations with a page on edifyedu.in: ${formatSpecList(specs)}. ${cleanName} lists more, so confirm the current list with the university.`
+        // C01 QA round 3: a partial MBA list (lib/seo/meta-freeze.ts) prints no count.
+        : program === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined
+        ? `${formatSpecList(specs)}, among others. edifyedu.in does not list every track, so confirm the full list with our counsellor.`
         : `${specs.length} specialisation${specs.length === 1 ? '' : 's'}: ${formatSpecList(specs)}.` }] : []),
     { q: `Is ${cleanName} NAAC accredited?`,
       a: u.naac ? `Yes. ${cleanName} holds NAAC ${u.naac} accreditation${nirfSuffix}.` : `${cleanName} is UGC-DEB entitled for online delivery. No NAAC grade is published on this page yet, so confirm the current grade at naac.gov.in.` },
@@ -334,7 +339,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               {/* §3 Approvals */}
               <div className="rounded-xl border border-slate-200 bg-white p-5">
                 <ApprovalBadges
-                  approvals={u.approvals} universityId={u.id} debUnconfirmed={!!progDoubt}
+                  approvals={u.approvals} universityId={u.id} program={program} debUnconfirmed={!!progDoubt}
                   naac={u.naac}
                   nirf={u.nirf}
                   nirfMgt={u.nirfMgt}
@@ -351,7 +356,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                       className="text-sm font-semibold no-underline hover:underline"
                       style={{ color: '#3B5068' }}
                     >
-                      {isOnDebRegister(u.id) ? `Verify ${cleanName} UGC-DEB approval and NAAC grade` : `Verify ${cleanName} approvals and NAAC grade`}
+                      {isOnDebRegisterBody(u.id, program) ? `Verify ${cleanName} UGC-DEB approval and NAAC grade` : `Verify ${cleanName} approvals and NAAC grade`}
                     </Link>
                   </div>
                 )}
@@ -365,7 +370,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                   </h2>
                   <div className="text-sm text-slate-600 leading-relaxed whitespace-pre-line">{s.ugcDeb.body}</div>
                   {/* B3 batch 2 (PAGE-STANDARDS M4): the register itself, a regulator link. */}
-                  {isOnDebRegister(u.id) && (
+                  {isOnDebRegisterBody(u.id, program) && (
                     <a href="https://deb.ugc.ac.in/Home/HEI_Prog_List" target="_blank" rel="noopener noreferrer" className="inline-block mt-3 text-sm font-semibold underline" style={{ color: '#0f172a' }}>
                       Check the UGC-DEB programme register
                     </a>
@@ -375,6 +380,9 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
 
               {/* §3C Highlights. Renders only for universities with `highlights`. */}
               <UniHighlights u={u} program={program} cleanName={cleanName} />
+
+              {/* Programme-level mode gate (C04): status note, renders only for a gated pair. */}
+              <ProgrammeModeNotice uniId={u.id} program={program} />
 
               {/* §4 About */}
               <div id="about">
@@ -402,7 +410,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                   See MODE_UNVERIFIED_UNIS in lib/seo/should-index.ts. */}
               {fh ? (
                 <FirstHandMbaSections fh={fh} part="classes" />
-              ) : shouldIndexUniversity(u.id, program) && (
+              ) : shouldIndexProgramme(u.id, program) && (
                 <>
                   <SectionClasses u={u} program={program} cleanName={cleanName} />
                   <SectionExams u={u} program={program} cleanName={cleanName} />
@@ -417,7 +425,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                   universityId={u.id}
                   programSlug={programSlug}
                   program={program}
-                  fees={formatExactFee(getExactFee(u, program)) ?? FEE_COUNSELLOR_LINE}
+                  fees={formatExactFeeListLabelled(getExactFee(u, program)) ?? FEE_COUNSELLOR_LINE}
                   duration={pd.duration}
                   cleanName={cleanName}
                 />
@@ -467,7 +475,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               <div id="admission">
                 {fh
                   ? <FirstHandMbaSections fh={fh} part="admission" eligibility={programmeEligibility(u, program)} />
-                  : <AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} />}
+                  : <AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} />}
               </div>
 
               {/* §13B ABC ID (generated content only) */}
@@ -482,7 +490,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
 
               {/* §13C UGC-DEB ID, every hub on the DEB register (A8: not for a
                   university whose basis is recorded in lib/seo/deb-basis.ts) */}
-              {isOnDebRegister(u.id) && <DebIdBlock />}
+              {isOnDebRegisterBody(u.id, program) && <DebIdBlock />}
 
               {/* §14 Placements */}
               <div id="placement">

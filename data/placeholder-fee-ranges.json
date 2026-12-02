@@ -1,9 +1,9 @@
 {
   "note": "Fee ranges claimed identically by two or more universities. A range is two numbers; identical independent authorship is not plausible, so these are treated as bulk-authored placeholders and suppressed by lib/fees.ts rule 4d. Regenerate with scripts/build-placeholder-fee-ranges.mjs. Single values are deliberately excluded, see that script for why.",
-  "generatedAt": "2026-11-28",
+  "generatedAt": "2026-12-02",
   "minUniversities": 2,
   "rangeCount": 20,
-  "affectedRows": 77,
+  "affectedRows": 72,
   "ranges": [
     {
       "min": 48000,
@@ -145,19 +145,6 @@
       ]
     },
     {
-      "min": 75000,
-      "max": 180000,
-      "universities": [
-        "devi-ahilya-vishwavidyalaya-online",
-        "graphic-era-university-online",
-        "jamia-hamdard-online",
-        "mody-university-online"
-      ],
-      "programmes": [
-        "MBA"
-      ]
-    },
-    {
       "min": 39000,
       "max": 97000,
       "universities": [
@@ -182,24 +169,12 @@
       ]
     },
     {
-      "min": 60000,
-      "max": 150000,
+      "min": 75000,
+      "max": 180000,
       "universities": [
-        "guru-jambheshwar-university-online",
-        "iiit-bangalore-online",
-        "sage-university-online"
-      ],
-      "programmes": [
-        "MBA"
-      ]
-    },
-    {
-      "min": 90000,
-      "max": 200000,
-      "universities": [
-        "banasthali-vidyapith-online",
-        "shivaji-university-online",
-        "university-of-kerala-online"
+        "graphic-era-university-online",
+        "jamia-hamdard-online",
+        "mody-university-online"
       ],
       "programmes": [
         "MBA"
@@ -266,6 +241,26 @@
       ],
       "programmes": [
         "BBA"
+      ]
+    },
+    {
+      "min": 60000,
+      "max": 150000,
+      "universities": [
+        "iiit-bangalore-online"
+      ],
+      "programmes": [
+        "MBA"
+      ]
+    },
+    {
+      "min": 90000,
+      "max": 200000,
+      "universities": [
+        "university-of-kerala-online"
+      ],
+      "programmes": [
+        "MBA"
       ]
     }
   ]

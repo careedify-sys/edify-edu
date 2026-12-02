@@ -1,6 +1,6 @@
 'use client'
-import { specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import { useState } from 'react'
+import { META_MBA_SPEC_COUNT } from '@/lib/seo/meta-freeze'
 import Link from 'next/link'
 import {
   MapPin, CheckCircle, BarChart2, ChevronRight, Award,
@@ -23,6 +23,7 @@ import GatedContent from '@/components/GatedContent'
 import AssuredMarquee from '@/components/AssuredMarquee'
 import PreAdmissionTools from '@/components/PreAdmissionTools'
 import { shouldIndexUniversity } from '@/lib/seo/mode-unverified'
+import { mbaDebGap } from '@/lib/seo/mba-deb-gate'
 import type { SchemaOffer } from '@/lib/seo/program-schema'
 import { UniversityVideo } from '@/components/YouTubeVideo'
 import type { ResolvedFirstHand } from '@/lib/first-hand'
@@ -31,7 +32,7 @@ import FirstHandUniversitySections from '@/components/FirstHandUniversitySection
 import { FirstHandText } from '@/components/FirstHandShared'
 import OwnerMbaSentence from '@/components/OwnerMbaSentence'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeConfirmed, isExamModeUnknown, examUnknownLine, isExamFromHome, EXAM_ONLINE_LINE } from '@/lib/exam-mode'
-import { debBasis } from '@/lib/seo/deb-basis'
+import { bodyDebBasis } from '@/lib/seo/deb-basis'
 import { programmeEligibility } from '@/lib/seo/display-guards'
 import { feeCheckedLine, debSessionLine } from '@/lib/provenance'
 import UniversityCover from '@/components/UniversityCover'
@@ -112,7 +113,8 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
   const cleanName = getShortUniversityName(u.name)
   // Not on the UGC-DEB register (lib/seo/deb-basis.ts): every "UGC DEB
   // approved" line below prints the recorded basis instead. A8, 2026-11-18.
-  const basis = debBasis(u.id)
+  // C03 QA F2: the MBA DEB gate counts too, so a gated MBA never reads "UGC DEB approved".
+  const basis = bodyDebBasis(u.id, displayProgram)
   // A9 (2026-11-18): the scholarship card said "Save up to ₹20,000 - ₹40,000"
   // on every university. Only u.mbaScholarships (published, with a source)
   // may name a figure; otherwise the card asks rather than claims.
@@ -154,7 +156,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
       a:`${u.name} offers ${u.programs.length} online programs: ${u.programs.join(', ')}. ${displayProgram} is among the most popular. Each program has multiple specialisations.${feeText(displayProgram) ? ` The ${displayProgram} fee is ${feeText(displayProgram)}.` : ' Fees for the current intake are not published here yet, so request them before you apply.'}`
     },
     {
-      q:`Is ${u.name} ${displayProgram} valid and UGC approved?`,
+      q: mbaDebGap(u.id, displayProgram) ? `Is ${u.name} ${displayProgram} valid, and what does the UGC-DEB register show?` : `Is ${u.name} ${displayProgram} valid and UGC approved?`,
       a: basis ? `${basis.sentence}${u.naac ? ` It is NAAC ${u.naac} accredited.` : ''} Confirm in writing that the ${displayProgram} meets the recognition your employer or recruiter asks for before you enrol.` : `Yes. ${u.name} is UGC DEB approved${u.naac ? ` and NAAC ${u.naac} accredited` : ''}. The ${displayProgram} degree is fully valid for private sector employment, higher education, and banking sector jobs. ${u.govtRecognised ? 'It is also recognised for government recruitment as per UGC 2020 guidelines.' : 'Check specific government job notifications. Some central PSU roles may have restrictions on online degrees.'}`
     },
     // B3 batch 2: only the programme's own rule (MBA: u.eligibility).
@@ -173,7 +175,9 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
     },
     {
       q:`What specialisations are available in ${u.name} ${displayProgram}?`,
-      a:`${u.name} ${displayProgram} offers specialisations including ${formatSpecList(pd?.specs, 5) || 'General, Finance, Marketing, HR'}. ${pd?.specs && pd.specs.length > 5 ? `A total of ${pd.specs.length} specialisations are available.` : ''} Specialisation choice typically happens at the time of application.`
+      // C01 (2026-11-28): an empty specs array means no published list (Marwadi,
+      // MMU MBA). Say so rather than fall back to a stock list.
+      a: pd?.specs && pd.specs.length === 0 ? `${u.name} does not publish ${/^[AEFHILMNORSX]/.test(displayProgram) ? 'an' : 'a'} ${displayProgram} specialisation list that edifyedu.in could verify. Ask the university which specialisations are open for the current session before you apply.` : `${u.name} ${displayProgram} offers specialisations including ${formatSpecList(pd?.specs, 5) || 'General, Finance, Marketing, HR'}. ${pd?.specs && pd.specs.length > 5 ? `A total of ${pd.specs.length} specialisations are available.` : ''} Specialisation choice typically happens at the time of application.`
     },
     {
       q:`What jobs can I get after ${u.name} ${displayProgram}?`,
@@ -253,6 +257,15 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
             </div>
           </div>
         </div>
+
+        {/* MBA sweep (2026-11-28): the register has no online MBA entitlement for the current session. See lib/seo/mba-deb-gate.ts. */}
+        {u.programs.includes('MBA') && mbaDebGap(u.id) && (
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 pt-4">
+            <div role="note" className="callout-warning rounded-lg border px-4 py-3 text-sm leading-snug" style={{ background: '#fef2f2', borderColor: '#ef4444', color: '#0f172a' }}>
+              <strong>MBA entitlement warning.</strong> {mbaDebGap(u.id)!.warning}
+            </div>
+          </div>
+        )}
 
         {/* Hero Section */}
         <div style={{background:'linear-gradient(180deg,#0a1220 0%,#0f1b2d 100%)',borderBottom:'1px solid #1e2f45'}}>
@@ -384,7 +397,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                   <div style={{marginTop:16,paddingTop:14,borderTop:'1px solid rgba(255,255,255,0.08)'}}>
                     <div style={{fontSize:11,color:'#94A3B8',marginBottom:4}}>Govt Job Valid?</div>
                     <div style={{fontSize:13,fontWeight:700,color: u.govtRecognised && !basis ? '#4ADE80' : '#FBBF24'}}>
-                      {basis ? '⚠️ Not on the UGC-DEB register: check the specific notification' : u.govtRecognised ? '✓ Yes: UGC DEB Approved' : '⚠️ Check specific notification'}
+                      {basis ? (mbaDebGap(u.id, displayProgram) ? '⚠️ Online MBA not listed on the UGC-DEB register for 2026-27: check the specific notification' : '⚠️ Not on the UGC-DEB register: check the specific notification') : u.govtRecognised ? '✓ Yes: UGC DEB Approved' : '⚠️ Check specific notification'}
                     </div>
                   </div>
                 </div>
@@ -512,7 +525,8 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                       { label: 'Total Fees', value: feeText(displayProgram) ?? 'Contact our counsellor for current fee details', icon: '💰' },
                       { label: 'Duration', value: pd.duration, icon: '⏱️' },
                       ...(pd.avgSalary ? [{ label: 'Avg Salary', value: pd.avgSalary, icon: '📈' }] : []),
-                      ...(specCountBelowOfficial(u.id, displayProgram) ? [] : [{ label: 'Specialisations', value: `${pd.specs.length}+`, icon: '🎯' }]),
+                      // C01 QA round 3: a partial MBA list (lib/seo/meta-freeze.ts) gets no count tile.
+                      ...(displayProgram === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined ? [] : [{ label: 'Specialisations', value: pd.specs.length ? `${pd.specs.length}+` : 'Not published', icon: '🎯' }]),
                     ].map(item => (
                       <div key={item.label} className="bg-surface-2 rounded-lg p-4 text-center">
                         <div className="text-2xl mb-1">{item.icon}</div>

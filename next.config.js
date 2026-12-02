@@ -162,6 +162,129 @@ const nextConfig = {
       { source: '/universities/university-of-kerala-online/mba/data-science-and-business-analytics',    destination: '/universities/university-of-kerala-online/mba', permanent: true },  // 1 click, 15 impr, pos 4.53
       { source: '/universities/uttaranchal-university-online/mba/healthcare-management',            destination: '/universities/uttaranchal-university-online/mba', permanent: true },  // 1 clicks, 71 impr, pos 4.96
 
+      // c05 (2026-11-28): SAGE University's seven MBA specialisation names were on
+      // no SAGE page and on no DEB register row (audits/verify/sage-university-online-mba-2026-11-28.md,
+      // row 8), so lib/data.ts carries none. Every spec URL and alias under the hub
+      // lands on the hub, in one hop, instead of on a page about a track SAGE may not run.
+      { source: '/universities/sage-university-online/mba/:spec',                                   destination: '/universities/sage-university-online/mba', permanent: true },
+      // ── GLA MBA tracks not offered (2026-11-28) ──────────────────────────
+      // glaonline.com/program/online-mba lists eight MBA specialisations
+      // (audits/verify/gla-university-online-mba-2026-11-28.md, row 8). These
+      // nine tracks are not among them. They are retired for GLA in
+      // lib/data/spec-slug-consolidation.json and 308 to the MBA hub, which
+      // lists what GLA does offer. retail-management is the data slug that
+      // MBA_CANONICAL_OVERRIDES served at /retail. The second line holds the
+      // alias slugs that 308ed to those tracks through spec-allowlist.json
+      // before the retirement; without them they would now 404.
+      ...['advertising-brand-management', 'aviation-management', 'banking-insurance', 'entrepreneurship',
+        'entrepreneurship-and-leadership-management', 'hospital-healthcare-management', 'hospital-management',
+        'hospital-administration', 'hospital-and-healthcare-management', 'healthcare', 'hospital-and-health-care-management',
+        'hospital-health-care-management', 'entrepreneur', 'entrepreneurship-management', 'retail-ops', 'oil-and-gas-management',
+        'project-management-and-leadership', 'banking-and-insurance', 'aviation', 'entrepreneurship-innovation-management',
+        'healthcare-management', 'media-management', 'oil-gas-management', 'project-management', 'retail',
+        'retail-management'].map(s => ({ source: `/universities/gla-university-online/mba/${s}`, destination: '/universities/gla-university-online/mba', permanent: true })),
+      // C03 QA advisory (2 Dec): these three alias slugs mean banking and
+      // financial services, which GLA does offer, so they 308 to that live spec
+      // page in one hop rather than to the hub.
+      ...['banking-finance', 'banking-and-financial-services', 'bfsi-banking-financial-services-and-insurance']
+        .map(s => ({ source: `/universities/gla-university-online/mba/${s}`, destination: '/universities/gla-university-online/mba/banking-financial-services', permanent: true })),
+      // Vels MBA "Human Re" was a truncated spec name with its own page at
+      // /mba/human-re. lib/data.ts now reads "Human Resource Management", served
+      // at /mba/hr-management (audits/verify/vels-university-online-mba-2026-11-28.md).
+      { source: '/universities/vels-university-online/mba/human-re', destination: '/universities/vels-university-online/mba/hr-management', permanent: true },
+      // ── C01 MBA fact-check retirements (2026-11-28) ──────────────────────
+      // The 28 Nov verify sheets (audits/verify/<id>-mba-2026-11-28.md) found
+      // these MBA specialisations are not offered: GLS carried a copy of SGT's
+      // MBA block, SGT listed five tracks its July 2026 brochure does not,
+      // Marwadi and MMU publish no MBA specialisation list at all, VGU lists
+      // three (not General, Retail or Fintech). The slugs are retired in
+      // lib/data/spec-slug-consolidation.json, so they would 404. Each URL that
+      // served a page or a 308 on origin/main lands on the MBA hub instead, which
+      // lists what the university does offer. No new spec pages (content freeze).
+      { source: '/universities/gls-university-online/mba/analytics-and-data-science', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/cyber-security', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/cyber-security-and-forensics', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/cyber-security-forensics', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/cybersecurity', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/data-science', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/data-science--ai', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/data-science-ai', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/data-science-analytics', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/data-science-and-analytics', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/finance-accounting', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/finance-and-accounting-management', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/international-finance-acca', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/international-finance-accounting', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/international-finance-accounting-acca', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/international-finance-and-accounting', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/logistics-and-supply-chain-management', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/logistics-scm', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/logistics-supply-chain', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/logistics-supply-chain-management', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/operations-and-supply-chain-management', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/operations-supply-chain-management', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/pharmaceutical-management', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/supply-chain-logistics', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/supply-chain-management', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/gls-university-online/mba/supply-chain-operations-management', destination: '/universities/gls-university-online/mba', permanent: true },
+      { source: '/universities/maharishi-markandeshwar-university-online/mba/finance', destination: '/universities/maharishi-markandeshwar-university-online/mba', permanent: true },
+      { source: '/universities/maharishi-markandeshwar-university-online/mba/finance-and-accounting', destination: '/universities/maharishi-markandeshwar-university-online/mba', permanent: true },
+      { source: '/universities/maharishi-markandeshwar-university-online/mba/finance-management', destination: '/universities/maharishi-markandeshwar-university-online/mba', permanent: true },
+      { source: '/universities/maharishi-markandeshwar-university-online/mba/financial-management', destination: '/universities/maharishi-markandeshwar-university-online/mba', permanent: true },
+      { source: '/universities/maharishi-markandeshwar-university-online/mba/hr-management', destination: '/universities/maharishi-markandeshwar-university-online/mba', permanent: true },
+      { source: '/universities/maharishi-markandeshwar-university-online/mba/human-re', destination: '/universities/maharishi-markandeshwar-university-online/mba', permanent: true },
+      { source: '/universities/maharishi-markandeshwar-university-online/mba/human-resource', destination: '/universities/maharishi-markandeshwar-university-online/mba', permanent: true },
+      { source: '/universities/maharishi-markandeshwar-university-online/mba/human-resource-management', destination: '/universities/maharishi-markandeshwar-university-online/mba', permanent: true },
+      { source: '/universities/maharishi-markandeshwar-university-online/mba/marketing', destination: '/universities/maharishi-markandeshwar-university-online/mba', permanent: true },
+      { source: '/universities/maharishi-markandeshwar-university-online/mba/marketing-management', destination: '/universities/maharishi-markandeshwar-university-online/mba', permanent: true },
+      { source: '/universities/maharishi-markandeshwar-university-online/mba/sales-and-marketing', destination: '/universities/maharishi-markandeshwar-university-online/mba', permanent: true },
+      { source: '/universities/marwadi-university-online/mba/finance', destination: '/universities/marwadi-university-online/mba', permanent: true },
+      { source: '/universities/marwadi-university-online/mba/finance-and-accounting', destination: '/universities/marwadi-university-online/mba', permanent: true },
+      { source: '/universities/marwadi-university-online/mba/finance-management', destination: '/universities/marwadi-university-online/mba', permanent: true },
+      { source: '/universities/marwadi-university-online/mba/financial-management', destination: '/universities/marwadi-university-online/mba', permanent: true },
+      { source: '/universities/marwadi-university-online/mba/hr-management', destination: '/universities/marwadi-university-online/mba', permanent: true },
+      { source: '/universities/marwadi-university-online/mba/hrm', destination: '/universities/marwadi-university-online/mba', permanent: true },
+      { source: '/universities/marwadi-university-online/mba/human-resource', destination: '/universities/marwadi-university-online/mba', permanent: true },
+      { source: '/universities/marwadi-university-online/mba/human-resource-management', destination: '/universities/marwadi-university-online/mba', permanent: true },
+      { source: '/universities/marwadi-university-online/mba/human-resources', destination: '/universities/marwadi-university-online/mba', permanent: true },
+      { source: '/universities/marwadi-university-online/mba/human-resources-management', destination: '/universities/marwadi-university-online/mba', permanent: true },
+      { source: '/universities/marwadi-university-online/mba/marketing', destination: '/universities/marwadi-university-online/mba', permanent: true },
+      { source: '/universities/marwadi-university-online/mba/marketing-management', destination: '/universities/marwadi-university-online/mba', permanent: true },
+      { source: '/universities/marwadi-university-online/mba/sales-and-marketing', destination: '/universities/marwadi-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/analytics-and-data-science', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/cyber-security', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/cyber-security-and-forensics', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/cyber-security-forensics', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/cybersecurity', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/data-science', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/data-science--ai', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/data-science-ai', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/data-science-analytics', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/data-science-and-analytics', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/finance-accounting', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/finance-and-accounting-management', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/international-finance-acca', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/international-finance-accounting', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/international-finance-accounting-acca', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/international-finance-and-accounting', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/logistics-and-supply-chain-management', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/logistics-scm', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/logistics-supply-chain', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/logistics-supply-chain-management', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/operations-and-supply-chain-management', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/operations-supply-chain-management', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/pharmaceutical-management', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/supply-chain-logistics', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/supply-chain-management', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/sgt-university-online/mba/supply-chain-operations-management', destination: '/universities/sgt-university-online/mba', permanent: true },
+      { source: '/universities/vivekananda-global-university-online/mba/fintech', destination: '/universities/vivekananda-global-university-online/mba', permanent: true },
+      { source: '/universities/vivekananda-global-university-online/mba/fintech-management', destination: '/universities/vivekananda-global-university-online/mba', permanent: true },
+      { source: '/universities/vivekananda-global-university-online/mba/general', destination: '/universities/vivekananda-global-university-online/mba', permanent: true },
+      { source: '/universities/vivekananda-global-university-online/mba/general-management', destination: '/universities/vivekananda-global-university-online/mba', permanent: true },
+      { source: '/universities/vivekananda-global-university-online/mba/retail', destination: '/universities/vivekananda-global-university-online/mba', permanent: true },
+      { source: '/universities/vivekananda-global-university-online/mba/retail-management', destination: '/universities/vivekananda-global-university-online/mba', permanent: true },
+      { source: '/universities/vivekananda-global-university-online/mba/retail-ops', destination: '/universities/vivekananda-global-university-online/mba', permanent: true },
+
       // ── Split-parenthetical spec cleanup (2026-09-13) ────────────────────────
       // lib/data.ts held 13 specs arrays where a parenthesised list had been
       // comma-split at import, so "General (C, C++, Java, ... Software Testing)"
@@ -782,6 +905,18 @@ const nextConfig = {
       //   manipal     → /verify/manipal-university-online is the Rajasthan
       //                 entity founded 2011, i.e. Manipal University JAIPUR.
       //                 MAHE is a separate page and a separate university.
+
+      // ── C04 MBA specs the university does not offer (2026-11-28) ──
+      // The portal spec lists in audits/verify/<id>-mba-2026-11-28.md do not
+      // include these template specs, so lib/data.ts drops them and
+      // spec-slug-consolidation.json retires the slugs. Each old URL (and its
+      // aliases) 301s to the MBA hub rather than 404ing. Specs the portal
+      // offers but we never had a page for are NOT created (content freeze).
+      { source: '/universities/chhatrapati-shahu-ji-maharaj-university-online/mba/:spec(analytics-and-data-science|data-science|data-science--ai|data-science-ai|data-science-analytics|data-science-and-analytics|digital-marketing|digital-marketing-management|digital-marketing-sales|digital-mktg|international-business|international-business-management|intl-business|operations|operations-management|production-and-operations-management|production-management|production-operations|production-operations-management)', destination: '/universities/chhatrapati-shahu-ji-maharaj-university-online/mba', permanent: true },
+      { source: '/universities/devi-ahilya-vishwavidyalaya-online/mba/:spec(analytics-and-data-science|data-science|data-science--ai|data-science-ai|data-science-analytics|data-science-and-analytics|digital-marketing|digital-marketing-management|digital-marketing-sales|digital-mktg|international-business|international-business-management|intl-business|operations|operations-management|production-and-operations-management|production-management|production-operations|production-operations-management)', destination: '/universities/devi-ahilya-vishwavidyalaya-online/mba', permanent: true },
+      { source: '/universities/graphic-era-university-online/mba/:spec(analytics-and-data-science|data-science|data-science--ai|data-science-ai|data-science-analytics|data-science-and-analytics|digital-marketing|digital-marketing-management|digital-marketing-sales|digital-mktg|international-business|international-business-management|intl-business|operations|operations-management|production-and-operations-management|production-management|production-operations|production-operations-management)', destination: '/universities/graphic-era-university-online/mba', permanent: true },
+      { source: '/universities/guru-jambheshwar-university-online/mba/:spec(analytics-and-data-science|data-science|data-science--ai|data-science-ai|data-science-analytics|data-science-and-analytics|digital-marketing|digital-marketing-management|digital-marketing-sales|digital-mktg|finance|finance-and-accounting|finance-management|financial-management|international-business|international-business-management|intl-business|operations|operations-management|production-and-operations-management|production-management|production-operations|production-operations-management)', destination: '/universities/guru-jambheshwar-university-online/mba', permanent: true },
+      { source: '/universities/shivaji-university-online/mba/:spec(analytics-and-data-science|data-science|data-science--ai|data-science-ai|data-science-analytics|data-science-and-analytics|digital-marketing|digital-marketing-management|digital-marketing-sales|digital-mktg)', destination: '/universities/shivaji-university-online/mba', permanent: true },
 
       // ── Phase 3: Excel-derived redirects (b-com→bcom, m-com→mcom, etc.) ──
       // Generated by: node scripts/build-redirects.js

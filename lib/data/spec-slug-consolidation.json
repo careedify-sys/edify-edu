@@ -71,17 +71,31 @@
     "shoolini-university-online|msc": {
       "msc-data-science": "m-sc-data-science"
     },
+    "vels-university-online|mba": {
+      "human-re": "hr-management"
+    },
     "vignan-university-online|mca": {
       "computer-science-it": "computer-science-and-it"
     }
   },
   "retired": {
     "dy-patil-university-online|bca": ["bca"],
+    "gla-university-online|mba": ["advertising-brand-management", "aviation-management", "banking-insurance", "entrepreneurship", "healthcare-management", "media-management", "oil-gas-management", "project-management", "retail", "retail-management"],
     "gls-university-online|bba": ["public"],
     "karnataka-state-open-university-online|mcom": ["marketing-management-and-human"],
     "sharda-university-online|mca": ["ar", "vr-and-information-security"],
     "shoolini-university-online|bba": ["bba"],
     "shoolini-university-online|bca": ["bca"],
-    "vivekananda-global-university-online|bca": ["ux-data-science-ctis-cloud-tech-info-security"]
+    "vivekananda-global-university-online|bca": ["ux-data-science-ctis-cloud-tech-info-security"],
+    "chhatrapati-shahu-ji-maharaj-university-online|mba": ["data-science", "data-science--ai", "data-science-ai", "data-science-analytics", "data-science-and-analytics", "digital-marketing", "digital-marketing-management", "digital-mktg", "international-business", "international-business-management", "intl-business", "operations", "operations-management", "production-and-operations-management", "production-management", "production-operations", "production-operations-management"],
+    "devi-ahilya-vishwavidyalaya-online|mba": ["data-science", "data-science--ai", "data-science-ai", "data-science-analytics", "data-science-and-analytics", "digital-marketing", "digital-marketing-management", "digital-mktg", "international-business", "international-business-management", "intl-business", "operations", "operations-management", "production-and-operations-management", "production-management", "production-operations", "production-operations-management"],
+    "graphic-era-university-online|mba": ["data-science", "data-science--ai", "data-science-ai", "data-science-analytics", "data-science-and-analytics", "digital-marketing", "digital-marketing-management", "digital-mktg", "international-business", "international-business-management", "intl-business", "operations", "operations-management", "production-and-operations-management", "production-management", "production-operations", "production-operations-management"],
+    "guru-jambheshwar-university-online|mba": ["data-science", "data-science--ai", "data-science-ai", "data-science-analytics", "data-science-and-analytics", "digital-marketing", "digital-marketing-management", "digital-mktg", "finance", "finance-and-accounting", "finance-management", "financial-management", "international-business", "international-business-management", "intl-business", "operations", "operations-management", "production-and-operations-management", "production-management", "production-operations", "production-operations-management"],
+    "shivaji-university-online|mba": ["data-science", "data-science--ai", "data-science-ai", "data-science-analytics", "data-science-and-analytics", "digital-marketing", "digital-marketing-management", "digital-mktg"],
+    "gls-university-online|mba": ["data-science-ai", "international-finance-accounting-acca", "supply-chain-logistics", "cyber-security", "pharmaceutical-management"],
+    "sgt-university-online|mba": ["data-science-ai", "international-finance-accounting-acca", "supply-chain-logistics", "cyber-security", "pharmaceutical-management"],
+    "marwadi-university-online|mba": ["finance", "hr-management", "marketing", "human-resource-management"],
+    "maharishi-markandeshwar-university-online|mba": ["finance", "hr-management", "marketing", "marketing-management", "human-re"],
+    "vivekananda-global-university-online|mba": ["general-management", "retail-management", "fintech"]
   }
 }

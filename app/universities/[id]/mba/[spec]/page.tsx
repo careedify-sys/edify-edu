@@ -1,6 +1,8 @@
 // app/universities/[id]/mba/[spec]/page.tsx
 // University MBA Specialization Page - e.g., /universities/amity-university-online/mba/marketing
+import { headView } from '@/lib/seo/c05-head-freeze'
 import { notFound, redirect } from 'next/navigation'
+import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 import type { Metadata } from 'next'
 import { getUniversityById } from '@/lib/data'
 import { nirfForProgramme } from '@/lib/data-slim'
@@ -10,10 +12,12 @@ import { getTitleName, getShortTitleName, shortenSpec, clampTitle, clampTitleSpe
 import { getExactFee, formatExactFeeShort } from '@/lib/fees'
 import { pageKeywords } from '@/lib/page-keywords'
 import { naacSuffix, naacSegment, naacAccredited } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity, unverifiedDescription } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, shouldIndexProgramme, unverifiedDescription } from '@/lib/seo/mode-unverified'
 import { mbaHeadFeeToken } from '@/lib/seo/mba-fee-title-freeze'
 import { isSpecNoindexed } from '@/lib/seo/spec-noindex'
 import { debApprovedSentence } from '@/lib/seo/deb-basis'
+import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
+import { isMbaDebGated } from '@/lib/seo/mba-deb-gate'
 
 // ── Static Params — sourced from Excel manifest ───────────────────────────────
 export async function generateStaticParams() {
@@ -25,7 +29,9 @@ export async function generateMetadata(
   { params }: { params: Promise<{ id: string; spec: string }> }
 ): Promise<Metadata> {
   const { id, spec: specSlug } = await params
-  const u = getUniversityById(id)
+  const uReal = getUniversityById(id)
+  // Head reads the pre-c05 NAAC, city and MBA fee (lib/seo/c05-head-freeze.ts); robots read the real record.
+  const u = headView(uReal)
   // Soft-404 fix (2026-08-29): notFound() here, not a noindex title. This route
   // sits under app/universities/[id]/loading.tsx, so by the time the page
   // component runs Next has already flushed the streaming shell with a 200 and
@@ -49,9 +55,15 @@ export async function generateMetadata(
   // Exact rupees via getExactFee, list price for a discounted fee. This was
   // compactFee of raw pd.fees, or of the MBA-led feeMin, with no getDisplayFee
   // gate, so a suppressed or placeholder fee could still reach the title.
-  // Head freeze for three corrected fees: see lib/seo/mba-fee-title-freeze.ts.
+  // MBA C02 head freeze for three corrected fees: see lib/seo/mba-fee-title-freeze.ts.
   const feeExact = mbaHeadFeeToken(u.id, formatExactFeeShort(getExactFee(u, 'MBA')))
-  const fee = feeExact ?? 'UGC-DEB Approved'
+  // Head freeze: see lib/seo/bba-fee-title-freeze.ts. The title is always
+  // frozen; the meta only on an indexed spec page (a noindexed page's meta may
+  // carry the fee).
+  const specIndexed = shouldIndexProgramme(u.id, 'MBA') && !isSpecNoindexed(u.id, 'mba', canonicalSlug)
+  const frozen = MBA_HEAD_FROZEN_FEELESS.has(u.id)
+  const fee = (frozen ? null : feeExact) ?? 'UGC-DEB Approved'
+  const metaFee = frozen && specIndexed ? null : feeExact
   const nirfLabel = nirfForProgramme(u, 'MBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
   // CTR-tuned title (2026-05-25): short uni + short spec, fee, NAAC, year. No em dash.
@@ -60,7 +72,7 @@ export async function generateMetadata(
       `${shortName} MBA ${shortSpec} ${year}: ${fee}${naacSegment(u.naac)} | edifyedu.in`,
       shortSpec,
     )
-  const baseDescription = clampDescription(`Online MBA in ${spec} from ${titleName}: ${feeExact ? `${feeExact} fees` : 'fees on request'}, eligibility, syllabus and admission ${year}.${naacSuffix(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} Compare before you enrol.`)
+  const baseDescription = clampDescription(`Online MBA in ${spec} from ${titleName}: ${metaFee ? `${metaFee} fees` : 'fees on request'}, eligibility, syllabus and admission ${year}.${naacSuffix(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} Compare before you enrol.`)
 
   // Mode-unverified universities: see lib/seo/mode-unverified.ts.
   // MBA C02: passing 'MBA' also applies the programme-level doubt (Shobhit).
@@ -68,7 +80,8 @@ export async function generateMetadata(
     ? baseDescription
     : unverifiedDescription(u.name, 'MBA', u.id)
 
-  return {
+  // C04 head pins: see lib/seo/c04-head-pins.ts.
+  return applyHeadPin(`/universities/${u.id}/mba/${canonicalSlug}`, {
     title,
     description,
     alternates: {
@@ -82,8 +95,8 @@ export async function generateMetadata(
       images: [{ url: '/og.webp', width: 1200, height: 630 }],
     },
     twitter: { card: 'summary_large_image', title, description },
-    robots: { index: shouldIndexUniversity(u.id, 'MBA') && !isSpecNoindexed(u.id, 'mba', canonicalSlug), follow: true },
-  }
+    robots: { index: specIndexed && !isMbaDebGated(u.id), follow: true },
+  })
 }
 
 // ── Page Component ────────────────────────────────────────────────────────────

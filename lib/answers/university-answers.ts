@@ -25,6 +25,13 @@ import syllabusManifest from '../data/syllabus-manifest.json'
 import { formatNirfBadge } from '../data-slim'
 import naacVerified from '../../data/naac-verified.json'
 import { provenance } from './provenance'
+import { mbaDebGap } from '../seo/mba-deb-gate'
+import { getFeePlans } from '../fee-plans'
+import { META_MBA_SPEC_COUNT } from '../seo/meta-freeze'
+
+// C01 QA round 3: our MBA spec list for this university is shorter than its
+// official one (SGT 8, VGU 12; lib/seo/meta-freeze.ts), so no count is printed.
+const isPartialSpecList = (u: University): boolean => META_MBA_SPEC_COUNT[u.id] !== undefined
 
 export type QId = 'Q1' | 'Q2' | 'Q3' | 'Q4' | 'Q5' | 'Q6' | 'Q7' | 'Q8' | 'Q9' | 'Q10' | 'X'
 
@@ -262,7 +269,24 @@ function q1(u: University, n: string): AnswerSection {
   } else {
     rows.push([`${n} online MBA, total programme fee`, total])
   }
-  const lead = fee.kind === 'labelled'
+  // "More than one published price" only when there is more than one: payment
+  // modes, a list vs net pair, or a published per-semester figure. A list-only
+  // labelled fee (Shivaji, MATS) is one price and states its label instead
+  // (C4 QA F3, 2026-11-28). The wording is "lists a fee of", never "published":
+  // feeBreakdown.source is free text, so nothing says whether the university
+  // prints that total, and MATS's is our own year x count (C4 QA B3).
+  const b1 = fee.kind === 'labelled' ? fee.breakdown : null
+  const onePrice = !!b1 && (b1.modes?.length ?? 0) <= 1 && !b1.net && !b1.perSemester && !!b1.listLabel
+  const oneLabel = onePrice ? b1!.listLabel!.charAt(0).toLowerCase() + b1!.listLabel!.slice(1) : ''
+  // A label that states arithmetic ("× 2 years") marks edifyedu.in's own
+  // multiplication, so the sentence must not credit the university with the
+  // total (C4 QA round 3 Low 2; Q87 is with Rishi).
+  const ownFigure = onePrice && /×/.test(b1!.listLabel!)
+  const lead = ownFigure
+    ? `For the ${n} online MBA, edifyedu.in's figure is ${total} (${oneLabel.replace(/\s*\(([^)]*)\)/, ', $1')}). Fees are indicative and change by intake, so confirm the current fee with our counsellor before you pay anything.`
+    : onePrice
+    ? `The ${n} online MBA lists a fee of ${total}, ${oneLabel}. Fees are indicative and change by intake, so confirm the current fee with our counsellor before you pay anything.`
+    : fee.kind === 'labelled'
     ? `The ${n} online MBA has more than one published price: ${total}. The table sets out each tier with its label, so you can see which figure applies to you. Fees are indicative and change by intake, so confirm the current fee with our counsellor before you pay anything.`
     : `The ${n} online MBA costs ${total} in total for the ${dur} programme, on the fee data edifyedu.in holds for it. Fees are indicative and change by intake, so confirm the current figure, and any registration or exam charge, with our counsellor before you pay.`
   return {
@@ -271,7 +295,7 @@ function q1(u: University, n: string): AnswerSection {
     table: { head: ['Fee item', 'Amount'], rows },
     notPublished: 'Not recorded on edifyedu.in: registration, examination or alumni charges outside the programme fee.',
     footnote: checked ? `Fee data last checked: ${checked}` : undefined,
-    faq: { q: `What is the total fee of ${n} online MBA?`, a: `${n} online MBA: ${total}. Fees change by intake. Talk to our counsellor for your intake’s fee.` },
+    faq: { q: `What is the total fee of ${n} online MBA?`, a: `${n} online MBA: ${total}${onePrice ? `, ${oneLabel}` : ''}. Fees change by intake. Talk to our counsellor for your intake’s fee.` },
     sources: [`lib/fees.ts getExactFee kind=${fee.kind}`], backed: true,
   }
 }
@@ -281,11 +305,21 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
   const k = specs.length
   const fee = mbaFee(u)
   const om = new Set(opts.omit ?? [])
-  const feeShort = !om.has('fee') && fee.kind !== 'none' ? formatExactFeeShort(fee) : null
+  const feeShortBare = !om.has('fee') && fee.kind !== 'none' ? formatExactFeeShort(fee) : null
+  // A list-only labelled fee is one price whose label says what it covers
+  // (Shivaji: exam and eligibility fees extra), so it keeps the label here too
+  // (C4 QA F6). Multi-price fees are unchanged.
+  const fb = fee.kind === 'labelled' ? fee.breakdown : null
+  const feeShort = feeShortBare && fb && fb.listLabel && !fb.net && (fb.modes?.length ?? 0) <= 1 && !fb.perSemester
+    ? `${feeShortBare}, ${fb.listLabel.charAt(0).toLowerCase() + fb.listLabel.slice(1)}`
+    : feeShortBare
   const mgt = om.has('nirf') ? null : nirfMgtPhrase(u), univ = om.has('nirf') ? null : nirfUnivPhrase(u)
   const pros: string[] = [], cons: string[] = []
   const pf = PLACEMENT_FACTS[u.id]
-  if (u.ugc) pros.push('For: UGC-DEB entitled for online delivery, so the degree carries the same standing as a campus MBA under UGC Regulation 22.')
+  // C03 QA F2: a university under the MBA DEB gate gets no entitlement claim.
+  const debGap = mbaDebGap(u.id)
+  if (debGap) cons.push('Against: the UGC-DEB register shows no online MBA entitlement for 2026-27.')
+  else if (u.ugc) pros.push('For: UGC-DEB entitled for online delivery, so the degree carries the same standing as a campus MBA under UGC Regulation 22.')
   const cyc = naacCycleNote(u)
   if (!om.has('naac')) {
     if (u.naac === 'A++') pros.push('For: NAAC A++, the highest grade NAAC awards.')
@@ -299,18 +333,25 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
     else if (univ) cons.push(`Against: no NIRF Management rank. The parent institution is ranked ${univ}, which does not assess its business school.`)
     else cons.push('Against: no NIRF ranking for the parent institution.')
   }
-  if (!om.has('specCount')) {
+  // C01 QA: k === 0 means no published list (Marwadi, MMU). Say nothing about a count.
+  const partial = isPartialSpecList(u)
+  if (!om.has('specCount') && k > 0 && !partial) {
     if (k >= 10) pros.push(`For: ${k} specialisations, a wide choice.`)
     else if (k <= 6) cons.push(`Against: ${k} specialisations, a narrow choice.`)
   }
-  if (fee.kind === 'none' && !om.has('fee')) cons.push('Against: no fee edifyedu.in can publish, so get the full fee in writing first.')
+  // C01 QA F3: a hub with a feePlan prints that fee in its own table (the same
+  // getFeePlans source FeePlanTable renders), so the con would contradict it.
+  const hubHasFeePlan = getFeePlans(u, 'MBA').length > 0
+  if (fee.kind === 'none' && !hubHasFeePlan && !om.has('fee')) cons.push('Against: no fee edifyedu.in can publish, so get the full fee in writing first.')
   cons.push(pf ? `Against: ${pf.cell.charAt(0).toLowerCase() + pf.cell.slice(1)}.` : 'Against: no placement outcome for online graduates verified by edifyedu.in.')
   const naacBit = om.has('naac') ? '' : u.naac ? ` with NAAC ${u.naac} accreditation` : ' with no NAAC grade on record'
-  const offer = om.has('specCount')
+  const offer = (k === 0 || partial) && !om.has('specCount')
+    ? (feeShort ? `Its published fee is ${feeShort}.` : '')
+    : om.has('specCount')
     ? (feeShort ? `Its published fee is ${feeShort}.` : `Its specialisations are listed on its programme page.`)
     : `It offers ${k} specialisations${feeShort ? ` for ${feeShort}` : ''}.`
   const placementBit = pf ? 'Its placement offer is support, not a published outcome for online graduates' : 'edifyedu.in has verified no placement outcome for online graduates'
-  const lead = fitLead([`The ${n} online MBA is worth it if you need a UGC-DEB entitled degree${naacBit}${mgt ? ` from a parent institution ranked ${mgt}` : ''}.`, offer, `${placementBit}, so judge it on cost, approvals and fit.`], ['The points below come from data edifyedu.in holds.', 'None of them comes from a student review.'])
+  const lead = fitLead([debGap ? `The UGC-DEB register shows no 2026-27 online MBA entitlement for ${n}, so confirm the entitlement in writing before you weigh it.` : `The ${n} online MBA is worth it if you need a UGC-DEB entitled degree${naacBit}${mgt ? ` from a parent institution ranked ${mgt}` : ''}.`, offer, `${placementBit}, so judge it on cost, approvals and fit.`].filter(Boolean), ['The points below come from data edifyedu.in holds.', 'None of them comes from a student review.'])
   return {
     key: 'worth-it', q: 'Q2', heading: `Is ${n} online MBA worth it?`,
     lead, bullets: [...pros, ...cons],
@@ -333,7 +374,7 @@ function q3(u: University, n: string): AnswerSection | null {
 }
 
 function q4(u: University, n: string): AnswerSection | null {
-  if (!u.ugc) return null
+  if (!u.ugc || mbaDebGap(u.id)) return null
   provenance('ugc-reg22-equivalence')
   const lead = `Yes. The ${n} online MBA is a valid degree in India when you join a session for which UGC-DEB has entitled the university, and edifyedu.in records it as entitled. Regulation 22 of the UGC ODL and Online Programmes Regulations, 2020 says such degrees "shall be treated as equivalent" to campus degrees.`
   return {
@@ -354,6 +395,16 @@ function q5(u: University, n: string): AnswerSection | null {
   const specs = specList(u)
   if (!specs.length) return null
   const k = specs.length
+  if (isPartialSpecList(u)) {
+    return {
+      key: 'specialisations', q: 'Q5', heading: `What specialisations does ${n} online MBA offer?`,
+      lead: `${n} offers more online MBA specialisations than edifyedu.in lists. The tracks we hold are below. Confirm the full, current list with our counsellor before you apply.`,
+      bullets: specs,
+      notPublished: 'Not recorded on edifyedu.in: the full specialisation list, whether a dual specialisation is offered, or a separate fee for any track.',
+      faq: { q: `What specialisations does ${n} online MBA offer?`, a: `edifyedu.in lists some of them: ${specs.join(', ')}. ${n} offers more, so confirm the full list with our counsellor.` },
+      sources: ['lib/data.ts programDetails.MBA.specs (partial list)', 'lib/seo/meta-freeze.ts META_MBA_SPEC_COUNT'], backed: true,
+    }
+  }
   const lead = k === 1
     ? `${n} offers one specialisation in its online MBA on the programme list edifyedu.in holds: ${specs[0]}. If you want a different track, compare other universities before you apply, and confirm with our counsellor that this track is open for your intake.`
     : `${n} offers ${k} specialisations in its online MBA on the programme list edifyedu.in holds, from ${specs[0]} to ${specs[k - 1]}. The full list is below. Confirm with our counsellor that your chosen specialisation is open for your intake before you pay any fee.`
@@ -448,19 +499,20 @@ function q8(u: University, n: string): AnswerSection | null {
 function q9(u: University, n: string, extra?: { wes?: boolean }): AnswerSection {
   const mgt = nirfMgtPhrase(u), univ = nirfUnivPhrase(u)
   const nirfS = mgt ? `The parent institution is ranked ${mgt}.` : univ ? `The parent institution is ranked ${univ} and holds no Management rank.` : 'It holds no NIRF ranking.'
-  const lead = `Yes. edifyedu.in records ${n} as UGC-DEB entitled to offer online programmes${u.naac ? `, and the university holds NAAC ${u.naac} accreditation` : ''}. ${nirfS} Check each claim yourself on the official registers linked below before you pay, because entitlement is granted per programme and per session.`
+  const debGap = mbaDebGap(u.id)
+  const lead = debGap ? `${debGap.warning}${u.naac ? ` The university holds NAAC ${u.naac} accreditation.` : ''} ${nirfS}` : `Yes. edifyedu.in records ${n} as UGC-DEB entitled to offer online programmes${u.naac ? `, and the university holds NAAC ${u.naac} accreditation` : ''}. ${nirfS} Check each claim yourself on the official registers linked below before you pay, because entitlement is granted per programme and per session.`
   const cyc = naacCycleNote(u)
   return {
-    key: 'approvals', q: 'Q9', heading: `Is ${n} online MBA UGC approved?`,
+    key: 'approvals', q: 'Q9', heading: debGap ? `What does the UGC-DEB register show for the ${n} MBA?` : `Is ${n} online MBA UGC approved?`,
     lead,
     bullets: [
-      `UGC-DEB: entitled, on record with edifyedu.in (check at [deb.ugc.ac.in](https://deb.ugc.ac.in))`,
+      debGap ? `UGC-DEB: no 2026-27 online MBA entitlement found on the register (check at [deb.ugc.ac.in](https://deb.ugc.ac.in))` : `UGC-DEB: entitled, on record with edifyedu.in (check at [deb.ugc.ac.in](https://deb.ugc.ac.in))`,
       `NAAC: ${naacCell(u)} (check at [naac.gov.in](https://naac.gov.in))`,
       `NIRF 2025: ${nirfCell(u)} (check at [nirfindia.org](https://www.nirfindia.org))`,
       extra?.wes ? 'WES: the university states its degrees are recognised by WES Canada and USA' : 'AICTE and WES: edifyedu.in has not verified this; talk to our counsellor',
     ],
     notPublished: cyc ?? undefined,
-    faq: { q: `Is ${n} online MBA UGC approved?`, a: lead },
+    faq: { q: debGap ? `What does the UGC-DEB register show for the ${n} MBA?` : `Is ${n} online MBA UGC approved?`, a: lead },
     sources: ['lib/data.ts ugc, naac, nirf, nirfMgt', 'data/naac-verified.json validTill', ...(extra?.wes ? ['provenance amity-wes'] : [])],
     backed: true,
   }
