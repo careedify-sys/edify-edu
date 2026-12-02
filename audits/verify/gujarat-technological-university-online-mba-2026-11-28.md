@@ -14,10 +14,13 @@
 | 5 | Eligibility | `:6367` 'Graduation with 50% marks from recognized university' | Not readable | n/a | 2026-11-28 | BLOCKED | NOT CHECKED |
 | 6 | Exam mode | `:6361` 'Online' | Not readable | n/a | 2026-11-28 | BLOCKED | NOT CHECKED |
 | 7 | Specialisations | `:6376` ['International Business'] | Register names the programme MASTER OF BUSINESS ADMINISTRATION (INTERNATIONAL BUSINESS) | https://deb.ugc.ac.in/Home/HEI_Prog_List | 2026-11-28 | FOUND (register only) | MATCH (programme title; specialisations inside it unknown) |
-| 8 | UGC-DEB 2026-27 | `:6360` approvals 'UGC DEB'; `:6359` ugc true | The register has one GTU MBA row: 2024-25, "Online (Entitled)", MBA (INTERNATIONAL BUSINESS). No GTU MBA row in 2025-26 or 2026-27, any mode | https://deb.ugc.ac.in/Home/HEI_Prog_List | 2026-11-28 | FOUND | DIFFERS (not entitled for 2026-27 on the register; see memory note: absence has several meanings) |
+| 8 | **[CORRECTED 2026-12-02, see note below the table]** UGC-DEB 2026-27 | `:6360` approvals 'UGC DEB'; `:6359` ugc true | The register has one GTU MBA row: 2024-25, "Online (Entitled)", MBA (INTERNATIONAL BUSINESS). No GTU MBA row in 2025-26 or 2026-27, any mode | https://deb.ugc.ac.in/Home/HEI_Prog_List | 2026-11-28 | FOUND | DIFFERS (not entitled for 2026-27 on the register; see memory note: absence has several meanings) |
 | 9 | NAAC | `:6358` 'A+' | GUJARAT TECHNOLOGICAL UNIVERSITY: A+, cycle 1, CGPA 3.26, declared 14-02-2023 (r97) | NAAC xlsx | 2026-11-28 | FOUND | MATCH |
 | 10 | City | `:6354` city '' | NAAC address: Nr. Visat-Gandhinagar Highway, Chandkheda, Ahmedabad, Gujarat 382424 | NAAC xlsx r97 | 2026-11-28 | FOUND | MISSING ON OUR SITE (city Ahmedabad) |
 | 11 | NIRF | `:6357` nirf 999 (none claimed) | nirfindia.org 403 | https://www.nirfindia.org/Rankings/2025/UniversityRanking.html | 2026-11-28 | BLOCKED | NOT CHECKED (no claim on site) |
+
+
+> **Correction 2026-12-02 (row 8):** wrong. The register spells it "Gujarat Technlogical University" and the 28 Nov name filter missed it. Row 12324 is a 2026-27, July, Online(OL) MASTER OF BUSINESS ADMINISTRATION (INTERNATIONAL BUSINESS) entry, and row 4470 is a 2025-26 Online row (https://deb.ugc.ac.in/Home/HEI_Prog_List, read 2026-12-02). GTU **is** on the 2026-27 register for an online MBA, and it has left MBA_NOT_DEB_ENTITLED. Source: audits/verify/question-resolutions-2026-12-02.md, Q-C03-5.
 
 **Counts:** MATCH 2 · DIFFERS 1 · MISSING ON OUR SITE 1 · NOT CHECKED 7
 

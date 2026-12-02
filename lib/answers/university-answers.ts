@@ -28,6 +28,8 @@ import { provenance } from './provenance'
 import { mbaDebGap } from '../seo/mba-deb-gate'
 import { getFeePlans } from '../fee-plans'
 import { META_MBA_SPEC_COUNT } from '../seo/meta-freeze'
+import { officialSpecNames } from '../seo/spec-count-floor'
+import { naacDatedGrade, naacDatedNote } from '../seo/naac-dated'
 
 // C01 QA round 3: our MBA spec list for this university is shorter than its
 // official one (SGT 8, VGU 12; lib/seo/meta-freeze.ts), so no count is printed.
@@ -110,12 +112,18 @@ export function nirfCell(u: University): string {
 
 const NAAC_V = (naacVerified as { grades: Record<string, { grade: string; validTill: string | null }> }).grades
 export function naacCycleNote(u: University): string | null {
+  // Hub facts 2026-12-02: our validTill is declaration + 7 years, not a NAAC date,
+  // so the four lapsed-by-our-date grades state cycle and declaration (lib/seo/naac-dated.ts).
+  const dated = naacDatedGrade(u.id, u.naac)
+  if (dated) return `NAAC ${dated}.`
   const v = NAAC_V[u.id]
   if (v?.validTill && v.validTill < TODAY) return `The NAAC cycle on record ran to ${v.validTill}; confirm the current status at naac.gov.in.`
   return null
 }
 export function naacCell(u: University): string {
   if (!u.naac) return 'No grade on record'
+  const dated = naacDatedGrade(u.id, u.naac)
+  if (dated) return dated
   const v = NAAC_V[u.id]
   return v?.validTill && v.validTill < TODAY ? `${u.naac} (cycle on record ended ${v.validTill})` : u.naac
 }
@@ -136,6 +144,10 @@ export function fitLead(core: string[], optional: string[] = [], max = 60): stri
 }
 
 function specList(u: University): string[] {
+  // Hub facts 2026-12-02: the official list where a verify sheet names it
+  // (CUTN, Shiv Nadar, GLA; lib/seo/spec-count-floor.ts).
+  const official = officialSpecNames(u.id, 'MBA')
+  if (official) return [...official]
   return (u.programDetails.MBA?.specs ?? []).map(specName)
 }
 function hasSpec(u: University, re: RegExp): string | null {
@@ -325,10 +337,11 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
   const cyc = naacCycleNote(u)
   if (!om.has('naac')) {
     if (u.naac === 'A++') pros.push('For: NAAC A++, the highest grade NAAC awards.')
+    else if (u.naac === 'A+' && cyc) pros.push(`For: ${cyc}`)
     else if (u.naac === 'A+') pros.push('For: NAAC A+ accreditation.')
     else if (u.naac) cons.push(`Against: NAAC ${u.naac}, below the A+ and A++ grades.`)
     else cons.push('Against: no NAAC grade on record with edifyedu.in.')
-    if (cyc) cons.push(`Against: ${cyc.charAt(0).toLowerCase() + cyc.slice(1)}`)
+    if (cyc && !(u.naac === 'A+' && naacDatedGrade(u.id, u.naac))) cons.push(`Against: ${cyc.startsWith('NAAC') ? cyc : cyc.charAt(0).toLowerCase() + cyc.slice(1)}`)
   }
   if (!om.has('nirf')) {
     if (mgt) pros.push(`For: the parent institution is ranked ${mgt}.`)
@@ -340,14 +353,16 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
   if (!om.has('specCount') && k > 0 && !partial) {
     if (k >= 10) pros.push(`For: ${k} specialisations, a wide choice.`)
     // k === 0: no specialisation list (Bharathidasan names none, C00). Say nothing rather than "0 specialisations".
-    else if (k >= 1 && k <= 6) cons.push(`Against: ${k} specialisation${k === 1 ? "" : "s"}, a narrow choice.`)
+    // Hub facts 2026-12-02: no "narrow choice" con from an official list (case 1, CUTN) or a
+    // frozen official count (Sharda, Q-IG5): the judgement has no source.
+    else if (k >= 1 && k <= 6 && !officialSpecNames(u.id, 'MBA') && frozenMbaSpecCount(u.id) === undefined) cons.push(`Against: ${k} specialisation${k === 1 ? "" : "s"}, a narrow choice.`)
   }
   // C01 QA F3: a hub with a feePlan prints that fee in its own table (the same
   // getFeePlans source FeePlanTable renders), so the con would contradict it.
   const hubHasFeePlan = getFeePlans(u, 'MBA').length > 0
   if (fee.kind === 'none' && !hubHasFeePlan && !om.has('fee')) cons.push('Against: no fee edifyedu.in can publish, so get the full fee in writing first.')
   cons.push(pf ? `Against: ${pf.cell.charAt(0).toLowerCase() + pf.cell.slice(1)}.` : 'Against: no placement outcome for online graduates verified by edifyedu.in.')
-  const naacBit = om.has('naac') ? '' : u.naac ? ` with NAAC ${u.naac} accreditation` : ' with no NAAC grade on record'
+  const naacBit = om.has('naac') ? '' : u.naac ? ` with NAAC ${u.naac} accreditation${naacDatedNote(u.id, u.naac) ? ` (${naacDatedNote(u.id, u.naac)!.charAt(0).toLowerCase()}${naacDatedNote(u.id, u.naac)!.slice(1)})` : ''}` : ' with no NAAC grade on record'
   const offer = (k === 0 || partial) && !om.has('specCount')
     ? (feeShort ? `Its published fee is ${feeShort}.` : '')
     : om.has('specCount')
@@ -519,7 +534,7 @@ function q9(u: University, n: string, extra?: { wes?: boolean }): AnswerSection 
   const mgt = nirfMgtPhrase(u), univ = nirfUnivPhrase(u)
   const nirfS = mgt ? `The parent institution is ranked ${mgt}.` : univ ? `The parent institution is ranked ${univ} and holds no Management rank.` : 'It holds no NIRF ranking.'
   const debGap = mbaDebGap(u.id)
-  const lead = debGap ? `${debGap.warning}${u.naac ? ` The university holds NAAC ${u.naac} accreditation.` : ''} ${nirfS}` : `Yes. edifyedu.in records ${n} as UGC-DEB entitled to offer online programmes${u.naac ? `, and the university holds NAAC ${u.naac} accreditation` : ''}. ${nirfS} Check each claim yourself on the official registers linked below before you pay, because entitlement is granted per programme and per session.`
+  const lead = debGap ? `${debGap.warning}${u.naac ? (naacDatedGrade(u.id, u.naac) ? ` The university was graded NAAC ${naacDatedGrade(u.id, u.naac)}.` : ` The university holds NAAC ${u.naac} accreditation.`) : ''} ${nirfS}` : `Yes. edifyedu.in records ${n} as UGC-DEB entitled to offer online programmes${u.naac ? (naacDatedGrade(u.id, u.naac) ? `, and the university was graded NAAC ${naacDatedGrade(u.id, u.naac)}` : `, and the university holds NAAC ${u.naac} accreditation`) : ''}. ${nirfS} Check each claim yourself on the official registers linked below before you pay, because entitlement is granted per programme and per session.`
   const cyc = naacCycleNote(u)
   return {
     key: 'approvals', q: 'Q9', heading: debGap ? `What does the UGC-DEB register show for the ${n} MBA?` : `Is ${n} online MBA UGC approved?`,

@@ -1,6 +1,7 @@
 // app/universities/[id]/mba/[spec]/page.tsx
 // University MBA Specialization Page - e.g., /universities/amity-university-online/mba/marketing
-import { headView } from '@/lib/seo/c05-head-freeze'
+import { headView, descView } from '@/lib/seo/c05-head-freeze'
+import { mbaSpecMetaDebSentence } from '@/lib/seo/meta-deb-sentence'
 import { notFound, redirect } from 'next/navigation'
 import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 import type { Metadata } from 'next'
@@ -11,11 +12,10 @@ import UniSpecBody from '@/components/UniSpecBody'
 import { getTitleName, getShortTitleName, shortenSpec, clampTitle, clampTitleSpecLed, clampDescription } from '@/lib/seo-title'
 import { getExactFee, formatExactFeeShort } from '@/lib/fees'
 import { pageKeywords } from '@/lib/page-keywords'
-import { naacSuffix, naacSegment, naacAccredited } from '@/lib/seo/display-guards'
+import { naacSegment, naacAccredited } from '@/lib/seo/display-guards'
 import { shouldIndexUniversity, shouldIndexProgramme, unverifiedDescription } from '@/lib/seo/mode-unverified'
 import { mbaHeadFeeToken } from '@/lib/seo/mba-fee-title-freeze'
 import { isSpecNoindexed } from '@/lib/seo/spec-noindex'
-import { debApprovedSentence } from '@/lib/seo/deb-basis'
 import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
 import { isMbaDebGated } from '@/lib/seo/mba-deb-gate'
 
@@ -72,7 +72,11 @@ export async function generateMetadata(
       `${shortName} MBA ${shortSpec} ${year}: ${fee}${naacSegment(u.naac)} | edifyedu.in`,
       shortSpec,
     )
-  const baseDescription = clampDescription(`Online MBA in ${spec} from ${titleName}: ${metaFee ? `${metaFee} fees` : 'fees on request'}, eligibility, syllabus and admission ${year}.${naacSuffix(u.naac)}${nirfStr}. ${debApprovedSentence(u.id, 'UGC-DEB approved.', 'MBA')} Compare before you enrol.`)
+  // 2026-12-02: with no NAAC grade and no NIRF rank the old template printed "2026.." (Bennett,
+  // Silver Oak, OP Jindal); the grade and rank now join into one optional sentence.
+  const descNaac = descView(uReal)?.naac
+  const descGrades = [descNaac ? `NAAC ${descNaac}` : '', nirfLabel ?? ''].filter(Boolean).join(', ')
+  const baseDescription = clampDescription(`Online MBA in ${spec} from ${titleName}: ${metaFee ? `${metaFee} fees` : 'fees on request'}, eligibility, syllabus and admission ${year}.${descGrades ? ` ${descGrades}.` : ''} ${mbaSpecMetaDebSentence(u.id)} Compare before you enrol.`)
 
   // Mode-unverified universities: see lib/seo/mode-unverified.ts.
   // MBA C02: passing 'MBA' also applies the programme-level doubt (Shobhit).

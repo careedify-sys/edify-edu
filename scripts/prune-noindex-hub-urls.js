@@ -321,13 +321,23 @@ for (const u of SPEC_NOINDEX) noindexHubUrls.add(u)
 // text (same no-tsx rule as lib/data.ts above) and fail loudly if the block
 // cannot be found, so a rename never turns this back into a silent pass.
 const MBA_DEB_GATE_TS = path.join(ROOT, 'lib', 'seo', 'mba-deb-gate.ts')
-const debGateSrc = fs.readFileSync(MBA_DEB_GATE_TS, 'utf8')
+// CRLF is normalised first: on a Windows checkout (core.autocrlf=true) the
+// '\n}\n' end marker never matched, the slice ran to end of file, and the
+// copy-only MBA_DEB_GAP_COPY_ONLY ids (O.P. Jindal, still indexed) were read as
+// gated, so a local build pruned 8 indexed URLs (2026-12-03). A missing end
+// marker now fails instead of silently widening the block.
+const debGateSrc = fs.readFileSync(MBA_DEB_GATE_TS, 'utf8').replace(/\r\n/g, '\n')
 const debGateStart = debGateSrc.indexOf('export const MBA_NOT_DEB_ENTITLED')
 if (debGateStart < 0) {
   console.error('FAIL: MBA_NOT_DEB_ENTITLED not found in lib/seo/mba-deb-gate.ts; update scripts/prune-noindex-hub-urls.js')
   process.exit(1)
 }
-const debGateBlock = debGateSrc.slice(debGateStart, debGateSrc.indexOf('\n}\n', debGateStart))
+const debGateEnd = debGateSrc.indexOf('\n}\n', debGateStart)
+if (debGateEnd < 0) {
+  console.error('FAIL: end of MBA_NOT_DEB_ENTITLED block not found in lib/seo/mba-deb-gate.ts; update scripts/prune-noindex-hub-urls.js')
+  process.exit(1)
+}
+const debGateBlock = debGateSrc.slice(debGateStart, debGateEnd)
 const MBA_DEB_GATED = new Set([...debGateBlock.matchAll(/^  '([a-z0-9-]+)':\s*\{/gm)].map(x => x[1]))
 function isMbaDebGatedUrl(url) {
   const m = url.match(/^\/universities\/([^/]+)\/mba(?:\/[^/]+)?\/?$/)

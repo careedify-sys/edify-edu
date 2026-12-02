@@ -14,6 +14,16 @@
 export const MBA_HEAD_FROZEN_FEE_TOKEN: ReadonlyMap<string, string | null> = new Map([
   ['mahatma-gandhi-university-online', null],
   ['assam-don-bosco-university-online', null],
+  // Question resolutions 2026-12-02 (audits/verify/question-resolutions-2026-12-02.md):
+  // published MBA totals applied in lib/data.ts; each head keeps the token it printed before.
+  ['integral-university-online', '₹1,10,000'],
+  ['university-of-mysore-online', null],
+  ['central-university-himachal-pradesh-online', null],
+  ['iift-online', null],
+  ['centurion-university-online', null],
+  ['icfai-university-online', '₹1,20,000'],
+  ['vels-university-online', '₹1,50,000'],
+  ['bit-mesra-online', '₹1,78,000'],
 ])
 
 /** The head fee token: the frozen one where an id is listed, else `live`. */

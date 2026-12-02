@@ -1,6 +1,7 @@
 'use client'
 
-import { specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
+import { specCountBelowOfficial, officialSpecNames } from '@/lib/seo/spec-count-floor'
+import { naacDatedNote, naacAccreditedFor } from '@/lib/seo/naac-dated'
 import Image from 'next/image'
 import { isPartialMbaSpecList } from '@/lib/seo/meta-freeze'
 import type { University, ProgramDetail, Program } from '@/lib/data'
@@ -78,9 +79,12 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
   const deliveryUnconfirmed = !modeVerified || !!basis?.deliveryUnconfirmed
   const approvalSuffix = deliveryUnconfirmed ? ' · Delivery mode unconfirmed' : doubt ? ' · UGC DEB entitlement unconfirmed' : debGap ? ' · UGC-DEB entitlement not found' : basis ? ` · ${basis.badge} (${basis.badgeSub})` : ' · UGC DEB Approved'
   // MBA C02 F1 and C01: no count below the university's own count; singular for one.
-  const showSpecCount = specs.length > 0 && !specCountBelowOfficial(u.id, program) && !isPartialMbaSpecList(u.id, program)
+  // Hub facts 2026-12-02: where the verify sheet names the official list (CUTN,
+  // Shiv Nadar, GLA; lib/seo/spec-count-floor.ts), the hero prints its count.
+  const official = officialSpecNames(u.id, program)
+  const showSpecCount = !!official || (specs.length > 0 && !specCountBelowOfficial(u.id, program) && !isPartialMbaSpecList(u.id, program))
   // C00: Sharda keeps its pre-C00 count (lib/seo/spec-count-head-freeze.ts).
-  const specCountShown = (program === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? specs.length
+  const specCountShown = official?.length ?? (program === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? specs.length
   const eyebrow = spec
     ? `${level} · ${pd.duration || '2 Years'}${approvalSuffix}`
     : `${level} · ${showSpecCount ? `${specCountShown} Specialisation${specCountShown === 1 ? '' : 's'} · ` : ''}${pd.duration || '2 Years'}${approvalSuffix}`
@@ -92,10 +96,10 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
     : doubt
     ? `edifyedu.in cannot confirm that ${cleanName} holds UGC-DEB entitlement for this ${program} this session. ${doubt.register} Check deb.ugc.ac.in and contact the university directly.`
     : spec
-    ? `${program} with ${spec} specialisation from ${cleanName}. ${basis ? basis.metaSentence : 'UGC DEB approved.'}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}`
+    ? `${program} with ${spec} specialisation from ${cleanName}. ${basis ? basis.metaSentence : 'UGC DEB approved.'}${naacAccreditedFor(u.id, u.naac)}`
     // BCA (P0 and fact fixes E, 2 Dec 2026): bcaCareerOutcome drops the
     // unsourced outcome clauses on the BCA careerOutcome strings.
-    : ((program === 'BCA' ? bcaCareerOutcome(pd.careerOutcome || '') : cleanCareerOutcome(pd.careerOutcome || '')) || `Advance your career with an Online ${program} from ${cleanName}. ${showSpecCount ? `Choose from ${specs.length}+ industry-relevant specialisations. ` : ''}Study while working.`)
+    : ((program === 'BCA' ? bcaCareerOutcome(pd.careerOutcome || '') : cleanCareerOutcome(pd.careerOutcome || '')) || `Advance your career with an Online ${program} from ${cleanName}. ${showSpecCount ? `Choose from ${official?.length ?? specs.length}+ industry-relevant specialisations. ` : ''}Study while working.`)
 
   // MBA reads u.eligibility, the string the body and FAQ print, so the tile
   // cannot disagree with them (Amity said "Grad + 50%" here and 40% below).
@@ -169,7 +173,8 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
     { label: !specOneTime && isLabelledFee(exactFee) ? 'Programme fee' : 'Total Fees', value: feeValue, highlight: true, sub: feeDetail, checked: feeChecked },
     { label: 'Duration',   value: pd.duration || '2 Years',       highlight: false },
     ...(eligibilityLabel ? [{ label: 'Eligibility', value: eligibilityLabel, highlight: false, sub: eligibilityNote }] : []),
-    { label: 'NAAC',       value: u.naac,                         highlight: false },
+    // Hub facts 2026-12-02: a dated grade carries its cycle and declaration date (lib/seo/naac-dated.ts).
+    { label: 'NAAC',       value: u.naac,                         highlight: false, ...(naacDatedNote(u.id, u.naac) ? { sub: naacDatedNote(u.id, u.naac)! } : {}) },
     ...((u as any).nirfMgt && (u as any).nirfMgt < 200
       ? [{ label: 'NIRF Mgmt', value: `#${(u as any).nirfMgt}${u.nirfYear ? ` (${u.nirfYear})` : ''}`, highlight: false }]
       : u.nirf > 0 && u.nirf < 500

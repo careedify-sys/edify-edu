@@ -1,5 +1,14 @@
 # Fix log
 
+## 2026-12-03 · Merge integ/2026-11-28 (f7805686: hub facts 0a865cfd, FAQ-filter fix, prune CRLF fix) into claude/bca-enrichment-8ae5aa (local only, not pushed)
+
+- **SectionAbout:** integ dated past-cycle NAAC grades (naacDatedGrade); the BCA branch splits the NAAC paragraph into a BCA form with no credibility clause. Both branches of that split now use the dated wording, so a lapsed grade never reads "holds" on BCA either. The spec sentence takes integ's officialSpecNames list and keeps the BCA rule of no capstone clause (no BCA source).
+- **UniHero:** integ's naacAccreditedFor and official spec count, plus the BCA bcaCareerOutcome branch.
+- **lib/data.ts Mysore:** keeps the BCA feeBreakdown (₹52,875, whole programme) and takes integ's MBA feeMin/feeMax ₹68,625. The two are separate facts from separate official pages.
+- **fee-mismatch-baseline.json:** each rule takes the lower side: rule4a 12 (integ fixed the Mysore range) and rule4b 36 (BCA per-period fixes). WHY: a merge must never raise a baseline, and each side lowered a different rule for a real fix.
+- **FIX-LOG:** union of both sides.
+- **Blog date:** online-mba-uttar-pradesh-2026 arrives from integ 0c9f592a with its content changed and updatedAt 2026-12-02. check-blog-updated-at requires the commit-day date, so it is set to 2026-12-03. Content is unchanged from integ, and the gate is not touched.
+
 ## 2026-12-03 · BCA final pre-merge QA fixes: B1 description pins, B2 our own fee sums in titles, B3 per-period fees shown as totals (branch claude/bca-enrichment-8ae5aa, local only, not pushed)
 
 - **Why:** audits/qa/2026-12-03-bca-final-premerge.md failed the branch on three blockers. Each one put a claim on a
@@ -394,6 +403,115 @@
   for 3 non-BCA hubs, 3 BCA hubs and 3 BCA spec pages once the buildId and asset hashes were normalised.
 - **Not done here:** no real data/bca-guides files (the writers make them from the verify sheets). No titles, metas,
   robots or canonicals changed.
+## 2026-12-03 · prune-noindex-hub-urls: CRLF made the MBA DEB gate swallow the copy-only set (integ, local only, not pushed)
+
+- **Why:** the first full integ build after the hub-facts merge rewrote lib/data/valid-urls.json without the O.P. Jindal MBA hub and its 7 spec pages (8 URLs), although those pages render `index, follow`. The prune script reads the gated ids out of lib/seo/mba-deb-gate.ts as text and ends the `MBA_NOT_DEB_ENTITLED` block at the first `\n}\n`. On this Windows checkout (core.autocrlf=true) the file has CRLF endings, so the marker never matched, `indexOf` returned -1, and the slice ran to the end of the file. That pulled in the new `MBA_DEB_GAP_COPY_ONLY` set, whose only member is O.P. Jindal, and the script treated it as gated and pruned it.
+- **Scope:** Vercel builds on Linux from the LF blob, so production would have been correct. Only local builds pruned, but local builds are what QA and the head diffs trust.
+- **Fix:** scripts/prune-noindex-hub-urls.js normalises CRLF before slicing, and now fails if the block's end marker is missing instead of silently widening the block.
+- **Proof:**
+  - Before the fix, `npm run prebuild` removed 9 lines (8 O.P. Jindal URLs) from valid-urls.json.
+  - After the fix, valid-urls.json equals the committed file apart from EOL: O.P. Jindal keeps 8 MBA URLs, and Madras (gated) stays at 0.
+
+## 2026-12-02 · Hub facts and question resolutions (branch fix/hub-facts-2026-12-02 from integ 049ab928, local only, not pushed)
+
+Sources: audits/verify/hub-contradictions-2026-12-02.md (hub facts) and audits/verify/question-resolutions-2026-12-02.md (Rishi's 2 Dec instruction: resolve from the official sites). Every value below is copied from one of those two sheets; nothing was derived or summed.
+
+### Hub facts (commits 33bcb7e7, 43e34db2, f8fc9c1f)
+
+- **CUTN MBA said "1+ specialisation (General)".** Why: the hub counted our one-element specs array, but https://www.cutnonline.in/online-mba (read 2026-12-02) lists 4: Marketing, Finance, Operations Management, Human Resource Management, chosen in Semester 3. What: PROGRAMME_HEAD_FLOOR CUTN 4, plus a new OFFICIAL_SPEC_NAMES map in lib/seo/spec-count-floor.ts that the hero, FAQ, About section and QuickAnswers read. The c05 CUTN freeze entry was KEPT: deleting it would make the CUTN titles fee-led and add NAAC to the profile title. General stays in specs (standing rule; the /mba/general page cannot be removed during the freeze).
+- **Shiv Nadar and GLA counts.** Why: https://ace.snu.edu.in/mba-online-admission/ prints 4 tracks and https://glaonline.com/program/online-mba prints 8; GLA's header said 7 and the body "Eight" (Q-IF1). What: floors SNU 4, GLA 8, with the official names. GLA keeps General Management in specs (coordinator override of Q-C03-3; no 301, no page removed).
+- **MUJ 13 to 14 specialisations.** Why: https://www.onlinemanipal.com/online-mba-manipal-university-jaipur lists 14. What: lib/mba-seo-overrides.ts, lib/blog-quick-facts.ts, app/compare/[pair]/pairs.ts. MUJ page-content NIRF line read "Overall #58 | Management #15"; Supabase (export in reports/journalist-data-report-2026.csv) gives MUJ Overall #98 and NMIMS Management #24, so it now says that. Blog bodies that still say 13 were left alone (listed in the report).
+- **CU 23/26 to 25, NMIMS 5 to 7.** Why: https://www.onlinecu.in/online-mba.php lists 25; https://online.nmims.edu/programs/hub/mba-online lists 7. What: CU page-content JSON, data-slim CU mbaSpecs (dropped the extra "Fintech"), NMIMS profile and page-content, pairs.ts. Amity stays 19 in pairs.ts because its hub shows 19.
+- **NMIMS "NIRF (Eng) #55".** Why: Supabase holds no Engineering rank for NMIMS and nirfindia.org returned 403. What: deleted nirfEng: 55.
+- **Dated NAAC wording for CU, Dayalbagh, Shiv Nadar, Devi Ahilya.** Why: each grade comes from a 2019 cycle whose computed validTill has passed; NAAC publishes no end date and its list as on 14-08-2025 still includes all four (CU r303 A+ cycle 1 declared 09-09-2019; Dayalbagh r439 A+ cycle 3 09-08-2019; SNU r444 A cycle 1 26-11-2019; DAVV r254 A+ cycle 4 26-11-2019). What: new helper lib/seo/naac-dated.ts; prose says "{grade} (cycle n, declared {date}); still on NAAC's 14-08-2025 list; check naac.gov.in", metas use the short "A+ (2019 cycle)". This pre-empts Q46's default; it is its own commit (43e34db2) so it can be dropped.
+- **OP Jindal "NAAC A".** Why: the OP Jindal sheet has no NAAC row and https://jgu.edu.in/rankings-and-recognitions prints no NAAC grade. What: naac '' in lib/data.ts and data-slim, "NAAC A" out of approvals and tagline. The title keeps its grade through BEFORE_C05 titleNaac 'A' (descriptions follow the record). Pre-empts Q42's default; own commit f8fc9c1f.
+- **CU "ONLY" tagline:** already removed on integ in 09273d93 (B3 batch 21). No change.
+
+### Question resolutions applied (this commit)
+
+Fees, each copied as published; the MBA head keeps its old token through MBA_HEAD_FROZEN_FEE_TOKEN so no title moves:
+- **Q-C00-4 Integral** Rs 67,500. https://iulonline.in/mba, 2026-12-02 ("Total Fee : ₹ 67500/"). Head token Rs 1,10,000.
+- **Q-C01a Mysore** Rs 68,625. https://www.uni-mysore.in/online-mba-degree-program, 2026-12-02. Head token null.
+- **Q-C01a CUHP** Rs 96,800, labelled "total fee as published for the July 2025 session; Rs 2,000 registration extra". https://cdoe.cuhimachal.ac.in/fees-structure, 2026-12-02. Head token null.
+- **Q-C03-1 IIFT** Rs 10,50,000 cumulative. IIFT prospectus 2025-27 (sheet iift-online-mba-2026-11-28.md row 2). Head token null. This removed one rule-4a suppression: check-fee-baseline 197 to 196 (a fall, auto-lowered by the gate).
+- **Q-C03-1 Centurion** Rs 1,01,000 incl. registration. https://cutmonline.in/programme-detail/centurion-university/mba.html, 2026-12-02. Head token null.
+- **Q-C03-1 ICFAI** Rs 2,00,000, exam fee extra. https://online.ifheindia.org/admissions, 2026-12-02. Head token Rs 1,20,000.
+- **Q-C03-4 Vels** Rs 1,21,400 (fee table all-in total; the page text also says Rs 1,23,000). https://www.vistasonlineedu.in/online-mba, 2026-12-02. Head token Rs 1,50,000.
+- **BIT Mesra** Rs 2,09,000, labelled "approximate total expenditure, 2026 batch". https://bitmesra.ac.in/print_Brochure_a/105/103, 2026-12-02. Applied on the coordinator's instruction (the sheet had NO CHANGE per Q-IF3); head token Rs 1,78,000. BIT Mesra is not on the majors list.
+- feeMin/feeMax set with each fee and mirrored in lib/data-slim.ts; data/placeholder-fee-ranges.json regenerated (affected rows 72 to 71).
+- **Fee echoes swept** (check-blog-fees and verify-fees failed on the first commit attempt, so these followed): data/fees-hub-data.json carries the 8 new figures; blog distance-mba-hyderabad-2026 ICFAI Rs 1.20 lakh/L to Rs 2 lakh/Rs 2.00 L (FAQ and table), online-mba-uttar-pradesh-2026 Integral ₹1.1L to ₹67,500 (table and prose). Sentences otherwise verbatim. check-blog-fees stays 1672.
+- **Held head:** /programs/mba/specializations/fintech keeps "7+ Colleges" through a SPEC_TITLE_COUNT_FLOOR of 7; the live count is 6 after CU's Fintech left data-slim. Same pattern as the Business Analytics 31 floor; a title change needs Rishi.
+- **Spec metas:** the MBA spec template printed "admission 2026.." when a uni has no NAAC grade and no NIRF rank (Bennett, Silver Oak, OP Jindal, CUTN, CCSU, Calicut, Atlas and 11 more); grade and rank now join into one optional sentence. Mode-unconfirmed spec metas use "Online delivery not confirmed." because clampDescription cut the long sentence at the dot in "edifyedu.in".
+
+Non-fee:
+- **Q-C00-6 (1) SMU tagline:** "LOWEST" and "ONLY" were our own comparatives; now 'MBA with Dual Specialization' (SMU sheet rows 7, 12). Fee untouched (major).
+- **Q-C00-6 (4) taglines:** Mangalayatan now names the portal's 4 specialisations; Parul, Yenepoya and Integral drop the elective lists the portals do not print and say "NAAC {grade} accredited · UGC DEB approved online programs". The stale Mangalayatan entry left data/string-truncation-allowlist.json.
+- **Q-C03-5 GTU:** register row 12324 (https://deb.ugc.ac.in/Home/HEI_Prog_List, 2026-12-02) is a 2026-27 Online(OL) MBA (International Business); the 28 Nov filter missed the "Technlogical" spelling. GTU left MBA_NOT_DEB_ENTITLED. Sheets corrected: gujarat-technological-university-online-mba-2026-11-28.md row 8 and manav-rachna-online-mba-2026-11-28.md row 13 (MRIIRS row 12369, same miss).
+- **Q-C03-5 Madras, Alva's, Shiv Nadar metas:** the gated hub, spec and profile metas closed with "UGC-DEB approved" while the register has no 2026-27 online MBA row (Madras ODL row 12865; Alva's none; SNU last row 2365, 2025-26). They now carry the gap's own schemaSentence (new lib/seo/meta-deb-sentence.ts). Titles unchanged.
+- **Q-IF2 Shiv Nadar badge:** mbaDebBasis returns debGap: true and ApprovalBadges renders it with #ef4444 and "!". IoE bases (debBasis) keep the tick.
+- **Q-IG2, Q-IF4 DBAOU and Devi Ahilya:** DBAOU's MBA is ODL only (register row 12680); Devi Ahilya's CDOE page says "New programs Coming Soon!!" (https://www.cdoedavv.ac.in/programs/Online%20programs%20(OL), 2026-12-02). MBA hub and spec metas use programmeModeBasis().metaSentence and drop "Fee structure verified by our counsellor"; the DBAOU profile meta takes MBA out of its online-courses list; the Devi Ahilya c04 pin says the MBA is not confirmed online; both profile badges read "online MBA not confirmed". Wording is "not confirmed", never "not entitled". Q-IG3's H1 change was NOT applied: H1s and titles stay frozen (coordinator). lib/seo/deb-basis.ts not edited.
+- **Q-IG5 Sharda:** SPEC_COUNT_HEAD_FREEZE mba 6 to 7 (https://shardaonline.ai/programs/sharda/mba/, 2026-12-02, "7 Specialisations"); the "narrow choice" con no longer prints for frozen counts.
+- **Q-PE1:** Bennett A+ (r469, cycle 1, CGPA 3.48, declared 23-01-2025) and Silver Oak A (r109, cycle 1, CGPA 3.18, declared 06-06-2025), NAAC list as on 14-08-2025. lib/data.ts and data-slim updated; titles keep the grade-less form via BEFORE_C05 titleNaac ''. Supabase NOT updated (no write access in this session): Rishi to add both rows.
+- **Not changed, recorded:** Karunya (prints Rs 35,000 per semester, no total, admissions page says Sept 2024; STOP-CASE) and KL (major; portal Data Science Rs 93,500 and LSCM Rs 65,500 vs our Rs 73,500). Q-C00-1/3/5, Q-C01b/d, Q-C02-2/4/6, Q-IG4: NO CHANGE per the sheet. Q-C00-2/7/8, Q-C01c, Q-C02-5/7, Q-IG1: closed.
+
+### STOP-CASE rows: fees left as they are (Q-C00-4 MSU, Q-C01a GLS/VGU/DR MGR/DBAOU, Q-C02-1, Q-C02-3, Q-C02-8, Q-C03-2)
+
+Why: none of these 17 universities publishes a programme total. Clearing our figures to "Not published" adds one rule-4c suppression each (197 to 213 net), and check-fee-baseline may only fall. Rishi's 2 Dec decision: do not raise the baseline and never sum per-period parts, so the fee fields stay. No labelled per-period figure was added (the per-semester display would need the totals suppressed first, which the gate blocks). What each portal publishes:
+
+| University | Published | Source, read |
+|---|---|---|
+| Manonmaniam Sundaranar | Rs 42,500 year 1, Rs 40,000 year 2, no total | https://www.msuonline.in/mba-listing.php, 2026-12-02 |
+| GLS | Rs 47,500 per semester | https://onlineglsuniversity.ac.in/master-of-business-administration/, 2026-12-02 |
+| VGU | Rs 37,500 per semester | onlinevgu.com MBA page, 2026-11-28 (robots now disallows) |
+| Dr MGR | no MBA fee printed | MBA page and prospectus, 2026-11-28 |
+| DBAOU | Rs 7,500 per semester, ODL MBA only | https://baou.edu.in/courses/MBA, 2026-12-02 |
+| Karunya | Rs 35,000 per semester | https://kcode.karunya.edu/admission/feestructure, 2026-12-02 |
+| Lucknow | Rs 25,000 per semester plus exam fees | https://www.luonlineeducation.in/, 2026-12-02 |
+| JSS AHER | INR 1,00,000 per year | JSS OMBAH page, 2026-12-02 |
+| JMI | Rs 35,000 per year plus Rs 1,500 registration | prospectus, 2026-11-28 |
+| AMET | no MBA fee printed | AMET MBA page, 2026-11-28 |
+| SPPU | Sem-I Rs 40,600, Part-II Rs 39,600 | http://sppudocs.unipune.ac.in/sites/circulars/Admission%20Circulars/PGS-2835_04112025.PDF, 2026-12-02 |
+| Sathyabama | Rs 45,000 per year | https://sist.sathyabama.ac.in/odl/fee.html, 2026-12-02 |
+| Datta Meghe | Rs 80,000 tuition per year | sheet, 2026-12-02 |
+| Crescent (Abdur Rahman) | Rs 40,000 per semester plus Rs 1,000 | sheet, 2026-12-02 |
+| TMU | parts only, tuition Rs 20,700 per semester | https://www.tmuonline.ac.in/online-mba-finance, 2026-12-02 |
+| Anna | Rs 25,000 per semester | sheet, 2026-12-02 |
+| Madras | year fees in the prospectus | prospectus, 2026-11-28 |
+
+(Karunya appears in Q-C02-1 and Q-C02-8; JMI, JSS, Lucknow and AMET likewise.) The rows left QUESTIONS-FOR-RISHI.md with this note.
+
+### QA round 1 fixes and merge of integ 10253d2b (audits/qa/2026-12-02-hub-facts-premerge.md)
+
+- **Merge:** integ/2026-11-28 (10253d2b) merged in. app/universities/[id]/mba/page.tsx takes integ's DEB sentence (debApprovedSentence with 'MBA', which follows the body gate), its sentence order and its "Fee on request from our counsellor." rule (hubBodyPrintsFee), with this branch's record-based, dated NAAC segment (naacSegmentForDescription over descView) in place of naacSegment(u.naac). mbaMetaDebSentence is no longer used by the hub. app/universities/[id]/mba/[spec]/page.tsx keeps this branch (descGrades, mbaSpecMetaDebSentence). FIX-LOG keeps both entries; QUESTIONS takes this branch's deletions.
+- **F1, GTU copy:** lib/data.ts GTU tagline, description and careerOutcome still said the register had no GTU MBA for 2025-26 or 2026-27. Why: register row 12324 (https://deb.ugc.ac.in/Home/HEI_Prog_List, read 2026-12-02) is a 2026-27, July, Online(OL) MBA (International Business). What: the three fields now state that row and nothing more. Body fields only; no title moves.
+- **F2, profile meta "UGC-DEB Entitled. UGC-DEB approved.":** the no-NAAC fallback in app/universities/[id]/page.tsx printed "UGC-DEB Entitled" before the DEB sentence. Why: it repeated the claim and had no register source of its own. What: a description with no grade prints no grade token (titles keep naacSeg). O.P. Jindal also has no current-session register row (only 2021-22 row 1963, MBA, and 2022-23 row 53, BBA), so lib/seo/meta-deb-sentence.ts PROFILE_META_NO_CURRENT_DEB_ROW drops the approval sentence from its profile meta. Its hub and spec metas and body still say "UGC-DEB approved" (pre-existing on main; C04-Q1 kept the major's pages ungated). Universities whose profile description reached the fallback (indexed, no grade in the description view): op-jindal-global-university-online, choudhary-charan-singh-university-online, pt-sundarlal-sharma-open-university-online, university-of-calicut-online, dr-br-ambedkar-university-online, mohan-babu-university-online, sri-venkateswara-university-online, swami-rama-himalayan-university-online, central-university-tamil-nadu-online, ajeenkya-dy-patil-university-online, dr-br-ambedkar-open-university-online, srinivas-university-online, st-aloysius-university-online, sandip-university-online, atlas-skilltech-university-online, sri-siddhartha-academy-online, saveetha-university-online, bml-munjal-university-online (18). Most hold a grade that the c05 head freeze keeps out of heads.
+- **F4, layout meta fee:** app/universities/[id]/layout.tsx metadata reaches child routes with no metadata of their own (the /mca, /bba shells) and printed programs[0]'s fee as "total fees": CUHP /mca showed the MBA's Rs 96,800 while CUHP prints MCA at Rs 70,200 (https://cdoe.cuhimachal.ac.in/fees-structure, 2026-12-02); Integral /mca showed its MBA fee. A layout cannot see which programme the URL names, so the fee clause is dropped. Titles unchanged.
+- **F5, badges:** the profile badge now reads bodyDebBasis(id, 'MBA'), so Madurai Kamaraj and University of Mumbai profiles also show the red "online MBA not confirmed" badge, as DBAOU and Devi Ahilya do. Why: both are in lib/data/mode-unverified-programmes.json (MKU's MBA is ODL only, register 2026-27 row 12006; Mumbai has no MBA in any mode) and their /mba hubs already say so.
+- **Fintech floor basis:** the 7 rests on CU's separate online MBA FinTech (https://www.onlinecu.in/online-mba-fintech.php, read 2026-12-02), now cited in the code comment.
+
+### QA re-run fixes (audits/qa/2026-12-02-hub-facts-premerge-rerun.md, 2026-12-03) and merge of integ (FAQ-filter fix cffebb90)
+
+- **R1, 10 profile metas lost their only DEB statement:** Atlas, Bennett, BML Munjal, Mohan Babu, Sandip, Saveetha, Sri Siddhartha, Srinivas, St Aloysius and Calicut. Why: once F2 removed the "UGC-DEB Entitled" token, their primary meta fell under 150 characters and switched to the short fallback, which printed no DEB sentence. All 10 are DEB-listed. What: the fallback in app/universities/[id]/page.tsx prints the DEB sentence (profileMetaDebSentence) after the grade or rank, where the old token stood. Side effect, intended: every profile meta that reaches the fallback now carries its DEB sentence, so Alagappa, Assam Down Town, GTU and Guru Kashi gain "UGC-DEB approved." too (none is in a DEB or mode gate; GTU's online MBA is register row 12324). O.P. Jindal's spec metas end at "admission 2026.": the gap sentence does not fit the 160-character clamp, so the claim leaves with no caveat in its place (the hub and profile metas carry it).
+- **O.P. Jindal "UGC-DEB approved", hub, spec, profile and body:** Why: the register (https://deb.ugc.ac.in/Home/HEI_Prog_List, read 2026-12-02) lists its MBA only in 2021-22 (row 1963, MASTER OF BUSINESS ADMINISTRATION-GENERAL); its last row of any kind is 2022-23 (rows 53 BBA, 1384 MA Public Policy). Under Rishi's 2 Dec rule the claim leaves descriptions and body. What: new MBA_DEB_GAP_COPY_ONLY in lib/seo/mba-deb-gate.ts. mbaDebGap reads it, so every body, schema-prose and meta path that already handles the Madras, Alva's and Shiv Nadar gap prints the O.P. Jindal gap ("The UGC-DEB register has no Jindal Global online MBA entry after 2021-22."; no "O.P." because the clamp cuts at its full stop). isMbaDebGated reads MBA_NOT_DEB_ENTITLED only, so robots and the sitemap are unchanged and the pages stay indexed. No title, no fee, no IoE basis. The round-1 PROFILE_META_NO_CURRENT_DEB_ROW set is retired: the profile meta now carries the gap sentence.
+- **Devi Ahilya profile meta:** the pin dropped "UGC-DEB approved" with the MBA, but its MA is on the register online for 2026-27 (rows 12476 MA Economics, 12477 MA Sociology). The c04 pin now says "UGC-DEB lists its online MA for 2026-27; its MBA is not confirmed as online." Title unchanged; "14+ specialisations" and the closing CTA left the pin to make room.
+
+- **R2 (QA rerun2, 2026-12-03), NAAC FAQ on the O.P. Jindal MBA hub:** the no-grade answer in components/UniProgramBody.tsx said "O.P. Jindal Global University is UGC-DEB entitled for online delivery", in the accordion and the FAQPage ld+json. Why: the register lists its MBA only in 2021-22 (row 1963). What: where bodyDebBasis holds for the programme, the answer uses the neutral wording of UniSpecBody's NAAC answer ("No NAAC grade is published on this page yet. Check the current grade at naac.gov.in."). Every university/programme with no NAAC grade was checked: only op-jindal-global-university-online MBA changes. The pre-existing fallback stays for DEB-listed universities.
+- **Devi Ahilya pin length:** 163 characters; "Based in Indore." left the pin, DEB wording unchanged.
+
+#### Held titles: known stale, title freeze
+
+Rishi's 2 Dec rule: no new questions. These indexed titles print a figure or claim this branch proved wrong; the freeze holds them and the bodies, metas and schema carry the sourced value. Nothing here is decided; it waits for a title-freeze review.
+
+| Page | Title value | Sourced value | Source |
+|---|---|---|---|
+| /universities/integral-university-online/mba; profile | ₹1,10,000 | ₹67,500 total | https://iulonline.in/mba, 2026-12-02 |
+| /universities/icfai-university-online/mba; /finance, /hr-management, /marketing; profile | ₹1,20,000 | ₹2,00,000 total, exam fee extra | https://online.ifheindia.org/admissions, 2026-12-02 |
+| /universities/vels-university-online/mba; /finance, /marketing; profile | ₹1,50,000 | ₹1,21,400 (fee table total; text says ₹1,23,000) | https://www.vistasonlineedu.in/online-mba, 2026-12-02 |
+| /universities/bit-mesra-online/mba; /finance, /hr-management, /marketing; profile | ₹1,78,000 | approx ₹2,09,000 (2026 batch total expenditure) | https://bitmesra.ac.in/print_Brochure_a/105/103, 2026-12-02 |
+| /universities/op-jindal-global-university-online (profile) | NAAC A | no NAAC grade on record | OP Jindal sheet (no NAAC row); https://jgu.edu.in/rankings-and-recognitions, 2026-12-02 |
+
+Also open: Supabase needs Bennett University NAAC A+ (cycle 1, CGPA 3.48, declared 23-01-2025) and Silver Oak University NAAC A (cycle 1, CGPA 3.18, declared 06-06-2025), from NAAC's list as on 14-08-2025 (audits/naac-audit-2026-11-19.md rows 135, 138). lib/data.ts has both; this session had no Supabase write access.
+
 ## 2026-12-02 · FAQ filter B1: a declined split could drop a fact (branch fix/faq-filter-b1 from integ 9042c4d7, local only, not pushed)
 
 - **Why:** QA of the hub template follow-up (audits/qa/2026-12-02-hub-template-followup-premerge.md, advisory B1)

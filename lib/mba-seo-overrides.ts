@@ -43,9 +43,9 @@ export const MBA_SEO_OVERRIDES: Record<string, MBASeoOverride> = {
   // Fees 2026". "MUJ" frees enough room to carry the range.
   'manipal-university-jaipur-online': {
     title: 'MUJ Online MBA Fees 2026: ₹1,84,000 | edifyedu.in',
-    description: 'Manipal University Jaipur online MBA fees: ₹1,84,000 list, ₹1,56,400 after the 15% discount, EMI from ₹6,517. 13 specialisations, NAAC A+, UGC-DEB.',
+    description: 'Manipal University Jaipur online MBA fees: ₹1,84,000 list, ₹1,56,400 after the 15% discount, EMI from ₹6,517. 14 specialisations, NAAC A+, UGC-DEB.',
     h1: 'Manipal University Jaipur (MUJ) Online MBA 2026: Fees, Specialisations and Honest Review',
-    intro: 'For the January 2027 batch, the Manipal University Jaipur (MUJ) online MBA lists at ₹1,84,000, or ₹46,000 a semester. A 15% discount brings the total to ₹1,56,400, with EMI from ₹6,517 a month. The programme holds NAAC A+ accreditation, UGC-DEB approval and a NIRF Management rank of #81, with 13 specialisations including Finance, Analytics and Data Science, and BFSI. edifyedu.in compares public UGC/NAAC/NIRF data, with no paid rankings. Talk to our counsellor for your intake’s fee.',
+    intro: 'For the January 2027 batch, the Manipal University Jaipur (MUJ) online MBA lists at ₹1,84,000, or ₹46,000 a semester. A 15% discount brings the total to ₹1,56,400, with EMI from ₹6,517 a month. The programme holds NAAC A+ accreditation, UGC-DEB approval and a NIRF Management rank of #81, with 14 specialisations including Finance, Analytics and Data Science, and BFSI. edifyedu.in compares public UGC/NAAC/NIRF data, with no paid rankings. Talk to our counsellor for your intake’s fee.',
   },
   'lovely-professional-university-online': {
     title: 'LPU Online MBA Fees 2026: ₹2,00,000 | edifyedu.in',
@@ -99,9 +99,9 @@ export const MBA_SEO_OVERRIDES: Record<string, MBASeoOverride> = {
   // The labelled figures live in lib/data.ts feeBreakdown.mba.
   'chandigarh-university-online': {
     title: 'Chandigarh MBA Fees 2026: ₹1,75,125-₹2,38,000 | edifyedu.in',
-    description: 'Chandigarh University online MBA fees: ₹2,33,500 to ₹2,38,000 list; ₹1,75,125 to ₹1,90,400 after Early Bird. NAAC A+, NIRF #32 Management.',
+    description: 'Chandigarh University online MBA fees: ₹2,33,500 to ₹2,38,000 list; ₹1,75,125 to ₹1,90,400 after Early Bird. NAAC A+ (2019 cycle), NIRF #32 Management.',
     h1: 'Chandigarh University Online MBA 2026: Fees, Scholarships, and Review',
-    intro: 'The Chandigarh University online MBA comes in two fee plans for two years (four semesters). The MBA plan lists at ₹2,33,500 and costs ₹1,75,125 after the 25% Early Bird Scholarship (₹87,562 a year or ₹43,781 a semester). The Triple Industry Certified MBA plan lists at ₹2,38,000 and costs ₹1,90,400 after the 20% Early Bird Scholarship (₹95,200 a year or ₹47,600 a semester). You can pay by year or by semester, and financing options exist. You need a bachelor\x27s degree in any discipline to apply; the university prints no minimum percentage. Chandigarh University holds NAAC A+ accreditation, UGC-DEB approval and a NIRF Management rank of #32 (its NIRF University rank is #19), and lists 25 specialisations, from Finance and Marketing to Data Science and AI. edifyedu.in compares public UGC/NAAC/NIRF data, with no paid rankings. Fees and scholarships change by batch, so talk to our counsellor about both before you pay.',
+    intro: 'The Chandigarh University online MBA comes in two fee plans for two years (four semesters). The MBA plan lists at ₹2,33,500 and costs ₹1,75,125 after the 25% Early Bird Scholarship (₹87,562 a year or ₹43,781 a semester). The Triple Industry Certified MBA plan lists at ₹2,38,000 and costs ₹1,90,400 after the 20% Early Bird Scholarship (₹95,200 a year or ₹47,600 a semester). You can pay by year or by semester, and financing options exist. You need a bachelor\x27s degree in any discipline to apply; the university prints no minimum percentage. Chandigarh University was graded NAAC A+ (cycle 1, declared 09-09-2019); it is still on NAAC\x27s 14-08-2025 list, so check naac.gov.in. It holds UGC-DEB approval and a NIRF Management rank of #32 (its NIRF University rank is #19), and lists 25 specialisations, from Finance and Marketing to Data Science and AI. edifyedu.in compares public UGC/NAAC/NIRF data, with no paid rankings. Fees and scholarships change by batch, so talk to our counsellor about both before you pay.',
   },
 
   'dy-patil-university-online': {

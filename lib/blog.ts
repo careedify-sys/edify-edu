@@ -17947,7 +17947,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
   {
     slug: 'distance-mba-hyderabad-2026',
-    updatedAt: '2026-11-27',
+    updatedAt: '2026-12-02',
     title: 'Distance MBA Hyderabad 2026: Fees, Universities & ROI Truth',
     seoTitle: 'Distance MBA Hyderabad 2026: Best Programs & Fees',
     metaDescription: 'Distance MBA Hyderabad 2026: ICFAI, BRAOU and national UGC-DEB options for HITEC City IT, pharma and BFSI roles. Salaries, four career tracks, and red flags.',
@@ -17963,7 +17963,7 @@ export const BLOG_POSTS: BlogPost[] = [
     relatedUniversities: ['icfai-university-online', 'dr-babasaheb-ambedkar-open-university-online', 'srm-institute-science-technology-online', 'nmims-online', 'symbiosis-university-online'],
     faqs: [
       { q: 'Which is the best distance MBA in Hyderabad in 2026?', a: 'For Hyderabad-based UGC-DEB approved options: ICFAI Foundation for Higher Education Online (Hyderabad, NAAC A++, NIRF Management 46) and Dr Babasaheb Ambedkar Open University Online (NAAC A++). For national-brand online MBAs popular among Hyderabad working professionals: SRM Online (NIRF University 11), Symbiosis SSODL (NIRF University #24, Symbiosis International), NMIMS Online (NIRF Management 24) and LPU Online (NAAC A++). For Andhra-cadre government candidates, Andhra University Online (NAAC A++, NIRF 23) is a strong nearby pick.' },
-      { q: 'What is the fee for distance MBA in Hyderabad?', a: 'ICFAI Foundation for Higher Education Online sits at Rs 1.20 lakh total. BRAOU and other state-recognised open university distance MBAs run from Rs 60,000 to Rs 2 lakh. National-brand options span Rs 1.50 lakh (LPU, MUJ) to Rs 3.70 lakh (Symbiosis SSODL). HITEC City IT employers (Microsoft, Google, Amazon, Infosys, TCS, Wipro) commonly reimburse a portion of the fee on completion; confirm reimbursement policy in writing before paying.' },
+      { q: 'What is the fee for distance MBA in Hyderabad?', a: 'ICFAI Foundation for Higher Education Online sits at Rs 2 lakh total. BRAOU and other state-recognised open university distance MBAs run from Rs 60,000 to Rs 2 lakh. National-brand options span Rs 1.50 lakh (LPU, MUJ) to Rs 3.70 lakh (Symbiosis SSODL). HITEC City IT employers (Microsoft, Google, Amazon, Infosys, TCS, Wipro) commonly reimburse a portion of the fee on completion; confirm reimbursement policy in writing before paying.' },
       { q: 'Is distance MBA from BRAOU valid in 2026?', a: 'Yes. Dr Babasaheb Ambedkar Open University (BRAOU) is a Telangana state government open university and holds UGC-DEB approval and NAAC A++ accreditation. It is fully valid for state government and PSU recruitment within Andhra Pradesh and Telangana. For Hyderabad private sector roles in IT, pharma and BFSI, the recruiter preference shifts toward NAAC A++ private university brands (ICFAI, SRM, NMIMS, Symbiosis) with active placement support.' },
       { q: 'Which MBA specialisation is best for Hyderabad job market?', a: 'Four specialisations match Hyderabad\'s economy: IT and Technology Management for HITEC City and Cyberabad tech roles (Microsoft, Google, Amazon, TCS, Infosys), Pharma and Healthcare Management for Genome Valley and major pharma manufacturers (Dr Reddy\'s, Sun Pharma, Aurobindo, Divi\'s), Finance and Banking for HDFC, ICICI, Kotak and SBI corporate offices, and Data Analytics for the city\'s growing analytics centre cluster. Operations Management also has strong demand from pharma and manufacturing.' },
       { q: 'Can I do an online MBA while working at HITEC City or Genome Valley?', a: 'Yes. Online and distance MBA programs are designed for working professionals. HITEC City and Genome Valley employers actively encourage upskilling and many offer education reimbursement on degree completion. Most programs require 8 to 12 hours per week of self-study plus weekend live sessions, which fits a typical IT or pharma role schedule. Confirm your employer policy and whether the chosen program is on the active UGC-DEB list at deb.ugc.ac.in.' },
@@ -18011,7 +18011,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <td><a href="/universities/icfai-university-online" class="ilink">ICFAI Foundation (IFHEO) Online</a></td>
       <td>A++</td>
       <td>#46 (Mgmt)</td>
-      <td>Rs 1.20 L</td>
+      <td>Rs 2.00 L</td>
       <td>BFSI and broad management track</td>
     </tr>
     <tr>
@@ -41428,7 +41428,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
   },
   {
     slug: 'online-mba-uttar-pradesh-2026',
-    updatedAt: '2026-12-02',
+    updatedAt: '2026-12-03',
     title: 'Best Online MBA Universities in Uttar Pradesh 2026',
     h1Title: 'Best Online MBA in Uttar Pradesh: 14 Universities Compared',
     seoTitle: 'Best Online MBA in UP 2026: 14 Universities, Fees ₹28K to ₹5L | edifyedu.in',
@@ -41538,7 +41538,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <td style="padding:8px">Lucknow</td>
 <td style="padding:8px;text-align:center">A+</td>
 <td style="padding:8px;text-align:center">Not ranked</td>
-<td style="padding:8px;text-align:right">₹1.1L</td>
+<td style="padding:8px;text-align:right">₹67,500</td>
 <td style="padding:8px">7 specs incl. Retail, Investment Mgmt</td>
 </tr>
 <tr>
@@ -41659,7 +41659,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
 <p><a href="/universities/noida-international-university-online">Noida International University Online</a> (Greater Noida, ₹1.18L) stands out for niche specialisations: Agri Business and Hospital Healthcare Management are rarely available in online MBA programmes.</p>
 
-<p><a href="/universities/integral-university-online">Integral University Online</a> (Lucknow, ₹1.1L) offers Retail Management and Investment Management specialisations alongside the standard Finance-HR-Marketing tracks. Good option for Lucknow-based professionals who want more specialisation choice than University of Lucknow provides.</p>
+<p><a href="/universities/integral-university-online">Integral University Online</a> (Lucknow, ₹67,500) offers Retail Management and Investment Management specialisations alongside the standard Finance-HR-Marketing tracks. Good option for Lucknow-based professionals who want more specialisation choice than University of Lucknow provides.</p>
 
 <p><a href="/universities/jaypee-university-online">Jaypee Institute Online (JIIT)</a> (Noida, ₹1.75L) brings a tech-focused DNA to its MBA programme. The IT and Business Analytics specialisation leverages JIIT's engineering reputation.</p>
 

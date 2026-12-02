@@ -5,6 +5,8 @@ import { shouldIndexUniversity, programmeModeDoubt } from '@/lib/seo/mode-unveri
 import { debBasis, bodyDebBasis } from '@/lib/seo/deb-basis'
 import { mbaDebGap } from '@/lib/seo/mba-deb-gate'
 import { isExamCentre, isExamFromHome } from '@/lib/exam-mode'
+import { naacDatedGrade } from '@/lib/seo/naac-dated'
+import { officialSpecNames } from '@/lib/seo/spec-count-floor'
 
 interface Props {
   u: University
@@ -147,23 +149,24 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
                 {cleanName} runs an Online {program} program{debGap ? '' : ` ${basis ? 'under UGC approval as an Institution of Eminence' : 'recognised by UGC DEB'}`}, designed for working professionals and fresh graduates aiming for careers in {isIT ? 'software development, data science, and IT management' : 'business management, finance, and leadership'}. The {yearsText} program is delivered through live and recorded sessions on an online platform{program === 'BCA' ? '' : isExamCentre(u) ? ', with end-semester exams taken in person at designated centres' : isExamFromHome(u) ? ', with no mandatory campus visits' : ''}.
               </p>
             )}
+            {/* Hub facts 2026-12-02: a grade whose cycle passed our computed date is dated, never "holds" (lib/seo/naac-dated.ts). */}
             {program === 'BCA' ? (
               <p>
-                {u.naac ? `The university holds NAAC ${u.naac} accreditation` : debGap ? 'The university has no NAAC grade on record here' : 'The university is UGC-DEB entitled for online delivery'}
-                {(() => { const r = formatRank(u, preferForProgram(program)); return r.rank !== null ? ` and a ${r.label} rank` : '' })()}.
+                {u.naac ? (naacDatedGrade(u.id, u.naac) ? `The university was graded NAAC ${naacDatedGrade(u.id, u.naac)}` : `The university holds NAAC ${u.naac} accreditation`) : debGap ? 'The university has no NAAC grade on record here' : 'The university is UGC-DEB entitled for online delivery'}
+                {(() => { const r = formatRank(u, preferForProgram(program)); return r.rank !== null ? `${u.naac && naacDatedGrade(u.id, u.naac) ? '. It holds' : ' and'} a ${r.label} rank` : '' })()}.
                 {u.psuEligible ? ' The degree is also eligible for PSU recruitment portals.' : ''}
               </p>
             ) : (
               <p>
-                {u.naac ? `The university holds NAAC ${u.naac} accreditation` : debGap ? 'The university has no NAAC grade on record here' : 'The university is UGC-DEB entitled for online delivery'}
-                {(() => { const r = formatRank(u, preferForProgram(program)); return r.rank !== null ? ` and a ${r.label} rank` : '' })()}, giving the {program} degree strong institutional credibility with employers.
+                {u.naac ? (naacDatedGrade(u.id, u.naac) ? `The university was graded NAAC ${naacDatedGrade(u.id, u.naac)}` : `The university holds NAAC ${u.naac} accreditation`) : debGap ? 'The university has no NAAC grade on record here' : 'The university is UGC-DEB entitled for online delivery'}
+                {(() => { const r = formatRank(u, preferForProgram(program)); return r.rank !== null ? `${u.naac && naacDatedGrade(u.id, u.naac) ? '. It holds' : ' and'} a ${r.label} rank` : '' })()}, giving the {program} degree strong institutional credibility with employers.
                 {u.psuEligible ? ' The degree is also eligible for PSU recruitment portals.' : ''}
               </p>
             )}
             {pd.specs && pd.specs.length > 0 && (
               <p>
                 {/* BCA (P0, 2 Dec 2026): no exam clause above (sources-only exam rule) and no capstone clause here; neither has a BCA source. */}
-                Students choose a specialisation from {formatSpecList(pd.specs, 4)}{program === 'BCA' ? '.' : ', completing the program with an industry project or capstone that reflects their chosen track.'}
+                Students choose a specialisation from {formatSpecList(officialSpecNames(u.id, program) ? [...officialSpecNames(u.id, program)!] : pd.specs, 4)}{program === 'BCA' ? '.' : ', completing the program with an industry project or capstone that reflects their chosen track.'}
               </p>
             )}
           </>

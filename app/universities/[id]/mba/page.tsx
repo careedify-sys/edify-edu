@@ -9,7 +9,8 @@
 // bare-noindex shell. Both now agree on the same resolver result.
 // Edge middleware /mba path (section 2d) is what actually turns those into
 // real HTTP 404s; this file just makes the app-side branching consistent.
-import { headView } from '@/lib/seo/c05-head-freeze'
+import { headView, descView } from '@/lib/seo/c05-head-freeze'
+import { naacSegmentForDescription, naacAccreditedFor } from '@/lib/seo/naac-dated'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { UNIVERSITIES, getUniversityById } from '@/lib/data'
@@ -145,7 +146,8 @@ export async function generateMetadata(
   // C00: Sharda keeps its pre-C00 count (lib/seo/spec-count-head-freeze.ts).
   // No invented default: an empty or missing list gets no count (C00 QA F3 and
   // C01 both dropped the old `|| 5`, which printed "5+" for them).
-  const specCount = META_MBA_SPEC_COUNT[u.id] ?? frozenMbaSpecCount(u.id) ?? (pd?.specs?.length || 0)
+  // Hub facts 2026-12-02: the spec-count floor (CUTN 4, Shiv Nadar 4, GLA 8) as in the schema below.
+  const specCount = META_MBA_SPEC_COUNT[u.id] ?? frozenMbaSpecCount(u.id) ?? headProgrammeSpecCount(u.id, 'MBA', pd?.specs?.length || 0)
   const specSeg = specCount > 0 ? `${specCount}+ specialisations` : ''
   const nirfLabel = nirfForProgramme(u, 'MBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
@@ -168,10 +170,13 @@ export async function generateMetadata(
   // our counsellor." where the body prints none. The DEB sentence goes first so
   // that clampDescription drops the fee line, not the gate, on a long meta.
   const debSentence = debApprovedSentence(u.id, 'UGC-DEB approved.', 'MBA')
+  // Hub facts 2026-12-02: the NAAC segment reads descView (O.P. Jindal's frozen title grade stays
+  // out of its meta) and dates a grade whose computed cycle passed (lib/seo/naac-dated.ts).
+  const descNaac = naacSegmentForDescription(u.id, descView(uReal)?.naac)
   const bodyPrintsFee = hubBodyPrintsFee(uReal, 'MBA')
   const baseDescription = feeTok
-    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees${specSeg ? `, ${specSeg}` : ''}${naacSegment(u.naac)}${nirfStr}. ${debSentence} See honest review, syllabus and placement data.`)
-    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}${specSeg ? `: ${specSeg}` : ''}${naacSegment(u.naac)}${nirfStr}. ${debSentence}${bodyPrintsFee ? '' : ' Fee on request from our counsellor.'}`)
+    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees${specSeg ? `, ${specSeg}` : ''}${descNaac}${nirfStr}. ${debSentence} See honest review, syllabus and placement data.`)
+    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}${specSeg ? `: ${specSeg}` : ''}${descNaac}${nirfStr}. ${debSentence}${bodyPrintsFee ? '' : ' Fee on request from our counsellor.'}`)
 
   const keywords = [
     `${u.name} online MBA fees`,
@@ -246,7 +251,7 @@ function MBAProgramSchema({
     // Spec-count precedence: C02 floor (DBU) first, then C01 partial list (SGT,
     // VGU: no count), then C00 head freeze (Sharda), then the live list.
     // integ QA 2026-12-02: closeSchemaSentence ends it with one full stop ("accredited.." before).
-    description: closeSchemaSentence(`${bodyDebBasis(u.id, 'MBA') ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${bodyDebBasis(u.id, 'MBA') ? ` ${bodyDebBasis(u.id, 'MBA')!.metaSentence}` : ''}${naacAccredited(u.naac)}${specCountBelowOfficial(u.id, 'MBA') ? ` ${headProgrammeSpecCount(u.id, 'MBA', pd.specs?.length || 0)}+ specialisations` : META_MBA_SPEC_COUNT[u.id] !== undefined ? '' : (frozenMbaSpecCount(u.id) ?? pd.specs?.length) ? ` ${frozenMbaSpecCount(u.id) ?? pd.specs?.length}+ specialisations` : ' No named specialisations'}${getProgramSchemaFeeFragment(u, 'MBA')}`),
+    description: closeSchemaSentence(`${bodyDebBasis(u.id, 'MBA') ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${bodyDebBasis(u.id, 'MBA') ? ` ${bodyDebBasis(u.id, 'MBA')!.metaSentence}` : ''}${naacAccreditedFor(u.id, u.naac)}${specCountBelowOfficial(u.id, 'MBA') ? ` ${headProgrammeSpecCount(u.id, 'MBA', pd.specs?.length || 0)}+ specialisations` : META_MBA_SPEC_COUNT[u.id] !== undefined ? '' : (frozenMbaSpecCount(u.id) ?? pd.specs?.length) ? ` ${frozenMbaSpecCount(u.id) ?? pd.specs?.length}+ specialisations` : ' No named specialisations'}${getProgramSchemaFeeFragment(u, 'MBA')}`),
     url: pageUrl,
     provider: {
       '@type': 'CollegeOrUniversity',

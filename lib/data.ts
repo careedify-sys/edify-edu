@@ -1152,7 +1152,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
-    tagline: 'Digital Marketing + Strategic Brand Management + Services Marketing + Sales & Distribution Management',
+    tagline: 'NAAC A++ accredited · UGC DEB approved online programs',
     description: 'UGC DEB approved online programs from Parul University. NAAC A++ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Marketing professionals targeting brand, digital & sales roles', 'MBA aspirants wanting Digital Marketing + Brand Mgmt combo'],
     notFor: ['Non-analytical backgrounds', 'Deep tech aspirants'],
@@ -1429,7 +1429,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     // MBA sweep C00 (2026-11-28): eligibility as printed on muonline.ac.in/courses/mba (audits/verify/mangalayatan-university-online-mba-2026-11-28.md row 6). No 50% floor is published.
     eligibility: '10+2 from a recognised board and a graduation degree from a recognised university (no minimum percentage published)',
     eligibilityPct: 0,
-    tagline: 'Negotiation & Counseling + Industrial Relations & Labour Enactments + Global HRM + Organization Development + Group and',
+    tagline: 'Online MBA in HR Management, Marketing Management, Operations Management and Finance Management',
     description: 'UGC DEB approved online programs from Mangalayatan University. NAAC A+ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['HR professionals targeting industrial relations, global HRM, OD and negotiation roles'],
     notFor: ['Deep tech/finance seekers', 'Non-HR backgrounds'],
@@ -1995,7 +1995,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
-    tagline: 'LOWEST FEES among all 3 Manipal MBA programs; ONLY Manipal MBA with Mandatory Dual',
+    tagline: 'MBA with Dual Specialization',
     description: 'UGC DEB approved online programs from Sikkim Manipal University. NAAC A+ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Students wanting the lowest-fee Manipal MBA', 'Those wanting dual expertise with Marketing as a mandatory specialisation', 'Healthcare professionals wanting MBA'],
     notFor: ['Students wanting highly specialised single-domain MBA', 'Those needing strongest NIRF ranking (MAHE or MUJ rank higher)'],
@@ -2305,7 +2305,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
-    tagline: 'Brand Management + Retail Management + International Marketing + IMC + Services Marketing',
+    tagline: 'NAAC A+ accredited · UGC DEB approved online programs',
     description: 'UGC DEB approved online programs from Yenepoya (Deemed to be University) – Online. NAAC A+ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Marketing professionals targeting brand, digital, IMC and international marketing roles'],
     notFor: ['Deep tech seekers', 'Pure finance aspirants'],
@@ -2691,7 +2691,6 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     region: 'West',
     nirf: 52,
     nirfMgt: 24,
-    nirfEng: 55,
     naac: 'A++',
     ugc: true,
     approvals: ['UGC DEB', 'NAAC A++', 'AICTE', 'WES Recognised'],
@@ -2994,7 +2993,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     eligibility: 'Bachelor\'s degree in any discipline from a recognised university or institution; graduates of professional programmes such as CA or ICWA are also eligible (no minimum percentage published)',
     eligibilityPct: 0,
     tagline: 'Triple Industry Certified MBA plan: two subjects taught by PwC India experts, plus PMI and Harvard certificates',
-    description: 'UGC DEB approved online programs from Chandigarh University (CU Online). NAAC A+ accredited. Valid for corporate hiring and higher education across India.',
+    description: 'UGC DEB approved online programs from Chandigarh University (CU Online). NAAC A+ (cycle 1, declared 09-09-2019); still on NAAC\'s 14-08-2025 list; check naac.gov.in. Valid for corporate hiring and higher education across India.',
     forWho: ['Graduates seeking management careers', 'working professionals wanting MBA without career break', 'CA/CS/CMA seeking MBA upgrade'],
     notFor: ['Those not meeting eligibility criteria', 'those requiring only on-campus experience', 'students needing highly personalized offline mentoring'],
     programs: ['MBA', 'MCA', 'BBA', 'BCA', 'MSc', 'MA'],
@@ -3174,13 +3173,16 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 110000,
-    feeMax: 110000,
+    // Question resolutions 2026-12-02 (audits/verify/question-resolutions-2026-12-02.md):
+    // MBA total ₹67,500 from https://iulonline.in/mba, read 2026-12-02: Total Fee ₹67,500 (₹17,000 per semester).
+    // Head held by MBA_HEAD_FROZEN_FEE_TOKEN (lib/seo/mba-fee-title-freeze.ts).
+    feeMin: 67500,
+    feeMax: 67500,
     emiFrom: 0,
     // MBA sweep C00 (2026-11-28): eligibility as printed on iulonline.in/mba (audits/verify/integral-university-online-mba-2026-11-28.md row 6). No 50% floor is published.
     eligibility: 'Bachelor\'s degree from a recognised university, or equivalent (no minimum percentage published)',
     eligibilityPct: 0,
-    tagline: 'Comprehensive curriculum with mandatory \\\"Summer',
+    tagline: 'NAAC A+ accredited · UGC DEB approved online programs',
     description: 'UGC DEB approved online programs from Integral University (Integral Online). NAAC A+ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
     notFor: ['Those needing on-campus experience', 'Students below minimum eligibility marks'],
@@ -3188,7 +3190,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programDetails: {
       'MBA': {
         specs: ['Finance', 'Human Resource Management', 'Marketing', { slug: 'retail-management', name: 'Retail Management' }, { slug: 'investment-management', name: 'Investment Management' }, { slug: 'information-system-management', name: 'Information System Management' }, { slug: 'international-business', name: 'International Business' }],
-        fees: '\u20b91.1L',
+        fees: '₹67,500',
         duration: '2 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
         avgSalary: '',
@@ -4029,8 +4031,11 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     govtRecognised: true,
     psuEligible: true,
     feeBreakdown: { bca: { list: 52875, listLabel: 'programme fee, whole programme', source: 'https://www.uni-mysore.in/online-bca-degree-program and BCA prospectus, read 2026-12-02' } },
-    feeMin: 60000,
-    feeMax: 200000,
+    // Question resolutions 2026-12-02 (audits/verify/question-resolutions-2026-12-02.md):
+    // MBA total ₹68,625 from https://www.uni-mysore.in/online-mba-degree-program, read 2026-12-02: Programme fee INR 68,625, total fee for the whole programme.
+    // Head held by MBA_HEAD_FROZEN_FEE_TOKEN (lib/seo/mba-fee-title-freeze.ts).
+    feeMin: 68625,
+    feeMax: 68625,
     emiFrom: 0,
     // C01: uni-mysore.in MBA page and FAQ, "3 years Graduation in any stream"; no minimum percentage printed.
     eligibility: '3-year graduation in any stream from a recognised university (no minimum percentage published)',
@@ -4050,7 +4055,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         // 92,625 and 2,02,940 with no label, under a "fee revision is currently in process"
         // banner. No page shows 1,60,000. C01 could not remove it: 'Not published' adds a rule 4c
         // suppression and check-fee-baseline may not rise (Q68, Q85). getExactFee is none for this row.
-        fees: '₹160K – ₹160K',
+        fees: '₹68,625',
         duration: '2 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
         avgSalary: '',
@@ -5133,8 +5138,13 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 60000,
-    feeMax: 200000,
+    // Question resolutions 2026-12-02 (audits/verify/question-resolutions-2026-12-02.md):
+    // MBA total ₹96,800 from https://cdoe.cuhimachal.ac.in/fees-structure, read 2026-12-02.
+    // Head held by MBA_HEAD_FROZEN_FEE_TOKEN (lib/seo/mba-fee-title-freeze.ts).
+    programFees: { mba: { fee: 96800 } },
+    feeBreakdown: { mba: { list: 96800, listLabel: 'total fee as published for the July 2025 session; ₹2,000 registration extra', source: 'https://cdoe.cuhimachal.ac.in/fees-structure, read 2026-12-02' } },
+    feeMin: 96800,
+    feeMax: 96800,
     emiFrom: 0,
     // C01: the MBA page asks for graduation in any stream from an institution recognised by UGC or
     // AICTE, and prints no percentage.
@@ -5152,7 +5162,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         // "only for July 2025 session", which is stale, so it is not set either. Rs 38,000 is HELD,
         // not removed: 'Not published' adds a rule 4c suppression and check-fee-baseline may not
         // rise (FIX-LOG C01, Q85).
-        fees: '₹38K – ₹38K',
+        fees: '₹96,800',
         duration: '2 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
         avgSalary: '',
@@ -6877,8 +6887,13 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 60000,
-    feeMax: 200000,
+    // Question resolutions 2026-12-02 (audits/verify/question-resolutions-2026-12-02.md):
+    // MBA total ₹1,21,400 from https://www.vistasonlineedu.in/online-mba, read 2026-12-02.
+    // Head held by MBA_HEAD_FROZEN_FEE_TOKEN (lib/seo/mba-fee-title-freeze.ts).
+    programFees: { mba: { fee: 121400 } },
+    feeBreakdown: { mba: { list: 121400, listLabel: 'total including exam fees (programme fee ₹1,04,000 plus exam fees ₹17,400)', source: 'https://www.vistasonlineedu.in/online-mba, read 2026-12-02' } },
+    feeMin: 121400,
+    feeMax: 121400,
     emiFrom: 0,
     // MBA eligibility as printed on the official programme page (audits/verify/vels-university-online-mba-2026-11-28.md).
     eligibility: "Bachelor's degree in any discipline from a recognised university or institution (no minimum percentage published)",
@@ -6891,7 +6906,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programDetails: {
       'MBA': {
         specs: ['Marketing Management', 'Finance', 'Human Resource Management'],
-        fees: '₹1,50,000',
+        fees: '₹1,21,400',
         duration: '2 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
         avgSalary: '',
@@ -7069,8 +7084,13 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 60000,
-    feeMax: 200000,
+    // Question resolutions 2026-12-02 (audits/verify/question-resolutions-2026-12-02.md):
+    // MBA total ₹10,50,000 from IIFT prospectus 2025-27 (audits/verify/iift-online-mba-2026-11-28.md row 2), read 2026-11-28.
+    // Head held by MBA_HEAD_FROZEN_FEE_TOKEN (lib/seo/mba-fee-title-freeze.ts).
+    programFees: { mba: { fee: 1050000 } },
+    feeBreakdown: { mba: { list: 1050000, listLabel: 'cumulative programme fee, including the ₹10,000 alumni fee', source: 'IIFT prospectus 2025-27 (audits/verify/iift-online-mba-2026-11-28.md row 2), read 2026-11-28' } },
+    feeMin: 1050000,
+    feeMax: 1050000,
     emiFrom: 0,
     // MBA eligibility as printed on the official programme page (audits/verify/iift-online-mba-2026-11-28.md).
     eligibility: "Recognised bachelor's degree of at least 3 years with minimum 50% marks (45% for SC, ST and PWD), and minimum one year of work experience",
@@ -7083,7 +7103,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programDetails: {
       'MBA': {
         specs: [{ slug: 'international-business', name: 'International Business' }],
-        fees: '₹60K – ₹200K',
+        fees: '₹10,50,000',
         duration: '2 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
         avgSalary: '',
@@ -7116,8 +7136,10 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
-    tagline: 'NAAC A+ accredited · check UGC-DEB entitlement before you apply',
-    description: 'MBA from Gujarat Technological University (GTU). NAAC A+ accredited. The UGC-DEB register has no GTU MBA entry for 2025-26 or 2026-27, so confirm the current entitlement with GTU before you apply.',
+    // Hub facts QA F1 (2026-12-02): UGC-DEB register row 12324 (deb.ugc.ac.in/Home/HEI_Prog_List, read
+    // 2026-12-02) lists GTU's online MBA (International Business) for the 2026-27 July session.
+    tagline: 'NAAC A+ accredited · UGC-DEB register lists its online MBA for 2026-27',
+    description: 'MBA from Gujarat Technological University (GTU). NAAC A+ accredited. The UGC-DEB register lists a GTU online MBA (International Business) for the 2026-27 July session.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
     notFor: ['Those needing on-campus experience', 'Students below minimum eligibility marks'],
     programs: ['MBA'],
@@ -7130,7 +7152,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         avgSalary: '',
         topCompanies: ['TCS', 'Infosys', 'Wipro', 'HDFC Bank'],
         internshipType: 'Industry project and virtual internship',
-        careerOutcome: 'MBA from Gujarat Technological University (GTU). Confirm its current UGC-DEB entitlement with GTU before you apply.',
+        careerOutcome: 'MBA in International Business from Gujarat Technological University (GTU), listed on the UGC-DEB register for the 2026-27 July online session.',
       }
     },
     color: '#2563EB',
@@ -7156,8 +7178,13 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 178000,
-    feeMax: 178000,
+    // Question resolutions 2026-12-02 (audits/verify/question-resolutions-2026-12-02.md):
+    // MBA total ₹2,09,000 from https://bitmesra.ac.in/print_Brochure_a/105/103, read 2026-12-02.
+    // Head held by MBA_HEAD_FROZEN_FEE_TOKEN (lib/seo/mba-fee-title-freeze.ts).
+    programFees: { mba: { fee: 209000 } },
+    feeBreakdown: { mba: { list: 209000, listLabel: 'approximate total expenditure, 2026 batch', source: 'https://bitmesra.ac.in/print_Brochure_a/105/103, read 2026-12-02' } },
+    feeMin: 209000,
+    feeMax: 209000,
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
@@ -7169,7 +7196,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programDetails: {
       'MBA': {
         specs: ['Finance', 'Marketing', 'Human Resource Management', { slug: 'business-analytics', name: 'Business Analytics' }],
-        fees: '\u20b91.78L',
+        fees: '₹2,09,000',
         duration: '2 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
         avgSalary: '',
@@ -7293,8 +7320,13 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 60000,
-    feeMax: 200000,
+    // Question resolutions 2026-12-02 (audits/verify/question-resolutions-2026-12-02.md):
+    // MBA total ₹1,01,000 from https://cutmonline.in/programme-detail/centurion-university/mba.html, read 2026-12-02.
+    // Head held by MBA_HEAD_FROZEN_FEE_TOKEN (lib/seo/mba-fee-title-freeze.ts).
+    programFees: { mba: { fee: 101000 } },
+    feeBreakdown: { mba: { list: 101000, listLabel: 'total course fee, including registration', source: 'https://cutmonline.in/programme-detail/centurion-university/mba.html, read 2026-12-02' } },
+    feeMin: 101000,
+    feeMax: 101000,
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
@@ -7307,7 +7339,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       
       'MBA': {
         specs: ['Business Analytics', 'Finance', 'Healthcare Management', 'Human Resource Management', 'Marketing', 'Pharmaceutical Management'],
-        fees: '₹140K – ₹140K',
+        fees: '₹1,01,000',
         duration: '2 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
         avgSalary: '',
@@ -7829,8 +7861,13 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 120000,
-    feeMax: 120000,
+    // Question resolutions 2026-12-02 (audits/verify/question-resolutions-2026-12-02.md):
+    // MBA total ₹2,00,000 from https://online.ifheindia.org/admissions, read 2026-12-02.
+    // Head held by MBA_HEAD_FROZEN_FEE_TOKEN (lib/seo/mba-fee-title-freeze.ts).
+    programFees: { mba: { fee: 200000 } },
+    feeBreakdown: { mba: { list: 200000, listLabel: 'total programme fee (admission ₹20,000 plus tuition ₹1,80,000); exam fee extra', source: 'https://online.ifheindia.org/admissions, read 2026-12-02' } },
+    feeMin: 200000,
+    feeMax: 200000,
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
@@ -7842,7 +7879,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programDetails: {
       'MBA': {
         specs: ['Finance', 'Human Resource Management', 'Marketing'],
-        fees: '\u20b91.2L',
+        fees: '₹2,00,000',
         duration: '2 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
         avgSalary: '',
@@ -7875,8 +7912,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
-    tagline: 'NAAC A accredited · check UGC-DEB entitlement before you apply',
-    description: 'MBA from Shiv Nadar University. NAAC A accredited. The UGC-DEB register lists its online MBA up to 2025-26 with no entry for 2026-27, so confirm the current entitlement before you apply.',
+    tagline: 'NAAC A (2019 cycle) · check UGC-DEB entitlement before you apply',
+    description: 'MBA from Shiv Nadar University. NAAC A (cycle 1, declared 26-11-2019); still on NAAC\'s 14-08-2025 list; check naac.gov.in. The UGC-DEB register lists its online MBA up to 2025-26 with no entry for 2026-27, so confirm the current entitlement before you apply.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
     notFor: ['Those needing on-campus experience', 'Students below minimum eligibility marks'],
     programs: ['MBA'],
@@ -8563,8 +8600,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     // jgu.edu.in links jguonline.edu.in as "Online" under Admissions. No UGC-DEB
     // register row after 2022-23. OP Jindal is on Rishi's major-university list
     // (28 Nov rule), so no DEB/mode gate, no warning note and no fee edit: the
-    // DEB doubt is listed for Rishi in QUESTIONS-FOR-RISHI.md. NAAC is
-    // untouched (Q42).
+    // DEB doubt is listed for Rishi in QUESTIONS-FOR-RISHI.md. NAAC grade
+    // dropped 2026-12-02 (see naac below).
     officialUrl: 'https://jguonline.edu.in',
     logo: '/logos/university_logos/op-jindal-global-university-online.webp',
     name: 'O.P. Jindal Global University Online',
@@ -8573,10 +8610,12 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     state: 'Haryana',
     region: 'North',
     nirf: 999,
-    naac: 'A',
+    // Hub facts 2026-12-02: NAAC grade dropped. NAAC's list (as on 14-08-2025) has no row for
+    // O.P. Jindal Global University (the A row is O.P. Jindal University, Raigarh); Supabase has none.
+    naac: '',
     highlightExtra: '1-Year MBA',
     ugc: true,
-    approvals: ['UGC Recognised', 'NAAC A', 'Institution of Eminence (MoE)', 'AACSB (Business School)', 'QS 5 Star'],
+    approvals: ['UGC Recognised', 'Institution of Eminence (MoE)', 'AACSB (Business School)', 'QS 5 Star'],
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
@@ -8585,7 +8624,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
-    tagline: '1-year fully online MBA from an Institution of Eminence with an AACSB-accredited business school. NAAC A grade.',
+    tagline: '1-year fully online MBA from an Institution of Eminence with an AACSB-accredited business school.',
     description: 'O.P. Jindal Global University (JGU), Sonipat. Institution of Eminence declared by Ministry of Education. Its business school, Jindal Global Business School, is AACSB accredited. Runs a 1-year fully online MBA. QS 5 Star rated.',
     forWho: ['Working professionals seeking accelerated 1-year MBA', 'Career switchers wanting an AACSB-accredited business school', 'Entrepreneurs wanting globally recognised MBA fast'],
     notFor: ['Those wanting traditional 2-year MBA pace', 'Students needing campus placement drives'],
@@ -8730,7 +8769,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     eligibility: '50% in graduation',
     eligibilityPct: 50,
     tagline: 'Madhya Pradesh university with online programs',
-    description: 'Devi Ahilya Vishwavidyalaya offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A+ accredited.',
+    description: 'Devi Ahilya Vishwavidyalaya offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A+ (cycle 4, declared 26-11-2019); still on NAAC\'s 14-08-2025 list; check naac.gov.in.',
     forWho: ['Working professionals wanting a recognised degree', 'Students in Indore and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
     notFor: ['Students needing premium B-school brand', 'Those needing IIM-level placement support'],
     programs: ['MA', 'MBA'],
@@ -9282,7 +9321,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     eligibility: '50% in graduation',
     eligibilityPct: 50,
     tagline: 'Uttar Pradesh university with online programs',
-    description: 'Dayalbagh Educational Institute offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A+ accredited.',
+    description: 'Dayalbagh Educational Institute offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A+ (cycle 3, declared 09-08-2019); still on NAAC\'s 14-08-2025 list; check naac.gov.in.',
     forWho: ['Working professionals wanting a recognised degree', 'Students in Lucknow and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
     notFor: ['Students needing premium B-school brand', 'Those needing IIM-level placement support'],
     programs: ['BA', 'B.Com', 'BBA', 'MA', 'M.Com'],
@@ -11218,7 +11257,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     state: 'Gujarat',
     region: 'West',
     nirf: 999,
-    naac: '',
+    // Q-PE1 (question resolutions 2026-12-02): NAAC list as on 14-08-2025, r109, A, cycle 1, CGPA 3.18, declared 06-06-2025.
+    naac: 'A',
     ugc: true,
     approvals: ['UGC DEB'],
     uniType: 'private',
@@ -11453,7 +11493,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     state: 'Uttar Pradesh',
     region: 'North',
     nirf: 999,
-    naac: '',
+    // Q-PE1 (question resolutions 2026-12-02): NAAC list as on 14-08-2025, r469, A+, cycle 1, CGPA 3.48, declared 23-01-2025.
+    naac: 'A+',
     ugc: true,
     approvals: ['UGC DEB'],
     uniType: 'private',

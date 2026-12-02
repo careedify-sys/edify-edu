@@ -19,10 +19,13 @@
 | 10 | Classes | Not on record | "Live Lectures on Saturday & Sunday"; "Live & Recorded Lectures" | https://manavrachnaonline.com/online-mba/ | 2026-11-28 | FOUND | MISSING ON OUR SITE |
 | 11 | Specialisations | 3: Marketing, Finance, Human Resource Management | 11: Digital Marketing and E-Commerce; Business Intelligence & Analytics; Health-Care Management; Finance; International Business; Human Resources; Logistics and Supply Chain; Aviation Management; Operation Management; Marketing; Event & Media Management (a menu link says "With 10 Specialization") | same | 2026-11-28 | FOUND | DIFFERS (8 missing on our site) |
 | 12 | Intake | Not on record | "Admission Open For Jan 2027" | same | 2026-11-28 | FOUND | MISSING ON OUR SITE |
-| 13 | UGC-DEB 2026-27 | approvals 'UGC DEB'; ugc true | **No MRIIRS row (any mode) in 2025-26 or 2026-27.** Latest MBA row: 2024-25, "Online (Entitled)", MANAV RACHNA INTERNATIONAL INSTITUTE OF RESEARCH & STUDIES, MASTER OF BUSINESS ADMINISTRATION | https://deb.ugc.ac.in/Home/HEI_Prog_List | 2026-11-28 | NOT FOUND | DIFFERS (not on the 2026-27 register; see memory note: absence has several meanings, so this needs a check before any "not entitled" claim) |
+| 13 | **[CORRECTED 2026-12-02, see note below the table]** UGC-DEB 2026-27 | approvals 'UGC DEB'; ugc true | **No MRIIRS row (any mode) in 2025-26 or 2026-27.** Latest MBA row: 2024-25, "Online (Entitled)", MANAV RACHNA INTERNATIONAL INSTITUTE OF RESEARCH & STUDIES, MASTER OF BUSINESS ADMINISTRATION | https://deb.ugc.ac.in/Home/HEI_Prog_List | 2026-11-28 | NOT FOUND | DIFFERS (not on the 2026-27 register; see memory note: absence has several meanings, so this needs a check before any "not entitled" claim) |
 | 14 | NAAC | naac 'A++' | Manav Rachna International Institute of Research and Studies: A++, cycle 2, CGPA 3.53, declared 20-02-2023 (xlsx row 144). Manav Rachna University is a separate row 140: A, 3.03, 22-06-2024 | NAAC xlsx as on 14-08-2025 | 2026-11-28 | FOUND | MATCH (for MRIIRS) |
 | 15 | NIRF | nirf 96; approvals 'NIRF #96 (University)' | nirfindia.org 403 | https://www.nirfindia.org/Rankings/2025/UniversityRanking.html | 2026-11-28 | BLOCKED | UNCLEAR |
 | 16 | City | city '' | NAAC: Sector-43, Aravali Hills, Faridabad, Haryana | NAAC xlsx row 144 | 2026-11-28 | FOUND | MISSING ON OUR SITE |
+
+
+> **Correction 2026-12-02 (row 13):** wrong. The register spells the institute "ManavRachna International Institute of Research & Studies" and the 28 Nov name filter missed it. Row 12369 is a 2026-27, July, Online(OL) MASTER OF BUSINESS ADMINISTRATION entry (https://deb.ugc.ac.in/Home/HEI_Prog_List, read 2026-12-02). MRIIRS **is** on the 2026-27 register for an online MBA. Source: audits/verify/question-resolutions-2026-12-02.md, Q-C00-1.
 
 **Counts (first word of the verdict column):** MATCH 3 · DIFFERS 5 (rows 3, 6, 8, 11, 13) · MISSING ON OUR SITE 6 (rows 1, 4, 5, 10, 12, 16) · UNCLEAR 2 (rows 2, 15)
 

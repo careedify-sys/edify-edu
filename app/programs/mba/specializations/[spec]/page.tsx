@@ -296,6 +296,12 @@ export function generateStaticParams() {
 // Head-count floors from title freezes. See the note in generateMetadata.
 const SPEC_TITLE_COUNT_FLOOR: Readonly<Record<string, number>> = {
   'business-analytics': 31,
+  // Hub facts 2026-12-02: CU's "Fintech" left data-slim because onlinecu.in/online-mba.php lists
+  // 25 MBA specialisations without it. CU still runs a separate online MBA FinTech programme
+  // (https://www.onlinecu.in/online-mba-fintech.php, read 2026-12-02), so 7 universities do
+  // offer an online MBA FinTech and the title's "7+" stays true; same basis as the Business
+  // Analytics 31 (VIT).
+  'fintech': 7,
 }
 
 // ── Metadata ─────────────────────────────────────────────────────────────────

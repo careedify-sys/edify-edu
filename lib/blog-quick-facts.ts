@@ -398,7 +398,7 @@ export const BLOG_QUICK_FACTS: Record<string, { label: string; value: string; gr
     { label: 'Amity NIRF Mgt',    value: '#49' },
     { label: 'MUJ NIRF Mgt',      value: '#81' },
     { label: 'Amity Specs',       value: '19' },
-    { label: 'MUJ Specs',         value: '13' },
+    { label: 'MUJ Specs',         value: '14' },
     { label: 'UGC-DEB (Both)',    value: 'Yes', green: true },
   ],
   'online-mba-business-analysts-india-2026': [

@@ -1,6 +1,7 @@
 // UniProgramBody.tsx — full 21-section template for uni×program pages (MBA, BBA, BCA, MCA)
 // Server component; embeds client sub-components where needed.
-import { specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
+import { specCountBelowOfficial, officialSpecNames } from '@/lib/seo/spec-count-floor'
+import { naacDatedGrade } from '@/lib/seo/naac-dated'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
 import { ChevronRight } from 'lucide-react'
@@ -255,7 +256,10 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
         : `Yes. ${cleanName} is UGC-DEB approved. UGC-DEB approved online degrees are recognised as equivalent to on-campus degrees for higher education and government recruitment.` },
     ...(specs.length ? [{ q: `What specialisations does ${cleanName} offer in ${program}?`,
       // MBA C02 F1: where our list is shorter than the university's, print no count.
-      a: specCountBelowOfficial(u.id, program)
+      // Hub facts 2026-12-02: the official list where a verify sheet names it (lib/seo/spec-count-floor.ts).
+      a: officialSpecNames(u.id, program)
+        ? `${officialSpecNames(u.id, program)!.length} specialisations: ${formatSpecList([...officialSpecNames(u.id, program)!])}.`
+        : specCountBelowOfficial(u.id, program)
         ? `Specialisations with a page on edifyedu.in: ${formatSpecList(specs)}. ${cleanName} lists more, so confirm the current list with the university.`
         // C01 QA round 3: a partial MBA list (lib/seo/meta-freeze.ts) prints no count.
         : program === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined
@@ -266,7 +270,12 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
         ? `At least ${frozenMbaSpecCount(u.id)}. edifyedu.in holds these: ${formatSpecList(specs)}. Confirm the full list with our counsellor.`
         : `${specs.length} specialisation${specs.length === 1 ? '' : 's'}: ${formatSpecList(specs)}.` }] : []),
     { q: `Is ${cleanName} NAAC accredited?`,
-      a: u.naac ? `Yes. ${cleanName} holds NAAC ${u.naac} accreditation${nirfSuffix}.` : `${cleanName} is UGC-DEB entitled for online delivery. No NAAC grade is published on this page yet, so confirm the current grade at naac.gov.in.` },
+      // Hub facts 2026-12-02: dated wording where our computed cycle date has passed (lib/seo/naac-dated.ts).
+      a: u.naac && naacDatedGrade(u.id, u.naac) ? `${cleanName} was graded NAAC ${naacDatedGrade(u.id, u.naac)}.${nirfLabel ? ` It holds a ${nirfLabel} rank.` : ''}` : u.naac ? `Yes. ${cleanName} holds NAAC ${u.naac} accreditation${nirfSuffix}.` // Hub facts QA R2 (2026-12-03): the no-grade answer claimed DEB entitlement even where
+      // the body gate says otherwise (O.P. Jindal's MBA: register row 1963, 2021-22 only). Where
+      // bodyDebBasis holds, it uses the neutral wording of UniSpecBody's NAAC answer.
+      : bodyDebBasis(u.id, program) ? `No NAAC grade is published on this page yet. Check the current grade at naac.gov.in.`
+      : `${cleanName} is UGC-DEB entitled for online delivery. No NAAC grade is published on this page yet, so confirm the current grade at naac.gov.in.` },
     // B3 batch 2: non-MBA pages printed the MBA rule (u.eligibility). They now
     // print a programme-level rule or drop the question.
     ...(program === 'MBA'
