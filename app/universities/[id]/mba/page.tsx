@@ -142,7 +142,6 @@ export async function generateMetadata(
   const specSeg = specCount > 0 ? `${specCount}+ specialisations` : ''
   const nirfLabel = nirfForProgramme(u, 'MBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
-  const feelessLead = [specSeg, naacSegment(u.naac).replace(/^, /, ''), nirfLabel].filter(Boolean).join(', ')
   // Sprint 1 FIX 2: fee comes from getDisplayFee (one canonical source).
   // When feeTok === false the fee is suppressed everywhere; user sees
   // "Fee structure verified by our counsellor" and the lead CTA instead.
@@ -155,7 +154,7 @@ export async function generateMetadata(
     : clampTitle(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${naacPhrase(u.naac, "UGC-DEB Entitled")} [Review] | edifyedu.in`))
   const baseDescription = feeTok
     ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees${specSeg ? `, ${specSeg}` : ''}${naacSegment(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} See honest review, syllabus and placement data.`)
-    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}${feelessLead ? `: ${feelessLead}` : ''}. Fee structure verified by our counsellor. ${debApprovedSentence(u.id)}`)
+    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}${specSeg ? `: ${specSeg}` : ''}${naacSegment(u.naac)}${nirfStr}. Fee structure verified by our counsellor. ${debApprovedSentence(u.id)}`)
 
   const keywords = [
     `${u.name} online MBA fees`,

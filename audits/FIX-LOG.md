@@ -770,6 +770,12 @@ All read 2026-11-28. Left as they are under Rishi's 28 Nov rule.
 | Manav Rachna | pd.fees 160K; feeMin/feeMax placeholder; emiFrom 2,500 | Lump sum Rs 1,35,000; Rs 40,000 per sem; Rs 75,000 per year; EMI from Rs 7,500 | https://manavrachnaonline.com/online-mba/ |
 | Sharda | no foreign-national fee shown | Foreign nationals: total USD 2,400, USD 600 per sem, USD 1,200 per year | https://shardaonline.ai/programs/sharda/mba/ |
 
+### Merge into integ/2026-11-28 (2026-12-02)
+
+- **Spec-count freezes combined:** C01's META_MBA_SPEC_COUNT (SGT, VGU partial lists, no count shown in body or JSON-LD) takes precedence over C00's frozenMbaSpecCount (Sharda MBA 6, profile 15). No university is in both maps. Why: each freeze keeps a meta that was true on origin/main, and neither may print a count that our list cannot back.
+- **Fee-less MBA description:** C00's `feelessLead` wording ("MBA 2026: NAAC A++" when no count prints) was dropped in the merge and integ's wording kept ("MBA 2026, NAAC A++"). Why: it changed only the MM University hub meta (a C01 page), and none of C00's intended description changes used it. Metas stay byte-identical unless a false fact is replaced.
+- **Specialisation FAQ:** a listed spec array prints the list; an empty array keeps C01's "does not publish ... could verify" answer; a missing list keeps C00's "edifyedu.in holds no named specialisation" answer. No stock list in either case.
+
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
 
 - **Why:** OPERATING-PLAN B4 asks for total fee, eligibility and exam mode, each with its date, above the fold on the top 10
