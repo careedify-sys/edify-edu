@@ -1,5 +1,37 @@
 # Fix log
 
+## 2026-12-02 · Profile enrichment QA rerun 5: gate tuning (branch feat/profile-enrichment, not pushed)
+
+- **Why:** QA rerun 5 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun5.md) failed on the gate alone. The data was
+  clean and nothing false rendered. Several rules from rounds 6 and 7 rejected ordinary copy:
+  - bare "highest" ("highest qualification");
+  - case-insensitive "rated [A-D]" with no closing boundary ("rated by learners");
+  - bare "most ... completed" ("Most learners completed the MBA");
+  - the squashed "shiksha" ("Rayat Shikshan Sanstha", "Uchch Shiksha Vibhag");
+  - "samarthedu" (IGNOU's Samarth platform);
+  - "records for" ("records for exams");
+  - a squash that crossed a full stop ("careers. 360-degree").
+  Some claims also passed: "Secured 5th position", "Rated 4.5 stars", "world record holder", "record-breaking".
+- **Gate (lib/university-profiles.ts), gate only, no data change:**
+  - "highest" fails only before rated, ranked, number, placement or package.
+  - Letter grades are now case-sensitive with a closing boundary. A lower-case grade fails only with a plus ("rated a+"),
+    so the earlier self-test case still holds.
+  - New rules: "rated 4.5 stars", "out of" and "/" ratings; a score such as 4.5 out of 5 or 4.2/5, whoever gives it;
+    secured, bagged, achieved or got plus an ordinal position.
+  - Records: the bare "most ... completed" form is dropped. "(for) the most ... completed" and "most ... completed in a
+    day" still fail. Added world record, record-breaking, record holder and record-setting. "Record for" is now singular
+    only.
+  - Shiksha: the brand is matched as the whole word "shiksha" (or shiksha.com) on the unsquashed text, and "uchch" is
+    added to the carve-out. "samarthedu" now fails only when joined, like the three generic names. The squash runs per
+    sentence.
+  - The "No. 1" exemption covers assignment, lab and case study. "No. 1" followed by an institution or choice noun
+    ("Term No 1 online university") fails regardless.
+  - "award-winning" fails as a superlative. Christ's award item does not use that phrase and still passes.
+- **Tests:** every rerun-5 and inj6 row was added to the self-test, both must-fail and must-pass, and the SamarthEdu
+  spaced form became samarth-edu. Self-test: 273 defects, 68 controls. 103 files clean. inj3 100/0, inj4 85/0,
+  inj5 87/0 and inj6 70/0 wrong. End-to-end on silver-oak: "Rayat Shikshan Sanstha" exits 0 and "Secured 5th position"
+  exits 1; the file was restored.
+
 ## 2026-12-02 · Profile enrichment QA round 7: record claims (branch feat/profile-enrichment, not pushed)
 
 - **Why:** the Hindustan profile carried "University holds an International Book of Records entry for most online

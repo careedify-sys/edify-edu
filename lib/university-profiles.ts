@@ -131,28 +131,52 @@ const RANK_RE = /\b(QS|THE|AACSB|WASC|AMBA|EQUIS|NIRF|ICARE|ACBSP|IACBE|WES|Outl
 // I.o.E., #1, #1st, No.1st, no1, number-1. Any leftover "eminence" fails too.
 // "No. 1" / "No 1" after a syllabus noun ("Paper No. 1", "Module No 1") is a
 // numbering, not a claim (QA rerun 4); everywhere else it still fails.
-const RANK_CI_RE = /india[\s-]*today|institutions?[\s-]+of[\s-]+eminence|\bI[\s.-]?o[\s.-]?E\b|\beminence\b|(?:#|\bnumber)[\s-]*1(?:st)?\b|(?<!\b(?:paper|module|unit|course|semester|sem|term|part|section|block|volume)\s+)\bno\.?[\s-]*1(?:st)?\b/i
+// QA rerun 5 added assignment, lab and case study to the numbering nouns.
+const RANK_CI_RE = /india[\s-]*today|institutions?[\s-]+of[\s-]+eminence|\bI[\s.-]?o[\s.-]?E\b|\beminence\b|(?:#|\bnumber)[\s-]*1(?:st)?\b|(?<!\b(?:paper|module|unit|course|semester|sem|term|part|section|block|volume|assignment|lab|case[\s-]+study)\s+)\bno\.?[\s-]*1(?:st)?\b/i
+// The numbering exemption never covers "No. 1" followed by an institution or
+// choice noun: "Term No 1 online university" is still a claim (QA rerun 5).
+const NO1_CLAIM_RE = /\bno\.?[\s-]*1(?:st)?\s+(?:(?:online|private|state|deemed|central)\s+)*(?:universit(?:y|ies)|institutes?|institutions?|colleges?|schools?|b-schools?|choice|providers?|destination|brand)\b/i
 // Placement and rating claims with no "rank" word (QA rerun 4): "Placed 12th",
-// "positioned 3rd", "ranked 5th", "Rated AAA", "rated A+", in any case.
-const PLACED_RATED_RE = /\b(?:placed|positioned|ranked)\s+\d+(?:st|nd|rd|th)\b|\brated\s+[A-D]{1,3}\+*/i
+// "positioned 3rd", "ranked 5th", "Rated 4.5 stars", "secured 5th position".
+const PLACED_RATED_RE = /\b(?:placed|positioned|ranked)\s+\d+(?:st|nd|rd|th)\b|\brated\s+\d(?:\.\d)?\s*(?:stars?|out\s+of|\/)|\b(?:secured|bagged|achieved|got)\s+(?:the\s+)?\d+(?:st|nd|rd|th)\s+(?:position|place|spot|rank)\b/i
+// Letter grades (QA rerun 5): upper-case grade with a closing boundary, so
+// "rated by learners" passes but "Rated AAA" and "RATED A++" fail. A lower-case
+// grade fails only with a plus ("rated a+"), which no English word forms.
+const RATED_GRADE_RE = /\b(?:rated|Rated|RATED)\s+[A-D]{1,3}\+*(?![a-z])/
+const RATED_GRADE_PLUS_RE = /\brated\s+[a-d]{1,3}\++/i
+// A score out of 5 or 10 is a rating claim whoever gives it: "rates the MBA
+// 4.5 out of 5", "4.2/5".
+const SCORE_RE = /\b\d\.\d\s*(?:out\s+of|\/)\s*(?:5|10)\b|\b[1-5]\s*(?:out\s+of|\/)\s*5\b/i
 // CLAUDE.md competitor blacklist: never cited, never named, in rendered text.
 // Matched on a squashed copy (lower case, no spaces, hyphens or dots), so
 // "College Dekho", "college-dekho" and "CollegeDekho" all fail. "Shiksha" is
 // also an ordinary Hindi word, so named Hindi phrases that contain it (a
 // university's own "Panchmukhi Shiksha" concept, government schemes) are
 // removed before the squash; the brand on its own still fails.
-const COMPETITORS = ['collegevidya', 'shiksha', 'careers360', 'jaroeducation', 'padhaao', 'admissiondiy', 'samarthedu', 'kollegeapply', 'pwmedharthi', 'distanceeducation360', 'collegedekho']
-// Three names are ordinary English phrases when spaced ("online universities",
-// "distance education school", "MBA distance education"). Squashing the spaces
-// would block legitimate copy, so these match only when written joined, or
-// joined by a hyphen, dot or underscore (the brand and domain forms).
-const COMPETITOR_PHRASE_NAMES = ['distanceeducationschool', 'mbadistanceeducation', 'onlineuniversities']
-const SHIKSHA_PHRASE_RE = /\b(?:panch[\s-]*mukhi|samagra|rashtriya|uchchatar)\s+shiksha\b|\bshiksha\s+(?:mantralaya|abhiyan|niti)\b/gi
+// The squash runs per sentence, so it never joins words across a full stop
+// ("management careers. 360-degree feedback", QA rerun 5).
+const COMPETITORS = ['collegevidya', 'careers360', 'jaroeducation', 'padhaao', 'admissiondiy', 'kollegeapply', 'pwmedharthi', 'distanceeducation360', 'collegedekho']
+// Four names are ordinary words when spaced ("online universities",
+// "distance education school", "MBA distance education", IGNOU's "Samarth
+// edu" platform). Squashing the spaces would block legitimate copy, so these
+// match only when written joined, or joined by a hyphen, dot or underscore
+// (the brand and domain forms).
+const COMPETITOR_PHRASE_NAMES = ['distanceeducationschool', 'mbadistanceeducation', 'onlineuniversities', 'samarthedu']
+// "Shiksha" is matched as a whole word on the unsquashed text (QA rerun 5), so
+// "Shikshan" (Rayat Shikshan Sanstha, Lok Shikshan Mandal) passes. Named Hindi
+// phrases that contain it are removed first; the brand on its own still fails.
+const SHIKSHA_BRAND_RE = /\bshiksha(?:\.com)?\b/
+const SHIKSHA_PHRASE_RE = /\b(?:panch[\s-]*mukhi|samagra|rashtriya|uchchatar|uchch)\s+shiksha\b|\bshiksha\s+(?:mantralaya|abhiyan|niti)\b/gi
 function competitorNamed(t: string): string | null {
   const lower = t.replace(SHIKSHA_PHRASE_RE, ' ').toLowerCase()
-  const squashed = lower.replace(/[\s.\-_]/g, '')
-  const joined = lower.replace(/[.\-_]/g, '')
-  return COMPETITORS.find(c => squashed.includes(c)) ?? COMPETITOR_PHRASE_NAMES.find(c => joined.includes(c)) ?? null
+  if (SHIKSHA_BRAND_RE.test(lower)) return 'shiksha'
+  for (const sentence of lower.split(/[.!?;]\s+/)) {
+    const squashed = sentence.replace(/[\s.\-_]/g, '')
+    const joined = sentence.replace(/[.\-_]/g, '')
+    const hit = COMPETITORS.find(c => squashed.includes(c)) ?? COMPETITOR_PHRASE_NAMES.find(c => joined.includes(c))
+    if (hit) return hit
+  }
+  return null
 }
 // One university's legal name contains "Institution of Eminence". The portal
 // uses it as a name (ace.snu.edu.in, checked 2026-12-02). The mask applies
@@ -189,11 +213,16 @@ const ACCREDITED_RE = /\baccredit(?:ed|ation|s)?\b/i
 const TOP_BEST_RE = /\b(?:top(?![\s-]?up\b)|best)\b/i
 // "Leading", "renowned" style superlatives. "leading to" (a degree) is a route,
 // not praise; "1st semester" is a term, but "1st choice" is a claim.
-const SUPERLATIVE_RE = /\b(?:leading(?!\s+to\b)|renowned|eminent|prestigious|reputed|premier|world[\s-]?class|finest|foremost|acclaimed|esteemed|elite|unparalleled|unmatched|coveted|largest|pioneer(?:s|ing)?|number[\s-]+one|numero[\s-]+uno|(?:1st|first)[\s-]+choice|biggest|greatest|highest|most[\s-]+trusted|unrivall?ed|second[\s-]+to[\s-]+none)\b/i
+const SUPERLATIVE_RE = /\b(?:leading(?!\s+to\b)|renowned|eminent|prestigious|reputed|premier|world[\s-]?class|finest|foremost|acclaimed|esteemed|elite|unparalleled|unmatched|coveted|largest|pioneer(?:s|ing)?|number[\s-]+one|numero[\s-]+uno|(?:1st|first)[\s-]+choice|biggest|greatest|highest[\s-]+(?:rated|ranked|number|placement|package)|most[\s-]+trusted|unrivall?ed|second[\s-]+to[\s-]+none|award[\s-]+winning)\b/i
+// "highest" alone is ordinary copy ("highest qualification", "highest marks"),
+// so only the claim forms above fail (QA rerun 5).
 // Record claims are superlatives even when attributed (QA round 7, Hindustan
 // "International Book of Records entry for most online lessons completed").
-// "recorded lectures" must stay legal, so "record" only fails before "for".
-const RECORD_CLAIM_RE = /\bbook[\s-]+of[\s-]+records?\b|\b(?:limca|guinness)\b|\brecords?[\s-]+for\b|\bmost[\s-]+(?:[a-z]+[\s-]+){1,4}completed\b/i
+// "recorded lectures" and "records for exams" stay legal, so "record" fails
+// only as "record for" or a named record form. "Most learners completed the
+// MBA" is a plain statement; "(for) the most ... completed" and "most ...
+// completed in a day" are record claims (QA rerun 5).
+const RECORD_CLAIM_RE = /\bbook[\s-]+of[\s-]+records?\b|\b(?:limca|guinness)\b|\brecord[\s-]+for\b|\bworld[\s-]+records?\b|\brecord[\s-]+(?:breaking|breaker|holders?|holding|setting|setter)\b|\b(?:the|for)\s+most\s+(?:[a-z]+[\s-]+){1,4}completed\b|\bmost\s+(?:[a-z]+[\s-]+){1,4}completed\s+(?:in\s+(?:a|an|one|a\s+single)\s+(?:day|week|month|year|hour|session|semester)|ever)\b/i
 // A NAAC sentence may credit NAAC only. Captured tokens count as a second
 // accreditor only when they look like a body: an all-caps acronym, or a phrase
 // with a body noun. "Karnataka", "JAIN runs" and "the University Grants
@@ -271,7 +300,7 @@ function textProblem(raw: string, confirmedRow = false): string | null {
   if (EM_DASH_RE.test(t)) return 'contains an em dash'
   if (FILLER_RE.test(t)) return 'contains a house-style filler word'
   const unmasked = maskLegalName(t)
-  if (RANK_RE.test(unmasked) || RANK_CI_RE.test(unmasked) || PLACED_RATED_RE.test(unmasked)) return 'mentions a ranking or an accreditor (QS, THE, AACSB, NIRF, IoE, WES, India Today, rank, No. 1, placed 12th, rated A+ ...)'
+  if (RANK_RE.test(unmasked) || RANK_CI_RE.test(unmasked) || NO1_CLAIM_RE.test(unmasked) || PLACED_RATED_RE.test(unmasked) || RATED_GRADE_RE.test(unmasked) || RATED_GRADE_PLUS_RE.test(unmasked) || SCORE_RE.test(unmasked)) return 'mentions a ranking or an accreditor (QS, THE, AACSB, NIRF, IoE, WES, India Today, rank, No. 1, placed 12th, rated A+ ...)'
   const competitor = competitorNamed(t)
   if (competitor) return `names a blacklisted competitor (${competitor})`
   for (const r of ACCREDITOR_RULES) {
