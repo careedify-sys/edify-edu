@@ -41466,7 +41466,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
   },
   {
     slug: 'online-mba-uttar-pradesh-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'Best Online MBA Universities in Uttar Pradesh 2026',
     h1Title: 'Best Online MBA in Uttar Pradesh: 14 Universities Compared',
     seoTitle: 'Best Online MBA in UP 2026: 14 Universities, Fees ₹28K to ₹5L | edifyedu.in',
@@ -42376,7 +42376,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
   {
     slug: 'online-mba-karnataka-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'Best Online MBA Universities in Karnataka 2026',
     h1Title: 'Best Online MBA in Karnataka: 12 Universities Compared',
     seoTitle: 'Best Online MBA in Karnataka 2026: 12 Universities Compared',
@@ -42647,7 +42647,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
   },
   {
     slug: 'online-mba-northeast-india-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'Best Online MBA Universities in Northeast India 2026',
     h1Title: 'Best Online MBA in Northeast India: 4 Universities Across 3 States Compared',
     seoTitle: 'Best Online MBA in NE India 2026: 4 Unis, Fees ₹54K to ₹1.20L | edifyedu.in',
