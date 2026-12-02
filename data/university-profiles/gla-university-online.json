@@ -1,0 +1,352 @@
+{
+  "id": "gla-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.gla.ac.in/",
+  "onlinePortal": "https://glaonline.com/",
+  "portalOfficialEvidence": "glaonline.com is linked from https://www.gla.ac.in/ (recorded in audits/verify/gla-university-online-mba-2026-11-28.md). The portal carries the Chancellor's and Vice Chancellor's messages.",
+  "established": null,
+  "type": {
+    "value": "Private University",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Mathura",
+    "state": "Uttar Pradesh",
+    "source": "https://glaonline.com/about-us/overview"
+  },
+  "leadership": [
+    {
+      "name": "Narayan Das Agrawal",
+      "designation": "Chancellor",
+      "source": "https://glaonline.com/about-us/leadership/chancellor"
+    },
+    {
+      "name": "Prof. (Dr.) Anup Kumar Gupta",
+      "designation": "Vice Chancellor",
+      "source": "https://glaonline.com/about-us/leadership/vice-chancellor"
+    },
+    {
+      "name": "Prof. (Dr.) Suresh C. Joshi",
+      "designation": "Director, GLA Online (Ph.D., Texas A&M University; Fulbright Scholar)",
+      "source": "https://glaonline.com/about-us/leadership/director"
+    },
+    {
+      "name": "Neeraj Agrawal",
+      "designation": "CEO",
+      "source": "https://glaonline.com/about-us/leadership/ceo"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "The MBA includes live faculty-led sessions.",
+      "excerpt": "live faculty-led sessions",
+      "source": "https://glaonline.com/program/online-mba"
+    },
+    {
+      "claim": "Quizzes and formative assessments are delivered through the LMS; exam notices are posted on the LMS notice board.",
+      "excerpt": "Formative assessments and quizzes are shared through the Learning Management System (LMS)",
+      "source": "https://glaonline.com/admission/evaluation-system"
+    },
+    {
+      "claim": "Each course is graded 70% term-end exam and 30% internal assessment, on a ten-point relative grading scale.",
+      "excerpt": "Term-End Examination: 70% weightage Internal Assessment: 30% weightage",
+      "source": "https://glaonline.com/admission/evaluation-system"
+    },
+    {
+      "claim": "Learners need at least 75% participation in academic activities to sit end-semester exams.",
+      "excerpt": "minimum of 75% participation in all academic activities",
+      "source": "https://glaonline.com/faq"
+    },
+    {
+      "claim": "MBA learning includes case studies, simulations and capstone projects.",
+      "excerpt": "case studies, real-world simulations, and capstone projects",
+      "source": "https://glaonline.com/program/online-mba"
+    },
+    {
+      "claim": "The portal runs mentor masterclass sessions with named industry speakers (Meet the Masters).",
+      "excerpt": "Meet the Masters",
+      "source": "https://glaonline.com/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "The MBA page offers placement support, career counselling and mentorship (support, not a guarantee).",
+      "excerpt": "Get placement support, career counseling, and mentorship",
+      "kind": "service",
+      "source": "https://glaonline.com/program/online-mba"
+    },
+    {
+      "claim": "The MBA FAQ lists placement guidance, mentorship and networking opportunities.",
+      "excerpt": "placement guidance, mentorship, and networking opportunities",
+      "kind": "service",
+      "source": "https://glaonline.com/program/online-mba"
+    },
+    {
+      "claim": "The Overview page claims 46,000+ alumni ('GLAdiators').",
+      "excerpt": "46,000+ GLAdiators",
+      "kind": "university-claim",
+      "source": "https://glaonline.com/about-us/overview"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Final-year undergraduates awaiting results may apply to the MBA.",
+      "excerpt": "Final-year undergraduate students awaiting their results are also eligible to apply.",
+      "source": "https://glaonline.com/admission/eligibility"
+    },
+    {
+      "claim": "End-semester exams are online through an AI-proctored platform.",
+      "excerpt": "All end-semester examinations are conducted online through a secure, AI-proctored examination platform.",
+      "source": "https://glaonline.com/faq"
+    },
+    {
+      "claim": "MBA curriculum is described as co-created with industry leaders and academicians.",
+      "excerpt": "Designed in collaboration with industry leaders, management professionals, and academicians",
+      "source": "https://glaonline.com/program/online-mba"
+    },
+    {
+      "claim": "The portal describes a Greater Noida industry-integrated, fully flexible campus.",
+      "excerpt": "Greater Noida Industry Integrated Fully Flexible Campus",
+      "source": "https://glaonline.com/about-us/overview"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27 July: MBA, MCA, BBA, BCA, B.Com (Hons.)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "Portal: NAAC A+. NAAC list (as on 14-08-2025): A+, cycle 2, CGPA 3.46, declared 24-01-2023",
+      "source": "https://glaonline.com/about-us/recognitions-accreditations",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "Portal states AICTE approval (scope not stated)",
+      "source": "https://glaonline.com/about-us/recognitions-accreditations",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://glaonline.com/program/online-mba",
+      "highlights": [
+        {
+          "claim": "Eight specialisations: Marketing, Finance, HRM, Supply Chain, Business Analytics, IT Management, Operations, Banking and Financial Services.",
+          "excerpt": "Marketing Management, Finance Management, Human Resource Management, Supply Chain Management, Business Analytics",
+          "source": "https://glaonline.com/program/online-mba"
+        },
+        {
+          "claim": "Curriculum covers emerging areas such as marketing analytics and digital transformation.",
+          "excerpt": "finance, marketing analytics, digital transformation, and leadership",
+          "source": "https://glaonline.com/program/online-mba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Core areas: business strategy, organisational behaviour, operations, marketing, finance and HR management.",
+          "source": "https://glaonline.com/program/online-mba"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree in any discipline from a recognised university; final-year students awaiting results may apply. No percentage printed.",
+        "source": "https://glaonline.com/admission/eligibility"
+      },
+      "duration": {
+        "value": "24 months (4 semesters)",
+        "source": "https://glaonline.com/program/online-mba"
+      },
+      "examMode": {
+        "value": "Online, AI-proctored end-semester exams; 70% term-end, 30% internal",
+        "source": "https://glaonline.com/faq"
+      },
+      "careerSupport": [
+        {
+          "claim": "Placement support, career counselling and mentorship for roles in banking, IT, marketing, HR and consulting.",
+          "excerpt": "Get placement support, career counseling, and mentorship for leadership roles",
+          "source": "https://glaonline.com/program/online-mba"
+        }
+      ],
+      "copy": "The 24-month online MBA has eight specialisations, among them Supply Chain, IT Management, and Banking and Financial Services. Alongside core strategy, finance and HR, it covers areas such as marketing analytics and digital transformation. End-semester exams are online and AI-proctored."
+    },
+    "MCA": {
+      "pageUrl": "https://glaonline.com/program/online-mca",
+      "highlights": [
+        {
+          "claim": "Covers AI, ML, cloud computing, cybersecurity and data science, with live coding sessions and hackathons.",
+          "excerpt": "live coding sessions, Hackathons, and project-based learning",
+          "source": "https://glaonline.com/program/online-mca"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Core: data structures, operating systems, programming (C, Java, Python), DBMS and software engineering.",
+          "source": "https://glaonline.com/program/online-mca"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree from a recognised university, preferably in Science, Computer Applications or IT; final-year students may apply",
+        "source": "https://glaonline.com/admission/eligibility"
+      },
+      "duration": {
+        "value": "About 2 years (4 semesters)",
+        "source": "https://glaonline.com/program/online-mca"
+      },
+      "examMode": {
+        "value": "Online, AI-proctored (portal-wide FAQ)",
+        "source": "https://glaonline.com/faq"
+      },
+      "careerSupport": [
+        {
+          "claim": "Placement support and industry mentoring are offered.",
+          "excerpt": "offers placement support and industry mentoring",
+          "source": "https://glaonline.com/program/online-mca"
+        }
+      ],
+      "copy": "The online MCA covers AI, ML, cloud computing, cybersecurity and data science, with live coding sessions and hackathons. Core subjects include data structures, operating systems, DBMS and programming in C, Java and Python."
+    },
+    "BBA": {
+      "pageUrl": "https://glaonline.com/program/online-bba",
+      "highlights": [
+        {
+          "claim": "Includes live case studies, group discussions, role plays and virtual internships.",
+          "excerpt": "live case studies, group discussions, role plays, and virtual internships",
+          "source": "https://glaonline.com/program/online-bba"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent in any stream from a recognised board",
+        "source": "https://glaonline.com/admission/eligibility"
+      },
+      "duration": null,
+      "examMode": {
+        "value": "Online, AI-proctored (portal-wide FAQ)",
+        "source": "https://glaonline.com/faq"
+      },
+      "careerSupport": [
+        {
+          "claim": "Structured career mentoring and placement support.",
+          "excerpt": "structured career mentoring, placement support, and skill-building activities",
+          "source": "https://glaonline.com/program/online-bba"
+        }
+      ]
+    },
+    "BCA": {
+      "pageUrl": "https://glaonline.com/program/online-bca",
+      "highlights": [
+        {
+          "claim": "Covers C, Java, Python, operating systems, DBMS and web technologies, plus mobile apps, cybersecurity and cloud.",
+          "excerpt": "programming languages like C, JAVA, Python, operating systems, DBMS",
+          "source": "https://glaonline.com/program/online-bca"
+        },
+        {
+          "claim": "No prior coding experience is required.",
+          "excerpt": "No prior coding experience is required.",
+          "source": "https://glaonline.com/admission/eligibility"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent in any stream from a recognised board",
+        "source": "https://glaonline.com/admission/eligibility"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://glaonline.com/program/online-bca"
+      },
+      "examMode": {
+        "value": "Online, AI-proctored (portal-wide FAQ)",
+        "source": "https://glaonline.com/faq"
+      },
+      "careerSupport": [
+        {
+          "claim": "Career mentorship and structured placement support.",
+          "excerpt": "Receive career mentorship and structured placement support",
+          "source": "https://glaonline.com/program/online-bca"
+        }
+      ],
+      "copy": "GLA's online BCA needs no prior coding experience. It covers C, Java, Python, operating systems, DBMS and web technologies, then adds mobile apps, cybersecurity and cloud. It runs for three years."
+    },
+    "B.Com": {
+      "pageUrl": "https://glaonline.com/program/online-bcom-hons",
+      "highlights": [
+        {
+          "claim": "The online B.Com is B.Com (Hons.), with projects on GST, financial statement analysis and auditing simulations.",
+          "excerpt": "projects on GST, financial statement analysis, corporate case studies",
+          "source": "https://glaonline.com/program/online-bcom-hons"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Covers accounting, taxation, auditing, economics and corporate law.",
+          "source": "https://glaonline.com/program/online-bcom-hons"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 or equivalent in any stream from a recognised board",
+        "source": "https://glaonline.com/admission/eligibility"
+      },
+      "duration": null,
+      "examMode": {
+        "value": "Online, AI-proctored (portal-wide FAQ)",
+        "source": "https://glaonline.com/faq"
+      },
+      "careerSupport": [
+        {
+          "claim": "Placement and mentorship opportunities for CA firms, corporate finance, audit and tax roles.",
+          "excerpt": "Placement and mentorship opportunities support careers in CA firms",
+          "source": "https://glaonline.com/program/online-bcom-hons"
+        }
+      ],
+      "copy": "The online B.Com is a B.Com (Hons.), covering accounting, taxation, auditing, economics and corporate law. Projects include GST, financial statement analysis and auditing simulations."
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "MBA specs",
+      "ours": "16 tracks incl. Retail, Aviation, Oil & Gas, Media, Healthcare, Entrepreneurship, Project Management",
+      "official": "8 specialisations: Marketing, Finance, HRM, Supply Chain, Business Analytics, IT Management, Operations, Banking and Financial Services",
+      "source": "https://glaonline.com/program/online-mba"
+    },
+    {
+      "field": "MBA eligibility",
+      "ours": "Graduation with 50% marks",
+      "official": "Bachelor's degree in any discipline; no percentage printed",
+      "source": "https://glaonline.com/admission/eligibility"
+    },
+    {
+      "field": "BBA specs",
+      "ours": "General Business Administration, Travel & Tourism Management, Data Analytics",
+      "official": "Marketing, Finance, HRM, Business Logistics and Supply Chain",
+      "source": "https://glaonline.com/program/online-bba"
+    },
+    {
+      "field": "MCA specs",
+      "ours": "General, Data Science & AI, Cybersecurity, Cloud Computing",
+      "official": "No MCA specialisations listed; topics include AI/ML, cloud, cybersecurity",
+      "source": "https://glaonline.com/program/online-mca"
+    }
+  ],
+  "notes": "The faculty page renders only subject areas (e.g. Finance & Accounting, Computer Science & IT) in text, even with a headless render; names are not in the text, so no faculty were recorded. The portal styles the institution 'GLA Online University'. Fees appear on programme pages but are out of scope. BCA and B.Com specs on our site were not compared in depth.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 54,
+  "copy": {
+    "intro": "GLA University is a private university in Mathura, Uttar Pradesh, with NAAC A+. GLA Online pairs live faculty-led sessions with quizzes on the LMS. End-semester exams run on an AI-proctored platform.",
+    "usps": "Final-year undergraduates still awaiting results can apply to the MBA. The portal describes the MBA curriculum as designed with industry leaders, management professionals and academicians.",
+    "learning": "Grading is 70% term-end exam and 30% internal, on a ten-point relative scale. You need at least 75% participation to sit end-semester exams, and the Meet the Masters series brings in industry speakers.",
+    "career": "GLA Online offers placement support, career counselling and mentorship, according to its MBA page. The MBA FAQ adds networking opportunities, and the portal claims 46,000+ alumni.",
+    "faculty": "Prof. (Dr.) Suresh C. Joshi directs GLA Online, and Prof. (Dr.) Anup Kumar Gupta is Vice Chancellor."
+  }
+}

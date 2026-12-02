@@ -1,0 +1,198 @@
+{
+  "id": "kalinga-institute-industrial-technology-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://kiit.ac.in/",
+  "onlinePortal": "https://online.kiit.ac.in/",
+  "portalOfficialEvidence": "Sits on the university's own domain (kiit.ac.in). It returned Cloudflare error 522 for both / and /robots.txt today, so it was treated as disallowed and not read. Programme facts below come from the university's Programme Project Report PDF hosted on kiit.ac.in (Office of the Director, Distance and Online Education). The PPR names the LMS as studyonline.kiit.ac.in.",
+  "established": {
+    "value": "Began 1992-93 as an Industrial Training Institution; 1997 is the university's base year; university status under Section 3 of UGC Act in 2004",
+    "source": "https://kiit.ac.in/about/ranking-recognition/"
+  },
+  "type": {
+    "value": "Deemed to be University (Section 3 of UGC Act 1956)",
+    "source": "https://kiit.ac.in/about/ranking-recognition/"
+  },
+  "campus": {
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+  },
+  "leadership": [
+    {
+      "name": "Prof. Achyuta Samanta",
+      "designation": "Founder, KIIT & KISS",
+      "source": "https://kiit.ac.in/about/founder/"
+    },
+    {
+      "name": "Mr. Ashok Kumar Parija",
+      "designation": "Chancellor",
+      "source": "https://kiit.ac.in/chancellor/"
+    },
+    {
+      "name": "Prof. (Dr.) Saranjit Singh",
+      "designation": "Vice Chancellor",
+      "source": "https://kiit.ac.in/vice-chancellor/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Curriculum delivered through e-content self-learning materials on the LMS, with audio-video aids, discussion forums and synchronous live interactive sessions.",
+      "excerpt": "synchronous live interactive sessions conducted through LMS as per the prevailing UGC norms",
+      "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+    },
+    {
+      "claim": "Course content follows the UGC four-quadrant approach: e-tutorial (faculty videos, simulations, virtual labs), e-content (PDFs, e-books), discussion forums and self-assessment.",
+      "excerpt": "designed as per the 4-quadrant approach",
+      "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+    },
+    {
+      "claim": "LMS (studyonline.kiit.ac.in) is accessible on web and mobile for self-paced learning.",
+      "excerpt": "uninterrupted learning 24x7 through web and mobile at the pace chosen by them",
+      "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+    },
+    {
+      "claim": "Assessment is 30% continuous internal assessment and 70% end-term examination held with proctored examination technology.",
+      "excerpt": "End-term examination will be held with proctored examination tool technology",
+      "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+    },
+    {
+      "claim": "LMS access is given within 48 hours of enrolment, per the admission process steps.",
+      "excerpt": "Access to Learning ... the LMS within 48 hours",
+      "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [],
+  "recognitions": [
+    {
+      "name": "NIRF",
+      "value": "17th, University category, 2025 (university's own claim)",
+      "source": "https://kiit.ac.in/about/ranking-recognition/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "BA": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf",
+      "highlights": [
+        {
+          "claim": "Specialisations named in the objectives: Marketing & Human Resource Management, Accounting & Finance, Banking & Insurance.",
+          "excerpt": "specializations in areas such as Marketing & Human Resource Management, Accounting & Finance",
+          "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Papers named include Financial Accounting, Business Law, Cost and Management Accounting, Corporate Law, Direct-tax Law and Practice, E-Commerce, Business Research Methodology, GST and Customs Law, Environmental Studies, Professional Communication.",
+          "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+        }
+      ],
+      "eligibility": {
+        "value": "12th Std from any recognised board, or a three-year Polytechnic Diploma from a recognised Board of Technical Education",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+      },
+      "duration": {
+        "value": "3 years (6 semesters), maximum 6 years, 142 credits",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+      },
+      "examMode": {
+        "value": "Online proctored end-term examination (70%) plus continuous internal assessment (30%)",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+      },
+      "careerSupport": [],
+      "copy": "KIIT's online B.Com is a three-year, 142-credit degree with specialisations in Marketing & Human Resource Management, Accounting & Finance, and Banking & Insurance. Papers include Financial Accounting, Business Law, Direct-tax Law and Practice, and GST and Customs Law."
+    },
+    "MA": {
+      "pageUrl": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf",
+      "highlights": [
+        {
+          "claim": "The PPR lists an online MA in Economics.",
+          "excerpt": "online MA (Economics) program",
+          "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Any graduate from a recognised university",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+      },
+      "duration": {
+        "value": "2 years (4 semesters), maximum 4 years, 104 credits",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+      },
+      "examMode": {
+        "value": "Online proctored end-term examination (per PPR assessment scheme)",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf",
+      "highlights": [
+        {
+          "claim": "Two online M.Com variants are listed: Accountancy and International Business.",
+          "excerpt": "Master of Commerce (M.Com.) Accountancy ... International Business",
+          "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Any graduate from a recognised university",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+      },
+      "duration": {
+        "value": "2 years (4 semesters), maximum 4 years, 104 credits",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+      },
+      "examMode": {
+        "value": "Online proctored end-term examination (per PPR assessment scheme)",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://online.kiit.ac.in/",
+      "reason": "robots"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "programs",
+      "ours": "['BA', 'B.Com', 'MA', 'M.Com']",
+      "official": "2026 PPR lists B.Com, BBA, M.Com (Accountancy), M.Com (International Business), MA (Economics), MBA, MCA. No BA.",
+      "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+    }
+  ],
+  "notes": "online.kiit.ac.in returned 522 on robots.txt and /, so it counts as disallowed (5xx rule). The PPR is a regulatory document, not a marketing page; it states delivery rules rather than USPs. It names no individual faculty. The PPR also covers an online BBA, MBA and MCA that our record does not carry; whether those are open for admission was not confirmed. NAAC grade was not printed in page text read today. PDF cached at scratchpad g05/dl/kiit-ppr-2026.pdf.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 19,
+  "copy": {
+    "intro": "KIIT in Bhubaneswar began in 1992-93 as an Industrial Training Institution and gained university status under Section 3 of the UGC Act in 2004. Online learners study on the LMS through e-content, audio-video aids, discussion forums and live interactive sessions.",
+    "usps": null,
+    "learning": "Course content follows the UGC four-quadrant approach of e-tutorials, e-content, discussion forums and self-assessment. Marks split 30% continuous internal assessment and 70% proctored end-term exam.",
+    "career": null,
+    "faculty": "Prof. Achyuta Samanta founded KIIT, Mr. Ashok Kumar Parija is Chancellor and Prof. (Dr.) Saranjit Singh is Vice Chancellor."
+  }
+}

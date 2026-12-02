@@ -1,0 +1,222 @@
+{
+  "id": "desh-bhagat-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.deshbhagatuniversity.in/",
+  "onlinePortal": "https://dbuonline.in/",
+  "portalOfficialEvidence": "https://www.deshbhagatuniversity.in/ links to https://dbuonline.in/ (per same-day verify sheet). Portal support email is on the university domain (support.cdoe@deshbhagatuniversity.in).",
+  "established": null,
+  "type": {
+    "value": "Private University (DEB register type, per audits/verify/desh-bhagat-university-online-mba-2026-11-28.md); portal says NAAC-accredited and UGC-approved",
+    "source": "https://dbuonline.in/"
+  },
+  "campus": {
+    "city": "Mandi Gobindgarh (District Fatehgarh Sahib)",
+    "state": "Punjab",
+    "source": "https://dbuonline.in/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. Zora Singh",
+      "designation": "Chancellor",
+      "source": "https://dbuonline.in/from-chancellors-desk/"
+    },
+    {
+      "name": "Prof. (Dr.) Harsh Sadawarti",
+      "designation": "Vice Chancellor",
+      "source": "https://dbuonline.in/from-vice-chancellors-desk/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "The portal describes an LMS for personalised learning paths and peer collaboration.",
+      "excerpt": "Personalise your learning path & collaborate with peers",
+      "source": "https://dbuonline.in/"
+    },
+    {
+      "claim": "Interactive real-time sessions with industry experts.",
+      "excerpt": "Engage in real-time discussions with industry leaders",
+      "source": "https://dbuonline.in/"
+    },
+    {
+      "claim": "24x7 learner support.",
+      "excerpt": "24×7 Learner Support + On-Demand Examination",
+      "source": "https://dbuonline.in/"
+    },
+    {
+      "claim": "Expert-led online workshops for skill enhancement.",
+      "excerpt": "Expert-led online workshops tailored for skill enhancement.",
+      "source": "https://dbuonline.in/"
+    },
+    {
+      "claim": "Curriculum includes projects, case studies and internships.",
+      "excerpt": "Includes projects, case studies, and internships",
+      "source": "https://dbuonline.in/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Career and placement assistance: networking, internships and job placements through industry partnerships, plus guidance on career planning and job search.",
+      "excerpt": "Access to networking opportunities, internships, & job placements through industry partnerships.",
+      "kind": "service",
+      "source": "https://dbuonline.in/"
+    },
+    {
+      "claim": "Alumni get lifelong access to career resources and events.",
+      "excerpt": "Lifelong access to alumni benefits: career resources, events",
+      "kind": "service",
+      "source": "https://dbuonline.in/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "UGC-entitled online degrees equivalent to DBU's on-campus degrees.",
+      "excerpt": "Equivalent to DBU's On-Campus Programme Degrees",
+      "source": "https://dbuonline.in/"
+    },
+    {
+      "claim": "On-demand examination lets students schedule exams when ready.",
+      "excerpt": "On Demand Examination facility",
+      "source": "https://dbuonline.in/"
+    },
+    {
+      "claim": "A one-week campus immersion is offered.",
+      "excerpt": "Experience campus life for a full week",
+      "source": "https://dbuonline.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+",
+      "source": "https://dbuonline.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "UGC-entitled programmes; DEB register lists MBA Online(OL) 2026-27 (per same-day verify sheet)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://dbuonline.in/program/mba/",
+      "highlights": [
+        {
+          "claim": "Sem 4 includes Family Business Management and Succession Planning and Business Analytics alongside Strategic Management.",
+          "excerpt": "Family Business Management And Succession Planning",
+          "source": "https://dbuonline.in/program/mba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Management Principles and Organisation Behaviour, Accounting for Managers, Managerial Economics, Quantitative Techniques, Legal Aspects in Business, IT Applications.",
+          "source": "https://dbuonline.in/program/mba/"
+        },
+        {
+          "claim": "Sem 2: Organisation Development and Change, Marketing Management, Management of Human Resources, Financial Management, Entrepreneurship and SMEs, Communication Skills.",
+          "source": "https://dbuonline.in/program/mba/"
+        },
+        {
+          "claim": "Sem 3: Project Management, Corporate Financial Reporting, Research Methodology, three DSEs and a generic elective. Sem 4: Strategic Management, Family Business Management, Business Analytics, three DSEs.",
+          "source": "https://dbuonline.in/program/mba/"
+        }
+      ],
+      "eligibility": {
+        "value": "Direct entry: Bachelor's degree with at least 45% marks from a recognised institute/university",
+        "source": "https://dbuonline.in/program/mba/"
+      },
+      "duration": {
+        "value": "2 years / 4 semesters",
+        "source": "https://dbuonline.in/program/mba/"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": "Sem 1 of the two-year online MBA covers Accounting for Managers, Managerial Economics and Legal Aspects in Business. Sem 3 adds Project Management and Research Methodology with three DSEs. Sem 4 pairs Strategic Management with Family Business Management and Succession Planning, and Business Analytics."
+    },
+    "MCA": {
+      "pageUrl": "https://dbuonline.in/program/master-of-computer-applications-2/",
+      "highlights": [
+        {
+          "claim": "Covers networking, database management, mathematics, statistics, mobile technologies, cloud computing and Java.",
+          "excerpt": "Networking and Database management, Mathematics, Statistics, Mobile technologies, Cloud computing",
+          "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "BCA or Bachelor's in Computer Science/Engineering or equivalent, or B.Sc./B.A./B.Com/BBA with Mathematics at 10+2 or graduation (with a bridge course)",
+        "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+      },
+      "duration": {
+        "value": "2 years / 4 semesters",
+        "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+      },
+      "examMode": null,
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://dbuonline.in/program/bba/",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 pass or equivalent in any stream from a recognised board",
+        "source": "https://dbuonline.in/program/bba/"
+      },
+      "duration": {
+        "value": "3 years / 6 semesters",
+        "source": "https://dbuonline.in/program/bba/"
+      },
+      "examMode": null,
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "https://dbuonline.in/program/bcom/",
+      "highlights": [
+        {
+          "claim": "The page says B.Com graduates become eligible to enrol in CA / ICWA / ACS.",
+          "excerpt": "eligible to enroll in CA / ICWA / ACS",
+          "source": "https://dbuonline.in/program/bcom/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 in any stream with 45% (40% reserved categories)",
+        "source": "https://dbuonline.in/program/bcom/"
+      },
+      "duration": {
+        "value": "3 years / 6 semesters",
+        "source": "https://dbuonline.in/program/bcom/"
+      },
+      "examMode": null,
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "eligibility (MBA)",
+      "ours": "Graduation with 50% marks from recognized university",
+      "official": "Bachelor's degree with at least 45% marks",
+      "source": "https://dbuonline.in/program/mba/"
+    },
+    {
+      "field": "eligibility (BBA)",
+      "ours": "university-level default (graduation 50%)",
+      "official": "10+2 pass in any stream (no percentage printed)",
+      "source": "https://dbuonline.in/program/bba/"
+    }
+  ],
+  "notes": "robots.txt disallows only /wp-admin/. The MBA page renders the MCA curriculum blocks (MCAS/MCAC codes) above the MBA curriculum, apparently a tab-template artefact; only MBA-coded courses were recorded for the MBA. The Faculty List page shows only a 'Click Here' button with no list in the HTML, so no faculty were recorded. The OL-ODL notification PDF yielded no extractable text. 'Globally Acclaimed Faculty' and 'VIP access to world-class resources' are marketing lines and were not recorded as facts. Fees are on programme pages and were not recorded.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 30,
+  "copy": {
+    "intro": "In Mandi Gobindgarh, in Punjab's Fatehgarh Sahib district, Desh Bhagat University (DBU) is a private university with NAAC A+. Its online degrees are UGC-entitled. Learning happens on an LMS, with real-time sessions led by industry experts and 24x7 learner support.",
+    "usps": "Exams are on-demand, so students schedule them when they are ready. DBU also offers a one-week campus immersion and says its online degrees are equivalent to its on-campus ones.",
+    "learning": "The curriculum includes projects, case studies and internships. Expert-led online workshops focus on skill enhancement.",
+    "career": "Career and placement assistance comes through industry partnerships, the university says, along with guidance on career planning and job search. Alumni keep lifelong access to career resources and events.",
+    "faculty": "Dr. Zora Singh is Chancellor and Prof. (Dr.) Harsh Sadawarti is Vice Chancellor."
+  }
+}

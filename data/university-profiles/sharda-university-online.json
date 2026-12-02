@@ -1,0 +1,334 @@
+{
+  "id": "sharda-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.sharda.ac.in/",
+  "onlinePortal": "https://shardaonline.ai/",
+  "portalOfficialEvidence": "sharda.ac.in homepage HTML links to https://shardaonline.ai/; portal footer reads '(c) 2026 Sharda University' with the Knowledge Park III, Greater Noida address and an @sharda.ac.in CDOE admissions email.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Private University",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Greater Noida (Knowledge Park III)",
+    "state": "Uttar Pradesh",
+    "source": "https://shardaonline.ai/programs/sharda/mba/"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Live evening cohorts, with sessions recorded within six hours.",
+      "excerpt": "Live evening cohorts, recorded within 6 hours",
+      "source": "https://shardaonline.ai/"
+    },
+    {
+      "claim": "Eight specialisation-aligned virtual labs run in the browser (e.g. trading simulation, Power BI dashboard).",
+      "excerpt": "Eight specialisation-aligned virtual labs.",
+      "source": "https://shardaonline.ai/programs/sharda/mba/"
+    },
+    {
+      "claim": "Campus Immersion Model combines online study with on-campus sessions, workshops and networking events.",
+      "excerpt": "Campus Immersion Model",
+      "source": "https://shardaonline.ai/"
+    },
+    {
+      "claim": "Web platform with study material and digitised lectures on any device.",
+      "excerpt": "Students access study material, digitised lectures and every learning resource",
+      "source": "https://shardaonline.ai/programs/sharda/mba/"
+    },
+    {
+      "claim": "AI assessments: auto-generated MCQs, ATS-graded resumes and AI-reviewed case studies.",
+      "excerpt": "Auto-generated MCQs, ATS-graded resumes and AI-reviewed case studies",
+      "source": "https://shardaonline.ai/programs/sharda/mba/"
+    },
+    {
+      "claim": "Programmes led by Sharda deans, professors and heads of department, with visiting practitioners on specialised modules and capstone reviews.",
+      "excerpt": "Visiting practitioners contribute to specialised modules, capstone reviews",
+      "source": "https://shardaonline.ai/"
+    },
+    {
+      "claim": "Annual on-campus convocation, industry visits and regional meet-ups.",
+      "excerpt": "Annual on-campus convocation, immersive industry visits, regional meet-ups",
+      "source": "https://shardaonline.ai/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Placement assistance including ATS-friendly resume building, mock interviews, aptitude training and career mentoring.",
+      "excerpt": "ATS-friendly resume building, mock interviews, aptitude training",
+      "kind": "service",
+      "source": "https://shardaonline.ai/"
+    },
+    {
+      "claim": "AI Mock Interviewer, ATS Resume Builder and a Corporate Resource Cell prepare learners for interviews.",
+      "excerpt": "AI Mock Interviewer, ATS Resume Builder and the Corporate Resource Cell",
+      "kind": "service",
+      "source": "https://shardaonline.ai/"
+    },
+    {
+      "claim": "Entrepreneurship Cell and startup incubator with seed support.",
+      "excerpt": "Entrepreneurship Cell & Startup Incubator with seed support",
+      "kind": "service",
+      "source": "https://shardaonline.ai/programs/sharda/mba/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Online degree carries the same certificate and grade card as the on-campus programme, per the university.",
+      "excerpt": "the same certificate, the same grade card",
+      "source": "https://shardaonline.ai/programs/sharda/mba/"
+    },
+    {
+      "claim": "Sharda describes itself as 'India's first online AI university'.",
+      "excerpt": "India's first online AI university",
+      "source": "https://shardaonline.ai/"
+    },
+    {
+      "claim": "Learn 50+ frontier AI technologies embedded across degrees, per the university.",
+      "excerpt": "Learn 50+ frontier AI technologies embedded in every degree",
+      "source": "https://shardaonline.ai/"
+    },
+    {
+      "claim": "Fortune 500 case studies, live consulting projects and capstone research in the MBA.",
+      "excerpt": "Fortune 500 case studies, live consulting projects & capstone research",
+      "source": "https://shardaonline.ai/programs/sharda/mba/"
+    },
+    {
+      "claim": "Monthly Executive Speaker Series with C-suite leaders.",
+      "excerpt": "Executive Speaker Series with C-suite leaders every month",
+      "source": "https://shardaonline.ai/programs/sharda/mba/"
+    },
+    {
+      "claim": "19,200-strong global student network, as stated.",
+      "excerpt": "a 19,200-strong global student network",
+      "source": "https://shardaonline.ai/",
+      "kind": "university-claim"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Sharda University, 2026-27 July, Online(OL), Master of Business Administration",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://shardaonline.ai/programs/sharda/mba/",
+      "highlights": [
+        {
+          "claim": "Seven specialisation tracks; first year common, track chosen at the start of Semester 3.",
+          "excerpt": "At the start of Semester 3.",
+          "source": "https://shardaonline.ai/programs/sharda/mba/"
+        },
+        {
+          "claim": "Every specialisation course is required, with no elective selection.",
+          "excerpt": "Every specialisation course is required - no elective guesswork",
+          "source": "https://shardaonline.ai/programs/sharda/mba/"
+        },
+        {
+          "claim": "Each year produces portfolio projects, e.g. financial modelling report and executive BI dashboard.",
+          "excerpt": "Corporate Financial Modelling & Valuation Report",
+          "source": "https://shardaonline.ai/programs/sharda/mba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Year 1 core: Managerial Process and Organizational Behaviour; Economics for Managers; Accounting & Financial Literacy for Managers; Quantitative Methods & Data Literacy; Legal Aspects for Business; AI Strategy & Digital Business; Business Communication & Storytelling; Financial Management; Management Accounting & Decision Control; Macroeconomics and Business Environment; Human Resource Management; Ethics, ESG & AI Governance; Marketing Management; Business Research Methods",
+          "source": "https://shardaonline.ai/programs/sharda/mba/"
+        },
+        {
+          "claim": "Year 2: Strategic Management; Operations & Supply Chain Management; Capstone Project (6 credits); plus track courses",
+          "source": "https://shardaonline.ai/programs/sharda/mba/"
+        },
+        {
+          "claim": "Tracks: Business Analytics and AI; Marketing and Digital Growth; Finance and Capital Markets; Operations and Supply Chain Management; HR and People Analytics; Economics and International Business; Healthcare and Hospital Administration",
+          "source": "https://shardaonline.ai/programs/sharda/mba/"
+        },
+        {
+          "claim": "Credits: Sem 1 26, Sem 2 28, Sem 3 20, Sem 4 18",
+          "source": "https://shardaonline.ai/programs/sharda/mba/"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduation (no percentage printed)",
+        "source": "https://shardaonline.ai/programs/sharda/mba/"
+      },
+      "duration": {
+        "value": "2 Years · 4 Semesters",
+        "source": "https://shardaonline.ai/programs/sharda/mba/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "AI mock interviews and resume builder for campus placements.",
+          "excerpt": "Take mock interviews with AI for placement preparation",
+          "source": "https://shardaonline.ai/programs/sharda/mba/"
+        }
+      ],
+      "copy": "Sharda University's online MBA has seven specialisation tracks, including Business Analytics and AI, Finance and Capital Markets, and Healthcare and Hospital Administration. The first year is common, and learners choose a track at the start of semester three, where every track course is required. Each year produces portfolio projects, such as a financial modelling report, and year two includes a Capstone Project."
+    },
+    "MCA": {
+      "pageUrl": "https://shardaonline.ai/programs/sharda/mca/",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "Tracks listed: MLOps & AI Engineering; Data Science & Big Data; Full-Stack Development; AI & Generative AI",
+          "source": "https://shardaonline.ai/"
+        }
+      ],
+      "eligibility": {
+        "value": "BCA / B.Sc. CS",
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      },
+      "duration": {
+        "value": "2 Years · 4 Semesters",
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://shardaonline.ai/programs/sharda/bca/",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "Tracks listed: AI & Generative AI; MLOps & AI Engineering; Data Science & Big Data",
+          "source": "https://shardaonline.ai/"
+        }
+      ],
+      "eligibility": {
+        "value": "Class 12",
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      },
+      "duration": {
+        "value": "3 Years · 6 Semesters",
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://shardaonline.ai/programs/sharda/mcom/",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "Tracks listed: Fintech & Financial Analytics; Accounting & Finance; International Finance; Public Accounting",
+          "source": "https://shardaonline.ai/"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's Degree",
+        "source": "https://shardaonline.ai/programs/sharda/mcom/"
+      },
+      "duration": {
+        "value": "2 Years · 4 Semesters",
+        "source": "https://shardaonline.ai/programs/sharda/mcom/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BA": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://shardaonline.ai/programs/sharda/bba/",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "Tracks listed: Marketing & Digital Commerce; Finance & Technology; HR & People Analytics; Operations & Digital Logistics; Healthcare & Hospital Administration; International Business; AI in Business; Business Analytics",
+          "source": "https://shardaonline.ai/"
+        }
+      ],
+      "eligibility": {
+        "value": "Class 12",
+        "source": "https://shardaonline.ai/programs/sharda/bba/"
+      },
+      "duration": {
+        "value": "3 Years · 6 Semesters",
+        "source": "https://shardaonline.ai/programs/sharda/bba/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://shardaonline.ai/programs/sharda/ba/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "naac / approvals",
+      "ours": "NAAC A+",
+      "official": "NAAC list as on 14-08-2025: A (cycle 2, 17-01-2023); portal says A+",
+      "source": "https://shardaonline.ai/"
+    },
+    {
+      "field": "programs",
+      "ours": "BA listed",
+      "official": "Portal lists MBA, BBA, MCA, BCA, M.Com only; no BA page (guessed URL returns 403)",
+      "source": "https://shardaonline.ai/"
+    },
+    {
+      "field": "eligibility (MBA)",
+      "ours": "Graduation with 50% marks",
+      "official": "Graduation; no percentage printed",
+      "source": "https://shardaonline.ai/programs/sharda/mba/"
+    },
+    {
+      "field": "nirf badge",
+      "ours": "NIRF #87 (University 2025)",
+      "official": "Portal prints 'NIRF #87 (2025)' with no category; nirfindia.org 403",
+      "source": "https://shardaonline.ai/programs/sharda/mba/"
+    }
+  ],
+  "notes": "Portal MBA page names no individual faculty (a mentor section lists roles and employers without names). The page carries testimonials naming Goldman Sachs, Amazon, Maruti Suzuki, Apollo; these were not recorded as partners. The '95%' figure is labelled 'Placement Assistance' in the overview and 'Placement Rate' in the 2024 highlights block, so treat it as a university claim of unclear scope. The MBA verify sheet also noted a 'MODE Full-Time' snapshot tile on the portal (template error). Exam mode not stated (footer links an Exam Portal).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 40,
+  "thin": false,
+  "copy": {
+    "intro": "Sharda University is a private university at Knowledge Park III in Greater Noida, Uttar Pradesh. It describes itself as 'India's first online AI university'. Its online MBA runs on live evening cohorts, with sessions recorded within six hours.",
+    "usps": "Sharda says the online degree carries the same certificate and grade card as its on-campus programme. The MBA adds Fortune 500 case studies, live consulting projects and a monthly Executive Speaker Series.",
+    "learning": "Eight browser-based virtual labs match the specialisations, such as a trading simulation and a Power BI dashboard. A Campus Immersion Model adds on-campus sessions, workshops and networking events.",
+    "career": "Sharda lists placement assistance that includes ATS-friendly resume building, mock interviews and aptitude training. An Entrepreneurship Cell and startup incubator provide seed support.",
+    "faculty": null
+  }
+}

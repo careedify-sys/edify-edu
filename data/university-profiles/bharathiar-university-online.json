@@ -1,0 +1,138 @@
+{
+  "id": "bharathiar-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://b-u.ac.in/",
+  "onlinePortal": "https://sde.b-u.ac.in/",
+  "portalOfficialEvidence": "b-u.ac.in links 'Centre for Distance and Online Education (CDOE)' to https://sde.b-u.ac.in/, a subdomain of the university domain.",
+  "established": {
+    "value": "February 1982 (Bharathiar University Act, 1981)",
+    "source": "https://b-u.ac.in/273/about-bu"
+  },
+  "type": {
+    "value": "State (established by the Government of Tamil Nadu)",
+    "source": "https://b-u.ac.in/273/about-bu"
+  },
+  "campus": {
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "source": "https://b-u.ac.in/273/about-bu"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Online programme classes are conducted online only.",
+      "excerpt": "The classes will be conducted online only.",
+      "source": "https://sde.b-u.ac.in/SSS/OLP/info/olpinfos.aspx"
+    },
+    {
+      "claim": "Study material covers e-tutorials (video and audio), e-content (e-books, presentations) and downloadable PDF e-text.",
+      "excerpt": "e-Tutorial (Video and audio content)",
+      "source": "https://sde.b-u.ac.in/SSS/OLP/info/olpinfos.aspx"
+    },
+    {
+      "claim": "A discussion forum lets learners clarify doubts with coordinators.",
+      "excerpt": "Discussion forum to clarify doubts with coordinators",
+      "source": "https://sde.b-u.ac.in/SSS/OLP/info/olpinfos.aspx"
+    },
+    {
+      "claim": "Each programme has a programme coordinator and course coordinators.",
+      "excerpt": "Each programme has programme Co-ordinator & course Co-ordinators",
+      "source": "https://sde.b-u.ac.in/SSS/OLP/info/olpinfos.aspx"
+    },
+    {
+      "claim": "Online learners use a dedicated LMS login on the CDOE portal.",
+      "excerpt": "SDE - Online Programme - LMS (Learning Management System) Login",
+      "source": "https://sde.b-u.ac.in/"
+    },
+    {
+      "claim": "Students in a regular programme may also join an ODL or online programme (dual degree).",
+      "excerpt": "permitted to join another ODL/OL programme (dual degree programme)",
+      "source": "https://sde.b-u.ac.in/AboutSDE.aspx"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Distance education wing established in 1991-92.",
+      "excerpt": "established during the academic year 1991-1992",
+      "source": "https://sde.b-u.ac.in/AboutSDE.aspx"
+    },
+    {
+      "claim": "University states online and ODL degrees are equivalent to its regular programmes, with the same syllabus.",
+      "excerpt": "The Online/ODL Degree programme syllabus is on par with the Regular programme",
+      "source": "https://sde.b-u.ac.in/SSS/OLP/info/olpinfos.aspx"
+    },
+    {
+      "claim": "CDOE states it has not authorised any agency, franchise or private study centre for admissions.",
+      "excerpt": "has NOT authorized any agency / franchise / private study centres",
+      "source": "https://sde.b-u.ac.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NIRF",
+      "value": "University states NIRF 2025: 46th in University category, 10th among State Public Universities, 76th in top 100 (university claim)",
+      "source": "https://b-u.ac.in/273/about-bu",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Portal links a UGC letter on recognition for online programmes (08-02-2024)",
+      "source": "https://sde.b-u.ac.in/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "BBA": {
+      "pageUrl": "https://sde.b-u.ac.in/SSS/OLP/CRSOFF_ADM_OPEN.aspx?COURSECODE=UAD",
+      "highlights": [
+        {
+          "claim": "Online Bachelor of Business Administration (General); syllabus in force from academic year 2022-23.",
+          "excerpt": "Bachelor of Business Administration (General)",
+          "source": "https://sde.b-u.ac.in/SSS/OLP/CRSOFF_ADM_OPEN.aspx?COURSECODE=UAD"
+        },
+        {
+          "claim": "Part I language options include French, Hindi, Malayalam and Tamil.",
+          "excerpt": "Part - I French Syllabus",
+          "source": "https://sde.b-u.ac.in/SSS/OLP/CRSOFF_ADM_OPEN.aspx?COURSECODE=UAD"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "H.Sc., Senior Secondary, Pre-Degree or Diploma in any major (10+2 or 10+3 pattern)",
+        "source": "https://sde.b-u.ac.in/SSS/OLP/CRSOFF_ADM_OPEN.aspx?COURSECODE=UAD"
+      },
+      "duration": {
+        "value": "3 years, two semesters per year",
+        "source": "https://sde.b-u.ac.in/SSS/OLP/CRSOFF_ADM_OPEN.aspx?COURSECODE=UAD"
+      },
+      "examMode": {
+        "value": "Exams conducted online, semester pattern",
+        "source": "https://sde.b-u.ac.in/SSS/OLP/info/olpinfos.aspx"
+      },
+      "careerSupport": [],
+      "copy": "Bharathiar's three-year online BBA (General) has two semesters a year, with a syllabus in force from 2022-23. Part I language options include French, Hindi, Malayalam and Tamil."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "programs",
+      "ours": "['BBA']",
+      "official": "Online (OL) list also includes B.Com, BA English Literature, M.Com, M.Com Finance & Accounting, MA Economics, MA Tamil, MA English, MA Career Guidance, MBA and MCA",
+      "source": "https://sde.b-u.ac.in/"
+    }
+  ],
+  "notes": "No faculty names, career or placement service found for online learners; the university's /277/placements page is campus-level and was not used. Vice-Chancellor not recorded: the homepage carries a notification for appointment of a Vice-Chancellor, so the post may be vacant. NAAC cross-check (audits/naac-audit-2026-11-19.md): r363 A++ cycle 4, 30-03-2023, matches our A++. Fees seen on the BBA page were not recorded (out of scope).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 13,
+  "copy": {
+    "intro": "Bharathiar University in Coimbatore was established in February 1982 under the Bharathiar University Act, 1981, by the Government of Tamil Nadu. Its distance education wing dates from 1991-92. Classes run fully online, and learners sign in through a dedicated LMS on the CDOE portal.",
+    "usps": "The university states its online and ODL degrees are equivalent to its regular programmes, with the same syllabus. Its CDOE also states it has not authorised any agency, franchise or private study centre for admissions.",
+    "learning": "Study material comes as e-tutorials, e-books, presentations and downloadable PDF e-text. Each programme has a programme coordinator, and a discussion forum lets learners clear doubts.",
+    "career": null,
+    "faculty": null
+  }
+}

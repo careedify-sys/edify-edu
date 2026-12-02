@@ -1,0 +1,178 @@
+{
+  "id": "guru-kashi-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.gku.ac.in/",
+  "onlinePortal": "https://gkuonline.in/",
+  "portalOfficialEvidence": "The main site www.gku.ac.in links to https://gkuonline.in/ in its navigation as 'GKU Online'. The portal links back to gku.ac.in for Act and Statutes and approvals.",
+  "established": {
+    "value": "2011, under Punjab Act No. 37 of 2011 (founded by Balaji Education Trust, est. 1997)",
+    "source": "https://gkuonline.in/about.php"
+  },
+  "type": {
+    "value": "Private University (State Act), recognised under Section 2(f) of the UGC Act; UGC categorisation letter for Category-I autonomy shown",
+    "source": "https://www.gku.ac.in/about-gku/approvals-accreditations"
+  },
+  "campus": {
+    "city": "Talwandi Sabo, Bathinda",
+    "state": "Punjab",
+    "source": "https://gkuonline.in/"
+  },
+  "leadership": [
+    {
+      "name": "S. Gurlabh Singh Sidhu",
+      "designation": "Chancellor",
+      "source": "https://www.gku.ac.in/leadership/chancellor-leadership"
+    },
+    {
+      "name": "Prof. (Dr.) J. S. Dhiman",
+      "designation": "Pro Vice Chancellor",
+      "source": "https://www.gku.ac.in/leadership/vice-chancellor-leadership"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Portal describes online study with digital tools and interactive classes.",
+      "excerpt": "advanced digital tools and interactive classes",
+      "source": "https://gkuonline.in/"
+    },
+    {
+      "claim": "Teaching by experienced educators and industry professionals.",
+      "excerpt": "Learn from experienced educators and industry professionals",
+      "source": "https://gkuonline.in/"
+    },
+    {
+      "claim": "Assessment mixes continuous assessment with final examinations.",
+      "excerpt": "a good compromise between the continuous assessment",
+      "source": "https://gkuonline.in/"
+    },
+    {
+      "claim": "A GKU Online mobile app gives student login and academic updates (Google Play and App Store).",
+      "excerpt": "Download the GKU Online app to access your student login",
+      "source": "https://gkuonline.in/"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Portal lists its programmes as UGC entitled online programmes and publishes the UGC commission list 2026 and recognition letters.",
+      "excerpt": "UGC Entitled Online Programs",
+      "source": "https://gkuonline.in/"
+    },
+    {
+      "claim": "University reports NAAC A++ with CGPA 3.57.",
+      "excerpt": "A++ Grade with a CGPA of 3.57",
+      "source": "https://www.gku.ac.in/about-gku/approvals-accreditations"
+    },
+    {
+      "claim": "Campus of 100+ acres near Takht Sri Damdama Sahib, Talwandi Sabo (campus fact).",
+      "excerpt": "spreading across the 100+ acres of land",
+      "source": "https://gkuonline.in/about.php"
+    },
+    {
+      "claim": "University offers 50+ UG, PG and doctoral programmes with CBCS and multiple entry and exit (university-wide).",
+      "excerpt": "50+ undergraduate, postgraduate, and doctoral programs",
+      "source": "https://gkuonline.in/about.php"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++, CGPA 3.57; university says valid up to 18 May 2028",
+      "source": "https://www.gku.ac.in/about-gku/approvals-accreditations",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC 2(f)",
+      "value": "Recognised under Section 2(f) of the UGC Act 1956",
+      "source": "https://www.gku.ac.in/about-gku/approvals-accreditations",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Portal publishes UGC commission list 2026 and programmes recognised by the Commission (PDFs)",
+      "source": "https://gkuonline.in/",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MCA": {
+      "pageUrl": "https://gkuonline.in/Master-of-Computer-Application.php",
+      "highlights": [
+        {
+          "claim": "Two-year postgraduate programme focused on computer science, software development and application design.",
+          "excerpt": "focus of the course lies on computer science, software development",
+          "source": "https://gkuonline.in/Master-of-Computer-Application.php"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Covers database management, programming languages, cloud computing, AI, cybersecurity and software project management.",
+          "source": "https://gkuonline.in/Master-of-Computer-Application.php"
+        },
+        {
+          "claim": "Syllabus includes research methodology and dissertation, object-oriented programming (C++/Python/Java), AI and ML, database management and data warehousing, software engineering and project management.",
+          "source": "https://gkuonline.in/Master-of-Computer-Application.php"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree of at least 3 years with 50% marks (45% reserved category), preferably with Mathematics at 10+2 or graduation; a bridge course is required for candidates without Mathematics",
+        "source": "https://gkuonline.in/Master-of-Computer-Application.php"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://gkuonline.in/Master-of-Computer-Application.php"
+      },
+      "examMode": {
+        "value": "Continuous assessment plus final examination; the portal links guidelines for proctored examinations",
+        "source": "https://gkuonline.in/Master-of-Computer-Application.php"
+      },
+      "careerSupport": [
+        {
+          "claim": "Page lists career paths: software developer, system analyst or IT consultant, database administrator, cybersecurity specialist, AI or data scientist, cloud and network engineer, academic or researcher.",
+          "excerpt": "software developer/programmer, system analyst/IT consultant, database administrator",
+          "source": "https://gkuonline.in/Master-of-Computer-Application.php"
+        }
+      ],
+      "copy": "The two-year online MCA focuses on computer science, software development and application design. It covers object-oriented programming in C++, Python or Java, AI and ML, cloud computing and cybersecurity, and includes research methodology and a dissertation."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "city",
+      "ours": "'' (empty)",
+      "official": "Talwandi Sabo, Bathinda, Punjab",
+      "source": "https://gkuonline.in/"
+    },
+    {
+      "field": "programs",
+      "ours": "['MCA'] only",
+      "official": "Portal also lists an online MBA, BBA, BCA, BA, M.Com and several MA programmes; Aug 2026 UGC-DEB list includes MBA (General), BBA, BCA, MCA for GKU",
+      "source": "https://gkuonline.in/"
+    },
+    {
+      "field": "programDetails.MCA.topCompanies / avgSalary",
+      "ours": "TCS, Infosys, Wipro, HCL ...; Rs 4L-14L per annum",
+      "official": "NOT FOUND: the official MCA page prints no recruiter list or salary",
+      "source": "https://gkuonline.in/Master-of-Computer-Application.php"
+    },
+    {
+      "field": "programDetails.MCA.internshipType",
+      "ours": "Industry project and virtual internship",
+      "official": "NOT FOUND on the official MCA page",
+      "source": "https://gkuonline.in/Master-of-Computer-Application.php"
+    }
+  ],
+  "notes": "Portal home warns that https://www.gkudde.in/ is not the authorised website of GKU; it was not visited. Vice Chancellor page lists Dr. Rameshwar Singh as VC in its leadership strip, but the VC message on the same page is signed Prof. Dr. Balraj Singh; treat the VC name as unconfirmed until the university resolves it. No online faculty list on the portal (e-learning material faculty details sit behind the LMS login). NAAC regulator check uses the naac.gov.in xlsx as on 14-08-2025 via audits/naac-audit-2026-11-19.md (A++, c1, 3.57, 19-05-2023). UGC-DEB cross-check uses the August 2026 DEB PDF in audits/ugc-deb-2026-08/main.json. Fees seen on the MCA page were not recorded (out of scope).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 25,
+  "copy": {
+    "intro": "Guru Kashi University is a private university at Talwandi Sabo, Bathinda. The Balaji Education Trust founded it in 2011 under a Punjab Act, and the university reports NAAC A++. Online learners use the GKU Online mobile app.",
+    "usps": "The portal lists its online programmes as UGC entitled and publishes the commission list and recognition letters. The university states its campus covers 100+ acres near Takht Sri Damdama Sahib.",
+    "learning": "Experienced educators and industry professionals teach interactive classes using digital tools. Assessment mixes continuous work with final examinations.",
+    "career": null,
+    "faculty": "S. Gurlabh Singh Sidhu is Chancellor and Prof. (Dr.) J. S. Dhiman is Pro Vice Chancellor."
+  }
+}

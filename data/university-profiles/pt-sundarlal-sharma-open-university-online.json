@@ -1,0 +1,269 @@
+{
+  "id": "pt-sundarlal-sharma-open-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.pssou.ac.in/",
+  "onlinePortal": "https://www.pssou.ac.in/academic-programs",
+  "portalOfficialEvidence": "Online programme pages sit on the university's own domain pssou.ac.in.",
+  "established": {
+    "value": "Established under Chhattisgarh Government Act No. 26 of 2004 (homepage also prints 'Est. 2005')",
+    "source": "https://www.pssou.ac.in/"
+  },
+  "type": {
+    "value": "State Open University (Chhattisgarh Government Act)",
+    "source": "https://www.pssou.ac.in/"
+  },
+  "campus": {
+    "city": "Bilaspur",
+    "state": "Chhattisgarh",
+    "source": "https://www.pssou.ac.in/"
+  },
+  "leadership": [
+    {
+      "name": "Prof. V. K. Saraswat",
+      "designation": "Vice Chancellor, PSSOU",
+      "source": "https://www.pssou.ac.in/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Pushkar Dubey",
+      "designation": "Assistant Professor",
+      "qualification": null,
+      "area": "Department of Business Administration",
+      "programme": "MBA",
+      "source": "https://www.pssou.ac.in/program/OL_MBA"
+    },
+    {
+      "name": "Dr. Mordhawaj Tripathi",
+      "designation": "Assistant Professor",
+      "qualification": null,
+      "area": "Commerce",
+      "programme": "M.Com",
+      "source": "https://www.pssou.ac.in/program/OL_MCOM"
+    },
+    {
+      "name": "Mr. Praveen Toppo",
+      "designation": "Assistant Professor",
+      "qualification": null,
+      "area": "English",
+      "programme": "MA",
+      "source": "https://www.pssou.ac.in/program/OL_MAENG"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Online mode is fully web-based with live interactive webinars.",
+      "excerpt": "100% web-based learning experience featuring live interactive webinars",
+      "source": "https://www.pssou.ac.in/mba_program"
+    },
+    {
+      "claim": "Digitised study modules and interactive discussion forums.",
+      "excerpt": "digitized study modules, interactive discussion forums",
+      "source": "https://www.pssou.ac.in/mba_program"
+    },
+    {
+      "claim": "E-SLM (electronic self-learning material) and syllabus PDFs are available per subject.",
+      "excerpt": "Access E-SLM",
+      "source": "https://www.pssou.ac.in/program/OL_MBA"
+    },
+    {
+      "claim": "Virtual lectures and self-learning material are accessible online.",
+      "excerpt": "Access virtual lectures, self-learning material, and official academic resources online.",
+      "source": "https://www.pssou.ac.in/"
+    },
+    {
+      "claim": "Faculty guide curriculum, self-learning material and learner counselling.",
+      "excerpt": "guide curriculum, self-learning material, and learner counselling",
+      "source": "https://www.pssou.ac.in/program/OL_MBA"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Mission to extend flexible higher education across urban, rural and tribal regions of Chhattisgarh.",
+      "excerpt": "across urban, rural, and tribal regions of Chhattisgarh",
+      "source": "https://www.pssou.ac.in/"
+    },
+    {
+      "claim": "Regional centres at Bilaspur, Raipur, Ambikapur, Jagdalpur, Jashpur, Durg and Kanker.",
+      "excerpt": "Bilaspur, Raipur, Ambikapur, Jagdalpur, Jashpur, Durg, Kanker",
+      "source": "https://www.pssou.ac.in/"
+    },
+    {
+      "claim": "MBA offered in both Online and ODL modes.",
+      "excerpt": "Online & ODL Flexible Modes",
+      "source": "https://www.pssou.ac.in/mba_program"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "2026-27 July, Online(OL), Master of Business Administration (ODL row also listed)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "NAAC A+ (homepage); NAAC list: A+, cycle 1, CGPA 3.28, declared 21-04-2023",
+      "source": "https://www.pssou.ac.in/",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.pssou.ac.in/program/OL_MBA",
+      "highlights": [
+        {
+          "claim": "Designed to build executive leadership, strategic thinking and management skills.",
+          "excerpt": "Designed to build executive leadership, strategic thinking, and modern management skills.",
+          "source": "https://www.pssou.ac.in/mba_program"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Principles of Management; Accounting for Managers; Managerial Economics; Organisational Behaviour; Marketing Management",
+          "source": "https://www.pssou.ac.in/program/OL_MBA"
+        },
+        {
+          "claim": "Sem 2: Human Resource Management; Financial Management; Research Methodology; Business Environment; IT and MIS",
+          "source": "https://www.pssou.ac.in/program/OL_MBA"
+        },
+        {
+          "claim": "Sem 3: Business Policy and Strategic Management; Entrepreneurship Development; Business Ethics and Corporate Governance; electives in marketing, HR and finance (e.g. Advertising and Sales Promotion, Consumer Behaviour, Human Resource Planning, Indian Financial System, Project Finance)",
+          "source": "https://www.pssou.ac.in/program/OL_MBA"
+        },
+        {
+          "claim": "Sem 4: electives incl. International Marketing, Rural Marketing, Sales and Distribution Management, Industrial Relations, Compensation Management, Security Analysis and Portfolio Management, International Finance, Micro Finance; Project Viva Voce",
+          "source": "https://www.pssou.ac.in/program/OL_MBA"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree; '50% Marks' shown on the MBA landing page (the OL_MBA Minimum Qualification section is empty)",
+        "source": "https://www.pssou.ac.in/mba_program"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://www.pssou.ac.in/mba_program"
+      },
+      "examMode": {
+        "value": "Online proctored examinations",
+        "source": "https://www.pssou.ac.in/mba_program"
+      },
+      "careerSupport": [],
+      "copy": "PSSOU's online MBA runs for two years over four semesters, and the university offers it in both Online and ODL modes. Year one covers Principles of Management, Managerial Economics, Financial Management and IT and MIS. Electives in marketing, HR and finance follow in semesters three and four, ending with a Project Viva Voce."
+    },
+    "MA": {
+      "pageUrl": "https://www.pssou.ac.in/academic-programs",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "Online MA pages listed: Education, English, Hindi, Political Science, Sanskrit, Sociology",
+          "source": "https://www.pssou.ac.in/academic-programs"
+        }
+      ],
+      "eligibility": {
+        "value": "MA English: graduate from recognized Board/University in any stream",
+        "source": "https://www.pssou.ac.in/program/OL_MAENG"
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://www.pssou.ac.in/program/OL_MCOM",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MSc": {
+      "pageUrl": "https://www.pssou.ac.in/program/OL_MSCMAT",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "Online MSc listed: Mathematics (OL_MSCMAT)",
+          "source": "https://www.pssou.ac.in/academic-programs"
+        }
+      ],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BA": {
+      "pageUrl": "https://www.pssou.ac.in/program/OL_BA",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "Semester-wise structure published through the sixth semester",
+          "source": "https://www.pssou.ac.in/program/OL_BA"
+        }
+      ],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "naac",
+      "ours": "'' (empty)",
+      "official": "NAAC A+ (homepage; NAAC list A+, 21-04-2023)",
+      "source": "https://www.pssou.ac.in/"
+    },
+    {
+      "field": "city",
+      "ours": "'' (empty)",
+      "official": "Bilaspur, Chhattisgarh",
+      "source": "https://www.pssou.ac.in/"
+    }
+  ],
+  "notes": "The OL_MBA page 'Overview / About Program' paragraph describes the M.Lib.I.Sc programme (portal template error, do not copy). Other online programme pages print 'No description available'. No career or placement support statement found. MBA faculty phone numbers are printed on the portal and were deliberately not recorded.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 22,
+  "copy": {
+    "intro": "PSSOU, a state open university in Bilaspur, was set up under Chhattisgarh Government Act No. 26 of 2004. Its online mode is fully web-based, with live webinars, digitised study modules and e-SLM for each subject.",
+    "usps": "The university's stated mission is to take flexible higher education to urban, rural and tribal parts of Chhattisgarh. Regional centres operate at Bilaspur, Raipur, Ambikapur, Jagdalpur, Jashpur, Durg and Kanker.",
+    "learning": "Faculty guide the curriculum and learner counselling, and virtual lectures sit online beside the self-learning material. Discussion forums run on the same platform.",
+    "career": null,
+    "faculty": "Prof. V. K. Saraswat is Vice Chancellor, and the faculty listed include Dr. Pushkar Dubey, Dr. Mordhawaj Tripathi and Mr. Praveen Toppo."
+  }
+}

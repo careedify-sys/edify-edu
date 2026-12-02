@@ -1,0 +1,296 @@
+{
+  "id": "guru-nanak-dev-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://digital.gndu.ac.in/",
+  "onlinePortal": "https://gndu-online.in/",
+  "portalOfficialEvidence": "The GNDU main site (online.gndu.ac.in, which redirects to digital.gndu.ac.in) links 'Directorate of Online Studies' and 'Online Studies Admission' to www.gndu-online.in (recorded in audits/verify/guru-nanak-dev-university-online-mba-2026-11-28.md). The portal links back to online.gndu.ac.in as 'University Website'.",
+  "established": {
+    "value": "1969, by an Act of the Punjab State Legislature",
+    "source": "https://gndu-online.in/about-gndu"
+  },
+  "type": {
+    "value": "State University (Act of the State Legislature); UGC 'University with Potential for Excellence' status per the portal",
+    "source": "https://gndu-online.in/about-gndu"
+  },
+  "campus": {
+    "city": "Amritsar",
+    "state": "Punjab",
+    "source": "https://gndu-online.in/about-gndu"
+  },
+  "leadership": [
+    {
+      "name": "Prof. (Dr.) Karamjeet Singh",
+      "designation": "Vice Chancellor",
+      "source": "https://gndu-online.in/vcs-message"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Classes run as live interactive sessions plus recorded lectures, digital study material and online platforms.",
+      "excerpt": "live interactive sessions, recorded lectures, digital study materials",
+      "source": "https://gndu-online.in/"
+    },
+    {
+      "claim": "An integrated LMS offers live classes, on-demand replays, e-books and notes, discussion with faculty, and performance reports.",
+      "excerpt": "A fully integrated digital learning platform",
+      "source": "https://gndu-online.in/online-mba-degree-program"
+    },
+    {
+      "claim": "Students book online exams at a time of their choice via the LMS.",
+      "excerpt": "Schedule your online exam at your own convenience via LMS",
+      "source": "https://gndu-online.in/"
+    },
+    {
+      "claim": "Exams are AI-proctored with live video proctoring and facial recognition.",
+      "excerpt": "Live video proctoring, facial recognition and Artificial Intelligence",
+      "source": "https://gndu-online.in/"
+    },
+    {
+      "claim": "The portal posts a timetable for PCP classes scheduled on Sundays for the online session.",
+      "excerpt": "Time Table for PCP Classes Scheduled for Sundays",
+      "source": "https://gndu-online.in/"
+    },
+    {
+      "claim": "An online induction and orientation session is held for first-semester students.",
+      "excerpt": "Induction cum Orientation Session for Directorate of Online Studies",
+      "source": "https://gndu-online.in/"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "University reports NAAC A++ with CGPA 3.85 out of 4.",
+      "excerpt": "CGPA of 3.85/4.00",
+      "source": "https://gndu-online.in/"
+    },
+    {
+      "claim": "Portal says UGC conferred 'University with Potential for Excellence' status.",
+      "excerpt": "University with Potential for Excellence\" status Conferred by UGC",
+      "source": "https://gndu-online.in/"
+    },
+    {
+      "claim": "Online programmes are delivered by the Directorate of Online Studies, GNDU Amritsar.",
+      "excerpt": "The Directorate of Online Studies, GNDU, Amritsar",
+      "source": "https://gndu-online.in/"
+    },
+    {
+      "claim": "Students hold an Academic Bank of Credits (ABC) ID for credit storage and transfer.",
+      "excerpt": "Academic Bank of Credits (ABC) ID",
+      "source": "https://gndu-online.in/online-mca-degree-program"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++, CGPA 3.85",
+      "source": "https://gndu-online.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Portal calls its programmes UGC-approved; DEB register 2026-27 July lists MBA, MBA (Financial / Marketing / Human Resource Management) online",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "Portal says 'Approved by the All India Council for Technical Education (AICTE)'",
+      "source": "https://gndu-online.in/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "eVeritas",
+      "what": "LMS",
+      "source": "https://gndu-online.in/online-mba-degree-program"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://gndu-online.in/online-mba-degree-program",
+      "highlights": [
+        {
+          "claim": "Flexible schedule aimed at working professionals.",
+          "excerpt": "Study anytime without affecting your job or commitments.",
+          "source": "https://gndu-online.in/online-mba-degree-program"
+        },
+        {
+          "claim": "Specialisation choice in Marketing, Finance or HR; the portal also lists separate MBA in Marketing, MBA in HR and MBA in Finance programmes.",
+          "excerpt": "Choose from areas like Marketing, Finance, HR, and more.",
+          "source": "https://gndu-online.in/online-mba-degree-program"
+        },
+        {
+          "claim": "Curriculum uses real-world business skills and case studies.",
+          "excerpt": "Focus on real-world business skills and case studies.",
+          "source": "https://gndu-online.in/online-mba-degree-program"
+        },
+        {
+          "claim": "Taught by academic experts and industry professionals.",
+          "excerpt": "Learn from academic experts and industry professionals.",
+          "source": "https://gndu-online.in/online-mba-degree-program"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Four semesters covering management, marketing, finance, HR and strategy.",
+          "source": "https://gndu-online.in/online-mba-degree-program"
+        },
+        {
+          "claim": "Core papers include Quantitative Methods for Management, Management Principles and Organizational Behaviour, Business Research Methodology, Entrepreneurial Development and MSMEs, Business Communication and Personality Development.",
+          "source": "https://gndu-online.in/online-mba-degree-program"
+        },
+        {
+          "claim": "Students choose one group of discipline-specific courses (Finance, Marketing or HR), e.g. International Financial Management, Advertising and Sales Management, Strategic Human Resource Management.",
+          "source": "https://gndu-online.in/online-mba-degree-program"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's or Master's degree in any discipline with 50% marks (45% SC/ST); foreign students: 15 years of formal schooling",
+        "source": "https://gndu-online.in/online-mba-degree-program"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://gndu-online.in/online-mba-degree-program"
+      },
+      "examMode": {
+        "value": "Internal assessment 30% (assignments, quizzes, project work); end-term AI-proctored online examinations",
+        "source": "https://gndu-online.in/online-mba-degree-program"
+      },
+      "careerSupport": [
+        {
+          "claim": "The page says the MBA prepares students for managerial and leadership roles.",
+          "excerpt": "Enhances leadership skills and opens managerial job roles.",
+          "source": "https://gndu-online.in/online-mba-degree-program"
+        }
+      ],
+      "copy": "GNDU's online MBA runs over four semesters and covers management, marketing, finance, HR and strategy. Students pick one discipline group, Finance, Marketing or HR, and the page says the course uses case studies and real-world business skills."
+    },
+    "MCA": {
+      "pageUrl": "https://gndu-online.in/online-mca-degree-program",
+      "highlights": [
+        {
+          "claim": "Covers programming, databases, web development and software engineering with a practical focus.",
+          "excerpt": "Covers programming, databases, web development, and software engineering.",
+          "source": "https://gndu-online.in/online-mca-degree-program"
+        },
+        {
+          "claim": "Taught by academicians and IT professionals.",
+          "excerpt": "Learn from experienced academicians and IT professionals.",
+          "source": "https://gndu-online.in/online-mca-degree-program"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Four semesters covering programming, data structures, databases, cloud computing and software development, with practical projects.",
+          "source": "https://gndu-online.in/online-mca-degree-program"
+        }
+      ],
+      "eligibility": {
+        "value": "BBA/B.Com/B.Sc. (Economics) or a graduate in any stream with Mathematics/Statistics/Computer Science/IT or similar as an elective, with 50% marks (45% SC/ST); or any bachelor's with 50% and Mathematics at +2 level",
+        "source": "https://gndu-online.in/online-mca-degree-program"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://gndu-online.in/online-mca-degree-program"
+      },
+      "examMode": {
+        "value": "Online proctored exams with assignments, quizzes and projects (portal-wide FAQ)",
+        "source": "https://gndu-online.in/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Page names target roles: software developer, system analyst, IT manager or consultant.",
+          "excerpt": "Prepares you for roles like Software Developer, System Analyst, and IT Manager.",
+          "source": "https://gndu-online.in/online-mca-degree-program"
+        }
+      ],
+      "copy": "Across four semesters, the online MCA covers programming, data structures, databases, cloud computing and software development. Academicians and IT professionals teach it, and the course includes practical projects."
+    },
+    "M.Com": {
+      "pageUrl": "https://gndu-online.in/online-mcom-degree-program",
+      "highlights": [
+        {
+          "claim": "Covers accounting, finance, economics and business laws.",
+          "excerpt": "Covers accounting, finance, economics, and business laws.",
+          "source": "https://gndu-online.in/online-mcom-degree-program"
+        },
+        {
+          "claim": "Taught by academicians and industry experts.",
+          "excerpt": "Learn from qualified academicians and industry experts.",
+          "source": "https://gndu-online.in/online-mcom-degree-program"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Four semesters covering accounting, finance, taxation, economics and business management.",
+          "source": "https://gndu-online.in/online-mcom-degree-program"
+        }
+      ],
+      "eligibility": {
+        "value": "B.Com (Regular/Hons) or BBA with at least 50% marks (45% SC/ST); foreign students: 15 years of formal schooling",
+        "source": "https://gndu-online.in/online-mcom-degree-program"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://gndu-online.in/online-mcom-degree-program"
+      },
+      "examMode": {
+        "value": "Online proctored exams with assignments, quizzes and projects (portal-wide FAQ)",
+        "source": "https://gndu-online.in/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Page names career areas: finance, banking, teaching and corporate roles.",
+          "excerpt": "Prepares you for roles in finance, banking, teaching, and corporate sectors.",
+          "source": "https://gndu-online.in/online-mcom-degree-program"
+        }
+      ],
+      "copy": "GNDU's online M.Com spans four semesters of accounting, finance, taxation, economics, business management and business law. The page says academicians and industry experts teach it."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "forWho",
+      "ours": "'... NAAC A++ Central University degree from Punjab'",
+      "official": "GNDU was established by an Act of the State Legislature (state university), not a central university",
+      "source": "https://gndu-online.in/about-gndu"
+    },
+    {
+      "field": "description",
+      "ours": "'Guru Nanak Dev University - ODL (gndu.ac.in)'",
+      "official": "Online programmes are run by the Directorate of Online Studies at gndu-online.in, separate from the Directorate of ODL",
+      "source": "https://gndu-online.in/about-gndu"
+    },
+    {
+      "field": "programDetails.MBA.specs",
+      "ours": "['General']",
+      "official": "Finance, Marketing and HR groups; separate MBA in Marketing/HR/Finance programmes listed",
+      "source": "https://gndu-online.in/online-mba-degree-program"
+    },
+    {
+      "field": "programDetails.MCA.topCompanies / avgSalary (and MBA/M.Com avgSalary)",
+      "ours": "TCS, Infosys, Wipro...; Rs 4L-14L; MBA Rs 5L-12L; M.Com Rs 4L-10L",
+      "official": "NOT FOUND: no recruiter list or salary figure on the official programme pages",
+      "source": "https://gndu-online.in/online-mca-degree-program"
+    },
+    {
+      "field": "programs",
+      "ours": "['MBA', 'MCA', 'M.Com']",
+      "official": "Portal also lists BCA, BA, B.Com, MA Punjabi and MA English online",
+      "source": "https://gndu-online.in/"
+    }
+  ],
+  "notes": "No faculty list or placement service page found on the portal. The tagline's 'Dual Degree option' claim was not found on the pages read today and was not checked further. Regulator checks: NAAC from audits/naac-audit-2026-11-19.md (A++, c4, 3.85, 20-12-2022); UGC-DEB from audits/verify/guru-nanak-dev-university-online-mba-2026-11-28.md. AICTE and Ministry of Education claims on the portal were not cross-checked. Fees and payment options were seen and not recorded (out of scope).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 44,
+  "copy": {
+    "intro": "Guru Nanak Dev University was set up in 1969 by an Act of the Punjab State Legislature and is based in Amritsar. Its online programmes run through the Directorate of Online Studies, with live interactive sessions, recorded lectures and digital study material.",
+    "usps": "GNDU reports a NAAC A++ grade with a CGPA of 3.85 out of 4. Each student holds an Academic Bank of Credits ID for storing and transferring credits.",
+    "learning": "Teaching mixes live sessions with recorded lectures on an integrated LMS. Exams are AI-proctored, and students book their own exam slot through the LMS.",
+    "career": null,
+    "faculty": null
+  }
+}

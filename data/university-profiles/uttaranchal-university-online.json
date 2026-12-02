@@ -1,0 +1,360 @@
+{
+  "id": "uttaranchal-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.uudoon.in/",
+  "onlinePortal": "https://www.onlineuu.in/",
+  "portalOfficialEvidence": "The portal's banner names www.onlineuu.in as the official website of Uttaranchal University's online degree programme and links the main-site placements page (uudoon.in). A uudoon.in link to onlineuu.in was not re-checked today.",
+  "established": {
+    "value": "2013, under the Uttaranchal University Act, 2012 (Uttarakhand Act No. 11 of 2013)",
+    "source": "https://www.onlineuu.in/"
+  },
+  "type": {
+    "value": "Private University; UGC 2(f) and 12(B) recognised",
+    "source": "https://www.onlineuu.in/"
+  },
+  "campus": {
+    "city": "Premnagar, Dehradun",
+    "state": "Uttarakhand",
+    "source": "https://www.onlineuu.in/mba.php"
+  },
+  "leadership": [
+    {
+      "name": "Dr. Kartikey",
+      "designation": "Director - Academics (online programmes)",
+      "source": "https://www.onlineuu.in/faculty.php"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Archana Saxena",
+      "designation": "Professor",
+      "qualification": null,
+      "area": "",
+      "programme": "MBA",
+      "source": "https://www.onlineuu.in/faculty.php"
+    },
+    {
+      "name": "Dr. Sameer Dev Sharma",
+      "designation": "Professor",
+      "qualification": null,
+      "area": "",
+      "programme": "MBA",
+      "source": "https://www.onlineuu.in/faculty.php"
+    },
+    {
+      "name": "Dr. Shailesh Chamola",
+      "designation": "Professor",
+      "qualification": null,
+      "area": "",
+      "programme": "MBA",
+      "source": "https://www.onlineuu.in/faculty.php"
+    },
+    {
+      "name": "Dr. Megha Aggarwal",
+      "designation": "Professor",
+      "qualification": null,
+      "area": "",
+      "programme": "MBA",
+      "source": "https://www.onlineuu.in/faculty.php"
+    },
+    {
+      "name": "Dr. Farman Ali",
+      "designation": "Associate Professor",
+      "qualification": null,
+      "area": "",
+      "programme": "MBA",
+      "source": "https://www.onlineuu.in/faculty.php"
+    },
+    {
+      "name": "Dr. Ishteyaaq Ahmad",
+      "designation": "Associate Professor",
+      "qualification": null,
+      "area": "",
+      "programme": "MBA",
+      "source": "https://www.onlineuu.in/faculty.php"
+    },
+    {
+      "name": "Dr. Saurabh Pratap Singh Rathore",
+      "designation": "Associate Professor",
+      "qualification": null,
+      "area": "",
+      "programme": "MBA",
+      "source": "https://www.onlineuu.in/faculty.php"
+    },
+    {
+      "name": "Dr. Anil Singh Chauhan",
+      "designation": "Director & Professor (BBA, BCA & BA)",
+      "qualification": null,
+      "area": "",
+      "programme": "centre",
+      "source": "https://www.onlineuu.in/faculty.php"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live plus recorded model, with a suggested 8-10 hours a week.",
+      "excerpt": "Commitment 8-10 hours/week",
+      "source": "https://www.onlineuu.in/mba.php"
+    },
+    {
+      "claim": "MBA delivery counts: 60+ live sessions, 120+ TA sessions, 30+ case studies and projects across 80 credits.",
+      "excerpt": "60+ Live Sessions 120+ TA Sessions 30+ Case Studies & Projects",
+      "source": "https://www.onlineuu.in/mba.php"
+    },
+    {
+      "claim": "A dedicated mentor is assigned to each student.",
+      "excerpt": "a dedicated mentor is assigned to each student",
+      "source": "https://www.onlineuu.in/mba.php"
+    },
+    {
+      "claim": "Integrated LMS and e-library.",
+      "excerpt": "Integrated LMS & e-library",
+      "source": "https://www.onlineuu.in/mba.php"
+    },
+    {
+      "claim": "Learning components: live and recorded video lectures, eSLM, assignments and examinations.",
+      "excerpt": "Live and Recorded video lectures eSLM (Self Learning Materials)",
+      "source": "https://www.onlineuu.in/faqs.php"
+    },
+    {
+      "claim": "Interactive live lectures with chat and discussion forums.",
+      "excerpt": "Interactive live lectures and discussion through Chat & Discussion Forum",
+      "source": "https://www.onlineuu.in/"
+    },
+    {
+      "claim": "Exam training session and a mock test before the main exam.",
+      "excerpt": "enable the MOCK test so that the learner can go through the process",
+      "source": "https://www.onlineuu.in/faqs.php"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "The university's CRC Department gives placement support to online and regular students.",
+      "excerpt": "offers Placement support to both Online and Regular students through its CRC Department",
+      "kind": "service",
+      "source": "https://www.onlineuu.in/faqs.php"
+    },
+    {
+      "claim": "Placement assistance includes CV workshops and mock interviews.",
+      "excerpt": "Placement assistance including CV workshops & mock interviews",
+      "kind": "service",
+      "source": "https://www.onlineuu.in/"
+    },
+    {
+      "claim": "Career assistance and exclusive virtual job fairs.",
+      "excerpt": "Career Assistance & Exclusive Virtual Job Fairs",
+      "kind": "service",
+      "source": "https://www.onlineuu.in/mba.php"
+    },
+    {
+      "claim": "MBA page says 'complete placement assistance'. Assistance, not a guarantee.",
+      "excerpt": "We provide complete placement assistance for your selection in a reputed organization.",
+      "kind": "service",
+      "source": "https://www.onlineuu.in/mba.php"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Additional free Infosys certification course.",
+      "excerpt": "Additional Free Infosys Certification Course",
+      "source": "https://www.onlineuu.in/faqs.php"
+    },
+    {
+      "claim": "Online degree treated as equivalent to the regular-mode degree; an equivalence document is published.",
+      "excerpt": "Equivalence to the Regular mode of degree",
+      "source": "https://www.onlineuu.in/faqs.php"
+    },
+    {
+      "claim": "Industry immersion: training programmes and lectures by industry experts.",
+      "excerpt": "Specially curated training programs, lectures by industry experts",
+      "source": "https://www.onlineuu.in/mba.php"
+    },
+    {
+      "claim": "24x7 learner support.",
+      "excerpt": "24x7 Learner Support",
+      "source": "https://www.onlineuu.in/faqs.php"
+    },
+    {
+      "claim": "No age bar for online UG and PG degrees.",
+      "excerpt": "No Age bar.",
+      "source": "https://www.onlineuu.in/faqs.php"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+ Grade (NAAC xlsx: cycle 1, CGPA 3.30, declared 11-01-2022)",
+      "source": "https://www.onlineuu.in/mba.php",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Online MBA on the DEB register 2026-27 July and earlier years",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC 2(f)/12(B)",
+      "value": "Recognised under Sections 2(f) and 12(B) of the UGC Act",
+      "source": "https://www.onlineuu.in/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "AICTE",
+      "value": "Portal says online degrees are recognised by UGC and AICTE",
+      "source": "https://www.onlineuu.in/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Infosys",
+      "what": "certification",
+      "source": "https://www.onlineuu.in/faqs.php"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.onlineuu.in/mba.php",
+      "highlights": [
+        {
+          "claim": "80 credits; specialisation by electives in Semesters 3 and 4, single or dual.",
+          "excerpt": "Single Dual Select Specialization",
+          "source": "https://www.onlineuu.in/mba.php"
+        },
+        {
+          "claim": "Admissions open for the January 2027 session.",
+          "excerpt": "Admissions Open for January 2027 Session",
+          "source": "https://www.onlineuu.in/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Principles and Practices of Management, Accounting for Managerial Decisions, Economics for Managers, Business Environment, E-Commerce.",
+          "source": "https://www.onlineuu.in/mba.php"
+        },
+        {
+          "claim": "Semester 2: Emerging Business Law, Business Research Methods, Marketing Management, Business Analytics, Operations Management.",
+          "source": "https://www.onlineuu.in/mba.php"
+        },
+        {
+          "claim": "Semester 3: Strategic Management, Supply Chain Management, Financial Statement Analysis, two specialisation papers.",
+          "source": "https://www.onlineuu.in/mba.php"
+        },
+        {
+          "claim": "Semester 4: Entrepreneurship Development, Corporate Governance, project work, two specialisation papers.",
+          "source": "https://www.onlineuu.in/mba.php"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree of at least three years with minimum 50% (General) or 45% (Reserved). Working professionals with 2 years' experience are told to contact admissions.",
+        "source": "https://www.onlineuu.in/mba.php"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://www.onlineuu.in/mba.php"
+      },
+      "examMode": {
+        "value": "Online proctored, from anywhere with good internet",
+        "source": "https://www.onlineuu.in/faqs.php"
+      },
+      "careerSupport": [
+        {
+          "claim": "Career assistance and virtual job fairs; complete placement assistance (wording as printed).",
+          "excerpt": "Career Assistance & Exclusive Virtual Job Fairs",
+          "source": "https://www.onlineuu.in/mba.php"
+        }
+      ],
+      "copy": "Eighty credits make up the online MBA, which runs two years over four semesters. Semester 1 opens with management, accounting, economics and E-Commerce, and later semesters add Business Analytics, Strategic Management and Supply Chain Management before project work in Semester 4. Students choose a single or dual specialisation through electives in Semesters 3 and 4."
+    },
+    "MCA": {
+      "pageUrl": "https://www.onlineuu.in/mca.php",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Passed BCA, B.Sc (CS), B.Sc (IT), B.E./B.Tech (CSE or IT) or equivalent degree",
+        "source": "https://www.onlineuu.in/mca.php"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://www.onlineuu.in/mca.php"
+      },
+      "examMode": {
+        "value": "Online proctored",
+        "source": "https://www.onlineuu.in/faqs.php"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "BBA": {
+      "pageUrl": "https://www.onlineuu.in/bba.php",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 pass from a recognised board (the BBA page text says 'eligible to enroll in the BCA program', a copy error on the official page)",
+        "source": "https://www.onlineuu.in/bba.php"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters",
+        "source": "https://www.onlineuu.in/bba.php"
+      },
+      "examMode": {
+        "value": "Online proctored",
+        "source": "https://www.onlineuu.in/faqs.php"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "BCA": {
+      "pageUrl": "https://www.onlineuu.in/bca.php",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 pass from a recognised board",
+        "source": "https://www.onlineuu.in/bca.php"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters",
+        "source": "https://www.onlineuu.in/bca.php"
+      },
+      "examMode": {
+        "value": "Online proctored",
+        "source": "https://www.onlineuu.in/faqs.php"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "BA": {
+      "pageUrl": "https://www.onlineuu.in/ba.php",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 pass from a recognised board",
+        "source": "https://www.onlineuu.in/ba.php"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters",
+        "source": "https://www.onlineuu.in/ba.php"
+      },
+      "examMode": {
+        "value": "Online proctored",
+        "source": "https://www.onlineuu.in/faqs.php"
+      },
+      "careerSupport": [],
+      "copy": null
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [],
+  "notes": "Testimonials on the portal homepage (Anushka Negi, Dimple Verma and others, with employer names) read as campus MBA and MCA alumni of the CRC, not online learners. Do not use them as online-programme outcomes. The faculty page lists about 50 names with designations only; no qualifications or subject areas are printed, so only 'Dr.' titles are recorded. The portal's disclosures link a file titled 'Application Submitted to UGC-DEB', which was not opened. NAAC A+ (declared 11-01-2022) reaches five years on 11-01-2027; see Q28 in the prior sheet audits/verify/uttaranchal-university-online-2026-11-18.md. No new conflicts were found beyond those already logged in that sheet.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 52,
+  "thin": false,
+  "copy": {
+    "intro": "Uttaranchal University was set up in 2013 under the Uttaranchal University Act, 2012, and its campus is at Premnagar, Dehradun. Online study follows a live plus recorded model at a suggested 8 to 10 hours a week.",
+    "usps": "Online UG and PG degrees carry no age bar, and learners get 24x7 support and a free Infosys certification course. The university also publishes a document treating its online degree as equivalent to the regular one.",
+    "learning": "Each student gets a dedicated mentor, an integrated LMS and an e-library. The MBA alone lists 60+ live sessions, 120+ TA sessions and 30+ case studies and projects across 80 credits, and an exam training session and mock test come before the main exam.",
+    "career": "The university states its CRC Department gives placement support to online and regular students alike, including CV workshops and mock interviews. It also runs virtual job fairs, and the MBA page says it provides complete placement assistance.",
+    "faculty": "Dr. Kartikey directs academics for the online programmes, and the MBA faculty below includes professors such as Dr. Archana Saxena and Dr. Sameer Dev Sharma."
+  }
+}

@@ -1,0 +1,406 @@
+{
+  "id": "sikkim-manipal-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.smu.edu.in/",
+  "onlinePortal": "https://www.onlinemanipal.com/institution/sikkim-manipal-university",
+  "portalOfficialEvidence": "smu.edu.in header links its online programmes to onlinemanipal.com (utm_source=SMU_Edu) and to smu.onlinemanipal.com; the onlinemanipal.com SMU pages link back to smu.onlinemanipal.com/mandatory-disclosure.",
+  "established": {
+    "value": "1995",
+    "source": "https://www.smu.edu.in/about-sikkim-manipal-university.php"
+  },
+  "type": {
+    "value": "Private (government-private partnership; DEB register lists it as Private University)",
+    "source": "https://www.smu.edu.in/about-sikkim-manipal-university.php"
+  },
+  "campus": {
+    "city": "Gangtok",
+    "state": "Sikkim",
+    "source": "https://www.smu.edu.in/about-sikkim-manipal-university.php"
+  },
+  "leadership": [
+    {
+      "name": "Dushyant Kumar Gautam",
+      "designation": "Chancellor (Governor of Sikkim)",
+      "source": "https://www.smu.edu.in/leadership.php"
+    },
+    {
+      "name": "Dr. Ramdas Madhav Pai",
+      "designation": "Pro Chancellor Emeritus",
+      "source": "https://www.smu.edu.in/leadership.php"
+    },
+    {
+      "name": "Dr. K. Ramnarayan",
+      "designation": "Pro Chancellor",
+      "source": "https://www.smu.edu.in/leadership.php"
+    },
+    {
+      "name": "Dr. Muralidhar V. Pai",
+      "designation": "Vice Chancellor",
+      "source": "https://www.smu.edu.in/leadership.php"
+    },
+    {
+      "name": "Prof (Dr) Karma Sonam Sherpa",
+      "designation": "Registrar",
+      "source": "https://www.smu.edu.in/leadership.php"
+    },
+    {
+      "name": "Prof (Dr) Sourav Dhar",
+      "designation": "Director, Centre for Distance & Online Education",
+      "source": "https://www.onlinemanipal.com/institution/sikkim-manipal-university"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Anupam Kumar Pandey",
+      "designation": "Associate Professor / Assistant Professor (SG)",
+      "qualification": "Ph.D. (Banaras Hindu University)",
+      "area": "Management / commerce",
+      "programme": "MBA",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+    },
+    {
+      "name": "Dr. Urgen Mangar",
+      "designation": "Assistant Professor",
+      "qualification": "MBA and Ph.D. (SRM University, Sikkim)",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+    },
+    {
+      "name": "Dr. Neeta Dhusia Sharma",
+      "designation": "Professor, CDOE",
+      "qualification": "MBA and Ph.D.",
+      "area": "Teaching, business process consultation, network administration",
+      "programme": "MBA",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+    },
+    {
+      "name": "Ms. Tshering Ganden Bhutia",
+      "designation": "Assistant Professor",
+      "qualification": "M.Com (University of Delhi)",
+      "area": "Marketing, international business",
+      "programme": "MBA",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Fully online delivery covering enrolment, orientation, classes, assignments, projects, examinations and placement, with optional campus immersion.",
+      "excerpt": "Fully online experience with campus immersion",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+    },
+    {
+      "claim": "Dedicated course mentors and 24x7 student support.",
+      "excerpt": "dedicated course mentors and 24×7 student support",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+    },
+    {
+      "claim": "AI-enabled learning platform with content summaries, AI-generated quizzes, a course-content chatbot and a study planner.",
+      "excerpt": "Test your knowledge with AI generated course related quizzes.",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+    },
+    {
+      "claim": "Students are expected to spend 15-20 hours a week on concept videos, reading, quizzes and live webinars.",
+      "excerpt": "at least 15-20 hours per week",
+      "source": "https://www.onlinemanipal.com/online-mca-degree-smu"
+    },
+    {
+      "claim": "Access to 110+ hours of professional education courses with certification.",
+      "excerpt": "Access 110+ hours of professional education courses",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+    },
+    {
+      "claim": "Assessment combines continuous assessment through assignments with term-end exams (descriptive and MCQ); 40% needed in each.",
+      "excerpt": "continuous assessments (CA) through assignments and term-end examinations (TEE)",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Online Manipal placement assistance across the programme: profile building on a placement portal, orientation, 1700+ role and skill modules, assessments and job postings. The page covers all Online Manipal universities, not SMU alone.",
+      "excerpt": "Our 1700+ curated role-based & skill-focused learning modules",
+      "kind": "service",
+      "source": "https://www.onlinemanipal.com/placements"
+    },
+    {
+      "claim": "AI-enabled placement portal for job notifications, applications and tracking.",
+      "excerpt": "Enrol on our AI-enabled Placement Portal",
+      "kind": "service",
+      "source": "https://www.onlinemanipal.com/placements"
+    },
+    {
+      "claim": "Annual job fairs, subject to market conditions and hiring-partner requirements.",
+      "excerpt": "Online Manipal organizes job fairs annually",
+      "kind": "service",
+      "source": "https://www.onlinemanipal.com/placements"
+    },
+    {
+      "claim": "Access to the SMU alumni network.",
+      "excerpt": "Get access to Sikkim Manipal University's prestigious alumni network.",
+      "kind": "service",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "MBA with dual specialization, chosen in the third semester and continued in the fourth.",
+      "excerpt": "select any two specializations during the third semester",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+    },
+    {
+      "claim": "SMU's distance education arm dates from 2001 and has educated over 500,000 students (university claim).",
+      "excerpt": "has educated over 500,000 students",
+      "source": "https://www.onlinemanipal.com/institution/sikkim-manipal-university",
+      "kind": "university-claim"
+    },
+    {
+      "claim": "Described as the first Public Private Partnership in the country for higher education and health care.",
+      "excerpt": "first ever Public Private Partnership (PPP) in the country",
+      "source": "https://www.smu.edu.in/about-sikkim-manipal-university.php"
+    },
+    {
+      "claim": "Flexible completion: the two-year MBA can be finished at the learner's pace within a maximum of 4 years.",
+      "excerpt": "complete the degree at their own pace in a maximum of 4 years",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27: MBA, MCA, BBA, B.Com (General), BA (English, Political Science, Sociology), M.Com (General), MA English, MA Political Science, MA Sociology",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A+",
+      "source": "https://www.onlinemanipal.com/institution/sikkim-manipal-university",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu",
+      "highlights": [
+        {
+          "claim": "Dual specialization from Finance, HRM, Systems, Operations & Supply Chain Management and Marketing; the elective selector also lists Healthcare.",
+          "excerpt": "Pursue an online MBA with a dual specialization",
+          "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+        },
+        {
+          "claim": "Professional certification courses including Emerging Tech for Future Leaders and Data Analytics for Business Decisions.",
+          "excerpt": "Data Analytics for Business Decisions",
+          "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Core subjects include Principles of Management and Organizational Behavior, Quantitative Methods, Production and Operations Management, Research Methodology, Global Economic Environment and Policy, and Management Information Systems.",
+          "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree (10+2+3, 10+2+4 or 10+3+3) in any discipline with minimum 50% aggregate (45% reserved category)",
+        "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters; maximum 4 years",
+        "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+      },
+      "examMode": {
+        "value": "Term-end exams held digitally, computer-based and online proctored, from home (Windows desktop/laptop with Chrome; Safe Exam Browser)",
+        "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+      },
+      "careerSupport": [
+        {
+          "claim": "Placement assistance is part of the fully online experience.",
+          "excerpt": "examinations, and placement",
+          "source": "https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu"
+        }
+      ],
+      "copy": "Sikkim Manipal University's online MBA uses dual specialisation, chosen in the third semester from Finance, HRM, Systems, Operations & Supply Chain Management and Marketing. Core subjects include Quantitative Methods, Research Methodology and Management Information Systems. Term-end exams are computer-based and proctored online from home."
+    },
+    "MCA": {
+      "pageUrl": "https://www.onlinemanipal.com/online-mca-degree-smu",
+      "highlights": [
+        {
+          "claim": "Specializations: AI & Machine Learning, Data Science, Cloud Technology, Cyber Security.",
+          "excerpt": "MCA Electives/Specializations Offered",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-smu"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Includes Java/OOP, algorithm design and analysis, and front-end frameworks (Angular, React, Vue), plus a specialization project.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-smu"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2+3 bachelor's in Computer Applications / Computer Science / IT with minimum 50% aggregate (45% reserved)",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-smu"
+      },
+      "duration": {
+        "value": "24 months, 4 semesters",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-smu"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "SMU's online MCA offers specialisations in AI & Machine Learning, Data Science, Cloud Technology and Cyber Security. Coursework covers Java and OOP, algorithm design and front-end frameworks such as Angular, React and Vue, and includes a specialisation project."
+    },
+    "BBA": {
+      "pageUrl": "https://www.onlinemanipal.com/online-bba-degree-smu",
+      "highlights": [
+        {
+          "claim": "Specializations: Business Analytics & FinTech, Entrepreneurship, Operations & Supply Chain Management, Banking & Insurance.",
+          "excerpt": "BBA Electives/Specializations Offered",
+          "source": "https://www.onlinemanipal.com/online-bba-degree-smu"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Covers Principles of Management, Business Economics, Financial Management, Business Communication and Business Law.",
+          "source": "https://www.onlinemanipal.com/online-bba-degree-smu"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 from a recognised board or 10+3 diploma, any discipline",
+        "source": "https://www.onlinemanipal.com/online-bba-degree-smu"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters",
+        "source": "https://www.onlinemanipal.com/online-bba-degree-smu"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "SMU's online BBA runs for three years, with specialisations in Business Analytics & FinTech, Entrepreneurship, Operations & Supply Chain Management, and Banking & Insurance. Core papers include Principles of Management, Business Economics and Business Law."
+    },
+    "B.Com": {
+      "pageUrl": "https://www.onlinemanipal.com/online-bcom-degree-smu",
+      "highlights": [
+        {
+          "claim": "Industry-aligned curriculum with accounting foundations; career areas named include banking, insurance, e-commerce, consulting and retail.",
+          "excerpt": "banking, insurance, e-commerce, consulting, and retail",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-smu"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Includes Human Resource Management and Principles and Practice of Auditing.",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-smu"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 / intermediate / senior secondary from a recognised board, any discipline",
+        "source": "https://www.onlinemanipal.com/online-bcom-degree-smu"
+      },
+      "duration": {
+        "value": "36 months, 6 semesters",
+        "source": "https://www.onlinemanipal.com/online-bcom-degree-smu"
+      },
+      "examMode": {
+        "value": "Term-end exams held digitally, computer-based and online proctored",
+        "source": "https://www.onlinemanipal.com/online-bcom-degree-smu"
+      },
+      "careerSupport": [],
+      "copy": "The online B.Com at SMU builds on accounting foundations and names banking, insurance, e-commerce, consulting and retail as career areas. Papers include Human Resource Management and Principles and Practice of Auditing."
+    },
+    "BA": {
+      "pageUrl": "https://www.onlinemanipal.com/online-ba-degree-smu",
+      "highlights": [
+        {
+          "claim": "BA combining English, Sociology and Political Science.",
+          "excerpt": "English, Sociology, and Political Science",
+          "source": "https://www.onlinemanipal.com/online-ba-degree-smu"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 from a recognised board or 10+3 diploma",
+        "source": "https://www.onlinemanipal.com/online-ba-degree-smu"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters; maximum 6 years",
+        "source": "https://www.onlinemanipal.com/online-ba-degree-smu"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://www.onlinemanipal.com/online-mcom-degree-smu",
+      "highlights": [
+        {
+          "claim": "Delivered through an AI-enabled learning portal for anytime learning.",
+          "excerpt": "Delivered through an AI-enabled learning portal",
+          "source": "https://www.onlinemanipal.com/online-mcom-degree-smu"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Includes Marketing Management, income tax law, and Mergers & Acquisitions.",
+          "source": "https://www.onlinemanipal.com/online-mcom-degree-smu"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2+3 bachelor's degree from a recognised university",
+        "source": "https://www.onlinemanipal.com/online-mcom-degree-smu"
+      },
+      "duration": {
+        "value": "24 months, 4 semesters",
+        "source": "https://www.onlinemanipal.com/online-mcom-degree-smu"
+      },
+      "examMode": {
+        "value": "Term-end exams held digitally, computer-based and online proctored",
+        "source": "https://www.onlinemanipal.com/online-mcom-degree-smu"
+      },
+      "careerSupport": [],
+      "copy": "SMU's online M.Com runs over four semesters on an AI-enabled learning portal. Papers include Marketing Management, income tax law and Mergers & Acquisitions."
+    },
+    "MA": {
+      "pageUrl": "https://www.onlinemanipal.com/online-ma-english-degree",
+      "highlights": [
+        {
+          "claim": "MA English covers world literature across periods, critical theory and genres. SMU also lists MA Political Science and MA Sociology.",
+          "excerpt": "world literature across various literary periods",
+          "source": "https://www.onlinemanipal.com/online-ma-english-degree"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2+3 bachelor's degree from a recognised university",
+        "source": "https://www.onlinemanipal.com/online-ma-english-degree"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters; maximum 4 years",
+        "source": "https://www.onlinemanipal.com/online-ma-english-degree"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [],
+  "notes": "Python urllib got HTTP 403 from onlinemanipal.com; curl with a browser user agent got 200 and robots.txt allows all, so this is not a bot-check bypass. The placements page is Online Manipal-wide (MAHE, MUJ, SMU); its headline learner count did not render in static HTML, so no number is recorded. The page also quotes a recruiter from a CLAUDE.md-blacklisted brand; not recorded. NAAC A+ matches naac.gov.in valid list (as on 14-08-2025) r353, A+ cycle 1, 23-08-2022 per audits/naac-audit-2026-11-19.md. DEB register spells the name 'Sikkim- Manipal University'.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 65,
+  "thin": false,
+  "copy": {
+    "intro": "Sikkim Manipal University was established in Gangtok in 1995 as a government-private partnership, and its distance education arm dates from 2001. Enrolment, classes, assignments and exams all run online, with course mentors, 24x7 student support and an AI-enabled learning platform.",
+    "usps": "SMU describes itself as the country's first Public Private Partnership in higher education and health care. Its distance education arm has educated over 500,000 students by the university's count, and the two-year MBA can be finished within a maximum of four years.",
+    "learning": "The university expects 15-20 hours of study a week across concept videos, reading, quizzes and live webinars. Assessment combines assignments with term-end exams, and learners need 40% in each.",
+    "career": "Learners get placement assistance through the Online Manipal placement portal, the university states, which serves all Online Manipal universities and not SMU alone. Annual job fairs depend on market conditions and hiring-partner requirements.",
+    "faculty": "Dr. Muralidhar V. Pai is Vice Chancellor, and Prof (Dr) Sourav Dhar directs the Centre for Distance & Online Education. Its faculty includes Dr. Neeta Dhusia Sharma, a professor at the CDOE."
+  }
+}

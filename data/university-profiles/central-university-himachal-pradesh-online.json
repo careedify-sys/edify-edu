@@ -1,0 +1,259 @@
+{
+  "id": "central-university-himachal-pradesh-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.cuhimachal.ac.in/",
+  "onlinePortal": "https://cdoe.cuhimachal.ac.in/",
+  "portalOfficialEvidence": "Subdomain of the university domain cuhimachal.ac.in; coordinator emails use hpcu.ac.in; existing verify sheet lists it as the official CDOE site.",
+  "established": {
+    "value": "Central Universities Act 2009 (university); CDOE established 2025",
+    "source": "https://cdoe.cuhimachal.ac.in/about-cdoe"
+  },
+  "type": {
+    "value": "Central (established by Government of India under the Central Universities Act 2009)",
+    "source": "https://cdoe.cuhimachal.ac.in/about-cdoe"
+  },
+  "campus": {
+    "city": "Dharamshala",
+    "state": "Himachal Pradesh",
+    "source": "https://cdoe.cuhimachal.ac.in/about-cdoe"
+  },
+  "leadership": [
+    {
+      "name": "Prof. (Dr.) Harmohinder Singh Bedi",
+      "designation": "Chancellor",
+      "source": "https://cdoe.cuhimachal.ac.in/"
+    },
+    {
+      "name": "Prof. (Dr.) Sat Prakash Bansal",
+      "designation": "Vice Chancellor",
+      "source": "https://cdoe.cuhimachal.ac.in/"
+    },
+    {
+      "name": "Prof. (Dr.) Vishal Sood",
+      "designation": "Director, CDOE",
+      "source": "https://cdoe.cuhimachal.ac.in/"
+    },
+    {
+      "name": "Dr. Narender Kumar Sankhyan",
+      "designation": "Registrar",
+      "source": "https://cdoe.cuhimachal.ac.in/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Aditi Sharma",
+      "designation": "Assistant Professor; Programme Coordinator, MBA",
+      "qualification": "Not printed",
+      "area": "Business Communication Skills",
+      "programme": "MBA",
+      "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-business-administration-mba-programme"
+    },
+    {
+      "name": "Prof. Surya Rashmi Rawat",
+      "designation": "Course Coordinator",
+      "qualification": "Not printed",
+      "area": "Marketing Management; Indian Ethos and Business Ethics",
+      "programme": "MBA",
+      "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-business-administration-mba-programme"
+    },
+    {
+      "name": "Prof. (Dr.) Manpreet Arora",
+      "designation": "Course Coordinator",
+      "qualification": "Not printed",
+      "area": "Accounting for Managerial Decisions; Financial Management; Indian Financial System",
+      "programme": "MBA",
+      "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-business-administration-mba-programme"
+    },
+    {
+      "name": "Dr Bhawana Bhardwaj",
+      "designation": "Course Coordinator",
+      "qualification": "Not printed",
+      "area": "Organisational Behaviour; Conflict Management and Negotiation",
+      "programme": "MBA",
+      "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-business-administration-mba-programme"
+    },
+    {
+      "name": "Dr. Devesh Kumar",
+      "designation": "Course Coordinator",
+      "qualification": "Not printed",
+      "area": "Managerial Economics; Business Research Methods",
+      "programme": "MBA",
+      "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-business-administration-mba-programme"
+    },
+    {
+      "name": "Dr. Sarvesh Kumar",
+      "designation": "Course Coordinator",
+      "qualification": "Not printed",
+      "area": "Consumer Behaviour",
+      "programme": "MBA",
+      "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-business-administration-mba-programme"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Instruction uses e-SLM, video lectures, audio podcasts, live discussion forums, interactive sessions, e-tutorials, OERs and expert lectures.",
+      "excerpt": "e-self learning material (e-SLM), video lectures, Audio podcasts, live discussion forums",
+      "source": "https://cdoe.cuhimachal.ac.in/about-cdoe"
+    },
+    {
+      "claim": "Programmes run on SWAYAM as the LMS, following its four-quadrant approach.",
+      "excerpt": "we follow 4-quadrant approach of SWAYAM",
+      "source": "https://cdoe.cuhimachal.ac.in/faqs"
+    },
+    {
+      "claim": "Study material in English; video lectures, forums and live sessions bilingual (Hindi and English).",
+      "excerpt": "e-tutorials (video lectures), discussion forum, live sessions etc shall be in bilingual",
+      "source": "https://cdoe.cuhimachal.ac.in/faqs"
+    },
+    {
+      "claim": "Same curriculum as the university's face-to-face programmes, with Indian Knowledge System courses included.",
+      "excerpt": "The CDOE follows the same curriculum which is being offered in face-to-face",
+      "source": "https://cdoe.cuhimachal.ac.in/about-cdoe"
+    },
+    {
+      "claim": "Dedicated academic team of programme coordinators, course coordinators, course mentors and dedicated faculty.",
+      "excerpt": "programme coordinators, course coordinators, course mentors and dedicated faculty members",
+      "source": "https://cdoe.cuhimachal.ac.in/about-cdoe"
+    },
+    {
+      "claim": "SAMARTH student portal for learners.",
+      "excerpt": "SAMARTH Student Portal Login",
+      "source": "https://cdoe.cuhimachal.ac.in/"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "A central university set up by the Government of India.",
+      "excerpt": "established by Government of India under Central Universities Act 2009",
+      "source": "https://cdoe.cuhimachal.ac.in/about-cdoe"
+    },
+    {
+      "claim": "Internship or fieldwork is an integral component of programmes.",
+      "excerpt": "internship/field work have been made integral components",
+      "source": "https://cdoe.cuhimachal.ac.in/about-cdoe"
+    },
+    {
+      "claim": "No entrance test for MA admission.",
+      "excerpt": "There shall be no entrance test for admission to any MA Programme.",
+      "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-economics-programme"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Entitled for OL programmes, Regn ID HEI-Exempted-U-0178, from July 2025; online MBA on DEB register 2026-27",
+      "source": "https://cdoe.cuhimachal.ac.in/",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [
+    {
+      "name": "SWAYAM",
+      "what": "LMS",
+      "source": "https://cdoe.cuhimachal.ac.in/faqs"
+    },
+    {
+      "name": "SAMARTH",
+      "what": "LMS",
+      "source": "https://cdoe.cuhimachal.ac.in/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-business-administration-mba-programme",
+      "highlights": [
+        {
+          "claim": "Two-year online MBA; in semester 2 the learner picks one specialisation course from Retail Management, Indian Financial System, Conflict Management and Negotiation.",
+          "excerpt": "students are required to select only one course out of these three",
+          "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-business-administration-mba-programme"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Marketing Management, Organisational Behaviour, Business Communication Skills, Accounting for Managerial Decisions, Managerial Economics, Indian Knowledge System.",
+          "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-business-administration-mba-programme"
+        },
+        {
+          "claim": "Semester 2: Consumer Behaviour, HRM, Financial Management, one optional specialisation course, Business Research Methods, Indian Ethos and Business Ethics.",
+          "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-business-administration-mba-programme"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduation in any stream from a UGC / AICTE recognised institution",
+        "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-business-administration-mba-programme"
+      },
+      "duration": {
+        "value": "Two years (programme title); duration field blank on page",
+        "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-business-administration-mba-programme"
+      },
+      "examMode": {
+        "value": "Proctored exams; CIA and end-semester via physical, online or proctored mode as the university decides",
+        "source": "https://cdoe.cuhimachal.ac.in/faqs"
+      },
+      "careerSupport": [],
+      "copy": "Students start the two-year online MBA with Marketing Management, Organisational Behaviour, Managerial Economics and an Indian Knowledge System course. In semester 2 you pick one specialisation course from Retail Management, Indian Financial System, or Conflict Management and Negotiation. Exams are proctored."
+    },
+    "MA": {
+      "pageUrl": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-economics-programme",
+      "highlights": [
+        {
+          "claim": "Online MA in Economics, History and Political Science.",
+          "excerpt": "Two Years Online Master of Arts (Political Science) Programme",
+          "source": "https://cdoe.cuhimachal.ac.in/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Three-year bachelor's degree from a recognised university with minimum 120 credits; no entrance test",
+        "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-economics-programme"
+      },
+      "duration": {
+        "value": "Two years",
+        "source": "https://cdoe.cuhimachal.ac.in/"
+      },
+      "examMode": {
+        "value": "Proctored exams",
+        "source": "https://cdoe.cuhimachal.ac.in/faqs"
+      },
+      "careerSupport": []
+    },
+    "MCA": {
+      "pageUrl": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-computer-applications-mca-programme",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "BCA / B.Sc CS / B.E. CSE or equivalent; or any bachelor's with Mathematics at 10+2 or graduation, with bridge courses",
+        "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-computer-applications-mca-programme"
+      },
+      "duration": {
+        "value": "Two years",
+        "source": "https://cdoe.cuhimachal.ac.in/"
+      },
+      "examMode": {
+        "value": "Proctored exams",
+        "source": "https://cdoe.cuhimachal.ac.in/faqs"
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "city",
+      "ours": "(blank)",
+      "official": "Dharamshala",
+      "source": "https://cdoe.cuhimachal.ac.in/about-cdoe"
+    }
+  ],
+  "notes": "No career or placement service described for online learners. Faculty listed are course coordinators; qualifications not printed. Coordinator emails were seen but not recorded. The homepage links an NIQ for remote proctoring services, consistent with proctored exams. NAAC cross-check: audits/naac-audit-2026-11-19.md r126, A+ cycle 2, 19-07-2023, matches our A+.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 30,
+  "copy": {
+    "intro": "Based in Dharamshala, the Central University of Himachal Pradesh was set up by the Government of India under the Central Universities Act 2009. Its Centre for Distance and Online Education opened in 2025 and teaches on SWAYAM, with study material in English and video lectures and live sessions in both Hindi and English.",
+    "usps": "Internship or fieldwork is built into its programmes, and MA admission needs no entrance test.",
+    "learning": "Courses follow SWAYAM's four-quadrant approach and keep the same curriculum as the campus programmes, with Indian Knowledge System courses added. Each programme has coordinators, course mentors and dedicated faculty behind it.",
+    "career": null,
+    "faculty": "Dr. Aditi Sharma coordinates the MBA, and Prof. (Dr.) Vishal Sood directs the CDOE."
+  }
+}

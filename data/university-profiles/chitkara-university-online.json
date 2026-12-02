@@ -1,0 +1,310 @@
+{
+  "id": "chitkara-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.chitkara.edu.in/",
+  "onlinePortal": "https://www.chitkara.edu.in/online/",
+  "portalOfficialEvidence": "The online portal sits on the university's own domain (chitkara.edu.in/online/).",
+  "established": {
+    "value": "2010 (established by the Punjab State Legislature under The Chitkara University Act)",
+    "source": "https://www.chitkara.edu.in/accreditation-recognition/"
+  },
+  "type": {
+    "value": "State Private University (Chitkara University Act, Punjab State Legislature); confers degrees per UGC Sections 2(f)",
+    "source": "https://www.chitkara.edu.in/accreditation-recognition/"
+  },
+  "campus": {
+    "city": "Chandigarh-Patiala National Highway (Rajpura)",
+    "state": "Punjab",
+    "source": "https://www.chitkara.edu.in/online/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. Ashok K Chitkara",
+      "designation": "Chancellor",
+      "source": "https://www.chitkara.edu.in/accreditation-recognition/"
+    },
+    {
+      "name": "Dr. Madhu Chitkara",
+      "designation": "President & Co-Founder",
+      "source": "https://www.chitkara.edu.in/accreditation-recognition/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Aman Chugh",
+      "designation": "Listed under 'Our Faculty'; also named as mentor of the CXO's Next Gen Investing Club as CA (Dr.) Aman Chugh",
+      "qualification": "CA (as printed)",
+      "area": "Finance",
+      "programme": "MBA",
+      "source": "https://www.chitkara.edu.in/online/online-mba-in-finance/"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Learners get 24/7 access to live and recorded lectures.",
+      "excerpt": "24/7 access to live and recorded lectures",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "claim": "Students can join live classes, download them for review, and sit examinations online.",
+      "excerpt": "You can join LIVE classes, download them to review",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "claim": "Learners get Coursera, LinkedIn Learning, EY learning resources and Harvard Business case studies at no extra cost.",
+      "excerpt": "Access World-Class Content & Case Studies at No Extra Cost",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "claim": "A Minor in Artificial Intelligence in Business is offered as part of all MBA majors.",
+      "excerpt": "Minor in Artificial Intelligence in Business as part of all MBA Majors",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "claim": "Students may qualify for the DeakinCo. mini MBA, with an option to transfer at least one semester's credits to a Deakin University MBA.",
+      "excerpt": "option to transfer at least one full semester's credits",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "claim": "Assignments are submitted through the LMS and graded by faculty with feedback on the platform.",
+      "excerpt": "All assignments are uploaded via the LMS.",
+      "source": "https://www.chitkara.edu.in/online/online-mba-in-finance/"
+    },
+    {
+      "claim": "The CXO's Next Gen Investing Club is open exclusively to online MBA students.",
+      "excerpt": "Exclusively for Chitkara University's Online MBA Students.",
+      "source": "https://www.chitkara.edu.in/online/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Online MBA students can access placement opportunities with the university's campus recruiters.",
+      "excerpt": "500+ campus recruiters across 26 industry sectors",
+      "kind": "university-claim",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "claim": "Career advisors offer personalised advice, resume reviews, interview preparation and networking. Described as placement assistance, not guaranteed placement.",
+      "excerpt": "resume reviews, interview preparation, and networking opportunities",
+      "kind": "service",
+      "source": "https://www.chitkara.edu.in/online/career-advancement-services/"
+    },
+    {
+      "claim": "Job openings are posted for students to apply through the student LMS.",
+      "excerpt": "Apply to any of the above jobs, logging into your Student LMS.",
+      "kind": "service",
+      "source": "https://www.chitkara.edu.in/online/career-advancement-services/"
+    },
+    {
+      "claim": "Online MBA students can access start-up support from the Chitkara Innovation Incubator, including mentoring, masterclasses and investor pitching.",
+      "excerpt": "access startup support from Chitkara Innovation Incubator",
+      "kind": "service",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "claim": "The university states 5,00,000+ alumni across countries.",
+      "excerpt": "5,00,000+ Alumni across Countries",
+      "kind": "university-claim",
+      "source": "https://www.chitkara.edu.in/online/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "The portal states the online MBA is UGC approved.",
+      "excerpt": "University Grants Commission (UGC) and AICTE approved",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "claim": "Examinations are web-proctored and can be taken from anywhere.",
+      "excerpt": "Web-Proctored examinations with the freedom to take exams anywhere",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "claim": "Learn from industry stalwarts and academicians, per the portal.",
+      "excerpt": "Learn from industry stalwarts and world-renowned academicians",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "claim": "The MBA offers eight majors: Finance, Marketing, Pharmaceutical Management, HRM, International Finance & Accounting, Cyber Security, Data Science & AI, Global Accounting.",
+      "excerpt": "offering in-demand majors that align with today's industry needs",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "claim": "Internships, case studies, simulations and entrepreneurial support are part of the programme.",
+      "excerpt": "internships, participation in case studies & simulations, and entrepreneurial support",
+      "source": "https://www.chitkara.edu.in/online/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+",
+      "source": "https://www.chitkara.edu.in/accreditation-recognition/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Online MBA approved by UGC-DEB",
+      "source": "https://www.chitkara.edu.in/accreditation-recognition/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "Online MBA approved by AICTE (university statement)",
+      "source": "https://www.chitkara.edu.in/accreditation-recognition/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Coursera",
+      "what": "certification",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "name": "LinkedIn Learning",
+      "what": "certification",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "name": "DeakinCo. (mini MBA, Deakin University credit pathway)",
+      "what": "certification",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "name": "EY (Ernst & Young) learning resources",
+      "what": "certification",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "name": "Harvard Business Publishing (case studies)",
+      "what": "certification",
+      "source": "https://www.chitkara.edu.in/online/"
+    },
+    {
+      "name": "ACCA (BBA major and MBA International Finance & Accounting)",
+      "what": "certification",
+      "source": "https://www.chitkara.edu.in/online/online-bba/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.chitkara.edu.in/online/online-mba-in-finance/",
+      "highlights": [
+        {
+          "claim": "100% online format with live classes and online examinations.",
+          "excerpt": "Flexible 100% Online Format",
+          "source": "https://www.chitkara.edu.in/online/"
+        },
+        {
+          "claim": "Finance major includes specialised courses from LinkedIn Learning and Coursera and EY online content.",
+          "excerpt": "Access specialised finance courses from LinkedIn Learning & Coursera",
+          "source": "https://www.chitkara.edu.in/online/online-mba-in-finance/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "2 years in 4 semesters: semesters 1 and 2 core MBA subjects, semesters 3 and 4 specialisation courses, with a capstone project in the final semester (Finance page).",
+          "source": "https://www.chitkara.edu.in/online/online-mba-in-finance/"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduation or equivalent from a recognised university or institution (no minimum percentage printed)",
+        "source": "https://www.chitkara.edu.in/online/"
+      },
+      "duration": {
+        "value": "2 years; up to 4 years to complete",
+        "source": "https://www.chitkara.edu.in/online/"
+      },
+      "examMode": {
+        "value": "Fully online; AI-proctored or human-invigilated remote exams. Grade typically 30-40% internal, 60-70% semester-end exams; minimum 40% per course",
+        "source": "https://www.chitkara.edu.in/online/online-mba-in-finance/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Placement opportunities via campus recruiters (university claim).",
+          "excerpt": "500+ campus recruiters across 26 industry sectors",
+          "source": "https://www.chitkara.edu.in/online/",
+          "kind": "university-claim"
+        }
+      ],
+      "copy": "Core subjects come first in the two-year, four-semester online MBA, and specialisation courses follow in semesters 3 and 4. The Finance page lists a capstone project in the final semester. Exams are remote, either AI-proctored or human-invigilated."
+    },
+    "BBA": {
+      "pageUrl": "https://www.chitkara.edu.in/online/online-bba/",
+      "highlights": [
+        {
+          "claim": "The online BBA carries a Major in International Finance & Accounting in collaboration with ACCA and prepares students for up to 9 foundational ACCA papers.",
+          "excerpt": "preparing for up to 9 foundational ACCA papers",
+          "source": "https://www.chitkara.edu.in/online/online-bba/"
+        },
+        {
+          "claim": "20+ masterclass sessions with ACCA-certified professionals and industry experts.",
+          "excerpt": "20+ Masterclass sessions",
+          "source": "https://www.chitkara.edu.in/online/online-bba/"
+        },
+        {
+          "claim": "600+ hours of learning.",
+          "excerpt": "600+ hours of comprehensive learning",
+          "source": "https://www.chitkara.edu.in/online/online-bba/"
+        },
+        {
+          "claim": "Real-time faculty interaction plus 24/7 recorded lectures, on an LMS with AI-based tracking.",
+          "excerpt": "Interactive LMS with AI-Based Tracking",
+          "source": "https://www.chitkara.edu.in/online/online-bba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Covers financial reporting, taxation, business law and performance management, alongside core business management courses.",
+          "source": "https://www.chitkara.edu.in/online/online-bba/"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 or equivalent from a recognised board; foreign-educated applicants need 12 years of schooling and an AIU Certificate of Equivalence",
+        "source": "https://www.chitkara.edu.in/online/online-bba/"
+      },
+      "duration": {
+        "value": "Three years (UGC-entitled three-year programme)",
+        "source": "https://www.chitkara.edu.in/online/online-bba/"
+      },
+      "examMode": {
+        "value": "NOT FOUND on the BBA page (the exam FAQ printed there refers to the MBA)",
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "360-degree placement support: resume building, interview preparation and placement assistance.",
+          "excerpt": "360-degree Placement Support: Resume Building, Interview Preparation, and Placement Assistance.",
+          "source": "https://www.chitkara.edu.in/online/online-bba/"
+        }
+      ],
+      "copy": "Chitkara's online BBA carries a Major in International Finance & Accounting run with ACCA, and it prepares students for up to 9 foundational ACCA papers. Alongside core business courses, it covers financial reporting, taxation, business law and performance management. The university lists 600+ hours of learning and 20+ masterclass sessions."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "approvals (AICTE)",
+      "ours": "['UGC DEB', 'NAAC A+', 'NIRF #78 (University)', 'NIRF #78 (Management)'] (no AICTE)",
+      "official": "Online MBA approved by AICTE and UGC-DEB",
+      "source": "https://www.chitkara.edu.in/accreditation-recognition/"
+    },
+    {
+      "field": "eligibility (MBA)",
+      "ours": "Graduation with 50% marks from recognized university",
+      "official": "Graduation or equivalent from a recognised university or institution (no percentage printed)",
+      "source": "https://www.chitkara.edu.in/online/"
+    }
+  ],
+  "notes": "robots.txt disallows anthropic-ai but explicitly allows ClaudeBot and claude-web, so the pages were read. The 'Hear From Our Alumni' block on the portal and the finance page shows template placeholder text ('Marvin McKinney, Dentist ... cooking'), not a real testimonial; do not use it. Faculty names on the MBA page carry no designation or qualification text (employers shown as logos). NIRF ranks were not checked (nirfindia.org returns 403). Review 2026-11-28: careerSupport.2 reworded to drop the salary figure (up to 7.80 LPA), which has no cohort or year.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 40,
+  "copy": {
+    "intro": "Chitkara University was established in 2010 by the Punjab State Legislature and sits on the Chandigarh-Patiala National Highway near Rajpura. Online learners get live and recorded lectures 24/7. Coursera, LinkedIn Learning and Harvard Business case studies come at no extra cost.",
+    "usps": "The online MBA's eight majors include Pharmaceutical Management, Cyber Security and Data Science & AI. Exams are web-proctored, so you can sit them from anywhere.",
+    "learning": "Every MBA major carries a Minor in Artificial Intelligence in Business. Some students may qualify for the DeakinCo. mini MBA, with an option to move at least one semester of credits to a Deakin University MBA.",
+    "career": "Online MBA students can reach the university's campus recruiters, career advisors and job postings on the LMS, it says. The university describes this as placement assistance.",
+    "faculty": "Dr. Ashok K Chitkara is Chancellor and Dr. Madhu Chitkara is President & Co-Founder. CA (Dr.) Aman Chugh teaches finance and mentors the CXO's Next Gen Investing Club."
+  }
+}

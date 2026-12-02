@@ -1,0 +1,314 @@
+{
+  "id": "upes-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.upes.ac.in/",
+  "onlinePortal": "https://upesonline.ac.in/",
+  "portalOfficialEvidence": "upes.ac.in homepage links 'UPES Online' to https://upesonline.ac.in/ (re-checked today).",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Private university (portal: 'Private University in Academic Reputation in India')",
+    "source": "https://upesonline.ac.in/online-mba"
+  },
+  "campus": {
+    "city": "Dehradun",
+    "state": "Uttarakhand",
+    "source": "https://upesonline.ac.in/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. Sunil Rai",
+      "designation": "Vice Chancellor, UPES",
+      "source": "https://upesonline.ac.in/about"
+    },
+    {
+      "name": "Preeti Dewan",
+      "designation": "Director, UPES Online",
+      "source": "https://upesonline.ac.in/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Kabir Sharma",
+      "designation": "Program Lead, Master's Degree Programs",
+      "qualification": null,
+      "area": "Finance, taxation, development economics",
+      "programme": "MBA",
+      "source": "https://upesonline.ac.in/"
+    },
+    {
+      "name": "Dr. Arvind Kumar Jain",
+      "designation": "Program Lead, Undergraduate Programs",
+      "qualification": null,
+      "area": "Marketing",
+      "programme": "centre",
+      "source": "https://upesonline.ac.in/"
+    },
+    {
+      "name": "Dr. Ishteyaq Ahmad",
+      "designation": "Program Lead, Certifications Programs",
+      "qualification": null,
+      "area": "Artificial Intelligence, Machine Learning",
+      "programme": "centre",
+      "source": "https://upesonline.ac.in/"
+    },
+    {
+      "name": "Mohit Jhurani",
+      "designation": "Career Assistance Advisor (Consultant)",
+      "qualification": "Alumnus of IIFT New Delhi",
+      "area": "Career assistance, operations, logistics",
+      "programme": "centre",
+      "source": "https://upesonline.ac.in/career-assistance"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Design Your Own Program (DYOP): choose specialisations and add new-age certifications.",
+      "excerpt": "choose specialisations and add new-age certifications for maximum flexibility",
+      "source": "https://upesonline.ac.in/"
+    },
+    {
+      "claim": "UPES Upnext and expert masterclasses as part of flexible learning.",
+      "excerpt": "learn through UPES Upnext and expert masterclasses",
+      "source": "https://upesonline.ac.in/"
+    },
+    {
+      "claim": "Campus Immersion at Dehradun: on-campus sessions, masterclasses and industry networking alongside online study.",
+      "excerpt": "blending flexible online learning with on-campus sessions, masterclasses, and industry networking",
+      "source": "https://upesonline.ac.in/"
+    },
+    {
+      "claim": "Industry in the Classroom: industry projects, case studies and simulations.",
+      "excerpt": "Real life learning through industry projects, case studies and simulations",
+      "source": "https://upesonline.ac.in/online-mba"
+    },
+    {
+      "claim": "School of Leadership signature courses exclusive to UPES.",
+      "excerpt": "UPES exclusive signature courses to groom Leaders of tomorrow",
+      "source": "https://upesonline.ac.in/online-mba"
+    },
+    {
+      "claim": "AI-integrated curriculum in industry-specialised programmes.",
+      "excerpt": "powered by an AI-integrated curriculum",
+      "source": "https://upesonline.ac.in/"
+    },
+    {
+      "claim": "Programme pages list an LMS, student support and a student portal.",
+      "excerpt": "LMS Student Support Student Portal",
+      "source": "https://upesonline.ac.in/online-bba-finance-management"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Career assistance services: resume building, email etiquette, mock interviews with feedback, industry insights and networking.",
+      "excerpt": "Our team conducts mock interviews, offers personalized feedback",
+      "kind": "service",
+      "source": "https://upesonline.ac.in/career-assistance"
+    },
+    {
+      "claim": "Career support services: skills assessment test, resume support, mentorship and start-up support through the UPES Runway Incubator.",
+      "excerpt": "Skills Assessment Test, Resume Building Support, Mentorship, Start Up Support",
+      "kind": "service",
+      "source": "https://upesonline.ac.in/online-mba"
+    },
+    {
+      "claim": "Homepage lists placement assistance among career support. Assistance only, not a guarantee.",
+      "excerpt": "mentorship, startup guidance & placement assistance",
+      "kind": "service",
+      "source": "https://upesonline.ac.in/"
+    },
+    {
+      "claim": "800+ recruiters and 12000+ career transitions.",
+      "excerpt": "800+ Recruiters 12000+ Career Transitions",
+      "kind": "university-claim",
+      "source": "https://upesonline.ac.in/online-mba"
+    },
+    {
+      "claim": "Alumni from online programmes work at companies such as Amazon, KPMG and Mahindra.",
+      "excerpt": "working with top global companies like Amazon, KPMG, and Mahindra",
+      "kind": "university-claim",
+      "source": "https://upesonline.ac.in/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Faculty include PhDs, industry experts and researchers from IITs, IIMs and Ivy League institutes.",
+      "excerpt": "Esteemed faculty from IITs, IIMs and Ivy League",
+      "source": "https://upesonline.ac.in/online-mba"
+    },
+    {
+      "claim": "Runway Incubator: mentorship, funding support and industry exposure for ventures.",
+      "excerpt": "gain mentorship, funding support, and industry exposure to build and scale your venture",
+      "source": "https://upesonline.ac.in/"
+    },
+    {
+      "claim": "Online programmes keep the same academic standard as on-campus degrees (portal statement).",
+      "excerpt": "maintain the same academic excellence, rigor, and industry relevance as on-campus degrees",
+      "source": "https://upesonline.ac.in/about"
+    },
+    {
+      "claim": "16K+ students on UPES Online.",
+      "excerpt": "16K+ Students",
+      "source": "https://upesonline.ac.in/about",
+      "kind": "university-claim"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "'A' Accredited (NAAC xlsx: A, CGPA 3.02, declared 01-03-2021, more than 5 years old)",
+      "source": "https://upesonline.ac.in/online-mba",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "UGC Entitled; DEB 2026-27 Online rows include MBA (General), Oil and Gas, Logistics and SCM, Power, Infrastructure",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NIRF",
+      "value": "2025: 45 University, 36 Management, 18 Law, 43 Engineering (university's own claim)",
+      "source": "https://upesonline.ac.in/rankings-and-accreditations",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://upesonline.ac.in/online-mba",
+      "highlights": [
+        {
+          "claim": "11 specialisations, including sector tracks in Oil and Gas, Power, Infrastructure, and Logistics and Supply Chain.",
+          "excerpt": "Oil and Gas Power Management Financial Management",
+          "source": "https://upesonline.ac.in/"
+        },
+        {
+          "claim": "January and July intakes.",
+          "excerpt": "December (July intake), June (Jan intake)",
+          "source": "https://upesonline.ac.in/online-mba-finance-management"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's in any discipline with minimum 50% aggregate; graduates of UGC-DEB recognised online/ODL programmes eligible; CA, CS or ICWA eligible; 45% aggregate with minimum 2 years' work experience.",
+        "source": "https://upesonline.ac.in/online-mba"
+      },
+      "duration": {
+        "value": "24 months",
+        "source": "https://upesonline.ac.in/online-mba-finance-management"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Skills assessment test, resume building, mentorship and Runway start-up support.",
+          "excerpt": "Skills Assessment Test, Resume Building Support, Mentorship",
+          "source": "https://upesonline.ac.in/online-mba"
+        }
+      ],
+      "copy": "Over 24 months, the online MBA offers 11 specialisations, including sector tracks in Oil and Gas, Power, Infrastructure, and Logistics and Supply Chain. Intakes open in January and July."
+    },
+    "MCA": {
+      "pageUrl": "https://upesonline.ac.in/online-mca-courses",
+      "highlights": [
+        {
+          "claim": "Three specialisations: AI and Machine Learning, Cyber Security and Forensics, Data Science.",
+          "excerpt": "MCA in Cyber Security and Forensics",
+          "source": "https://upesonline.ac.in/online-mca-courses"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduation with 50% marks* (asterisked; details behind 'View Details')",
+        "source": "https://upesonline.ac.in/online-mca-data-science"
+      },
+      "duration": {
+        "value": "24 months",
+        "source": "https://upesonline.ac.in/online-mca-data-science"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "BBA": {
+      "pageUrl": "https://upesonline.ac.in/online-bba-courses",
+      "highlights": [
+        {
+          "claim": "Specialisations listed in the menu: Operations, Finance, HR, Marketing, Digital Business, Logistics, Foreign Trade.",
+          "excerpt": "Online BBA Specializations",
+          "source": "https://upesonline.ac.in/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 with 45% marks* (asterisked)",
+        "source": "https://upesonline.ac.in/online-bba-finance-management"
+      },
+      "duration": {
+        "value": "36 months",
+        "source": "https://upesonline.ac.in/online-bba-finance-management"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "BCA": {
+      "pageUrl": "https://upesonline.ac.in/online-bca-courses",
+      "highlights": [
+        {
+          "claim": "Three specialisations: Data Analytics, Cloud Computing and Cyber Security, New Age Technology.",
+          "excerpt": "BCA in Cloud Computing and Cyber Security",
+          "source": "https://upesonline.ac.in/online-bca-courses"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 with 45% marks* (asterisked)",
+        "source": "https://upesonline.ac.in/online-bca-data-analytics"
+      },
+      "duration": {
+        "value": "36 months",
+        "source": "https://upesonline.ac.in/online-bca-data-analytics"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "tagline",
+      "ours": "50 faculty in Stanford's Top 2% researchers",
+      "official": "46 faculty recognised as the world's Top 2% researchers by Stanford",
+      "source": "https://upesonline.ac.in/online-mba"
+    },
+    {
+      "field": "examMode",
+      "ours": "Online",
+      "official": "Exam mode not stated on programme pages",
+      "source": "https://upesonline.ac.in/online-mba-finance-management"
+    }
+  ],
+  "notes": "The faculty page loads by JavaScript ('Loading faculty…'), so only the three programme leads on the homepage and the career advisor were captured; 'Dr.' is the only qualification shown for the leads. The portal is internally inconsistent on alumni (40,000+ on the homepage, 22,000+ on the MBA page); neither should be published without choosing one. The portal offers B.Com (Hons.) too, which is not in our programs array. The 45% hike is an asterisked alumni-survey figure: publish it with that qualifier or not at all. MBA eligibility is from audits/verify/upes-online-mba-2026-11-28.md (the eligibility section did not render in the static HTML today).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 44,
+  "thin": false,
+  "copy": {
+    "intro": "UPES is a private university in Dehradun, and its online programmes are UGC-entitled. Online learners can also join campus immersion sessions in Dehradun, with masterclasses and industry networking.",
+    "usps": "UPES says its faculty includes PhDs, industry experts and researchers from IITs, IIMs and Ivy League institutes. It also points to the Runway Incubator for student ventures and says online degrees keep the same academic standard as its campus ones.",
+    "learning": "Through Design Your Own Program, students pick their specialisations and add certifications. The curriculum is AI-integrated and adds industry projects, case studies, simulations and School of Leadership courses.",
+    "career": "UPES lists resume building, mock interviews with feedback, a skills assessment test and mentorship, along with placement assistance. The university states it has 800+ recruiters and 12000+ career transitions.",
+    "faculty": "Dr. Sunil Rai is Vice Chancellor and Preeti Dewan directs UPES Online. Program leads Dr. Kabir Sharma, Dr. Arvind Kumar Jain and Dr. Ishteyaq Ahmad head the master's, undergraduate and certification programmes."
+  }
+}

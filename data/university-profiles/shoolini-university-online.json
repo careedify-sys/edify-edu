@@ -1,0 +1,443 @@
+{
+  "id": "shoolini-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://shooliniuniversity.com/",
+  "onlinePortal": "https://shoolini.online/",
+  "portalOfficialEvidence": "shooliniuniversity.com homepage links online.shooliniuniversity.com, which 301-redirects to shoolini.online (checked 2026-11-28). shoolini.online footer links to shooliniuniversity.com and its student-grievance policy, and hosts the university's UGC entitlement and AICTE NOC mandatory-disclosure PDFs; the FAQ states Shoolini University awards the degree. Already used as the official source in audits/verify/shoolini-university-online-2026-11-18.md.",
+  "established": {
+    "value": "2009",
+    "source": "https://shooliniuniversity.com/about-us"
+  },
+  "type": {
+    "value": "Private (not-for-profit multi-disciplinary private university; DEB register lists it as Private University)",
+    "source": "https://shooliniuniversity.com/about-us"
+  },
+  "campus": {
+    "city": "Bajhol (Solan)",
+    "state": "Himachal Pradesh",
+    "source": "https://shooliniuniversity.com/about-us"
+  },
+  "leadership": [
+    {
+      "name": "Dr PK Khosla",
+      "designation": "Chancellor",
+      "source": "https://shooliniuniversity.com/leadership"
+    },
+    {
+      "name": "Vishal Anand",
+      "designation": "Pro Chancellor",
+      "source": "https://shooliniuniversity.com/leadership"
+    },
+    {
+      "name": "Prof Atul Khosla",
+      "designation": "Vice Chancellor",
+      "source": "https://shooliniuniversity.com/leadership"
+    },
+    {
+      "name": "Sunil Puri",
+      "designation": "Registrar",
+      "source": "https://shooliniuniversity.com/leadership"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Prof. Ashish Khosla",
+      "designation": "Co-founder & President Innovation",
+      "qualification": "Alum: IIM Calcutta, PEC",
+      "area": "Management (ex-Citibank, HSBC, Marico, UNB)",
+      "programme": "MBA",
+      "source": "https://shoolini.online/mba.php"
+    },
+    {
+      "name": "Tarun Gupta",
+      "designation": "Professor of Practice in Management",
+      "qualification": "Alum: YPS Patiala, PEC",
+      "area": "Management (ex-Puncom, Airtel, Vodafone, Aircel)",
+      "programme": "MBA",
+      "source": "https://shoolini.online/mba.php"
+    },
+    {
+      "name": "Munish Shehrawat",
+      "designation": "President and Dean FMS",
+      "qualification": "Alum: IRMA, Delhi University",
+      "area": "Management (ex-Nudje, HSBC, Citibank)",
+      "programme": "MBA",
+      "source": "https://shoolini.online/mba.php"
+    },
+    {
+      "name": "Mohit Varma",
+      "designation": "Learning & Development Consultant",
+      "qualification": "Alum: ISB, St. Stephen's",
+      "area": "Learning and development (ex-NDTV, Reliance Communications)",
+      "programme": "MBA",
+      "source": "https://shoolini.online/mba.php"
+    },
+    {
+      "name": "Sandeep Shivram Poduval",
+      "designation": "",
+      "qualification": "Alum: BKSBM, BVM",
+      "area": "Ex-Deejital (Co-Founder), Commercial Bank of Dubai, Lowe Dubai",
+      "programme": "MBA",
+      "source": "https://shoolini.online/mba.php"
+    },
+    {
+      "name": "Amit Khanna",
+      "designation": "Adjunct Professor and Advisor",
+      "qualification": "Alum: IIM Calcutta, IIT Delhi",
+      "area": "Ex-McKinsey, Capital One, Genpact",
+      "programme": "MBA",
+      "source": "https://shoolini.online/mba.php"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "The online MBA combines self-paced modules with live sessions and is pitched at working professionals and recent graduates.",
+      "excerpt": "thanks to self-paced modules and live sessions",
+      "source": "https://shoolini.online/mba.php"
+    },
+    {
+      "claim": "Practical learning through case studies, simulations and capstone projects.",
+      "excerpt": "case studies, simulations, and capstone projects",
+      "source": "https://shoolini.online/mba.php"
+    },
+    {
+      "claim": "Masterclasses with senior leaders from organisations the page names (McKinsey, HSBC, Citi, IIMs, Stanford).",
+      "excerpt": "MASTERCLASSES WITH TOP 1% INDUSTRY LEADERS",
+      "source": "https://shoolini.online/mba.php"
+    },
+    {
+      "claim": "Delivery through the university's Learning Management System (LMS).",
+      "excerpt": "BEST ONLINE LEARNING PLATFORM (LMS)",
+      "source": "https://shoolini.online/mba.php"
+    },
+    {
+      "claim": "Students can interact with faculty through online sessions and discussion forums.",
+      "excerpt": "interact with the faculty through online sessions and discussion forums",
+      "source": "https://shoolini.online/"
+    },
+    {
+      "claim": "Global networking through virtual events, guest lectures and collaborative projects.",
+      "excerpt": "virtual events, guest lectures, and collaborative projects",
+      "source": "https://shoolini.online/mba.php"
+    },
+    {
+      "claim": "The MBA Premium variant adds 1:1 personal mentorship from day one and a 1-week campus immersion. These are listed for MBA Premium, not the standard MBA.",
+      "excerpt": "1-Week Scenic Campus Immersion",
+      "source": "https://shoolini.online/mbapower.php"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Free Career Tigers Premium access as one value add-on: AI resume builder, mock video interviews, employability tests, AI job matching and placement support.",
+      "excerpt": "Complete AI-powered placement platform",
+      "kind": "service",
+      "source": "https://shoolini.online/"
+    },
+    {
+      "claim": "Shoolini says the students choose any one free value add-on with the degree, not all of them.",
+      "excerpt": "A UGC recognised online degree + Any one free value add-ons",
+      "kind": "service",
+      "source": "https://shoolini.online/"
+    },
+    {
+      "claim": "Power Job Prep: AI-based interview preparation, communication skills training, industry mentorship with career coaching, and a choice of two certifications from 14 programmes.",
+      "excerpt": "Choose any two certifications from a selection of 14 specialized programs",
+      "kind": "service",
+      "source": "https://shoolini.online/"
+    },
+    {
+      "claim": "MBA Premium lists placement assistance with end-to-end placement support (assistance, not a guarantee).",
+      "excerpt": "100% Placement Assistance",
+      "kind": "university-claim",
+      "source": "https://shoolini.online/mbapower.php"
+    },
+    {
+      "claim": "Global Gateway option: study-abroad counselling (UK, US, Australia, Canada), IELTS preparation and 1+1 / 2+2 transfer pathways to partner universities.",
+      "excerpt": "1+1 and 2+2 International Programs",
+      "kind": "service",
+      "source": "https://shoolini.online/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Subject areas are chosen as any two (major and minor) from 16 MBA areas.",
+      "excerpt": "Pick any two subject areas",
+      "source": "https://shoolini.online/mba.php"
+    },
+    {
+      "claim": "Free value add-ons: one of Career Tigers premium, Global Gateway, government test prep, UPSC prep or upskilling courses.",
+      "excerpt": "Any one free value add-ons",
+      "source": "https://shoolini.online/"
+    },
+    {
+      "claim": "MBA Premium adds certificates from global universities, KPMG certifications, or government/IAS test prep by Adda247 (choice of one).",
+      "excerpt": "Choose from three impactful options to boost your career",
+      "source": "https://shoolini.online/mbapower.php"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) entitlement 2026-27 for MBA, MCA, BBA, BCA, B.Com (Hons), M.Sc (Data Science), MA (English Literature), MA (JMC)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A+ (NAAC 2024)",
+      "source": "https://shoolini.online/",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Career Tigers",
+      "what": "industry",
+      "source": "https://shoolini.online/"
+    },
+    {
+      "name": "KPMG in India",
+      "what": "certification",
+      "source": "https://shoolini.online/mbapower.php"
+    },
+    {
+      "name": "Adda247",
+      "what": "certification",
+      "source": "https://shoolini.online/mbapower.php"
+    },
+    {
+      "name": "Coursera (Google, Johns Hopkins certifications, M.Sc Data Science)",
+      "what": "certification",
+      "source": "https://shoolini.online/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://shoolini.online/mba.php",
+      "highlights": [
+        {
+          "claim": "Fully online two-year MBA with a major and minor chosen from a wide set of subject areas.",
+          "excerpt": "Students can choose a Major and Minor subject areas",
+          "source": "https://shoolini.online/mba.php"
+        },
+        {
+          "claim": "16 subject areas including Marketing, HR, Finance, Digital Marketing, Data Science & Business Analytics, Agri Business, Pharma & Health Care.",
+          "excerpt": "Pick any two subject areas",
+          "source": "https://shoolini.online/mba.php"
+        },
+        {
+          "claim": "A separate MBA Premium programme exists with campus immersion, 1:1 mentorship and certification options.",
+          "excerpt": "Explore what MBA Premium offers",
+          "source": "https://shoolini.online/mbapower.php"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Programme outcomes cover management principles, analytical thinking, ethical leadership, teamwork, entrepreneurship and communication.",
+          "source": "https://shoolini.online/mba.php"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor degree of minimum 3 years with at least 50% marks (45% reserved category; 60% for international students)",
+        "source": "https://shoolini.online/mba.php"
+      },
+      "duration": {
+        "value": "2 Years, 4 semesters",
+        "source": "https://shoolini.online/mba.php"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Listed career pathways include Business Analyst, Marketing Manager, Financial Analyst, HR Manager and Product Manager.",
+          "excerpt": "Discover Your Online MBA: CAREER PATHWAYS",
+          "source": "https://shoolini.online/mba.php"
+        }
+      ],
+      "copy": "Shoolini University's online MBA is a fully online, two-year programme where learners pick a major and a minor from 16 subject areas. Options include Digital Marketing, Data Science & Business Analytics, Agri Business and Pharma & Health Care. A separate MBA Premium adds campus immersion, 1:1 mentorship and certification options."
+    },
+    "MCA": {
+      "pageUrl": "https://shoolini.online/mca.php",
+      "highlights": [
+        {
+          "claim": "Subject areas: Artificial Intelligence and Machine Learning, Data Science, Full-Stack Development.",
+          "excerpt": "Shoolini Online MCA Subject Areas",
+          "source": "https://shoolini.online/mca.php"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Outcomes include programming and software development, database design, web applications and information security.",
+          "source": "https://shoolini.online/mca.php"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree in any discipline with minimum 50% marks (60% international); bridge course required without Mathematics at +2 or UG",
+        "source": "https://shoolini.online/mca.php"
+      },
+      "duration": {
+        "value": "2 Years, 4 semesters",
+        "source": "https://shoolini.online/mca.php"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Shoolini's online MCA offers subject areas in Artificial Intelligence and Machine Learning, Data Science and Full-Stack Development. Its stated outcomes cover programming and software development, database design, web applications and information security. It runs for two years over four semesters."
+    },
+    "BBA": {
+      "pageUrl": "https://shoolini.online/bba.php",
+      "highlights": [
+        {
+          "claim": "Subject areas in Marketing, Finance, HR, Digital Marketing, Computer Science and Direct Selling.",
+          "excerpt": "BBA with subject areas in Marketing, Finance",
+          "source": "https://shoolini.online/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Outcomes cover core business concepts, managerial skills, communication and IT use in business decisions.",
+          "source": "https://shoolini.online/bba.php"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 in any discipline with 40% marks",
+        "source": "https://shoolini.online/bba.php"
+      },
+      "duration": {
+        "value": "3 Years, 6 semesters",
+        "source": "https://shoolini.online/bba.php"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Shoolini's online BBA runs for three years, with subject areas in Marketing, Finance, HR, Digital Marketing, Computer Science and Direct Selling. Outcomes cover core business concepts, managerial skills and the use of IT in business decisions."
+    },
+    "BCA": {
+      "pageUrl": "https://shoolini.online/bca.php",
+      "highlights": [
+        {
+          "claim": "Subject areas: AI and Machine Learning, Cyber Security, Full-Stack Development, Data Science.",
+          "excerpt": "Shoolini Online BCA Subject Areas",
+          "source": "https://shoolini.online/bca.php"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Outcomes include programming, database management, web development and information security awareness.",
+          "source": "https://shoolini.online/bca.php"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 in any discipline with 40% marks (60% international)",
+        "source": "https://shoolini.online/bca.php"
+      },
+      "duration": {
+        "value": "3 Years, 6 semesters",
+        "source": "https://shoolini.online/bca.php"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "The online BCA offers AI and Machine Learning, Cyber Security, Full-Stack Development and Data Science as subject areas. Over three years, it covers programming, database management, web development and information security awareness."
+    },
+    "B.Com": {
+      "pageUrl": "https://shoolini.online/bcom.php",
+      "highlights": [
+        {
+          "claim": "B.Com (Hons) with subject areas in Accounting, Finance and Taxation.",
+          "excerpt": "subject areas in Accounting, Finance, and Taxation",
+          "source": "https://shoolini.online/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 in any discipline with 40% marks",
+        "source": "https://shoolini.online/bcom.php"
+      },
+      "duration": {
+        "value": "3 Years, 6 semesters",
+        "source": "https://shoolini.online/bcom.php"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MSc": {
+      "pageUrl": "https://shoolini.online/msc.php",
+      "highlights": [
+        {
+          "claim": "M.Sc in Data Science covering AI, machine learning and big data, with Coursera certifications the page attributes to Google and Johns Hopkins.",
+          "excerpt": "plus global Coursera certifications",
+          "source": "https://shoolini.online/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Outcomes include data-driven problem solving via case studies and capstone projects, and responsible AI and data-privacy ethics modules.",
+          "source": "https://shoolini.online/msc.php"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduation in Science, Technology, Engineering, CSE or related discipline with minimum 50% marks",
+        "source": "https://shoolini.online/msc.php"
+      },
+      "duration": {
+        "value": "2 Years, 4 semesters",
+        "source": "https://shoolini.online/msc.php"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Shoolini's online M.Sc in Data Science covers AI, machine learning and big data, with Coursera certifications the page attributes to Google and Johns Hopkins. Case studies and capstone projects build data-driven problem solving, and modules on responsible AI and data-privacy ethics are included."
+    },
+    "MA": {
+      "pageUrl": "https://shoolini.online/ma_eng.php",
+      "highlights": [
+        {
+          "claim": "MA English Literature online; a separate MA in Journalism & Mass Communication is also offered (shoolini.online/majmc.php).",
+          "excerpt": "MA (English Literature)",
+          "source": "https://shoolini.online/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree in any discipline with minimum 40% marks (60% international)",
+        "source": "https://shoolini.online/ma_eng.php"
+      },
+      "duration": {
+        "value": "2 Years, 4 semesters",
+        "source": "https://shoolini.online/ma_eng.php"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [],
+  "notes": "Homepage carries a stale banner 'Last date for admission for Jan - Feb 2023 Session is 31st March 2023' next to 'ADMISSIONS OPEN FOR JANUARY 2027 SESSION'; programme pages say 'Start Date: August 2026'. The '250+ hiring partners' line is templated on every programme page (MCA, BBA, MA all say '250+ Top ... Hiring Partners'), so treat it as weak. NAAC A+ matches naac.gov.in valid list (as on 14-08-2025, r125, A+ cycle 2, 21-11-2024) per audits/naac-audit-2026-11-19.md. Exam methodology PDF exists at shoolini.online/uploads/mandatory_disclosure/9.Proctored Examination (see 18 Nov sheet): AI-proctored online or invigilated on campus. Campus immersion is MBA Premium only.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 64,
+  "thin": false,
+  "copy": {
+    "intro": "Founded in 2009, Shoolini University is a not-for-profit private university at Bajhol in Solan, Himachal Pradesh. Its online MBA mixes self-paced modules with live sessions on the university's LMS. Teaching draws on case studies, simulations and capstone projects.",
+    "usps": "MBA learners pick a major and a minor from 16 subject areas. Each degree also comes with one free value add-on, such as Career Tigers premium or UPSC prep.",
+    "learning": "Masterclasses bring in senior leaders from organisations the page names, including McKinsey, HSBC and Citi. The MBA Premium variant adds 1:1 mentorship from day one and a one-week campus immersion.",
+    "career": "Power Job Prep, as Shoolini describes it, covers AI-based interview preparation, communication skills training and industry mentorship. Learners choose only one free add-on, so placement support through Career Tigers Premium depends on that choice.",
+    "faculty": "Dr PK Khosla is Chancellor and Prof Atul Khosla is Vice Chancellor. The faculty includes Tarun Gupta, Professor of Practice in Management, and Amit Khanna, an adjunct professor and advisor."
+  }
+}

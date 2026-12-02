@@ -1,0 +1,286 @@
+{
+  "id": "choudhary-charan-singh-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.ccsuniversity.ac.in/",
+  "onlinePortal": "https://www.ccsuniversitycdoe.com/",
+  "portalOfficialEvidence": "ccsuniversity.ac.in is a script-rendered app; per audits/verify/choudhary-charan-singh-university-online-mba-2026-11-28.md its bundle links https://www.ccsuniversitycdoe.com/ from a home-page card. The portal presents itself as CCSU's Centre for Distance and Online Education, with VC and Director messages.",
+  "established": {
+    "value": "1965 (formerly Meerut University)",
+    "source": "https://www.ccsuniversitycdoe.com/"
+  },
+  "type": {
+    "value": "State University",
+    "source": "https://www.ccsuniversitycdoe.com/"
+  },
+  "campus": {
+    "city": "Meerut",
+    "state": "Uttar Pradesh",
+    "source": "https://www.ccsuniversitycdoe.com/vice-chancellor.html"
+  },
+  "leadership": [
+    {
+      "name": "Smt. Anandiben Mafatbhai Patel",
+      "designation": "Chancellor (Governor of Uttar Pradesh)",
+      "source": "https://www.ccsuniversitycdoe.com/chancellor.html"
+    },
+    {
+      "name": "Prof. Sangeeta Shukla",
+      "designation": "Vice Chancellor",
+      "source": "https://www.ccsuniversitycdoe.com/vice-chancellor.html"
+    },
+    {
+      "name": "Prof. Rakesh Kumar Sharma",
+      "designation": "Director (CDOE)",
+      "source": "https://www.ccsuniversitycdoe.com/director-message.html"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Some MBA and M.Com courses can be taken from the SWAYAM portal (e.g. HRM, Organizational Behavior, Marketing Research).",
+      "excerpt": "Human Resource Management (From Swayam Portal)",
+      "source": "https://www.ccsuniversitycdoe.com/mba-ol.html"
+    },
+    {
+      "claim": "The home page lists digital learning support among its reasons to choose CCSU.",
+      "excerpt": "Digital Learning Support",
+      "source": "https://www.ccsuniversitycdoe.com/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Semester IV of the MBA includes GD, presentations and mock interviews as a course. No placement service is described.",
+      "excerpt": "GD, Presentations and Mock Interviews",
+      "kind": "service",
+      "source": "https://www.ccsuniversitycdoe.com/mba-ol.html"
+    },
+    {
+      "claim": "'Degrees with Internship' versions are offered for BBA, M.Com, MCA, MBA and MA History.",
+      "excerpt": "Degrees with Internship Programs",
+      "kind": "service",
+      "source": "https://www.ccsuniversitycdoe.com/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "The portal cites a legacy of over 55 years.",
+      "excerpt": "Legacy of Over 55 Years",
+      "source": "https://www.ccsuniversitycdoe.com/"
+    },
+    {
+      "claim": "Programmes are UGC-entitled and the portal cites UGC regulations treating online degrees as equal to regular degrees.",
+      "excerpt": "Online degrees are now regarded as equally valid and credible",
+      "source": "https://www.ccsuniversitycdoe.com/mba-ol.html"
+    },
+    {
+      "claim": "Programmes come in three tracks: Online, ODL, and degrees with internship.",
+      "excerpt": "Online, Distance Learning, and Internship-embedded degree programs",
+      "source": "https://www.ccsuniversitycdoe.com/"
+    },
+    {
+      "claim": "A 5% relaxation in eligibility applies to SC/ST candidates across programmes.",
+      "excerpt": "A 5% relaxation in eligibility criteria is available for SC/ST candidates",
+      "source": "https://www.ccsuniversitycdoe.com/mba-ol.html"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Portal states CCSU is UGC-DEB recognised; DEB register lists MBA and MBA (Hospital Administration) Online(OL) 2026-27",
+      "source": "https://www.ccsuniversitycdoe.com/faqs.html",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "Not printed in text on the pages read (accreditation block is image-only). naac.gov.in list shows A++ (see verify sheet)",
+      "source": "https://www.ccsuniversitycdoe.com/",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [
+    {
+      "name": "SWAYAM (selected courses)",
+      "what": "LMS",
+      "source": "https://www.ccsuniversitycdoe.com/mba-ol.html"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.ccsuniversitycdoe.com/mba-ol.html",
+      "highlights": [
+        {
+          "claim": "Specialisation groups: Human Resource Management, Marketing Management, Financial Management and International Business; two groups chosen.",
+          "excerpt": "Specialization Group -I ... Specialization Group -II",
+          "source": "https://www.ccsuniversitycdoe.com/mba-ol.html"
+        },
+        {
+          "claim": "Includes a summer training report with viva-voce (Sem III), a research report and a final viva (Sem IV).",
+          "excerpt": "Summer Training Report Evaluation and Viva-Voce",
+          "source": "https://www.ccsuniversitycdoe.com/mba-ol.html"
+        },
+        {
+          "claim": "A separate online MBA (Hospital Administration) is also offered.",
+          "excerpt": "Master of Business Administration ( Hospital Administration )",
+          "source": "https://www.ccsuniversitycdoe.com/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem I: Principles & Practice of Management, Managerial Economics, Accounting for Managers, Quantitative Techniques, Computer Applications in Business, Business Laws, Business Communication, Soft Skills workshop.",
+          "source": "https://www.ccsuniversitycdoe.com/mba-ol.html"
+        },
+        {
+          "claim": "Sem II: Production & Operations Management, HRM, Operation Research, Financial Management, Marketing Management, Research Methodology, Business Environment, IT workshop.",
+          "source": "https://www.ccsuniversitycdoe.com/mba-ol.html"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's or Master's degree in any discipline or equivalent with 45% aggregate; 5% relaxation for SC/ST",
+        "source": "https://www.ccsuniversitycdoe.com/mba-ol.html"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.ccsuniversitycdoe.com/mba-ol.html"
+      },
+      "examMode": {
+        "value": "NOT FOUND on the MBA page (mode of learning: Online)",
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "In the two-year online MBA, you choose two specialisation groups from HRM, Marketing Management, Financial Management and International Business. Semester III has a summer training report with viva-voce, and Semester IV ends with a research report and a final viva. A separate online MBA in Hospital Administration is also offered."
+    },
+    "MCA": {
+      "pageUrl": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduate in any stream",
+        "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+      },
+      "examMode": {
+        "value": "FAQ: exams are typically conducted online through proctored assessments",
+        "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://www.ccsuniversitycdoe.com/bba-ol.html",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 with at least 45% aggregate or equivalent",
+        "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BA": {
+      "pageUrl": "https://www.ccsuniversitycdoe.com/bachelor-of-arts-ol.html",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 with at least 45% aggregate or equivalent (40% for SC/ST)",
+        "source": "https://www.ccsuniversitycdoe.com/bachelor-of-arts-ol.html"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://www.ccsuniversitycdoe.com/bachelor-of-arts-ol.html"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://www.ccsuniversitycdoe.com/masters-commerce-ol.html",
+      "highlights": [
+        {
+          "claim": "One course may be chosen from the SWAYAM portal (minimum 4 credits).",
+          "excerpt": "Swayam portal (minimum of 4 credits)",
+          "source": "https://www.ccsuniversitycdoe.com/masters-commerce-ol.html"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "B.Com (Regular, Hons) or BBA with at least 50% aggregate (45% SC/ST), or recognised equivalent",
+        "source": "https://www.ccsuniversitycdoe.com/masters-commerce-ol.html"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.ccsuniversitycdoe.com/masters-commerce-ol.html"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://www.ccsuniversitycdoe.com/masters-history-ol.html",
+      "highlights": [
+        {
+          "claim": "The only MA listed under Online Programs is MA (History); other MA subjects are listed under ODL only.",
+          "excerpt": "Master of Arts (History)",
+          "source": "https://www.ccsuniversitycdoe.com/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree with 50% aggregate and History as a main subject, or 45% in the subject concerned, or a Master's degree (as printed; text partly truncated)",
+        "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "name",
+      "ours": "Choudhary Charan Singh University Online",
+      "official": "Chaudhary Charan Singh University (portal and NAAC spelling; DEB register uses Choudhary)",
+      "source": "https://www.ccsuniversitycdoe.com/"
+    },
+    {
+      "field": "naac",
+      "ours": "'' (no grade shown)",
+      "official": "naac.gov.in list: A++ (per same-day verify sheet)",
+      "source": "https://www.ccsuniversitycdoe.com/"
+    },
+    {
+      "field": "MA programme scope",
+      "ours": "programs includes 'MA' (generic)",
+      "official": "Online mode lists only MA (History); other MA subjects are ODL",
+      "source": "https://www.ccsuniversitycdoe.com/"
+    }
+  ],
+  "notes": "Main domain ccsuniversity.ac.in renders only via script; the CDOE portal was used. The FAQ page's ODL section says ODL exams are offline at designated centres; that is ODL, not online. No faculty list, placement figures or recruiter list on the pages read. Fees appear on programme pages and were not recorded.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 22,
+  "copy": {
+    "intro": "Formerly Meerut University, CCSU is a state university in Meerut that dates to 1965. It offers programmes in three tracks: online, ODL and degrees with internship. MBA and M.Com learners can take some courses on SWAYAM.",
+    "usps": "CCSU states a legacy of over 55 years and leans on its UGC-entitled programmes. SC/ST candidates get a 5% relaxation in eligibility.",
+    "learning": "Selected MBA and M.Com courses come from the SWAYAM portal, for example HRM and Marketing Research. The home page also lists digital learning support.",
+    "career": "The MBA includes GD, presentations and mock interviews as a Semester IV course, and 'Degrees with Internship' versions exist for BBA, M.Com, MCA, MBA and MA History. The portal describes no separate placement service.",
+    "faculty": "Prof. Sangeeta Shukla is Vice Chancellor and Prof. Rakesh Kumar Sharma directs the CDOE."
+  }
+}

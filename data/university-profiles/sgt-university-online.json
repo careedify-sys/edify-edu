@@ -1,0 +1,396 @@
+{
+  "id": "sgt-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://sgtuniversity.ac.in/",
+  "onlinePortal": "https://sgtonline.in/",
+  "portalOfficialEvidence": "sgtuniversity.ac.in homepage HTML links to https://sgtonline.in/; the portal describes itself as the online arm of the CDOE at SGT University and links back to sgtuniversity.ac.in.",
+  "established": {
+    "value": "Portal prints 'Established in 1971' and '23 Years Legacy of Excellence'; which entity the 1971 date refers to is not stated",
+    "source": "https://sgtonline.in/"
+  },
+  "type": {
+    "value": "Private University",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Gurugram (Delhi NCR)",
+    "state": "Haryana",
+    "source": "https://sgtonline.in/"
+  },
+  "leadership": [
+    {
+      "name": "Prof. Basuthkar Jagadeeshwar Rao",
+      "designation": "Vice Chancellor (Officiating), SGT University, Gurugram",
+      "source": "https://sgtonline.in/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Prof. (Dr.) Suman Vij",
+      "designation": "Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://sgtonline.in/mba"
+    },
+    {
+      "name": "Dr. Chand Saini",
+      "designation": "Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://sgtonline.in/mba"
+    },
+    {
+      "name": "Dr. Priyadeep",
+      "designation": "Assistant Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://sgtonline.in/mba"
+    },
+    {
+      "name": "Dr. Mohan Kumar",
+      "designation": "Assistant Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://sgtonline.in/mba"
+    },
+    {
+      "name": "Dr. Gunjan Tripathi",
+      "designation": "Assistant Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://sgtonline.in/mba"
+    },
+    {
+      "name": "Dr. Shweta Tiwari",
+      "designation": "Assistant Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://sgtonline.in/mba"
+    },
+    {
+      "name": "Ms. Monika Sharma",
+      "designation": "Assistant Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://sgtonline.in/mba"
+    },
+    {
+      "name": "Dr. Nidhi",
+      "designation": "Assistant Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://sgtonline.in/mba"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Interactive live classes on weekends.",
+      "excerpt": "Interactive Live Classes on Weekends.",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    },
+    {
+      "claim": "Learning resources and recorded lectures.",
+      "excerpt": "Learning Resources & Recorded",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    },
+    {
+      "claim": "Discussion forums for peer and faculty interaction.",
+      "excerpt": "Discussion Forums - For peer and faculty interaction.",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    },
+    {
+      "claim": "Progress dashboard to track learning and performance.",
+      "excerpt": "Progress Dashboard - Track learning and performance.",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    },
+    {
+      "claim": "Live case studies, business frameworks and hands-on BI labs.",
+      "excerpt": "live case studies, Harvard/Wharton-style frameworks, and hands-on BI labs",
+      "source": "https://sgtonline.in/mba"
+    },
+    {
+      "claim": "AI-enabled, learner-centric courses with hands-on AI tool exposure and a smart LMS.",
+      "excerpt": "Hands-on AI tool exposure. Smart Learning Mgmt System.",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    },
+    {
+      "claim": "Personalised mentorship for skill development and career guidance.",
+      "excerpt": "Personalised Mentorship",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Dedicated placement cell for career support.",
+      "excerpt": "Dedicated Placement Cell for career support.",
+      "kind": "service",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    },
+    {
+      "claim": "275+ recruiters across industries, as stated by the university.",
+      "excerpt": "275+ Recruiters across leading industries.",
+      "kind": "university-claim",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    },
+    {
+      "claim": "Placement assistance with job leads and interview preparation (assistance, not a guarantee).",
+      "excerpt": "100% Placement Assistance with job leads & interview preparation.",
+      "kind": "service",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    },
+    {
+      "claim": "Career workshops on resume, LinkedIn, communication and soft skills.",
+      "excerpt": "Career Workshops to enhance resume, LinkedIn, communication & Soft skills",
+      "kind": "service",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    },
+    {
+      "claim": "10,000+ alumni network, as stated by the university.",
+      "excerpt": "10,000+ Alumni Network across India & abroad.",
+      "kind": "university-claim",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    },
+    {
+      "claim": "50+ startups funded and supported through mentorship and incubation, as stated.",
+      "excerpt": "50+ Startups funded & supported",
+      "kind": "university-claim",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    },
+    {
+      "claim": "Center for Career Advancement (CCA) runs recruitment drives, career guidance, industry-led training, and GD/mock interview workshops.",
+      "excerpt": "Workshops on communication, group discussions, and mock interviews",
+      "kind": "service",
+      "source": "https://sgtonline.in/mba"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "UGC-entitled online programmes from a NAAC A+ university.",
+      "excerpt": "UGC-Entitled | NAAC A+ Grade",
+      "source": "https://sgtonline.in/mba"
+    },
+    {
+      "claim": "NEP 2020-compliant, outcome-based programmes.",
+      "excerpt": "NEP 2020 Compliant",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    },
+    {
+      "claim": "Curriculum co-built with industry experts using real cases and current tools.",
+      "excerpt": "Co-built with experts; real cases, current tools.",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    },
+    {
+      "claim": "MBA offers dual specialisations, chosen in semester 3, from eight options.",
+      "excerpt": "Students can choose two specializations in the entire program.",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    },
+    {
+      "claim": "Next-gen modules such as AI for Managers, ESG strategy and business innovation.",
+      "excerpt": "cutting-edge topics like AI Managers, ESG Strategy, and Business Innovation",
+      "source": "https://sgtonline.in/mba"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Master of Business Administration, Online(OL), 2026-27 July (also 2025-26)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A+ (portal); NAAC list: Shree Guru Gobind Singh Tricentenary University, A+, cycle 1, CGPA 3.33, declared 12-10-2023",
+      "source": "https://sgtonline.in/mba",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://sgtonline.in/mba",
+      "highlights": [
+        {
+          "claim": "100% online programme for working professionals with dual specialisations.",
+          "excerpt": "100% online program for professionals",
+          "source": "https://sgtonline.in/mba"
+        },
+        {
+          "claim": "108 credits; each course has 30 formative and 70 summative marks.",
+          "excerpt": "30 Marks Formative + 70 Marks Summative",
+          "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+        },
+        {
+          "claim": "Includes an internship project (sem 3) and a capstone project (sem 4).",
+          "excerpt": "Internship Project",
+          "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Management Principles & Organisational Behaviour; Marketing Management; Managerial Economics; Accounting for Managers; Business Statistics & Research Skills; Professional Communication for Business; AI for Business",
+          "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+        },
+        {
+          "claim": "Sem 2: Digital & Social Media Marketing; Financial Management; Human Resource Management; Entrepreneurship; Business Analytics; Operations & Supply Chain Management",
+          "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+        },
+        {
+          "claim": "Sem 3: Strategic Management; International Business; Internship Project; two courses each in two specialisations. Sem 4: Corporate Governance, Ethics and ESG; Business Law; Capstone Project; two more courses per specialisation",
+          "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+        },
+        {
+          "claim": "Eight specialisations: Artificial Intelligence; Marketing Management; Digital Marketing; Human Resource Management; Business Analytics; Finance Management; Health Care Management; Hospital Administration",
+          "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree in any discipline from a recognized university ('Any Graduation'); no percentage printed",
+        "source": "https://sgtonline.in/mba"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://sgtonline.in/mba"
+      },
+      "examMode": {
+        "value": "Online exams, secure exams from home",
+        "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+      },
+      "careerSupport": [
+        {
+          "claim": "Career paths listed include Brand Manager, HR Business Partner, Financial Analyst, Business Analyst, Hospital Administrator, Management Consultant.",
+          "excerpt": "Online MBA graduates enter versatile management roles across domains",
+          "source": "https://sgtonline.in/mba"
+        },
+        {
+          "claim": "FAQ: online and offline placement procedures do not differ in a major way, per the university.",
+          "excerpt": "No major difference.",
+          "source": "https://sgtonline.in/mba"
+        }
+      ],
+      "copy": "SGT University's online MBA is a fully online, 108-credit programme for working professionals. Semester one includes AI for Business alongside Marketing Management and Accounting for Managers, and in semester three learners take up two of eight specialisations, such as Artificial Intelligence or Hospital Administration. An internship project in semester three and a capstone project in semester four complete the two years."
+    },
+    "B.Com": {
+      "pageUrl": "https://sgtonline.in/bcom.html",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "12th Pass",
+        "source": "https://sgtonline.in/bcom.html"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://sgtonline.in/bcom.html"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://sgtonline.in/bba.html",
+      "highlights": [
+        {
+          "claim": "Home page names it BBA (Hons. with Research) in online mode; the BBA page lists 3 years.",
+          "excerpt": "Bachelor of Business Administration (BBA – Hons. with Research)",
+          "source": "https://sgtonline.in/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "12th Pass",
+        "source": "https://sgtonline.in/bba.html"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://sgtonline.in/bba.html"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://sgtonline.in/bca.html",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "12th Pass",
+        "source": "https://sgtonline.in/bca.html"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://sgtonline.in/bca.html"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MCA": {
+      "pageUrl": "https://sgtonline.in/mca.html",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Any Graduation",
+        "source": "https://sgtonline.in/mca.html"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://sgtonline.in/mca.html"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://sgtonline.in/faculty-listing.html",
+      "reason": "404"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "tagline",
+      "ours": "Minor in AI in Business (GenAI for Finance) in every MBA; EY DS track available as upgrade",
+      "official": "MBA page and July 2026 brochure list 'AI for Business' as a sem-1 core course and AI as one of eight specialisations; no 'Minor', no 'GenAI for Finance' and no EY track found",
+      "source": "https://sgtonline.in/assets/files/online-mba-brochure-2026-July.pdf"
+    },
+    {
+      "field": "eligibility",
+      "ours": "Graduation with 50% marks",
+      "official": "Any graduation; no percentage printed",
+      "source": "https://sgtonline.in/mba"
+    },
+    {
+      "field": "city / state",
+      "ours": "'' / ''",
+      "official": "Gurugram, Haryana (Delhi NCR)",
+      "source": "https://sgtonline.in/"
+    }
+  ],
+  "notes": "Home page 'Dignitaries Guiding us' lists political and public figures (e.g. Shri. Nitin Gadkari); these are not university leadership and were not recorded. Student success stories name employers (EY, Accenture, Infosys etc.); these are individual testimonials, not a hiring-partner list, and were not recorded as partners. LMS login is lms.sgtuonline.com/d2l (vendor not named on the page). The MBA page also says 'Join SGT University's first-ever Online MBA batch' while DEB shows 2025-26 online rows; not treated as a conflict.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 51,
+  "thin": false,
+  "copy": {
+    "intro": "SGT University in Gurugram is a private university with UGC-entitled online programmes. Live classes run on weekends, backed by recorded lectures, a progress dashboard and hands-on BI labs.",
+    "usps": "SGT presents its online degrees as NEP 2020-compliant and outcome-based, from a NAAC A+ university. The MBA adds modules such as AI for Managers and ESG strategy, with dual specialisations from eight options.",
+    "learning": "Forums connect learners with peers and faculty, and a smart LMS gives hands-on exposure to AI tools. Learners also get personalised mentorship for skills and career guidance.",
+    "career": "By the university's own account, it has a dedicated placement cell and 275+ recruiters, and it offers placement assistance with job leads and interview preparation. Its Center for Career Advancement runs recruitment drives, mock interview workshops and career guidance.",
+    "faculty": "Prof. Basuthkar Jagadeeshwar Rao is Vice Chancellor (Officiating), and the online faculty includes Prof. (Dr.) Suman Vij and Dr. Chand Saini."
+  }
+}

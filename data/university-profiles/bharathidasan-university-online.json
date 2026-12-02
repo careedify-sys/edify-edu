@@ -1,0 +1,270 @@
+{
+  "id": "bharathidasan-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.bdu.ac.in/",
+  "onlinePortal": "https://www.bduedu.in/",
+  "portalOfficialEvidence": "The BDU CDOE page https://www.bdu.ac.in/cde/programmes_offered.php links 'Online Programs' and 'Admission to Online Programs' to bduedu.in (recorded in audits/verify/bharathidasan-university-online-mba-2026-11-28.md); the portal links back to bdu.ac.in mandatory disclosures.",
+  "established": {
+    "value": "February 1982",
+    "source": "https://www.bduedu.in/"
+  },
+  "type": {
+    "value": "State (named after poet Bharathidasan; government university; type wording not printed on portal pages read)",
+    "source": "https://www.bduedu.in/"
+  },
+  "campus": {
+    "city": "Tiruchirappalli (Palkalaiperur campus)",
+    "state": "Tamil Nadu",
+    "source": "https://www.bduedu.in/"
+  },
+  "leadership": [
+    {
+      "name": "Prof. R. Kalidasan",
+      "designation": "Registrar (Full Time Additional In-Charge)",
+      "source": "https://www.bduedu.in/"
+    },
+    {
+      "name": "Prof. K. Thamaraiselvi",
+      "designation": "Director",
+      "source": "https://www.bduedu.in/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Live and recorded lectures, with an expected 8-10 hours of study a week.",
+      "excerpt": "Live & Recorded Lectures",
+      "source": "https://www.bduedu.in/online-mba"
+    },
+    {
+      "claim": "MBA page states 100+ live lectures delivered on an LMS.",
+      "excerpt": "100+ Live Lectures",
+      "source": "https://www.bduedu.in/online-mba"
+    },
+    {
+      "claim": "Hands-on work with Excel, Tableau and Power BI, plus 34+ hours of soft-skill training.",
+      "excerpt": "34+ hours of soft skill training",
+      "source": "https://www.bduedu.in/online-mba"
+    },
+    {
+      "claim": "Live sessions on Gen AI use cases in business, including in Excel.",
+      "excerpt": "Solve Problems with Gen AI",
+      "source": "https://www.bduedu.in/online-mba"
+    },
+    {
+      "claim": "Continuous evaluation on the LMS: an MCQ assignment, a subjective assignment and a graded discussion forum per subject.",
+      "excerpt": "Continuous Evaluation have 25% weightage in assessments",
+      "source": "https://www.bduedu.in/examination-guidelines"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "MBA page offers resume building, recruiter-expectation sessions and interview preparation.",
+      "excerpt": "Craft a standout resume, understand recruiter expectations, and sharpen your interview skills",
+      "kind": "service",
+      "source": "https://www.bduedu.in/online-mba"
+    },
+    {
+      "claim": "BBA page offers 1:1 career counselling, mock interviews and placement support.",
+      "excerpt": "Get 1:1 career counselling, craft a standout resume, ace mock interviews",
+      "kind": "service",
+      "source": "https://www.bduedu.in/online-bba"
+    },
+    {
+      "claim": "Expert masterclasses and short industry-focused courses.",
+      "excerpt": "attend expert masterclasses",
+      "kind": "service",
+      "source": "https://www.bduedu.in/online-mba"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Portal states 44 years of legacy, 300+ faculty members and 3600+ students (university claim).",
+      "excerpt": "300+ Faculty Members",
+      "source": "https://www.bduedu.in/"
+    },
+    {
+      "claim": "No entrance test; admission rests on meeting eligibility.",
+      "excerpt": "entrance tests are not required",
+      "source": "https://www.bduedu.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "UGC entitled; online MBA on DEB register 2026-27",
+      "source": "https://www.bduedu.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "Portal FAQ states AICTE approval",
+      "source": "https://www.bduedu.in/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.bduedu.in/online-mba",
+      "highlights": [
+        {
+          "claim": "No specialisation; five electives: Finance, Human Resources, Marketing, Operations, Systems.",
+          "excerpt": "offers no specialization. However, several electives are available",
+          "source": "https://www.bduedu.in/online-mba"
+        },
+        {
+          "claim": "Two years with live and recorded lectures.",
+          "excerpt": "2 Years Duration",
+          "source": "https://www.bduedu.in/online-mba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1 courses include Managerial Communication, Mathematics and Statistics, Managerial Economics, Organizational Behavior, Management Accounting, Management Concepts; semesters 3-4 follow the elective.",
+          "source": "https://www.bduedu.in/online-mba"
+        }
+      ],
+      "eligibility": {
+        "value": "Any UG degree (10+2+3) including B.E./B.Tech. with minimum 50% in Part III",
+        "source": "https://www.bduedu.in/online-mba"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.bduedu.in/online-mba"
+      },
+      "examMode": {
+        "value": "Online proctored semester-end exams (75%) on laptop or desktop with camera; continuous evaluation 25%",
+        "source": "https://www.bduedu.in/examination-guidelines"
+      },
+      "careerSupport": [
+        {
+          "claim": "Resume, recruiter-expectation and interview sessions.",
+          "excerpt": "Prepare to Land a Job",
+          "source": "https://www.bduedu.in/online-mba"
+        }
+      ],
+      "copy": "There is no specialisation in the two-year online MBA. Learners pick one of five electives, Finance, Human Resources, Marketing, Operations or Systems, which shapes semesters 3 and 4. Semester 1 courses include Managerial Communication, Managerial Economics and Organizational Behavior."
+    },
+    "BBA": {
+      "pageUrl": "https://www.bduedu.in/online-bba",
+      "highlights": [
+        {
+          "claim": "10+ industry masterclasses and a five-session Gen AI series.",
+          "excerpt": "10+ Industry Masterclasses",
+          "source": "https://www.bduedu.in/online-bba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Covers Principles of Business Management, Financial Accounting and Analysis, Marketing Essentials, Entrepreneurship, Operations and Supply Chain, Business Law and Ethics, plus language and English papers.",
+          "source": "https://www.bduedu.in/online-bba"
+        }
+      ],
+      "eligibility": {
+        "value": "12th Standard from a recognised board",
+        "source": "https://www.bduedu.in/online-bba"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://www.bduedu.in/online-bba"
+      },
+      "examMode": {
+        "value": "Online proctored exams",
+        "source": "https://www.bduedu.in/examination-guidelines"
+      },
+      "careerSupport": [
+        {
+          "claim": "1:1 career counselling, mock interviews and placement support.",
+          "excerpt": "access placement support",
+          "source": "https://www.bduedu.in/online-bba"
+        }
+      ],
+      "copy": "Bharathidasan's three-year online BBA covers business management, financial accounting, marketing, entrepreneurship and business law. The university states it adds 10+ industry masterclasses and a five-session Gen AI series."
+    },
+    "BA": {
+      "pageUrl": "https://www.bduedu.in/online-ba/english",
+      "highlights": [
+        {
+          "claim": "BA English uses a three-subject scheme (two majors, one minor) with live and recorded lectures.",
+          "excerpt": "flexible 3 Subject Scheme with 1 Minor and 2 Major Subjects",
+          "source": "https://www.bduedu.in/online-ba/english"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Papers include Prose, Fiction, Social History of England and History of English Literature, and Tamil or Hindi.",
+          "source": "https://www.bduedu.in/online-ba/english"
+        }
+      ],
+      "eligibility": {
+        "value": "12th Standard from a recognised board",
+        "source": "https://www.bduedu.in/online-ba/english"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://www.bduedu.in/online-ba/english"
+      },
+      "examMode": {
+        "value": "Online proctored exams",
+        "source": "https://www.bduedu.in/examination-guidelines"
+      },
+      "careerSupport": [],
+      "copy": "Over three years, the online BA English uses a scheme of two majors and one minor, with live and recorded lectures. Papers include Prose, Fiction and History of English Literature, plus Tamil or Hindi."
+    },
+    "MA": {
+      "pageUrl": "https://www.bduedu.in/online-ma/economics",
+      "highlights": [
+        {
+          "claim": "Online MA in Economics, Political Science, History, Public Administration and English.",
+          "excerpt": "Master of Arts in Political Science",
+          "source": "https://www.bduedu.in/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "MA Economics covers Macro and Monetary Economics, Fiscal Economics, Indian Economic Development and Policy, Micro Economic Analysis, Mathematical and Statistical Methods.",
+          "source": "https://www.bduedu.in/online-ma/economics"
+        }
+      ],
+      "eligibility": {
+        "value": "MA Economics: B.A. Economics / Econometrics (other MA subjects not read)",
+        "source": "https://www.bduedu.in/online-ma/economics"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.bduedu.in/online-ma/economics"
+      },
+      "examMode": {
+        "value": "Online proctored exams",
+        "source": "https://www.bduedu.in/examination-guidelines"
+      },
+      "careerSupport": [],
+      "copy": "You can take the two-year online MA in Economics, Political Science, History, Public Administration or English. MA Economics covers Fiscal Economics, Indian Economic Development and Policy, and Micro Economic Analysis."
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.bdu.ac.in/",
+      "reason": "certificate error (TLS); toolkit client could not connect"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "naac",
+      "ours": "A+",
+      "official": "Portal claims A+, but no Bharathidasan row in the NAAC valid list (14-08-2025) or SC 220-265 per audits/naac-audit-2026-11-19.md",
+      "source": "https://www.bduedu.in/"
+    }
+  ],
+  "notes": "Portal NIRF claim of 36th has no category printed next to it; our record nirf 36. Placement support is printed only on the BBA page and must stay 'placement support', not placement assurance. No faculty names published. Fees were seen but not recorded (out of scope).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 25,
+  "copy": {
+    "intro": "Bharathidasan University was founded in February 1982 and is a state government university on the Palkalaiperur campus in Tiruchirappalli. Its online MBA is UGC entitled and on the DEB register for 2026-27. Teaching mixes live and recorded lectures, with 8-10 hours of study expected each week.",
+    "usps": "The portal states 44 years of legacy, 300+ faculty members and 3600+ students. There is no entrance test, so admission rests on meeting the eligibility criteria.",
+    "learning": "The MBA page states 100+ live lectures on an LMS, with hands-on work in Excel, Tableau and Power BI. Each subject is assessed through an MCQ assignment, a subjective assignment and a graded discussion forum.",
+    "career": "MBA learners get resume building, recruiter-expectation sessions and interview preparation, the university says. BBA learners get 1:1 career counselling, mock interviews and placement support.",
+    "faculty": "Prof. R. Kalidasan is Registrar (Full Time Additional In-Charge) and Prof. K. Thamaraiselvi is Director."
+  }
+}

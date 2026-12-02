@@ -1,0 +1,577 @@
+{
+  "id": "manav-rachna-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://manavrachna.edu.in/",
+  "onlinePortal": "https://manavrachnaonline.com/",
+  "portalOfficialEvidence": "manavrachna.edu.in links 'MRCDOE' / 'Explore online degrees' to manavrachnaonline.com (recorded in audits/verify/manav-rachna-online-mba-2026-11-28.md); portal MBA page states MRIIRS offers the programme.",
+  "established": {
+    "value": null,
+    "source": "https://manavrachna.edu.in/"
+  },
+  "type": {
+    "value": "Deemed to be university (Manav Rachna International Institute of Research and Studies, MRIIRS)",
+    "source": "https://manavrachna.edu.in/"
+  },
+  "campus": {
+    "city": "Faridabad",
+    "state": "Haryana",
+    "source": "https://manavrachna.edu.in/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. Prashant Bhalla",
+      "designation": "President MREI, Chancellor MRIIRS, Chancellor MRU",
+      "source": "https://manavrachnaonline.com/about-us/"
+    },
+    {
+      "name": "Prof. (Dr.) Sanjay Srivastava",
+      "designation": "Professor, Vice Chancellor MRIIRS",
+      "source": "https://manavrachnaonline.com/key-functionaries/"
+    },
+    {
+      "name": "Prof. (Dr.) Naresh Grover",
+      "designation": "PVC/ Academics, MRIIRS",
+      "source": "https://manavrachnaonline.com/key-functionaries/"
+    },
+    {
+      "name": "Mr. Rajeev Kapoor",
+      "designation": "Managing Director, MREI",
+      "source": "https://manavrachnaonline.com/key-functionaries/"
+    },
+    {
+      "name": "Prof. (Dr.) Meenakshi S. Khurana",
+      "designation": "Registrar, MRIIRS",
+      "source": "https://manavrachnaonline.com/key-functionaries/"
+    },
+    {
+      "name": "Mr. Amitabh Sen Gupta",
+      "designation": "Senior Director, MRO",
+      "source": "https://manavrachnaonline.com/key-functionaries/"
+    },
+    {
+      "name": "Prof. (Dr) Shaveta Bhatia",
+      "designation": "Director-MRO",
+      "source": "https://manavrachnaonline.com/key-functionaries/"
+    },
+    {
+      "name": "Prof. (Dr.) Monika Goel",
+      "designation": "Executive Director & Dean of Academics, MRIIRS",
+      "source": "https://manavrachnaonline.com/key-functionaries/"
+    },
+    {
+      "name": "Prof (Dr.) Anita Khosla",
+      "designation": "Controller of Examination",
+      "source": "https://manavrachnaonline.com/key-functionaries/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Garima Sharma",
+      "designation": "Associate Professor & Programme Coordinator, MBA",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://manavrachnaonline.com/online-mba/"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live and recorded sessions; recorded classes can be watched later.",
+      "excerpt": "attend live classes or catch up with recorded classes anytime",
+      "source": "https://manavrachnaonline.com/"
+    },
+    {
+      "claim": "MBA live lectures are held on Saturday and Sunday.",
+      "excerpt": "Live Lectures on Saturday & Sunday",
+      "source": "https://manavrachnaonline.com/online-mba/"
+    },
+    {
+      "claim": "Round-the-clock LMS access to course materials.",
+      "excerpt": "24/7 LMS Access",
+      "source": "https://manavrachnaonline.com/online-mba/"
+    },
+    {
+      "claim": "Learners get access to LinkedIn Learning courses.",
+      "excerpt": "Exclusive LinkedIn Learning Access",
+      "source": "https://manavrachnaonline.com/"
+    },
+    {
+      "claim": "Capstone projects on real business problems, with guided supervision.",
+      "excerpt": "Learning by Doing Approach through CAPSTONE Projects with guided supervision.",
+      "source": "https://manavrachnaonline.com/online-mba/"
+    },
+    {
+      "claim": "Guest lectures, international webinars and Professors of Practice connect learners with industry.",
+      "excerpt": "High End Guest Lectures/ International Webinars and Professors of Practice",
+      "source": "https://manavrachnaonline.com/online-mba/"
+    },
+    {
+      "claim": "A Student Facilitation Centre gives academic and administrative help.",
+      "excerpt": "Student Facilitation Centre",
+      "source": "https://manavrachnaonline.com/"
+    },
+    {
+      "claim": "Exams use an online technology-enabled proctored format, 30% internal and 70% end-term.",
+      "excerpt": "Online Technology Enabled Proctored format",
+      "source": "https://manavrachnaonline.com/online-ba-hons/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "The university advertises 100% placement assistance (assistance, not a guarantee).",
+      "excerpt": "100% Placement Assistance",
+      "kind": "service",
+      "source": "https://manavrachnaonline.com/online-mba/"
+    },
+    {
+      "claim": "The MRIIRS Corporate Resource Center (CRC) runs virtual placement assistance for online learners.",
+      "excerpt": "the CRC team offers 100% virtual placement assistance",
+      "kind": "service",
+      "source": "https://manavrachnaonline.com/placement/"
+    },
+    {
+      "claim": "CRC activities include interview and corporate training, soft-skill sessions, webinars and industry talks.",
+      "excerpt": "Interview and Corporate Training",
+      "kind": "service",
+      "source": "https://manavrachnaonline.com/placement/"
+    },
+    {
+      "claim": "Resume workshops, mock interviews and placement services from the first day of enrolment.",
+      "excerpt": "job placement services starting from the first day of your enrollment",
+      "kind": "service",
+      "source": "https://manavrachnaonline.com/online-mba/"
+    },
+    {
+      "claim": "One-on-one career mentoring.",
+      "excerpt": "One-on-one mentoring to help you plan, grow, & excel",
+      "kind": "service",
+      "source": "https://manavrachnaonline.com/"
+    },
+    {
+      "claim": "Portal claims 200+ hiring partners.",
+      "excerpt": "200+ hiring partners",
+      "kind": "university-claim",
+      "source": "https://manavrachnaonline.com/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Online programmes delivered by MRIIRS, a NAAC A++ deemed university.",
+      "excerpt": "backed by a NAAC A++ Accredited institution",
+      "source": "https://manavrachnaonline.com/"
+    },
+    {
+      "claim": "Knowledge partners named on the portal: Microsoft, ACCA, AHPI, Meta, Unity, IT Specialist and Autodesk.",
+      "excerpt": "collaborated with globally acclaimed organisations like Microsoft, ACCA, AHPI, Meta",
+      "source": "https://manavrachnaonline.com/"
+    },
+    {
+      "claim": "MBA bundles certificate programmes in Strategic HR Management and Advanced Marketing Management.",
+      "excerpt": "Certificate Programs Bundled with",
+      "source": "https://manavrachnaonline.com/online-mba/"
+    },
+    {
+      "claim": "BBA and BA (Hons) pages offer a Harvard ManageMentor certificate.",
+      "excerpt": "Earn a Certificate from Harvard Manage Mentor",
+      "source": "https://manavrachnaonline.com/online-bba/"
+    },
+    {
+      "claim": "Professors of Practice from industry (aviation, healthcare, manufacturing) teach on the online programmes.",
+      "excerpt": "Professor of Practice - Industry Experts at Manav Rachna Online",
+      "source": "https://manavrachnaonline.com/professor-of-practice/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++ (MRIIRS)",
+      "source": "https://manavrachnaonline.com/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NIRF",
+      "value": "University rank 96, NIRF 2025 (portal claim)",
+      "source": "https://manavrachnaonline.com/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "AICTE",
+      "value": "Portal: MBA 'UGC and AICTE approved'; menu links an AICTE approval 2026-2027 document",
+      "source": "https://manavrachnaonline.com/online-mba/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Microsoft",
+      "what": "certification",
+      "source": "https://manavrachnaonline.com/online-bca/"
+    },
+    {
+      "name": "LinkedIn Learning",
+      "what": "LMS",
+      "source": "https://manavrachnaonline.com/"
+    },
+    {
+      "name": "Harvard ManageMentor",
+      "what": "certification",
+      "source": "https://manavrachnaonline.com/online-bba/"
+    },
+    {
+      "name": "ACCA",
+      "what": "industry",
+      "source": "https://manavrachnaonline.com/"
+    },
+    {
+      "name": "AHPI",
+      "what": "industry",
+      "source": "https://manavrachnaonline.com/"
+    },
+    {
+      "name": "Meta",
+      "what": "industry",
+      "source": "https://manavrachnaonline.com/"
+    },
+    {
+      "name": "Unity",
+      "what": "industry",
+      "source": "https://manavrachnaonline.com/"
+    },
+    {
+      "name": "Autodesk",
+      "what": "industry",
+      "source": "https://manavrachnaonline.com/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://manavrachnaonline.com/online-mba/",
+      "highlights": [
+        {
+          "claim": "11 specialisations listed, including Aviation, Healthcare, Event & Media and Business Intelligence & Analytics.",
+          "excerpt": "Online MBA in Aviation Management",
+          "source": "https://manavrachnaonline.com/online-mba/"
+        },
+        {
+          "claim": "Capstone projects and business simulation are part of the structure.",
+          "excerpt": "Capstone Project /Business Simulation -I",
+          "source": "https://manavrachnaonline.com/online-mba/"
+        },
+        {
+          "claim": "Executive mentorship and global lectures by international and industry experts.",
+          "excerpt": "Executive Mentorship",
+          "source": "https://manavrachnaonline.com/online-mba/"
+        },
+        {
+          "claim": "Internship and placement assistance provided by knowledge partners.",
+          "excerpt": "Internship and Placement Assistance is provided by knowledge partners",
+          "source": "https://manavrachnaonline.com/online-mba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1-2 courses include Digital Technologies & Systems, Economics for Decision Making, Accounting for Managers, Managerial Statistics, Marketing Management, Research Methodology, Corporate Finance, ESG for Business.",
+          "source": "https://manavrachnaonline.com/online-mba/"
+        },
+        {
+          "claim": "Later semesters include Business Strategy, Entrepreneurship & Startups, Employability Skills, Internship Project and a Final Dissertation/Project.",
+          "source": "https://manavrachnaonline.com/online-mba/"
+        }
+      ],
+      "eligibility": {
+        "value": "Indian students: passed a bachelor's degree of minimum 3 years duration. International: bachelor's in any discipline and a valid passport. No percentage printed.",
+        "source": "https://manavrachnaonline.com/online-mba/"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://manavrachnaonline.com/online-mba/"
+      },
+      "examMode": {
+        "value": "Online proctored; internal 30%, external 70% (stated on MBA Aviation page)",
+        "source": "https://manavrachnaonline.com/online-mba/mba-in-aviation-management/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Resume workshops, online mock interviews and placement services from day one.",
+          "excerpt": "From resume workshops to online mock interviews",
+          "source": "https://manavrachnaonline.com/online-mba/"
+        },
+        {
+          "claim": "Placement support through virtual and offline job fairs.",
+          "excerpt": "virtual and offline job fairs",
+          "source": "https://manavrachnaonline.com/online-mba/"
+        }
+      ],
+      "copy": "There are 11 specialisations in the online MBA, among them Aviation, Healthcare, Event & Media and Business Intelligence & Analytics. Capstone projects and business simulation are part of the structure, and the course ends with an internship project and a final dissertation or project."
+    },
+    "MCA": {
+      "pageUrl": "https://manavrachnaonline.com/online-mca/",
+      "highlights": [
+        {
+          "claim": "Microsoft is named as digital and industry partner providing curriculum components and certification.",
+          "excerpt": "Industry partner, Microsoft, that provides digital component",
+          "source": "https://manavrachnaonline.com/online-mca/"
+        },
+        {
+          "claim": "Specialisations: AI and Data Science, Cyber Security and Blockchain, Full Stack Development & DevOps, Cloud Computing & IoT.",
+          "excerpt": "MCA in Cloud Computing & IOT",
+          "source": "https://manavrachnaonline.com/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Includes Placement Competency Enhancement courses each semester.",
+          "source": "https://manavrachnaonline.com/online-mca/"
+        }
+      ],
+      "eligibility": {
+        "value": "BCA / bachelor's in CSE or equivalent; or B.Sc./B.Com./B.A. with Mathematics at 10+2 or graduation (bridge courses as per norms).",
+        "source": "https://manavrachnaonline.com/online-mca/"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://manavrachnaonline.com/online-mca/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Resume workshops, mock interviews and job placement assistance.",
+          "excerpt": "resume workshops, mock interviews, and job placement assistance",
+          "source": "https://manavrachnaonline.com/online-mca/"
+        }
+      ],
+      "copy": "Manav Rachna's online MCA names Microsoft as digital and industry partner for curriculum components and certification. Specialisations are AI and Data Science, Cyber Security and Blockchain, Full Stack Development & DevOps, and Cloud Computing & IoT."
+    },
+    "M.Com": {
+      "pageUrl": "https://manavrachnaonline.com/online-mcom/",
+      "highlights": [
+        {
+          "claim": "Live interactive sessions, recorded lectures and faculty mentoring.",
+          "excerpt": "live interactive sessions, recorded lectures",
+          "source": "https://manavrachnaonline.com/online-mcom/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Passed bachelor's degree of minimum 3 years duration.",
+        "source": "https://manavrachnaonline.com/online-mcom/"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://manavrachnaonline.com/online-mcom/"
+      },
+      "examMode": {
+        "value": "Online technology-enabled proctored; 30% internal, 70% external",
+        "source": "https://manavrachnaonline.com/online-mcom/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Placement assistance through a digital platform connecting students with recruiters.",
+          "excerpt": "comprehensive placement assistance through our digital platform",
+          "source": "https://manavrachnaonline.com/online-mcom/"
+        }
+      ]
+    },
+    "BA": {
+      "pageUrl": "https://manavrachnaonline.com/online-ba-hons/",
+      "highlights": [
+        {
+          "claim": "Offered as BA (Hons) English and BA (Hons) Economics; Harvard ManageMentor certificate.",
+          "excerpt": "Earn a Certificate from Harvard Manage Mentor",
+          "source": "https://manavrachnaonline.com/online-ba-hons/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Passed 10+2 from a recognised board.",
+        "source": "https://manavrachnaonline.com/online-ba-hons/"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://manavrachnaonline.com/"
+      },
+      "examMode": {
+        "value": "Online technology-enabled proctored; 30% internal, 70% external",
+        "source": "https://manavrachnaonline.com/online-ba-hons/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Resume building, mock interviews and placement assistance.",
+          "excerpt": "resume building, mock interviews, and placement assistance",
+          "source": "https://manavrachnaonline.com/online-ba-hons/"
+        }
+      ]
+    },
+    "B.Com": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://manavrachnaonline.com/online-bba/",
+      "highlights": [
+        {
+          "claim": "Specialisations: General, Banking and Financial Markets, Digital Marketing.",
+          "excerpt": "BBA In Banking and Financial Markets",
+          "source": "https://manavrachnaonline.com/"
+        },
+        {
+          "claim": "Harvard ManageMentor certificate and real-world projects and case studies.",
+          "excerpt": "Earn a Certificate from Harvard Manage Mentor",
+          "source": "https://manavrachnaonline.com/online-bba/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Passed 10+2 from a recognised board.",
+        "source": "https://manavrachnaonline.com/online-bba/"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://manavrachnaonline.com/online-bba/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Mock interviews, resume building and placement assistance from day one.",
+          "excerpt": "placement assistance from day one",
+          "source": "https://manavrachnaonline.com/online-bba/"
+        }
+      ],
+      "copy": "Specialisations in the online BBA are General, Banking and Financial Markets, and Digital Marketing. A Harvard ManageMentor certificate comes with it, along with real-world projects and case studies."
+    },
+    "BCA": {
+      "pageUrl": "https://manavrachnaonline.com/online-bca/",
+      "highlights": [
+        {
+          "claim": "Microsoft certification and Microsoft-linked industry curriculum.",
+          "excerpt": "Microsoft Certification",
+          "source": "https://manavrachnaonline.com/online-bca/"
+        },
+        {
+          "claim": "Specialisations: Cyber Security, Data Science and Big Data Analytics, AI and Machine Learning.",
+          "excerpt": "BCA in Cyber Security",
+          "source": "https://manavrachnaonline.com/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Includes Placement Competency Enhancement courses and Introduction to Sustainable Development Goals.",
+          "source": "https://manavrachnaonline.com/online-bca/"
+        }
+      ],
+      "eligibility": {
+        "value": "Passed 10+2 from a recognised board.",
+        "source": "https://manavrachnaonline.com/online-bca/"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://manavrachnaonline.com/online-bca/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Resume building, mock interviews and placement assistance.",
+          "excerpt": "resume building, mock interviews, and placement assistance",
+          "source": "https://manavrachnaonline.com/online-bca/"
+        }
+      ],
+      "copy": "Microsoft certification and a Microsoft-linked industry curriculum are part of the three-year online BCA. Specialisations are Cyber Security, Data Science and Big Data Analytics, and AI and Machine Learning."
+    },
+    "MA": {
+      "pageUrl": "https://manavrachnaonline.com/online-ma-english/",
+      "highlights": [
+        {
+          "claim": "MA English can be taken with or without a dissertation; live sessions, recorded lectures and faculty mentorship.",
+          "excerpt": "complete M.A. English with or without Dissertation",
+          "source": "https://manavrachnaonline.com/online-ma-english/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Electives include Continental Literature; dissertation and seminar carry 12 credits.",
+          "source": "https://manavrachnaonline.com/online-ma-english/"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree (preferably English or related disciplines) from a recognised university.",
+        "source": "https://manavrachnaonline.com/online-ma-english/"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://manavrachnaonline.com/online-ma-english/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Resume and interview preparation; placement opportunities in academia, publishing and media.",
+          "excerpt": "resume preparation, interview preparation, and placement opportunities",
+          "source": "https://manavrachnaonline.com/online-ma-english/"
+        }
+      ],
+      "copy": "The online MA English can be taken with or without a dissertation. Live sessions, recorded lectures and faculty mentorship support it, and electives include Continental Literature."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "city",
+      "ours": "''",
+      "official": "Faridabad, Haryana",
+      "source": "https://manavrachna.edu.in/"
+    },
+    {
+      "field": "MBA eligibility",
+      "ours": "Graduation with 50% marks",
+      "official": "Bachelor's of minimum 3 years; no percentage printed",
+      "source": "https://manavrachnaonline.com/online-mba/"
+    },
+    {
+      "field": "programs (B.Com)",
+      "ours": "B.Com listed",
+      "official": "No online B.Com programme page; /online-bcom/ redirects to a blog post, menu lists no B.Com",
+      "source": "https://manavrachnaonline.com/"
+    },
+    {
+      "field": "UGC-DEB",
+      "ours": "UGC DEB",
+      "official": "Portal says UGC-Entitled; earlier verify sheet found no MRIIRS row on DEB 2026-27 register",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+    }
+  ],
+  "notes": "Awarding body is MRIIRS (deemed), not Manav Rachna University. Established year for MRIIRS not printed on pages read (main site says 'since 1997' for the Manav Rachna campus, not the university). Hero tile 'Ranked Globally No. #1 for Class Experience' has no named ranking body; not recorded as a recognition. Portal MBA hero also prints '18 Months' beside EMI; body says 2 years. MA page and M.Com page reuse 'Master of Administration ... Business Administration' template text. Fees seen but not recorded (out of scope). Regulator checks reused from audits/verify/manav-rachna-online-mba-2026-11-28.md.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 78,
+  "copy": {
+    "intro": "Manav Rachna's online programmes come from MRIIRS, a deemed-to-be university in Faridabad with a NAAC A++ grade. Learners get live and recorded sessions, round-the-clock LMS access and LinkedIn Learning courses.",
+    "usps": "The portal names knowledge partners including Microsoft, ACCA, Meta and Autodesk. Professors of Practice from aviation, healthcare and manufacturing also teach on the online programmes.",
+    "learning": "MBA live lectures run on Saturday and Sunday, and recorded classes stay available to watch later. Exams are online and proctored, weighted 30% internal and 70% end-term.",
+    "career": "Placement help for online learners comes from the MRIIRS Corporate Resource Center, which the university says runs virtual placement assistance. Resume workshops, mock interviews and one-on-one career mentoring are listed from the first day of enrolment.",
+    "faculty": "Dr. Prashant Bhalla is Chancellor of MRIIRS and Prof. (Dr.) Sanjay Srivastava its Vice Chancellor, and the online faculty below includes MBA programme coordinator Dr. Garima Sharma."
+  }
+}

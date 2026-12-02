@@ -1,0 +1,248 @@
+{
+  "id": "guru-gobind-singh-indraprastha-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.ipu.ac.in/",
+  "onlinePortal": "https://cdoe.ipu.ac.in/",
+  "portalOfficialEvidence": "Subdomain of ipu.ac.in; also our lib/data.ts officialUrl. The CDOE prospectus says to apply via the CDOE page on www.ipu.ac.in.",
+  "established": {
+    "value": "1998, by the Govt. of NCT of Delhi under the GGSIP University Act 1998 (amended 1999)",
+    "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+  },
+  "type": {
+    "value": "State University (Delhi State Government University)",
+    "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+  },
+  "campus": {
+    "city": "New Delhi (Sector 16 C, Dwarka)",
+    "state": "Delhi",
+    "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+  },
+  "leadership": [
+    {
+      "name": "Prof. (Dr.) Mahesh Verma",
+      "designation": "Vice Chancellor",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    },
+    {
+      "name": "Dr. Kamal Pathak",
+      "designation": "Registrar",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    },
+    {
+      "name": "Prof. (Dr.) Divya Verma",
+      "designation": "Director, Centre for Distance and Online Education",
+      "source": "https://cdoe.ipu.ac.in/directors-desk/"
+    },
+    {
+      "name": "Prof. (Dr.) Shalini Garg",
+      "designation": "Dean, University School of Management Studies",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Programmes are delivered on the SWAYAM learning management system, under an MoU with IIT Madras.",
+      "excerpt": "The University has entered into an MoU with IIT Madras",
+      "source": "https://cdoe.ipu.ac.in/directors-desk/"
+    },
+    {
+      "claim": "Content follows the UGC four-quadrant model: e-tutorial video, e-content, discussion forum and assessment.",
+      "excerpt": "The Online Learning shall have the four quadrant approach",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    },
+    {
+      "claim": "Course coordinators hold a live interactive session every week.",
+      "excerpt": "Course coordinators shall take a live session every week",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    },
+    {
+      "claim": "Faculty mentors are assigned at the start of the programme for guidance, mentoring and counselling, including project supervision.",
+      "excerpt": "Faculty mentors shall be assigned at the beginning of the programme",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    },
+    {
+      "claim": "Learners need at least 75% participation in online activities to sit the term-end exam.",
+      "excerpt": "Minimum 75% participation in prescribed online learning activities",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    },
+    {
+      "claim": "Assessment is 30% continuous and 70% term-end exam, with the term-end exam conducted online.",
+      "excerpt": "will be conducted online at the end of the semester",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    },
+    {
+      "claim": "Learners get access to the university digital library, virtual classrooms and e-learning resources.",
+      "excerpt": "access to the University's digital library, Learning Management System, virtual classrooms",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Placement assistance is given through the university's Central Placement Cell, and the prospectus states it is not a guarantee of employment.",
+      "excerpt": "Placement assistance does not constitute a guarantee of employment.",
+      "kind": "service",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    },
+    {
+      "claim": "Compulsory internship components are built into both BBA and B.Com.",
+      "excerpt": "Compulsory internship components are integrated into both the BBA and B.Com",
+      "kind": "service",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    },
+    {
+      "claim": "Online learners become members of the GGSIPU alumni network.",
+      "excerpt": "Membership of the GGSIPU Alumni Network",
+      "kind": "service",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "The prospectus says GGSIPU was the first university set up by the Govt. of NCT of Delhi.",
+      "excerpt": "the first University established in 1998 by the Govt. of NCT of Delhi",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    },
+    {
+      "claim": "The online B.Com follows the same scheme, syllabus and credit framework as the campus B.Com of the University School of Management Studies.",
+      "excerpt": "adopts the latest Scheme of Studies, Syllabus and Credit Framework of the conventional B.Com",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    },
+    {
+      "claim": "Multiple entry and exit options under NEP 2020: certificate after year 1, diploma after year 2, degree after year 3.",
+      "excerpt": "Multiple Entry and Exit options as per NEP 2020",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    },
+    {
+      "claim": "Learners in India or abroad may enrol.",
+      "excerpt": "A Learner residing within or outside India may enrol",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    },
+    {
+      "claim": "Credit transfer through the Academic Bank of Credits and recognition of MOOCs are available.",
+      "excerpt": "credit mobility through the Academic Bank of Credits (ABC), recognition of MOOCs",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    },
+    {
+      "claim": "2026-27 is the inaugural online batch for BBA and B.Com.",
+      "excerpt": "the Inaugural Batch of our BBA and B.Com (Online) Programmes",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27 July: BBA, B.Com, MA (Mass Communication), MCA. Prospectus: 'University in UGC-DEB Entitled Category'",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "Prospectus prints the NAAC certificate: A++, CGPA 3.56, valid up to 13 February 2030. NAAC list (as on 14-08-2025): A++, cycle 3, CGPA 3.56, declared 14-02-2023",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [
+    {
+      "name": "IIT Madras (SWAYAM LMS)",
+      "what": "LMS",
+      "source": "https://cdoe.ipu.ac.in/directors-desk/"
+    }
+  ],
+  "programmes": {
+    "B.Com": {
+      "pageUrl": "https://cdoe.ipu.ac.in/under-graduate-online-programmes/",
+      "highlights": [
+        {
+          "claim": "Same scheme and syllabus as the campus B.Com of USMS; compulsory internship component.",
+          "excerpt": "Curricular Alignment",
+          "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Senior Secondary School Leaving Certificate or Higher Secondary (12th) or equivalent at Level 4",
+        "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+      },
+      "duration": {
+        "value": "Minimum 3 years (6 semesters), maximum double the minimum",
+        "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+      },
+      "examMode": {
+        "value": "Online term-end exam (70%) plus continuous assessment (30%)",
+        "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+      },
+      "careerSupport": [
+        {
+          "claim": "Placement assistance via the Central Placement Cell, not a guarantee.",
+          "excerpt": "Placement assistance does not constitute a guarantee of employment.",
+          "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+        }
+      ]
+    },
+    "BBA": {
+      "pageUrl": "https://cdoe.ipu.ac.in/under-graduate-online-programmes/",
+      "highlights": [
+        {
+          "claim": "Exit options: UG Certificate in Business Administration after year 1, UG Diploma after year 2, BBA after year 3.",
+          "excerpt": "Exit after Year 2: UG Diploma in Business Administration",
+          "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Senior Secondary School Leaving Certificate or Higher Secondary (12th) or equivalent at Level 4",
+        "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+      },
+      "duration": {
+        "value": "Minimum 3 years (6 semesters), maximum double the minimum",
+        "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+      },
+      "examMode": {
+        "value": "Online term-end exam (70%) plus continuous assessment (30%)",
+        "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://cdoe.ipu.ac.in/post-graduate-online-programmes/",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "programs: MA",
+      "ours": "MA listed as an online programme",
+      "official": "Prospectus: only two UG online programmes (BBA, B.Com) this session; PG programmes page is empty. UGC-DEB does list MA (Mass Communication) for 2026-27",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    },
+    {
+      "field": "approvals: NIRF #93 (University), #76 (Management)",
+      "ours": "NIRF #93 / #76",
+      "official": "No NIRF figures printed on the CDOE site or prospectus; nirfindia.org 403",
+      "source": "https://cdoe.ipu.ac.in/wp-content/uploads/2026/11/Prospectus-2026-27-1.pdf"
+    }
+  ],
+  "notes": "The prospectus PDF is image-only; it was rendered and read page by page (pages 1-17). The CDOE faculty-members page and VC-message page have no readable text. The examination page only points to ipu.ac.in. Fees are printed in the prospectus but are out of scope. MCA is on the DEB register for 2026-27 but is neither in our programs array nor offered in the prospectus.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 35,
+  "copy": {
+    "intro": "The Govt. of NCT of Delhi set up GGSIPU in 1998 under the GGSIP University Act, and the state university sits in Dwarka, New Delhi. It holds NAAC A++, and 2026-27 is the first online batch for its BBA and B.Com. Courses run on SWAYAM under an MoU with IIT Madras.",
+    "usps": "The online B.Com follows the same scheme and syllabus as the campus B.Com of the University School of Management Studies. Under NEP 2020 you can exit with a certificate after year 1 or a diploma after year 2, and credits transfer through the Academic Bank of Credits.",
+    "learning": "Course coordinators hold a live interactive session every week, and a faculty mentor is assigned at the start. You need 75% participation to sit the term-end exam, which counts for 70% and is held online.",
+    "career": "Placement assistance comes through the Central Placement Cell, and the prospectus says it is not a guarantee of employment. Both BBA and B.Com include a compulsory internship, and online learners join the GGSIPU alumni network.",
+    "faculty": "Prof. (Dr.) Divya Verma directs the Centre for Distance and Online Education, and Prof. (Dr.) Mahesh Verma is Vice Chancellor."
+  }
+}

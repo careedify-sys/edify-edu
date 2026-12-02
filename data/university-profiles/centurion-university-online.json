@@ -1,0 +1,209 @@
+{
+  "id": "centurion-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://cutm.ac.in/",
+  "onlinePortal": "https://cutmonline.in/",
+  "portalOfficialEvidence": "cutm.ac.in links 'Online' to https://www.cuedu.in/, which 301-redirects to cutmonline.in (per audits/verify/centurion-university-online-mba-2026-11-28.md); portal admissions email is on cutm.ac.in.",
+  "established": {
+    "value": "2010 (university status, per portal)",
+    "source": "https://cutmonline.in/"
+  },
+  "type": {
+    "value": "Private (state private university, Odisha; UGC 12B status 2016). Type wording not printed on portal pages read.",
+    "source": "https://cutmonline.in/about-us.html"
+  },
+  "campus": {
+    "city": "NOT FOUND on portal pages read (portal says 'Odisha')",
+    "state": "Odisha",
+    "source": "https://cutmonline.in/"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Live sessions, recorded lectures and a dedicated learning platform; study at own pace.",
+      "excerpt": "Study at your own pace with live sessions, recorded lectures",
+      "source": "https://cutmonline.in/"
+    },
+    {
+      "claim": "E-books, chapter-wise practice tests, study guides and curated web resources.",
+      "excerpt": "Chapter-wise question banks to test your knowledge.",
+      "source": "https://cutmonline.in/"
+    },
+    {
+      "claim": "Discussion forums on every course outcome.",
+      "excerpt": "Engage in forums on every course outcome.",
+      "source": "https://cutmonline.in/"
+    },
+    {
+      "claim": "Animated or gamified subject-level modules.",
+      "excerpt": "Animated / Gamified Modules",
+      "source": "https://cutmonline.in/"
+    },
+    {
+      "claim": "Live interactive webinars to clear doubts.",
+      "excerpt": "Webinars to clear your doubts and ask questions.",
+      "source": "https://cutmonline.in/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "MBA: 30+ hours of live sessions and 250+ hours of self-paced content with 1:1 guidance and placement support.",
+      "excerpt": "paired with 1:1 guidance and placement support",
+      "kind": "service",
+      "source": "https://cutmonline.in/programme-detail/centurion-university/mba.html"
+    },
+    {
+      "claim": "MCA: placement assistance, resume reviews and interview preparation.",
+      "excerpt": "Get placement assistance, resume reviews, and interview preparation",
+      "kind": "service",
+      "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+    },
+    {
+      "claim": "Industry connect sessions: live masterclasses, webinars and expert talks.",
+      "excerpt": "Industry Connect Sessions",
+      "kind": "service",
+      "source": "https://cutmonline.in/programme-detail/centurion-university/mba.html"
+    },
+    {
+      "claim": "Soft-skills development for interviews and the workplace.",
+      "excerpt": "Soft Skills Development",
+      "kind": "service",
+      "source": "https://cutmonline.in/programme-detail/centurion-university/mba.html"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "MBA adds 150+ hours across 11 self-paced certifications in AI, digital marketing, data analytics and more.",
+      "excerpt": "Gain 150+ hours of 11 in-demand certifications",
+      "source": "https://cutmonline.in/programme-detail/centurion-university/mba.html"
+    },
+    {
+      "claim": "Data tools training: MS Excel, Power BI and Tableau.",
+      "excerpt": "MS Excel, Power BI, and Tableau",
+      "source": "https://cutmonline.in/programme-detail/centurion-university/mba.html"
+    },
+    {
+      "claim": "Niche MBA electives: Healthcare Management and Pharmaceutical Management alongside Business Analytics, Finance, Marketing, HRM.",
+      "excerpt": "Healthcare Management, Marketing, Human Resource Management, and Pharmaceutical Management",
+      "source": "https://cutmonline.in/programme-detail/centurion-university/mba.html"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+",
+      "source": "https://cutmonline.in/about-us.html",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "UGC-entitled online programmes; online MBA on DEB register 2026-27",
+      "source": "https://cutmonline.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC 12B",
+      "value": "Granted 12B status, December 2016",
+      "source": "https://cutmonline.in/about-us.html",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://cutmonline.in/programme-detail/centurion-university/mba.html",
+      "highlights": [
+        {
+          "claim": "Electives: Business Analytics, Finance, Healthcare Management, Marketing, HRM, Pharmaceutical Management.",
+          "excerpt": "Electives Offered",
+          "source": "https://cutmonline.in/programme-detail/centurion-university/mba.html"
+        },
+        {
+          "claim": "20+ hours of recorded masterclasses by industry figures plus at least 2 live sessions.",
+          "excerpt": "Access 20+ hours of recorded masterclasses",
+          "source": "https://cutmonline.in/programme-detail/centurion-university/mba.html"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester I: Quantitative Techniques, Micro Economics, Principles and Practice of Management, Accounting for Managers, Marketing Management, Organizational Behaviour and Structure.",
+          "source": "https://cutmonline.in/programme-detail/centurion-university/mba.html"
+        },
+        {
+          "claim": "Semester II: Job Readiness, Data Analysis through Microsoft Excel, Economic Environment of Business, Indian Society and Culture, Talent Acquisition and Development, Marketing Research, Corporate Finance, Production and Operations Management.",
+          "source": "https://cutmonline.in/programme-detail/centurion-university/mba.html"
+        }
+      ],
+      "eligibility": {
+        "value": "NOT FOUND (not published on MBA, admission-policy or registration pages)",
+        "source": "https://cutmonline.in/admission-policy.html"
+      },
+      "duration": {
+        "value": "2 years, Semester I to IV",
+        "source": "https://cutmonline.in/programme-detail/centurion-university/mba.html"
+      },
+      "examMode": {
+        "value": "Term-end exams online on a secure proctored platform; CIA 30%, TEE 70%; 40% minimum marks",
+        "source": "https://cutmonline.in/assessment.html"
+      },
+      "careerSupport": [
+        {
+          "claim": "1:1 guidance and placement support (support only, no assurance printed).",
+          "excerpt": "1:1 guidance and placement support",
+          "source": "https://cutmonline.in/programme-detail/centurion-university/mba.html"
+        }
+      ],
+      "copy": "Electives in the two-year online MBA include Business Analytics, Finance, Healthcare Management and Pharmaceutical Management. Semester II puts Job Readiness and Data Analysis through Microsoft Excel next to core subjects such as Corporate Finance. Term-end exams run online on a proctored platform."
+    },
+    "MCA": {
+      "pageUrl": "https://cutmonline.in/programme-detail/centurion-university/mca.html",
+      "highlights": [
+        {
+          "claim": "Curriculum covers IT skills, programming and system development.",
+          "excerpt": "covering IT skills, programming, and system development",
+          "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://cutmonline.in/"
+      },
+      "examMode": {
+        "value": "Term-end exams online on a secure proctored platform",
+        "source": "https://cutmonline.in/assessment.html"
+      },
+      "careerSupport": [
+        {
+          "claim": "Placement assistance, resume reviews, interview preparation.",
+          "excerpt": "Get placement assistance, resume reviews, and interview preparation",
+          "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+        }
+      ]
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "MBA eligibility",
+      "ours": "'Graduation with 50% marks from recognized university'",
+      "official": "Not published on cutmonline.in",
+      "source": "https://cutmonline.in/admission-policy.html"
+    }
+  ],
+  "notes": "Portal also lists BBA, BCA, BCom and MSc Mathematics online, not in our programs array. No faculty or leadership names on the portal pages read. Our city 'Gajapati / Bhubaneswar' not confirmed on the portal. NAAC cross-check: audits/naac-audit-2026-11-19.md r283, A+ cycle 2, 12-08-2023. Fees seen but not recorded.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 23,
+  "copy": {
+    "intro": "Centurion University, a private university in Odisha, gained university status in 2010 according to its portal and holds NAAC A+. Its online programmes combine live sessions with recorded lectures, e-books and practice tests. The MBA adds self-paced certifications in areas such as AI and data analytics.",
+    "usps": "Much of the pitch is practical: training in MS Excel, Power BI and Tableau, plus MBA electives in Healthcare and Pharmaceutical Management. The university also cites NITI Aayog naming Centurion-Gram Tarang a reference for Odisha in 2016.",
+    "learning": "Every course outcome has its own discussion forum, and some subjects use animated or gamified modules. Live webinars handle doubt-clearing.",
+    "career": "MBA learners get 1:1 guidance and placement support, the university says, and MCA learners get placement assistance with resume reviews and interview preparation. Industry masterclasses and soft-skills sessions run alongside.",
+    "faculty": null
+  }
+}

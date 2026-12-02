@@ -1,5 +1,521 @@
 # Fix log
 
+## 2026-12-02 · Profile enrichment QA rerun 7 follow-up: dotless "no1" + institution noun (branch feat/profile-enrichment, not pushed)
+
+- **Why:** rerun 7 made a lower-case "no 1" without a dot legal, so "the English word no" stops failing. That also let
+  through realistic claims such as "no1 university" and "no 1 online university". The coordinator accepted decisions
+  1 to 3 and asked for this rule.
+- **Gate:** no1Claim() now also runs the case-insensitive rule
+  `nos?1s+(?:onlines+)?(?:university|universities|institute|college|choice|brand|mba|programme|program|b-school)`.
+  The same numbering-noun exemption applies, so "module no 1 online university systems" passes. "no 1-year exit" and
+  "no 1:1 mentoring" still pass, because no noun follows the 1.
+- **Tests:** must fail: "no1 university", "no 1 online university", "the no1 choice", "NO1 MBA". Must pass: "no 1-year
+  exit", "no 1:1 mentoring", the lower-case module title. Self-test: 300 defects, 124 controls. 103 files clean. inj3 to
+  inj8 all 0 wrong.
+
+## 2026-12-02 · Profile enrichment QA rerun 7: "no" + number is not "No. 1"; score wording (branch feat/profile-enrichment, not pushed)
+
+- **Why:** QA rerun 7 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun7.md, sweep scratchpad/qape8/inj8.mts) failed
+  on (c) only. The case-insensitive RANK_CI_RE branch `no.?[s-]*1` read the English word "no" before a number as
+  "No. 1", so "no 1-year exit option", "no 1:1 mentoring" and "no 1st-year internship" failed. Profiles often say what a
+  programme does not offer, so this blocks realistic copy.
+- **Gate (lib/university-profiles.ts), gate only, no data change:**
+  - The "no 1" branch moved out of RANK_CI_RE into no1Claim(). It uses `(?:No.?|no.)s?1(?:st)?(?![-:/])`
+    (case-sensitive). The numbering-noun exemption is kept, as a case-insensitive check on the text before.
+  - "form" is added to the numbering nouns, for "Form no. 1 of the admission kit".
+  - NO1_POSSESSIVE_RE is unchanged.
+  - NO1_CLAIM_RE now needs a capital "No". A lower-case "no" after a numbering noun is exempt ("module no 1 online
+    university systems"). Capital "No" plus a lower-case institution noun still fails ("Term No 1 online university",
+    inj6). Title Case syllabus titles pass.
+  - scoreClaim:
+    - Rewritten to test every score, not only the one nearest the rating word.
+    - "scale" and "range" added to the exempt nouns. Either end of a range ("from 1/5 to 5/5") is exempt.
+    - satisfaction, feedback and score added to the rating words. So are the review sites Trustpilot, Google,
+      Glassdoor, MouthShut and Justdial, which inj8 needs ("4.6/5 on Trustpilot").
+  - A lower-case "no" with no dot ("no1", "no 1") is no longer a claim, by this design.
+- **Tests:**
+  - Every inj8 row and every rerun-7 row is in the self-test, plus the coordinator's list. Must pass: "no 1-year",
+    "no 1:1", "no 1st-year", "Form no. 1", "rating scale from 1/5 to 5/5", the lower-case module title. Must fail:
+    "No. 1 online university", "no.1 university", "India's No. 1", "the No 1 choice", satisfaction 4.5/5, feedback
+    4.6/5.
+  - Self-test: 296 defects, 121 controls. 103 files clean.
+  - inj3 100/0, inj4 85/0, inj5 87/0, inj6 70/0, inj7 34/0 and inj8 34/0 wrong.
+  - End to end on silver-oak: the three "no 1" sentences exit 0, and "Learner satisfaction is 4.5/5" and "No. 1 online
+    university in Gujarat" exit 1. The file was restored.
+
+## 2026-12-02 · Profile enrichment QA rerun 6: score, No. 1 and record rules narrowed (branch feat/profile-enrichment, not pushed)
+
+- **Why:** QA rerun 6 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun6.md, sweep scratchpad/qape7/inj7.mts)
+  failed on (c) only. Three rules from rerun 5 blocked ordinary grading and syllabus copy:
+  - SCORE_RE failed any "N/5" or "N out of 10", so "minimum CGPA of 5.0/10" and "3 out of 5 electives" failed.
+    Dayalbagh's real eligibility line ("CGPA 5.5/10") would have failed if moved into a highlight.
+  - NO1_CLAIM_RE overrode the numbering exemption, so "Unit No. 1 Online University Systems" failed.
+  - The singular "record for" rule failed "a record for each learner".
+- **Gate (lib/university-profiles.ts), gate only, no data change (coordinator's decisions):**
+  - A score fails only near rating or review wording (rate/rates/rated/rating, review/reviews/reviewed, star/stars,
+    "scored by"), in either order, within 30 characters and with no sentence break. The bare "N out of 5" branch is
+    dropped. A score is exempt when CGPA, GPA, grade point, marks, credits, electives, modules, courses, papers,
+    attempts or weeks sits within two words of it. "Learners rate the MBA 4.5/5" and "a 4.2 out of 5 rating" still fail.
+  - "No. 1" after a possessive or article ("India's No. 1", "the No 1", "a No. 1") always fails, and the numbering
+    exemption is unchanged.
+    - Deviation from "drop NO1_CLAIM_RE", to keep inj6 and inj7 at 0 wrong: the institution-noun override is kept but
+      made case-sensitive, so it fails lower-case running prose only. "Term No 1 online university in the state"
+      still fails. Title Case syllabus titles ("Paper No 1 School Management") pass.
+  - Records: the bare "record for" is dropped. "Record(s) for (the) most" stays, with Book of Records, Limca, Guinness,
+    world record and record-breaking/holder/setting.
+- **Tests:**
+  - Every rerun-6 table row and inj7 row is in the self-test, with extra rating cases ("4.6/5 stars",
+    "Reviewed by alumni ... 9/10", "a No. 1 pick").
+  - Three earlier cases were reworded to the narrowed rules: "record for the most online enrolments", "national record
+    for most webinars" and "4.2/5 in reviews".
+  - Self-test: 284 defects, 97 controls. 103 files clean.
+  - inj3 100/0, inj4 85/0, inj5 87/0, inj6 70/0 and inj7 34/0 wrong.
+  - End to end on silver-oak: "CGPA of 5.0/10" exits 0, "record for each learner" exits 0 and "rate the MBA 4.5/5"
+    exits 1. The file was restored.
+
+## 2026-12-02 · Profile enrichment QA rerun 5: gate tuning (branch feat/profile-enrichment, not pushed)
+
+- **Why:** QA rerun 5 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun5.md) failed on the gate alone. The data was
+  clean and nothing false rendered. Several rules from rounds 6 and 7 rejected ordinary copy:
+  - bare "highest" ("highest qualification");
+  - case-insensitive "rated [A-D]" with no closing boundary ("rated by learners");
+  - bare "most ... completed" ("Most learners completed the MBA");
+  - the squashed "shiksha" ("Rayat Shikshan Sanstha", "Uchch Shiksha Vibhag");
+  - "samarthedu" (IGNOU's Samarth platform);
+  - "records for" ("records for exams");
+  - a squash that crossed a full stop ("careers. 360-degree").
+  Some claims also passed: "Secured 5th position", "Rated 4.5 stars", "world record holder", "record-breaking".
+- **Gate (lib/university-profiles.ts), gate only, no data change:**
+  - "highest" fails only before rated, ranked, number, placement or package.
+  - Letter grades are now case-sensitive with a closing boundary. A lower-case grade fails only with a plus ("rated a+"),
+    so the earlier self-test case still holds.
+  - New rules: "rated 4.5 stars", "out of" and "/" ratings; a score such as 4.5 out of 5 or 4.2/5, whoever gives it;
+    secured, bagged, achieved or got plus an ordinal position.
+  - Records: the bare "most ... completed" form is dropped. "(for) the most ... completed" and "most ... completed in a
+    day" still fail. Added world record, record-breaking, record holder and record-setting. "Record for" is now singular
+    only.
+  - Shiksha: the brand is matched as the whole word "shiksha" (or shiksha.com) on the unsquashed text, and "uchch" is
+    added to the carve-out. "samarthedu" now fails only when joined, like the three generic names. The squash runs per
+    sentence.
+  - The "No. 1" exemption covers assignment, lab and case study. "No. 1" followed by an institution or choice noun
+    ("Term No 1 online university") fails regardless.
+  - "award-winning" fails as a superlative. Christ's award item does not use that phrase and still passes.
+- **Tests:** every rerun-5 and inj6 row was added to the self-test, both must-fail and must-pass, and the SamarthEdu
+  spaced form became samarth-edu. Self-test: 273 defects, 68 controls. 103 files clean. inj3 100/0, inj4 85/0,
+  inj5 87/0 and inj6 70/0 wrong. End-to-end on silver-oak: "Rayat Shikshan Sanstha" exits 0 and "Secured 5th position"
+  exits 1; the file was restored.
+
+## 2026-12-02 · Profile enrichment QA round 7: record claims (branch feat/profile-enrichment, not pushed)
+
+- **Why:** the Hindustan profile carried "University holds an International Book of Records entry for most online
+  lessons completed", repeated in copy.usps. A record claim is a superlative even when attributed to the portal, and
+  the brief bans superlatives. No rule caught "Book of Records", Limca, Guinness, "record for" or "most ... completed".
+- **Data:** hindustan-institute-technology-online usps[3] dropped, and the matching copy.usps sentence removed. copy.usps
+  now reads "HITS holds a NAAC A+ grade and worked with Coursera to build Honours, Minors and value-added certificates.",
+  backed by usps[2] (NAAC A+, equal to lib/data.ts) and usps[1] (Coursera). Logged in edit-log.tsv.
+- **Gate:** new RECORD_CLAIM_RE in lib/university-profiles.ts, run after SUPERLATIVE_RE on the normalised text: "book of
+  record(s)", Limca, Guinness, "record(s) for", and "most" plus one to four words plus "completed". "Record" alone stays
+  legal so "recorded lectures", "pre-recorded videos" and "a record of attendance" still pass.
+- **Tests:** 10 new self-test defects and 4 controls (225 defects, 35 controls). 103 files clean; inj3 100/0, inj4 85/0,
+  inj5 87/0 wrong. No rule loosened.
+
+## 2026-12-02 · Profile enrichment QA round 6: plain-ASCII superlatives, placement claims, competitor names (branch feat/profile-enrichment, not pushed)
+
+- **Why:** QA rerun 4 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun4.md) failed on rules (b) and (c) only. Five
+  realistic plain-ASCII claims exited 0 end to end ("The biggest online university", "highest-rated", "most trusted",
+  "Placed 12th among private universities", "Rated AAA by Careers360"). Careers360 is on the CLAUDE.md competitor
+  blacklist, which no gate enforced. Two legitimate phrasings were rejected: "Paper No. 1 is Management Concepts" and
+  "Learners can top up credits". Both false positives dated from round 2 (05753b7).
+- **Gate (lib/university-profiles.ts):**
+  - Superlatives: biggest, greatest, highest (which covers highest-rated and highest number of), most trusted /
+    most-trusted, unrivalled / unrivaled, second to none.
+  - Rankings: `\b(?:placed|positioned|ranked)\s+\d+(?:st|nd|rd|th)\b` and `\brated\s+[A-D]{1,3}\+*`, any case.
+    "positioned for working professionals" (MAHE MCA) has no ordinal and still passes.
+  - Competitor blacklist: all 14 CLAUDE.md names fail in rendered text, in any case, with or without spaces, hyphens or
+    dots, matched on a squashed copy of the text.
+    - Two narrow carve-outs, both with self-test controls:
+      - "Shiksha" is also a Hindi word. Banasthali's own usp "'Panchmukhi Shiksha' (five-fold education)" would have
+        failed, so named Hindi phrases (Panchmukhi, Samagra, Rashtriya, Uchchatar ... Shiksha; Shiksha Mantralaya,
+        Abhiyan, Niti) are removed before the squash. The bare brand still fails, even in the same sentence.
+      - OnlineUniversities, DistanceEducationSchool and MBADistanceEducation are ordinary English when spaced ("like
+        other online universities"). Squashing their spaces would block legitimate copy under rule (c). They fail only
+        when joined, or joined by a hyphen, dot or underscore (the brand and domain forms).
+  - False positives: "No. 1" / "No 1" is exempt after Paper, Module, Unit, Course, Semester, Sem, Term, Part, Section,
+    Block or Volume. "India's No. 1" and "The No 1 choice" still fail. "top up" and "top-up" are exempt from the
+    top/best rule; "top 10" still fails.
+- **Hindustan excerpt check:** "HIGHEST NUMBER OF ONLINE LESSONS COMPLETED" is only the excerpt of usps[3]. Excerpts are
+  never rendered, and the gate runs the full text rules on claim text; excerpts get only the fee test. The built
+  hindustan-institute-technology-online.html has 0 matches for "HIGHEST NUMBER". What renders is the attributed claim
+  "University holds an International Book of Records entry for most online lessons completed." plus the matching
+  copy.usps sentence. This is flagged for the coordinator, not changed: "most ... lessons" is a record claim in other
+  words, and the brief for this round was gate-only.
+- **Self-test:** 215 injected defects and 31 reader-safe controls, up from 152 and 19. Every inj5 MISS and control is
+  included, plus each competitor in joined, spaced and upper-case form.
+- **Results:** inj3 100, inj4 85 and inj5 87 cases, all with 0 not as expected; 103 files clean.
+  - End to end on silver-oak, the 5 E2E claims each exit 1.
+  - "Paper No. 1 ..." and "top up credits" each exit 0.
+  - The file was restored (`git status data/` empty).
+- **No data change.**
+
+## 2026-12-02 · Profile enrichment QA round 5: structural gate hardening (branch feat/profile-enrichment, not pushed)
+
+- **Why:** QA rerun 3 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun3.md) showed that four rounds of added
+  regexes still left whole classes of evasion open. 51 of 85 cases in scratchpad/qape4/inj4.mts passed: homoglyphs
+  (Cyrillic/Greek A, C, T, E, omicron), fullwidth letters and "#1", zero-width characters and soft hyphens inside words,
+  "I-o-E", NAAC comma chains ("Accredited by NAAC, AMDISA and ABET"), "and from AMDISA", "#1st" and "No.1st". Seven of
+  them exited 0 end to end. A fullwidth or homoglyph NAAC also skipped the NAAC-equals-lib/data.ts check, so a wrong
+  grade could render. The round-4 NAAC rule also rejected three legitimate sentences (Karnataka, "the University
+  Grants Commission lists it", the full NAAC name). This round fixes the input before any rule reads it, instead of
+  adding more patterns.
+- **Structural changes (lib/university-profiles.ts):**
+  - `norm()` runs once at the top of textProblem, and every rule reads its output, naacProblem included. It applies
+    NFKC (so fullwidth letters and digits fold to ASCII), removes `\p{Cf}` (U+00AD, U+200B to U+200F, U+2060, U+FEFF),
+    and folds "National Assessment and Accreditation Council" to NAAC.
+  - `clean()` drops U+FEFF before collapsing whitespace. JS `\s` includes the BOM, so "Ind<BOM>ia" had become
+    "Ind ia" and slipped past norm(). That was the cause of the last two inj4 misses on the first run.
+  - Any Cyrillic or Greek letter fails, since homoglyphs survive NFKC. Devanagari and curly quotes pass; 0 of 103
+    files contain Cyrillic or Greek.
+  - Ranking patterns, case-insensitive: `(?:#|\bno\.?|\bnumber)[\s-]*1(?:st)?\b` and `\bI[\s.-]?o[\s.-]?E\b`, plus
+    India Today, Institution(s) of Eminence and any leftover "eminence". The case-sensitive `No.1` and `IoE` entries left
+    RANK_RE. "numero uno" and "1st/first choice" joined the superlatives; "1st semester" still passes.
+  - Shiv Nadar mask: tied to the shiv-nadar-university-online file id, which the check script and the page loader both
+    pass. It applies only when EVERY sentence of the item ends "alumni status of Shiv Nadar Institution of Eminence."
+    (case-sensitive). Any other sentence in the same item ("That Status came from the MoE in 2022.", "status.") leaves
+    the whole item unmasked, so it fails. The same sentence in any other university's file fails.
+  - NAAC chains: in a sentence that names NAAC and says accredited, a second body fails when it follows "accredited
+    by/from", "NAAC ... and/plus/also", a comma list (", AMDISA and ABET", ", AMDISA too"), or "and by"/"and from"
+    (any token, any case: "and by amdisa"). A captured token counts as a body only when its first word is an all-caps
+    acronym that is not a programme name (MBA, MCA, BBA ...), or the phrase carries a body noun (Board, Council,
+    Agency, Service, Association ...). So Karnataka, "JAIN runs" and "the University Grants Commission lists it" pass,
+    and so does Assam Don Bosco's real intro ("NAAC 'A' accreditation, and UGC-DEB has approved its online MBA, MCA,
+    BBA, BCA and MA"). That sentence was a false hit on the first draft, which is why programme names are excluded.
+- **Self-test (scripts/check-university-profiles.mjs):** 152 injected defects and 19 reader-safe controls. Every inj4
+  MISS and every inj4 control was added, run against the fixture with NAAC A+, with no NAAC record, and under the
+  shiv-nadar id. The legal-name control moved out of the generic fixture, where it now correctly fails, into the
+  shiv-nadar-id cases.
+- **Results:** inj3.mts 100 cases and inj4.mts 85 cases, 0 not as expected; all 103 files clean. Eight end-to-end
+  injections through the real gate each exited 1, and every file was restored: Cyrillic AICTE, fullwidth AICTE,
+  India+ZWSP+Today, I+ZWSP+oE, "Accredited by NAAC, AMDISA and ABET" and "accreditation from NAAC (A++) and from AMDISA"
+  on jain, "#1st", and the Shiv Nadar sentence in silver-oak. The page loader still renders the Shiv Nadar item.
+- **Build note:** the first build failed with "This regular expression flag is only available when targeting 'es6' or
+  later": the app tsconfig rejects a `u` flag on a regex literal. The two Unicode regexes (`\p{Cf}`, the script test)
+  are now built with `new RegExp(..., 'u')`, and the build passes. tsx had not caught it, so the self-test alone is
+  not proof the app compiles.
+- **No data change.**
+
+## 2026-12-02 · Profile enrichment QA round 4: gate regex gaps (branch feat/profile-enrichment, not pushed)
+
+- **Why:** QA rerun 2 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun2.md) found the round-3 gate weaker than its
+  comments. 21 of 100 injections in scratchpad/qape3/inj3.mts passed. Among them: "Shiv Nadar Institution of Eminence
+  Status" (the mask lookahead was case-sensitive and needed whitespace), "INDIA TODAY", "India-Today", "IOE", "I.o.E.",
+  "Institutions of Eminence", "ACCA-recognised", "A.I.C.T.E.", the spelled-out SAQS, "#1", "largest" and "pioneer".
+  A NAAC sentence also let a second accreditor through ("Accredited by NAAC and AMDISA"). No live file used these, but
+  a gate that admits them will admit them the next time a writer does.
+- **Gate (stricter only):**
+  - New RANK_CI_RE, case-insensitive and hyphen-aware: `india[\s-]*today`, `institutions?[\s-]+of[\s-]+eminence`,
+    `\bI\.?o\.?E\b`, and any leftover `eminence`. India Today and Institution of Eminence left the case-sensitive RANK_RE.
+  - The Shiv Nadar mask now covers only the restored sentence form, case-sensitive: "alumni status of Shiv Nadar
+    Institution of Eminence" followed by a full stop that ends the sentence. Anything else ("Status", "designation",
+    "-status", "STATUS", lowercase, "was granted eminence" in the next sentence) is unmasked and fails.
+  - ACCA: recognised, recognized, recognition, endorsed, endorsement after ACCA (space or hyphen), and "endorsed by ACCA".
+    ACCA papers, exemptions, the ACCA qualification and ACCA partner rows still pass.
+  - SAQS also matches "South Asian Quality Assurance"; AICTE also matches "A.I.C.T.E.".
+  - NAAC loophole: a sentence that names NAAC and says accredited now fails if it says accredit twice, credits a body
+    "by"/"from" other than NAAC, joins NAAC "and" another body within 25 characters, or puts an acronym other than NAAC
+    before "accredited". UGC, DEB and MATCH-backed bodies pass. Kerala's intro ("re-accredited by NAAC ..., lists BBA,
+    BCom, MCom and MBA") was a false hit on the first draft; the comma-free 25-character window fixed it.
+  - Superlatives add #1, number one, no. 1 (any case), largest, pioneer, pioneers, pioneering.
+  - Self-test 65 to 96 cases: every inj3 MISS row, plus extra mask probes and the NAAC-loophole cases. The reader-safe
+    control now also holds ACCA exemptions and qualification, an ACCA partner row, "leading to the MBA", three NAAC
+    accredited phrasings and a NAAC-plus-UGC-plus-programme-list sentence. inj3.mts now reports 100 cases, 0 not as
+    expected. End to end on silver-oak, "Shiv Nadar Institution of Eminence Status", "INDIA TODAY", "ACCA-recognised" and
+    "Accredited by NAAC and AMDISA" each exit 1, and the file was restored.
+- **Data the new superlative rule caught (103 files must stay clean):**
+  - ARKA JAIN usps[1] "regional pioneer": dropped, nothing else in the excerpt.
+  - Calicut usps[0]: now "The university has 25 departments, per its brief history." The excerpt still backs it.
+  - Kerala usps[1] "pioneering centres" dropped; copy.usps cut to the stated SDE aims, backed by usps[0].
+- **QA advisories applied:**
+  - Jamia Hamdard: copy.usps says the programmes run under the UGC (ODL and Online Programmes) Regulations 2020, and no
+    item backed it after round 3. New usps[1] from prospectus p12, with the 13-word excerpt "University Grants Commission
+    (Open and Distance Learning Programmes and Online Programmes) Regulations, 2020". Read from QA's downloaded copy of
+    the same prospectus URL (scratchpad/qape3/dl/jh.pdf, page 12).
+  - NMIMS: the bootcamp item dropped the portal's asterisk, so readers could take immersion as part of every programme.
+    It now reads "The FAQ says the on-campus immersion for the MBA (WX) is held in Term 6." The excerpt "Immersion
+    program for MBA Working Executive will be conducted in Term 6" is from online.nmims.edu/faq. The FAQ is
+    script-rendered, so WebFetch saw no answers; the text is in the page's embedded FAQ JSON (QA copy
+    scratchpad/qape3/dl/nfaq.html, og:url online.nmims.edu/faq).
+  - scratchpad/pefix/edit-log.tsv row 3 (Christ MCA) said DROP. It now says REWORD with the new excerpt, which is what
+    the commit did. Round-4 rows were appended.
+- **Out of scope, unchanged:** lib/fee-plans.ts "SCDL ... PGDBA ... AICTE-approved" (Symbiosis). No profile gate covers it.
+
+## 2026-12-02 · Profile enrichment QA round 3: accreditor claims, superlatives, MGU backing, false-positive restores (branch feat/profile-enrichment, not pushed)
+
+- **Why:** the QA rerun (audits/qa/2026-12-02-profile-enrichment-premerge-rerun.md) failed 05753b7 narrowly. 16 AICTE
+  approval claims at 13 universities still rendered with regulatorCheck NOT CHECKED, and NBA (Graphic Era), SAQS (ICFAI)
+  and ACCA-as-accreditor (JAIN, MAHE x3) claims had no check at all. The profile-copy brief removes these even when
+  attributed. An injected AICTE, NBA, India Today or "leading" claim passed the gate, so nothing stopped them coming back.
+- **Gate (stricter only, lib/university-profiles.ts + scripts/check-university-profiles.mjs):**
+  - AICTE (and its full name), NBA (and its full name), SAQS, and ACCA as an accreditor ("ACCA-accredited", "accredited
+    by ACCA") fail in any rendered text unless a recognition NAMED for that body has regulatorCheck MATCH. A MATCH UGC-DEB
+    row whose value mentions AICTE does not count. None of the 37 AICTE rows is MATCH, so today nothing is backed.
+  - "accredited" / "accreditation" fails in any sentence that does not name NAAC (or a MATCH-backed body). Confirmed
+    recognition rows are exempt so a body name like "National Board of Accreditation" can still render once MATCH.
+  - India Today went into the ranking rule, not the backed list: it is a magazine ranking, so no recognition can back it
+    (same treatment as a MATCH QS row).
+  - Superlatives fail: leading (not "leading to"), renowned, eminent, prestigious, reputed, premier, world-class, finest,
+    foremost, acclaimed, esteemed, elite, unparalleled, unmatched, coveted.
+  - One narrow mask: the exact proper noun "Shiv Nadar Institution of Eminence" (the name ace.snu.edu.in uses, checked
+    2026-12-02). "...of Eminence status", "an Institution of Eminence" and "IoE" still fail; self-test proves it.
+  - ACCA as a qualification or partner ("prepares for ACCA papers", "International Finance (ACCA)") is not an accreditor
+    claim and still passes, as do "leading to an MCA" and "Re-accredited by NAAC".
+  - Self-test: 44 to 65 injected defects, plus two new false-positive checks (qualification/route/NAAC/legal-name text,
+    and a MATCH NBA recognition backing an NBA claim). Real-data injections into silver-oak (AICTE, NBA, India Today x2,
+    "leading", ACCA-accredited, SAQS, "renowned") each exit 1; the file was restored byte for byte.
+- **Data (the 20 QA items plus 6 superlatives the new rule found):**
+  - Dropped, because nothing true and sourced remains without the accreditor: Christ MCA highlight (then re-added, see
+    below), Hindustan usps[0], JAIN usps[1] and usps[4], LPU, Mangalayatan, Marwadi, Shivaji learning[3], Graphic Era
+    (the 37,000 students figure was not in the excerpt), ICFAI (AMDISA/ACU/AIU membership stays out with the other
+    membership rows), MAHE usps[2] and B.Com highlight (its "ACCA trainers" clause had no excerpt), AMET "world class".
+  - Reworded to the part the excerpt still supports: BSAR (UGC entitled), Chitkara (UGC approved), Dr MGR (industry
+    relevant curriculum), Hindustan MBA highlight (OL mode) and both "reputed companies" items, IGNOU x2 (pan-India and
+    abroad; fresh graduates and working people), Jamia Hamdard (approved by the UGC Distance Education Bureau, per the
+    prospectus), Shivaji usps[0] (run by a state university), SRM IST (UGC-entitled degree), MAHE copy.usps (ACCA clause
+    cut), Parul (qualified management professors, "leading" cut), Bangalore (industry experts with 10+ years, "eminent"
+    cut), Shiv Nadar usps (40 faculty, "prestigious" cut).
+  - The scan for those words used a node dump of every rendered field (3,918 strings), not a grep of the raw JSON, so
+    claims, copy, people, partners and programme blocks were all covered.
+- **Backing items re-added (official pages fetched 2026-12-02, excerpts 15 words or fewer, no em dash):**
+  - MGU MBA curriculum: "Semester 4 includes problem-centred project work and a viva voce." Excerpt "Problem-Centred
+    Project Work and Comprehensive viva voce", cdoe.mgu.ac.in/programmes/master-of-business-administration/. This backs
+    the intro's "project work in the final semester".
+  - Christ MCA highlight, without AICTE: "Two-year, four-semester MCA with hands-on projects in software development
+    and system design." Excerpt "projects that emphasize software development, system design, and problem-solving".
+    Dropping the AICTE item had left the MCA copy's hands-on-projects clause unbacked.
+- **QA false positives restored** (each has an official excerpt, is not a ranking, and passes the stricter gate):
+  - Shiv Nadar careerSupport: alumni status of Shiv Nadar Institution of Eminence, as the name only.
+  - Jaypee careerSupport: "The university states that placement assurance support is limited to 100 learners selected
+    on performance." An attributed eligibility condition, no "top", no guarantee.
+  - NMIMS learning: "The portal lists an on-campus immersion programme and bootcamp." The asterisk note stays out.
+  - JSS usps and copy.usps: "Admission does not consider entrance exam results", without the word "ranking".
+- **Not restored:** CUTN "NAAC A+" and SRHU "NAAC A+". Both equal integ 27693c02 (A+), but this branch's lib/data.ts has
+  no grade for either, so the NAAC rule fails them here. Re-add them on the integ merge, from the 5b7d44c text (CUTN
+  usps[0] and intro clause; SRHU usps[0] and copy.usps clause). Silver Oak stays out until lib/data.ts holds its grade.
+  Membership and legal-status rows (AIU, ACU, UP Act, NCMEI, SIRO, NBA) stay dropped.
+- **Advisory, not changed:** UGC Category-I and graded-autonomy statements (QA list) and the Mangalayatan copy intro's
+  "UP Act No. 32 of 2006" are UGC/legal facts outside this round's rule.
+
+## 2026-12-02 · Profile enrichment QA round 2: rankings, style, NAAC and grounding (branch feat/profile-enrichment, not pushed)
+
+- **Why:** QA failed 5b7d44c (audits/qa/2026-12-02-profile-enrichment-premerge.md). Profiles rendered QS, THE, AACSB, WES,
+  IoE, NIRF and Outlook-ICARE claims that no regulator check confirmed, every rendered recognition row was NOT CHECKED,
+  six universities stated a NAAC grade that lib/data.ts does not hold (so the page contradicted its own badge block),
+  and reviewer notes such as "(per the prior verify sheet)" reached readers. The gate let all of it through.
+- **Scope correction:** the earlier entry said 296 pages. The real footprint is **395 pages**: 296 prerendered
+  (103 profiles, 81 MBA, 45 BBA, 39 MCA, 28 BCA hubs) plus 99 ISR hubs under app/universities/[id]/[program]
+  (dynamicParams = true) that render on first request and never appear in a static diff.
+- **Gate (stricter only, lib/university-profiles.ts + scripts/check-university-profiles.mjs):**
+  - recognitions render only when regulatorCheck is MATCH; AICTE/NAAC/NIRF/UGC-DEB rows never render from a profile.
+  - any rendered text fails on QS, THE, Times Higher, AACSB, WASC, AMBA, EQUIS, NIRF, IoE / Institution of Eminence,
+    ICARE, Outlook, I-Gauge, ACBSP, IACBE, WES, rank/ranked/ranking, No. 1. Acronyms are case-sensitive so "the",
+    "outlook" and "Ambala" pass; run on all 103 files with no false hits.
+  - top/best, salary/hike, internal reviewer notes, and en dashes as well as em dashes.
+  - a NAAC grade in profile text must equal lib/data.ts; with no grade on record, profile text may not mention NAAC.
+  - a marketing count in copy prose ("450+", "over 1,700") needs an attribution in the same sentence.
+  - self-test grew to 44 injected defects plus a false-positive check; QA's silver-oak injections (fee, unsourced,
+    QS claim, NOT CHECKED QS recognition, NIRF rank claim) now each exit 1.
+- **Data (176 changes):** 124 removed (77 NOT CHECKED recognitions across 43 universities, 36 ranking/accreditor items,
+  5 top/best, 1 salary, 1 reviewer note, 3 NAAC items, 1 Lucknow exam item); 45 rewritten, each only deleting the
+  offending clause or adding "the university states" (19 reviewer notes, 9 copy counts, 6 NAAC copy, 4 grounding,
+  2 top/best, 2 en dashes, 1 salary, 1 ranking, 1 Lucknow copy); 7 backing items re-added with QA-fetched excerpts of
+  15 words or fewer and no em dash (Amity, BML Munjal, CCSU, MGU, NorthCap, OPJGU, Subharti).
+- **Lucknow:** lib/data.ts (and integ 907e984) says examMode Online; the portal says one campus visit per semester for a
+  pen-and-paper exam. lib/data.ts untouched; the exam claim is out of the profile until C02 merges, then re-add it from
+  audits/verify/profiles-final/university-of-lucknow-online.json.
+- **NAAC:** ATLAS A, Bennett A+, BML Munjal A, CU Tamil Nadu A+, Silver Oak A and SRHU A+ are out of profile text until
+  lib/data.ts carries them (QUESTIONS Q87). The recognitions note "Approvals and the NAAC grade are shown from our records
+  at the top of this page" now renders only when a NAAC badge renders; the career footnote only when an item is marked.
+- **Changes other than the 77 recognition rows:**
+  - amity-university-online | careerSupport[4] | rewritten | top/best | "University states 450+ top hiring partners." -> "University states 450+ hiring partners."
+  - amrita-vishwa-vidyapeetham-online | usps[3] | removed | top/best | "Access to a startup incubator that received the National Award for Best Startup Incubator (2017)."
+  - central-university-tamil-nadu-online | usps[0] | removed | NAAC not on record | "One of India's youngest central universities, with NAAC A+."
+  - centurion-university-online | usps[3] | removed | top/best | "University cites NITI Aayog naming Centurion-Gram Tarang a best-practice reference for Odisha (2016)."
+  - gla-university-online | usps[3] | removed | ranking/accreditor | "The portal lists WES recognition for GLA Online degrees, membership of IAU and IACBE accreditation fo...
+  - graphic-era-university-online | usps[0] | removed | ranking/accreditor | "The university says it placed among the top 50 universities in India in NIRF 2025."
+  - icfai-university-online | programmes.MBA.careerSupport[0] | rewritten | top/best | "Resume, interview and networking workshops plus access to IFHE's industry network (...
+  - iift-online | usps[1] | removed | ranking/accreditor | "AACSB accreditation granted on 17 November 2021 (institution-level)."
+  - jain-university-online | usps[2] | removed | ranking/accreditor | "Accredited by WES and recognised in the USA and Canada."
+  - jamia-millia-islamia-online | usps[0] | removed | ranking/accreditor | "Ranked 4th among universities in NIRF 2025."
+  - jaypee-university-online | careerSupport[0] | removed | top/best | "Placement assurance support for the top 100 learners, based on performance criteria."
+  - jss-university-online | usps[1] | removed | ranking/accreditor | "No entrance exam ranking is used for admission."
+  - kalinga-institute-industrial-technology-online | usps[3] | removed | ranking/accreditor | "Ranked 184th in THE Asia University Rankings 2025."
+  - kalinga-institute-industrial-technology-online | usps[2] | removed | ranking/accreditor | "In the 501-550 band of Times Higher Education World University Ranking 2027."
+  - kalinga-institute-industrial-technology-online | usps[1] | removed | ranking/accreditor | "Placed at rank 294 in QS World University Rankings: Asia 2026 (Asia ranking,...
+  - kalinga-institute-industrial-technology-online | usps[0] | removed | ranking/accreditor | "Ranked 17th among Indian universities in NIRF 2025 (University category), pe...
+  - kl-university-online | usps[2] | removed | ranking/accreditor | "Portal says it was rated Diamond under QS I-Gauge in 2021."
+  - kl-university-online | usps[0] | removed | ranking/accreditor | "Portal cites NIRF 2025 rank 26 in the University category."
+  - lovely-professional-university-online | usps[4] | removed | ranking/accreditor | "THE World University Rankings 2027: 4th among Indian universities (portal claim)."
+  - lovely-professional-university-online | usps[2] | removed | ranking/accreditor | "Portal says online-mode degrees are recognised by WES for higher studies in Canada an...
+  - lovely-professional-university-online | usps[1] | removed | ranking/accreditor | "NIRF 2025: 31st among all universities in India."
+  - manav-rachna-online | usps[2] | removed | ranking/accreditor | "Portal lists WES recognition."
+  - manav-rachna-online | usps[1] | removed | ranking/accreditor | "Portal says MRIIRS ranks 96 in NIRF 2025 University rankings."
+  - manipal-academy-higher-education-online | usps[3] | removed | ranking/accreditor | "Degrees evaluated by WES, ICAS of Canada and IQAS."
+  - manipal-academy-higher-education-online | usps[0] | removed | ranking/accreditor | "MAHE holds Institution of Eminence status and NAAC A++."
+  - manipal-university-jaipur-online | usps[3] | removed | ranking/accreditor | "Degrees evaluated by WES, ICAS of Canada and IQAS; member of ACU."
+  - manipal-university-jaipur-online | usps[1] | removed | ranking/accreditor | "Portal says MUJ is rated 5-Star for online learning by QS Stars."
+  - mizoram-university-online | usps[2] | removed | ranking/accreditor | "University states NIRF rank 82 in the University category, 2025."
+  - mohan-babu-university-online | usps[0] | removed | ranking/accreditor | "Main site lists QS-IGauge Diamond band and QS I-GAUGE IOH certification 2025-26."
+  - nmims-online | programmes.MBA.highlights[0] | rewritten | reviewer note | "Specialisations shown on the hub: Marketing, Business Management, Operations and Data Scienc...
+  - nmims-online | usps[4] | removed | top/best | "Awards listed include 'Best University Giving Online Degree' (Entrepreneur India, Jan 2022)."
+  - nmims-online | learning[4] | removed | reviewer note | "On-campus immersion programme and bootcamp (marked with an asterisk on the portal)."
+  - noida-international-university-online | usps[1] | removed | ranking/accreditor | "Memberships and recognitions listed: United Nations Academic Impact, WES, NAAC, AACSB...
+  - op-jindal-global-university-online | usps[2] | removed | ranking/accreditor | "JGU states it holds AACSB International accreditation."
+  - op-jindal-global-university-online | usps[1] | removed | ranking/accreditor | "JGU states it ranked first private university in India in OUTLOOK-ICARE 2024, fourth yea...
+  - op-jindal-global-university-online | usps[0] | removed | ranking/accreditor | "JGU states it is an Institution of Eminence, one of only four private institutions with ...
+  - parul-university-online | faculty[1] | rewritten | en/em dash | designation "Program Coordinator (MBA – Online) & Assistant Professor" -> "Program Coordinator (MBA Onl...
+  - parul-university-online | faculty[3] | rewritten | en/em dash | designation "Program Coordinator (BBA – Online) & Assistant Professor" -> "Program Coordinator (BBA Onl...
+  - parul-university-online | usps[3] | removed | ranking/accreditor | "Top 50 in NIRF Innovation Rankings 2023 (formerly ARIIA), per the university."
+  - parul-university-online | usps[2] | removed | ranking/accreditor | "QS I-GAUGE overall rating DIAMOND, per the university."
+  - shiv-nadar-university-online | usps[3] | removed | ranking/accreditor | "Shiv Nadar states it became the youngest university recognised as an Institution of Eminence (...
+  - shiv-nadar-university-online | careerSupport[0] | removed | ranking/accreditor | "Graduates gain alumni status of Shiv Nadar Institution of Eminence."
+  - shoolini-university-online | usps[0] | removed | ranking/accreditor | "The university says QS and THE World University Rankings 2023-24 ranked it No.1 private universi...
+  - sikkim-manipal-university-online | usps[3] | removed | ranking/accreditor | "Degrees evaluated by World Education Services (WES)."
+  - silver-oak-university-online | usps[0] | removed | NAAC not on record | "Holds NAAC Grade 'A' accreditation (university statement)."
+  - srm-institute-science-technology-online | usps[1] | removed | ranking/accreditor | "The university describes the MBA as WES-recognised."
+  - subharti-university-online | usps[1] | removed | ranking/accreditor | "The university says it ranks among the top 10% of universities in THE Impact Rankings 2026."
+  - swami-rama-himalayan-university-online | usps[0] | removed | NAAC not on record | "NAAC 'A+' grade, as stated by the university."
+  - university-of-calicut-online | programmes.MBA.highlights[1] | rewritten | reviewer note | "Intake up to 500 (prospectus, per the prior verify sheet)." -> "Intake up to...
+  - university-of-lucknow-online | programmes.MBA.highlights[0] | rewritten | reviewer note | "2026-27 structure has three specialisation groups (Financial Management, Mar...
+  - upes-online | faculty[0] | rewritten | reviewer note | qualification "Dr. (title only; degree not stated)" -> null
+  - upes-online | faculty[1] | rewritten | reviewer note | qualification "Dr. (title only; degree not stated)" -> null
+  - upes-online | faculty[2] | rewritten | reviewer note | qualification "Dr. (title only; degree not stated)" -> null
+  - upes-online | programmes.MBA.highlights[1] | rewritten | reviewer note | "January and July intakes (from the exam-cycle table, per the prior verify sheet)." -> "Januar...
+  - upes-online | careerSupport[3] | removed | salary/hike | "45% average salary hike, per an alumni survey (asterisked)."
+  - upes-online | usps[1] | removed | top/best | "46 faculty recognised among the world's top 2% researchers by Stanford."
+  - upes-online | usps[0] | removed | ranking/accreditor | "The portal says UPES is ranked the No. 1 private university in India in academic reputation."
+  - uttaranchal-university-online | faculty[0] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - uttaranchal-university-online | faculty[1] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - uttaranchal-university-online | faculty[2] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - uttaranchal-university-online | faculty[3] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - uttaranchal-university-online | faculty[4] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - uttaranchal-university-online | faculty[5] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - uttaranchal-university-online | faculty[6] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - uttaranchal-university-online | faculty[7] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - vels-university-online | careerSupport[1] | rewritten | salary/hike | "Access to a job portal. The page states this does not guarantee a job, salary or promotion." -> ...
+  - vignan-university-online | learning[4] | rewritten | reviewer note | "Pre-recorded video lectures, live interactive sessions and weekend mentoring sessions (per the 18...
+  - vit-university-online | faculty[0] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - vit-university-online | faculty[1] | rewritten | reviewer note | qualification "Dr. (degree not stated)" -> null
+  - vivekananda-global-university-online | programmes.MBA.highlights[0] | rewritten | reviewer note | "Choose from 12 specialisations, including MBA-DFAA (Digital Finance ...
+  - atlas-skilltech-university-online | copy.intro | rewritten | NAAC not on record | ", and a NAAC 'A' grade." -> "."
+  - bennett-university-online | copy.intro | rewritten | NAAC not on record | "It holds NAAC A+ and UGC entitlement, and its" -> "It holds UGC entitlement, and its"
+  - bml-munjal-university-online | copy.intro | rewritten | NAAC not on record | "It holds a NAAC A grade, and its online MBA" -> "Its online MBA"
+  - central-university-tamil-nadu-online | copy.intro | rewritten | NAAC not on record | " central universities and holds NAAC A+." -> " central universities."
+  - silver-oak-university-online | copy.usps | rewritten | NAAC not on record | "Silver Oak states it holds NAAC Grade 'A' accreditation, and its online portal cites" -> "...
+  - swami-rama-himalayan-university-online | copy.usps | rewritten | NAAC not on record | "SRHU holds a NAAC A+ grade and offers" -> "SRHU offers"
+  - jss-university-online | copy.usps | rewritten | ranking/accreditor | "Admission does not use entrance exam rankings. " -> ""
+  - bharathidasan-university-online | programmes.BBA.copy | rewritten | count without attribution | "It adds 10+ industry masterclasses" -> "The university states it adds ...
+  - choudhary-charan-singh-university-online | copy.usps | rewritten | count without attribution | "CCSU leans on a legacy of over 55 years and on its UGC-entitled program...
+  - dr-babasaheb-ambedkar-open-university-online | copy.usps | rewritten | count without attribution | "Its network spans 7 regional centres" -> "The university states its...
+  - guru-kashi-university-online | copy.usps | rewritten | count without attribution | "The campus covers 100+ acres" -> "The university states its campus covers 100+ acres"
+  - ignou-online | copy.usps | rewritten | count without attribution | "Scale is IGNOU's headline: over 69 regional centres" -> "Scale is IGNOU's headline: the university ...
+  - manipal-academy-higher-education-online | copy.career | rewritten | count without attribution | "Learners also get over 1,700 self-paced skill modules." -> "The univer...
+  - marwadi-university-online | copy.intro | rewritten | count without attribution | "taught by university faculty and get 400+ hours" -> "taught by university faculty, an...
+  - mohan-babu-university-online | copy.intro | rewritten | count without attribution | "Its online programmes combine weekend live sessions with more than 400 hours" -> "...
+  - northcap-university-online | copy.intro | rewritten | count without attribution | "Online learners get 300+ video lectures" -> "The university states online learners g...
+  - amity-university-online | copy.usps | rewritten | grounding (QA section 6) | "AI and industry certifications are built into the degree, and live industry projects earn...
+  - guru-kashi-university-online | copy.intro | rewritten | grounding (QA section 6): LMS claim unbacked | "Online learners use an e-learning LMS and the GKU Online mobile...
+  - symbiosis-university-online | copy.faculty | rewritten | grounding (QA section 6): Kanade not in faculty list | " such as Dr. Sneha Kumari and Dr. Shantanu Kanade run"...
+  - symbiosis-university-online | copy.intro | rewritten | grounding (QA section 6): intro repeated the learning bullets | "Its online school, SSODL, runs programmes 100% ...
+  - university-of-lucknow-online | learning | removed | exam mode conflicts with lib/data.ts (re-add after C02) | "Students visit the campus once per six-month semester fo...
+  - university-of-lucknow-online | copy.learning | rewritten | exam mode conflicts with lib/data.ts (re-add after C02) | " at six subjects per semester, with one campus vi...
+  - amity-university-online | usps | re-added | grounding (QA section 6) | "An AI certification is embedded in the degree." excerpt "Boost your skills with Certification i...
+  - bml-munjal-university-online | programmes.MBA.curriculum | re-added | grounding (QA section 6) | "Year 1 includes Business Statistics and Spreadsheets, Managerial Econ...
+  - choudhary-charan-singh-university-online | programmes.MBA.highlights | re-added | grounding (QA section 6) | "Includes a summer training report with viva-voce (Sem III...
+  - mahatma-gandhi-university-online | programmes.MBA.careerSupport | re-added | grounding (QA section 6) | "Semester 2 includes an internship with a viva voce." excerpt "...
+  - northcap-university-online | programmes.B.Com.curriculum | re-added | grounding (QA section 6) | "Includes Financial Accounting, Income Tax, Banking, Cost Accounting, ...
+  - op-jindal-global-university-online | programmes.MBA.highlights | re-added | grounding (QA section 6) | "Curriculum runs on two verticals, business management and analy...
+  - subharti-university-online | learning | re-added | grounding (QA section 6) | "The portal links its own LMS." excerpt "lms.subhartidde.com"
+
+## 2026-12-02 · Profile data load: 103 final profiles into data/university-profiles (branch feat/profile-enrichment, not pushed)
+
+- **Why:** the profile pages and hubs are thin (audits/profile-enrichment-plan-2026-11-28.md). The 103 reviewed profiles in
+  audits/verify/profiles-final/ are copied unchanged into data/university-profiles/<id>.json, except for the items
+  check-university-profiles blocked. Those items were removed from the data. The gate and validator were not changed.
+- **Removals (127):** 101 faculty rows over the 10-person limit (leadership plus faculty; leadership and
+  the first faculty rows kept) across 28 universities, plus these 26 items:
+  - bits-pilani-work-integrated-online | learning[4] | removed | contains a house-style filler word | 'Continuous assessment through graded assignments, quizzes, mid-semester and comprehensive exams.'
+  - bml-munjal-university-online | learning[4] | removed | contains a house-style filler word | 'Modules on self-awareness, emotional intelligence, mindfulness and leadership (Personal Journey of Excellence)'
+  - bml-munjal-university-online | programmes.MBA.curriculum[0] | removed | contains a house-style filler word | 'Year 1 includes Business Statistics and Spreadsheets, Managerial Economics, Managerial and Financial Accountin'
+  - choudhary-charan-singh-university-online | programmes.MBA.curriculum[2] | removed | contains a house-style filler word | 'Sem III: Business Policy & Strategic Analysis, Entrepreneurship and Small Business Management, Organizational '
+  - choudhary-charan-singh-university-online | programmes.MBA.highlights[1] | removed | contains a house-style filler word | 'Includes a summer training report with viva-voce (Sem III), a research report and a comprehensive viva (Sem IV'
+  - dr-babasaheb-ambedkar-open-university-online | recognitions[2] | removed | regulatorCheck is DIFFERS | 'UGC-DEB'
+  - dr-br-ambedkar-open-university-online | programmes.MBA | removed whole programme | dr-br-ambedkar-open-university-online has no MBA in lib/data.ts programs
+  - dr-br-ambedkar-university-online | careerSupport[1] | removed | looks like a fee (₹/Rs/INR/lakh amount or fee/EMI/instalment wording) | 'The portal claims more than 5 lakh alumni across India.'
+  - gujarat-university-online | programmes.BCA.copy | set to null | contains a URL or domain | 'The online BCA carries 132 credits over 4 years, including an internship and a system development project. Cou'
+  - gujarat-university-online | programmes.BCA.curriculum[0] | removed | contains a URL or domain | 'Covers C, data structures, web technologies, MySQL, Java, operating systems, software engineering, SQL, ASP.NE'
+  - guru-kashi-university-online | learning[3] | removed | contains a URL or domain | 'Learners use an e-learning LMS at elearn.gkuonline.in; the portal lists e-learning material details there.'
+  - mahatma-gandhi-university-online | programmes.MBA.curriculum[3] | removed | contains a house-style filler word | 'Sem 4: Strategic Management, elective, problem-centred project work and comprehensive viva voce.'
+  - mahatma-gandhi-university-online | programmes.MBA.curriculum[1] | removed | contains a house-style filler word | 'Sem 2: HRM, Financial Management, Marketing Management, Operations Management, MIS, Organisational Behaviour, '
+  - mahatma-gandhi-university-online | programmes.MBA.careerSupport[0] | removed | contains a house-style filler word | 'Semester 2 includes an internship with comprehensive viva voce; placement assistance listed as a service.'
+  - noida-international-university-online | partners[0] | removed | looks like a fee (₹/Rs/INR/lakh amount or fee/EMI/instalment wording) | 'D2L (Brightspace) LMS at studyonline.niuonline.edu.in'
+  - northcap-university-online | programmes.B.Com.curriculum[0] | removed | contains a house-style filler word | 'Includes Financial Accounting, Income Tax, Banking, Cost Accounting, Auditing, Microfinance, electives, compre'
+  - sharda-university-online | recognitions[1] | removed | regulatorCheck is DIFFERS | 'NAAC'
+  - shiv-nadar-university-online | recognitions[1] | removed | regulatorCheck is DIFFERS | 'UGC-DEB'
+  - sri-siddhartha-academy-online | recognitions[0] | removed | regulatorCheck is DIFFERS | 'UGC-DEB'
+  - srm-institute-science-technology-online | copy.learning | set to null | looks like a fee (₹/Rs/INR/lakh amount or fee/EMI/instalment wording) | 'Students watch recorded lectures through the week and join live expert sessions at weekends. Assessment uses e'
+  - srm-institute-science-technology-online | learning[5] | removed | looks like a fee (₹/Rs/INR/lakh amount or fee/EMI/instalment wording) | 'The portal links a D2L learning platform.'
+  - srm-institute-science-technology-online | partners[0] | removed | looks like a fee (₹/Rs/INR/lakh amount or fee/EMI/instalment wording) | 'D2L (Brightspace LMS)'
+  - subharti-university-online | learning[3] | removed | contains a URL or domain | 'The portal links an LMS at lms.subhartidde.com.'
+  - vignan-university-online | recognitions[2] | removed | regulatorCheck is DIFFERS | 'NAAC'
+  - amity-university-online | usps[2] | removed | excerpt contains an em dash (check-em-dash gate) | 'AI and industry certifications embedded into the degree.'
+  - op-jindal-global-university-online | programmes.MBA.highlights[1] | removed | excerpt contains an em dash (check-em-dash gate) | 'Curriculum runs on two verticals, business management and analytics, with core and elective courses.'
+  The last two: the excerpts are verbatim quotes and are never rendered, but check-em-dash blocks any staged em dash, and
+  editing a quote would falsify it, so the whole item went.
+- **False positives worth a look (not loosened):** "D2L" (an LMS name) matches the lakh shorthand rule, so the NIU and SRM
+  D2L partner rows and an SRM learning item were dropped; "5 lakh alumni" (Dr BR Ambedkar) is not a fee but contains lakh;
+  "comprehensive viva" and "Personal Journey of Excellence" are programme names caught by the filler rule. Any change to
+  the rules is a decision for Rishi, not a data-load fix.
+- **Checks:** the gate exits 0 on 103 files and its self-test still catches 24 injected defects. In a local build, 103 profile
+  pages and 193 hubs carry new sections, and no spec page does. On every page with new sections: no rupee or lakh text, no
+  href, no Edify brand, no NAAC/NIRF/UGC-DEB row and no excerpt field. Every excerpt in the data is 15 words or fewer, and
+  267 appear only because the paraphrased claim or copy contains them. Head tags (title, meta, canonical, robots, JSON-LD)
+  show 0 diffs from the previous tip across 1,786 /universities pages. Visible text changes on exactly 296 pages, once the
+  build-date "last verified" month is masked.
+
+## 2026-11-28 · Profile enrichment: rendering side for official-site profiles (branch feat/profile-enrichment, not pushed)
+
+- **Why:** Rishi reports the university profile pages and programme hubs are thin (audits/profile-enrichment-plan-2026-11-28.md).
+  Ten scraper agents are writing official-site facts to audits/verify/profiles/<id>.json. Reviewed copies will be dropped into
+  data/university-profiles/<id>.json, and the pages need somewhere to render them that cannot leak a fee, a link to an
+  official site, or an unsourced claim.
+- **What:** lib/university-profiles.ts reads data/university-profiles/<id>.json at build time with fs (the
+  lib/data/page-content.ts pattern) and returns null with no file. Its validator drops any item with no source URL and any
+  item whose text looks like a fee (a ₹, Rs, INR or lakh amount, or fee, EMI, instalment or payment-plan wording), plus
+  URLs or domains in text, em dashes and house-style filler words. components/UniversityProfileSections.tsx renders "Why
+  students choose {name}", "Learning experience", "Career and placement support" (numbers and kind=university-claim items
+  carry "As stated by the university"), "Faculty and leadership" (name, designation, qualification; plain text), "Recognitions
+  and partners" and a "Sources checked on {date}" note that lists source domains as plain text. The hubs (UniProgramBody,
+  so MBA, BBA, MCA, BCA and [program]) render programmes[KEY] highlights after the approvals, curriculum notes after the
+  syllabus and programme career support after the placements block. Spec pages are untouched.
+- **Decisions:** NAAC, NIRF and UGC-DEB recognitions are never rendered from the profile: ApprovalBadges already prints them
+  from lib/data.ts (the Supabase-checked record) and a second scraped copy on the same page can only disagree. A recognition
+  with regulatorCheck DIFFERS is dropped. Eligibility, duration and exam mode in programmes[KEY] are not rendered for the same
+  two-sources reason. Excerpts are never rendered (they may be verbatim), only the paraphrased claim. The profile prop is
+  passed only when it has something to render, so a university without a file gets byte-identical props.
+- **Gate:** scripts/check-university-profiles.mjs (pre-commit, after check-page-content-json) runs the same validator and
+  BLOCKS any file with a problem, because the loader's silent drop would otherwise hide a bad file. It also checks the id is
+  a lib/data.ts university, every programmes key is in its programs, and the file is not the dev fixture. It runs an
+  in-process self-test first: 22 injected defects (fees in claim, excerpt and copy; missing and non-URL sources; URL and
+  domain; em dash; filler; bad date; id mismatch; DIFFERS; unoffered programme; unknown copy field; over-length list; a fee
+  leaking into the rendered profile; B.Com not read as a domain) against scripts/fixtures/university-profile-sample.json.
+- **Zero visible change without data:** no data/university-profiles/ files are committed. The built HTML of profile and hub
+  pages was diffed against an origin/main build (see the hand-off).
+- **Programme intro (coordinator addition):** `programmes.<KEY>.copy`, a 2-3 sentence writer intro, is the lead paragraph of
+  "Programme highlights" on the matching hub, and that section renders with the intro alone. It passes the same text rules
+  (no fee, URL, em dash or filler). Every field may be null: top-level copy and each of its keys, programmes.<KEY>.copy,
+  each list, and a whole programmes entry. The self-test covers the nulls and two programme-copy defects (24 in all).
+- **RSC payload:** round 1 added the hub blocks as extra JSX children, which put null entries in every hub's flight payload
+  with no data. Each block now rides in the slot of the section it follows, so a hub without a profile has the same tree.
+- **Unchanged:** titles, metas, canonicals, robots, JSON-LD, lib/data.ts, spec pages.
 ## 2026-12-02 · Integ follow-ups: Kurukshetra MBA sitemap date restored; Shobhit MBA red flag (branch fix/integ-followups, not pushed)
 
 - **Why (F1):** the merge commit d10cf781 staged lib/data/page-content/kurukshetra-university-online-mba.json because

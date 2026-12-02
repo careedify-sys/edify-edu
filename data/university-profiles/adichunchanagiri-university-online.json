@@ -1,0 +1,286 @@
+{
+  "id": "adichunchanagiri-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://acu.edu.in/",
+  "onlinePortal": "https://acuonline.edu.in/",
+  "portalOfficialEvidence": "acu.edu.in home page links https://acuonline.edu.in/ (\"Online Programmes\"); portal footer gives the Registrar Office, Adichunchanagiri University, B G Nagara address.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Private University (as listed on the UGC-DEB register)",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "B G Nagara (Nagamangala, Mandya District)",
+    "state": "Karnataka",
+    "source": "https://acuonline.edu.in/about"
+  },
+  "leadership": [
+    {
+      "name": "Jagadguru Sri Sri Sri Dr. Balagangadharanatha Mahaswamiji",
+      "designation": "Founder",
+      "source": "https://acuonline.edu.in/about"
+    },
+    {
+      "name": "Jagadguru Sri Sri Sri Dr. Nirmalanandanatha Mahaswamiji",
+      "designation": "Chancellor",
+      "source": "https://acuonline.edu.in/about"
+    },
+    {
+      "name": "Dr. S.N. Sridhara Col. (Hon. Retd.)",
+      "designation": "Vice-Chancellor",
+      "source": "https://acuonline.edu.in/about"
+    },
+    {
+      "name": "Dr. C K Subbaraya",
+      "designation": "Registrar (M.Sc., PGDCA, Ph.D)",
+      "source": "https://acuonline.edu.in/about"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Mr. Purushothama",
+      "designation": "Assistant Professor",
+      "qualification": "MBA (Ph.D), UGC-NET, M.Com",
+      "area": "Finance",
+      "programme": "MBA",
+      "source": "https://acuonline.edu.in/program/mba"
+    },
+    {
+      "name": "Ms. Beena P",
+      "designation": "Assistant Professor",
+      "qualification": "MBA, (Ph.D), M.Com",
+      "area": "Human Resource",
+      "programme": "MBA",
+      "source": "https://acuonline.edu.in/program/mba"
+    },
+    {
+      "name": "Dr. Ramapriya H D",
+      "designation": "Associate Professor",
+      "qualification": "",
+      "area": "Commerce and Management",
+      "programme": "MBA",
+      "source": "https://acuonline.edu.in/program/mba"
+    },
+    {
+      "name": "Ms. Shashwathi B S",
+      "designation": "Associate Professor",
+      "qualification": "",
+      "area": "Marketing & Finance",
+      "programme": "MBA",
+      "source": "https://acuonline.edu.in/program/mba"
+    },
+    {
+      "name": "Mr. Rohith N R",
+      "designation": "Associate Professor",
+      "qualification": "MBA, M.Com, MA Economics, (Ph.D)",
+      "area": "Finance",
+      "programme": "MBA",
+      "source": "https://acuonline.edu.in/program/mba"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Programmes are delivered fully online with flexible anytime, anywhere access.",
+      "excerpt": "Learn anywhere, anytime, without compromising quality",
+      "source": "https://acuonline.edu.in/"
+    },
+    {
+      "claim": "Short-term micro-credential courses let learners earn extra credits in emerging fields and soft skills.",
+      "excerpt": "earn extra credits with our short-term micro-credential courses",
+      "source": "https://acuonline.edu.in/"
+    },
+    {
+      "claim": "Online programmes follow the same academic rigour as the on-campus offerings.",
+      "excerpt": "designed with the same academic rigour as our on-campus offerings",
+      "source": "https://acuonline.edu.in/about"
+    },
+    {
+      "claim": "The university describes its online delivery as flexible, online and faculty-guided.",
+      "excerpt": "Flexible, Online, and Faculty-Guided",
+      "source": "https://acuonline.edu.in/program/mba"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Career pathways guided by the university's 4Cs, SEED and ACE initiatives.",
+      "excerpt": "Career pathways guided by initiatives like 4Cs, SEED, and ACE",
+      "kind": "service",
+      "source": "https://acuonline.edu.in/"
+    },
+    {
+      "claim": "SEED, 4Cs and ACE support placement readiness, skill development and startup incubation.",
+      "excerpt": "support students through placement readiness, skill development, and startup incubation",
+      "kind": "service",
+      "source": "https://acuonline.edu.in/program/mba"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Founded on 1800 years of spiritual heritage and ethical leadership, per the university.",
+      "excerpt": "Founded on 1800 years of spiritual heritage and ethical leadership",
+      "source": "https://acuonline.edu.in/"
+    },
+    {
+      "claim": "University states that over 58% of its learners are women and 80% come from rural communities.",
+      "excerpt": "Over 58% women learners and 80% from rural communities",
+      "source": "https://acuonline.edu.in/"
+    },
+    {
+      "claim": "University states industry partnerships with BOSCH, Infosys, Toyota and others.",
+      "excerpt": "Partnerships with BOSCH, Infosys, Toyota, and more",
+      "source": "https://acuonline.edu.in/"
+    },
+    {
+      "claim": "University states 110+ national and international MoUs with industry and academic institutions.",
+      "excerpt": "110+ National and International MoUs",
+      "source": "https://acuonline.edu.in/about"
+    },
+    {
+      "claim": "Courses and culture described as rooted in compassion, responsibility and service.",
+      "excerpt": "Courses and culture rooted in compassion, responsibility, and service",
+      "source": "https://acuonline.edu.in/"
+    },
+    {
+      "claim": "The parent university has 6 constituent colleges, 60+ programmes and over 500 faculty members.",
+      "excerpt": "6 constituent colleges, 60+ academic programs, over 500 faculty members",
+      "source": "https://acuonline.edu.in/about"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "UGC DEB Entitled to offer online programs",
+      "source": "https://acuonline.edu.in/about",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "NAAC A+ Accredited",
+      "source": "https://acuonline.edu.in/about",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "AICTE Approved (for relevant technical programs)",
+      "source": "https://acuonline.edu.in/about",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "BOSCH",
+      "what": "industry",
+      "source": "https://acuonline.edu.in/"
+    },
+    {
+      "name": "Infosys",
+      "what": "industry",
+      "source": "https://acuonline.edu.in/"
+    },
+    {
+      "name": "Toyota",
+      "what": "industry",
+      "source": "https://acuonline.edu.in/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://acuonline.edu.in/program/mba",
+      "highlights": [
+        {
+          "claim": "NEP-aligned, UGC-compliant curriculum suitable for online delivery.",
+          "excerpt": "NEP-aligned and UGC-compliant curriculum",
+          "source": "https://acuonline.edu.in/program/mba"
+        },
+        {
+          "claim": "86 credits: 80 coursework credits over four semesters plus 6 micro-credential credits in Semesters II to IV.",
+          "excerpt": "86 credits, including 80 credits of coursework spread across four semesters",
+          "source": "https://acuonline.edu.in/program/mba"
+        },
+        {
+          "claim": "Final-semester industry-relevant project worth 12 credits.",
+          "excerpt": "Industry-relevant project work worth 12 credits in the final semester",
+          "source": "https://acuonline.edu.in/program/mba"
+        },
+        {
+          "claim": "Functional exposure across marketing, finance, HR, operations, banking and analytics (exposure, not named specialisations).",
+          "excerpt": "Functional specialisation exposure in marketing, finance, HR, operations, banking, and analytics",
+          "source": "https://acuonline.edu.in/program/mba"
+        },
+        {
+          "claim": "Technology and analytics orientation through Emerging Technologies and Business Analytics courses.",
+          "excerpt": "through Emerging Technologies and Business Analytics",
+          "source": "https://acuonline.edu.in/program/mba"
+        },
+        {
+          "claim": "Optional micro-credential pathways: Business Analytics, Financial Analysis, Digital Marketing, Sales & Business Development, Banking & Financial Services, Global Accounting & Taxation, HRM, Operations & Supply Chain, Healthcare & Hospital Management.",
+          "excerpt": "Micro-Credentials Pathways",
+          "source": "https://acuonline.edu.in/program/mba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Foundation courses in economics, accounting, statistics, ethics and communication.",
+          "source": "https://acuonline.edu.in/program/mba"
+        },
+        {
+          "claim": "Research-driven approach with Business Research Methods and a capstone project.",
+          "source": "https://acuonline.edu.in/program/mba"
+        }
+      ],
+      "eligibility": {
+        "value": "NOT FOUND in today's render (Eligibility tab did not load). The 2026-11-18 verify sheet read: bachelor's degree (min. 3 years) with at least 50% or equivalent CGPA (45% SC/ST); final-year students may apply.",
+        "source": "https://acuonline.edu.in/program/mba"
+      },
+      "duration": {
+        "value": "Two-year, four-semester programme (MBA, Online Mode)",
+        "source": "https://acuonline.edu.in/program/mba"
+      },
+      "examMode": {
+        "value": "NOT FOUND (no exam-mode or proctoring statement printed)",
+        "source": "https://acuonline.edu.in/program/mba"
+      },
+      "careerSupport": [
+        {
+          "claim": "Lists career sectors (banking, consulting, IT, manufacturing, logistics, startups, public sector) and roles such as Business Analyst and Financial Analyst.",
+          "excerpt": "Graduates of the programme can pursue careers across diverse sectors",
+          "source": "https://acuonline.edu.in/program/mba"
+        },
+        {
+          "claim": "States the programme gives a foundation for Ph.D. study and professional certifications.",
+          "excerpt": "a strong foundation for doctoral studies (Ph.D.), professional certifications",
+          "source": "https://acuonline.edu.in/program/mba"
+        }
+      ],
+      "copy": "The online MBA runs for two years over four semesters and carries 86 credits, including 6 micro-credential credits. It has no named specialisations. Instead it gives exposure across marketing, finance, HR, operations, banking and analytics, with optional micro-credential pathways, and a 12-credit industry project closes the final semester."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "MBA specialisations",
+      "ours": "7 specs (Finance, Marketing, HRM, Operations, Data Science, Digital Marketing, International Business)",
+      "official": "No specialisations; one curriculum with 'functional exposure' plus optional micro-credential pathways",
+      "source": "https://acuonline.edu.in/program/mba"
+    },
+    {
+      "field": "officialUrl",
+      "ours": "none in lib/data.ts",
+      "official": "https://acuonline.edu.in",
+      "source": "https://acu.edu.in/"
+    }
+  ],
+  "notes": "Portal is JavaScript-rendered; read with Obscura --obey-robots (wait 15s). FAQ answers and the Eligibility tab did not render. Faculty card order confirmed from HTML (designation line precedes name). Fees out of scope and not recorded. Regulator checks for UGC-DEB (MBA, Online, 2026-27) and NAAC (A+, cycle 1, 23-08-2024) from audits/verify/adichunchanagiri-university-online-2026-11-18.md and audits/naac-audit-2026-11-19.md. Main site acu.edu.in prints no establishment year in its home page text.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 38,
+  "copy": {
+    "intro": "Based in B G Nagara in Karnataka's Mandya District, Adichunchanagiri University is a private university on the UGC-DEB register with NAAC A+ accreditation. Its online programmes are taught fully online, and the university says they carry the same academic rigour as its on-campus courses. Learners can also take short micro-credential courses for extra credits.",
+    "usps": "The university leans on its spiritual heritage and its links with industry. It states that over 58% of its learners are women and 80% come from rural communities.",
+    "learning": "Classes run fully online and are guided by faculty, so learners can study from anywhere. Short micro-credential courses let learners earn extra credits alongside the main degree.",
+    "career": "According to the university, its 4Cs, SEED and ACE initiatives support placement readiness, skill development and startup incubation.",
+    "faculty": "The list below names the university's Founder, Chancellor, Vice-Chancellor and Registrar, along with five MBA faculty in finance, human resources, marketing and commerce."
+  }
+}

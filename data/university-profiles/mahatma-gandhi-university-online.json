@@ -1,0 +1,210 @@
+{
+  "id": "mahatma-gandhi-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.mgu.ac.in/",
+  "onlinePortal": "https://cdoe.mgu.ac.in/",
+  "portalOfficialEvidence": "cdoe.mgu.ac.in is a subdomain of mgu.ac.in, and www.mgu.ac.in links to it (per today's MBA verify sheet). It titles itself Centre for Distance and Online Education of Mahatma Gandhi University.",
+  "established": {
+    "value": "1983",
+    "source": "https://cdoe.mgu.ac.in/"
+  },
+  "type": {
+    "value": "State government university; portal says graded Category-1 Autonomous University by UGC",
+    "source": "https://cdoe.mgu.ac.in/"
+  },
+  "campus": {
+    "city": "Kottayam",
+    "state": "Kerala",
+    "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/"
+  },
+  "leadership": [
+    {
+      "name": "Prof. (Dr.) Sibu G. Netto",
+      "designation": "Director, Centre for Distance and Online Education",
+      "source": "https://cdoe.mgu.ac.in/leadership-faculty/"
+    },
+    {
+      "name": "Dr. Ismail Thamarasseri",
+      "designation": "Deputy Director, Centre for Distance and Online Education",
+      "source": "https://cdoe.mgu.ac.in/leadership-faculty/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Santhosh P Thampi",
+      "designation": "Professor (Human Resources) & HOD",
+      "qualification": "Ph.D in Management, M.Phil, MBA, MTM, B.Tech, DRTM",
+      "area": "Human Resources",
+      "programme": "MBA",
+      "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/"
+    },
+    {
+      "name": "Dr. Johney Johnson",
+      "designation": "Professor, School of Management & Business Studies",
+      "qualification": "MBA, M Phil, Ph D, FDP (IIM Kozhikode)",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Students get recorded lectures, virtual study materials and live interactive sessions with teachers.",
+      "excerpt": "Live interactive sessions with expert teachers are also available.",
+      "source": "https://cdoe.mgu.ac.in/why-choose-mgu-online/"
+    },
+    {
+      "claim": "Study anytime and anywhere; no need to relocate or attend in-person classes.",
+      "excerpt": "They do not need to move or attend in-person classes.",
+      "source": "https://cdoe.mgu.ac.in/why-choose-mgu-online/"
+    },
+    {
+      "claim": "All MBA examinations are conducted online; schedule notified on the LMS; e-admit card required.",
+      "excerpt": "All examinations shall be conducted online.",
+      "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/"
+    },
+    {
+      "claim": "MBA semester-end exams and internal assessments are objective / MCQ based.",
+      "excerpt": "Semester end examinations and internal assessments shall be objective / MCQ based.",
+      "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/"
+    },
+    {
+      "claim": "Portal lists AI-powered learning and assessment tools and digital classrooms.",
+      "excerpt": "AI-Powered Learning and Assessment Tools",
+      "source": "https://cdoe.mgu.ac.in/"
+    },
+    {
+      "claim": "Demo classes are offered to prospective students.",
+      "excerpt": "Experience Our Demo Classes",
+      "source": "https://cdoe.mgu.ac.in/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "MBA page lists career-oriented skill development and placement assistance.",
+      "excerpt": "Career-Oriented Skill Development & Placement Assistance",
+      "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/",
+      "kind": "service"
+    },
+    {
+      "claim": "Expert faculty and industry mentors to guide students in career growth.",
+      "excerpt": "Expert Faculty & Industry Mentors to guide students in career growth",
+      "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/",
+      "kind": "service"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Portal says MGU is the first state university in Kerala with UGC-entitled full-fledged online UG and PG programmes.",
+      "excerpt": "The First State University in Kerala with UGC Entitled Full-Fledged Online UG & PG Programmes",
+      "source": "https://cdoe.mgu.ac.in/"
+    },
+    {
+      "claim": "Re-accredited by NAAC with A++ grade.",
+      "excerpt": "Re-accredited by NAAC with A++ Grade",
+      "source": "https://cdoe.mgu.ac.in/"
+    },
+    {
+      "claim": "Graded as a Category-1 Autonomous University by UGC (news item March 2025).",
+      "excerpt": "Graded as Category-1 Autonomous University By UGC",
+      "source": "https://cdoe.mgu.ac.in/"
+    },
+    {
+      "claim": "University scale: 30 departments, 225 recognised research centres, 79 govt/aided and 194 unaided affiliated colleges.",
+      "excerpt": "225 Recognised Research Centres",
+      "source": "https://cdoe.mgu.ac.in/about-us/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "MBA Online(OL) 2026-27 July, State University, Kerala",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A++, cycle 4, CGPA 3.61, declared 14-03-2024",
+      "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [
+    {
+      "name": "TCS iON (student and faculty login platform)",
+      "what": "LMS",
+      "source": "https://cdoe.mgu.ac.in/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/",
+      "highlights": [
+        {
+          "claim": "3 specialisations (HR, Finance, Marketing), 24 months, 4 semesters, 8 courses per semester.",
+          "excerpt": "3 specializations 24 months programme 4 semesters",
+          "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/"
+        },
+        {
+          "claim": "Specialisations named: HR, Finance, Marketing.",
+          "excerpt": "MGU Online MBA - Specializations in HR, Finance, Marketing.",
+          "source": "https://cdoe.mgu.ac.in/why-choose-mgu-online/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Principles and Practice of Management, Business Economics, Business Communication and Soft Skills, Accounting for Managers, Quantitative Methods, Environmental Management, Business Law, Corporate Governance and Ethics.",
+          "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/"
+        },
+        {
+          "claim": "Sem 3: Research Methodology, ERP and Business Analytics, five electives.",
+          "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/"
+        },
+        {
+          "claim": "Semester 4 includes problem-centred project work and a viva voce.",
+          "excerpt": "Problem-Centred Project Work and Comprehensive viva voce",
+          "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree of at least 3 years in any stream recognised by MGU with not less than 50% marks in aggregate (including languages), or a Master's degree in any subject; pass only for SC/ST",
+        "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/"
+      },
+      "duration": {
+        "value": "24 months, 4 semesters",
+        "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/"
+      },
+      "examMode": {
+        "value": "Online; objective / MCQ based semester-end exams and internal assessments",
+        "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Semester 2 includes an internship with a viva voce.",
+          "excerpt": "Internship and Comprehensive viva voce",
+          "source": "https://cdoe.mgu.ac.in/programmes/master-of-business-administration/"
+        }
+      ],
+      "copy": "MGU's online MBA runs 24 months across four semesters, with eight courses each semester. Students specialise in HR, Finance or Marketing, and the course includes an internship, ERP and Business Analytics, and project work in the final semester."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "nirf",
+      "ours": "43 ('NIRF #43 (University)')",
+      "official": "Portal prints 'nirf 37th rank' with 'The Impact Ranking 2024' (year and category unclear); nirfindia.org not checked",
+      "source": "https://cdoe.mgu.ac.in/"
+    }
+  ],
+  "notes": "Our record carries only MBA, but the portal also offers M.Com (Finance and Taxation), MA English, MA Economics, B.Com (Honours), BBA (Honours) and BA Political Science (Honours) online. Portal ranking badges are inconsistent between pages (World Young University 2025 No. 4 vs 2024 No. 1) and do not name the ranking body; avoid reusing them. Contact details of the Director and Deputy Director were deliberately not recorded. Testimonials not recorded. Regulator rows from audits/verify/mahatma-gandhi-university-online-mba-2026-11-28.md, checked today.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 26,
+  "copy": {
+    "intro": "Mahatma Gandhi University, a state government university in Kottayam, dates to 1983. Its portal says MGU was the first state university in Kerala to offer full online UG and PG programmes with UGC entitlement. Students get recorded lectures, virtual study materials and live sessions with teachers.",
+    "usps": "MGU is re-accredited by NAAC with an A++ grade. The university lists 30 departments, 225 recognised research centres, 79 government or aided colleges and 194 unaided affiliated colleges.",
+    "learning": "All MBA exams are online, scheduled on the LMS and based on objective questions. Demo classes are open to prospective students.",
+    "career": "According to the MBA page, students get career-oriented skill development and placement assistance, with faculty and industry mentors guiding their career growth.",
+    "faculty": "Prof. (Dr.) Sibu G. Netto directs the Centre for Distance and Online Education, and the management faculty below teach on the MBA."
+  }
+}

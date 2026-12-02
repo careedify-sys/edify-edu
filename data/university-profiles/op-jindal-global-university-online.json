@@ -1,0 +1,300 @@
+{
+  "id": "op-jindal-global-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://jgu.edu.in/",
+  "onlinePortal": "https://jguonline.edu.in/",
+  "portalOfficialEvidence": "jgu.edu.in links 'Online' under Admissions (https://jgu.edu.in/admissions?programme=online); portal footer reads '(c) 2025 O.P. Jindal Global University' and carries the JGU Sonipat Narela Road address (recorded in the MBA verify sheet of the same date).",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Institution of Eminence Deemed To Be University (private)",
+    "source": "https://jguonline.edu.in/"
+  },
+  "campus": {
+    "city": "Sonipat",
+    "state": "Haryana",
+    "source": "https://jguonline.edu.in/"
+  },
+  "leadership": [
+    {
+      "name": "Prof. (Dr.) C. Raj Kumar",
+      "designation": "Professor & Founding Vice Chancellor, O.P. Jindal Global University, and Dean, Jindal Global Law School",
+      "source": "https://jguonline.edu.in/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Prof. (Dr.) Manisha Mishra",
+      "designation": "Professor and Vice Dean (Office of Academic Affairs)",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "name": "Prof. (Dr.) Anshu Sharma",
+      "designation": "Professor & Vice Dean (Office of Online & Blended Education + Office of Career Services JGBS)",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "name": "Prof. (Dr.) Anirban Ganguly",
+      "designation": "Professor & Vice Dean (Office for Research)",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "name": "Prof. (Dr.) Anand Sharma",
+      "designation": "Professor & Sr. Associate Dean (Office of Online & Blended Education-PG)",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "name": "Prof. (Dr.) Janardan Krishna Yadav",
+      "designation": "Associate Professor & Assistant Dean (Office of Online & Blended Education-PG-Cohorts)",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "name": "Prof. (Dr.) Mashkoor Ali",
+      "designation": "Assistant Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "name": "Prof. (Dr.) Mohit Bhatnagar",
+      "designation": "Associate Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "name": "Prof. Jeayaram Subramanian",
+      "designation": "Assistant Professor & Assistant Dean (Office of Online & Blended Education)",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "name": "Prof. (Dr.) Sumedha Chauhan",
+      "designation": "Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Online programmes are taught by the same faculty who teach on the JGU campus.",
+      "excerpt": "guided by the same renowned faculty who teach on campus",
+      "source": "https://jguonline.edu.in/"
+    },
+    {
+      "claim": "The 7-specialisation online MBA combines online learning with live faculty sessions.",
+      "excerpt": "interactive online learning with live faculty sessions",
+      "source": "https://jgu.edu.in/jgbs/admissions/online-mba"
+    },
+    {
+      "claim": "The 7-specialisation MBA includes a Global Immersion Program at the Jindal Global Business School campus.",
+      "excerpt": "Global Immersion Program at the Jindal Global Business School campus",
+      "source": "https://jgu.edu.in/jgbs/admissions/online-mba"
+    },
+    {
+      "claim": "Flexible online format, designed for working professionals, at the learner's own pace.",
+      "excerpt": "Learn at your own pace with a flexible online format",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "claim": "Industry-relevant curriculum with hands-on projects and case studies.",
+      "excerpt": "industry-relevant curriculum with hands-on projects and case studies",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "claim": "Learners study with international faculty and a global peer network.",
+      "excerpt": "international faculty and a global peer network",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Learners get Coursera Career Stack Licenses from their first quarter.",
+      "excerpt": "access to Coursera's Career Stack Licenses from their first quarter",
+      "kind": "service",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "claim": "Four credit-based industry certifications are included: Google Data Analytics, IBM Data Analyst, IBM Data Science and Fractal Data Science professional certificates.",
+      "excerpt": "4 Credit based Industry certifications",
+      "kind": "service",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "claim": "Learners also get access to 45 other industry certifications.",
+      "excerpt": "access to 45 other industry certifications",
+      "kind": "university-claim",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "claim": "Graduates receive lifetime alumni status.",
+      "excerpt": "Lifetime Alumni Status",
+      "kind": "service",
+      "source": "https://jguonline.edu.in/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "The MBA in Business Analytics is a one-year, 72-credit programme in four terms.",
+      "excerpt": "The year is divided into four terms",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    }
+  ],
+  "recognitions": [],
+  "partners": [
+    {
+      "name": "upGrad",
+      "what": "industry",
+      "source": "https://jgu.edu.in/jgbs/admissions/online-mba"
+    },
+    {
+      "name": "Coursera",
+      "what": "certification",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "name": "Google",
+      "what": "certification",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "name": "IBM",
+      "what": "certification",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    },
+    {
+      "name": "Fractal",
+      "what": "certification",
+      "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://jguonline.edu.in/program/mba-in-business-analytics",
+      "highlights": [
+        {
+          "claim": "One-year MBA in Business Analytics built for working professionals.",
+          "excerpt": "This One Year MBA is built for working professionals",
+          "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+        },
+        {
+          "claim": "Curriculum runs on two verticals, business management and analytics, with core and elective courses.",
+          "excerpt": "organised along two verticals",
+          "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+        },
+        {
+          "claim": "Optional AI Specialization certificate for learners who complete two designated AI courses in Term 4.",
+          "excerpt": "learners will be awarded an AI Specialization Certificate",
+          "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+        },
+        {
+          "claim": "Tools covered include R Studio, Tableau, Python, SQL, SPSS and MS Excel.",
+          "excerpt": "Tableau: Data Visualization",
+          "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Term 1: Business Economics; Marketing Management; Introduction to Business Analytics using R; Statistical Methods for Decision Making; Business Communication (Experiential Learning)",
+          "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+        },
+        {
+          "claim": "Term 2: Financial Accounting; Operations & Supply Chain Management; Data Visualization; Business Decision Modeling with Spreadsheets; Design Thinking",
+          "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+        },
+        {
+          "claim": "Term 3: Managing People & Organizations; Financial Management; Prescriptive Analytics; Text Analytics; Emerging Technologies & Digital Business; Artificial Intelligence",
+          "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+        },
+        {
+          "claim": "Term 4 includes Strategic Management & Business Policy; Business Ethics & CSR; Machine Learning (FAQ core list), plus optional AI specialisation electives",
+          "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree in any discipline with minimum 50% aggregate score from a recognized university; no age limit",
+        "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+      },
+      "duration": {
+        "value": "12 months, four terms, 72 credits",
+        "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Career outcomes listed: Business Analyst, Management Consultant, HR Analyst, Marketing Analyst, Supply Chain Analyst, Risk Analyst, Financial Analyst.",
+          "excerpt": "Business Analyst",
+          "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+        },
+        {
+          "claim": "Coursera Career Stack Licenses and four credit-based industry certifications during the degree.",
+          "excerpt": "Coursera's Career Stack Licenses from their first quarter",
+          "source": "https://jguonline.edu.in/program/mba-in-business-analytics"
+        }
+      ],
+      "copy": "O.P. Jindal Global University's online MBA in Business Analytics runs for 12 months across four terms and 72 credits. It splits into business management and analytics verticals, using tools such as R Studio, Tableau, Python and SQL. Learners who complete two designated AI courses in Term 4 can earn an optional AI Specialization certificate."
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://jguonline.edu.in/",
+      "reason": "WebFetch TLS error (unable to verify first certificate); read via curl instead, robots allows"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "naac / approvals",
+      "ours": "NAAC A",
+      "official": "JGU not in NAAC valid-accreditation list as on 14-08-2025; JGU's own rankings page prints no NAAC grade",
+      "source": "https://jgu.edu.in/rankings-and-recognitions"
+    },
+    {
+      "field": "programme identity",
+      "ours": "7 specialisation names (Strategy & Leadership, AI for Business, Digital Finance...)",
+      "official": "JGU's own pages name '7 Specializations' but list them only on upgrad.com; facts on jguonline.edu.in are for the MBA in Business Analytics",
+      "source": "https://jgu.edu.in/jgbs/admissions/online-mba"
+    },
+    {
+      "field": "UGC-DEB",
+      "ours": "UGC Recognised (no DEB claim)",
+      "official": "No 2026-27 DEB row for JGU",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+    }
+  ],
+  "notes": "Three online MBAs exist (Business & Law, Business Analytics, 7 Specializations); the 7-spec MBA is upGrad-delivered and detail pages are on upgrad.com (not read). Established year not printed on pages read. QS subject rank year not printed on the MBA page. Exam mode not stated.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 47,
+  "copy": {
+    "intro": "O.P. Jindal Global University is a private deemed-to-be university in Sonipat, Haryana. Its online programmes are taught by the same faculty who teach on campus, in a flexible format built for working professionals.",
+    "usps": null,
+    "learning": "The 7-specialisation online MBA mixes online study with live faculty sessions and a Global Immersion Program at the Jindal Global Business School campus. Coursework uses hands-on projects and case studies.",
+    "career": "Learners get Coursera Career Stack Licenses from their first quarter, plus four credit-based certifications from Google, IBM and Fractal. Graduates also receive lifetime alumni status.",
+    "faculty": "Prof. (Dr.) C. Raj Kumar is Founding Vice Chancellor, and the faculty includes Prof. (Dr.) Anshu Sharma, Vice Dean in the Office of Online & Blended Education."
+  }
+}

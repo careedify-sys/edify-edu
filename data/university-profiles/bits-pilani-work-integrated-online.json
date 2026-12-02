@@ -1,0 +1,189 @@
+{
+  "id": "bits-pilani-work-integrated-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.bits-pilani.ac.in/",
+  "onlinePortal": "https://bits-pilani-wilp.ac.in/",
+  "portalOfficialEvidence": "bits-pilani.ac.in links bits-pilani-wilp.ac.in as the WILP site (per audits/verify/bits-pilani-work-integrated-online-2026-11-18.md); the WILP site links back to the BITS Pilani University website.",
+  "established": {
+    "value": "Deemed to be a University vide Sec. 3 of the UGC Act, notification of 18 June 1964 (origins in a 1901 Pilani pathashala)",
+    "source": "https://bits-pilani-wilp.ac.in/about/bits-pilani-legacy.php"
+  },
+  "type": {
+    "value": "Deemed; Institution of Eminence under UGC (IoE Deemed to be Universities) Regulations, 2017",
+    "source": "https://bits-pilani-wilp.ac.in/resource/ugc-approval.php"
+  },
+  "campus": {
+    "city": "Pilani",
+    "state": "Rajasthan",
+    "source": "https://bits-pilani-wilp.ac.in/about/bits-pilani-legacy.php"
+  },
+  "leadership": [
+    {
+      "name": "Prof. S Gurunarayanan",
+      "designation": "Deputy Director - Work Integrated Learning Programmes",
+      "source": "https://bits-pilani-wilp.ac.in/about/about-wilp.php"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Prof. P B Venkataraman",
+      "designation": "Associate Professor - Work Integrated Learning Programmes",
+      "qualification": "Not printed",
+      "area": "Not printed",
+      "programme": "MBA",
+      "source": "https://bits-pilani-wilp.ac.in/about/why-wilp.php"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Contact classes run on a technology-enabled platform, usually on weekends or after business hours.",
+      "excerpt": "conducted usually over weekends or after business hours",
+      "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+    },
+    {
+      "claim": "Live learning, 24x7 virtual labs and real-life case studies.",
+      "excerpt": "Live learning, 24x7 virtual labs & solve real life case studies",
+      "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+    },
+    {
+      "claim": "Simulations, virtual labs and remote labs, with access to cloud-based and campus-based physical labs.",
+      "excerpt": "Simulations, Virtual Labs, and Remote Labs",
+      "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+    },
+    {
+      "claim": "Recorded lectures, programme handouts and recorded lab content for anytime learning.",
+      "excerpt": "Gain from recorded lectures, programme handouts, and recorded lab content",
+      "source": "https://bits-pilani-wilp.ac.in/about/why-wilp.php"
+    },
+    {
+      "claim": "Optional campus immersion: visit the BITS campus, labs, peer exercises and interaction with faculty and leadership.",
+      "excerpt": "Opportunity to visit the BITS campus",
+      "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+    },
+    {
+      "claim": "Experiential Learning Centres: Automotive Competency Center in Chennai and Smart Manufacturing Competency Center in Bengaluru.",
+      "excerpt": "Automotive Competency Center in Chennai",
+      "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+    },
+    {
+      "claim": "BITS Pilani does not assign mentors to programme participants.",
+      "excerpt": "BITS Pilani does not assign Mentors to programme participants.",
+      "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "WILP states it does not offer traditional campus placements, because learners are already employed.",
+      "excerpt": "No, BITS Pilani WILP does not offer traditional campus placements.",
+      "kind": "service",
+      "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "WILP has run B.Tech, M.Tech, M.Sc, MBA and certificate programmes for 46+ years and states 1,36,904 professionals enabled (university claim).",
+      "excerpt": "for over 46+ years now, enabling over 1,36,904 professionals",
+      "source": "https://bits-pilani-wilp.ac.in/about/about-wilp.php",
+      "kind": "university-claim"
+    },
+    {
+      "claim": "MBA page states 120+ full-time faculty and 1,000+ industry professionals contribute (university claim).",
+      "excerpt": "With over 120 full-time faculty members",
+      "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+    },
+    {
+      "claim": "WILP states its programmes are comparable to on-campus BITS programmes in credits and rigour.",
+      "excerpt": "comparable to our regular programmes both in terms of unit/credit requirements",
+      "source": "https://bits-pilani-wilp.ac.in/resource/ugc-approval.php"
+    },
+    {
+      "claim": "Graduates receive a BITS Pilani degree certificate and alumni status.",
+      "excerpt": "participants will receive a degree certificate from BITS Pilani",
+      "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+    }
+  ],
+  "recognitions": [],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://bits-pilani-wilp.ac.in/mba.php",
+      "highlights": [
+        {
+          "claim": "Nine MBA tracks: AI for Business, Hospital and Health Systems Management, Strategy and Consulting, Finance, FinTech, Digital Transformation, Manufacturing Management, Quality Management, Business Analytics.",
+          "excerpt": "MBA programmes offered",
+          "source": "https://bits-pilani-wilp.ac.in/mba.php"
+        },
+        {
+          "claim": "Designed for working professionals; applicants must be employed or own a registered business.",
+          "excerpt": "candidates must be employed in another organization",
+          "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+        },
+        {
+          "claim": "At least 14 courses plus one project or dissertation.",
+          "excerpt": "at least 14 courses towards coursework and complete one Project/ Dissertation",
+          "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "MBA Finance core includes Business Statistics, Managerial Accounting, Managing People and Organizations, Marketing Management, Corporate Finance, Operations Management, Global Financial Markets, Managerial Economics, Business Analysis and Valuation, Strategic Management, Security Analysis and Portfolio Management.",
+          "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+        },
+        {
+          "claim": "Domain electives include Behavioural Finance, Derivatives and Financial Engineering, Digital Banking, Financial Analytics, Financial Risk Management, M&A, Sustainable Finance.",
+          "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+        }
+      ],
+      "eligibility": {
+        "value": "MBA Finance: B.E./B.Tech./M.Sc. or 3-year degree in Maths, Statistics, Science, Economics, Commerce or Business Management; minimum 60% aggregate; 1 or 2 years' work experience; employed at application",
+        "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+      },
+      "duration": {
+        "value": "4 semesters (curriculum table)",
+        "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+      },
+      "examMode": {
+        "value": "In-person mid-semester and comprehensive exams at designated exam centres in India and abroad, on weekends; make-up exams available",
+        "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+      },
+      "careerSupport": [
+        {
+          "claim": "No traditional campus placements.",
+          "excerpt": "does not offer traditional campus placements",
+          "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+        }
+      ],
+      "copy": "The WILP MBA offers nine tracks, including AI for Business, FinTech, Strategy and Consulting, and Hospital and Health Systems Management. Applicants must be employed or own a registered business. The programme runs over four semesters, with at least 14 courses plus a project or dissertation."
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://wilp.bits-pilani.ac.in/",
+      "reason": "timeout (per 18 Nov sheet; not retried)"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "approvals (UGC-DEB)",
+      "ours": "'UGC DEB'; hub says BITS appears on the UGC-DEB entitled list",
+      "official": "DEB register has no BITS Pilani rows; WILP cites IoE status instead (see 18 Nov sheet)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+    },
+    {
+      "field": "exam mode",
+      "ours": "not checked against hub copy in this task",
+      "official": "In-person exams at exam centres, not online proctored",
+      "source": "https://bits-pilani-wilp.ac.in/mba/finance.php"
+    }
+  ],
+  "notes": "Eligibility and curriculum read from the MBA Finance page; other tracks were not read and may differ. Faculty names on the MBA page carry no designation in HTML (shown behind 'Read More'). WILP prints '51000+ active learners' and '1,50,000+ alumni' counters on the MBA page; not recorded as separate items. NAAC cross-check: audits/naac-audit-2026-11-19.md r315, A++ cycle 4, 29-11-2024.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 22,
+  "copy": {
+    "intro": "BITS Pilani, whose origins go back to a 1901 pathashala in Pilani, was deemed a university under Section 3 of the UGC Act in 1964. Its Work Integrated Learning Programmes (WILP) are built for working professionals, with contact classes usually on weekends or after business hours. Graduates receive a BITS Pilani degree certificate and alumni status.",
+    "usps": "WILP has run degree and certificate programmes for 46+ years and says it has enabled 1,36,904 professionals. It also says its programmes are comparable to on-campus BITS programmes in credits and rigour.",
+    "learning": "Learning combines live classes, recorded lectures and 24x7 virtual labs, with access to cloud-based and campus-based physical labs. An optional campus immersion lets learners visit BITS, though BITS Pilani does not assign mentors to participants.",
+    "career": null,
+    "faculty": "Prof. S Gurunarayanan is Deputy Director of Work Integrated Learning Programmes, and Prof. P B Venkataraman is an Associate Professor in WILP."
+  }
+}

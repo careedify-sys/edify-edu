@@ -2,6 +2,7 @@
 // Server component; embeds client sub-components where needed.
 import { specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import Link from 'next/link'
+import type { ReactNode } from 'react'
 import { ChevronRight } from 'lucide-react'
 
 import type { University, ProgramDetail } from '@/lib/data'
@@ -11,6 +12,8 @@ import { getShortUniversityName } from '@/lib/format'
 import { COUPONS } from '@/lib/coupons'
 import type { Program } from '@/lib/data'
 import { getPageContent } from '@/lib/data/page-content'
+import { getUniversityProfile, getProgrammeProfile } from '@/lib/university-profiles'
+import { ProgrammeProfileSections } from './UniversityProfileSections'
 import { getExactFee, formatExactFee, formatExactFeeListLabelled, feeAnswerSentences, isLabelledFee, FEE_COUNSELLOR_LINE } from '@/lib/fees'
 import { nirfForProgramme } from '@/lib/data-slim'
 import type { PageContent } from '@/lib/data/page-content-schema'
@@ -154,6 +157,20 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   // other university and programme renders exactly as before.
   const fh = program === 'MBA' ? resolveFirstHand(u) : undefined
   const s = content?.sections
+  // Official-site programme data (data/university-profiles/<id>.json,
+  // programmes[KEY]). null for every hub without a file, which renders as before.
+  const profProg = getProgrammeProfile(u.id, program)
+  const profDate = profProg ? getUniversityProfile(u.id)!.checkedOnText : ''
+  // Each profile block rides in the JSX slot of the section it follows, so a
+  // hub with no profile renders the exact same element tree (and RSC payload)
+  // as before: no extra null children.
+  const withProfile = (node: ReactNode, part: 'highlights' | 'curriculum' | 'career') => {
+    if (!profProg) return node
+    const list = part === 'highlights' ? profProg.highlights : part === 'curriculum' ? profProg.curriculum : profProg.careerSupport
+    if (!list.length && !(part === 'highlights' && profProg.copy)) return node
+    const block = <ProgrammeProfileSections prog={profProg} part={part} program={program} name={cleanName} checkedOnText={profDate} />
+    return <>{node}{part === 'career' ? <div className="mt-6">{block}</div> : block}</>
+  }
   const programBlogLinks = getProgramLinks(u.id, program.toLowerCase())
 
   // Internal-link mesh (2026-08-23). Both helpers gate on valid-urls.json, so
@@ -394,7 +411,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               )}
 
               {/* §3C Highlights. Renders only for universities with `highlights`. */}
-              <UniHighlights u={u} program={program} cleanName={cleanName} />
+              {withProfile(<UniHighlights u={u} program={program} cleanName={cleanName} />, 'highlights')}
 
               {/* Programme-level mode gate (C04): status note, renders only for a gated pair. */}
               <ProgrammeModeNotice uniId={u.id} program={program} />
@@ -453,11 +470,11 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                   university (BITS teaches neither Business Law nor that order).
                   Now only this university's own syllabus data renders
                   (lib/syllabus.ts); with none, the request card shows instead. */}
-              {hubSyllabus ? (
+              {withProfile(hubSyllabus ? (
                 <SectionSyllabus syllabus={hubSyllabus} program={program} universityName={cleanName} />
               ) : (
                 <RequestSyllabusCard uniId={u.id} uniName={cleanName} program={program} />
-              )}
+              ), 'curriculum')}
 
               {/* §10 Fees (skipped when already shown above) */}
               {!feeProminent && (
@@ -509,9 +526,9 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
 
               {/* §14 Placements */}
               <div id="placement">
-                {fh
+                {withProfile(fh
                   ? <FirstHandMbaSections fh={fh} part="placements" />
-                  : <SectionPlacements pd={pd} cleanName={cleanName} program={program} deliveryUnconfirmed={modeUnconfirmed} />}
+                  : <SectionPlacements pd={pd} cleanName={cleanName} program={program} deliveryUnconfirmed={modeUnconfirmed} />, 'career')}
               </div>
 
               {/* §14b Beyond Admission and §15 Top Hirers. Hidden on first-hand

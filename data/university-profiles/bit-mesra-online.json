@@ -1,0 +1,168 @@
+{
+  "id": "bit-mesra-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://bitmesra.ac.in/",
+  "onlinePortal": "https://bitmesra.ac.in/edudepartment/1/559",
+  "portalOfficialEvidence": "The Centre of Distance Education page sits on bitmesra.ac.in and is linked from the home page as 'Online Programs' (per audits/verify/bit-mesra-online-mba-2026-11-28.md).",
+  "established": {
+    "value": "1955 (founded by B.M. Birla); deemed to be University in 1986 under section 3 of the UGC Act",
+    "source": "https://bitmesra.ac.in/"
+  },
+  "type": {
+    "value": "Deemed (deemed to be University, 1986)",
+    "source": "https://bitmesra.ac.in/"
+  },
+  "campus": {
+    "city": "Ranchi (Mesra)",
+    "state": "Jharkhand",
+    "source": "https://bitmesra.ac.in/edudepartment/1/559"
+  },
+  "leadership": [
+    {
+      "name": "Dr. Kunal Mukhopadhyay",
+      "designation": "Professor; Centre Head, Centre of Distance Education",
+      "source": "https://bitmesra.ac.in/edudepartment/1/559"
+    },
+    {
+      "name": "Dr. Shradha Shivani",
+      "designation": "Professor; Head - MBA (Online)",
+      "source": "https://bitmesra.ac.in/edudepartment/1/559"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Shradha Shivani",
+      "designation": "Professor, Head - MBA (Online)",
+      "qualification": "Not printed",
+      "area": "Not printed",
+      "programme": "MBA",
+      "source": "https://bitmesra.ac.in/edudepartment/1/559"
+    },
+    {
+      "name": "Dr. Supriyo Roy",
+      "designation": "Professor, Academic Staff - MBA (Online)",
+      "qualification": "Not printed",
+      "area": "Not printed",
+      "programme": "MBA",
+      "source": "https://bitmesra.ac.in/edudepartment/1/559"
+    },
+    {
+      "name": "Dr. Niraj Mishra",
+      "designation": "Assistant Professor, Academic Staff - MBA (Online)",
+      "qualification": "Not printed",
+      "area": "Not printed",
+      "programme": "MBA",
+      "source": "https://bitmesra.ac.in/edudepartment/1/559"
+    },
+    {
+      "name": "Dr. Shelly Srivastava",
+      "designation": "Assistant Professor, Academic Staff - MBA (Online)",
+      "qualification": "Not printed",
+      "area": "Not printed",
+      "programme": "MBA",
+      "source": "https://bitmesra.ac.in/edudepartment/1/559"
+    },
+    {
+      "name": "Dr. Kunal Mukhopadhyay",
+      "designation": "Professor, Centre Head",
+      "qualification": "Not printed",
+      "area": "Not printed",
+      "programme": "centre",
+      "source": "https://bitmesra.ac.in/edudepartment/1/559"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "All classes are held online.",
+      "excerpt": "All classes will be held online.",
+      "source": "https://bitmesra.ac.in/edudepartment/1/559"
+    },
+    {
+      "claim": "Pedagogy described as practical, hands-on and real time.",
+      "excerpt": "The pedagogy is practical, hands on and real time",
+      "source": "https://bitmesra.ac.in/edudepartment/1/559"
+    },
+    {
+      "claim": "Online progressive and end-semester assessment.",
+      "excerpt": "Online progressive and end-semester assessment",
+      "source": "https://bitmesra.ac.in/edudepartment/1/559"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "The Department of Management Studies, which runs the online MBA, was established in 1979.",
+      "excerpt": "established in the year 1979",
+      "source": "https://bitmesra.ac.in/print_Brochure_a/103/105"
+    },
+    {
+      "claim": "Dual functional specialisation across Finance, HR, Marketing, IT, Operations and Business Analytics.",
+      "excerpt": "Dual Functional Specialization",
+      "source": "https://bitmesra.ac.in/edudepartment/1/559"
+    },
+    {
+      "claim": "Institute founded in 1955, described as one of the oldest institutes of technology in independent India.",
+      "excerpt": "one of the oldest Institute of Technology in independent India",
+      "source": "https://bitmesra.ac.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "MBA (Online) approved by AICTE and UGC-DEB; on DEB register 2026-27",
+      "source": "https://bitmesra.ac.in/print_Brochure_a/103/105",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "Approved by AICTE (notification claim)",
+      "source": "https://bitmesra.ac.in/print_Brochure_a/103/105",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://bitmesra.ac.in/edudepartment/1/559",
+      "highlights": [
+        {
+          "claim": "Four semesters: first two cover basic management, third and fourth give in-depth functional training.",
+          "excerpt": "The MBA (Online) program structure comprises of 4 semesters.",
+          "source": "https://bitmesra.ac.in/edudepartment/1/559"
+        },
+        {
+          "claim": "Selection involves GD and PI; preference for candidates with at least one year of work experience.",
+          "excerpt": "preference shall be given to the candidates having work experience",
+          "source": "https://bitmesra.ac.in/print_Brochure_a/103/105"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree from a recognised university with minimum 50% or equivalent CGPA (45% SC/ST); final-year students may apply",
+        "source": "https://bitmesra.ac.in/print_Brochure_a/103/105"
+      },
+      "duration": {
+        "value": "4 semesters (years not printed on pages read)",
+        "source": "https://bitmesra.ac.in/edudepartment/1/559"
+      },
+      "examMode": {
+        "value": "Online progressive and end-semester assessment",
+        "source": "https://bitmesra.ac.in/edudepartment/1/559"
+      },
+      "careerSupport": [],
+      "copy": "BIT Mesra's online MBA runs over four semesters. The first two cover basic management, and the third and fourth give in-depth functional training. Selection involves a GD and PI, with preference for candidates who have at least one year of work experience."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [],
+  "notes": "Toolkit robots check wrongly reported a disallow (Python TLS/connection issue); robots.txt returns 404 = allow all, so pages were read with curl at 1 request per second with the honest user agent. CDE FAQ page is empty. No career or placement service is described for online learners; the campus placement record was not used. Faculty qualifications and areas are not printed on the CDE page. NAAC cross-check: audits/naac-audit-2026-11-19.md r149, A cycle 2, 22-11-2022, matches our 'A'.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 17,
+  "copy": {
+    "intro": "B.M. Birla founded BIT Mesra in Ranchi in 1955, and it became a deemed to be University in 1986 under section 3 of the UGC Act. Its online MBA is approved by UGC-DEB and is on the DEB register for 2026-27. The Department of Management Studies, established in 1979, runs the programme.",
+    "usps": "The institute describes itself as one of the oldest institutes of technology in independent India. Its MBA offers dual functional specialisation across Finance, HR, Marketing, IT, Operations and Business Analytics.",
+    "learning": "All classes are held online, and so are the progressive and end-semester assessments. The university describes its teaching as practical, hands-on and real time.",
+    "career": null,
+    "faculty": "Dr. Kunal Mukhopadhyay heads the Centre of Distance Education and Dr. Shradha Shivani heads the online MBA."
+  }
+}

@@ -1,0 +1,283 @@
+{
+  "id": "dr-br-ambedkar-open-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.braou.ac.in/",
+  "onlinePortal": "https://digital.braou.ac.in/",
+  "portalOfficialEvidence": "Subdomain of braou.ac.in. The main-site page https://www.braou.ac.in/initiativeDetails?id=7 (BRAOU Digital) links 'Click here for Admissions' to https://digital.braou.ac.in/.",
+  "established": {
+    "value": "1982 (set up 26 August 1982 as Andhra Pradesh Open University; renamed Dr. B.R. Ambedkar Open University on 26 October 1991)",
+    "source": "https://www.braou.ac.in/menu/getSubMenuPages/20"
+  },
+  "type": {
+    "value": "State Open University",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "source": "https://digital.braou.ac.in/"
+  },
+  "leadership": [
+    {
+      "name": "Prof. Ghanta Chakrapani",
+      "designation": "Vice-Chancellor",
+      "source": "https://digital.braou.ac.in/"
+    },
+    {
+      "name": "Shri Shiv Pratap Shukla",
+      "designation": "Governor of Telangana and Chancellor",
+      "source": "https://digital.braou.ac.in/"
+    },
+    {
+      "name": "Prof. K. Sridevi",
+      "designation": "Director, Centre for Online Education and Learning (COEL)",
+      "source": "https://www.braou.ac.in/menu/getSubMenuPages/163"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Prof. K. Sridevi",
+      "designation": "Director, COEL",
+      "qualification": "",
+      "area": "Mathematics (Professor)",
+      "programme": "centre",
+      "source": "https://www.braou.ac.in/menu/getSubMenuPages/163"
+    },
+    {
+      "name": "Prof. Pallavi Kabde",
+      "designation": "Deputy Director, COEL",
+      "qualification": "",
+      "area": "Public Administration (Professor)",
+      "programme": "centre",
+      "source": "https://www.braou.ac.in/menu/getSubMenuPages/163"
+    },
+    {
+      "name": "Prof. K. Rani Rajitha Madhuri",
+      "designation": "Assistant Director, COEL",
+      "qualification": "",
+      "area": "English (Professor)",
+      "programme": "centre",
+      "source": "https://www.braou.ac.in/menu/getSubMenuPages/163"
+    },
+    {
+      "name": "Prof. K. Madhukar",
+      "designation": "Technical Advisor (Technical Manager, LMS Data)",
+      "qualification": "",
+      "area": "LMS",
+      "programme": "centre",
+      "source": "https://www.braou.ac.in/menu/getSubMenuPages/163"
+    },
+    {
+      "name": "Dr. S. Rajitha",
+      "designation": "Asst. Professor, Geology (Technical Assistant, LMS Data)",
+      "qualification": "",
+      "area": "Geology",
+      "programme": "centre",
+      "source": "https://www.braou.ac.in/menu/getSubMenuPages/163"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Online learners use BODHI, the university's Moodle-based learning management system.",
+      "excerpt": "Moodle based LMS - BODHI",
+      "source": "https://www.braou.ac.in/menu/getSubMenuPages/163"
+    },
+    {
+      "claim": "The digital portal gives access to a digital library, BRAOU TV video lectures, Hi-BRAOU Radio, iBooks and an OER portal.",
+      "excerpt": "BRAOU TV Watch educational video programmes and lectures",
+      "source": "https://digital.braou.ac.in/"
+    },
+    {
+      "claim": "COEL has built repositories, short courses, micro-credentials and an open books platform.",
+      "excerpt": "Established repositories, LMS, short courses and micro-credentials",
+      "source": "https://www.braou.ac.in/menu/getSubMenuPages/163"
+    },
+    {
+      "claim": "The university produces study material in Telugu, English and Urdu.",
+      "excerpt": "Producing quality materials for interactive learning in Telugu, English and Urdu.",
+      "source": "https://www.braou.ac.in/menu/getSubMenuPages/20"
+    },
+    {
+      "claim": "The Centre for Online Education and Learning was set up in 2021 and renamed COEL in 2022.",
+      "excerpt": "The Centre for Online Learning has been established in 2021",
+      "source": "https://www.braou.ac.in/menu/getSubMenuPages/163"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "The university runs a Career Planning and Placement Centre with a placement officer.",
+      "excerpt": "I/c, Placement Officer Career Planning & Placement Centre",
+      "kind": "service",
+      "source": "https://www.braou.ac.in/menu/getSubMenuPages/85"
+    },
+    {
+      "claim": "The Vice-Chancellor says collaborations with TCS-iON, RASCI, SRTRI and Cyient Foundation create vocational learning, internship and apprenticeship opportunities.",
+      "excerpt": "vocational learning, internships, apprenticeships, and employment-oriented training",
+      "kind": "service",
+      "source": "https://digital.braou.ac.in/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "The university describes itself as the first open university set up in India.",
+      "excerpt": "FIRST OPEN UNIVERSITY OF INDIA",
+      "source": "https://www.braou.ac.in/menu/getSubMenuPages/20"
+    },
+    {
+      "claim": "The university also says it is the first open university in India to offer online programmes.",
+      "excerpt": "the first Open university in India to offer ONLINE programmes",
+      "source": "https://www.braou.ac.in/initiativeDetails?id=7"
+    },
+    {
+      "claim": "UGC approval to offer online programmes was received on 30 July 2026, with online programmes starting in 2026-27.",
+      "excerpt": "The University received approval of the UGC to offer Online Programs on 30.07.2026",
+      "source": "https://www.braou.ac.in/initiativeDetails?id=7"
+    },
+    {
+      "claim": "B.Com is offered online in both English and Telugu medium.",
+      "excerpt": "B.Com., (General) English and Telugu Medium",
+      "source": "https://digital.braou.ac.in/viewOnlineProgram?id=12"
+    },
+    {
+      "claim": "The campus sits on 53.63 acres in Jubilee Hills, Hyderabad.",
+      "excerpt": "Located on a panoramic, elevated site of 53.63 acres in Jubilee Hills",
+      "source": "https://www.braou.ac.in/menu/getSubMenuPages/20"
+    },
+    {
+      "claim": "Samatha and Nipuna initiatives support tribal learners, transgender persons, Divyangjan and underprivileged learners.",
+      "excerpt": "Through initiatives such as Samatha and Nipuna",
+      "source": "https://digital.braou.ac.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27 July: MBA (General), M.Com, M.A. Telugu, B.Com, B.Com Telugu Medium",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "Home page says NAAC accredited with 'A' Grade. NAAC list (as on 14-08-2025): A, cycle 1, CGPA 3.12, declared 02-08-2023",
+      "source": "https://www.braou.ac.in/",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Commonwealth of Learning (COL)",
+      "what": "industry",
+      "source": "https://digital.braou.ac.in/"
+    },
+    {
+      "name": "TCS-iON",
+      "what": "industry",
+      "source": "https://digital.braou.ac.in/"
+    },
+    {
+      "name": "Cyient Foundation",
+      "what": "industry",
+      "source": "https://digital.braou.ac.in/"
+    },
+    {
+      "name": "Moodle (BODHI LMS)",
+      "what": "LMS",
+      "source": "https://www.braou.ac.in/menu/getSubMenuPages/163"
+    }
+  ],
+  "programmes": {
+    "M.Com": {
+      "pageUrl": "https://digital.braou.ac.in/viewOnlineProgram?id=2",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "B.Com, BBA, BBM or B.A. with Commerce as an optional subject from any recognised university",
+        "source": "https://digital.braou.ac.in/viewOnlineProgram?id=2"
+      },
+      "duration": {
+        "value": "Minimum 2 years (4 semesters), maximum 4 years",
+        "source": "https://digital.braou.ac.in/viewOnlineProgram?id=2"
+      },
+      "examMode": null,
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://digital.braou.ac.in/viewOnlineProgram?id=2",
+      "highlights": [
+        {
+          "claim": "The online MA listed is M.A. Telugu.",
+          "excerpt": "2. M.A., Telugu",
+          "source": "https://digital.braou.ac.in/viewOnlineProgram?id=2"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree with Telugu as second language or an optional subject, or an equivalent Telugu qualification, or a BRAOU degree with Telugu as a foundation course",
+        "source": "https://digital.braou.ac.in/viewOnlineProgram?id=2"
+      },
+      "duration": {
+        "value": "Minimum 2 years (4 semesters), maximum 4 years",
+        "source": "https://digital.braou.ac.in/viewOnlineProgram?id=2"
+      },
+      "examMode": null,
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "https://digital.braou.ac.in/viewOnlineProgram?id=12",
+      "highlights": [
+        {
+          "claim": "Offered in English medium and Telugu medium.",
+          "excerpt": "B.Com., (General) English and Telugu Medium",
+          "source": "https://digital.braou.ac.in/viewOnlineProgram?id=12"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Intermediate or 10+2 or equivalent (including NIOS or TS Open School), or a two-year ITI or vocational course after SSC",
+        "source": "https://digital.braou.ac.in/viewOnlineProgram?id=12"
+      },
+      "duration": {
+        "value": "Minimum 3 years (6 semesters), maximum 6 years",
+        "source": "https://digital.braou.ac.in/viewOnlineProgram?id=12"
+      },
+      "examMode": null,
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "programs",
+      "ours": "['M.Com', 'MA', 'B.Com'] (no MBA)",
+      "official": "Online MBA (General) offered for 2026-27; also on the UGC-DEB register as Online(OL)",
+      "source": "https://digital.braou.ac.in/viewOnlineProgram?id=2"
+    },
+    {
+      "field": "naac",
+      "ours": "'' (no grade)",
+      "official": "NAAC A (home page; NAAC list A, CGPA 3.12, 02-08-2023)",
+      "source": "https://www.braou.ac.in/"
+    },
+    {
+      "field": "city",
+      "ours": "''",
+      "official": "Hyderabad",
+      "source": "https://digital.braou.ac.in/"
+    }
+  ],
+  "notes": "Fees are printed on the programme pages but are out of scope here. No programme-wise online faculty list was found, so COEL staff are listed instead. The home page also links an external blogspot news item; not used. This is a separate institution from Dr. Babasaheb Ambedkar Open University (Gujarat). NAAC regulator value is from the NAAC xlsx as on 14-08-2025 (audits/naac-audit-2026-11-19.md row 134).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 44,
+  "copy": {
+    "intro": "Set up on 26 August 1982 as Andhra Pradesh Open University, the Hyderabad institution became Dr. B.R. Ambedkar Open University in 1991. It received UGC approval for online programmes on 30 July 2026, and they start in 2026-27. Learners study on BODHI, a Moodle-based LMS.",
+    "usps": "The university describes itself as the first open university set up in India, and the first in India to offer online programmes. The online B.Com comes in both English and Telugu medium.",
+    "learning": "Alongside BODHI, the digital portal links to a digital library, BRAOU TV lectures, Hi-BRAOU Radio and an OER portal. Study material is produced in Telugu, English and Urdu.",
+    "career": "BRAOU runs a Career Planning and Placement Centre with a placement officer. The Vice-Chancellor says ties with TCS-iON, RASCI, SRTRI and Cyient Foundation create internship and apprenticeship opportunities.",
+    "faculty": "Prof. Ghanta Chakrapani is Vice-Chancellor, and Prof. K. Sridevi directs COEL."
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "id": "vels-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://vistas.ac.in/",
+  "onlinePortal": "https://www.vistasonlineedu.in/",
+  "portalOfficialEvidence": "vistas.ac.in links 'Online Education' to vistasonlineedu.in (prior verify sheet). The portal footer states 'vistasonlineedu.in is owned by vistas.ac.in' and gives cdoe@vistas.ac.in.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Deemed-to-be University (UGC-recognised)",
+    "source": "https://www.vistasonlineedu.in/about-us"
+  },
+  "campus": {
+    "city": "Pallavaram, Chennai",
+    "state": "Tamil Nadu",
+    "source": "https://www.vistasonlineedu.in/"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Classes and academic updates come through the VISTAS online learning platform.",
+      "excerpt": "Your classes and academic updates come through the VISTAS online learning platform.",
+      "source": "https://www.vistasonlineedu.in/online-mba"
+    },
+    {
+      "claim": "Depending on the batch, course material, recorded or online classes, assignments and notices are provided. The page does not commit to live classes.",
+      "excerpt": "Depending on your batch, you may get course material, recorded or online classes",
+      "source": "https://www.vistasonlineedu.in/online-mba"
+    },
+    {
+      "claim": "Faculty clear doubts through online classes, discussions or scheduled interactions.",
+      "excerpt": "through online classes, discussions or scheduled interactions",
+      "source": "https://www.vistasonlineedu.in/online-mba"
+    },
+    {
+      "claim": "Assessment through assignments, internal assessments and end-of-semester exams.",
+      "excerpt": "assessed through assignments, internal assessments and end-of-semester examinations",
+      "source": "https://www.vistasonlineedu.in/online-mba"
+    },
+    {
+      "claim": "MBA Semester 1 includes practical components for professional upskilling and a MOOC.",
+      "excerpt": "Practical - Professional Upskilling",
+      "source": "https://www.vistasonlineedu.in/online-mba"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Resume support for learners.",
+      "excerpt": "Guidance on building a clear, professional resume.",
+      "kind": "service",
+      "source": "https://www.vistasonlineedu.in/online-mba"
+    },
+    {
+      "claim": "Access to a job portal. The page states this does not guarantee a job or promotion.",
+      "excerpt": "They don't guarantee a job, salary or promotion",
+      "kind": "service",
+      "source": "https://www.vistasonlineedu.in/online-mba"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Part of the Vels Group ecosystem: 34 campuses, 48,000+ students and 7,700+ faculty and staff.",
+      "excerpt": "34 campuses, 48,000+ students, and 7,700+ faculty and staff members",
+      "source": "https://www.vistasonlineedu.in/",
+      "kind": "university-claim"
+    },
+    {
+      "claim": "VISTAS Online figures: 120+ job-oriented courses, 1000+ skilled faculty, 16500+ students, 30+ educational institutions.",
+      "excerpt": "120+ Job-oriented Courses 1000+ Skilled Faculty 16500+ Students",
+      "source": "https://www.vistasonlineedu.in/",
+      "kind": "university-claim"
+    },
+    {
+      "claim": "Curriculum developed by academicians and industry experts.",
+      "excerpt": "developed by experienced academicians and industry experts",
+      "source": "https://www.vistasonlineedu.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++ (NAAC xlsx: cycle 2, CGPA 3.52, declared 30-10-2024)",
+      "source": "https://www.vistasonlineedu.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Entitled by UGC; DEB 2026-27 July lists MBA Online (online first appears 2025-26)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "Approved by AICTE (portal claim)",
+      "source": "https://www.vistasonlineedu.in/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.vistasonlineedu.in/online-mba",
+      "highlights": [
+        {
+          "claim": "Electives: Finance, Marketing, Human Resource Management. The page tells readers to check the 2026-27 prospectus for specialisations.",
+          "excerpt": "Electives List Finance Marketing Human Resource Management",
+          "source": "https://www.vistasonlineedu.in/online-mba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Management Concepts and Organizational Behavior, Business Data Analysis for Management Science, Managerial Economics, Financial Reporting Statements and Analysis, Legal Aspects of Business, Fundamentals of Business Analytics, plus two practicals (Professional Upskilling, MOOC).",
+          "source": "https://www.vistasonlineedu.in/online-mba"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree in any discipline from a recognised university or institution; no percentage stated",
+        "source": "https://www.vistasonlineedu.in/online-mba"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://www.vistasonlineedu.in/online-mba"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Resume support and job portal access; no guarantee of jobs.",
+          "excerpt": "Access to a job portal to find and apply for relevant openings.",
+          "source": "https://www.vistasonlineedu.in/online-mba"
+        }
+      ],
+      "copy": "The online MBA runs two years over four semesters, with electives in Finance, Marketing and Human Resource Management. Semester 1 covers subjects such as Managerial Economics, Legal Aspects of Business and Fundamentals of Business Analytics, plus practicals in professional upskilling and a MOOC. The page asks readers to check the 2026-27 prospectus for specialisations."
+    },
+    "BBA": {
+      "pageUrl": "https://www.vistasonlineedu.in/online-bba",
+      "highlights": [
+        {
+          "claim": "BBA or BBA (Hons.), three or four years.",
+          "excerpt": "dynamic three/four years undergraduate degree",
+          "source": "https://www.vistasonlineedu.in/online-bba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1 includes Tamil-I/Hindi-I, English-I, Principles and Practices of Management, Financial Accounting, Business Statistics and Logic, Media Literacy and Critical Thinking, Communication Skills, Soft Skills-I.",
+          "source": "https://www.vistasonlineedu.in/online-bba"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 or equivalent in any stream from a recognised board or institution",
+        "source": "https://www.vistasonlineedu.in/online-bba"
+      },
+      "duration": {
+        "value": "3 years (4 years for Hons.)",
+        "source": "https://www.vistasonlineedu.in/online-bba"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Vels offers the online BBA as a three-year degree or a four-year BBA (Hons.). Semester 1 includes Principles and Practices of Management, Financial Accounting, and Business Statistics and Logic, along with language, communication and soft-skills papers."
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "name",
+      "ours": "Vels Institute of Science, Technology & Advanced Online",
+      "official": "VELS Institute of Science, Technology & Advanced Studies (VISTAS)",
+      "source": "https://www.vistasonlineedu.in/"
+    },
+    {
+      "field": "MBA eligibility",
+      "ours": "Graduation with 50% marks",
+      "official": "Bachelor's in any discipline; no percentage",
+      "source": "https://www.vistasonlineedu.in/online-mba"
+    },
+    {
+      "field": "examMode",
+      "ours": "Online",
+      "official": "Not stated",
+      "source": "https://www.vistasonlineedu.in/online-mba"
+    },
+    {
+      "field": "MBA specialisations",
+      "ours": "Marketing Management, Finance, 'Human Re' (truncated)",
+      "official": "Finance, Marketing, Human Resource Management",
+      "source": "https://www.vistasonlineedu.in/online-mba"
+    }
+  ],
+  "notes": "Much of the MBA and BBA page copy is hedged advice ('confirm the current LMS details', 'check beforehand that the class is conducted live'), so few firm learning claims exist. The 'OL Staff' footer item had no link in the static HTML, so no faculty were read. Leadership was not on the portal pages read. The portal also lists MCA and M.Sc (DS & BA), which are not in our programs array. The prior sheet is audits/verify/vels-university-online-mba-2026-11-28.md.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 22,
+  "thin": false,
+  "copy": {
+    "intro": "Vels University, a UGC-recognised deemed-to-be university in Pallavaram, Chennai, holds a NAAC A++ grade. Its online classes and academic updates come through the VISTAS online learning platform.",
+    "usps": "The Vels Group spans 34 campuses and 48,000+ students, the university states. It also says academicians and industry experts developed its curriculum.",
+    "learning": "Depending on the batch, students get course material, recorded or online classes, assignments and notices. Faculty clear doubts in online classes, discussions or scheduled interactions, and assessment combines assignments, internal assessments and end-of-semester exams.",
+    "career": "Learners get help building a resume and access to a job portal. The page notes that this support does not promise a job or promotion.",
+    "faculty": null
+  }
+}

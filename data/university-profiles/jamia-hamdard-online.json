@@ -1,0 +1,319 @@
+{
+  "id": "jamia-hamdard-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.jamiahamdard.ac.in/",
+  "onlinePortal": "https://www.jamiahamdardonline.ac.in/",
+  "portalOfficialEvidence": "The official CDOE Prospectus 2026-27 (on jamiahamdard.ac.in) names www.jamiahamdardonline.ac.in as the CDOE online admission portal. The CDOE page itself is https://www.jamiahamdard.ac.in/CDOE/CDOE.htm. The second domain named in the prospectus, www.jamiahamdardonline.in, did not resolve (DNS failure) on 28 Nov.",
+  "established": {
+    "value": "Declared deemed-to-be University by the Government of India in 1989 (inaugurated 1 August 1989); registered as a society on 26.04.1989",
+    "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+  },
+  "type": {
+    "value": "Government-aided deemed to be University, managed by a private trust; Minority Institution (NCMEI, 22.09.2014)",
+    "source": "https://www.jamiahamdardonline.ac.in/"
+  },
+  "campus": {
+    "city": "Hamdard Nagar, New Delhi",
+    "state": "Delhi",
+    "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+  },
+  "leadership": [
+    {
+      "name": "Prof. Malik Zainul Abdin",
+      "designation": "Vice Chancellor (Officiating)",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    {
+      "name": "Prof. M.A. Sikandar",
+      "designation": "Director, Centre for Distance and Online Education (CDOE)",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Prof. Syeedun Nisa",
+      "designation": "Programme Coordinator, MBA, CDOE",
+      "qualification": "not stated",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    {
+      "name": "Prof. Mumtaz Alam",
+      "designation": "Deputy Director, CDOE",
+      "qualification": "not stated",
+      "area": "not stated",
+      "programme": "centre",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    {
+      "name": "Prof. Parul Agarwal",
+      "designation": "Head of Computer Applications Discipline, CDOE",
+      "qualification": "not stated",
+      "area": "Computer Applications",
+      "programme": "centre",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    {
+      "name": "Dr. Babita Singh",
+      "designation": "Assistant Director, CDOE",
+      "qualification": "not stated",
+      "area": "not stated",
+      "programme": "centre",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    {
+      "name": "Dr. Abdul Majid Farooqi",
+      "designation": "Assistant Professor, CDOE",
+      "qualification": "not stated",
+      "area": "not stated",
+      "programme": "centre",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    {
+      "name": "Ms. Azza Ayyub Siddiqui",
+      "designation": "Assistant Professor, CDOE",
+      "qualification": "not stated",
+      "area": "not stated",
+      "programme": "centre",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    {
+      "name": "Dr. Javid Majeed Pandith",
+      "designation": "Assistant Professor, CDOE",
+      "qualification": "not stated",
+      "area": "not stated",
+      "programme": "centre",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    {
+      "name": "Dr. Darakhshan Ishrat",
+      "designation": "Assistant Professor, CDOE",
+      "qualification": "not stated",
+      "area": "not stated",
+      "programme": "centre",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Online-programme students attend counselling sessions as online classes; schedules are posted by programme coordinators.",
+      "excerpt": "students of online programs participate in online classes for their counselling sessions",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    {
+      "claim": "Self-learning material is written by internal faculty with external subject experts, reviewed, and delivered to online students in digital form via the LMS.",
+      "excerpt": "students enrolled in online programs receive their SLM in digital format",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    {
+      "claim": "Online exams are proctored through the LMS on the Qurio portal; the exam window runs 8.30 a.m. to 8.30 p.m. and students pick a three-hour slot.",
+      "excerpt": "conducted through the LMS on Qurio portal",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    {
+      "claim": "Assessment has two components: internal assessment and end-semester examination; pass mark 40% per paper.",
+      "excerpt": "A student shall have to attain minimum passing percentage of 40%",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    {
+      "claim": "Student dashboard for course materials, assignments and grades.",
+      "excerpt": "Access your course materials, assignments, and grades",
+      "source": "https://www.jamiahamdardonline.ac.in/"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "The prospectus states online programmes are approved by the UGC Distance Education Bureau.",
+      "excerpt": "approved by the Distance Education Bureau, University Grants Commission and AICTE",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    {
+      "claim": "The prospectus states online programmes are offered under the UGC (ODL and Online Programmes) Regulations 2020.",
+      "excerpt": "University Grants Commission (Open and Distance Learning Programmes and Online Programmes) Regulations, 2020",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    {
+      "claim": "Flexible timing for online exams within the daily window.",
+      "excerpt": "flexibility of appearing in Online Examinations according to the convenience",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Online MBA, MCA, BBA, BCA, MA (Islamic Studies), MA (Political Science); register 2026-27 July row 12306 lists the online MBA",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "Prospectus says CDOE programmes are approved by AICTE",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Qurio",
+      "what": "LMS",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree in any discipline (no percentage printed)",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+      },
+      "duration": {
+        "value": "Four semesters (programme code 666)",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+      },
+      "examMode": {
+        "value": "Proctored online exam through LMS (Qurio), 8.30 a.m.-8.30 p.m. window, 3 hours",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      "careerSupport": []
+    },
+    "MCA": {
+      "pageUrl": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree in any discipline",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+      },
+      "duration": {
+        "value": "Four semesters (code 667)",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+      },
+      "examMode": {
+        "value": "Proctored online exam through LMS (Qurio)",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 in any discipline",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+      },
+      "duration": {
+        "value": "Six semesters (code 403)",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+      },
+      "examMode": {
+        "value": "Proctored online exam through LMS (Qurio)",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 in any discipline",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+      },
+      "duration": {
+        "value": "Six semesters (code 401)",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+      },
+      "examMode": {
+        "value": "Proctored online exam through LMS (Qurio)",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+      "highlights": [
+        {
+          "claim": "Two online MA programmes: Islamic Studies (code 663) and Political Science (code 665).",
+          "excerpt": "Master of Arts Islamic studies (MAIS)",
+          "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree in any discipline",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+      },
+      "duration": {
+        "value": "Four semesters",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+      },
+      "examMode": {
+        "value": "Proctored online exam through LMS (Qurio)",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.jamiahamdardonline.in/",
+      "reason": "404"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "programs 'B.Com'",
+      "ours": "Online B.Com",
+      "official": "Not in the 2026 online programme list; not in Aug 2026 DEB list",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+    },
+    {
+      "field": "eligibility (MBA)",
+      "ours": "50% in graduation",
+      "official": "Bachelor's degree in any discipline; no percentage printed",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+    },
+    {
+      "field": "programDetails.MBA.specs",
+      "ours": "Finance, Marketing, HRM, Operations, Data Science, Digital Marketing, International Business",
+      "official": "No online MBA specialisation named in the prospectus or the 2026 sheet",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    }
+  ],
+  "notes": "jamiahamdardonline.in is listed as 404 in blocked, but it actually failed DNS resolution. No online-specific career or placement support is described. The prospectus faculty roster is the CIQA membership; the programme-coordinator table on p.13 is an image and was not OCR'd. The programme detail table on p.21 is an image too, so programme facts come from the 2026 details sheet. NAAC via audits/naac-audit-2026-11-19.md (A+, c4, 3.41, 15-12-2023). Fees, exam fee and backlog fee figures were seen and not recorded (out of scope); the earlier sheet audits/verify/jamia-hamdard-online-mba-2026-11-28.md covers the fee conflict.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 42,
+  "copy": {
+    "intro": "Jamia Hamdard, in Hamdard Nagar, New Delhi, was declared a deemed-to-be university by the Government of India in 1989. It is government-aided, managed by a private trust, and holds NAAC A+. Online students receive self-learning material in digital form through the LMS.",
+    "usps": "The online programmes run under the UGC (ODL and Online Programmes) Regulations 2020 and have UGC-DEB approval. Learners can also sit online exams at a time that suits them within the daily window.",
+    "learning": "Counselling sessions run as online classes, with schedules posted by programme coordinators. Exams are proctored on the Qurio portal, and students choose a three-hour slot inside an 8.30 a.m. to 8.30 p.m. window.",
+    "career": null,
+    "faculty": "Prof. Malik Zainul Abdin is officiating Vice Chancellor and Prof. M.A. Sikandar directs the Centre for Distance and Online Education, with programme coordinators listed below."
+  }
+}

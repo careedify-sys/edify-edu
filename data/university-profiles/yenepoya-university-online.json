@@ -1,0 +1,239 @@
+{
+  "id": "yenepoya-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.yenepoya.edu.in/",
+  "onlinePortal": "https://onlineyenepoya.com/",
+  "portalOfficialEvidence": "yenepoya.edu.in links 'ONLINE COURSES' and 'Online Program' to https://onlineyenepoya.com/ (per audits/verify/yenepoya-university-online-mba-2026-11-28.md). The portal footer reads 'Copyright © 2026 yenepoya.edu.in'.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Deemed to be University",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Deralakatte",
+    "state": "Karnataka",
+    "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Every MBA specialisation card is tagged 'Live Online Classes'.",
+      "excerpt": "Live Online Classes 2 Years | 4 Semesters",
+      "source": "https://onlineyenepoya.com/"
+    },
+    {
+      "claim": "24x7 access to self-learning material and pre-recorded lectures on the LMS, from any device.",
+      "excerpt": "24*7 access to self-learning material and pre-recorded lectures",
+      "source": "https://onlineyenepoya.com/"
+    },
+    {
+      "claim": "Online proctored exams, which can be taken from anywhere.",
+      "excerpt": "Yes, online proctored examinations will be conducted.",
+      "source": "https://onlineyenepoya.com/"
+    },
+    {
+      "claim": "MBA Finance includes hands-on financial modelling, valuation and data analysis in Excel and financial software.",
+      "excerpt": "Hands-on training in financial modeling, valuations, and data analysis using Excel",
+      "source": "https://onlineyenepoya.com/programs/online-mba-finance"
+    },
+    {
+      "claim": "Semester 4 is research-based learning.",
+      "excerpt": "Research Based Learning",
+      "source": "https://onlineyenepoya.com/programs/online-mba-finance"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Skills focus listed: problem-solving and critical thinking, leadership, emotional intelligence, creativity, technical and industry-specific skills.",
+      "excerpt": "Skills that will shape you into an exceptional leader",
+      "source": "https://onlineyenepoya.com/"
+    },
+    {
+      "claim": "Portal states the online degree is valid for a lifetime.",
+      "excerpt": "valid for lifetime",
+      "source": "https://onlineyenepoya.com/"
+    },
+    {
+      "claim": "Cross-functional electives in Semester 3 of the MBA.",
+      "excerpt": "Cross Functional Elective 1",
+      "source": "https://onlineyenepoya.com/programs/online-mba-finance"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+ Grade (NAAC xlsx: cycle 2, CGPA 3.47, declared 10-08-2022)",
+      "source": "https://onlineyenepoya.com/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Entitled by UGC; DEB 2026-27 July MBA Online",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://onlineyenepoya.com/programs/online-mba-finance",
+      "highlights": [
+        {
+          "claim": "10 MBA specialisations in the portal menu: Marketing; Finance; HRM; Data Science and Analytics; Marketing and Finance; Marketing and HRM; HRM and Finance; Healthcare Management; Strategic Accounting and Taxation; Public Administration.",
+          "excerpt": "MBA in Strategic Accounting and Taxation",
+          "source": "https://onlineyenepoya.com/"
+        },
+        {
+          "claim": "80 credits (20, 24, 24, 12 by semester).",
+          "excerpt": "80 credits.",
+          "source": "https://onlineyenepoya.com/"
+        },
+        {
+          "claim": "Finance track covers corporate finance, investment management, financial markets, derivatives and risk management.",
+          "excerpt": "Covers corporate finance, investment management, financial markets, derivatives, and risk management.",
+          "source": "https://onlineyenepoya.com/programs/online-mba-finance"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Management and Organizational Behavior, Accounting for Managers, Marketing Management, Business Economics, Business Communication.",
+          "source": "https://onlineyenepoya.com/programs/online-mba-finance"
+        },
+        {
+          "claim": "Semester 2: Business Environment and Strategy, HRM, Corporate Finance, Business Statistics for Decision Making, plus two track courses (Finance: Entrepreneurial Finance, Banking and Financial Services).",
+          "source": "https://onlineyenepoya.com/programs/online-mba-finance"
+        },
+        {
+          "claim": "Semester 3: Operations Management, three track courses (Finance: Financial Markets, Financial Analytics, Investment Analysis and Portfolio Management) and two cross-functional electives. Semester 4: research-based learning.",
+          "source": "https://onlineyenepoya.com/programs/online-mba-finance"
+        }
+      ],
+      "eligibility": {
+        "value": "Pass in a bachelor's programme of at least three years in any stream from a UGC-recognised university, minimum aggregate 50% or equivalent grade; 5% relaxation for SC/ST; final-semester candidates may apply.",
+        "source": "https://onlineyenepoya.com/programs/online-mba-finance"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://onlineyenepoya.com/"
+      },
+      "examMode": {
+        "value": "Online proctored, from anywhere",
+        "source": "https://onlineyenepoya.com/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Finance page lists career areas (investment banking, wealth management, FP&A, risk, fintech, treasury, M&A). Roles only; no placement service or data.",
+          "excerpt": "Opens up diverse career opportunities in banking, financial services, fintech",
+          "source": "https://onlineyenepoya.com/programs/online-mba-finance"
+        }
+      ],
+      "copy": "You can choose from 10 specialisations in the online MBA, which carries 80 credits over two years and four semesters. They include Marketing, Finance, Healthcare Management and Public Administration. Early semesters cover management, accounting, economics, HRM and statistics, and Semester 3 adds track courses and two cross-functional electives. Semester 4 is research-based."
+    },
+    "MCA": {
+      "pageUrl": "https://onlineyenepoya.com/",
+      "highlights": [
+        {
+          "claim": "Two MCA specialisations: Computer Science and Information Technology; Cloud Computing and Cyber Security.",
+          "excerpt": "MCA in Cloud Computing and Cyber Security",
+          "source": "https://onlineyenepoya.com/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "B.Com": {
+      "pageUrl": "https://onlineyenepoya.com/",
+      "highlights": [
+        {
+          "claim": "B.Com in Accounting and Finance.",
+          "excerpt": "B.Com in Accounting and Finance",
+          "source": "https://onlineyenepoya.com/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "BBA": {
+      "pageUrl": "https://onlineyenepoya.com/",
+      "highlights": [
+        {
+          "claim": "BBA specialisations: General Management; Healthcare Management; Logistics and Supply Chain Management.",
+          "excerpt": "BBA in Logistics and Supply Chain Management",
+          "source": "https://onlineyenepoya.com/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "BCA": {
+      "pageUrl": "https://onlineyenepoya.com/",
+      "highlights": [
+        {
+          "claim": "BCA specialisations: Data Science and AI; Computer Science and IT; Cloud Computing & Cyber Security; Multimedia and Animation.",
+          "excerpt": "BCA in Multimedia and Animation",
+          "source": "https://onlineyenepoya.com/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "tagline",
+      "ours": "Brand Management + Retail Management + International Marketing + IMC + Services Marketing",
+      "official": "None of these is a listed MBA specialisation",
+      "source": "https://onlineyenepoya.com/"
+    },
+    {
+      "field": "programDetails.MBA specialisations",
+      "ours": "Finance, Marketing, Human Resource Management",
+      "official": "10 specialisations in the portal menu",
+      "source": "https://onlineyenepoya.com/"
+    },
+    {
+      "field": "programDetails.MBA topCompanies",
+      "ours": "Infosys, Wipro, Amazon, IBM, ... Max Healthcare",
+      "official": "No hirers printed on the MBA pages",
+      "source": "https://onlineyenepoya.com/programs/online-mba-finance"
+    }
+  ],
+  "notes": "The portal is script-rendered. The homepage and MBA Finance page were rendered with toolkit.fallback (crawl4ai engine, robots-checked). No faculty, leadership, career-service or partner content was on the pages rendered. The portal says both 'Live Online Classes' (cards) and 'pre-recorded lectures' (FAQ); record both, not one. The prior sheet also lists International Finance and ACCA MBA pages, which the current menu does not show. The homepage carousel repeats some specialisation cards. City is from the NAAC address (Deralakatte), not the portal.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 24,
+  "thin": false,
+  "copy": {
+    "intro": "Yenepoya is a deemed-to-be university based in Deralakatte, Karnataka, with a NAAC A+ grade and UGC-entitled online programmes. Its online catalogue spans the MBA, MCA, BBA, BCA and B.Com.",
+    "usps": "Yenepoya lists the skills it wants to build, such as problem-solving, leadership and emotional intelligence. It also states its online degree is valid for a lifetime and offers cross-functional electives in Semester 3 of the MBA.",
+    "learning": "Every MBA specialisation runs live online classes, backed by recorded lectures and self-learning material on the LMS. Exams are proctored online, and Semester 4 turns to research-based learning.",
+    "career": null,
+    "faculty": null
+  }
+}

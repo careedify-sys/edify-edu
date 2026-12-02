@@ -1,0 +1,203 @@
+{
+  "id": "vignan-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://vignan.ac.in/",
+  "onlinePortal": "https://vignanonline.com/",
+  "portalOfficialEvidence": "vignan.ac.in homepage links 'Vignan Online' to https://vignanonline.com/ (checked today).",
+  "established": {
+    "value": "Deemed-university status conferred in 2008 (portal disclosures, per audits/verify/vignan-university-online-2026-11-18.md)",
+    "source": "https://vignanonline.com/"
+  },
+  "type": {
+    "value": "Deemed University",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Vadlamudi, Guntur",
+    "state": "Andhra Pradesh",
+    "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "At least four live-streamed classes a week; the number varies by module.",
+      "excerpt": "at least four live classes per week will be live-streamed",
+      "source": "https://vignanonline.com/_api/faq/program-faq-list/?program__slug=masters-business-administration-online-degree"
+    },
+    {
+      "claim": "An interactive LMS provides material, supports learning and runs assessments.",
+      "excerpt": "An interactive Learning Management System (LMS)",
+      "source": "https://vignanonline.com/_api/faq/program-faq-list/?program__slug=masters-business-administration-online-degree"
+    },
+    {
+      "claim": "Learner queries go through Vignan's Integrated Support and Assistance (VISA).",
+      "excerpt": "Vignans Integrated Support and Assistance (VISA)",
+      "source": "https://vignanonline.com/_api/faq/program-faq-list/?program__slug=masters-business-administration-online-degree"
+    },
+    {
+      "claim": "Programme highlights: learn at your own pace, live interactive sessions, group projects, industry-aligned curriculum.",
+      "excerpt": "Practical experience with group projects Live Interactive sessions",
+      "source": "https://vignanonline.com/_api/course/program-list/"
+    },
+    {
+      "claim": "Pre-recorded video lectures, live interactive sessions and weekend mentoring sessions.",
+      "excerpt": "weekend mentoring sessions",
+      "source": "https://vignanonline.com/online-mba/finance"
+    },
+    {
+      "claim": "MCA includes practical and lab assignments.",
+      "excerpt": "Practical and lab assignments that go beyond the classroom",
+      "source": "https://vignanonline.com/_api/course/program-list/"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Open to learners worldwide, including NRIs.",
+      "excerpt": "Vignan Online provides Online Degree Programs for all learners worldwide.",
+      "source": "https://vignanonline.com/_api/faq/program-faq-list/?program__slug=masters-business-administration-online-degree"
+    },
+    {
+      "claim": "Portal says the online MBA has the same value as an offline MBA.",
+      "excerpt": "an Online MBA has the same value as an Offline MBA",
+      "source": "https://vignanonline.com/_api/faq/program-faq-list/?program__slug=masters-business-administration-online-degree"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "2026-27 July Online: MBA (General), (HR), (Finance); BBA, BCA, MCA, M.Sc (Data Science)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "FAQ says the online MBA is approved by UGC and AICTE",
+      "source": "https://vignanonline.com/_api/faq/program-faq-list/?program__slug=masters-business-administration-online-degree",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://vignanonline.com/online-mba/finance",
+      "highlights": [
+        {
+          "claim": "Healthcare and Hospital Management elective covers hospital planning, risk and disaster management, telemedicine, AI and blockchain in HIS, and healthcare law and ethics.",
+          "excerpt": "telemedicine, Al and block chain implementation of HIS",
+          "source": "https://vignanonline.com/_api/course/elective-list/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Pass in a bachelor's programme of at least three years in any stream from a UGC-recognised university, minimum aggregate 50% or equivalent grade; 5% relaxation for SC/ST; final-semester candidates may apply.",
+        "source": "https://vignanonline.com/_api/course/elective-list/"
+      },
+      "duration": {
+        "value": "Two years",
+        "source": "https://vignanonline.com/_api/course/program-list/"
+      },
+      "examMode": {
+        "value": "Technology-enabled online proctored examinations, twice a year",
+        "source": "https://vignanonline.com/online-mba/finance"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "MCA": {
+      "pageUrl": "https://vignanonline.com/_api/course/program-list/",
+      "highlights": [
+        {
+          "claim": "Foundation in computer science and IT, with practical exposure to programming, software engineering, web technologies and DBMS.",
+          "excerpt": "In-depth knowledge and practical exposure to programming, software engineering",
+          "source": "https://vignanonline.com/_api/course/program-list/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": {
+        "value": "2 years",
+        "source": "https://vignanonline.com/_api/course/program-list/"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "BBA": {
+      "pageUrl": "https://vignanonline.com/_api/course/program-list/",
+      "highlights": [
+        {
+          "claim": "Industry-aligned curriculum, self-paced learning, group projects and live interactive sessions.",
+          "excerpt": "Industry-aligned curriculum Learn at your own time and pace",
+          "source": "https://vignanonline.com/_api/course/program-list/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": {
+        "value": "Three years",
+        "source": "https://vignanonline.com/_api/course/program-list/"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "BCA": {
+      "pageUrl": "https://vignanonline.com/_api/course/program-list/",
+      "highlights": [
+        {
+          "claim": "Foundation in computer languages, software development, databases and security networks.",
+          "excerpt": "Build a strong foundation in computer languages, software development, databases",
+          "source": "https://vignanonline.com/_api/course/program-list/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": {
+        "value": "Three years",
+        "source": "https://vignanonline.com/_api/course/program-list/"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://online.vignan.ac.in/",
+      "reason": "robots"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "naac",
+      "ours": "A++",
+      "official": "A+ (cycle 2, CGPA 3.49); the A++ row we used belongs to SRM IST",
+      "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx"
+    },
+    {
+      "field": "MBA specialisations",
+      "ours": "7 specialisations, each presented as UGC-DEB approved",
+      "official": "FAQ: 13 electives; elective pages: 9; DEB register: General, HR, Finance only",
+      "source": "https://vignanonline.com/_api/faq/program-faq-list/?program__slug=masters-business-administration-online-degree"
+    },
+    {
+      "field": "admissions URL",
+      "ours": "online.vignan.ac.in",
+      "official": "vignanonline.com (online.vignan.ac.in does not resolve; robots check fails)",
+      "source": "https://vignan.ac.in/"
+    }
+  ],
+  "notes": "The portal is a script-rendered app. Content was read from its own JSON endpoints (program-list, elective-list and the MBA FAQ list), which back the rendered pages. No faculty, leadership, career-service or partner content was found in those endpoints. The NAAC DIFFERS row is from the 18 Nov sheet (audits/verify/vignan-university-online-2026-11-18.md); our A++ came from a mis-joined SRM row. The FAQ says a 'Bachelor's Degree with specialization' is required, which is looser than the elective-record eligibility; the elective record is used above. The portal also offers M.Sc Data Science, which our programs array omits.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 21,
+  "thin": false,
+  "copy": {
+    "intro": "Vignan, at Vadlamudi in Guntur, Andhra Pradesh, received deemed-university status in 2008. Its 2026-27 UGC-DEB online listing covers the MBA, MCA, BBA, BCA and M.Sc Data Science, and an interactive LMS carries the material and assessments.",
+    "usps": "The portal says the online MBA carries the same value as an offline MBA. Admission is open to learners worldwide, including NRIs.",
+    "learning": "Expect at least four live-streamed classes a week, though the count varies by module, along with pre-recorded lectures and weekend mentoring. Queries go through a service called VISA, short for Vignan's Integrated Support and Assistance.",
+    "career": null,
+    "faculty": null
+  }
+}

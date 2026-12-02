@@ -1,0 +1,359 @@
+{
+  "id": "gujarat-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.gujaratuniversity.ac.in/",
+  "onlinePortal": "https://online.gujaratuniversity.ac.in/",
+  "portalOfficialEvidence": "Subdomain of gujaratuniversity.ac.in, and the main home page links 'Online Programmes' to it. (The main site also links 'CDOE' to guonline.academy; that domain was not used.)",
+  "established": {
+    "value": "1949",
+    "source": "https://online.gujaratuniversity.ac.in/Home/About"
+  },
+  "type": {
+    "value": "State University (Gujarat State Government University)",
+    "source": "https://online.gujaratuniversity.ac.in/Home/About"
+  },
+  "campus": {
+    "city": "Ahmedabad",
+    "state": "Gujarat",
+    "source": "https://online.gujaratuniversity.ac.in/Home/Instructors"
+  },
+  "leadership": [
+    {
+      "name": "Dr. Jagdish S. Joshi",
+      "designation": "Officiating Vice Chancellor; Director, Centre for Distance and Online Education",
+      "source": "https://online.gujaratuniversity.ac.in/Home/Director"
+    },
+    {
+      "name": "Dr. Parthivkumar Patel",
+      "designation": "Deputy Director, CDOE",
+      "source": "https://online.gujaratuniversity.ac.in/Home/Instructors"
+    },
+    {
+      "name": "Dr. Khushbu Priyadarshi",
+      "designation": "Assistant Director, CDOE",
+      "source": "https://online.gujaratuniversity.ac.in/Home/Instructors"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Krunal Mistry",
+      "designation": "Associate Professor in Commerce",
+      "qualification": "",
+      "area": "Commerce",
+      "programme": "M.Com",
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.Com"
+    },
+    {
+      "name": "Dr. Manisha Kadegiya",
+      "designation": "Head of Department & Assistant Professor in Commerce",
+      "qualification": "",
+      "area": "Commerce",
+      "programme": "M.Com",
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.Com"
+    },
+    {
+      "name": "Dr. Jayashree Koshti",
+      "designation": "Assistant Professor in Commerce",
+      "qualification": "",
+      "area": "Commerce",
+      "programme": "M.Com",
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.Com"
+    },
+    {
+      "name": "Dr. Shivang Patel",
+      "designation": "Head of Department & Associate Professor in Computer Science",
+      "qualification": "",
+      "area": "Computer Science",
+      "programme": "BCA",
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+    },
+    {
+      "name": "Mr. Devarshi Mistry",
+      "designation": "Assistant Professor in Computer Science",
+      "qualification": "",
+      "area": "Computer Science",
+      "programme": "BCA",
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+    },
+    {
+      "name": "Dr. Nikita Gadani",
+      "designation": "Head of Department & Associate Professor in English",
+      "qualification": "",
+      "area": "English",
+      "programme": "MA",
+      "source": "https://online.gujaratuniversity.ac.in/Home/Instructors"
+    },
+    {
+      "name": "Dr. Chintan Vaghela",
+      "designation": "Associate Professor (English), Programme Coordinator",
+      "qualification": "",
+      "area": "English",
+      "programme": "MA",
+      "source": "https://online.gujaratuniversity.ac.in/Home/Instructors"
+    },
+    {
+      "name": "Dr. Jagdish S. Joshi",
+      "designation": "Director, CDOE; Professor",
+      "qualification": "Ph.D, M.A, B.A",
+      "area": "Linguistics / English",
+      "programme": "centre",
+      "source": "https://online.gujaratuniversity.ac.in/Home/Director"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "All lectures, study material and examinations are completely online.",
+      "excerpt": "All lectures, study material, and examinations are completely online.",
+      "source": "https://online.gujaratuniversity.ac.in/"
+    },
+    {
+      "claim": "Classes are offered live and recorded, with an LMS login for learners.",
+      "excerpt": "Live & Recorded Classes",
+      "source": "https://online.gujaratuniversity.ac.in/"
+    },
+    {
+      "claim": "The portal links learners to e-library resources including SWAYAM, NPTEL, e-PG Pathshala, NDLI, Shodhganga and ONOS.",
+      "excerpt": "ONOS-One Nation One Subscription",
+      "source": "https://online.gujaratuniversity.ac.in/"
+    },
+    {
+      "claim": "Learners get guidance from faculty and academic mentors.",
+      "excerpt": "Guidance by excellent faculty and academic mentors.",
+      "source": "https://online.gujaratuniversity.ac.in/Home/About"
+    },
+    {
+      "claim": "Certificates are issued digitally.",
+      "excerpt": "Digital Certificate",
+      "source": "https://online.gujaratuniversity.ac.in/"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Students on a regular programme can take an online programme alongside it as a dual degree.",
+      "excerpt": "Any student of a regular program is eligible to join our online program",
+      "source": "https://online.gujaratuniversity.ac.in/"
+    },
+    {
+      "claim": "The university was established in 1949 and has completed more than 75 years.",
+      "excerpt": "Established in 1949 and completed more than 75 years",
+      "source": "https://online.gujaratuniversity.ac.in/Home/About"
+    },
+    {
+      "claim": "The portal describes the university as a GSIRF Five Star University and an AIU member.",
+      "excerpt": "GSIRF Five Star University",
+      "source": "https://online.gujaratuniversity.ac.in/Home/About"
+    },
+    {
+      "claim": "Online programmes are open to international applicants as well as Indian learners.",
+      "excerpt": "Open to any citizen of any Country",
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+    },
+    {
+      "claim": "Brochures are available in English and Gujarati.",
+      "excerpt": "Download National brochure",
+      "source": "https://online.gujaratuniversity.ac.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27 July: BA (English), B.Com (General), BCA, MA (English), M.Com (General), M.Sc (Mathematics)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "Portal: NAAC A+. NAAC list (as on 14-08-2025): A+, cycle 3, CGPA 3.3, declared 06-02-2025",
+      "source": "https://online.gujaratuniversity.ac.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NIRF",
+      "value": "Portal: 'Rank 76 Amongst Top Universities in NIRF Rankings 2024' (University category, as printed by the university)",
+      "source": "https://online.gujaratuniversity.ac.in/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "B.Com": {
+      "pageUrl": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com.",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "12th pass any stream, or ITI pass with 12th English pass, or 10+2 diploma with equivalency certificate",
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
+      },
+      "duration": {
+        "value": "4 years",
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com."
+      },
+      "examMode": {
+        "value": "Online (portal: examinations are completely online)",
+        "source": "https://online.gujaratuniversity.ac.in/"
+      },
+      "careerSupport": []
+    },
+    "BA": {
+      "pageUrl": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.COM",
+      "highlights": [
+        {
+          "claim": "The online BA is a B.A. with Major in English, English medium.",
+          "excerpt": "Bachelor of Arts (B.A.) with Specialization/Major in English",
+          "source": "https://online.gujaratuniversity.ac.in/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Papers include English and Indian English literature histories, literary criticism, ELT and spoken English, with computer papers such as CMS/WordPress and graphics software.",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.COM"
+        }
+      ],
+      "eligibility": null,
+      "duration": {
+        "value": "4 years",
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.COM"
+      },
+      "examMode": {
+        "value": "Online (portal: examinations are completely online)",
+        "source": "https://online.gujaratuniversity.ac.in/"
+      },
+      "careerSupport": [],
+      "copy": "The online BA carries a Major in English, taught in English medium. Papers include Indian English literature, literary criticism, ELT and spoken English, plus computer papers such as CMS/WordPress. It runs for 4 years, with exams held online."
+    },
+    "M.Com": {
+      "pageUrl": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.Com",
+      "highlights": [
+        {
+          "claim": "Fully online, English medium, 96 credits.",
+          "excerpt": "Program Credits: 96",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.Com"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "First papers include Business Economics, Business Management and Marketing Management.",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.Com"
+        }
+      ],
+      "eligibility": {
+        "value": "UG / bachelor's degree / UG Honours in any stream from a UGC-recognised university",
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.Com"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.Com"
+      },
+      "examMode": {
+        "value": "Online (portal: examinations are completely online)",
+        "source": "https://online.gujaratuniversity.ac.in/"
+      },
+      "careerSupport": [],
+      "copy": "Gujarat University's online M.Com is fully online, in English medium, and carries 96 credits. First papers include Business Economics, Business Management and Marketing Management."
+    },
+    "BCA": {
+      "pageUrl": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A",
+      "highlights": [
+        {
+          "claim": "Fully online, English medium, 132 credits, with an internship and a system development project.",
+          "excerpt": "System Development Project (External Evaluation of SDP1 & SDP2)",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "12th pass any stream, or ITI pass with 12th English pass, or 10+2 diploma with equivalency certificate",
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+      },
+      "duration": {
+        "value": "4 years",
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+      },
+      "examMode": {
+        "value": "Online (portal: examinations are completely online)",
+        "source": "https://online.gujaratuniversity.ac.in/"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "MA": {
+      "pageUrl": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English",
+      "highlights": [
+        {
+          "claim": "The online MA is in English.",
+          "excerpt": "M.A. English",
+          "source": "https://online.gujaratuniversity.ac.in/Home/Programs"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "UG / bachelor's degree / UG Honours in any stream from a UGC-recognised university",
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
+      },
+      "examMode": {
+        "value": "Online (portal: examinations are completely online)",
+        "source": "https://online.gujaratuniversity.ac.in/"
+      },
+      "careerSupport": []
+    },
+    "MSc": {
+      "pageUrl": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.Sc.%20Mathematics",
+      "highlights": [
+        {
+          "claim": "The online M.Sc is in Mathematics.",
+          "excerpt": "M.Sc. Mathematics",
+          "source": "https://online.gujaratuniversity.ac.in/Home/Programs"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "UG / bachelor's degree / UG Honours with Mathematics from a UGC-recognised university",
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.Sc.%20Mathematics"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.Sc.%20Mathematics"
+      },
+      "examMode": {
+        "value": "Online (portal: examinations are completely online)",
+        "source": "https://online.gujaratuniversity.ac.in/"
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "nirf / approvals",
+      "ours": "nirf 74; 'NIRF #74 (University)' (no year)",
+      "official": "Portal: 'Rank 76 ... NIRF Rankings 2024'. nirfindia.org 403, so the current-year figure is not verifiable today",
+      "source": "https://online.gujaratuniversity.ac.in/"
+    },
+    {
+      "field": "city",
+      "ours": "''",
+      "official": "Ahmedabad",
+      "source": "https://online.gujaratuniversity.ac.in/Home/Instructors"
+    }
+  ],
+  "notes": "UG programmes are 4 years (NEP four-year format) on the portal. The portal's slug 'B.COM' opens the B.A. English page; the real B.Com page uses slug 'B.Com.'. Home page testimonials from ministers are not recorded. No placement or career service is described on the portal. Fees are printed on the home page but are out of scope. The main site also links a separate 'CDOE' domain guonline.academy, which was not read.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 55,
+  "copy": {
+    "intro": "Established in 1949, Gujarat University is a state university in Ahmedabad with NAAC A+. Lectures, study material and exams are all online. Classes come live and recorded, with an LMS login for each learner.",
+    "usps": "Students on a regular programme can take an online programme alongside it as a dual degree. Online programmes are open to international applicants as well as Indian learners, and brochures come in English and Gujarati.",
+    "learning": "The portal links learners to e-library resources such as SWAYAM, NPTEL, e-PG Pathshala and Shodhganga. Faculty and academic mentors guide learners, and certificates are issued digitally.",
+    "career": null,
+    "faculty": "Dr. Jagdish S. Joshi is Officiating Vice Chancellor and directs the CDOE, and Dr. Manisha Kadegiya heads the Commerce department."
+  }
+}

@@ -1,0 +1,346 @@
+{
+  "id": "srm-institute-science-technology-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.srmist.edu.in/",
+  "onlinePortal": "https://www.srmonline.in/",
+  "portalOfficialEvidence": "srmonline.in carries SRMIST's Directorate of Online Education address (University Building, Main Campus, Kattankulathur), links SRMIST ERP, SSP and alumni systems on srmist.edu.in, and lists SRMIST's chancellor, VC and registrar. Programme pages sit on degrees.srmonline.in, linked from srmonline.in. srmist.edu.in homepage links href=\"https://www.srmonline.in/\" (checked 2026-11-28; robots allows).",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Deemed University (DEB register)",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Kattankulathur (Chengalpattu District)",
+    "state": "Tamil Nadu",
+    "source": "https://www.srmonline.in/meet-your-director/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. T. R. Paarivendhar",
+      "designation": "Chancellor / Founder",
+      "source": "https://www.srmonline.in/apex-leadership/"
+    },
+    {
+      "name": "Shri P. Ravi",
+      "designation": "Pro-Chancellor (Administration)",
+      "source": "https://www.srmonline.in/apex-leadership/"
+    },
+    {
+      "name": "Dr. P. Sathyanarayanan",
+      "designation": "Pro-Chancellor (Academic)",
+      "source": "https://www.srmonline.in/apex-leadership/"
+    },
+    {
+      "name": "Prof. C. Muthamizhchelvan",
+      "designation": "Vice Chancellor",
+      "source": "https://www.srmonline.in/apex-leadership/"
+    },
+    {
+      "name": "Dr. S. Ponnusamy",
+      "designation": "Registrar",
+      "source": "https://www.srmonline.in/apex-leadership/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. G. Babu",
+      "designation": "Subject Matter Expert",
+      "qualification": "",
+      "area": "",
+      "programme": "centre",
+      "source": "https://www.srmonline.in/our-smes"
+    },
+    {
+      "name": "Dr. Gowri Sankaran B",
+      "designation": "Subject Matter Expert",
+      "qualification": "",
+      "area": "",
+      "programme": "centre",
+      "source": "https://www.srmonline.in/our-smes"
+    },
+    {
+      "name": "Dr. Veena Christy Thomas",
+      "designation": "Subject Matter Expert",
+      "qualification": "",
+      "area": "",
+      "programme": "centre",
+      "source": "https://www.srmonline.in/our-smes"
+    },
+    {
+      "name": "Dr. Nithya Preetha P",
+      "designation": "Subject Matter Expert",
+      "qualification": "",
+      "area": "",
+      "programme": "centre",
+      "source": "https://www.srmonline.in/our-smes"
+    },
+    {
+      "name": "Dr. P.B. Govindarajan",
+      "designation": "Subject Matter Expert",
+      "qualification": "",
+      "area": "",
+      "programme": "centre",
+      "source": "https://www.srmonline.in/our-smes"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live sessions with experts on weekends and pre-recorded lectures on weekdays.",
+      "excerpt": "Attend live sessions with experts on weekends",
+      "source": "https://degrees.srmonline.in/online-mba-srm"
+    },
+    {
+      "claim": "Weekend mentorship sessions with industry experts, including practice on live datasets.",
+      "excerpt": "practice on live datasets with your mentor on the weekends",
+      "source": "https://degrees.srmonline.in/online-mba-srm"
+    },
+    {
+      "claim": "End-term projects, case studies and business simulations.",
+      "excerpt": "End-term Projects, world-class case studies, and business simulations",
+      "source": "https://degrees.srmonline.in/online-mba-srm"
+    },
+    {
+      "claim": "24/7 technical support.",
+      "excerpt": "24/7 Technical Support",
+      "source": "https://www.srmonline.in/"
+    },
+    {
+      "claim": "Results published within 15 days (university claim).",
+      "excerpt": "Result publication within 15 days",
+      "source": "https://www.srmonline.in/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Online Career Service Track (OCST): employability, aptitude and soft-skills training, assessments and interview preparation.",
+      "excerpt": "Through the Online Career Service Track (OCST)",
+      "kind": "service",
+      "source": "https://degrees.srmonline.in/online-mba-srm"
+    },
+    {
+      "claim": "Virtual job fair advertised on the portal.",
+      "excerpt": "Virtual Job Fair",
+      "kind": "service",
+      "source": "https://www.srmonline.in/"
+    },
+    {
+      "claim": "MBA batch profile as printed: 35.7% freshers, 44.1% with 1-5 years' experience, 12.7% with 5-12 years, 7.6% over 12 years.",
+      "excerpt": "The current batch includes 35.7% freshers",
+      "kind": "university-claim",
+      "source": "https://degrees.srmonline.in/online-mba-srm"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "MBA offers 11 specializations, including AI and Data Science, Business Analytics, Healthcare and Hospital Management and Pharmaceutical Management.",
+      "excerpt": "Online MBA Degree in India with 11 Specializations",
+      "source": "https://degrees.srmonline.in/online-mba-srm"
+    },
+    {
+      "claim": "UGC-entitled degree (university wording).",
+      "excerpt": "UGC-Entitled & AICTE-Approved Degree",
+      "source": "https://degrees.srmonline.in/online-mba-srm"
+    },
+    {
+      "claim": "Member of the MEA e-VidyaBharati and e-AarogyaBharati (e-VBAB) network project.",
+      "excerpt": "proud member of the e-VidyaBharati and e AarogyaBharati (e-VBAB)",
+      "source": "https://www.srmonline.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27: MBA, MCA, M.Com, BBA (Digital Marketing), BCA (Data Science)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "'Recognized by AICTE and UGC entitled' (portal wording)",
+      "source": "https://www.srmonline.in/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "NAAC",
+      "value": "Not printed in the extracted portal text; naac.gov.in valid list r367: A++, cycle 4, CGPA 3.58, 16-06-2024 (audits/naac-audit-2026-11-19.md)",
+      "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [
+    {
+      "name": "CodeTantra",
+      "what": "LMS",
+      "source": "https://www.srmonline.in/"
+    },
+    {
+      "name": "CII (certificate courses)",
+      "what": "certification",
+      "source": "https://www.srmonline.in/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://degrees.srmonline.in/online-mba-srm",
+      "highlights": [
+        {
+          "claim": "11 specializations: Finance, Marketing, HR, Business Analytics, AI and Data Science, Healthcare and Hospital Management, Logistics and Supply Chain, International Business, IT Management, E-Commerce and Retail, Pharmaceutical Management.",
+          "excerpt": "Choose from 11 specializations",
+          "source": "https://www.srmonline.in/"
+        },
+        {
+          "claim": "Semester 3 has 3 functional electives and 1 non-functional elective.",
+          "excerpt": "3 Functional Electives",
+          "source": "https://degrees.srmonline.in/online-mba-srm"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Core: Managerial Economics, Financial Accounting, Marketing Management, Operations Management, Organizational Behavior, Information Management, Legal and Business Environment, Ethics and CSR, Business Statistics, Financial Management, HRM.",
+          "source": "https://degrees.srmonline.in/online-mba-srm"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree (10+2+3 or 10+2+4) in any discipline with 50%; entrance exam exempt with 2+ years' work experience or a GMAT/GRE/CAT/MAT score, then interview if selected",
+        "source": "https://degrees.srmonline.in/online-mba-srm"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://degrees.srmonline.in/online-mba-srm"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Mentorship sessions, career assistance and interview preparation.",
+          "excerpt": "mentorship sessions, career assistance, interview prep and more",
+          "source": "https://degrees.srmonline.in/online-mba-srm"
+        }
+      ],
+      "copy": "Eleven specializations come with the two-year online MBA, among them Business Analytics, Healthcare and Hospital Management, and Logistics and Supply Chain. The core covers subjects such as Managerial Economics, Financial Accounting, Business Statistics, and Ethics and CSR. In Semester 3, students take three functional electives and one non-functional elective."
+    },
+    "MCA": {
+      "pageUrl": "https://degrees.srmonline.in/online-mca-srm",
+      "highlights": [
+        {
+          "claim": "Electives in Generative AI, and Cyber Security and Forensics; hands-on projects and a capstone.",
+          "excerpt": "electives in Generative AI, Cyber Security, and Forensics",
+          "source": "https://degrees.srmonline.in/online-mca-srm"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Core courses in computer applications, programming, data analysis and software development before an elective deep-dive.",
+          "source": "https://degrees.srmonline.in/online-mca-srm"
+        }
+      ],
+      "eligibility": {
+        "value": "Any graduation (B.E./B.Tech/B.Sc/B.Com/B.A./B.Voc/BCA), preferably with Mathematics/Statistics at 10+2 or graduation, minimum 50%",
+        "source": "https://degrees.srmonline.in/online-mca-srm"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://degrees.srmonline.in/online-mca-srm"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Students begin the two-year online MCA with core courses in programming, data analysis and software development. Students then pick an elective in Generative AI or in Cyber Security and Forensics, and finish with hands-on projects and a capstone."
+    },
+    "M.Com": {
+      "pageUrl": "https://www.srmonline.in/m-com-programme",
+      "highlights": [
+        {
+          "claim": "Builds conceptual, entrepreneurial and analytical skills to manage business operations; live classes.",
+          "excerpt": "conceptual, entrepreneurial and analytical skills",
+          "source": "https://www.srmonline.in/m-com-programme"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": "Two years",
+        "source": "https://www.srmonline.in/m-com-programme"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "BBA": {
+      "pageUrl": "https://degrees.srmonline.in/online-bba-srm",
+      "highlights": [
+        {
+          "claim": "Specialization in Digital Marketing after core management courses.",
+          "excerpt": "Specialization offered in Digital Marketing",
+          "source": "https://degrees.srmonline.in/online-bba-srm"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or 10+3-year diploma from a recognised board including NIOS, minimum 50%",
+        "source": "https://degrees.srmonline.in/online-bba-srm"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://degrees.srmonline.in/online-bba-srm"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "BCA": {
+      "pageUrl": "https://degrees.srmonline.in/online-bca-srm",
+      "highlights": [
+        {
+          "claim": "Data Science specialization; roles named include System Analyst, Web Developer and Software Testing Consultant.",
+          "excerpt": "builds expertise in Data Science, Analytics, Programming, AI, and Cloud Computing",
+          "source": "https://degrees.srmonline.in/online-bca-srm"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 (incl. NIOS) with minimum 50%, or Diploma in Engineering with 50%; one of Mathematics, Business Mathematics, Statistics or Allied Mathematics required",
+        "source": "https://degrees.srmonline.in/online-bca-srm"
+      },
+      "duration": {
+        "value": "3 years, six semesters",
+        "source": "https://degrees.srmonline.in/online-bca-srm"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": null
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [],
+  "notes": "srmist.edu.in returned 403 in the 28 Nov MBA sheet but answered 200 later the same day. The srmonline.in homepage still carries Lorem Ipsum placeholder text in an 'About Ma Foi' block and stale 'July/August 2024' admission banners next to 'January 2027'. Employer names in the MBA FAQ (IBM, Infosys, TCS, Amazon, Cognizant) describe where current learners work, not placements; not recorded as hiring partners.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 53,
+  "thin": false,
+  "copy": {
+    "intro": "SRM Institute of Science and Technology is a deemed university at Kattankulathur in Chengalpattu district, Tamil Nadu, and holds a NAAC A++ grade. Its 2026-27 UGC-DEB listing covers online MBA, MCA, M.Com, BBA and BCA programmes.",
+    "usps": "The online MBA offers 11 specialisations, among them AI and Data Science and Pharmaceutical Management. SRMIST is also a member of the e-VidyaBharati and e-AarogyaBharati (e-VBAB) network project.",
+    "learning": null,
+    "career": "Career support runs through the Online Career Service Track, which covers aptitude and soft-skills training, assessments and interview preparation. The portal also advertises a virtual job fair, and the university says 35.7% of the current MBA batch are freshers.",
+    "faculty": "Dr. T. R. Paarivendhar is Chancellor and Prof. C. Muthamizhchelvan is Vice Chancellor. Teaching on the online programmes comes from subject matter experts such as Dr. G. Babu and Dr. Veena Christy Thomas."
+  }
+}

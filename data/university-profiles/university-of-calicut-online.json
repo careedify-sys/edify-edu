@@ -1,0 +1,171 @@
+{
+  "id": "university-of-calicut-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://uoc.ac.in/",
+  "onlinePortal": "https://cdoe.uoc.ac.in/",
+  "portalOfficialEvidence": "Sits on the university's own domain (uoc.ac.in). uoc.ac.in links 'ODL/Online programs' to https://sde.uoc.ac.in/; the earlier verify sheet records cdoe.uoc.ac.in as linked from uoc.ac.in.",
+  "established": {
+    "value": "1968",
+    "source": "https://uoc.ac.in/index.php/about/brief-history"
+  },
+  "type": {
+    "value": "State University (as listed on the UGC-DEB register)",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Calicut University P.O., Malappuram district",
+    "state": "Kerala",
+    "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx"
+  },
+  "leadership": [
+    {
+      "name": "Dr. P. Raveendran",
+      "designation": "Vice Chancellor",
+      "source": "https://uoc.ac.in/index.php/the-university/vice-chancellor"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "The online MBA (HRM) runs under the fully online Scheme B: classes, continuous evaluation and end-semester exams are all online.",
+      "excerpt": "end semester examinations shall be conducted in online mode",
+      "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/09/MBAProspectusfinal.pdf"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "The university has 25 departments, per its brief history.",
+      "excerpt": "emerged the largest University in Kerala with 25 Departments",
+      "source": "https://uoc.ac.in/index.php/about/brief-history"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+ Grade with CGPA 3.45, fourth cycle 2022",
+      "source": "https://uoc.ac.in/index.php/about/ranking-and-accreditation",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "MBA (Human Resource Management), Online, 2026-27 July",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NIRF",
+      "value": "University category 89th position, 2024 (university's own table)",
+      "source": "https://uoc.ac.in/index.php/about/ranking-and-accreditation",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://cdoe.uoc.ac.in/programmes/",
+      "highlights": [
+        {
+          "claim": "Only one online MBA: MBA (Human Resource Management); the prospectus calls it the Online MBA (HRM) Programme.",
+          "excerpt": "Online MBA (HRM) Programme",
+          "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/09/MBAProspectusfinal.pdf"
+        },
+        {
+          "claim": "Intake up to 500.",
+          "excerpt": "Intake up to 500",
+          "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/09/MBAProspectusfinal.pdf"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree with not less than 50% aggregate; relaxation for SC/ST, OBC and others per university rules. Rank list on 75 marks: degree 50, MBA entrance score (CAT/CMAT/KMAT or equivalent) 25; applicants without a score are ranked on degree marks only.",
+        "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/09/MBAProspectusfinal.pdf"
+      },
+      "duration": {
+        "value": "Four semesters over two years",
+        "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/09/MBAProspectusfinal.pdf"
+      },
+      "examMode": {
+        "value": "Fully online end-semester exams (Scheme B); a smartphone with front and rear cameras is required",
+        "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/09/MBAProspectusfinal.pdf"
+      },
+      "careerSupport": [],
+      "copy": "The University of Calicut has a single online MBA, in Human Resource Management, which its prospectus calls the Online MBA (HRM) Programme. It runs four semesters over two years, with an intake of up to 500."
+    },
+    "M.Com": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "MA": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "BA": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://cdoe.uoc.ac.in/",
+      "reason": "robots"
+    },
+    {
+      "url": "https://sde.uoc.ac.in/",
+      "reason": "robots"
+    },
+    {
+      "url": "https://www.nirfindia.org/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "naac",
+      "ours": "'' (blank)",
+      "official": "A+ Grade, CGPA 3.45 (2022, fourth cycle)",
+      "source": "https://uoc.ac.in/index.php/about/ranking-and-accreditation"
+    },
+    {
+      "field": "city",
+      "ours": "'' (blank)",
+      "official": "Calicut University P.O., Malappuram district",
+      "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx"
+    },
+    {
+      "field": "MBA eligibility",
+      "ours": "eligibilityPct 0",
+      "official": "Not less than 50% aggregate in the bachelor's degree",
+      "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/09/MBAProspectusfinal.pdf"
+    }
+  ],
+  "notes": "BLOCKED note: the scraper toolkit's robots check refused cdoe.uoc.ac.in and sde.uoc.ac.in, although a plain read of cdoe.uoc.ac.in/robots.txt shows only /wp-admin/ disallowed. The mismatch was not worked around. All CDOE and prospectus facts here come from audits/verify/university-of-calicut-online-mba-2026-11-28.md, which read those pages earlier today; a fresh pass is needed for USPs, learning, career support, faculty and the M.Com, MA and BA pages. The prior sheet notes the prospectus bars blind candidates and offers no scribe because exams are fully online. The NIRF and QS rows are the university's own claims; nirfindia.org returned 403.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 12,
+  "thin": false,
+  "copy": {
+    "intro": "Established in 1968, the University of Calicut is a state university with its campus at Calicut University P.O. in Malappuram district, Kerala. Its one online MBA, in Human Resource Management, runs under the fully online Scheme B. Classes, continuous evaluation and end-semester exams all happen online.",
+    "usps": null,
+    "learning": null,
+    "career": null,
+    "faculty": null
+  }
+}

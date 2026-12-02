@@ -1,0 +1,368 @@
+{
+  "id": "dayananda-sagar-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.dsu.edu.in/",
+  "onlinePortal": "https://dsuonline.com/",
+  "portalOfficialEvidence": "The main site https://www.dsu.edu.in/ links to https://dsuonline.com/.",
+  "established": {
+    "value": "2014 (created by an Act of the Karnataka State); Dayananda Sagar Institutions founded in the 1960s",
+    "source": "https://dsuonline.com/"
+  },
+  "type": {
+    "value": "State Private University (Karnataka State Act, 2014)",
+    "source": "https://dsuonline.com/"
+  },
+  "campus": {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "source": "https://dsuonline.com/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. D. Hemachandra Sagar",
+      "designation": "Chancellor",
+      "source": "https://dsuonline.com/about"
+    },
+    {
+      "name": "Dr. D. Premachandra Sagar",
+      "designation": "Pro-Chancellor",
+      "source": "https://dsuonline.com/about"
+    },
+    {
+      "name": "Prof B. S. Satyanarayana",
+      "designation": "Vice-Chancellor",
+      "source": "https://dsuonline.com/about"
+    },
+    {
+      "name": "Dr. Puttamadappa C",
+      "designation": "Registrar",
+      "source": "https://dsuonline.com/about"
+    },
+    {
+      "name": "Dr. Anupama G",
+      "designation": "Professor & Director, CDOE",
+      "source": "https://dsuonline.com/about"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Vinitha G. Nair",
+      "designation": "Associate Professor & Program Coordinator-MBA",
+      "qualification": "MBA, M.Com, Ph.D",
+      "area": "",
+      "programme": "MBA",
+      "source": "https://dsuonline.com/online-mba/"
+    },
+    {
+      "name": "Dr. Anupama G",
+      "designation": "Professor & Director",
+      "qualification": "MBA, M.Phil, Ph.D, PGDCA",
+      "area": "",
+      "programme": "MBA",
+      "source": "https://dsuonline.com/online-mba/"
+    },
+    {
+      "name": "Dr. Richa Tiwari",
+      "designation": "Professor & Course Coordinator",
+      "qualification": "B.A (Hons), MBA (MIS), M.A Economics, PGCOM (IIMN), Ph.D",
+      "area": "",
+      "programme": "MBA",
+      "source": "https://dsuonline.com/online-mba/"
+    },
+    {
+      "name": "Dr. S. Prabhakaran",
+      "designation": "Assistant Professor & Course Coordinator",
+      "qualification": "Ph.D",
+      "area": "",
+      "programme": "MBA",
+      "source": "https://dsuonline.com/online-mba/"
+    },
+    {
+      "name": "Prof. Rupasi M Krishnamurthy",
+      "designation": "Assistant Professor & Course Coordinator",
+      "qualification": "M.Com, PG - IISC, (Ph.D)",
+      "area": "",
+      "programme": "MBA",
+      "source": "https://dsuonline.com/online-mba/"
+    },
+    {
+      "name": "Dr. Kavitha S N",
+      "designation": "Associate Professor & Program Coordinator",
+      "qualification": "MCA, Ph.D",
+      "area": "",
+      "programme": "MCA",
+      "source": "https://dsuonline.com/online-mca/"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Learning combines pre-recorded content with live sessions over the weekend.",
+      "excerpt": "Pre recorded + Live Session over weekend",
+      "source": "https://dsuonline.com/"
+    },
+    {
+      "claim": "The programme learning system follows four parts: e-tutorials, e-content, web resources (forums) and assessment.",
+      "excerpt": "e-Tutorials (Video and Audio Content)",
+      "source": "https://dsuonline.com/online-mba/"
+    },
+    {
+      "claim": "Live and recorded lectures are delivered by faculty and industry professionals.",
+      "excerpt": "Live and recorded lectures delivered",
+      "source": "https://dsuonline.com/online-mba/"
+    },
+    {
+      "claim": "Digital library with e-books and journals, downloadable notes and case studies.",
+      "excerpt": "Extensive digital library with e-books and academic journals.",
+      "source": "https://dsuonline.com/online-mba/"
+    },
+    {
+      "claim": "Virtual events and webinars led by industry leaders and alumni.",
+      "excerpt": "Virtual events and webinars led by industry leaders and alumni.",
+      "source": "https://dsuonline.com/online-mba/"
+    },
+    {
+      "claim": "Continuous evaluation through quizzes and assignments, with automated LMS feedback.",
+      "excerpt": "Automated LMS feedback for academic improvement.",
+      "source": "https://dsuonline.com/online-mba/"
+    },
+    {
+      "claim": "24x7 chat support for learners.",
+      "excerpt": "24x7 chat support",
+      "source": "https://dsuonline.com/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "A dedicated placement cell offers job placement assistance, including help with applications and interview preparation.",
+      "excerpt": "dedicated job placement assistance",
+      "kind": "service",
+      "source": "https://dsuonline.com/"
+    },
+    {
+      "claim": "Skill enhancement workshops cover resume building, interview skills and personal branding.",
+      "excerpt": "resume building, interview skills, and personal branding",
+      "kind": "service",
+      "source": "https://dsuonline.com/"
+    },
+    {
+      "claim": "Industry networking through events, webinars and mentorship programmes.",
+      "excerpt": "exclusive networking events, webinars, and mentorship programs",
+      "kind": "service",
+      "source": "https://dsuonline.com/"
+    },
+    {
+      "claim": "A Professional Enhancement Programme (PEP) and personalised mentoring are offered as career advancement services.",
+      "excerpt": "Professional Enhancement Programme (PEP)",
+      "kind": "service",
+      "source": "https://dsuonline.com/placements"
+    },
+    {
+      "claim": "Leadership programmes include experiential learning, team projects and executive coaching.",
+      "excerpt": "experiential learning, team projects, and executive coaching sessions",
+      "kind": "service",
+      "source": "https://dsuonline.com/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "All online programmes are UGC-entitled and the university is NAAC A+ accredited.",
+      "excerpt": "DSU is accredited with NAAC A+ grade.",
+      "source": "https://dsuonline.com/"
+    },
+    {
+      "claim": "Online MBA learners choose one major and one minor from eight electives, including Business Analytics and Artificial Intelligence.",
+      "excerpt": "Option to choose 1 Major and 1 Minor",
+      "source": "https://dsuonline.com/online-mba/"
+    },
+    {
+      "claim": "Online learners get campus visits for milestone events and access to campus resources.",
+      "excerpt": "Campus Visit for Milestone Events",
+      "source": "https://dsuonline.com/about"
+    },
+    {
+      "claim": "Learners can pursue two online programmes simultaneously.",
+      "excerpt": "two academic programmes, in Online mode simultaneously",
+      "source": "https://dsuonline.com/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+",
+      "source": "https://dsuonline.com/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "UGC-entitled online programmes; DEB register lists MBA Online(OL) 2026-27 (see audits/verify/dayananda-sagar-university-online-2026-11-18.md)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://dsuonline.com/online-mba/",
+      "highlights": [
+        {
+          "claim": "Eight electives: Financial Management, HRM, Marketing, IT & Systems, Supply Chain, Entrepreneurship, Business Analytics, Artificial Intelligence.",
+          "excerpt": "Online MBA Program Electives",
+          "source": "https://dsuonline.com/online-mba/"
+        },
+        {
+          "claim": "Semester IV includes an internship and project work.",
+          "excerpt": "MBAOL401 Internship / MBAOL402 Project Work",
+          "source": "https://dsuonline.com/online-mba/"
+        },
+        {
+          "claim": "Programme carries 102 credits.",
+          "excerpt": "102 credits",
+          "source": "https://dsuonline.com/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem I: Accounting for Managers, Marketing Management, HRM, Organisational Behaviour, Information Systems, Statistics for Managers, Business Economics and Policy, Business Communication-I.",
+          "source": "https://dsuonline.com/online-mba/"
+        },
+        {
+          "claim": "Sem II: Financial Management, Operations Management, International Business, Corporate Governance and Business Law, Essentials of Entrepreneurship, Business Research Methods, Introduction to Business Analytics.",
+          "source": "https://dsuonline.com/online-mba/"
+        },
+        {
+          "claim": "Sem III: Strategic Management plus four major and two minor electives. Sem IV: one major and one minor elective, internship and project work.",
+          "source": "https://dsuonline.com/online-mba/"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree of minimum three years with not less than 50% aggregate in all years; relaxation for SC/ST/OBC per government norms",
+        "source": "https://dsuonline.com/online-mba/"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://dsuonline.com/online-mba/"
+      },
+      "examMode": {
+        "value": "Online examination; continuous evaluation plus end-term examinations",
+        "source": "https://dsuonline.com/online-mba/"
+      },
+      "careerSupport": [],
+      "copy": "Across two years, the online MBA carries 102 credits. Its eight electives include IT & Systems, Supply Chain, Business Analytics and Artificial Intelligence, and Semester IV adds an internship and project work. Exams are online, with continuous evaluation and end-term papers."
+    },
+    "MCA": {
+      "pageUrl": "https://dsuonline.com/online-mca/",
+      "highlights": [
+        {
+          "claim": "Electives include Cloud Computing, AI, Big Data Analytics, Blockchain, Quantum Computing, NLP and Mobile Application development.",
+          "excerpt": "Cloud Computing Technologies",
+          "source": "https://dsuonline.com/online-mca/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduation (B.E., B.Tech., B.Sc., B.Com., B.A., B.Voc. or BCA) with minimum 50% (45% reserved); Mathematics at 10+2 or degree preferred, otherwise a mandatory bridge course",
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      "examMode": {
+        "value": "Online examination",
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://dsuonline.com/online-bca/",
+      "highlights": [
+        {
+          "claim": "Electives include AI, Machine Learning, DevOps, Ethical Hacking, Full Stack Development, IoT and Game Programming.",
+          "excerpt": "Online BCA Program Electives",
+          "source": "https://dsuonline.com/online-bca/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent with minimum 45% aggregate (40% SC/ST and OBC)",
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      "examMode": {
+        "value": "Online examination",
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "https://dsuonline.com/online-bcom/",
+      "highlights": [
+        {
+          "claim": "Electives: Business Analytics, Fintech, Supply Chain Management.",
+          "excerpt": "Accounting, Finance, Taxation, and Analytics.",
+          "source": "https://dsuonline.com/online-bcom/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent with minimum 45% aggregate (40% SC/ST and OBC)",
+        "source": "https://dsuonline.com/online-bcom/"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://dsuonline.com/online-bcom/"
+      },
+      "examMode": {
+        "value": "Online examination",
+        "source": "https://dsuonline.com/online-bcom/"
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://dsuonline.com/online-bba/",
+      "highlights": [
+        {
+          "claim": "Electives: Digital Marketing, Supply Chain Management, Business Analytics.",
+          "excerpt": "Digital Marketing, Supply Chain Management , Business Analytics",
+          "source": "https://dsuonline.com/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent with minimum 45% aggregate (40% SC/ST and OBC)",
+        "source": "https://dsuonline.com/online-bba/"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://dsuonline.com/online-bba/"
+      },
+      "examMode": {
+        "value": "Online examination",
+        "source": "https://dsuonline.com/online-bba/"
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "eligibility (UG programmes)",
+      "ours": "Graduation with 50% marks from recognized university (university-level default)",
+      "official": "BCA/B.Com/BBA: 10+2 with minimum 45% (40% SC/ST/OBC)",
+      "source": "https://dsuonline.com/online-bba/"
+    }
+  ],
+  "notes": "robots.txt explicitly allows ClaudeBot, Claude-SearchBot and Claude-User. The 'Our Story in Numbers' and placement-page counters (learners assisted, hiring partners, highest package) render via script and printed no numbers, so none were recorded. The placements page 'Recent Success Stories' are attributed to B.Tech CSE students, which is not an online programme DSU lists, so they were not used. Fees appear on every programme page and were not recorded.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 61,
+  "copy": {
+    "intro": "Dayananda Sagar University was created by a Karnataka State Act in 2014, though the Dayananda Sagar Institutions go back to the 1960s. The Bengaluru university holds NAAC A+. Online learners mix pre-recorded content with weekend live sessions and get 24x7 chat support.",
+    "usps": "MBA learners pick one major and one minor from eight electives, and the university lets you pursue two online programmes at once. Online learners also visit campus for milestone events.",
+    "learning": "Courses follow four parts: e-tutorials, e-content, forums and assessment. Quizzes and assignments run throughout, with automated feedback on the LMS.",
+    "career": "DSU says a dedicated placement cell helps with applications and interview preparation. Workshops on resume building and personal branding, a Professional Enhancement Programme and personalised mentoring sit alongside it.",
+    "faculty": "Dr. Anupama G directs the CDOE, and Dr. Vinitha G. Nair coordinates the online MBA."
+  }
+}

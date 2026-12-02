@@ -1,0 +1,213 @@
+{
+  "id": "noida-international-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://niu.edu.in/",
+  "onlinePortal": "https://niuonline.edu.in/",
+  "portalOfficialEvidence": "Portal footer gives the Noida International University address and '© Copyright 2025 - All Rights Reserved NIU'; officialUrl in lib/data.ts and the 16 Nov and 28 Nov verify sheets use it; mandatory disclosures (NAAC certificate, UGC-DEB public notices) are hosted on it.",
+  "established": {
+    "value": "2010 (U.P. Legislature Act No. 27 of 2010)",
+    "source": "https://niu.edu.in/"
+  },
+  "type": {
+    "value": "State private university (UP Act; recognised under Section 2(f) of the UGC Act; sponsored by Maruti Educational Trust)",
+    "source": "https://niu.edu.in/"
+  },
+  "campus": {
+    "city": "Greater Noida (Sector-17A, Yamuna Expressway, Gautam Budh Nagar)",
+    "state": "Uttar Pradesh",
+    "source": "https://niuonline.edu.in/"
+  },
+  "leadership": [
+    {
+      "name": "Prof. (Dr.) Vikram Singh",
+      "designation": "Chancellor (retired DGP, Uttar Pradesh)",
+      "source": "https://niu.edu.in/leadership/"
+    },
+    {
+      "name": "Prof. (Dr.) Uma Bhardwaj",
+      "designation": "Vice-Chancellor",
+      "source": "https://niu.edu.in/leadership/"
+    },
+    {
+      "name": "Dr. Mukesh Parashar",
+      "designation": "Registrar",
+      "source": "https://niu.edu.in/leadership/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Interactive live lectures with peers and instructors.",
+      "excerpt": "Engage in live, dynamic sessions that foster real-time collaboration",
+      "source": "https://niuonline.edu.in/programme-detail/mba/"
+    },
+    {
+      "claim": "LMS resources: live sessions, tutorials, quick learning book, FAQs, web resources, discussion forums, e-books, practice assignments, doubt-clearing sessions.",
+      "excerpt": "Doubts Clearing Session",
+      "source": "https://niuonline.edu.in/course-conduction/"
+    },
+    {
+      "claim": "Login credentials linked to the LMS are given on provisional registration.",
+      "excerpt": "Login Credentials of Student My Account linked to LMS",
+      "source": "https://niuonline.edu.in/course-conduction/"
+    },
+    {
+      "claim": "Term-end online exams by slot booking: learner picks date, slot and subject within a 15-day window, three slots a day.",
+      "excerpt": "flexibility of 15 days to choose his/her own calendar",
+      "source": "https://niuonline.edu.in/assessments/"
+    },
+    {
+      "claim": "Assessment split: 30% internal (two MCQ assignments per subject), 70% term-end exam of 2.5 hours.",
+      "excerpt": "The weightage for Term end Online Examinations is 70%",
+      "source": "https://niuonline.edu.in/assessments/"
+    },
+    {
+      "claim": "Results declared within 45 days of the last exam in a cycle.",
+      "excerpt": "results are declared within 45 days",
+      "source": "https://niuonline.edu.in/assessments/"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Portal markets a 14-year legacy of the university.",
+      "excerpt": "Noida International University’s 14-year legacy",
+      "source": "https://niuonline.edu.in/programme-detail/mba/"
+    },
+    {
+      "claim": "NAAC A+ with 3.44 in the first cycle.",
+      "excerpt": "3.44 out of 4 with Grade A+ in its first NAAC accreditation cycle",
+      "source": "https://niu.edu.in/"
+    },
+    {
+      "claim": "MBA is a dual-specialisation programme with ten specialisations including Agri Business and Hospital & Health Care.",
+      "excerpt": "MBA – Dual Specialization",
+      "source": "https://niuonline.edu.in/"
+    },
+    {
+      "claim": "MBA includes SPSS training, a summer internship project and a dissertation with viva voce.",
+      "excerpt": "Summer Internship Project",
+      "source": "https://niuonline.edu.in/programme-detail/mba/"
+    },
+    {
+      "claim": "Portal says online degrees carry the same recognition as on-campus degrees, and links the UGC equivalence notice.",
+      "excerpt": "Equal to On-Campus Degrees",
+      "source": "https://niuonline.edu.in/programme-detail/mba/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "UGC Entitled; DEB public notices on the portal",
+      "source": "https://niuonline.edu.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A+, 3.44, first cycle",
+      "source": "https://niu.edu.in/",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://niuonline.edu.in/programme-detail/mba/",
+      "highlights": [
+        {
+          "claim": "Ten specialisations: Finance, IT, Marketing, Business Analytics, Production & Operations, Retail, HRM, Hospital & Health Care, International Business, Agri Business; two groups chosen (dual).",
+          "excerpt": "Specialization Group1- ELECTIVE 1*",
+          "source": "https://niuonline.edu.in/programme-detail/mba/"
+        },
+        {
+          "claim": "Case studies and experiential learning.",
+          "excerpt": "practical business insights, case studies, and experiential learning",
+          "source": "https://niuonline.edu.in/programme-detail/mba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Management Concepts & OB, Managerial Economics, Accounting for Managers, Business Communication, Business Statistics, Computer Application for Business.",
+          "source": "https://niuonline.edu.in/programme-detail/mba/"
+        },
+        {
+          "claim": "Sem 2: Financial Management, International Business Environment, Production & Operations, Business Research Method, MIS, Business Ethics & CSR, SPSS Training.",
+          "source": "https://niuonline.edu.in/programme-detail/mba/"
+        },
+        {
+          "claim": "Sem 3-4: Strategic Management, Legal Aspects, Entrepreneurship Development, Digital Marketing & E-Commerce, electives, Summer Internship Project, Dissertation & Viva Voce.",
+          "source": "https://niuonline.edu.in/programme-detail/mba/"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree (any discipline) or equivalent; no percentage printed.",
+        "source": "https://niuonline.edu.in/programme-detail/mba/"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://niuonline.edu.in/"
+      },
+      "examMode": {
+        "value": "Term-end online exams, slot-booked; 30% internal, 70% TEE",
+        "source": "https://niuonline.edu.in/assessments/"
+      },
+      "careerSupport": [],
+      "copy": "Noida International University's online MBA is a two-year, dual-specialisation programme, so learners choose two groups from ten specialisations. Early semesters cover Managerial Economics, Accounting for Managers and Business Statistics, with SPSS Training in semester two. The final year adds a Summer Internship Project and a Dissertation & Viva Voce."
+    },
+    "MCA": {
+      "pageUrl": "https://niuonline.edu.in/programme-detail/mca/",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "BCA / B.Sc. (CS or IT) / any graduation with CS for three years, or with Mathematics/Statistics/Business Maths at graduation or 10+2; page also prints 'Bachelor's degree (any discipline) or equivalent'.",
+        "source": "https://niuonline.edu.in/programme-detail/mca/"
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": "Term-end online exams, slot-booked",
+        "source": "https://niuonline.edu.in/assessments/"
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://niuonline.edu.in/programme-detail/bba/",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Completed 10+2 examination (homepage tile: 10+2 in any stream from a recognised board).",
+        "source": "https://niuonline.edu.in/programme-detail/bba/"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://niuonline.edu.in/"
+      },
+      "examMode": {
+        "value": "Term-end online exams, slot-booked",
+        "source": "https://niuonline.edu.in/assessments/"
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "MBA eligibility",
+      "ours": "Graduation with 50% marks",
+      "official": "Bachelor's degree (any discipline) or equivalent; no percentage",
+      "source": "https://niuonline.edu.in/programme-detail/mba/"
+    }
+  ],
+  "notes": "Portal has no career-services or placement section; main-site placement content is campus-wide and was not recorded. No faculty names on the portal (a course-coordinator PDF exists, not read). Main-site leadership page also contains biographies of other universities' officials (e.g. Pokhara University VC), so only Chancellor, VC and Registrar labels were used. Portal also offers BCA, BCom (Hons.) and MA-IR, not in our programs array. Fees seen but not recorded (D4 track covers them).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 26,
+  "copy": {
+    "intro": "Noida International University was set up in 2010 under a U.P. Legislature Act and sits on the Yamuna Expressway in Greater Noida. It is a state private university sponsored by Maruti Educational Trust. Online learners get live lectures and a full set of LMS resources, and they book term-end exams by slot.",
+    "usps": "NIU holds NAAC A+ with a score of 3.44 from its first cycle. Its dual-specialisation MBA offers ten specialisations, including Agri Business and Hospital & Health Care.",
+    "learning": "Learners pick the date, slot and subject for term-end exams within a 15-day window. Marks split 30% internal and 70% term-end exam, and results come out within 45 days of the last exam in a cycle.",
+    "career": null,
+    "faculty": "Prof. (Dr.) Vikram Singh is Chancellor, Prof. (Dr.) Uma Bhardwaj is Vice-Chancellor and Dr. Mukesh Parashar is Registrar."
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "id": "iift-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.iift.ac.in/",
+  "onlinePortal": "https://www.iift.ac.in/programme/mba-international-business-online",
+  "portalOfficialEvidence": "No separate portal: the online MBA (IB) page sits on IIFT's own domain and is linked from the main navigation as 'MBA in International Business (Online)', run by the Centre for Distance and Online Education (CDOE).",
+  "established": {
+    "value": "1963, as an autonomous body under the Ministry of Commerce & Industry; Deemed to be University in 2002",
+    "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+  },
+  "type": {
+    "value": "Deemed to be University; autonomous body under the Ministry of Commerce & Industry, Government of India",
+    "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+  },
+  "campus": {
+    "city": "New Delhi (B-21, Qutab Institutional Area); also Kolkata, Kakinada and GIFT City",
+    "state": "Delhi",
+    "source": "https://www.iift.ac.in/programme/mba-international-business-online"
+  },
+  "leadership": [
+    {
+      "name": "Prof. (Dr.) Rakesh Mohan Joshi",
+      "designation": "Vice Chancellor",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "name": "Dr. Ram Singh",
+      "designation": "Head, Centre for Distance and Online Education (CDOE)",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "name": "Dr. K. Rangarajan",
+      "designation": "Head, Kolkata Campus",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "name": "Dr. V. Raveendra Saradhi",
+      "designation": "Head, Kakinada Campus",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "name": "Dr. Asheesh Pandey",
+      "designation": "Head, GIFT City Campus",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Ram Singh",
+      "designation": "Professor; Head (CDOE)",
+      "qualification": "not stated",
+      "area": "not stated",
+      "programme": "MBA",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "name": "Ashim Raj Singla",
+      "designation": "Professor",
+      "qualification": "not stated",
+      "area": "not stated",
+      "programme": "MBA",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "name": "Basanta K. Sahu",
+      "designation": "Professor",
+      "qualification": "not stated",
+      "area": "not stated",
+      "programme": "MBA",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "name": "Ranajoy Bhattacharyya",
+      "designation": "Professor",
+      "qualification": "not stated",
+      "area": "not stated",
+      "programme": "MBA",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "name": "Bibek Ray Chaudhuri",
+      "designation": "Professor",
+      "qualification": "not stated",
+      "area": "not stated",
+      "programme": "MBA",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Interactive online sessions, live industry seminars and guest lectures from business leaders.",
+      "excerpt": "interactive online sessions, live industry seminars, guest lectures from business leaders",
+      "source": "https://www.iift.ac.in/programme/mba-international-business-online"
+    },
+    {
+      "claim": "Classes run online every weekend (Saturdays and Sundays), 09:00 to 18:00 IST.",
+      "excerpt": "Classes are scheduled from 09:00 Hrs. (IST) to 18:00 Hrs. (IST) online",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "claim": "Case studies, simulations and collaborative projects; peer learning in a diverse cohort.",
+      "excerpt": "real-life case studies, simulations, and collaborative projects",
+      "source": "https://www.iift.ac.in/programme/mba-international-business-online"
+    },
+    {
+      "claim": "Curriculum includes industry and chamber visits, a port visit, a foreign language course and seminar papers.",
+      "excerpt": "gather hands-on experience in trade and logistics by visiting",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "claim": "CDOE (est. 2021) combines study material, interactive sessions and continuous assessment.",
+      "excerpt": "quality study material, interactive sessions, and continuous assessment",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "claim": "In-house Campus360 platform supports faculty and student functions, including elective selection.",
+      "excerpt": "fully integrated in-house developed platform, named Campus360",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "The programme page says the MBA equips graduates for leadership roles in trade and global business.",
+      "excerpt": "Equips graduates for leadership roles in trade, global business",
+      "kind": "service",
+      "source": "https://www.iift.ac.in/programme/mba-international-business-online"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Specialist in international business: trade finance, global marketing, export-import documentation, logistics and regulation.",
+      "excerpt": "trade finance, global marketing, export-import documentation, logistics",
+      "source": "https://www.iift.ac.in/programme/mba-international-business-online"
+    },
+    {
+      "claim": "The prospectus says NAAC recognised IIFT as a Grade A+ institution.",
+      "excerpt": "recognized IIFT as Grade \"A+\" institution in 2024",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "claim": "Campuses in Delhi, Kolkata, Kakinada and GIFT City.",
+      "excerpt": "IIFT's presence spans across Delhi, Kolkata, Kakinada, and GIFT City",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "claim": "Designed for working professionals; no career break needed.",
+      "excerpt": "without taking a career break",
+      "source": "https://www.iift.ac.in/programme/mba-international-business-online"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+ (2024)",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Online MBA (International Business); Aug 2026 DEB list shows MBA (International Business) for IIFT",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.iift.ac.in/programme/mba-international-business-online",
+      "highlights": [
+        {
+          "claim": "Two-year MBA (International Business) for working professionals, from three years' experience to senior executives.",
+          "excerpt": "from those with three years' experience to mid- and senior-level executives",
+          "source": "https://www.iift.ac.in/programme/mba-international-business-online"
+        },
+        {
+          "claim": "Year two specialisation choice: Finance, Trade, Marketing, Strategy, HR, IT and Economics.",
+          "excerpt": "choose from Finance, Trade, Marketing, Strategy, HR, IT, and Economics",
+          "source": "https://www.iift.ac.in/programme/mba-international-business-online"
+        },
+        {
+          "claim": "International case studies and cross-border trade practices throughout.",
+          "excerpt": "international case studies, cross-border trade practices",
+          "source": "https://www.iift.ac.in/programme/mba-international-business-online"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester I: Fundamentals of Management, MIS, Business Statistics, Accounting for Managers, Microeconomics, Marketing Management, International Trade Operations & Documentation, Corporate Finance, Industry Visit.",
+          "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+        },
+        {
+          "claim": "Semester II: Business Research Methods, Macroeconomics, International Marketing, International Trade Logistics & Sourcing, IT Applications, Operations Research, International Business Strategy, Supply Chain Management, Foreign Language, Chamber Visit, Viva, Seminar Paper.",
+          "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+        },
+        {
+          "claim": "Semesters III-IV: Operations Management, Strategic Management, Economic Environment, International Financial Management, International Economics, ten electives, Port Visit, Viva and Research Project. Structure subject to revision.",
+          "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+        }
+      ],
+      "eligibility": {
+        "value": "Recognised bachelor's degree of at least 3 years with minimum 50% (45% SC/ST/PWD); minimum one year of work experience; no age limit; faculty committee shortlists on qualifications and work experience",
+        "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+      },
+      "duration": {
+        "value": "Two years, four semesters",
+        "source": "https://www.iift.ac.in/programme/mba-international-business-online"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": "IIFT's two-year MBA (International Business) is aimed at professionals from three years' experience up to senior executives. Year one covers management, trade operations and international marketing, and year two adds a specialisation in Finance, Trade, Marketing, Strategy, HR, IT or Economics."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "eligibility",
+      "ours": "Graduation with 50% marks from recognized university",
+      "official": "Also requires minimum one year of work experience; open to working professionals and self-employed",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "field": "examMode",
+      "ours": "Online",
+      "official": "NOT FOUND (exam mode not stated)",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "field": "tagline 'NIRF #17 Management' / nirfMgt 17",
+      "ours": "17",
+      "official": "Prospectus VC message says 15th in NIRF 2024 (category not stated); nirfindia.org 403, so 2025 not checked",
+      "source": "https://www.iift.ac.in/uploads/manage-files/2025/11/mbaibonline2025-2027-final-04112025.pdf"
+    },
+    {
+      "field": "programDetails.MBA.specs",
+      "ours": "International Business only",
+      "official": "MBA (IB) with year-two specialisations in Finance, Trade, Marketing, Strategy, HR, IT, Economics",
+      "source": "https://www.iift.ac.in/programme/mba-international-business-online"
+    },
+    {
+      "field": "programDetails.MBA.topCompanies / avgSalary",
+      "ours": "TCS, Infosys, Wipro, HDFC Bank; Rs 4L-12L",
+      "official": "NOT FOUND: no recruiter list or salary for the online MBA",
+      "source": "https://www.iift.ac.in/programme/mba-international-business-online"
+    }
+  ],
+  "notes": "The prospectus faculty list is institute-wide; it does not say which professors teach the online MBA or their areas, so areas are 'not stated'. The prospectus file is the 2025-27 edition (uploaded Nov 2025); the site home now advertises 2027-29 campus MBA admissions. The prospectus also mentions an Executive PGDM (Online) from CDOE. Regulator checks: NAAC via audits/naac-audit-2026-11-19.md (A+, c3, 3.27, 15-12-2023; the prospectus says 2024); DEB via audits/ugc-deb-2026-08/main.json. Fees in the prospectus were not recorded (out of scope).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 41,
+  "copy": {
+    "intro": "IIFT began in 1963 as an autonomous body under the Ministry of Commerce & Industry and became a deemed university in 2002. Its online MBA in International Business is built for working professionals, with classes every weekend.",
+    "usps": "IIFT's case rests on its international business focus, covering trade finance, export-import documentation and logistics. The prospectus says NAAC recognised it as a Grade A+ institution, and it has campuses in Delhi, Kolkata, Kakinada and GIFT City.",
+    "learning": "Online classes run on Saturdays and Sundays, 09:00 to 18:00 IST. The course also includes industry and chamber visits, a port visit and a foreign language course.",
+    "career": null,
+    "faculty": "Prof. (Dr.) Rakesh Mohan Joshi is Vice Chancellor, and Dr. Ram Singh heads the Centre for Distance and Online Education."
+  }
+}

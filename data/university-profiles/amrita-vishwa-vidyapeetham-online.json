@@ -1,0 +1,431 @@
+{
+  "id": "amrita-vishwa-vidyapeetham-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.amrita.edu/",
+  "onlinePortal": "https://onlineamrita.com/",
+  "portalOfficialEvidence": "Portal calls Amrita Vishwa Vidyapeetham its parent university, its consent text names Amrita Vishwa Vidyapeetham, and it lists Amrita School of Business and School of Computing deans as faculty. Existing verify sheet audits/verify/amrita-vishwa-vidyapeetham-online-mba-2026-11-28.md uses it as the official source. Main-domain link not re-checked today.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Private university (multi-disciplinary, research-intensive), per the university's About page",
+    "source": "https://www.amrita.edu/about/"
+  },
+  "campus": {
+    "city": null,
+    "state": null,
+    "source": "https://onlineamrita.com/"
+  },
+  "leadership": [],
+  "faculty": [
+    {
+      "name": "Prof. Raghu Raman",
+      "designation": "Dean, Amaravati Campus; Dean, School of Business (Amritapuri, Amaravati & Kochi)",
+      "qualification": "MBA, Ph.D",
+      "area": "Business",
+      "programme": "MBA",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "name": "Prof. Nava Subramaniam",
+      "designation": "Dean, School of Business, Coimbatore",
+      "qualification": "Ph.D",
+      "area": "Business",
+      "programme": "MBA",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "name": "Dr. Manoj P",
+      "designation": "Dean, School of Business, Bengaluru",
+      "qualification": "MBA, BE, MS, Ph.D",
+      "area": "Business",
+      "programme": "MBA",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "name": "Prof. Rajiv Prasad",
+      "designation": "Principal, School of Business, Kochi",
+      "qualification": "PGDRM, MBA, BA, Ph.D",
+      "area": "Business",
+      "programme": "MBA",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "name": "Dr. Viswanathan P. K.",
+      "designation": "Principal, School of Business, Amritapuri",
+      "qualification": "Ph.D",
+      "area": "Business",
+      "programme": "MBA",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "name": "Dr. Ajith Sundaram",
+      "designation": "Assistant Professor (Selection Grade), School of Business, Kochi; Program Coordinator, Amrita Online MBA",
+      "qualification": "MBA, MS, B-Tech, Ph.D",
+      "area": "Business",
+      "programme": "MBA",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "name": "Dr. Prema Nedungadi",
+      "designation": "Associate Dean, School of Computing, Amritapuri; Director, AmritaCREATE",
+      "qualification": "Ph.D",
+      "area": "Computing",
+      "programme": "centre",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "name": "Dr. Jyothisha J. Nair",
+      "designation": "Vice Principal & HoS, Professor, School of Computing, Amritapuri",
+      "qualification": "B-Tech, M.Tech, Ph.D",
+      "area": "Computing",
+      "programme": "centre",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "name": "Dr. Swaminathan J",
+      "designation": "Associate Professor; Chairperson, Department of CSE and AI, School of Computing, Amritapuri",
+      "qualification": "M.Tech., Ph.D",
+      "area": "Computing",
+      "programme": "centre",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "name": "Dr. Manjusha Nair M.",
+      "designation": "Assistant Professor (Sl. Gd.), Vice Chair, CSA (Amrita Online CS programs)",
+      "qualification": "BSc, MCA, MSc, Ph.D",
+      "area": "Computer applications",
+      "programme": "centre",
+      "source": "https://onlineamrita.com/"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Real-time interactive live sessions are held on weekends.",
+      "excerpt": "Real-time Interactive LIVE sessions held on weekends",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "claim": "Structured e-learning content (video lectures, whitepapers, quizzes) for self-paced study.",
+      "excerpt": "Structured e-learning content (video lectures, whitepapers, quizzes etc.)",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "claim": "Exams are taken from home in a secure, proctored online environment.",
+      "excerpt": "Exams from your home but through a secure, proctored online environment.",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "claim": "LMS-based forums for collaborative interaction.",
+      "excerpt": "Engage through LMS-based forums for collaborative and flexible interaction.",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "claim": "One LMS brings together live classes, recorded content, assignments and forums.",
+      "excerpt": "brings together live classes, recorded content, assignments, and forums",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "claim": "Industry-driven case studies, industry sessions and projects.",
+      "excerpt": "industry-driven case studies, industry sessions, and projects",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "claim": "Regular guest lectures and masterclasses by global experts.",
+      "excerpt": "Regular guest lectures and masterclasses by global experts",
+      "source": "https://onlineamrita.com/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Career support includes mentoring, mock interviews and placement assistance.",
+      "excerpt": "Career support includes mentoring, mock interviews, and placement assistance",
+      "kind": "service",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "claim": "Soft skills, aptitude, reasoning, group discussion and interview handling training.",
+      "excerpt": "Soft Skills, Aptitude, Reasoning, Group Discussions & Handling Interview",
+      "kind": "service",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "claim": "Resume building, mock interviews, SWOT analysis and skill mapping.",
+      "excerpt": "SWOT Analaysis & Skill Mapping",
+      "kind": "service",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "claim": "Internship opportunities in various areas.",
+      "excerpt": "Internship opportunities in various areas to gain practical experience",
+      "kind": "service",
+      "source": "https://onlineamrita.com/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Learners across 50+ countries and 28 Indian states.",
+      "excerpt": "Trusted by online learners across 50+ countries & 28 Indian States",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "claim": "The university states 2000+ faculty members, including 800+ PhD-qualified professors.",
+      "excerpt": "2000+ faculty members, including 800+ PhD-qualified professors",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "claim": "Study abroad, student exchange and 3+1+X integrated master's pathways with universities in the USA and Europe.",
+      "excerpt": "3+1+X Integrated Master's Pathways for global higher education opportunities",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "claim": "Learn from PhD-qualified professors with decades of teaching experience, per the portal.",
+      "excerpt": "Learn from PhD-qualified professors with decades of teaching experience",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "claim": "Every MBA student takes AI for Business Management and Data-Driven Decision Making; no coding needed.",
+      "excerpt": "no prior coding experience required",
+      "source": "https://onlineamrita.com/program/online-mba/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++",
+      "source": "https://onlineamrita.com/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "UGC-entitled",
+      "source": "https://onlineamrita.com/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "AICTE-approved",
+      "source": "https://onlineamrita.com/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Grant Thornton (MBA Business Analytics, FinTech, ESG)",
+      "what": "industry",
+      "source": "https://onlineamrita.com/program/online-mba/"
+    },
+    {
+      "name": "GFTI",
+      "what": "industry",
+      "source": "https://onlineamrita.com/program/online-mba/"
+    },
+    {
+      "name": "Amrita Hospital (MBA Healthcare Management)",
+      "what": "industry",
+      "source": "https://onlineamrita.com/"
+    },
+    {
+      "name": "UC Davis, University of Barcelona, Oakland University, University of New Mexico, Institut Mines Telecom",
+      "what": "industry",
+      "source": "https://onlineamrita.com/program/online-mba/"
+    },
+    {
+      "name": "Oracle, NISM, NSE Academy (NCFM), Amazon (B.Com certifications)",
+      "what": "certification",
+      "source": "https://onlineamrita.com/program/bachelor-of-commerce-bcom-online/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://onlineamrita.com/program/online-mba/",
+      "highlights": [
+        {
+          "claim": "Specialisations listed: AI, Healthcare Management, Business Analytics, FinTech and ESG (last three with Grant Thornton), International Finance & Accounting, Operations, Human Resources, General Management.",
+          "excerpt": "Online MBA Business Analytics (with Grant Thornton)",
+          "source": "https://onlineamrita.com/program/online-mba/"
+        },
+        {
+          "claim": "Seven major-minor dual specialisation combinations across AI, Operations, Finance, HR and Marketing.",
+          "excerpt": "Choose from seven strategic major-minor combinations",
+          "source": "https://onlineamrita.com/program/online-mba/"
+        },
+        {
+          "claim": "Live weekend classes plus recorded lectures.",
+          "excerpt": "Study via live weekend classes and recorded lectures.",
+          "source": "https://onlineamrita.com/program/online-mba/"
+        },
+        {
+          "claim": "International university partners for global exposure.",
+          "excerpt": "Oakland University(USA), University of New Mexico (USA)",
+          "source": "https://onlineamrita.com/program/online-mba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Courses include Fundamentals of Management & OB, AI for Business Management, Design and System Thinking, Data Science for Management, Business Analytics and Business Modelling, Data-Driven Decision Making, Sustainability and Governance, Yoga - Integrated Wellbeing for Managers.",
+          "source": "https://onlineamrita.com/program/online-mba/"
+        }
+      ],
+      "eligibility": {
+        "value": "Passed 10+2 and a minimum 3-year undergraduate degree with at least 50% in UG; final-year students may apply with last completed semester results; work experience an added advantage",
+        "source": "https://onlineamrita.com/program/online-mba/"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://onlineamrita.com/program/online-mba/"
+      },
+      "examMode": {
+        "value": "Exams from home in a secure, proctored online environment (portal-wide statement)",
+        "source": "https://onlineamrita.com/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Career guidance and placement assistance for job search and interview preparation; outcomes depend on the individual.",
+          "excerpt": "Receive career guidance and placement assistance to support your job search",
+          "source": "https://onlineamrita.com/program/online-mba/"
+        }
+      ],
+      "copy": "Amrita's two-year online MBA offers Business Analytics, FinTech and ESG with Grant Thornton, and other specialisations include AI, Healthcare Management, Operations and Human Resources. Learners can also choose one of seven major-minor dual specialisation combinations. Classes are live on weekends, with recorded lectures alongside."
+    },
+    "MCA": {
+      "pageUrl": "https://onlineamrita.com/program/master-of-computer-applications/",
+      "highlights": [
+        {
+          "claim": "Specialisations: Artificial Intelligence, Cybersecurity & Artificial Intelligence, General.",
+          "excerpt": "Artificial Intelligence Cybersecurity & Artificial Intelligence General",
+          "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Minimum aggregate 50% in UG; 10+2 passed; mathematics at 10+2 or graduation level; final-year students may apply",
+        "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+      },
+      "duration": {
+        "value": "2 years (extendable to four)",
+        "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+      },
+      "examMode": {
+        "value": "Exams from home in a secure, proctored online environment (portal-wide statement)",
+        "source": "https://onlineamrita.com/"
+      },
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "https://onlineamrita.com/program/bachelor-of-commerce-bcom-online/",
+      "highlights": [
+        {
+          "claim": "B.Com in Taxation and Finance, integrated with CA subjects.",
+          "excerpt": "BCom in Taxation and Finance – Integrated with CA subjects",
+          "source": "https://onlineamrita.com/program/bachelor-of-commerce-bcom-online/"
+        },
+        {
+          "claim": "Industry certification training: Oracle E-Business Suite, NISM, NSE Academy NCFM, optional Amazon data analytics.",
+          "excerpt": "Oracle E-business suite Certifications for Finance",
+          "source": "https://onlineamrita.com/program/bachelor-of-commerce-bcom-online/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 with aggregate minimum 45%; 3-year diploma holders may apply",
+        "source": "https://onlineamrita.com/program/bachelor-of-commerce-bcom-online/"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://onlineamrita.com/program/bachelor-of-commerce-bcom-online/"
+      },
+      "examMode": {
+        "value": "Exams from home in a secure, proctored online environment (portal-wide statement)",
+        "source": "https://onlineamrita.com/"
+      },
+      "careerSupport": [],
+      "copy": "Taxation and Finance is the focus of the three-year online B.Com, which is integrated with CA subjects. Learners also get certification training in Oracle E-Business Suite, NISM and NSE Academy NCFM, with optional Amazon data analytics."
+    },
+    "BBA": {
+      "pageUrl": "https://onlineamrita.com/program/bachelor-of-business-administration/",
+      "highlights": [
+        {
+          "claim": "Specialisations: Data Analytics, Digital Marketing & Sales, Banking & FinTech, General Management, International Finance.",
+          "excerpt": "BBA Data Analytics BBA Digital Marketing & Sales BBA Banking & FinTech",
+          "source": "https://onlineamrita.com/program/bachelor-of-business-administration/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 with aggregate minimum 45%; 3-year diploma holders may apply",
+        "source": "https://onlineamrita.com/program/bachelor-of-business-administration/"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://onlineamrita.com/program/bachelor-of-business-administration/"
+      },
+      "examMode": {
+        "value": "Exams from home in a secure, proctored online environment (portal-wide statement)",
+        "source": "https://onlineamrita.com/"
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/",
+      "highlights": [
+        {
+          "claim": "Specialisations: AI and Data Science, General.",
+          "excerpt": "BCA Artificial Intelligence and Data Science BCA General",
+          "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 with aggregate minimum 45%; 3-year diploma holders may apply",
+        "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      },
+      "examMode": {
+        "value": "Exams from home in a secure, proctored online environment (portal-wide statement)",
+        "source": "https://onlineamrita.com/"
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://onlineamrita.com/program/master-of-commerce-mcom-online/",
+      "highlights": [
+        {
+          "claim": "M.Com in Finance & Systems.",
+          "excerpt": "MCom in Finance & Systems",
+          "source": "https://onlineamrita.com/program/master-of-commerce-mcom-online/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 plus a bachelor's degree (minimum 3 years) with aggregate minimum 50% in UG; final-year students may apply",
+        "source": "https://onlineamrita.com/program/master-of-commerce-mcom-online/"
+      },
+      "duration": {
+        "value": "2 years, flexible completion window of 2 to 4 years",
+        "source": "https://onlineamrita.com/program/master-of-commerce-mcom-online/"
+      },
+      "examMode": {
+        "value": "Exams from home in a secure, proctored online environment (portal-wide statement)",
+        "source": "https://onlineamrita.com/"
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [],
+  "notes": "Internal inconsistencies on the MBA page: says 'Four of the eleven MBA specialisations' are with industry partners, then 'Ten Industry-ready MBA specializations' and lists nine. Salary-growth figures differ by page (50% portal-wide; MBA 33.94%, MCA 40.05%, BBA 97.84%, BCA 74.08%, B.Com/M.Com 50%); all are survey-based university claims, not placement figures. Home page was JS-rendered (Obscura --obey-robots); programme pages read over http. Regulator checks: UGC-DEB MBA Online 2026-27 and NAAC A++ (cycle 3, declared 17-08-2021, over 5 years ago; no newer cycle found) per audits/verify/amrita-vishwa-vidyapeetham-online-mba-2026-11-28.md and audits/naac-audit-2026-11-19.md. Non-MBA DEB rows not checked. No leadership block found on the portal. Fees out of scope.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 49,
+  "copy": {
+    "intro": "Amrita Vishwa Vidyapeetham describes itself as a multi-disciplinary, research-intensive private university, and it holds NAAC A++ accreditation. Its online learners come from 50+ countries and 28 Indian states, and exams are taken from home in a proctored online setting.",
+    "usps": "The university states it has 2000+ faculty members, including 800+ PhD-qualified professors. Every MBA student takes AI for Business Management and Data-Driven Decision Making, with no coding needed.",
+    "learning": "Live interactive sessions run on weekends, and video lectures, whitepapers and quizzes support self-paced study. One LMS holds the live classes, recorded content, assignments and forums.",
+    "career": "Mentoring, mock interviews and placement assistance make up the career support, according to the university. Learners also get training in soft skills, aptitude, group discussion and interview handling, and internship opportunities are listed.",
+    "faculty": "Business school deans lead the faculty list, including Prof. Raghu Raman, Prof. Nava Subramaniam and Dr. Manoj P."
+  }
+}

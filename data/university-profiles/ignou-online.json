@@ -1,0 +1,394 @@
+{
+  "id": "ignou-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.ignou.ac.in/",
+  "onlinePortal": "https://ignouiop.samarth.edu.in/",
+  "portalOfficialEvidence": "www.ignou.ac.in links the IGNOU Online Admission Portal ignouiop.samarth.edu.in (recorded in audits/verify/ignou-online-mba-2026-11-28.md). Portal header reads 'Indira Gandhi National Open University'; programme codes end in OL (Online Mode). iop.ignouonline.ac.in is also linked but failed a TLS check and was not used.",
+  "established": {
+    "value": "1985, by an Act of Parliament (IGNOU Act)",
+    "source": "https://www.ignou.ac.in/"
+  },
+  "type": {
+    "value": "Central (national) open university established by Act of Parliament",
+    "source": "https://www.ignou.ac.in/"
+  },
+  "campus": {
+    "city": "Maidan Garhi, New Delhi",
+    "state": "Delhi",
+    "source": "https://www.ignou.ac.in/"
+  },
+  "leadership": [
+    {
+      "name": "Prof. Uma Kanjilal",
+      "designation": "Vice Chancellor",
+      "source": "https://www.ignou.ac.in/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Prof. Rajeev Kumar Shukla",
+      "designation": "Programme Coordinator, MBAOL",
+      "qualification": "not stated",
+      "area": "Management (School of Management Studies)",
+      "programme": "MBA",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6f5db5772cddf0f11bd46696112243d0528652930a76fee752719eb48ba3f1661671"
+    },
+    {
+      "name": "Dr Venkaitaiah Chittipaka",
+      "designation": "Programme Coordinator, MBAOL",
+      "qualification": "not stated",
+      "area": "Management (School of Management Studies)",
+      "programme": "MBA",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6f5db5772cddf0f11bd46696112243d0528652930a76fee752719eb48ba3f1661671"
+    },
+    {
+      "name": "Dr. Akshay Kumar",
+      "designation": "Programme Coordinator, MCAOL",
+      "qualification": "not stated",
+      "area": "School of Computer and Information Sciences",
+      "programme": "MCA",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670"
+    },
+    {
+      "name": "Dr. M.P. Mishra",
+      "designation": "Programme Coordinator, BCA (online)",
+      "qualification": "not stated",
+      "area": "School of Computer and Information Sciences",
+      "programme": "BCA",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=98be1f5bacea9d84bc4214c6db5ce884a20839db0abc9e96c52cba7bb67a12871838"
+    },
+    {
+      "name": "Prof. Subodh Kesharwani",
+      "designation": "Programme Coordinator, BCOMFOL",
+      "qualification": "not stated",
+      "area": "Commerce (School of Management Studies)",
+      "programme": "B.Com",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=f232808ab02670d01eea06d6065b33db5dec636feec29e3bc13bbf7c8c0efdf91865"
+    },
+    {
+      "name": "Prof. Rashmi Bansal",
+      "designation": "Programme Coordinator, BCOMFOL",
+      "qualification": "not stated",
+      "area": "Commerce (School of Management Studies)",
+      "programme": "B.Com",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=f232808ab02670d01eea06d6065b33db5dec636feec29e3bc13bbf7c8c0efdf91865"
+    },
+    {
+      "name": "Dr. Anupriya Pandey",
+      "designation": "Programme Coordinator, MCOMOL",
+      "qualification": "not stated",
+      "area": "Commerce (School of Management Studies)",
+      "programme": "M.Com",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6b87fb749f3c0fd5083cb23100bffb2f19b6e1668280277ac92b91ea94f4be7c1738"
+    },
+    {
+      "name": "Prof. Malati Mathur",
+      "designation": "Programme Coordinator, MEGOL (MA English)",
+      "qualification": "not stated",
+      "area": "School of Humanities",
+      "programme": "MA",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=cbf38dcedb2f969db724665f111b4cbd1a20163e0dc253dd73661b8aa76de0931680"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Credit system: one credit equals 30 hours of study across print material, audio, video, counselling sessions, teleconference and assignments.",
+      "excerpt": "Each credit in our system is equivalent to 30 hours of study",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+    },
+    {
+      "claim": "Multi-tier evaluation: self-assessment in each unit, tutor-marked assignments, practicals, term-end examination and project work.",
+      "excerpt": "IGNOU has a multi-tier system of evaluation",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+    },
+    {
+      "claim": "Assignment responses are compulsory before the term-end examination.",
+      "excerpt": "A learner has to write assignment responses compulsorily before taking term-end examination",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+    },
+    {
+      "claim": "University uses MOOCs on SWAYAM, SWAYAM PRABHA channels and e-Gyankosh; home page lists 268 courses on SWAYAM.",
+      "excerpt": "initiatives like MOOCs on SWAYAM, SWAYAM PRABHA channels, and e-Gyankosh",
+      "source": "https://www.ignou.ac.in/"
+    },
+    {
+      "claim": "Online-mode programmes (OL codes) are delivered online only; the ODL versions are on a separate admission portal.",
+      "excerpt": "MBAOL shall be delivered in Online Mode only.",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6f5db5772cddf0f11bd46696112243d0528652930a76fee752719eb48ba3f1661671"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Network of over 69 regional centres, 2,000+ learner support centres and 25 overseas study centres in 15 countries.",
+      "excerpt": "over 69 Regional Centres, 2,000+ Learner Support Centres",
+      "source": "https://www.ignou.ac.in/"
+    },
+    {
+      "claim": "Home page reports 325 programmes, including four-year UG and skill-based courses.",
+      "excerpt": "With 325 programmes",
+      "source": "https://www.ignou.ac.in/"
+    },
+    {
+      "claim": "Online MBA is offered pan-India and in selected countries outside India.",
+      "excerpt": "Offered across pan India and in selected Countries outside India",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6f5db5772cddf0f11bd46696112243d0528652930a76fee752719eb48ba3f1661671"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++ (home page)",
+      "source": "https://www.ignou.ac.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "MBAOL described as 'AICTE recognized' / 'AICTE approved Programme'",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6f5db5772cddf0f11bd46696112243d0528652930a76fee752719eb48ba3f1661671",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "SWAYAM / SWAYAM PRABHA (Government of India)",
+      "what": "LMS",
+      "source": "https://www.ignou.ac.in/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6f5db5772cddf0f11bd46696112243d0528652930a76fee752719eb48ba3f1661671",
+      "highlights": [
+        {
+          "claim": "PG degree designed for both fresh graduates and working people.",
+          "excerpt": "uniquely designed for both fresh graduates and the working personnel",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6f5db5772cddf0f11bd46696112243d0528652930a76fee752719eb48ba3f1661671"
+        },
+        {
+          "claim": "Contemporary curriculum and latest study material, flexible learning.",
+          "excerpt": "Contemporary curriculum and latest study material",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6f5db5772cddf0f11bd46696112243d0528652930a76fee752719eb48ba3f1661671"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Four semesters of seven courses each. Semesters 1-2: MMPC-001 to MMPC-014 (management functions, HRM, accounting, marketing, financial management, strategy, business law etc.).",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6f5db5772cddf0f11bd46696112243d0528652930a76fee752719eb48ba3f1661671"
+        },
+        {
+          "claim": "Semesters 3-4 core: research methodology, international business, advanced strategic management, entrepreneurship, TQM, business ethics and CSR, plus a project course (MMPP-001, two-course equivalent); four then three courses from one specialisation.",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6f5db5772cddf0f11bd46696112243d0528652930a76fee752719eb48ba3f1661671"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree of minimum 3 years with at least 50% marks (45% reserved category)",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6f5db5772cddf0f11bd46696112243d0528652930a76fee752719eb48ba3f1661671"
+      },
+      "duration": {
+        "value": "2 years; medium English",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6f5db5772cddf0f11bd46696112243d0528652930a76fee752719eb48ba3f1661671"
+      },
+      "examMode": {
+        "value": "Assignments plus term-end examination (university-wide FAQ); the detail page does not say whether term-end exams are online-proctored",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+      },
+      "careerSupport": [],
+      "copy": "IGNOU's online MBA is a PG degree designed by management experts for fresh graduates and working people. It runs four semesters of seven courses each, and the second year adds a project course and courses from one specialisation."
+    },
+    "MCA": {
+      "pageUrl": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670",
+      "highlights": [
+        {
+          "claim": "Prepares graduates for software industry and academic careers, with theory and application-oriented courses.",
+          "excerpt": "prepare graduate students for productive careers in software industry and academia",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester-based: year one covers core computer science theory and practical skills; year two covers advanced courses and project work. Category-2 entrants take two extra first-semester courses (MCS-201, MCS-208).",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670"
+        }
+      ],
+      "eligibility": {
+        "value": "Category 1: BCA or bachelor's in Computer Science Engineering or equivalent. Category 2: B.Sc./B.Com./B.A. with Mathematics at 10+2 or graduation level",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670"
+      },
+      "examMode": {
+        "value": "Assignments plus term-end examination (university-wide FAQ)",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+      },
+      "careerSupport": [],
+      "copy": "IGNOU aims its online MCA at graduates heading for software industry and academic careers. Year one covers core computer science theory and practical skills, and year two moves to advanced courses and project work."
+    },
+    "B.Com": {
+      "pageUrl": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=f232808ab02670d01eea06d6065b33db5dec636feec29e3bc13bbf7c8c0efdf91865",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent from a recognised institution",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=f232808ab02670d01eea06d6065b33db5dec636feec29e3bc13bbf7c8c0efdf91865"
+      },
+      "duration": {
+        "value": "3 years (BCOMFOL)",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=f232808ab02670d01eea06d6065b33db5dec636feec29e3bc13bbf7c8c0efdf91865"
+      },
+      "examMode": {
+        "value": "Assignments plus term-end examination (university-wide FAQ)",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=98be1f5bacea9d84bc4214c6db5ce884a20839db0abc9e96c52cba7bb67a12871838",
+      "highlights": [
+        {
+          "claim": "Entry route to computing for 10+2 students, leading to MCA or entry-level IT/ITES jobs.",
+          "excerpt": "open a channel of admission for computing courses",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=98be1f5bacea9d84bc4214c6db5ce884a20839db0abc9e96c52cba7bb67a12871838"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent, or a pass in Diploma in Commercial Practice or equivalent",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=98be1f5bacea9d84bc4214c6db5ce884a20839db0abc9e96c52cba7bb67a12871838"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=98be1f5bacea9d84bc4214c6db5ce884a20839db0abc9e96c52cba7bb67a12871838"
+      },
+      "examMode": {
+        "value": "Assignments plus term-end examination (university-wide FAQ)",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+      },
+      "careerSupport": []
+    },
+    "BA": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+      "highlights": [
+        {
+          "claim": "Online MA options listed: Gandhi and Peace Studies, Hindi, Journalism and Mass Communication, Distance Education, English, Journalism and Digital Media, Rural Development, Sanskrit, Sustainability Science, Translation Studies.",
+          "excerpt": "MEGOL : Master of Arts(English)",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes"
+        },
+        {
+          "claim": "MA English allows exit with a PG Diploma in English after 32 credits.",
+          "excerpt": "exit with a PG Diploma in English after completing 32 credit",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=cbf38dcedb2f969db724665f111b4cbd1a20163e0dc253dd73661b8aa76de0931680"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "MA English covers English and American literatures plus Canadian, Australian and Indian English literature, modular with two compulsory first-year courses.",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=cbf38dcedb2f969db724665f111b4cbd1a20163e0dc253dd73661b8aa76de0931680"
+        }
+      ],
+      "eligibility": {
+        "value": "MA English: bachelor's degree or higher from a recognised university",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=cbf38dcedb2f969db724665f111b4cbd1a20163e0dc253dd73661b8aa76de0931680"
+      },
+      "duration": {
+        "value": "2 years (all online MA programmes listed)",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes"
+      },
+      "examMode": {
+        "value": "Assignments plus term-end examination (university-wide FAQ)",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+      },
+      "careerSupport": [],
+      "copy": "IGNOU lists online MA options including English, Hindi, Sanskrit, Rural Development and Translation Studies. MA English covers English and American literatures plus Canadian, Australian and Indian English writing, and students can exit with a PG Diploma after 32 credits."
+    },
+    "M.Com": {
+      "pageUrl": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6b87fb749f3c0fd5083cb23100bffb2f19b6e1668280277ac92b91ea94f4be7c1738",
+      "highlights": [
+        {
+          "claim": "Long-running programme from the commerce discipline (SOMS) building conceptual and analytical skills for business operations; medium English and Hindi.",
+          "excerpt": "developed more than a decade ago",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6b87fb749f3c0fd5083cb23100bffb2f19b6e1668280277ac92b91ea94f4be7c1738"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Any graduate or equivalent from a recognised university",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6b87fb749f3c0fd5083cb23100bffb2f19b6e1668280277ac92b91ea94f4be7c1738"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6b87fb749f3c0fd5083cb23100bffb2f19b6e1668280277ac92b91ea94f4be7c1738"
+      },
+      "examMode": {
+        "value": "Assignments plus term-end examination (university-wide FAQ)",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://iop.ignouonline.ac.in",
+      "reason": "TLS certificate check failed (not a robots block; not used)"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "programs 'BA' and programDetails.BA.specs ['Social Work', 'Community Development']",
+      "ours": "Online BA",
+      "official": "No online BA in the online programme list; the nearest is BSWGOL Bachelor of Social Work (3 years)",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes"
+    },
+    {
+      "field": "description '67+ regional centres'",
+      "ours": "67+",
+      "official": "over 69 Regional Centres",
+      "source": "https://www.ignou.ac.in/"
+    },
+    {
+      "field": "description 'world's largest open university'",
+      "ours": "world's largest open university",
+      "official": "NOT FOUND on the pages read today",
+      "source": "https://www.ignou.ac.in/"
+    },
+    {
+      "field": "programDetails.*.topCompanies / avgSalary",
+      "ours": "e.g. MBA: TCS, Infosys, Wipro, HDFC Bank ... Rs 4L-12L",
+      "official": "NOT FOUND: no recruiter list, salary or placement service on the online programme pages",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6f5db5772cddf0f11bd46696112243d0528652930a76fee752719eb48ba3f1661671"
+    },
+    {
+      "field": "programDetails.MBA.specs",
+      "ours": "Financial, Marketing, Human Resource, Operations, Services Management",
+      "official": "Detail page says 'Four courses from any one of the specialization' but the text extract names only Human Resource Management and Marketing Management as course titles; full specialisation list not printed in the text read",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6f5db5772cddf0f11bd46696112243d0528652930a76fee752719eb48ba3f1661671"
+    }
+  ],
+  "notes": "NAAC: naac.gov.in xlsx (via audits/naac-audit-2026-11-19.md) shows A++, cycle 1, CGPA 3.56, declared 08-01-2021, flagged POSSIBLY LAPSED (more than 5 years, no newer cycle found). The grade matches the home page, but the validity is doubtful. No career or placement service is described on the online portal. Fees appear on every programme page and were not recorded (out of scope). Coordinator emails and phones on the pages were deliberately not recorded.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 52,
+  "copy": {
+    "intro": "Set up in 1985 by an Act of Parliament, IGNOU is a central open university headquartered at Maidan Garhi in New Delhi. Its online-mode programmes are delivered fully online, separate from the ODL versions on another admission portal.",
+    "usps": "Scale is IGNOU's headline: the university states over 69 regional centres, 2,000+ learner support centres and 25 overseas study centres in 15 countries. The home page reports 325 programmes, and the online MBA is offered pan-India and in selected countries.",
+    "learning": "IGNOU uses a credit system in which one credit equals 30 hours of study. Evaluation has several tiers, and assignment responses must go in before the term-end examination.",
+    "career": null,
+    "faculty": "Prof. Uma Kanjilal is Vice Chancellor, and each online programme has its own programme coordinators, listed below."
+  }
+}

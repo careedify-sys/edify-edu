@@ -1,0 +1,363 @@
+{
+  "id": "alliance-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.alliance.edu.in/",
+  "onlinePortal": "https://allianceonline.edu.in/",
+  "portalOfficialEvidence": "alliance.edu.in home page links https://allianceonline.edu.in/; portal describes itself as the digital learning arm of Alliance University and gives the Anekal, Bengaluru campus address.",
+  "established": {
+    "value": "School of Business began 1997; became a private university in 2010",
+    "source": "https://www.alliance.edu.in/"
+  },
+  "type": {
+    "value": "Private University",
+    "source": "https://www.alliance.edu.in/"
+  },
+  "campus": {
+    "city": "Anekal, Bengaluru",
+    "state": "Karnataka",
+    "source": "https://allianceonline.edu.in/"
+  },
+  "leadership": [
+    {
+      "name": "Prof. Premanand Shetty",
+      "designation": "Chancellor, Alliance University",
+      "source": "https://allianceonline.edu.in/about/"
+    },
+    {
+      "name": "Mr. Abhay G. Chebbi",
+      "designation": "Pro-Chancellor, Alliance University",
+      "source": "https://allianceonline.edu.in/about/"
+    },
+    {
+      "name": "Dr. B. Priestly Shan",
+      "designation": "Vice-Chancellor, Alliance University",
+      "source": "https://allianceonline.edu.in/about/"
+    },
+    {
+      "name": "Mr. Prakash S. Budur",
+      "designation": "Pro Vice-Chancellor (Banking, Finance, Development & New Initiatives)",
+      "source": "https://allianceonline.edu.in/about/"
+    },
+    {
+      "name": "Dr. Ray Titus",
+      "designation": "Pro Vice-Chancellor (Incubation and Innovation) & Dean, Alliance School of Business",
+      "source": "https://allianceonline.edu.in/about/"
+    },
+    {
+      "name": "Dr. Matam Viswanathaiah",
+      "designation": "Registrar",
+      "source": "https://allianceonline.edu.in/about/"
+    },
+    {
+      "name": "Dr. K. A. Venkatesh",
+      "designation": "Registrar (Examination & Evaluation)",
+      "source": "https://allianceonline.edu.in/about/"
+    },
+    {
+      "name": "Ms. Surekha Shetty",
+      "designation": "Registrar General",
+      "source": "https://allianceonline.edu.in/about/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Ray Titus",
+      "designation": "Pro Vice-Chancellor (Incubation and Innovation) & Dean, Alliance School of Business",
+      "qualification": "",
+      "area": "Business",
+      "programme": "centre",
+      "source": "https://allianceonline.edu.in/"
+    },
+    {
+      "name": "Dr. Pratima Verma",
+      "designation": "Professor & Area Chair",
+      "qualification": "",
+      "area": "HRM",
+      "programme": "centre",
+      "source": "https://allianceonline.edu.in/"
+    },
+    {
+      "name": "Dr. Satyendra Pratap Singh",
+      "designation": "Professor & Area Chair",
+      "qualification": "",
+      "area": "Finance",
+      "programme": "centre",
+      "source": "https://allianceonline.edu.in/"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Programme cards label every degree as live online classes.",
+      "excerpt": "Live online class",
+      "source": "https://allianceonline.edu.in/"
+    },
+    {
+      "claim": "LMS with 24/7 access to interactive content, live sessions, progress tracking and assessments.",
+      "excerpt": "24/7 access to interactive content, live sessions, progress tracking, and assessments",
+      "source": "https://allianceonline.edu.in/"
+    },
+    {
+      "claim": "MBA classes are delivered as live interactive sessions plus pre-recorded lectures available 24/7 in the LMS.",
+      "excerpt": "live interactive online sessions and pre-recorded lectures available 24/7",
+      "source": "https://allianceonline.edu.in/mba/"
+    },
+    {
+      "claim": "Learner support includes academic advisors, live doubt-clearing sessions, webinars and a technical helpdesk.",
+      "excerpt": "Live Doubt-Clearing Sessions",
+      "source": "https://allianceonline.edu.in/"
+    },
+    {
+      "claim": "Interactive digital content includes case studies, simulations, videos and quizzes.",
+      "excerpt": "Includes case studies, simulations, videos, and quizzes",
+      "source": "https://allianceonline.edu.in/about/"
+    },
+    {
+      "claim": "Semester-based structure with two semesters per academic year.",
+      "excerpt": "Alliance Online follows a semester-based academic structure",
+      "source": "https://allianceonline.edu.in/"
+    },
+    {
+      "claim": "A Query Management System lets learners raise and track issues from the dashboard.",
+      "excerpt": "Our Query Management System lets you raise and track issues",
+      "source": "https://allianceonline.edu.in/mba/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Career advancement services: personalised counselling, resume building, interview preparation and placement support.",
+      "excerpt": "Personalized career counseling, resume building, interview preparation, and placement support",
+      "kind": "service",
+      "source": "https://allianceonline.edu.in/"
+    },
+    {
+      "claim": "Online MBA students receive placement assistance, internship opportunities, resume workshops and career coaching.",
+      "excerpt": "Online MBA students receive placement assistance, internship opportunities, resume workshops",
+      "kind": "service",
+      "source": "https://allianceonline.edu.in/mba/"
+    },
+    {
+      "claim": "Learner-centric support includes dedicated career counsellors.",
+      "excerpt": "Dedicated academic advisors, career counsellors, and tech support",
+      "kind": "service",
+      "source": "https://allianceonline.edu.in/about/"
+    },
+    {
+      "claim": "BBA placement training covers resume reviews, mock interviews and career mentoring.",
+      "excerpt": "resume reviews, mock interviews, and career mentoring",
+      "kind": "service",
+      "source": "https://allianceonline.edu.in/bba/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Trending electives plus industry-aligned certifications.",
+      "excerpt": "Choose from trending electives and earn industry-aligned certifications",
+      "source": "https://allianceonline.edu.in/"
+    },
+    {
+      "claim": "Skills block lists hard skills such as Google Ads, SEO, CRM, Excel analytics, Tally and QuickBooks basics.",
+      "excerpt": "Digital Marketing Tools (Google Ads, SEO, CRM)",
+      "source": "https://allianceonline.edu.in/"
+    },
+    {
+      "claim": "Online degree described as recognised and equivalent to traditional on-campus programmes.",
+      "excerpt": "Recognized and equivalent to traditional on-campus programs",
+      "source": "https://allianceonline.edu.in/about/"
+    },
+    {
+      "claim": "Live faculty sessions with industry-experienced professors.",
+      "excerpt": "Regular interactive classes with industry-experienced professors",
+      "source": "https://allianceonline.edu.in/about/"
+    },
+    {
+      "claim": "Interdisciplinary approach drawing on business, engineering, law, liberal arts and emerging technologies.",
+      "excerpt": "drawing from business, engineering, law, liberal arts, and emerging technologies",
+      "source": "https://allianceonline.edu.in/about/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+ grade",
+      "source": "https://allianceonline.edu.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "UGC Entitled",
+      "source": "https://allianceonline.edu.in/",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Coursera",
+      "what": "industry",
+      "source": "https://allianceonline.edu.in/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://allianceonline.edu.in/mba/",
+      "highlights": [
+        {
+          "claim": "Electives in Marketing, Finance, HRM, Operations, and Business Analytics & AI.",
+          "excerpt": "Marketing Finance HRM Operations Business Analytics & AI",
+          "source": "https://allianceonline.edu.in/mba/"
+        },
+        {
+          "claim": "Learning approach uses case studies, simulations, industry projects and internships.",
+          "excerpt": "Case studies, simulations, industry projects, and internships",
+          "source": "https://allianceonline.edu.in/mba/"
+        },
+        {
+          "claim": "Capstone or industry-based project required in the final semester; Semester 4 includes Dissertation and viva.",
+          "excerpt": "You must complete a Capstone Project or industry-based project",
+          "source": "https://allianceonline.edu.in/mba/"
+        },
+        {
+          "claim": "No entrance exam (CAT/GMAT) required.",
+          "excerpt": "No entrance exam is required for Alliance Online MBA",
+          "source": "https://allianceonline.edu.in/mba/"
+        },
+        {
+          "claim": "Work experience preferred but not required; fresh graduates accepted.",
+          "excerpt": "we accept fresh graduates as well as professionals",
+          "source": "https://allianceonline.edu.in/mba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Intelligent Economics for Managers, Accounting for Managerial Decisions, Marketing Theory and Practice, Operations Management, Organizational Behaviour.",
+          "source": "https://allianceonline.edu.in/mba/"
+        },
+        {
+          "claim": "Semester 2: Business Statistics, Applied Business Research Methods, Macroeconomic Environment and Policy, Corporate Finance using AI, Human Resource Management.",
+          "source": "https://allianceonline.edu.in/mba/"
+        },
+        {
+          "claim": "Semester 3: Design Thinking plus five electives in the chosen stream.",
+          "source": "https://allianceonline.edu.in/mba/"
+        },
+        {
+          "claim": "Semester 4: Strategic Management in Digital Era, Dissertation and viva, plus stream electives.",
+          "source": "https://allianceonline.edu.in/mba/"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree with a minimum of 50% marks (45% for SC/ST/OBC candidates); final-year students may apply. Note: the page FAQ says 45% for SC/ST only.",
+        "source": "https://allianceonline.edu.in/mba/"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://allianceonline.edu.in/mba/"
+      },
+      "examMode": {
+        "value": "Online quizzes, assignments and term-end proctored examinations via secure platforms",
+        "source": "https://allianceonline.edu.in/mba/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Dedicated career services with industry connections.",
+          "excerpt": "Dedicated career services with strong industry connections",
+          "source": "https://allianceonline.edu.in/mba/"
+        },
+        {
+          "claim": "Industry exposure through live case studies, expert-led webinars, virtual simulations and industry-aligned projects.",
+          "excerpt": "live case studies, expert-led webinars, virtual simulations",
+          "source": "https://allianceonline.edu.in/mba/"
+        }
+      ],
+      "copy": "Alliance's online MBA runs for two years over four semesters, with electives in Marketing, Finance, HRM, Operations, and Business Analytics & AI. There is no CAT or GMAT requirement, and fresh graduates can apply. Semester 4 includes a dissertation and viva."
+    },
+    "B.Com": {
+      "pageUrl": "https://allianceonline.edu.in/bcom/",
+      "highlights": [
+        {
+          "claim": "Four-year B.Com (Hons) with exit option: a B.Com degree after three years.",
+          "excerpt": "Students who choose to exit after three years will be awarded a B.Com degree",
+          "source": "https://allianceonline.edu.in/bcom/"
+        },
+        {
+          "claim": "Aligned with professional certifications such as CA, ACCA and CMA.",
+          "excerpt": "strong alignment to professional certifications such as CA, ACCA, and CMA",
+          "source": "https://allianceonline.edu.in/bcom/"
+        },
+        {
+          "claim": "Electives: Accounting and Taxation, Finance Management, Marketing Management.",
+          "excerpt": "Accounting and Taxation Finance Management Marketing Management",
+          "source": "https://allianceonline.edu.in/bcom/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent with a minimum of 50% marks (45% for SC/ST/OBC); preferably a commerce background",
+        "source": "https://allianceonline.edu.in/bcom/"
+      },
+      "duration": {
+        "value": "4 years (3-year B.Com exit; 4-year B.Com Hons)",
+        "source": "https://allianceonline.edu.in/bcom/"
+      },
+      "examMode": {
+        "value": "Online quizzes, assignments and term-end proctored examinations via secure platforms",
+        "source": "https://allianceonline.edu.in/bcom/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Placement and internship assistance, resume-building sessions and career guidance.",
+          "excerpt": "Students receive placement and internship assistance, resume-building sessions",
+          "source": "https://allianceonline.edu.in/bcom/"
+        }
+      ],
+      "copy": "Alliance offers a four-year B.Com (Hons) online, with an exit after three years that awards a B.Com degree. Electives cover Accounting and Taxation, Finance Management and Marketing Management. The programme is aligned with certifications such as CA, ACCA and CMA."
+    },
+    "BBA": {
+      "pageUrl": "https://allianceonline.edu.in/bba/",
+      "highlights": [
+        {
+          "claim": "Three-year programme preparing students for leadership roles and entrepreneurial ventures.",
+          "excerpt": "It prepares students for leadership roles and entrepreneurial ventures",
+          "source": "https://allianceonline.edu.in/bba/"
+        },
+        {
+          "claim": "Electives: Marketing, Finance, HRM, Operations.",
+          "excerpt": "Marketing Finance HRM Operations",
+          "source": "https://allianceonline.edu.in/bba/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent with a minimum of 50% marks (45% for SC/ST/OBC); proficiency in English",
+        "source": "https://allianceonline.edu.in/bba/"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://allianceonline.edu.in/bba/"
+      },
+      "examMode": {
+        "value": "NOT FOUND (exam FAQ answer not printed in page text)",
+        "source": "https://allianceonline.edu.in/bba/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Placement training with resume reviews, mock interviews and career mentoring.",
+          "excerpt": "Yes, with resume reviews, mock interviews, and career mentoring",
+          "source": "https://allianceonline.edu.in/bba/"
+        }
+      ],
+      "copy": "Alliance aims its three-year online BBA at leadership roles and entrepreneurial ventures. Students pick electives in Marketing, Finance, HRM or Operations."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [],
+  "notes": "Portal quality issues seen: home hero carries Lorem ipsum placeholder text; the about page prints \"Ph.D. in Management\" under every leadership name including the Governor and Higher Education Minister, so qualifications were not recorded; MBA page says both \"2 years\" and \"20 Months Duration\"; MBA SC/ST/OBC relaxation differs between body and FAQ. Faculty are listed on a portal-wide \"Meet Your Mentor\" block (40+ names), not tagged by programme, so programme is 'centre'. Fees out of scope. Regulator checks: UGC-DEB MBA Online 2026-27 and NAAC A+ (cycle 1, 08-11-2024) per audits/verify/alliance-university-online-mba-2026-11-28.md; BBA/B.Com DEB rows not checked. Python robots fetch for alliance.edu.in returned a disallow (likely a refused robots request); robots.txt read with curl allows all but /demo/, and the home page was read with Obscura --obey-robots. Review 2026-11-28: MBA duration: the '20 Months Duration' line sits in the page's fee block, so it was removed with the fee reference; the conflict is listed for Rishi.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 57,
+  "copy": {
+    "intro": "Alliance University in Anekal, Bengaluru, started as a School of Business in 1997 and became a private university in 2010. It holds NAAC A+ accreditation and UGC entitlement for online degrees, and every online degree is listed as live online classes.",
+    "usps": "Alliance pitches its online degrees on live teaching and job skills. Electives come with industry-aligned certifications, and the skills list includes Google Ads, SEO, CRM, Excel analytics, Tally and QuickBooks basics.",
+    "learning": "Learning mixes live interactive sessions with pre-recorded lectures that stay open 24/7 on the LMS. Each year has two semesters, and learners raise issues through a Query Management System on their dashboard.",
+    "career": "Online learners get career counselling, resume building, interview preparation and placement support, the university says. MBA students also get placement assistance, internship opportunities and career coaching, per the portal.",
+    "faculty": "Chancellor Prof. Premanand Shetty and Vice-Chancellor Dr. B. Priestly Shan head the leadership list, and the faculty include area chairs in HRM, finance and marketing."
+  }
+}

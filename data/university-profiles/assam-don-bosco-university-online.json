@@ -1,0 +1,323 @@
+{
+  "id": "assam-don-bosco-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://dbuniversity.ac.in/",
+  "onlinePortal": "https://dbuniversity.ac.in/dbucdoe/",
+  "portalOfficialEvidence": "CDOE portal sits on the university's own domain dbuniversity.ac.in.",
+  "established": {
+    "value": "2008 (founded by the Salesians of Don Bosco)",
+    "source": "https://dbuniversity.ac.in/dbucdoe/about"
+  },
+  "type": {
+    "value": "Private university",
+    "source": "https://dbuniversity.ac.in/dbucdoe/about"
+  },
+  "campus": {
+    "city": "Guwahati (flagship Tapesia Gardens campus; three campuses in Assam)",
+    "state": "Assam",
+    "source": "https://dbuniversity.ac.in/dbucdoe/about"
+  },
+  "leadership": [
+    {
+      "name": "Fr (Dr) Jose Palely",
+      "designation": "Vice Chancellor",
+      "source": "https://dbuniversity.ac.in/dbucdoe/about"
+    },
+    {
+      "name": "Dr. Pankaj Kumar Sharma",
+      "designation": "Director, DBU Centre for Distance & Online Education",
+      "source": "https://dbuniversity.ac.in/dbucdoe/about"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Rinku Mani Roy",
+      "designation": "Assistant Professor (Stage I)",
+      "qualification": "Ph.D. (Dibrugarh University); MBA (Finance and Marketing)",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://dbuniversity.ac.in/dbucdoe/teaching-staff"
+    },
+    {
+      "name": "Dr. Debanjalee Chakravorty",
+      "designation": "Assistant Professor (Senior)",
+      "qualification": "Ph.D. in Management; MBA (HRM and Marketing)",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://dbuniversity.ac.in/dbucdoe/teaching-staff"
+    },
+    {
+      "name": "Mr. Rajkamal Rakshit",
+      "designation": "Assistant Professor (Stage I)",
+      "qualification": "MBA (HRM and Marketing); UGC-NET Qualified",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://dbuniversity.ac.in/dbucdoe/teaching-staff"
+    },
+    {
+      "name": "Dr. Kirtika Uzir",
+      "designation": "Assistant Professor (Stage I)",
+      "qualification": "Ph.D.; MBA; B.E. (Mechanical); UGC-NET Qualified",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://dbuniversity.ac.in/dbucdoe/teaching-staff"
+    },
+    {
+      "name": "Dr. Mahar Swrang Daimary",
+      "designation": "Assistant Professor (Stage I)",
+      "qualification": "Ph.D. in Humanities and Social Sciences; MBA (Business Economics); UGC-NET Qualified",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://dbuniversity.ac.in/dbucdoe/teaching-staff"
+    },
+    {
+      "name": "Mr. Neeraj Kumar Phookan",
+      "designation": "Assistant Professor (Stage I)",
+      "qualification": "MBA (Marketing); B.Tech. (ECE); UGC-NET Qualified; pursuing Ph.D.",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://dbuniversity.ac.in/dbucdoe/teaching-staff"
+    },
+    {
+      "name": "Dr. Bimal Kumar Kalita",
+      "designation": "Assistant Professor (Selection)",
+      "qualification": "Ph.D. (Gauhati University)",
+      "area": "Computer Applications",
+      "programme": "centre",
+      "source": "https://dbuniversity.ac.in/dbucdoe/teaching-staff"
+    },
+    {
+      "name": "Dr. Arup Sarmah",
+      "designation": "Assistant Professor (Selection)",
+      "qualification": "Ph.D. (Gauhati University); MCA (Tezpur University)",
+      "area": "Computer Applications",
+      "programme": "centre",
+      "source": "https://dbuniversity.ac.in/dbucdoe/teaching-staff"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live classes, recorded lectures and self-paced study for working professionals.",
+      "excerpt": "Live classes, recorded lectures, and self-paced study",
+      "source": "https://dbuniversity.ac.in/dbucdoe/about"
+    },
+    {
+      "claim": "MBA is 100% online with live and recorded classes on the LMS.",
+      "excerpt": "Live + Recorded Classes on LMS",
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-mba"
+    },
+    {
+      "claim": "Learners schedule online exams on the LMS at a preferred date and time.",
+      "excerpt": "schedule your online examination at your preferred date and time",
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-mba"
+    },
+    {
+      "claim": "Exams use live video proctoring, facial recognition and AI-based monitoring.",
+      "excerpt": "live video proctoring, facial recognition, and AI-based monitoring",
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-mba"
+    },
+    {
+      "claim": "Virtual class schedules and induction days are posted as announcements.",
+      "excerpt": "MBA Programme – Schedule for Upcoming Virtual Classes",
+      "source": "https://dbuniversity.ac.in/dbucdoe/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Portal lists dedicated placement and career support (no detail of services given).",
+      "excerpt": "Dedicated Placement & Career Support",
+      "kind": "service",
+      "source": "https://dbuniversity.ac.in/dbucdoe/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Rooted in a 130-year Salesian legacy; founded by the Salesians of Don Bosco.",
+      "excerpt": "Rooted in a 130-year Salesian legacy",
+      "source": "https://dbuniversity.ac.in/dbucdoe/about"
+    },
+    {
+      "claim": "Flagship 500-acre Tapesia Gardens campus.",
+      "excerpt": "its flagship 500-acre Tapesia Gardens campus",
+      "source": "https://dbuniversity.ac.in/dbucdoe/about"
+    },
+    {
+      "claim": "University states 5,000+ students are learning with DBU CDOE.",
+      "excerpt": "Join 5,000+ students already learning with DBU CDOE.",
+      "source": "https://dbuniversity.ac.in/dbucdoe/about"
+    },
+    {
+      "claim": "Member of the Association of Indian Universities and the Association of Commonwealth Universities.",
+      "excerpt": "Association of Indian Universities · Since 2010",
+      "source": "https://dbuniversity.ac.in/dbucdoe/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "UGC-DEB approved online MBA, MCA, BBA, BCA and MA programmes",
+      "source": "https://dbuniversity.ac.in/dbucdoe/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "NAAC 'A' accredited (NAAC listed 'Since 2012')",
+      "source": "https://dbuniversity.ac.in/dbucdoe/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC",
+      "value": "University Grants Commission, since 2008",
+      "source": "https://dbuniversity.ac.in/dbucdoe/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://dbuniversity.ac.in/dbucdoe/online-mba",
+      "highlights": [
+        {
+          "claim": "Six specialisations: Project Management, Supply Chain Management, Operations Management, HRM, Finance Management, Marketing Management.",
+          "excerpt": "6 In-Demand Specializations",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-mba"
+        },
+        {
+          "claim": "Practical, career-focused learning approach.",
+          "excerpt": "Practical, career-focused learning approach",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-mba"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's Degree from a recognized university (no percentage printed in page text)",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-mba"
+      },
+      "duration": {
+        "value": "2 Years, 4 Semesters, 100% Online",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-mba"
+      },
+      "examMode": {
+        "value": "Online exams scheduled by the learner on the LMS, with live video proctoring, facial recognition and AI-based monitoring",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-mba"
+      },
+      "careerSupport": [],
+      "copy": "Assam Don Bosco's online MBA runs for two years over four semesters and is 100% online. It offers six specialisations: Project Management, Supply Chain Management, Operations Management, HRM, Finance Management and Marketing Management."
+    },
+    "MCA": {
+      "pageUrl": "https://dbuniversity.ac.in/dbucdoe/online-mca",
+      "highlights": [
+        {
+          "claim": "Pitched as ideal for working IT professionals.",
+          "excerpt": "Ideal for Working IT Professionals",
+          "source": "https://dbuniversity.ac.in/dbucdoe/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduate in Computer/IT or any discipline with an IT background, relevant IT experience/training, or ADBU's Bridge Course",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+      },
+      "duration": {
+        "value": "2 Years",
+        "source": "https://dbuniversity.ac.in/dbucdoe/"
+      },
+      "examMode": {
+        "value": "NOT FOUND on the MCA page",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://dbuniversity.ac.in/dbucdoe/online-bba",
+      "highlights": [
+        {
+          "claim": "Three-year degree to build a foundation in business and management.",
+          "excerpt": "3-Year Bachelor's in Business & Management",
+          "source": "https://dbuniversity.ac.in/dbucdoe/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent examination",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-bba"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-bba"
+      },
+      "examMode": {
+        "value": "NOT FOUND on the BBA page",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-bba"
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://dbuniversity.ac.in/dbucdoe/online-bca",
+      "highlights": [
+        {
+          "claim": "Three-year programme as a foundation for tech and IT careers.",
+          "excerpt": "Foundation for Tech & IT Careers",
+          "source": "https://dbuniversity.ac.in/dbucdoe/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Pass in 10+2 or equivalent in any stream from a recognised board (international: 12 years of schooling)",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+      },
+      "examMode": {
+        "value": "NOT FOUND on the BCA page",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa",
+      "highlights": [
+        {
+          "claim": "Online MA is in Public Administration, pitched at civil service aspirants.",
+          "excerpt": "Ideal for Civil Service Aspirants",
+          "source": "https://dbuniversity.ac.in/dbucdoe/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's Degree from a recognized university",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
+      },
+      "duration": {
+        "value": "2 Years",
+        "source": "https://dbuniversity.ac.in/dbucdoe/"
+      },
+      "examMode": {
+        "value": "NOT FOUND on the MA page",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "officialUrl",
+      "ours": "none in lib/data.ts",
+      "official": "https://dbuniversity.ac.in/dbucdoe/",
+      "source": "https://dbuniversity.ac.in/dbucdoe/"
+    }
+  ],
+  "notes": "Teaching-staff page lists further Computer Applications and Public Administration faculty beyond the 10 recorded. Experience years are printed on the staff page but not recorded. The MBA FAQ answer on exams is hedged (conducted online under university guidelines); the proctoring detail comes from the same page's exam section. Scholarship percentages exist but are out of scope. Regulator checks: UGC-DEB MBA Online 2026-27 and NAAC A (cycle 2, 30-11-2021) per audits/verify/assam-don-bosco-university-online-mba-2026-11-28.md; non-MBA DEB rows not checked. Fees out of scope.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 34,
+  "copy": {
+    "intro": "The Salesians of Don Bosco founded Assam Don Bosco University in 2008, and its flagship campus is the 500-acre Tapesia Gardens site in Guwahati. It is a private university with NAAC 'A' accreditation, and UGC-DEB has approved its online MBA, MCA, BBA, BCA and MA. Teaching mixes live classes, recorded lectures and self-paced study.",
+    "usps": "Don Bosco's case rests on a 130-year Salesian legacy. The university states 5,000+ students are learning with DBU CDOE.",
+    "learning": "The MBA is 100% online, with live and recorded classes on the LMS. Learners book online exams for a date and time that suits them, and exams use live video proctoring with facial recognition.",
+    "career": null,
+    "faculty": "Fr (Dr) Jose Palely is Vice Chancellor and Dr. Pankaj Kumar Sharma directs the DBU Centre for Distance & Online Education, with the management faculty listed below."
+  }
+}

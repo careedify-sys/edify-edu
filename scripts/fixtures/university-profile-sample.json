@@ -1,0 +1,63 @@
+{
+  "id": "fixture-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://fixture.example.edu.in",
+  "onlinePortal": null,
+  "portalOfficialEvidence": "FIXTURE: placeholder data for scripts/check-university-profiles.mjs and local rendering only. Never copy into data/university-profiles.",
+  "established": { "value": "2000", "source": "https://fixture.example.edu.in/about" },
+  "type": { "value": "Private", "source": "https://fixture.example.edu.in/about" },
+  "campus": { "city": "Fixture City", "state": "Fixture State", "source": "https://fixture.example.edu.in/contact" },
+  "leadership": [
+    { "name": "Fixture Person A", "designation": "Vice Chancellor (fixture)", "source": "https://fixture.example.edu.in/leadership" }
+  ],
+  "faculty": [
+    { "name": "Fixture Person B", "designation": "Professor (fixture)", "qualification": "PhD (fixture)", "area": "Marketing", "programme": "MBA", "source": "https://fixture.example.edu.in/faculty" }
+  ],
+  "learning": [
+    { "claim": "FIXTURE learning item: recorded lectures stay available after each live class.", "excerpt": "fixture excerpt", "source": "https://fixture.example.edu.in/learning" },
+    { "claim": "FIXTURE learning item: a mobile app gives access to course material.", "excerpt": "fixture excerpt", "source": "https://fixture.example.edu.in/learning" }
+  ],
+  "careerSupport": [
+    { "claim": "FIXTURE career item: resume reviews and mock interviews.", "excerpt": "fixture excerpt", "kind": "service", "source": "https://fixture.example.edu.in/careers" },
+    { "claim": "FIXTURE career item: the university states 100 hiring partners.", "excerpt": "fixture excerpt", "kind": "university-claim", "source": "https://fixture.example.edu.in/careers" }
+  ],
+  "usps": [
+    { "claim": "FIXTURE USP item: weekend live classes for working learners.", "excerpt": "fixture excerpt", "source": "https://fixture.example.edu.in/why-us" },
+    { "claim": "FIXTURE USP item: a named mentor for each learner.", "excerpt": "fixture excerpt", "source": "https://fixture.example.edu.in/why-us" }
+  ],
+  "recognitions": [
+    { "name": "NAAC", "value": "A+ (fixture)", "source": "https://fixture.example.edu.in/approvals", "regulatorCheck": "MATCH" },
+    { "name": "Fixture Accreditation Body", "value": "Member (fixture)", "source": "https://fixture.example.edu.in/approvals", "regulatorCheck": "MATCH" }
+  ],
+  "partners": [
+    { "name": "Fixture Partner Co", "what": "certification", "source": "https://fixture.example.edu.in/partners" }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://fixture.example.edu.in/mba",
+      "copy": "FIXTURE programme intro. Two or three sentences written from the JSON only.",
+      "highlights": [
+        { "claim": "FIXTURE MBA highlight: capstone project in the final semester.", "excerpt": "fixture excerpt", "source": "https://fixture.example.edu.in/mba" }
+      ],
+      "curriculum": [
+        { "claim": "FIXTURE MBA curriculum note: core subjects in the first two semesters, electives after.", "source": "https://fixture.example.edu.in/mba" }
+      ],
+      "eligibility": { "value": "fixture", "source": "https://fixture.example.edu.in/mba" },
+      "duration": { "value": "fixture", "source": "https://fixture.example.edu.in/mba" },
+      "examMode": { "value": "fixture", "source": "https://fixture.example.edu.in/mba" },
+      "careerSupport": [
+        { "claim": "FIXTURE MBA career item: placement assistance webinars.", "excerpt": "fixture excerpt", "source": "https://fixture.example.edu.in/mba-careers" }
+      ]
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [],
+  "notes": "FIXTURE",
+  "copy": {
+    "intro": "FIXTURE intro paragraph. Short prose written from the JSON only.",
+    "usps": "FIXTURE lead-in for the USP list.",
+    "learning": "FIXTURE lead-in for the learning list.",
+    "career": "FIXTURE lead-in for the career list.",
+    "faculty": "FIXTURE lead-in for the faculty table."
+  }
+}

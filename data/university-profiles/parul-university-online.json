@@ -1,0 +1,413 @@
+{
+  "id": "parul-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.paruluniversity.ac.in/",
+  "onlinePortal": "https://paruluniversity.online/",
+  "portalOfficialEvidence": "paruluniversity.ac.in homepage HTML links to https://paruluniversity.online/; the portal sends applicants to admissions.paruluniversity.ac.in.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Private State University",
+    "source": "https://paruluniversity.online/"
+  },
+  "campus": {
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "source": "https://paruluniversity.online/about-us/"
+  },
+  "leadership": [],
+  "faculty": [
+    {
+      "name": "Dr. Prasanta Chatterjee Biswas",
+      "designation": "Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+    },
+    {
+      "name": "Mr. Ruturaj Doshi",
+      "designation": "Program Coordinator (MBA Online) & Assistant Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+    },
+    {
+      "name": "Dr. Ashish Bhatt",
+      "designation": "Program Head & Assistant Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "MBA",
+      "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+    },
+    {
+      "name": "Dr. Jitendra Patoliya",
+      "designation": "Program Coordinator (BBA Online) & Assistant Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "BBA",
+      "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+    },
+    {
+      "name": "Dr. Pratik K. Patel",
+      "designation": "Program Head & Assistant Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "BCA",
+      "source": "https://paruluniversity.online/undergraduate/online-bca-program/"
+    },
+    {
+      "name": "Mr. Prashant Sahatiya",
+      "designation": "Program Coordinator (BCA-Online) & Assistant Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "BCA",
+      "source": "https://paruluniversity.online/undergraduate/online-bca-program/"
+    },
+    {
+      "name": "Mr. Jay Parmar",
+      "designation": "Program Coordinator (MCA-Online) & Assistant Professor",
+      "qualification": null,
+      "area": null,
+      "programme": "MCA",
+      "source": "https://paruluniversity.online/undergraduate/online-bca-program/"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Recorded lectures are available in a Learning Management System.",
+      "excerpt": "Recorded lectures in Learning Management System",
+      "source": "https://paruluniversity.online/"
+    },
+    {
+      "claim": "Live classroom, chats and interactive discussions on the learning platform.",
+      "excerpt": "Live Classroom, Chats & Interactive Discussions",
+      "source": "https://paruluniversity.online/"
+    },
+    {
+      "claim": "Digital library with video resources.",
+      "excerpt": "Digital Library with Video Resources",
+      "source": "https://paruluniversity.online/"
+    },
+    {
+      "claim": "Practical simulations, projects and case studies.",
+      "excerpt": "Practical Simulations, Projects & Case Studies",
+      "source": "https://paruluniversity.online/"
+    },
+    {
+      "claim": "Webinars and sessions with faculty and experts, plus peer learning.",
+      "excerpt": "Webinars & sessions with faculty & experts",
+      "source": "https://paruluniversity.online/"
+    },
+    {
+      "claim": "MBA delivered through live and recorded sessions.",
+      "excerpt": "Live & recorded sessions",
+      "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+    },
+    {
+      "claim": "AI-driven tools, a proctored examination module and 24/7 academic help.",
+      "excerpt": "proctored examination module, and 24/7 academic help",
+      "source": "https://paruluniversity.online/about-us/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Placement assistance for online MBA learners.",
+      "excerpt": "100% Placement Assistance",
+      "kind": "service",
+      "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+    },
+    {
+      "claim": "Access to 700+ hiring partners, as stated by the university.",
+      "excerpt": "Access 700+ hiring partners and dedicated placement assistance",
+      "kind": "university-claim",
+      "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+    },
+    {
+      "claim": "Personalised resume building.",
+      "excerpt": "Personalized resume building",
+      "kind": "service",
+      "source": "https://paruluniversity.online/"
+    },
+    {
+      "claim": "Career development and competence building sessions.",
+      "excerpt": "Career Development & Competence Building",
+      "kind": "service",
+      "source": "https://paruluniversity.online/"
+    },
+    {
+      "claim": "The university states 700+ industry collaborations.",
+      "excerpt": "700+ industry collaborations",
+      "kind": "university-claim",
+      "source": "https://paruluniversity.online/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Parul states it is the youngest university to receive NAAC A++ in its first cycle.",
+      "excerpt": "Youngest University To receive NAAC A++ In first cycle",
+      "source": "https://paruluniversity.online/"
+    },
+    {
+      "claim": "Recognised by UGC as a Category 1 university with graded autonomy, per the university.",
+      "excerpt": "recognized as Category 1 University with grant of graded autonomy by UGC",
+      "source": "https://paruluniversity.online/"
+    },
+    {
+      "claim": "Free add-on certifications with the MBA: Export-Import Management (Beginner), GST, Project Management, Excel for Beginner.",
+      "excerpt": "Free add-on certifications",
+      "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+    },
+    {
+      "claim": "The university describes its faculty as qualified management professors.",
+      "excerpt": "Top Qualified Management Professors from Leading Institutes",
+      "source": "https://paruluniversity.online/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "2026-27 July, Online(OL), Master of Business Administration",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A++ (first cycle), per the portal; NAAC list: A++, cycle 1, CGPA 3.55, declared 20-02-2023",
+      "source": "https://paruluniversity.online/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NIRF",
+      "value": "Top 50, NIRF Innovation Rankings 2023 (category Innovation)",
+      "source": "https://paruluniversity.online/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "UGC Category 1",
+      "value": "Category 1 university with graded autonomy",
+      "source": "https://paruluniversity.online/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://paruluniversity.online/postgraduate/online-mba-program/",
+      "highlights": [
+        {
+          "claim": "Focus on real-world business challenges through case studies, live projects and industry exposure.",
+          "excerpt": "case studies, live projects, and industry exposure",
+          "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+        },
+        {
+          "claim": "Networking with industry leaders, faculty mentors and peers.",
+          "excerpt": "Connect with industry leaders, faculty mentors, and peers",
+          "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+        },
+        {
+          "claim": "Value-added PG diplomas listed: Digital & Social Media Marketing; Industrial Relations & Personnel Management.",
+          "excerpt": "Post Graduation Diploma in Digital & Social Media Marketing",
+          "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Specialisations listed: Agribusiness Management; Banking & Financial Services; Business Analytics; Digital Marketing & Sales; Entrepreneurship & Innovation Management; Family Managed Business; Forensic Accounting & Corporate Fraud Investigation; Healthcare Management; Human Resource Management; Information Technology; International Trade & Business; Logistics & Supply Chain Management; Operations Management; Pharmaceutical Management; Project Management; Retail Management; Tourism & Event Management (Finance and Marketing also named in text)",
+          "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+        }
+      ],
+      "eligibility": {
+        "value": "Any bachelor degree with minimum 50% marks (General) and 45% (Reserve) from a recognised university; no age restriction",
+        "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+      },
+      "examMode": {
+        "value": "Online, AI-proctored; students take tests from anywhere and choose a time slot",
+        "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Placement assistance and access to 700+ hiring partners, as stated.",
+          "excerpt": "Access 700+ hiring partners and dedicated placement assistance",
+          "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+        }
+      ],
+      "copy": "Parul University's online MBA has a long specialisation list, including Agribusiness Management, Forensic Accounting & Corporate Fraud Investigation and Pharmaceutical Management. Teaching uses case studies, live projects and industry exposure. Learners can also add value-added PG diplomas in Digital & Social Media Marketing or Industrial Relations & Personnel Management."
+    },
+    "MCA": {
+      "pageUrl": "https://paruluniversity.online/postgraduate/online-mca-program/",
+      "highlights": [
+        {
+          "claim": "Flexible schedule for lectures, exams and assignments.",
+          "excerpt": "flexible schedules for lectures, exams, and assignments",
+          "source": "https://paruluniversity.online/postgraduate/online-mca-program/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduate with minimum 50% (45% SC/ST/OBC) with mathematics at 10+2 or graduation level",
+        "source": "https://paruluniversity.online/postgraduate/online-mca-program/"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://paruluniversity.online/postgraduate/online-mca-program/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://paruluniversity.online/undergraduate/online-bba-program/",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "12th (Higher Secondary/Intermediate) in any stream from a recognized board",
+        "source": "https://paruluniversity.online/undergraduate/online-bba-program/"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://paruluniversity.online/undergraduate/online-bba-program/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://paruluniversity.online/undergraduate/online-bca-program/",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "12th (Higher Secondary/Intermediate) in any stream from a recognized board",
+        "source": "https://paruluniversity.online/undergraduate/online-bca-program/"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://paruluniversity.online/undergraduate/online-bca-program/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BA": {
+      "pageUrl": "https://paruluniversity.online/undergraduate/online-ba-program/",
+      "highlights": [
+        {
+          "claim": "Live sessions, recorded lectures and interactive discussions.",
+          "excerpt": "live sessions, recorded lectures, and interactive discussions",
+          "source": "https://paruluniversity.online/undergraduate/online-ba-program/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "12th (Higher Secondary/Intermediate) in any stream from a recognized board",
+        "source": "https://paruluniversity.online/undergraduate/online-ba-program/"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://paruluniversity.online/undergraduate/online-ba-program/"
+      },
+      "examMode": {
+        "value": "Fully online exams taken remotely",
+        "source": "https://paruluniversity.online/undergraduate/online-ba-program/"
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://paruluniversity.online/postgraduate/online-m-com-program/",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Any bachelor degree with minimum 50% (General) and 45% (Reserve) from a recognised university",
+        "source": "https://paruluniversity.online/postgraduate/online-m-com-program/"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://paruluniversity.online/postgraduate/online-m-com-program/"
+      },
+      "examMode": {
+        "value": "AI-proctored online exams, taken from anywhere in a chosen time slot",
+        "source": "https://paruluniversity.online/postgraduate/online-m-com-program/"
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://paruluniversity.online/postgraduate/online-ma-program/",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "Specialisations on the portal lead form: English Language Teaching; Journalism and Mass Communication",
+          "source": "https://paruluniversity.online/"
+        }
+      ],
+      "eligibility": {
+        "value": "Any bachelor degree with minimum 50% (General) and 45% (Reserve) from a recognised university",
+        "source": "https://paruluniversity.online/postgraduate/online-ma-program/"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://paruluniversity.online/postgraduate/online-ma-program/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "programs",
+      "ours": "B.Com listed",
+      "official": "No B.Com page or B.Com option on the online portal (menu and lead form list MBA, MCA, M.Com, MA, MSc, MSW, BBA, BCA, BA, diplomas)",
+      "source": "https://paruluniversity.online/"
+    },
+    {
+      "field": "eligibility (MBA)",
+      "ours": "Graduation with 50%",
+      "official": "50% General, 45% Reserve; no age limit",
+      "source": "https://paruluniversity.online/postgraduate/online-mba-program/"
+    }
+  ],
+  "notes": "Parul FAQ pages carry generic market claims (e.g. salary hike 40-50%, 70% employers accept online degrees); these are not university-specific facts and were not recorded. Established year and leadership not printed on pages read. City: portal says Vadodara; our site says Waghodia (a taluka of Vadodara district), not treated as a conflict.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 39,
+  "copy": {
+    "intro": "Vadodara-based Parul University is a private state university in Gujarat. Online learners study through recorded lectures, live classes and a digital library on its learning platform. Exams are proctored, and learners also get AI-driven tools and 24/7 academic help.",
+    "usps": "Parul states it is the youngest university to receive NAAC A++ in its first cycle. MBA learners also get free add-on certifications such as GST, Project Management and Excel for Beginner.",
+    "learning": "Coursework mixes practical simulations, projects and case studies with webinars led by faculty and experts. Peer learning runs through chats and discussions on the platform.",
+    "career": "For online MBA learners, Parul says it offers placement assistance and access to 700+ hiring partners. Support also covers personalised resume building and career development sessions.",
+    "faculty": "Programme heads and coordinators lead each online course, among them Mr. Ruturaj Doshi for the MBA and Mr. Jay Parmar for the MCA."
+  }
+}

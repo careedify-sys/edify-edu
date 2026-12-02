@@ -1,0 +1,409 @@
+{
+  "id": "hindustan-institute-technology-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://hindustanuniv.ac.in/",
+  "onlinePortal": "https://code.hindustanuniv.ac.in/",
+  "portalOfficialEvidence": "Sits on the university's own domain (hindustanuniv.ac.in) as the Centre for Open and Digital Education (CODE); applications go to admissions.hindustanuniv.ac.in.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Deemed-to-be University (per UGC-DEB list); portal describes HITS as part of the Hindustan Group of Institutions",
+    "source": "https://code.hindustanuniv.ac.in/about-hits/"
+  },
+  "campus": {
+    "city": "Chennai (Padur, Kelambakkam, OMR)",
+    "state": "Tamil Nadu",
+    "source": "https://code.hindustanuniv.ac.in/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. Anand Jacob Verghese",
+      "designation": "Chancellor",
+      "source": "https://code.hindustanuniv.ac.in/chancellor/"
+    },
+    {
+      "name": "Dr. Aby Sam",
+      "designation": "Executive Director (CODE director message)",
+      "source": "https://code.hindustanuniv.ac.in/director-message/"
+    },
+    {
+      "name": "Dr. KCG Verghese",
+      "designation": "Founder, Hindustan Group of Institutions",
+      "source": "https://code.hindustanuniv.ac.in/about-hits/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. R. Nandhini",
+      "designation": "Associate Professor",
+      "qualification": "B.Sc, MBA, Ph.D",
+      "area": "Marketing & Systems",
+      "programme": "centre",
+      "source": "https://code.hindustanuniv.ac.in/pdf/Code-Faculty.pdf"
+    },
+    {
+      "name": "Dr. Shabana K M",
+      "designation": "Assistant Professor (Selection Grade)",
+      "qualification": "B.E, MBA, Ph.D",
+      "area": "Human Resource Management",
+      "programme": "centre",
+      "source": "https://code.hindustanuniv.ac.in/pdf/Code-Faculty.pdf"
+    },
+    {
+      "name": "Ms. Shruthri R",
+      "designation": "Assistant Professor",
+      "qualification": "B.Com, MBA (Finance & HR)",
+      "area": "Finance & HR",
+      "programme": "centre",
+      "source": "https://code.hindustanuniv.ac.in/pdf/Code-Faculty.pdf"
+    },
+    {
+      "name": "Mr. Sivakumar Tummala",
+      "designation": "Assistant Professor",
+      "qualification": "MBA",
+      "area": "Marketing",
+      "programme": "centre",
+      "source": "https://code.hindustanuniv.ac.in/pdf/Code-Faculty.pdf"
+    },
+    {
+      "name": "Mr. Zubin Simon Jacob",
+      "designation": "Assistant Professor",
+      "qualification": "B.H.M., M.B.A",
+      "area": "not stated",
+      "programme": "centre",
+      "source": "https://code.hindustanuniv.ac.in/pdf/Code-Faculty.pdf"
+    },
+    {
+      "name": "Mr. Glen Jude Gomez",
+      "designation": "Assistant Professor",
+      "qualification": "M.A, MBA",
+      "area": "Human Resource Management",
+      "programme": "centre",
+      "source": "https://code.hindustanuniv.ac.in/pdf/Code-Faculty.pdf"
+    },
+    {
+      "name": "Ms. B. Vanitha",
+      "designation": "Assistant Professor",
+      "qualification": "M.A, M.Phil, MBA",
+      "area": "Human Resource Management",
+      "programme": "centre",
+      "source": "https://code.hindustanuniv.ac.in/pdf/Code-Faculty.pdf"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Blended, flipped-classroom model: pre-recorded videos for self-study plus live online sessions.",
+      "excerpt": "BLENDED LEARNING IN A FLIPPED CLASSROOM MODEL",
+      "source": "https://code.hindustanuniv.ac.in/pedagogy/"
+    },
+    {
+      "claim": "Weekly online classes with projects, interactive or recorded sessions and connect programmes.",
+      "excerpt": "Weekly online classes along with projects, interactive/recorded sessions",
+      "source": "https://code.hindustanuniv.ac.in/uniqueness-of-code/"
+    },
+    {
+      "claim": "Interactive live sessions for every module, plus expert sessions from industry professionals.",
+      "excerpt": "Interactive live sessions for every module.",
+      "source": "https://code.hindustanuniv.ac.in/"
+    },
+    {
+      "claim": "Case studies and mini-projects for experiential learning; peer discussion forum.",
+      "excerpt": "Experiential learning via case studies and mini projects",
+      "source": "https://code.hindustanuniv.ac.in/uniqueness-of-code/"
+    },
+    {
+      "claim": "Live lectures by international faculty from partner universities.",
+      "excerpt": "live lectures by international faculty on specialized topics",
+      "source": "https://code.hindustanuniv.ac.in/uniqueness-of-code/"
+    },
+    {
+      "claim": "Students can take courses from Coursera (over 800 courses listed) and earn two credits per semester.",
+      "excerpt": "earn a credit point of two per semester",
+      "source": "https://code.hindustanuniv.ac.in/uniqueness-of-code/"
+    },
+    {
+      "claim": "Medium of instruction is English for all programmes and assessments.",
+      "excerpt": "The Medium of Instruction is English for all programs",
+      "source": "https://code.hindustanuniv.ac.in/pedagogy/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Portal says it has over 100 hiring partners.",
+      "excerpt": "Over 100+ hiring partners to kickstart your career.",
+      "kind": "university-claim",
+      "source": "https://code.hindustanuniv.ac.in/"
+    },
+    {
+      "claim": "MBA page offers placement assistance.",
+      "excerpt": "placement assistance in reputed companies",
+      "kind": "service",
+      "source": "https://code.hindustanuniv.ac.in/mba/"
+    },
+    {
+      "claim": "Industry connect through sessions with industry experts.",
+      "excerpt": "Active Industry Connect enabled by sessions with Industry experts.",
+      "kind": "service",
+      "source": "https://code.hindustanuniv.ac.in/uniqueness-of-code/"
+    },
+    {
+      "claim": "A student counselling page exists on the portal.",
+      "excerpt": "Student Counselling",
+      "kind": "service",
+      "source": "https://code.hindustanuniv.ac.in/counselling/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "The portal lists multiple market-oriented MBA specialisations.",
+      "excerpt": "Market-oriented multiple specializations in MBA",
+      "source": "https://code.hindustanuniv.ac.in/uniqueness-of-code/"
+    },
+    {
+      "claim": "Curated Honours, Minors and value-added certificates built with Coursera.",
+      "excerpt": "HITS worked closely with Coursera to specially curate industry-ready learning pathways",
+      "source": "https://code.hindustanuniv.ac.in/code-coursera/"
+    },
+    {
+      "claim": "The portal home announces NAAC A+ for the university.",
+      "excerpt": "HITS has attained the prestigious NAAC A+ grade",
+      "source": "https://code.hindustanuniv.ac.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+ (portal home announcement)",
+      "source": "https://code.hindustanuniv.ac.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Portal says UG programmes are UGC entitled; Aug 2026 DEB list shows B.Com, BBA, BCA, MBA, MCA for HITS",
+      "source": "https://code.hindustanuniv.ac.in/uniqueness-of-code/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "MBA 'Entitled by AICTE and offered through OL mode'; MCA in Data Science entitled by AICTE",
+      "source": "https://code.hindustanuniv.ac.in/mba/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Coursera",
+      "what": "certification",
+      "source": "https://code.hindustanuniv.ac.in/code-coursera/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://code.hindustanuniv.ac.in/mba/",
+      "highlights": [
+        {
+          "claim": "Online weekend classes, pre-recorded video lessons and placement assistance.",
+          "excerpt": "Online weekend classes, pre-recorded video lessons and placement assistance",
+          "source": "https://code.hindustanuniv.ac.in/mba/"
+        },
+        {
+          "claim": "Over seven MBA specialisations are on offer.",
+          "excerpt": "With over 7 popular specializations on offer",
+          "source": "https://code.hindustanuniv.ac.in/mba/"
+        },
+        {
+          "claim": "Offered through online (OL) mode.",
+          "excerpt": "Entitled by AICTE and offered through OL mode",
+          "source": "https://code.hindustanuniv.ac.in/mba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Four semesters: semester I foundation courses (20 credits), semester II professional core (20 credits), semesters III and IV elective-specific with a final project.",
+          "source": "https://code.hindustanuniv.ac.in/mba/"
+        },
+        {
+          "claim": "Electives listed: Finance, Marketing & Human Resource Management, Tourism, Aviation, Hospital, Logistics & Supply Chain, Sports and Operations Management.",
+          "source": "https://code.hindustanuniv.ac.in/mba/"
+        },
+        {
+          "claim": "Semester I includes Organizational Behaviour, Managerial (Micro) Economics, Legal & Business Environment, Corporate Governance & Business Ethics, Financial Reporting Statements and Analysis.",
+          "source": "https://code.hindustanuniv.ac.in/mba/"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree in any discipline with 50% aggregate (45% reserved category)",
+        "source": "https://code.hindustanuniv.ac.in/mba/"
+      },
+      "duration": {
+        "value": "2 years; registration valid for 4 academic years",
+        "source": "https://code.hindustanuniv.ac.in/mba/"
+      },
+      "examMode": {
+        "value": "Continuous internal assessment (online assignments, quizzes) plus end semester exam. Evaluation page says ESE for ODL MBA/MCA is in person at HITS campus; it does not state the ESE mode for the online (OL) MBA",
+        "source": "https://code.hindustanuniv.ac.in/evaluation/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Placement assistance is offered on the MBA page.",
+          "excerpt": "placement assistance in reputed companies",
+          "source": "https://code.hindustanuniv.ac.in/mba/"
+        }
+      ],
+      "copy": "HITS runs its online MBA over four semesters, starting with foundation courses and a professional core before two elective semesters and a final project. Electives include Finance, Marketing & Human Resource Management, Tourism, Aviation, Hospital, Logistics & Supply Chain, Sports and Operations Management."
+    },
+    "MCA": {
+      "pageUrl": "https://code.hindustanuniv.ac.in/mca/",
+      "highlights": [
+        {
+          "claim": "Industry-integrated curriculum on modern software development tools; specialisations shown include Data Science and Cyber Security & Cloud Computing.",
+          "excerpt": "The industry integrated curriculum enhances the knowledge and skills",
+          "source": "https://code.hindustanuniv.ac.in/mca/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Four semesters (22, 21, 19, 18 credits) with four elective slots.",
+          "source": "https://code.hindustanuniv.ac.in/mca/"
+        }
+      ],
+      "eligibility": {
+        "value": "BCA or bachelor's in Computer Science Engineering or equivalent, or B.Sc./B.Com./B.A. with Mathematics at 10+2 or graduation (bridge courses as per norms); at least 50% (45% reserved)",
+        "source": "https://code.hindustanuniv.ac.in/mca/"
+      },
+      "duration": {
+        "value": "2 years; registration valid for 4 academic years",
+        "source": "https://code.hindustanuniv.ac.in/mca/"
+      },
+      "examMode": {
+        "value": "CIA plus ESE; ESE mode for online MCA not stated separately from the ODL rule",
+        "source": "https://code.hindustanuniv.ac.in/evaluation/"
+      },
+      "careerSupport": [],
+      "copy": "HITS offers a two-year online MCA built around modern software development tools, spread over four semesters with four elective slots. Specialisations shown include Data Science and Cyber Security & Cloud Computing."
+    },
+    "B.Com": {
+      "pageUrl": "https://code.hindustanuniv.ac.in/b-com/",
+      "highlights": [
+        {
+          "claim": "Covers accounting, economics, business law, taxation, insurance and management.",
+          "excerpt": "Accounting, Economics, Business Law, Taxation, Insurance and Management",
+          "source": "https://code.hindustanuniv.ac.in/b-com/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Six semesters (18 to 20 credits each).",
+          "source": "https://code.hindustanuniv.ac.in/b-com/"
+        }
+      ],
+      "eligibility": {
+        "value": "Class 12/PUC/HSC pass in any stream",
+        "source": "https://code.hindustanuniv.ac.in/b-com/"
+      },
+      "duration": {
+        "value": "3 years; registration valid for 6 academic years",
+        "source": "https://code.hindustanuniv.ac.in/b-com/"
+      },
+      "examMode": {
+        "value": "ESE as online proctored exams for online UG programmes",
+        "source": "https://code.hindustanuniv.ac.in/evaluation/"
+      },
+      "careerSupport": [],
+      "copy": "The three-year online B.Com covers accounting, economics, business law, taxation, insurance and management across six semesters. Registration stays valid for six academic years."
+    },
+    "BBA": {
+      "pageUrl": "https://code.hindustanuniv.ac.in/bba/",
+      "highlights": [
+        {
+          "claim": "Over seven specialisations, with electives including Logistics and Tourism; aimed at marketing, finance and HR roles in aviation, tourism, travel and logistics.",
+          "excerpt": "With over 7 popular specializations",
+          "source": "https://code.hindustanuniv.ac.in/bba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Six semesters (14 to 19 credits each) with specialisation electives.",
+          "source": "https://code.hindustanuniv.ac.in/bba/"
+        }
+      ],
+      "eligibility": {
+        "value": "Class 12/PUC/HSC pass in any stream",
+        "source": "https://code.hindustanuniv.ac.in/bba/"
+      },
+      "duration": {
+        "value": "3 years; registration valid for 6 academic years",
+        "source": "https://code.hindustanuniv.ac.in/bba/"
+      },
+      "examMode": {
+        "value": "ESE as online proctored exams for online UG programmes",
+        "source": "https://code.hindustanuniv.ac.in/evaluation/"
+      },
+      "careerSupport": [],
+      "copy": "Six semesters make up the online BBA, which offers over seven specialisations, with electives such as Logistics and Tourism. The portal aims it at marketing, finance and HR roles in aviation, tourism, travel and logistics."
+    },
+    "BCA": {
+      "pageUrl": "https://code.hindustanuniv.ac.in/bca/",
+      "highlights": [
+        {
+          "claim": "Curriculum aligned to current technology trends, with Data Analytics and Database Systems electives.",
+          "excerpt": "crafted in line with the latest developments and trends in technology",
+          "source": "https://code.hindustanuniv.ac.in/bca/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Six semesters (17 to 21 credits each).",
+          "source": "https://code.hindustanuniv.ac.in/bca/"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 in any stream with 50% or more, without approximation",
+        "source": "https://code.hindustanuniv.ac.in/bca/"
+      },
+      "duration": {
+        "value": "3 years; registration valid for 6 academic years",
+        "source": "https://code.hindustanuniv.ac.in/bca/"
+      },
+      "examMode": {
+        "value": "ESE as online proctored exams for online UG programmes",
+        "source": "https://code.hindustanuniv.ac.in/evaluation/"
+      },
+      "careerSupport": [],
+      "copy": "HITS's online BCA is a three-year, six-semester degree with a curriculum aligned to current technology trends. Electives include Data Analytics and Database Systems."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "programDetails.MBA.specs",
+      "ours": "['Finance']",
+      "official": "Electives: Finance, Marketing & HR, Tourism, Aviation, Hospital, Logistics & Supply Chain, Sports, Operations Management",
+      "source": "https://code.hindustanuniv.ac.in/mba/"
+    },
+    {
+      "field": "nirfEng",
+      "ours": "75",
+      "official": "Portal About page says NIRF 107th among engineering institutions (year not stated; nirfindia.org not reachable, 403)",
+      "source": "https://code.hindustanuniv.ac.in/about-hits/"
+    },
+    {
+      "field": "programDetails.MBA/MCA topCompanies and avgSalary",
+      "ours": "MBA: TCS, Infosys, Wipro, HDFC Bank, Rs 4L-12L; MCA: TCS ... Accenture, Rs 4L-14L",
+      "official": "NOT FOUND: portal names no recruiters and prints no salary; it says only 'Over 100+ hiring partners'",
+      "source": "https://code.hindustanuniv.ac.in/"
+    }
+  ],
+  "notes": "The portal's About HITS page is internally stale: it says NAAC 'A' with CGPA 3.3, while the portal home announces NAAC A+; naac.gov.in xlsx (via audits/naac-audit-2026-11-19.md) shows A+, c2, CGPA 3.48, 06-10-2023, so A+ is the regulator-matched grade. Establishment year not printed on the pages read. Exam mode for the online MBA/MCA ESE is ambiguous: the evaluation page gives in-person ESE for ODL MBA/MCA and online proctored ESE for online UG only. Portal also lists an Online Executive MBA, M.Com, M.A. English and M.Sc. UGC-DEB cross-check uses audits/ugc-deb-2026-08/main.json and audits/verify/hindustan-institute-technology-online-mba-2026-11-28.md. Fees not recorded (out of scope).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 65,
+  "copy": {
+    "intro": "Based in Chennai, HITS is a deemed-to-be university and part of the Hindustan Group of Institutions. Its online programmes follow a blended, flipped-classroom model, with pre-recorded videos for self-study and live online sessions.",
+    "usps": "HITS holds a NAAC A+ grade and worked with Coursera to build Honours, Minors and value-added certificates.",
+    "learning": "Every module has interactive live sessions, and pre-recorded videos cover self-study in between. Students can also take Coursera courses for two credits a semester, and all teaching and assessment is in English.",
+    "career": "HITS says it has over 100 hiring partners, and its MBA page offers placement assistance. Sessions with industry experts and a student counselling page round out the support.",
+    "faculty": "Dr. Anand Jacob Verghese is Chancellor and Dr. Aby Sam is Executive Director, and the faculty below teach on the online programmes."
+  }
+}

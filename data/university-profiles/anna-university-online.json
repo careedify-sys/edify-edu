@@ -1,0 +1,173 @@
+{
+  "id": "anna-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.annauniv.edu/",
+  "onlinePortal": "https://onlinecde.annauniv.edu/",
+  "portalOfficialEvidence": "Subdomain of annauniv.edu, Anna University Centre for Distance Education; linked from annauniv.edu as ODL/Online Programs (per audits/verify/anna-university-online-mba-2026-11-28.md).",
+  "established": {
+    "value": "4 September 1978",
+    "source": "https://onlinecde.annauniv.edu/"
+  },
+  "type": {
+    "value": null,
+    "source": null
+  },
+  "campus": {
+    "city": null,
+    "state": null,
+    "source": null
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Synchronous live MBA classes Monday to Thursday, 6:30 to 8:40 pm IST.",
+      "excerpt": "Monday to Thursday ( IST(evening slots)- 6:30p.m. to 8:40 p.m.)",
+      "source": "https://onlinecde.annauniv.edu/"
+    },
+    {
+      "claim": "Delivery through an LMS integrating all four quadrants.",
+      "excerpt": "Delivery of programme will be made through a LMS which integrates all the four quadrants",
+      "source": "https://onlinecde.annauniv.edu/mod/page/view.php?id=30"
+    },
+    {
+      "claim": "Minimum 75% participation in all online activities before end-semester exams, per UGC guidelines.",
+      "excerpt": "minimum participation of 75% in all the activities",
+      "source": "https://onlinecde.annauniv.edu/mod/page/view.php?id=30"
+    },
+    {
+      "claim": "Evaluation is 30% continuous assessment and 70% end-semester examination.",
+      "excerpt": "Continuous or formative assessment - 30%",
+      "source": "https://onlinecde.annauniv.edu/mod/page/view.php?id=30"
+    },
+    {
+      "claim": "Semester pattern only.",
+      "excerpt": "We follow only semester pattern.",
+      "source": "https://onlinecde.annauniv.edu/mod/page/view.php?id=30"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Online Cell offers programmes on a digital platform for learning anytime, anywhere.",
+      "excerpt": "enable learning at anytime and from anywhere",
+      "source": "https://onlinecde.annauniv.edu/"
+    },
+    {
+      "claim": "Stated aim to incorporate the latest industry trends in the curriculum.",
+      "excerpt": "To incorporate the latest industry trends in the curriculum",
+      "source": "https://onlinecde.annauniv.edu/"
+    },
+    {
+      "claim": "Distance education for professional programmes since 2007.",
+      "excerpt": "Programmes through Distance mode from the year 2007",
+      "source": "https://onlinecde.annauniv.edu/"
+    },
+    {
+      "claim": "Online degrees recognised on par with on-campus programmes under UGC Regulations 2020.",
+      "excerpt": "online degree programmes are recognized on par with on-campus programmes",
+      "source": "https://onlinecde.annauniv.edu/mod/page/view.php?id=30"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online MBA (Business Analytics) and MBA (General Management) are UGC-DEB approved and entitled",
+      "source": "https://onlinecde.annauniv.edu/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "Online MBA (BA) and MBA (GM) recognised by AICTE; AICTE approval notice for 2022-2023 linked",
+      "source": "https://onlinecde.annauniv.edu/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "NIRF",
+      "value": "Ranked 18th in the Overall category (no year printed)",
+      "source": "https://onlinecde.annauniv.edu/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://onlinecde.annauniv.edu/mod/page/view.php?id=1053",
+      "highlights": [
+        {
+          "claim": "Two online MBA tracks: Business Analytics and General Management.",
+          "excerpt": "Online MBA (Business Analytics), MBA (General Management) programmes",
+          "source": "https://onlinecde.annauniv.edu/"
+        },
+        {
+          "claim": "Admission through an online entrance examination (OEET) conducted by CDE.",
+          "excerpt": "All the students must undertake an Online entrance examination (OEET)",
+          "source": "https://onlinecde.annauniv.edu/mod/page/view.php?id=30"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Courses shown include Management Concepts and Organization Behavior, Statistical Methods for Decision Making, Data Mining and Business Intelligence, Multivariate Data Analysis, Legal Aspects for Business, Managerial Economics, Human Resource Management.",
+          "source": "https://onlinecde.annauniv.edu/"
+        }
+      ],
+      "eligibility": {
+        "value": "Any Bachelor's Degree (brochure for details); online entrance exam OEET; allotment by marks in the qualifying exam",
+        "source": "https://onlinecde.annauniv.edu/mod/page/view.php?id=30"
+      },
+      "duration": {
+        "value": "Four semesters (year count not printed in page text)",
+        "source": "https://onlinecde.annauniv.edu/mod/page/view.php?id=1053"
+      },
+      "examMode": {
+        "value": "Online end-semester exams conducted by COE, weekday and weekend sessions (10 am-1 pm, 2:30-5:30 pm IST); proctored, laptop with web camera instructions posted",
+        "source": "https://onlinecde.annauniv.edu/"
+      },
+      "careerSupport": [],
+      "copy": "Anna University's online MBA runs over four semesters in either Business Analytics or General Management. Admission is through an online entrance examination (OEET) conducted by CDE. Courses include Statistical Methods for Decision Making, Data Mining and Business Intelligence, and Managerial Economics."
+    },
+    "MCA": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND (no online MCA page on the portal)",
+        "source": "https://onlinecde.annauniv.edu/"
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "programs (MCA)",
+      "ours": "programs ['MBA', 'MCA']",
+      "official": "Portal lists only Online MBA (Business Analytics) and MBA (General Management) as online; MCA is mentioned only as a distance-mode programme since 2007. DEB online MCA row not checked",
+      "source": "https://onlinecde.annauniv.edu/"
+    },
+    {
+      "field": "MBA eligibility",
+      "ours": "'Graduation with 50% marks from recognized university'",
+      "official": "Any Bachelor's Degree plus online entrance exam OEET (no 50% in text)",
+      "source": "https://onlinecde.annauniv.edu/mod/page/view.php?id=30"
+    }
+  ],
+  "notes": "Portal is a Moodle site; many announcements date from 2021-2023 and the FAQ/fee page was last modified October 2021, so content may be stale. Brochures are image-only PDFs. No career or placement service is described on the pages read; careerSupport left empty. The faculty entry is a name on a course card, not a stated designation. NIRF claim (18th, Overall, no year) differs in category from our site's NIRF #20 (University); not a direct conflict. Regulator checks: UGC-DEB MBA (GM and BA) Online 2026-27 and NAAC A++ (cycle 3, 21-08-2023) per audits/verify/anna-university-online-mba-2026-11-28.md. Fees out of scope.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 15,
+  "copy": {
+    "intro": "Established on 4 September 1978, Anna University runs its online programmes through an Online Cell on a digital platform. Its online MBA comes in two UGC-DEB entitled tracks, Business Analytics and General Management. The university has offered distance education for professional programmes since 2007.",
+    "usps": "Anna University says its curriculum aims to keep up with the latest industry trends. Its online degrees are recognised on par with on-campus programmes under UGC Regulations 2020.",
+    "learning": "MBA classes are live from Monday to Thursday, 6:30 to 8:40 pm IST, on an LMS that covers all four quadrants. Learners need at least 75% participation in online activities before end-semester exams.",
+    "career": null,
+    "faculty": null
+  }
+}

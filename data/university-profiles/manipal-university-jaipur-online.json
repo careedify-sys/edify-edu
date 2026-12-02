@@ -1,0 +1,427 @@
+{
+  "id": "manipal-university-jaipur-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://jaipur.manipal.edu/",
+  "onlinePortal": "https://www.onlinemanipal.com/",
+  "portalOfficialEvidence": "Portal FAQ: platform by the Manipal Group offering MUJ, MAHE and SMU degrees; MUJ institution page carries messages from the MUJ President and the Director, Centre for Distance & Online Education, MUJ. Same portal is officialUrl in lib/data.ts and in the earlier verify sheet.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "NOT FOUND (portal says part of the Manipal Group; university type not printed on pages read)",
+    "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+  },
+  "campus": {
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "source": "https://www.onlinemanipal.com/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. N N Sharma",
+      "designation": "President, Manipal University Jaipur",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+    },
+    {
+      "name": "Dr. Gadapa Mallikarjuna",
+      "designation": "Director - Centre for Distance & Online Education, Manipal University Jaipur",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Avnish Vijay",
+      "designation": "Assistant Director & Associate Professor; Program Coordinator, MBA (CDOE)",
+      "qualification": null,
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+    },
+    {
+      "name": "Dr. Kasinathan S",
+      "designation": "Professor and Deputy Director, CDOE",
+      "qualification": null,
+      "area": "Management subjects",
+      "programme": "MBA",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+    },
+    {
+      "name": "Dr. David Campbell",
+      "designation": "Assistant Professor - Management programs, CDOE",
+      "qualification": null,
+      "area": "Business Analytics, Machine Learning",
+      "programme": "MBA",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+    },
+    {
+      "name": "Dr. Shilpi Chakravarty",
+      "designation": "Associate Professor, CDOE",
+      "qualification": null,
+      "area": null,
+      "programme": "centre",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+    },
+    {
+      "name": "Dr. Mahesh Chandra Joshi",
+      "designation": "Professor and Program Coordinator - BBA, CDOE",
+      "qualification": null,
+      "area": null,
+      "programme": "centre",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+    },
+    {
+      "name": "Dr. Priyanka Mathur",
+      "designation": "Associate Professor and Program Coordinator (BCA), CDOE",
+      "qualification": null,
+      "area": "AI, computer graphics, data structures, cryptography",
+      "programme": "centre",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+    },
+    {
+      "name": "Dr. Vandna Misra",
+      "designation": "Professor and Program Coordinator - B.Com, CDOE",
+      "qualification": null,
+      "area": "Commerce",
+      "programme": "centre",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+    },
+    {
+      "name": "Dr. Asha Mamraj Sharma",
+      "designation": "Programme Coordinator of M.Com and Associate Professor, CDOE",
+      "qualification": "Ph.D.",
+      "area": "Commerce, cost and management accounting",
+      "programme": "centre",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "MUJ launched its online degree programmes in 2021 (President's message).",
+      "excerpt": "launched its online degree programs three years ago, in 2021",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+    },
+    {
+      "claim": "Fully online enrolment, classes, assignments, exams, student support and placement, with campus events.",
+      "excerpt": "Fully online experience with campus immersion",
+      "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur"
+    },
+    {
+      "claim": "MBA Special Access: 110+ hours of foundation and professional courses with certification.",
+      "excerpt": "Access 110+ hours of professional education courses",
+      "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur"
+    },
+    {
+      "claim": "Term-end exams are computer-based and online proctored; learners pick exam slots first come, first served.",
+      "excerpt": "computer-based and online proctored",
+      "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur"
+    },
+    {
+      "claim": "MBA study load 15-20 hours per week, 90 credits.",
+      "excerpt": "15-20 Hours Per Week",
+      "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur"
+    },
+    {
+      "claim": "Weekly webinars with industry leaders and in-person campus meetups.",
+      "excerpt": "Weekly webinars with industry leaders",
+      "source": "https://www.onlinemanipal.com/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Institution page headline offers 100% placement assistance (assistance, not placement).",
+      "excerpt": "Top Quality Online Degrees with 100% Placement Assistance",
+      "kind": "service",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+    },
+    {
+      "claim": "AI-enabled placement portal for assessments, job applications and tracking.",
+      "excerpt": "Enrol on our AI-enabled Placement Portal",
+      "kind": "service",
+      "source": "https://www.onlinemanipal.com/placements"
+    },
+    {
+      "claim": "Self-paced modules on resume building, group discussions, interviews and LinkedIn profiles.",
+      "excerpt": "cover resume building, professional etiquette, Group Discussions",
+      "kind": "service",
+      "source": "https://www.onlinemanipal.com/placements"
+    },
+    {
+      "claim": "Placement drives and job fairs, including in-person interviews.",
+      "excerpt": "Placement Drives",
+      "kind": "service",
+      "source": "https://www.onlinemanipal.com/placements"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "NAAC A+ university, part of the Manipal Group.",
+      "excerpt": "NAAC A+ accredited, UGC approved university",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+    },
+    {
+      "claim": "MBA offers super (one elective) or dual (two electives) specialisation from 14 listed electives.",
+      "excerpt": "Online MBA with Super/Dual Specialization",
+      "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur"
+    },
+    {
+      "claim": "A CDOE faculty member runs a MOOC course, AI in Accounting, which the portal calls widely popular.",
+      "excerpt": "Her MOOC course, AI in Accounting, is widely popular",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "UGC-entitled online degrees",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A+",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "'AICTE Norms Compliant'",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Coursera",
+      "what": "LMS",
+      "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur",
+      "highlights": [
+        {
+          "claim": "14 electives listed incl. AI for Business, Analytics and Data Science, BFSI, IT & FinTech, Project Management (benefits text says 13).",
+          "excerpt": "MBA Electives/Specializations Offered",
+          "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur"
+        },
+        {
+          "claim": "Super or dual specialisation option.",
+          "excerpt": "one elective for super specialization or two electives for a dual",
+          "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur"
+        },
+        {
+          "claim": "Real-world case studies.",
+          "excerpt": "Real-world case studies",
+          "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Entrepreneurial Practice, Business Communication, Managerial Economics, Financial Accounting, Data Visualisation (Excel/Tableau), Organizational Behaviour, Marketing Management.",
+          "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur"
+        },
+        {
+          "claim": "Sem 2: Business Research Methods (R/Python), Operation Management, HRM, Management Accounting, Financial Management.",
+          "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2+3-year bachelor's from a recognised university (or AIU equivalent) with minimum 50% aggregate in graduation (45% reserved categories).",
+        "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur"
+      },
+      "duration": {
+        "value": "24 months (4 semesters)",
+        "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur"
+      },
+      "examMode": {
+        "value": "Term-end exam computer-based and online proctored; slot booking",
+        "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur"
+      },
+      "careerSupport": [
+        {
+          "claim": "Placement assistance via Online Manipal placement cell and portal.",
+          "excerpt": "Placement Assistance",
+          "source": "https://www.onlinemanipal.com/placements"
+        }
+      ],
+      "copy": "MUJ's online MBA runs 24 months and lets students take one elective or two from a list that includes AI for Business, Analytics and Data Science, BFSI and IT & FinTech. Early semesters cover managerial economics, data visualisation in Excel and Tableau, and business research methods using R or Python."
+    },
+    "MCA": {
+      "pageUrl": "https://www.onlinemanipal.com/online-mca-degree-muj",
+      "highlights": [
+        {
+          "claim": "MUJ MCA tracks on the portal include AI & ML, Cybersecurity and Cloud Computing.",
+          "excerpt": "Online MCA in AI & ML",
+          "source": "https://www.onlinemanipal.com/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Min. 50% marks in graduation (summary tile)",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      },
+      "duration": {
+        "value": "24 months (4 semesters)",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://www.onlinemanipal.com/online-bba-degree-muj",
+      "highlights": [
+        {
+          "claim": "BBA electives include Entrepreneurship, Marketing, Finance & Accounting, Data Analytics, Retail & Ecommerce, Digital Marketing, HRM.",
+          "excerpt": "BBA in Entrepreneurship Management",
+          "source": "https://www.onlinemanipal.com/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2",
+        "source": "https://www.onlinemanipal.com/online-bba-degree-muj"
+      },
+      "duration": {
+        "value": "36 months (6 semesters)",
+        "source": "https://www.onlinemanipal.com/online-bba-degree-muj"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://www.onlinemanipal.com/online-bca-degree-muj",
+      "highlights": [
+        {
+          "claim": "BCA tracks include Data Science & Analytics, Cloud Computing, Cybersecurity.",
+          "excerpt": "BCA in Cybersecurity",
+          "source": "https://www.onlinemanipal.com/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2",
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      },
+      "duration": {
+        "value": "36 months (6 semesters)",
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "https://www.onlinemanipal.com/online-bcom-degree-muj",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2",
+        "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+      },
+      "duration": {
+        "value": "36 months (6 semesters)",
+        "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://www.onlinemanipal.com/online-mcom-degree-muj",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree",
+        "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
+      },
+      "duration": {
+        "value": "24 months (4 semesters)",
+        "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MSc": {
+      "pageUrl": "https://www.onlinemanipal.com/online-msc-mathematics-muj",
+      "highlights": [
+        {
+          "claim": "MUJ MSc on the portal is MSc Mathematics.",
+          "excerpt": "Online MSc in Mathematics from MUJ",
+          "source": "https://www.onlinemanipal.com/online-msc-mathematics-muj"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree (summary tile)",
+        "source": "https://www.onlinemanipal.com/online-msc-mathematics-muj"
+      },
+      "duration": {
+        "value": "24 months (4 semesters)",
+        "source": "https://www.onlinemanipal.com/online-msc-mathematics-muj"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://www.onlinemanipal.com/online-ma-journalism-and-mass-communication",
+      "highlights": [
+        {
+          "claim": "MUJ MA options seen: Journalism & Mass Communication; MA International Relations is also listed on the MUJ institution page.",
+          "excerpt": "Online MA in Journalism & Mass Communication from MUJ",
+          "source": "https://www.onlinemanipal.com/online-ma-journalism-and-mass-communication"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree (summary tile)",
+        "source": "https://www.onlinemanipal.com/online-ma-journalism-and-mass-communication"
+      },
+      "duration": {
+        "value": "24 months (4 semesters)",
+        "source": "https://www.onlinemanipal.com/online-ma-journalism-and-mass-communication"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "NIRF Management rank",
+      "ours": "NIRF #81 (Management 2025) badge",
+      "official": "Portal prints 'Rank 9 Amongst India's Top 10 Universities (Management) 2024' with no ranking body; no NIRF Management figure on pages read (nirfindia.org 403)",
+      "source": "https://www.onlinemanipal.com/institution/manipal-university-jaipur"
+    }
+  ],
+  "notes": "Portal is shared with MAHE and SMU; placement figures are Online-Manipal-wide. MA English on the portal belongs to SMU, not MUJ. MBA page lists 14 electives but says 13 in benefits text. Fees per memory note are tracked separately (out of scope). Regulator checks reused from audits/verify/manipal-university-jaipur-online-mba-2026-11-28.md (NAAC declared 14-02-2020, possibly lapsed per 19 Nov NAAC audit).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 45,
+  "copy": {
+    "intro": "Manipal University Jaipur, part of the Manipal Group, launched its online degree programmes in 2021. Enrolment, classes, assignments, exams and student support all happen online, with campus events alongside.",
+    "usps": "MUJ holds a NAAC A+ grade. Its online MBA offers a super or dual specialisation from 14 listed electives, and one CDOE faculty member runs a MOOC course called AI in Accounting.",
+    "learning": "Term-end exams are computer-based and proctored online, and learners book slots first come, first served. The MBA expects 15 to 20 hours of study a week, with weekly webinars from industry leaders.",
+    "career": "MUJ says its placement assistance runs through an AI-enabled placement portal. Self-paced modules cover resumes, group discussions, interviews and LinkedIn profiles, and placement drives include in-person interviews.",
+    "faculty": "Dr. N N Sharma is President of MUJ and Dr. Gadapa Mallikarjuna directs the Centre for Distance & Online Education, where the faculty below teach."
+  }
+}

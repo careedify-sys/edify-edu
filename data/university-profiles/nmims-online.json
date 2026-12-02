@@ -1,0 +1,275 @@
+{
+  "id": "nmims-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.nmims.edu/",
+  "onlinePortal": "https://online.nmims.edu/",
+  "portalOfficialEvidence": "Portal is a subdomain of nmims.edu; About page describes NMIMS CDOE as the distance education arm of SVKM's NMIMS; fees payable to 'SVKM's NMIMS'.",
+  "established": {
+    "value": "1981 (NMIMS foundation); deemed university 2003; distance arm (now CDOE) 1994",
+    "source": "https://online.nmims.edu/about"
+  },
+  "type": {
+    "value": "Deemed-to-be-University under Section 3 of the UGC Act 1956; UGC Category I autonomy (2018)",
+    "source": "https://online.nmims.edu/about"
+  },
+  "campus": {
+    "city": "Mumbai",
+    "state": "Maharashtra",
+    "source": "https://online.nmims.edu/programs/hub/mba-online"
+  },
+  "leadership": [
+    {
+      "name": "Dr. Abhishek Ranjan",
+      "designation": "Pro Vice-Chancellor (NMIMS CDOE leadership)",
+      "source": "https://online.nmims.edu/about/team"
+    },
+    {
+      "name": "Dr. Priya Mary Mathew",
+      "designation": "Director, NMIMS CDOE",
+      "source": "https://online.nmims.edu/about/team"
+    },
+    {
+      "name": "Dr. Sandeep Tomar",
+      "designation": "Additional Registrar",
+      "source": "https://online.nmims.edu/about/team"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Live online interactive lectures with faculty and peers.",
+      "excerpt": "Live Online Interactive Lectures and in-depth interaction with faculty & peers",
+      "source": "https://online.nmims.edu/"
+    },
+    {
+      "claim": "24x7 access to recorded lectures, e-books, journals and lecture transcripts.",
+      "excerpt": "Get 24X7 access to recorded lectures and interact with faculty.",
+      "source": "https://online.nmims.edu/programs/hub/mba-online"
+    },
+    {
+      "claim": "Student Zone on the portal and mobile app for all courseware.",
+      "excerpt": "Access the Student Zone on our portal and mobile app",
+      "source": "https://online.nmims.edu/programs/hub/mba-online"
+    },
+    {
+      "claim": "Programmes follow a Knowledge-Skill-Attitude (KSA) framework.",
+      "excerpt": "Programs follow the KSA (Knowledge-Skill-Attitude) framework",
+      "source": "https://online.nmims.edu/about"
+    },
+    {
+      "claim": "The FAQ says the on-campus immersion for the MBA (WX) is held in Term 6.",
+      "excerpt": "Immersion program for MBA Working Executive will be conducted in Term 6",
+      "source": "https://online.nmims.edu/faq"
+    },
+    {
+      "claim": "Dedicated student success team via ticketing tool, callback or chat (Mon-Sat, 9 AM-7 PM).",
+      "excerpt": "Dedicated student success team",
+      "source": "https://online.nmims.edu/programs/hub/mba-online"
+    },
+    {
+      "claim": "Faculty described as academicians from IITs and IIMs plus industry veterans.",
+      "excerpt": "renowned academicians from IITs, IIMs and industry veterans",
+      "source": "https://online.nmims.edu/programs/hub/mba-online"
+    },
+    {
+      "claim": "Live lectures began in 2012 per the milestones timeline.",
+      "excerpt": "the institute commenced live lectures",
+      "source": "https://online.nmims.edu/about"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "One-on-one career coaching for a career roadmap.",
+      "excerpt": "One-on-one personalised guidance by an expert coach",
+      "kind": "service",
+      "source": "https://online.nmims.edu/programs/hub/mba-online"
+    },
+    {
+      "claim": "Resume building, social media profiling and personal branding mentoring.",
+      "excerpt": "Resume building, Social Media Profiling and Personal Branding",
+      "kind": "service",
+      "source": "https://online.nmims.edu/programs/hub/mba-online"
+    },
+    {
+      "claim": "One-on-one practice interviews.",
+      "excerpt": "One-on-one practice interview sessions",
+      "kind": "service",
+      "source": "https://online.nmims.edu/programs/hub/mba-online"
+    },
+    {
+      "claim": "Aptitude and psychometric assessment to identify career paths.",
+      "excerpt": "aptitude and psychometric tests",
+      "kind": "service",
+      "source": "https://online.nmims.edu/programs/hub/mba-online"
+    },
+    {
+      "claim": "Job portal with AI-powered job recommendations and profile boost to recruiters.",
+      "excerpt": "AI-powered systems suggest jobs tailored to your skills",
+      "kind": "service",
+      "source": "https://online.nmims.edu/career-services"
+    },
+    {
+      "claim": "Career Services available to all semester students and alumni except certificate programmes.",
+      "excerpt": "All semester students & alumni; from all programs, except Certificate programs.",
+      "kind": "service",
+      "source": "https://online.nmims.edu/career-services"
+    },
+    {
+      "claim": "Milestones: in 2019, 50+ corporates, MNCs and start-ups tied up as hiring partners.",
+      "excerpt": "50+ corporates, MNCs and start-ups tie up with NGASCE as Hiring Partners",
+      "kind": "university-claim",
+      "source": "https://online.nmims.edu/about"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "NAAC A++ with a score of 3.67 (awards page, 2025).",
+      "excerpt": "highest NAAC Accreditation score of 3.67 A ++ Grade",
+      "source": "https://online.nmims.edu/about/awards"
+    },
+    {
+      "claim": "UGC Category I autonomy since 2018.",
+      "excerpt": "NMIMS Granted Category - I Autonomy by UGC - 2018",
+      "source": "https://online.nmims.edu/about/awards"
+    },
+    {
+      "claim": "Distance and online education since 1994.",
+      "excerpt": "inaugurated its distance education program",
+      "source": "https://online.nmims.edu/about"
+    },
+    {
+      "claim": "Programmes designed for working professionals; work experience not required for MBA.",
+      "excerpt": "It's not necessary to have work experience to pursue this degree.",
+      "source": "https://online.nmims.edu/programs/hub/mba-online"
+    },
+    {
+      "claim": "Enterprise programmes: customised and employee-education programmes for companies.",
+      "excerpt": "Choose from a range of programs or tailor them to suit your business needs.",
+      "source": "https://online.nmims.edu/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Programmes entitled and recognised by UGC and UGC-DEB",
+      "source": "https://online.nmims.edu/about",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A++, 3.67, 4th cycle, 2025",
+      "source": "https://online.nmims.edu/about/awards",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC Category I",
+      "value": "Granted 2018",
+      "source": "https://online.nmims.edu/about/awards",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://online.nmims.edu/programs/hub/mba-online",
+      "highlights": [
+        {
+          "claim": "Specialisations shown on the hub: Marketing, Business Management, Operations and Data Sciences, Information Technology Management, Business Analytics.",
+          "excerpt": "MBA (Operations and Data Sciences)",
+          "source": "https://online.nmims.edu/programs/hub/mba-online"
+        },
+        {
+          "claim": "Built for general management and leadership skills.",
+          "excerpt": "designed to build deep general management and leadership skills",
+          "source": "https://online.nmims.edu/programs/hub/mba-online"
+        },
+        {
+          "claim": "Separate MBA (Working Executive) programme in online mode.",
+          "excerpt": "MBA Working Executive Degree In Online Mode",
+          "source": "https://online.nmims.edu/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's (10+2+3) in any discipline or AIU-recognised equivalent with minimum 50% at graduation (45% SC/ST/OBC/PwD); work experience not required.",
+        "source": "https://online.nmims.edu/programs/hub/mba-online"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters, 4 years validity",
+        "source": "https://online.nmims.edu/programs/hub/mba-online"
+      },
+      "examMode": {
+        "value": "Evaluation: IA + TEE (mode not stated)",
+        "source": "https://online.nmims.edu/programs/hub/mba-online"
+      },
+      "careerSupport": [
+        {
+          "claim": "Coaching, profile development, practice interviews and assessments.",
+          "excerpt": "targeted assessments, personalised coaching and professional development tools",
+          "source": "https://online.nmims.edu/programs/hub/mba-online"
+        }
+      ],
+      "copy": "At NMIMS, the online MBA builds general management and leadership skills over four semesters, with four years of validity. Specialisations on the hub include Marketing, Business Management, Operations and Data Sciences, Information Technology Management and Business Analytics. A separate MBA (Working Executive) also runs in online mode."
+    },
+    "BBA": {
+      "pageUrl": "https://online.nmims.edu/programs/hub/bachelors-program",
+      "highlights": [
+        {
+          "claim": "Six-term curriculum; BBA has a Business Analytics electives option for years 2 and 3.",
+          "excerpt": "BBA with Business Analytics Electives",
+          "source": "https://online.nmims.edu/programs/hub/bachelors-program"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "HSC (10+2) in any discipline with minimum 50% (45% SC/ST/OBC/PwD).",
+        "source": "https://online.nmims.edu/programs/hub/bachelors-program"
+      },
+      "duration": {
+        "value": "6 semesters (terms)",
+        "source": "https://online.nmims.edu/programs/hub/bachelors-program"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "https://online.nmims.edu/programs/hub/bachelors-program",
+      "highlights": [
+        {
+          "claim": "Shares the bachelor's hub with BBA; six-term curriculum in commerce, management and analytics.",
+          "excerpt": "divided into 6 terms",
+          "source": "https://online.nmims.edu/programs/hub/bachelors-program"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "HSC (10+2) in any discipline with minimum 50% (45% SC/ST/OBC/PwD).",
+        "source": "https://online.nmims.edu/programs/hub/bachelors-program"
+      },
+      "duration": {
+        "value": "6 semesters (terms)",
+        "source": "https://online.nmims.edu/programs/hub/bachelors-program"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [],
+  "notes": "Homepage counters (salary increase, alumni, hiring partners) render empty in static HTML; no numbers recorded. Team page names leadership only; no individual faculty listed. About milestones mention NAAC A+ 3.59 in 2017 and Awards mention A++ 3.67 in 2025 (latest). Exam mode not stated; our tagline 'slot-based online exams' is UNCLEAR per the 28 Nov verify sheet. Fees seen but not recorded.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 33,
+  "copy": {
+    "intro": "NMIMS was founded in Mumbai in 1981 and became a deemed-to-be university in 2003, with a distance arm, now the CDOE, running since 1994. Its online programmes are designed for working professionals. Live lectures come with 24x7 access to recordings, e-books and journals.",
+    "usps": "NMIMS holds NAAC A++ with a score of 3.67. Work experience is not required for the MBA, and the university also builds customised programmes for companies' employees.",
+    "learning": "Live lectures began in 2012, and recordings, transcripts and courseware sit in the Student Zone on the portal and mobile app. A student success team answers through tickets, callbacks or chat, Monday to Saturday.",
+    "career": "According to NMIMS, its Career Services include one-on-one coaching, practice interviews and a job portal with AI-powered job recommendations. Services are open to all semester students and alumni, except those in certificate programmes.",
+    "faculty": "Dr. Priya Mary Mathew directs NMIMS CDOE, working with Pro Vice-Chancellor Dr. Abhishek Ranjan and Additional Registrar Dr. Sandeep Tomar."
+  }
+}

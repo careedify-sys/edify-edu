@@ -1,0 +1,256 @@
+{
+  "id": "mohan-babu-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.mbu.asia/",
+  "onlinePortal": "https://mbuonline.asia/",
+  "portalOfficialEvidence": "mbu.asia links to mbuonline.asia (recorded in audits/verify/mohan-babu-university-online-mba-2026-11-28.md); portal footer '© 2026 Mohan Babu University (MBU)' and its academic regulations and calendars are hosted on www.mbu.asia.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Private University (as listed on the UGC-DEB register; not printed on pages read)",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Tirupati",
+    "state": "Andhra Pradesh",
+    "source": "https://www.mbu.asia/"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Live interactive sessions held in real time on weekends.",
+      "excerpt": "Participate in live learning sessions conducted in real time on weekends.",
+      "source": "https://mbuonline.asia/"
+    },
+    {
+      "claim": "More than 400 hours of recorded video content.",
+      "excerpt": "more than 400 hours of recorded video content",
+      "source": "https://mbuonline.asia/"
+    },
+    {
+      "claim": "Learning Management System for resources, course information and university communications.",
+      "excerpt": "Use the university's Learning Management System",
+      "source": "https://mbuonline.asia/"
+    },
+    {
+      "claim": "Online proctored examinations with AI-powered live monitoring.",
+      "excerpt": "AI-powered live monitoring for proctored examinations",
+      "source": "https://mbuonline.asia/"
+    },
+    {
+      "claim": "Interactive assignments delivered through the LMS.",
+      "excerpt": "interactive assignments, online examinations and university communications",
+      "source": "https://mbuonline.asia/"
+    },
+    {
+      "claim": "MBA uses case studies, simulations and industry-driven projects.",
+      "excerpt": "simulations, case studies, and industry-driven projects",
+      "source": "https://mbuonline.asia/online-mba.html"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Portal mentions academic guidance and career counselling among student support services.",
+      "excerpt": "academic guidance, career counselling and other student support services",
+      "kind": "service",
+      "source": "https://mbuonline.asia/"
+    },
+    {
+      "claim": "MBA semester 1 includes an Aptitude Training course.",
+      "excerpt": "APTITUDE TRAINING",
+      "kind": "service",
+      "source": "https://mbuonline.asia/online-mba.html"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "MBA curriculum includes Essentials of Cyber Security, Design Thinking, ESG and a capstone project.",
+      "excerpt": "DESIGN THINKING FOR BUSINESS",
+      "source": "https://mbuonline.asia/online-mba.html"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Portal makes recognition claims; DEB register lists MBU online MBA 2026-27",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://mbuonline.asia/online-mba.html",
+      "highlights": [
+        {
+          "claim": "Semester 4 electives: student picks two of Finance, Marketing and HR, one course each (the overview also mentions Entrepreneurship and Business Analytics tracks).",
+          "excerpt": "Student shall select any two of the Electives (Finance, Marketing and HR).",
+          "source": "https://mbuonline.asia/online-mba.html"
+        },
+        {
+          "claim": "Capstone project in semester 4.",
+          "excerpt": "CAPSTONE PROJECT",
+          "source": "https://mbuonline.asia/online-mba.html"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Business Statistics, Economics for Managers, Management and OB, Financial Accounting, IT for Managerial Applications, Essentials of Cyber Security, Aptitude Training.",
+          "source": "https://mbuonline.asia/online-mba.html"
+        },
+        {
+          "claim": "Sem 2: HRM, Marketing, Production and Operations, Operations Research, Financial Management, Legal Aspects, Data Analysis using Spreadsheets, Entrepreneurship, International Business.",
+          "source": "https://mbuonline.asia/online-mba.html"
+        },
+        {
+          "claim": "Sem 3: Business Research Methodology, Industrial Relations, Knowledge Management, Digital Marketing, Strategic Management, Strategic Financial Management, CRM, Design Thinking, ESG.",
+          "source": "https://mbuonline.asia/online-mba.html"
+        }
+      ],
+      "eligibility": {
+        "value": "NOT FOUND (programme page prints none)",
+        "source": "https://mbuonline.asia/online-mba.html"
+      },
+      "duration": {
+        "value": "2 years per brochure (image-only PDF; value as recorded in the 28 Nov verify sheet, not re-read)",
+        "source": "https://mbuonline.asia/img/mbu_online.pdf"
+      },
+      "examMode": {
+        "value": "Online proctored with AI-powered live monitoring; location not stated",
+        "source": "https://mbuonline.asia/"
+      },
+      "careerSupport": [],
+      "copy": "Mohan Babu University's online MBA opens with Business Statistics, Financial Accounting and Essentials of Cyber Security in semester one. Semester three brings Design Thinking, ESG and Digital Marketing. In semester four, students pick two of Finance, Marketing and HR as electives and complete a capstone project."
+    },
+    "MCA": {
+      "pageUrl": "https://mbuonline.asia/online-mca.html",
+      "highlights": [
+        {
+          "claim": "Covers software development, data analytics, cloud computing and emerging technologies.",
+          "excerpt": "software development, data analytics, cloud computing",
+          "source": "https://mbuonline.asia/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": "https://mbuonline.asia/online-mca.html"
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": "https://mbuonline.asia/online-mca.html"
+      },
+      "examMode": {
+        "value": "Online proctored",
+        "source": "https://mbuonline.asia/"
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://mbuonline.asia/online-bba.html",
+      "highlights": [
+        {
+          "claim": "Covers finance, marketing, HR and operations management.",
+          "excerpt": "finance, marketing, human resources and operations management",
+          "source": "https://mbuonline.asia/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": "https://mbuonline.asia/online-bba.html"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://mbuonline.asia/"
+      },
+      "examMode": {
+        "value": "Online proctored",
+        "source": "https://mbuonline.asia/"
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://mbuonline.asia/online-bca.html",
+      "highlights": [
+        {
+          "claim": "Covers programming, data structures, cloud computing and cybersecurity.",
+          "excerpt": "programming, data structures, cloud computing and cybersecurity",
+          "source": "https://mbuonline.asia/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": "https://mbuonline.asia/online-bca.html"
+      },
+      "duration": {
+        "value": "3 years (FAQ)",
+        "source": "https://mbuonline.asia/"
+      },
+      "examMode": {
+        "value": "Online proctored",
+        "source": "https://mbuonline.asia/"
+      },
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "https://mbuonline.asia/online-bcom.html",
+      "highlights": [
+        {
+          "claim": "Academic calendars name the programme B.Com (CA).",
+          "excerpt": "B.Com(CA)",
+          "source": "https://mbuonline.asia/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": "https://mbuonline.asia/online-bcom.html"
+      },
+      "duration": {
+        "value": "3 years (FAQ)",
+        "source": "https://mbuonline.asia/"
+      },
+      "examMode": {
+        "value": "Online proctored",
+        "source": "https://mbuonline.asia/"
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "city",
+      "ours": "''",
+      "official": "Sree Sainath Nagar, Tirupati, Andhra Pradesh",
+      "source": "https://www.mbu.asia/"
+    },
+    {
+      "field": "MBA specs",
+      "ours": "['General']",
+      "official": "Two of Finance / Marketing / HR electives in semester 4; DEB lists MBA without specialisation",
+      "source": "https://mbuonline.asia/online-mba.html"
+    },
+    {
+      "field": "eligibility",
+      "ours": "Graduation in any discipline for PG, 10+2 for UG",
+      "official": "NOT FOUND on portal programme pages",
+      "source": "https://mbuonline.asia/online-mba.html"
+    }
+  ],
+  "notes": "Portal homepage copy is unusually hedged and reads like third-party drafting ('MBU's current CDOE website states...', 'Before publishing a definitive claim, the university should confirm the applicable UGC-DEB entitlement'); treat its recognition language as unconfirmed. MBA page nav shows 'Director' and 'Placements' anchors but no names or placement content were in the HTML. No faculty named. Brochure PDF is image-only; not OCR'd. Main-site NIRF and NAAC claims are university-wide, not online-specific; NAAC claim conflicts with the regulator list. Leadership not recorded (main-site leaders not on pages read). Fees out of scope.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 21,
+  "copy": {
+    "intro": "Tirupati is home to Mohan Babu University, a private university in Andhra Pradesh. The university states its online programmes combine weekend live sessions with more than 400 hours of recorded video. Exams are proctored online with AI-powered live monitoring.",
+    "usps": null,
+    "learning": "Course material, assignments and university notices all sit on the LMS. MBA teaching adds case studies, simulations and industry-driven projects.",
+    "career": "The portal lists academic guidance and career counselling among its student support services. MBA students also take an Aptitude Training course in semester one.",
+    "faculty": null
+  }
+}
