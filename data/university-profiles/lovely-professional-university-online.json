@@ -1,0 +1,479 @@
+{
+  "id": "lovely-professional-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.lpu.in/",
+  "onlinePortal": "https://www.lpuonline.com/",
+  "portalOfficialEvidence": "www.lpu.in links the portal in its nav as 'ONLINE EDUCATION' and 'Online Education Admissions' (per today's MBA verify sheet); the portal links back to lpu.in as Regular Education.",
+  "established": {
+    "value": "NOT FOUND for the university; LPU launched online-mode programmes in November 2021",
+    "source": "https://www.lpuonline.com/online-msc-datascience-course"
+  },
+  "type": {
+    "value": "Private university; portal says UGC recognises LPU as a Category 1 University with Graded Autonomy and granted Section 12B status",
+    "source": "https://www.lpuonline.com/approval-and-recognitions"
+  },
+  "campus": {
+    "city": "NOT FOUND",
+    "state": "NOT FOUND",
+    "source": null
+  },
+  "leadership": [],
+  "faculty": [
+    {
+      "name": "Dr. Tanima Dutta",
+      "designation": "Associate Professor",
+      "qualification": "NOT FOUND",
+      "area": "Managerial Economics",
+      "programme": "MBA",
+      "source": "https://www.lpuonline.com/online-mba-course"
+    },
+    {
+      "name": "Dr. Girish Taneja",
+      "designation": "Professor & Associate Dean",
+      "qualification": "NOT FOUND",
+      "area": "Marketing Management",
+      "programme": "MBA",
+      "source": "https://www.lpuonline.com/online-mba-course"
+    },
+    {
+      "name": "Dr. Shikha Goyal",
+      "designation": "Assistant Professor",
+      "qualification": "NOT FOUND",
+      "area": "Organizational Behavior and Human Resource Dynamics",
+      "programme": "MBA",
+      "source": "https://www.lpuonline.com/online-mba-course"
+    },
+    {
+      "name": "Pretty Bhalla",
+      "designation": "Associate Professor",
+      "qualification": "NOT FOUND",
+      "area": "Marketing Management",
+      "programme": "MBA",
+      "source": "https://www.lpuonline.com/online-mba-course"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Online MBA has live lectures by faculty on weekends plus recorded video lectures; 8-10 hours a week recommended.",
+      "excerpt": "LIVE lectures by top-tier faculty on weekends",
+      "source": "https://www.lpuonline.com/online-mba-course"
+    },
+    {
+      "claim": "Students can pick their own exam dates ('Draw Your Datesheet').",
+      "excerpt": "Flexible exam schedule based on personal preferences.",
+      "source": "https://www.lpuonline.com/"
+    },
+    {
+      "claim": "400+ hours of recorded video content and a mobile app for on-the-go access.",
+      "excerpt": "400+ hours of recorded video content",
+      "source": "https://www.lpuonline.com/"
+    },
+    {
+      "claim": "Enrolled students get access to LinkedIn Learning alongside the degree.",
+      "excerpt": "get access to LinkedIn Learning to help you build in-demand skills",
+      "source": "https://www.lpuonline.com/"
+    },
+    {
+      "claim": "Exams for online-mode programmes are conducted online through the 'My Class' interface on the LMS; there are no offline exams.",
+      "excerpt": "Exams for Online mode Programs are conducted Online. There are no Offline Exams.",
+      "source": "https://www.lpuonline.com/online-mba-course"
+    },
+    {
+      "claim": "End-term exam carries 70% and continuous assessment (graded assignments, participation in live classes, forums, quizzes) carries 30%.",
+      "excerpt": "End Term Exam carry 70% weightage; Continuous Assessment carries 30% weightage",
+      "source": "https://www.lpuonline.com/online-mba-course"
+    },
+    {
+      "claim": "Master classes and guest lectures by industry experts.",
+      "excerpt": "Master Classes and Guest Lectures led by Industry experts",
+      "source": "https://www.lpuonline.com/"
+    },
+    {
+      "claim": "Batches start every 6 months; English medium (some Hindi courses in BA).",
+      "excerpt": "Batches start every 6 months",
+      "source": "https://www.lpuonline.com/online-mba-course"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Placement support: virtual placement drives, CV building and career counselling.",
+      "excerpt": "Virtual placement drives with top recruiters",
+      "source": "https://www.lpuonline.com/",
+      "kind": "service"
+    },
+    {
+      "claim": "Professional Enhancement Program (PEP): critical reasoning, soft skills, master classes and workshops.",
+      "excerpt": "Professional Enhancement Program",
+      "source": "https://www.lpuonline.com/placement",
+      "kind": "service"
+    },
+    {
+      "claim": "Mock interviews and interview preparation.",
+      "excerpt": "Mock Interviews",
+      "source": "https://www.lpuonline.com/",
+      "kind": "service"
+    },
+    {
+      "claim": "Alumni and corporate connections and mentorship, plus career guidance after graduation.",
+      "excerpt": "Career guidance and support after graduation",
+      "source": "https://www.lpuonline.com/",
+      "kind": "service"
+    },
+    {
+      "claim": "Placement page lists recent placement and internship drives (e.g. Lal Sweets 5/11/2026, HavStrategy 30/10/2026, Capital Creators 18/11/2026).",
+      "excerpt": "Recently Conducted Placement Drives",
+      "source": "https://www.lpuonline.com/placement",
+      "kind": "service"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "NAAC A++ with a score of 3.68.",
+      "excerpt": "highest NAAC grade, A++, with a score of 3.68",
+      "source": "https://www.lpuonline.com/approval-and-recognitions"
+    },
+    {
+      "claim": "NIRF 2025: 31st among all universities in India.",
+      "excerpt": "ranked Lovely Professional University 31st",
+      "source": "https://www.lpuonline.com/approval-and-recognitions"
+    },
+    {
+      "claim": "Portal says online-mode degrees are recognised by WES for higher studies in Canada and the USA.",
+      "excerpt": "duly recognised by World Education Services (WES)",
+      "source": "https://www.lpuonline.com/approval-and-recognitions"
+    },
+    {
+      "claim": "MBA and MCA in online mode are AICTE-approved (2022-27), per the portal.",
+      "excerpt": "MBA and MCA Programs offered in LPU Online are duly approved by AICTE",
+      "source": "https://www.lpuonline.com/approval-and-recognitions"
+    },
+    {
+      "claim": "THE World University Rankings 2027: 4th among Indian universities (portal claim).",
+      "excerpt": "ranked 4th amongst Top Universities of India",
+      "source": "https://www.lpuonline.com/approval-and-recognitions"
+    },
+    {
+      "claim": "Online MBA offers 12 specialisations, single or dual.",
+      "excerpt": "LPU Online offers both Single and Dual Specialization options",
+      "source": "https://www.lpuonline.com/online-mba-course"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Entitled for online mode 2021-22 to 2026-27 (portal); register 2026-27 July Online(OL) MBA",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A++, CGPA 3.68, cycle 1, declared 12-08-2023",
+      "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NIRF",
+      "value": "31st, University, 2025 (portal claim)",
+      "source": "https://www.lpuonline.com/approval-and-recognitions",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "AICTE",
+      "value": "Online MBA and MCA approved 2022-27 (portal claim)",
+      "source": "https://www.lpuonline.com/approval-and-recognitions",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "WES",
+      "value": "Online-mode degree recognised (portal claim)",
+      "source": "https://www.lpuonline.com/approval-and-recognitions",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "THE",
+      "value": "WUR 2027 4th in India; Impact Rankings 2025 2nd in India, global band 101-200",
+      "source": "https://www.lpuonline.com/approval-and-recognitions",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "LinkedIn Learning",
+      "what": "certification",
+      "source": "https://www.lpuonline.com/"
+    },
+    {
+      "name": "Tools named in MBA curriculum: Canva, WordPress, MATLAB, NumPy, RStudio, Google Analytics, Google Ads, SAP, Oracle, Excel, Tableau",
+      "what": "industry",
+      "source": "https://www.lpuonline.com/online-mba-course"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.lpuonline.com/online-mba-course",
+      "highlights": [
+        {
+          "claim": "12 specialisations, single or dual; specialisation pages include Information Technology, International Business, Banking & Financial Services, Hospital & Healthcare Management.",
+          "excerpt": "a range of 12 career-focused specializations",
+          "source": "https://www.lpuonline.com/online-mba-course"
+        },
+        {
+          "claim": "102 total credits; capstone project and summer training.",
+          "excerpt": "Capstone Projects and Summer Training for experiential learning",
+          "source": "https://www.lpuonline.com/online-mba-course"
+        },
+        {
+          "claim": "LinkedIn Learning paths: leadership, practical AI skills, case studies, certification prep (PMI, SHRM, Salesforce).",
+          "excerpt": "Certification Prep: PMI, SHRM, Salesforce & More",
+          "source": "https://www.lpuonline.com/online-mba-course"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Financial Reporting, Statements and Analysis; Managerial Economics; International Business Environment; Marketing Management; Organizational Behaviour and Human Resource Dynamics.",
+          "source": "https://www.lpuonline.com/online-mba-course"
+        },
+        {
+          "claim": "Sem 2: Corporate Finance; Operations Management & Research; Business Analytics; Research Methodology; Legal Aspects of Business; Communication for Leaders.",
+          "source": "https://www.lpuonline.com/online-mba-course"
+        },
+        {
+          "claim": "Sem 3: three discipline-specific electives, Corporate Strategy Entrepreneurship, a generic elective.",
+          "source": "https://www.lpuonline.com/online-mba-course"
+        },
+        {
+          "claim": "Sem 4: three discipline-specific electives, a generic elective, Capstone Project.",
+          "source": "https://www.lpuonline.com/online-mba-course"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree (any discipline) or equivalent, or completed CS (ICSI), CA (ICAI) or CMA (ICAI)",
+        "source": "https://www.lpuonline.com/online-mba-course"
+      },
+      "duration": {
+        "value": "2 Years, 4 semesters",
+        "source": "https://www.lpuonline.com/online-mba-course"
+      },
+      "examMode": {
+        "value": "Online (portal FAQ: no offline exams for online-mode programmes)",
+        "source": "https://www.lpuonline.com/online-mba-course"
+      },
+      "careerSupport": [
+        {
+          "claim": "PEP, master classes, alumni support and soft-skills training.",
+          "excerpt": "LPU Online MBA Placement Legacy",
+          "source": "https://www.lpuonline.com/online-mba-course"
+        }
+      ],
+      "copy": "LPU's online MBA carries 102 credits and offers 12 specialisations, taken single or dual. The second year mixes discipline electives with corporate strategy and ends in a capstone project, with LinkedIn Learning paths running alongside."
+    },
+    "MCA": {
+      "pageUrl": "https://www.lpuonline.com/master-of-computer-application",
+      "highlights": [
+        {
+          "claim": "Five specialisations; weekend live lectures and master classes.",
+          "excerpt": "program offers five specializations",
+          "source": "https://www.lpuonline.com/master-of-computer-application"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1 includes Software Engineering Practices and Object Oriented Programming using C++.",
+          "source": "https://www.lpuonline.com/master-of-computer-application"
+        }
+      ],
+      "eligibility": {
+        "value": "BCA / B.Sc (CS or IT) / bachelor's in CS engineering or equivalent, or any graduation with CS as a subject for three years with Maths/Statistics/QT/Business Math; bridge courses for some B.Tech branches",
+        "source": "https://www.lpuonline.com/master-of-computer-application"
+      },
+      "duration": {
+        "value": "2 Years, 4 semesters",
+        "source": "https://www.lpuonline.com/master-of-computer-application"
+      },
+      "examMode": {
+        "value": "Online (portal FAQ: no offline exams for online-mode programmes)",
+        "source": "https://www.lpuonline.com/online-mba-course"
+      },
+      "careerSupport": [],
+      "copy": "Five specialisations are available in the online MCA, with weekend live lectures and master classes. Semester one includes Software Engineering Practices and Object Oriented Programming using C++."
+    },
+    "BBA": {
+      "pageUrl": "https://www.lpuonline.com/bachelor-of-business-administration-course-online",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "Sem 1 includes Business Economics, Business Environment, Business Organisation and Management.",
+          "source": "https://www.lpuonline.com/bachelor-of-business-administration-course-online"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 in any stream or equivalent",
+        "source": "https://www.lpuonline.com/bachelor-of-business-administration-course-online"
+      },
+      "duration": {
+        "value": "3 Years, 6 semesters",
+        "source": "https://www.lpuonline.com/bachelor-of-business-administration-course-online"
+      },
+      "examMode": {
+        "value": "Online (portal FAQ: no offline exams for online-mode programmes)",
+        "source": "https://www.lpuonline.com/online-mba-course"
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://www.lpuonline.com/bachelor-of-computer-application-course-online",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "Sem 1 includes Fundamentals of Information Technology, Programming Methodology, Discrete Structures.",
+          "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 in any stream or equivalent",
+        "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+      },
+      "duration": {
+        "value": "3 Years, 6 semesters",
+        "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+      },
+      "examMode": {
+        "value": "Online (portal FAQ: no offline exams for online-mode programmes)",
+        "source": "https://www.lpuonline.com/online-mba-course"
+      },
+      "careerSupport": []
+    },
+    "BA": {
+      "pageUrl": "https://www.lpuonline.com/bachelor-of-arts-course-online",
+      "highlights": [
+        {
+          "claim": "A few Hindi core/elective courses are available in the BA; otherwise English medium.",
+          "excerpt": "except for a few Hindi Core/ Elective courses in BA program",
+          "source": "https://www.lpuonline.com/online-mba-course"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1 includes two core courses and Environmental Sciences.",
+          "source": "https://www.lpuonline.com/bachelor-of-arts-course-online"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 in any stream or equivalent",
+        "source": "https://www.lpuonline.com/bachelor-of-arts-course-online"
+      },
+      "duration": {
+        "value": "3 Years, 6 semesters",
+        "source": "https://www.lpuonline.com/bachelor-of-arts-course-online"
+      },
+      "examMode": {
+        "value": "Online (portal FAQ: no offline exams for online-mode programmes)",
+        "source": "https://www.lpuonline.com/online-mba-course"
+      },
+      "careerSupport": [],
+      "copy": "LPU's online BA runs for three years, mostly in English, though a few Hindi core and elective courses are available. Semester one includes two core courses and Environmental Sciences."
+    },
+    "M.Com": {
+      "pageUrl": "https://www.lpuonline.com/m-com-course-online",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "Sem 1 includes Managerial Economics, Organisational Behaviour and Human Resource Dynamics, Financial Reporting, Statements and Analysis.",
+          "source": "https://www.lpuonline.com/m-com-course-online"
+        }
+      ],
+      "eligibility": {
+        "value": "B.Com / BBA / BBM / B.Sc (Economics) / graduation with Maths or Economics as a subject",
+        "source": "https://www.lpuonline.com/m-com-course-online"
+      },
+      "duration": {
+        "value": "2 Years, 4 semesters",
+        "source": "https://www.lpuonline.com/m-com-course-online"
+      },
+      "examMode": {
+        "value": "Online (portal FAQ: no offline exams for online-mode programmes)",
+        "source": "https://www.lpuonline.com/online-mba-course"
+      },
+      "careerSupport": []
+    },
+    "MSc": {
+      "pageUrl": "https://www.lpuonline.com/online-msc-datascience-course",
+      "highlights": [
+        {
+          "claim": "Page read is M.Sc Data Science; the portal also lists M.Sc Economics and M.Sc Mathematics.",
+          "excerpt": "Master of Science (Data Science)",
+          "source": "https://www.lpuonline.com/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1 includes Introduction to Data Science, OOP using C++, Analytical Skills-I.",
+          "source": "https://www.lpuonline.com/online-msc-datascience-course"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree (any discipline) with Computer Science, Statistics or Mathematics as a subject at graduation or 10+2 level, or equivalent",
+        "source": "https://www.lpuonline.com/online-msc-datascience-course"
+      },
+      "duration": {
+        "value": "2 Years, 4 semesters",
+        "source": "https://www.lpuonline.com/online-msc-datascience-course"
+      },
+      "examMode": {
+        "value": "Online (portal FAQ: no offline exams for online-mode programmes)",
+        "source": "https://www.lpuonline.com/online-mba-course"
+      },
+      "careerSupport": [],
+      "copy": "LPU's online M.Sc Data Science runs two years, and its first semester includes Introduction to Data Science and OOP using C++. The portal also lists M.Sc Economics and M.Sc Mathematics."
+    },
+    "MA": {
+      "pageUrl": "https://www.lpuonline.com/ma-english-course-online",
+      "highlights": [
+        {
+          "claim": "Page read is MA English; the portal also lists MA History, Political Science and Sociology.",
+          "excerpt": "Master of Arts (English)",
+          "source": "https://www.lpuonline.com/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1 includes British Poetry, British Drama, Academic English.",
+          "source": "https://www.lpuonline.com/ma-english-course-online"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduation in any discipline or equivalent",
+        "source": "https://www.lpuonline.com/ma-english-course-online"
+      },
+      "duration": {
+        "value": "2 Years, 4 semesters",
+        "source": "https://www.lpuonline.com/ma-english-course-online"
+      },
+      "examMode": {
+        "value": "Online (portal FAQ: no offline exams for online-mode programmes)",
+        "source": "https://www.lpuonline.com/online-mba-course"
+      },
+      "careerSupport": [],
+      "copy": "The online MA English opens with British Poetry, British Drama and Academic English. LPU also lists MA History, Political Science and Sociology."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "approvals 'QS Ranked'",
+      "ours": "QS Ranked",
+      "official": "Recognitions page lists NAAC, NIRF, UGC, AICTE, WES and THE rankings; no QS ranking printed today",
+      "source": "https://www.lpuonline.com/approval-and-recognitions"
+    }
+  ],
+  "notes": "Pages are JavaScript-rendered; read in headless Chromium with the honest UA (robots allows; *.pdf disallowed, so programme guides were not fetched). The home page lists four names under 'Meet The Masters' (Dr. Lovi Raj Gupta, Dr. Sanjay Modi, Dr. PP Singh, Dr. Rajesh Verma) with no designations, so they were not recorded as leadership. The MCA page faculty carousel showed management faculty, so it was not used. The MBA 'Job Opportunities' salary bands carry the portal's own disclaimer that they are industry aggregates; do not reuse them as LPU outcomes. Fees excluded per brief. Regulator rows from audits/verify/lovely-professional-university-online-mba-2026-11-28.md, checked today.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 50,
+  "copy": {
+    "intro": "LPU is a private university that launched its online-mode programmes in November 2021. Online students get weekend live lectures, recorded video content and a mobile app.",
+    "usps": "LPU holds a NAAC A++ grade with a score of 3.68. Its online MBA offers 12 specialisations, which students can take single or dual.",
+    "learning": "Students can pick their own exam dates, and all exams for online programmes happen online through the LMS. The degree also comes with LinkedIn Learning access and master classes from industry experts.",
+    "career": "LPU says it runs virtual placement drives, CV building, mock interviews and career counselling. Its Professional Enhancement Program adds soft skills and critical reasoning work.",
+    "faculty": "Four MBA faculty are listed below, among them Dr. Girish Taneja, Professor & Associate Dean, who teaches Marketing Management."
+  }
+}

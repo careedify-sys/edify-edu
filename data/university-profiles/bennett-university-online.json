@@ -1,0 +1,336 @@
+{
+  "id": "bennett-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.bennett.edu.in/",
+  "onlinePortal": "https://www.bennettonline.com/",
+  "portalOfficialEvidence": "Portal FAQ states Bennett Online is the Centre for Distance & Online Education of Bennett University and degrees are awarded by the University; existing verify sheet audits/verify/bennett-university-online-mba-2026-11-28.md records bennett.edu.in as the parent site.",
+  "established": {
+    "value": "2016",
+    "source": "https://www.bennettonline.com/"
+  },
+  "type": {
+    "value": "Private (State Private University, Bennett University Act 2016, Uttar Pradesh; UGC Section 2(f))",
+    "source": "https://www.bennettonline.com/"
+  },
+  "campus": {
+    "city": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "source": "https://www.bennettonline.com/"
+  },
+  "leadership": [
+    {
+      "name": "Mr. Vineet Jain",
+      "designation": "Chancellor, Bennett University & MD, Times Group",
+      "source": "https://www.bennettonline.com/leadership/"
+    },
+    {
+      "name": "Ms. Revati Jain",
+      "designation": "Pro Chancellor",
+      "source": "https://www.bennettonline.com/leadership/"
+    },
+    {
+      "name": "Dr. Raj Singh",
+      "designation": "Vice Chancellor",
+      "source": "https://www.bennettonline.com/leadership/"
+    },
+    {
+      "name": "Mr. Senthil Kumar",
+      "designation": "Chief Operating Officer",
+      "source": "https://www.bennettonline.com/leadership/"
+    },
+    {
+      "name": "Prof. (Dr.) R. S. Rai",
+      "designation": "Director, BU-CDOE",
+      "source": "https://www.bennettonline.com/leadership/"
+    },
+    {
+      "name": "Prof. (Dr.) Niraj Mankad",
+      "designation": "Dean, School of Management",
+      "source": "https://www.bennettonline.com/leadership/"
+    },
+    {
+      "name": "Prof. (Dr.) Alka Munjal",
+      "designation": "Dean Academic Affairs",
+      "source": "https://www.bennettonline.com/leadership/"
+    },
+    {
+      "name": "Dr. Vineet Dahiya",
+      "designation": "Controller of Examination",
+      "source": "https://www.bennettonline.com/leadership/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Prof. (Dr.) Shikha Mittal Shrivastav",
+      "designation": "Associate Professor, School of Management",
+      "qualification": "Ph.D. (FMS, University of Delhi), MBA",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://www.bennettonline.com/program/mba/"
+    },
+    {
+      "name": "Prof. (Dr.) Ruby Sangar",
+      "designation": "Associate Professor",
+      "qualification": "Ph.D. (IIT Roorkee), MBA, B.Tech.",
+      "area": "OB and HRM",
+      "programme": "MBA",
+      "source": "https://www.bennettonline.com/program/mba/"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Follows the UGC four-quadrant model: live classes, recorded content, self-paced study, peer interaction and continuous assessment.",
+      "excerpt": "UGC-Aligned Four-Quadrant Learning",
+      "source": "https://www.bennettonline.com/bu-cdoe-learning-experience/"
+    },
+    {
+      "claim": "Interactive faculty-led live sessions with discussions and case studies.",
+      "excerpt": "High-Engagement Live Classes",
+      "source": "https://www.bennettonline.com/bu-cdoe-learning-experience/"
+    },
+    {
+      "claim": "Recorded lectures and self-paced modules for revision.",
+      "excerpt": "Flexible On-Demand Learning",
+      "source": "https://www.bennettonline.com/bu-cdoe-learning-experience/"
+    },
+    {
+      "claim": "A 24/7 student portal brings learning, assessments, results and services under one login; an LMS hosts course material.",
+      "excerpt": "Your 24/7 Student Portal",
+      "source": "https://www.bennettonline.com/bu-cdoe-learning-experience/"
+    },
+    {
+      "claim": "Structured virtual induction at the start of the programme.",
+      "excerpt": "Structured Digital Onboarding",
+      "source": "https://www.bennettonline.com/bu-cdoe-learning-experience/"
+    },
+    {
+      "claim": "Access to e-journals, research databases and academic publications.",
+      "excerpt": "Extensive Digital Library Access",
+      "source": "https://www.bennettonline.com/bu-cdoe-learning-experience/"
+    },
+    {
+      "claim": "Learner support through ticketing, email and helpline with defined service timelines.",
+      "excerpt": "Dedicated Learner Support",
+      "source": "https://www.bennettonline.com/bu-cdoe-learning-experience/"
+    },
+    {
+      "claim": "Online examinations through a proctored process; the portal publishes a Proctored Examination Process document.",
+      "excerpt": "Appear for online examinations through secure systems",
+      "source": "https://www.bennettonline.com/bu-cdoe-learning-experience/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Bennett Online Finishing School offers career services modules: resume and cover letter, LinkedIn optimisation, job search strategy, interview preparation.",
+      "excerpt": "Built-In structured career support",
+      "kind": "service",
+      "source": "https://www.bennettonline.com/bennett-online-finishing-school/"
+    },
+    {
+      "claim": "A job portal with recruiter connections and application tracking, marked 'Condition Apply'.",
+      "excerpt": "Job Portal*",
+      "kind": "service",
+      "source": "https://www.bennettonline.com/bennett-online-finishing-school/"
+    },
+    {
+      "claim": "AI mock interview programme for freshers, career switchers and internal job postings.",
+      "excerpt": "Al Mock Interview Program",
+      "kind": "service",
+      "source": "https://www.bennettonline.com/bennett-online-finishing-school/"
+    },
+    {
+      "claim": "Finishing School access is given in the final semester.",
+      "excerpt": "Get Access in Final Semester",
+      "kind": "service",
+      "source": "https://www.bennettonline.com/bennett-online-finishing-school/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Bennett University was established by The Times Group.",
+      "excerpt": "established by The Times Group",
+      "source": "https://www.bennettonline.com/"
+    },
+    {
+      "claim": "Combines live sessions by expert faculty with AI-enabled learner support tools.",
+      "excerpt": "live sessions by expert faculty, and AI-enabled learner support tools",
+      "source": "https://www.bennettonline.com/"
+    },
+    {
+      "claim": "University states over 90% of its faculty hold a Ph.D.",
+      "excerpt": "Over 90% of the faculty hold a Ph.D.",
+      "source": "https://www.bennettonline.com/"
+    },
+    {
+      "claim": "NEP-aligned design and a future-ready curriculum.",
+      "excerpt": "NEP-Aligned Design",
+      "source": "https://www.bennettonline.com/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Approved under UGC Entitled category; online MBA on register 2026-27",
+      "source": "https://www.bennettonline.com/mandatory-disclosures-approvals/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A+",
+      "source": "https://www.bennettonline.com/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC 2(f)",
+      "value": "Recognised under Section 2(f), empowered under 22(1)",
+      "source": "https://www.bennettonline.com/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "The Times Group",
+      "what": "industry",
+      "source": "https://www.bennettonline.com/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.bennettonline.com/program/mba/",
+      "highlights": [
+        {
+          "claim": "Two years, 100% online with live sessions, UGC entitled.",
+          "excerpt": "2 Years | 100% Online + Live Sessions | UGC Entitled",
+          "source": "https://www.bennettonline.com/program/mba/"
+        },
+        {
+          "claim": "Six specialisations: Sales and Marketing, Finance, Logistics and Supply Chain, HRM, Media Management, Business Analytics.",
+          "excerpt": "Specialisations & Electives",
+          "source": "https://www.bennettonline.com/program/mba/"
+        },
+        {
+          "claim": "Curriculum designed and delivered by Bennett faculty and industry experts.",
+          "excerpt": "designed and delivered by Bennett University faculty & Industry Experts",
+          "source": "https://www.bennettonline.com/program/mba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Managerial Economics, Managerial Communication, Marketing for Managers, Quantitative Methods, Organizational Dynamics, Machine Learning for Managers, Indian Knowledge System (22 credits).",
+          "source": "https://www.bennettonline.com/program/mba/"
+        },
+        {
+          "claim": "Semester 2: Business Law, Financial Accounting and Analysis, Human Capital Management, Operations Management, Strategy for Managers, plus two 1-credit courses (22 credits).",
+          "source": "https://www.bennettonline.com/program/mba/"
+        },
+        {
+          "claim": "Semester 3: Applied Business Research, Professional Ethics and Sustainability, three electives, Digital Transformation (21 credits).",
+          "source": "https://www.bennettonline.com/program/mba/"
+        },
+        {
+          "claim": "Semester 4: Entrepreneurial Mindset and Innovation, Corporate Finance, Project, two electives, Managerial Skills (21 credits).",
+          "source": "https://www.bennettonline.com/program/mba/"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduation in any discipline from a UGC-recognised university with minimum 50% aggregate and English as medium of instruction",
+        "source": "https://www.bennettonline.com/program/mba/"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters; completion validity 4 years",
+        "source": "https://www.bennettonline.com/program/mba/"
+      },
+      "examMode": {
+        "value": "Online proctored examinations",
+        "source": "https://www.bennettonline.com/bu-cdoe-learning-experience/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Bennett Online Finishing School career modules, job portal and AI mock interviews from the final semester.",
+          "excerpt": "Get Access in Final Semester",
+          "source": "https://www.bennettonline.com/bennett-online-finishing-school/"
+        }
+      ],
+      "copy": "Bennett's online MBA runs for two years over four semesters, fully online with live sessions, and must be completed within 4 years. Six specialisations are on offer, including Media Management and Business Analytics. Semester 1 includes Machine Learning for Managers and Indian Knowledge System, and Semester 4 includes a project."
+    },
+    "BBA": {
+      "pageUrl": "https://www.bennettonline.com/program/bba/",
+      "highlights": [
+        {
+          "claim": "Three years, 100% online with live sessions, UGC entitled.",
+          "excerpt": "3 Years | 100% Online + Live Sessions | UGC Entitled",
+          "source": "https://www.bennettonline.com/program/bba/"
+        },
+        {
+          "claim": "Specialisations: Marketing, Finance, International Business, HRM, Entrepreneurship, Business Analytics.",
+          "excerpt": "BBA – International Business",
+          "source": "https://www.bennettonline.com/"
+        },
+        {
+          "claim": "Skills built into the degree, including AI Tools for Managers and Excel for Decision Making.",
+          "excerpt": "Skills Built into the Degree",
+          "source": "https://www.bennettonline.com/program/bba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Organization Behaviour, Principles of Economics I, Modern Management Practices, Principles of Marketing Management, Quantitative Techniques.",
+          "source": "https://www.bennettonline.com/program/bba/"
+        },
+        {
+          "claim": "Semester 2: English Communication, Financial Accounting and Analysis, Principles of Economics II, Introduction to HRM, Introduction to Data Science.",
+          "source": "https://www.bennettonline.com/program/bba/"
+        },
+        {
+          "claim": "Later semesters include Financial Management, Strategic Management, Business Law, Digital and Social Media Marketing, Research Methodology, Design Thinking, electives.",
+          "source": "https://www.bennettonline.com/program/bba/"
+        }
+      ],
+      "eligibility": {
+        "value": "Class XII with minimum 50%",
+        "source": "https://www.bennettonline.com/program/bba/"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters; completion validity 6 years",
+        "source": "https://www.bennettonline.com/program/bba/"
+      },
+      "examMode": {
+        "value": "Online proctored examinations",
+        "source": "https://www.bennettonline.com/bu-cdoe-learning-experience/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Bennett Online Finishing School applies to enrolled learners from the final semester.",
+          "excerpt": "Get Access in Final Semester",
+          "source": "https://www.bennettonline.com/bennett-online-finishing-school/"
+        }
+      ],
+      "copy": "Learners in the three-year online BBA can specialise in Marketing, Finance, International Business, HRM, Entrepreneurship and Business Analytics. AI Tools for Managers and Excel for Decision Making are built into the degree, and Semester 2 includes Introduction to Data Science."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "naac",
+      "ours": "(none)",
+      "official": "A+ (portal FAQ; NAAC list r469, A+, 23-01-2025)",
+      "source": "https://www.bennettonline.com/"
+    },
+    {
+      "field": "city",
+      "ours": "(blank)",
+      "official": "Greater Noida",
+      "source": "https://www.bennettonline.com/"
+    }
+  ],
+  "notes": "MBA and BBA pages show animated counters (Lives Transformed, Companies for Placements, PhD Faculty, International Collaborations) whose values do not render in HTML, so no number is recorded. Campus recruiter list is explicitly campus-only and must not be shown as online placement. NAAC cross-check from audits/naac-audit-2026-11-19.md (naac.gov.in valid list 14-08-2025). DEB from audits/verify/bennett-university-online-mba-2026-11-28.md.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 49,
+  "copy": {
+    "intro": "The Times Group established Bennett University in Greater Noida in 2016 as a state private university. It holds NAAC A+ and UGC entitlement, and its online MBA is on the DEB register for 2026-27. Classes follow the UGC four-quadrant model, with live sessions, recorded content and proctored online exams.",
+    "usps": "Bennett pairs live sessions by expert faculty with AI-enabled learner support tools. The university states over 90% of its faculty hold a Ph.D.",
+    "learning": "Live sessions use discussions and case studies, while recorded lectures and self-paced modules help with revision. A 24/7 student portal puts learning, assessments and results under one login.",
+    "career": "The Bennett Online Finishing School opens in the final semester and covers resumes, LinkedIn, job search and interview preparation. The university also lists a job portal with recruiter connections, where conditions apply, and an AI mock interview programme.",
+    "faculty": "Mr. Vineet Jain is Chancellor and Dr. Raj Singh is Vice Chancellor, and the faculty below include associate professors in management, HRM and marketing."
+  }
+}

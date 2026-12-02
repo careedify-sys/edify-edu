@@ -1,0 +1,174 @@
+{
+  "id": "amet-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.ametuniv.ac.in/",
+  "onlinePortal": "https://www.ametuniv.ac.in/odl-programs",
+  "portalOfficialEvidence": "Online programmes page sits on the main domain ametuniv.ac.in (menu item ODL/OL). Its contact address is director@aucode.in. aucode.in itself returned 403 for robots.txt in the 2026-11-28 MBA sheet and was not fetched.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Deemed to be University (name on the NAAC list: Academy of Maritime Education and Training (AMET) Deemed to be University)",
+    "source": "https://www.naac.gov.in/ (valid list as on 14-08-2025, via audits/naac-audit-2026-11-19.md)"
+  },
+  "campus": {
+    "city": "Kanathur (East Coast Road), Chennai region",
+    "state": "Tamil Nadu",
+    "source": "https://www.ametuniv.ac.in/odl-programs"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "LMS with e-content and video lectures for flexible learning.",
+      "excerpt": "Robust Learning Management System (LMS) with e-contents & video lectures",
+      "source": "https://www.ametuniv.ac.in/odl-programs"
+    },
+    {
+      "claim": "Synchronous learning listed as a feature.",
+      "excerpt": "Synchronous Learning",
+      "source": "https://www.ametuniv.ac.in/odl-programs"
+    },
+    {
+      "claim": "Online examination listed as a feature.",
+      "excerpt": "Online Examination",
+      "source": "https://www.ametuniv.ac.in/odl-programs"
+    },
+    {
+      "claim": "Learners may pursue another degree at the same time.",
+      "excerpt": "Students can pursue another degree simultaneously",
+      "source": "https://www.ametuniv.ac.in/odl-programs"
+    },
+    {
+      "claim": "Study materials described as world class.",
+      "excerpt": "World Class Study Materials",
+      "source": "https://www.ametuniv.ac.in/odl-programs"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Online degree is valid on par with regular-mode degrees.",
+      "excerpt": "The degree offered through online mode is fully valid on par with regular mode degrees.",
+      "source": "https://www.ametuniv.ac.in/odl-programs"
+    },
+    {
+      "claim": "Maritime-focused MBA in Shipping & Logistics, open to seafarers holding a Certificate of Competency.",
+      "excerpt": "Certificate of Competency (COC) of Seafarers",
+      "source": "https://www.ametuniv.ac.in/odl-programs"
+    },
+    {
+      "claim": "Learn anywhere, anytime.",
+      "excerpt": "Learn Anywhere, Anytime",
+      "source": "https://www.ametuniv.ac.in/odl-programs"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "UGC-approved online degree programs; UGC-DEB public notice and ODL/OL equivalence certificate linked",
+      "source": "https://www.ametuniv.ac.in/odl-programs",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "UGC and AICTE approved programs",
+      "source": "https://www.ametuniv.ac.in/odl-programs",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.ametuniv.ac.in/odl-programs",
+      "highlights": [
+        {
+          "claim": "The online MBA is MBA in Shipping & Logistics.",
+          "excerpt": "MBA in Shipping & Logistics",
+          "source": "https://www.ametuniv.ac.in/odl-programs"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10th + 12th + 3-year UG degree, or 10th + 12th + 4-year UG degree, or seafarers' Certificate of Competency (COC), or any degree recognised by the University (no percentage printed)",
+        "source": "https://www.ametuniv.ac.in/odl-programs"
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": "https://www.ametuniv.ac.in/odl-programs"
+      },
+      "examMode": {
+        "value": "Online Examination (feature list; no detail)",
+        "source": "https://www.ametuniv.ac.in/odl-programs"
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://www.ametuniv.ac.in/odl-programs",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10th + 12th Standard, or 10th + Diploma, or equivalent to 10+2 (listed for 'BBA or B.Com')",
+        "source": "https://www.ametuniv.ac.in/odl-programs"
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "examMode": {
+        "value": "Online Examination (feature list; no detail)",
+        "source": "https://www.ametuniv.ac.in/odl-programs"
+      },
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "https://www.ametuniv.ac.in/odl-programs",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10th + 12th Standard, or 10th + Diploma, or equivalent to 10+2 (listed for 'BBA or B.Com')",
+        "source": "https://www.ametuniv.ac.in/odl-programs"
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "examMode": {
+        "value": "Online Examination (feature list; no detail)",
+        "source": "https://www.ametuniv.ac.in/odl-programs"
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://aucode.in/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "MBA eligibility",
+      "ours": "50%",
+      "official": "No percentage printed; degree routes plus seafarers' COC",
+      "source": "https://www.ametuniv.ac.in/odl-programs"
+    },
+    {
+      "field": "officialUrl",
+      "ours": "none in lib/data.ts",
+      "official": "https://www.ametuniv.ac.in/odl-programs",
+      "source": "https://www.ametuniv.ac.in/odl-programs"
+    }
+  ],
+  "notes": "The ODL/OL page is a short JavaScript-rendered feature list (read with Obscura --obey-robots). It prints no faculty, leadership, career services, durations or curricula. The main-site Placement menu covers campus programmes, so it was not used for online career support. The page lists fee concessions and instalments; both are out of scope and not recorded. aucode.in is recorded as blocked (403) from the 2026-11-28 MBA sheet and was not retried today. Regulator checks: the UGC-DEB register has the MBA (Shipping Logistics Management) Online 2026-27 row, and NAAC A (cycle 2, 13-09-2021, over 5 years ago), per audits/verify/amet-university-online-mba-2026-11-28.md. BBA and B.Com DEB rows not checked.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 11,
+  "copy": {
+    "intro": "AMET is a deemed to be university at Kanathur on the East Coast Road, in the Chennai region of Tamil Nadu. The NAAC list gives its full name as Academy of Maritime Education and Training. Its online MBA is in Shipping & Logistics and is open to seafarers who hold a Certificate of Competency.",
+    "usps": "AMET's maritime focus is the main draw. The university states its online degree is valid on par with regular-mode degrees, and learners can study anywhere, anytime.",
+    "learning": "Courses run on an LMS with e-content and video lectures, and the university lists synchronous learning and online examinations among its features. Learners may also study for another degree at the same time.",
+    "career": null,
+    "faculty": null
+  }
+}

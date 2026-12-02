@@ -1,0 +1,340 @@
+{
+  "id": "christ-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://christuniversity.in/",
+  "onlinePortal": "https://online.christuniversity.in/",
+  "portalOfficialEvidence": "christuniversity.in links to https://online.christuniversity.in under 'Online Programmes'; the portal is a subdomain of the university domain.",
+  "established": {
+    "value": "1969",
+    "source": "https://online.christuniversity.in/"
+  },
+  "type": {
+    "value": "Deemed to be University (UGC 'Institution with Potential for Excellence', per the portal)",
+    "source": "https://online.christuniversity.in/"
+  },
+  "campus": {
+    "city": "Bengaluru (also Pune Lavasa and Delhi NCR campuses)",
+    "state": "Karnataka",
+    "source": "https://online.christuniversity.in/"
+  },
+  "leadership": [
+    {
+      "name": "Dr Fr Saju Chackalackal",
+      "designation": "Chancellor",
+      "source": "https://online.christuniversity.in/administration"
+    },
+    {
+      "name": "Dr Fr Joseph C C",
+      "designation": "Vice Chancellor",
+      "source": "https://online.christuniversity.in/administration"
+    },
+    {
+      "name": "Dr Fr Viju P D",
+      "designation": "Pro-Vice Chancellor and Director of Student Services",
+      "source": "https://online.christuniversity.in/administration"
+    },
+    {
+      "name": "Dr. Fr Jossy P George",
+      "designation": "Director, Online Degree Programmes",
+      "source": "https://online.christuniversity.in/message-from-director"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr Bhuvana Jayabalan",
+      "designation": "Faculty (listed on MCA page)",
+      "qualification": "",
+      "area": "Computer Science",
+      "programme": "MCA",
+      "source": "https://online.christuniversity.in/courses/Ng=="
+    },
+    {
+      "name": "Dr Kavitha R",
+      "designation": "Faculty (listed on MCA page)",
+      "qualification": "",
+      "area": "Computer Science",
+      "programme": "MCA",
+      "source": "https://online.christuniversity.in/courses/Ng=="
+    },
+    {
+      "name": "Dr Nisha Varghese",
+      "designation": "Faculty (listed on MCA page)",
+      "qualification": "",
+      "area": "Computer Science",
+      "programme": "MCA",
+      "source": "https://online.christuniversity.in/courses/Ng=="
+    },
+    {
+      "name": "Dr Puneeth V",
+      "designation": "Faculty (listed on MCA page)",
+      "qualification": "",
+      "area": "Mathematics",
+      "programme": "MCA",
+      "source": "https://online.christuniversity.in/courses/Ng=="
+    },
+    {
+      "name": "Dr Rajesh Kanna R",
+      "designation": "Faculty (listed on MCA page)",
+      "qualification": "",
+      "area": "Computer Science",
+      "programme": "MCA",
+      "source": "https://online.christuniversity.in/courses/Ng=="
+    },
+    {
+      "name": "Dr Somnath Sinha",
+      "designation": "Faculty (listed on MCA page)",
+      "qualification": "",
+      "area": "Computer Science",
+      "programme": "MCA",
+      "source": "https://online.christuniversity.in/courses/Ng=="
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Blended learning combines live classes for real-time engagement with recorded sessions for self-paced study.",
+      "excerpt": "Combines the benefits of live classes for real-time engagement with recorded sessions",
+      "source": "https://online.christuniversity.in/"
+    },
+    {
+      "claim": "The LMS holds recorded lectures, materials, assignment submission, discussions, weekly timetable, grades and exam information.",
+      "excerpt": "Use the LMS to view recorded lectures, download material, submit assignments",
+      "source": "https://online.christuniversity.in/examination"
+    },
+    {
+      "claim": "The LMS offers personalised course dashboards with real-time progress tracking and digital library access to research databases.",
+      "excerpt": "Personalized course dashboards with real-time progress tracking",
+      "source": "https://online.christuniversity.in/lms"
+    },
+    {
+      "claim": "A structured Student Learning Cycle (Learn, Practice, Engage, Succeed) runs from orientation to end-semester exams, with 24/7 access to live sessions and recordings.",
+      "excerpt": "Access to live sessions and recordings",
+      "source": "https://online.christuniversity.in/student-learing-cycle"
+    },
+    {
+      "claim": "Coursera courses and bridge courses are released at the start of each semester.",
+      "excerpt": "Release of Coursera courses",
+      "source": "https://online.christuniversity.in/student-learing-cycle"
+    },
+    {
+      "claim": "Students can prepare for industry certifications such as Google, Microsoft, IBM, Meta and AWS professional certificates.",
+      "excerpt": "Gain the skills to prepare for an industry-recognised certification exam",
+      "source": "https://online.christuniversity.in/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "The university reports winning an Excellence in Tech-Enhanced Training and Placement Award at TechEDU India Awards 2025 (university-level award).",
+      "excerpt": "Excellence in Tech-Enhanced Training and Placement Award at TechEDU India Awards 2025",
+      "kind": "university-claim",
+      "source": "https://online.christuniversity.in/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "All programmes are taught by qualified and experienced faculty.",
+      "excerpt": "taught by highly qualified and experienced faculty",
+      "source": "https://online.christuniversity.in/"
+    },
+    {
+      "claim": "The university says its degrees are recognised worldwide.",
+      "excerpt": "Degrees from CHRIST(Deemed to be University) are recognised worldwide",
+      "source": "https://online.christuniversity.in/"
+    },
+    {
+      "claim": "Examinations are 100% online and proctored.",
+      "excerpt": "100% Online, proctored examinations",
+      "source": "https://online.christuniversity.in/examination"
+    },
+    {
+      "claim": "The portal cites students from across India and over 77 countries.",
+      "excerpt": "attracting students from across India and over 77 countries",
+      "source": "https://online.christuniversity.in/"
+    },
+    {
+      "claim": "An online student fest (Ascendia), webinars and an e-magazine are part of student life.",
+      "excerpt": "Ascendia (Online Fest)",
+      "source": "https://online.christuniversity.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+",
+      "source": "https://online.christuniversity.in/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "UGC",
+      "value": "Institution with Potential for Excellence (per the portal)",
+      "source": "https://online.christuniversity.in/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "AICTE",
+      "value": "MCA approved by AICTE (per the MCA page)",
+      "source": "https://online.christuniversity.in/courses/Ng==",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "Economic Times Education Excellence Awards 2025",
+      "value": "'Outstanding Private Deemed to be University'",
+      "source": "https://online.christuniversity.in/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Coursera",
+      "what": "certification",
+      "source": "https://online.christuniversity.in/student-learing-cycle"
+    },
+    {
+      "name": "SWAYAM (Python Programming course in MCA)",
+      "what": "LMS",
+      "source": "https://online.christuniversity.in/courses/Ng=="
+    }
+  ],
+  "programmes": {
+    "MCA": {
+      "pageUrl": "https://online.christuniversity.in/courses/Ng==",
+      "highlights": [
+        {
+          "claim": "AICTE-approved two-year, four-semester MCA with hands-on projects in software development and system design.",
+          "excerpt": "approved by All India Council of Technical Education (AICTE)",
+          "source": "https://online.christuniversity.in/courses/Ng=="
+        },
+        {
+          "claim": "Electives include AI for Healthcare, AI for Security, Quantum Computing, Digital Forensics, Robotics Process Automation and NLP.",
+          "excerpt": "AI for Healthcare / AI for Security / Quantum Computing",
+          "source": "https://online.christuniversity.in/courses/Ng=="
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Mathematics for Computer Science, Computer Organization and Architecture, Problem Solving using C, Advanced OS, Advanced DBMS.",
+          "source": "https://online.christuniversity.in/courses/Ng=="
+        },
+        {
+          "claim": "Sem 2: Data Communication and Networks, Java, Data Structures and Algorithms, Python (SWAYAM), Full Stack Development, AI and ML.",
+          "source": "https://online.christuniversity.in/courses/Ng=="
+        },
+        {
+          "claim": "Sem 3: Cloud Computing, Software Engineering, Research Methodology plus three electives. Sem 4: IoT, Software Project Management plus electives.",
+          "source": "https://online.christuniversity.in/courses/Ng=="
+        }
+      ],
+      "eligibility": {
+        "value": "Undergraduate degree with minimum 50% aggregate from a UGC/AIU-recognised university; non-CS applicants must have studied Mathematics, Computer Science or Business Mathematics at PU or degree level",
+        "source": "https://online.christuniversity.in/courses/Ng=="
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://online.christuniversity.in/courses/Ng=="
+      },
+      "examMode": {
+        "value": "Continuous Internal Assessment plus proctored, time-bound End Semester Examination taken through the LMS (some courses use a submission paper instead)",
+        "source": "https://online.christuniversity.in/examination"
+      },
+      "careerSupport": [],
+      "copy": "The online MCA runs over four semesters, with hands-on projects in software development and system design. Sem 2 teaches Python through SWAYAM next to Java, Full Stack Development and AI and ML. Later electives include AI for Healthcare, Quantum Computing, Digital Forensics and NLP."
+    },
+    "B.Com": {
+      "pageUrl": "https://online.christuniversity.in/courses/MQ==",
+      "highlights": [
+        {
+          "claim": "NEP 2020 structure over six semesters with core, skill enhancement, elective and multidisciplinary courses, including digital skills.",
+          "excerpt": "exposure to digital skills in these areas",
+          "source": "https://online.christuniversity.in/courses/MQ=="
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Fundamentals of Accountancy, Financial Accounting, Business Law, Principles of Management, Business Economics, Communicative English I, Computerized Accounting.",
+          "source": "https://online.christuniversity.in/courses/MQ=="
+        },
+        {
+          "claim": "Later semesters include Corporate Accounting, Banking Law, Financial Management, E-Commerce, Business Analytics, Cost Accounting, Direct Taxes and Investment Management.",
+          "source": "https://online.christuniversity.in/courses/MQ=="
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 or equivalent (Karnataka PUC / ISC / CBSE / NIOS / any recognised State Board) or a 10+3 year Diploma from a recognised institution",
+        "source": "https://online.christuniversity.in/courses/MQ=="
+      },
+      "duration": {
+        "value": "3 years, 6 semesters",
+        "source": "https://online.christuniversity.in/courses/MQ=="
+      },
+      "examMode": {
+        "value": "Continuous Internal Assessment plus proctored End Semester Examination through the LMS",
+        "source": "https://online.christuniversity.in/examination"
+      },
+      "careerSupport": [],
+      "copy": "The online B.Com follows the NEP 2020 structure over six semesters, mixing core, skill enhancement, elective and multidisciplinary courses. Sem 1 starts with accountancy, business law and Computerized Accounting. Later semesters move into Corporate Accounting, Direct Taxes, Business Analytics and Investment Management."
+    },
+    "BBA": {
+      "pageUrl": "https://online.christuniversity.in/courses/MTA=",
+      "highlights": [
+        {
+          "claim": "Practical learning through case studies, internships and industry interactions; Semester 5 includes an internship project.",
+          "excerpt": "Internship Project.",
+          "source": "https://online.christuniversity.in/courses/MTA="
+        },
+        {
+          "claim": "The portal flags the BBA as newly launched.",
+          "excerpt": "Launching Now! Two New Additional Programmes",
+          "source": "https://online.christuniversity.in/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Management and Behavioural Process, Financial Accounting, Marketing Management, Business Mathematics, Communicative English.",
+          "source": "https://online.christuniversity.in/courses/MTA="
+        },
+        {
+          "claim": "Sem 2-4 include Foundations of AI and Spreadsheet for Managers, Business Analytics, Digital Banking and Fintech, Strategic Management, Design Thinking and Innovation; electives such as Brand Management and SAPM.",
+          "source": "https://online.christuniversity.in/courses/MTA="
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 or equivalent (Karnataka PUC / ISC / CBSE / NIOS / any recognised State Board) or a 10+3 year Diploma",
+        "source": "https://online.christuniversity.in/courses/MTA="
+      },
+      "duration": {
+        "value": "3 years, 6 semesters",
+        "source": "https://online.christuniversity.in/courses/MTA="
+      },
+      "examMode": {
+        "value": "Continuous Internal Assessment plus proctored End Semester Examination through the LMS",
+        "source": "https://online.christuniversity.in/examination"
+      },
+      "careerSupport": [],
+      "copy": "The portal flags the online BBA as newly launched. It teaches through case studies, internships and industry interactions, with an internship project in Semester 5. Courses such as Digital Banking and Fintech and Design Thinking and Innovation come in Sem 2-4."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "programs",
+      "ours": "['MCA', 'B.Com', 'BBA']",
+      "official": "Portal also lists BCA, M.Com, MA (Applied Economics), MA (English with Communication Studies), MSc (AI and ML), MSc Data Science",
+      "source": "https://online.christuniversity.in/"
+    },
+    {
+      "field": "city",
+      "ours": "'' (empty)",
+      "official": "Bengaluru",
+      "source": "https://online.christuniversity.in/"
+    }
+  ],
+  "notes": "online.christuniversity.in/robots.txt returns an HTML page rather than a robots file, so no disallow applies; christuniversity.in robots has no disallow for *. The BBA page's 'Expert Faculty' block lists Economics faculty identical to the MA Applied Economics page, which looks like a template reuse, so no BBA faculty were recorded. Ranking and accreditation pages are image/PDF based; NIRF numbers on our site (#63 University, #57 Management) were not checked (nirfindia.org 403). Regulator checks for NAAC/DEB not run for this university (no same-day verify sheet). Fees are on the portal and were not recorded. Review 2026-11-28: faculty.0 qualification cleared: the scraper inferred a PhD from the 'Dr' title.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 44,
+  "copy": {
+    "intro": "CHRIST (Deemed to be University) traces back to 1969, with its main campus in Bengaluru plus campuses at Pune Lavasa and Delhi NCR. Online classes blend live sessions with recordings, and the LMS tracks progress course by course.",
+    "usps": "The university says its degrees are recognised worldwide, and it cites students from more than 77 countries. Exams are fully online and proctored.",
+    "learning": "Each semester follows a Learn, Practice, Engage, Succeed cycle, with Coursera and bridge courses released at the start. Students can also prepare for professional certificates from Google, Microsoft, IBM, Meta and AWS.",
+    "career": null,
+    "faculty": "Dr. Fr Jossy P George directs the online degree programmes, and Dr Fr Joseph C C is Vice Chancellor."
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "id": "bml-munjal-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.bmu.edu.in/",
+  "onlinePortal": "https://bmuonline.org/",
+  "portalOfficialEvidence": "bmu.edu.in links https://bmuonline.org/ (per audits/verify/bml-munjal-university-online-mba-2026-11-28.md); robots.txt on bmuonline.org disallows only /api/.",
+  "established": {
+    "value": "2014 (portal 'Since 2014'; Haryana Private Universities Act (2014) linked from bmu.edu.in)",
+    "source": "https://bmuonline.org/about"
+  },
+  "type": {
+    "value": "Private (Haryana Private Universities Act, 2014)",
+    "source": "https://www.bmu.edu.in/"
+  },
+  "campus": {
+    "city": "NOT FOUND on pages read (bmu.edu.in says 'Delhi NCR')",
+    "state": "Haryana",
+    "source": "https://www.bmu.edu.in/"
+  },
+  "leadership": [
+    {
+      "name": "Sunil Kant Munjal",
+      "designation": "Chancellor",
+      "source": "https://bmuonline.org/about"
+    },
+    {
+      "name": "Akshay Munjal",
+      "designation": "Pro-Chancellor",
+      "source": "https://bmuonline.org/about"
+    },
+    {
+      "name": "Swati Munjal",
+      "designation": "President",
+      "source": "https://bmuonline.org/about"
+    },
+    {
+      "name": "Shyam Menon",
+      "designation": "Vice Chancellor",
+      "source": "https://bmuonline.org/about"
+    },
+    {
+      "name": "Suneet Soni",
+      "designation": "Registrar",
+      "source": "https://bmuonline.org/about"
+    },
+    {
+      "name": "Prof. Kamal Kumar Sharma",
+      "designation": "Deputy Director - CDOE",
+      "source": "https://bmuonline.org/faculties"
+    },
+    {
+      "name": "Devender Nehra",
+      "designation": "Assistant Director - CDOE",
+      "source": "https://bmuonline.org/faculties"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Kuchi Sanchita",
+      "designation": "Associate Professor / Deputy Director",
+      "qualification": "Not printed",
+      "area": "Not printed",
+      "programme": "MBA",
+      "source": "https://bmuonline.org/faculties"
+    },
+    {
+      "name": "Dr Kirti Mankotia",
+      "designation": "Assistant Professor",
+      "qualification": "Not printed",
+      "area": "Not printed",
+      "programme": "MBA",
+      "source": "https://bmuonline.org/faculties"
+    },
+    {
+      "name": "Dr. Vishakha Jaiswal",
+      "designation": "Assistant Professor-I",
+      "qualification": "Not printed",
+      "area": "Not printed",
+      "programme": "MBA",
+      "source": "https://bmuonline.org/faculties"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live sessions, recorded lectures, LMS-based learning and personalised academic support.",
+      "excerpt": "live sessions, recorded lectures, LMS-based learning, and personalised academic support",
+      "source": "https://bmuonline.org/programs"
+    },
+    {
+      "claim": "Hands-on work with Excel analytics, SQL, dashboards, financial analysis, prototyping and forecasting, plus communication labs.",
+      "excerpt": "Excel analytics, SQL queries, dashboards, financial analysis",
+      "source": "https://bmuonline.org/programs"
+    },
+    {
+      "claim": "Outcome-based education with programme outcomes mapped to every course.",
+      "excerpt": "Outcome-Based Education (OBE)",
+      "source": "https://bmuonline.org/programs"
+    },
+    {
+      "claim": "Case studies from Indian and international brands using real datasets.",
+      "excerpt": "Case studies from Indian and international brands; real datasets",
+      "source": "https://bmuonline.org/programs"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Part of the Hero Group legacy.",
+      "excerpt": "Hero Group Legacy",
+      "source": "https://bmuonline.org/"
+    },
+    {
+      "claim": "Portal states 50+ industry and academic partnerships.",
+      "excerpt": "50+ Industry and Academic Partnerships",
+      "source": "https://bmuonline.org/"
+    },
+    {
+      "claim": "University states 3000+ students enrolled and 15+ programmes (university-wide claim).",
+      "excerpt": "3000+ STUDENTS ENROLLED",
+      "source": "https://bmuonline.org/about"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A",
+      "source": "https://bmuonline.org/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "QS",
+      "value": "QS I-GAUGE Diamond Rating",
+      "source": "https://bmuonline.org/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "NIRF",
+      "value": "77th in Management (university claim)",
+      "source": "https://bmuonline.org/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Online MBA on DEB register 2026-27",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Hero Group",
+      "what": "industry",
+      "source": "https://bmuonline.org/about"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://bmuonline.org/programs",
+      "highlights": [
+        {
+          "claim": "Two-year, four-semester online MBA for working professionals and fresh graduates.",
+          "excerpt": "The 2-year MBA Online Programme is divided into four semesters",
+          "source": "https://bmuonline.org/programs"
+        },
+        {
+          "claim": "Covers marketing, finance, strategy, HR, operations and research, plus analytics, SQL, financial modelling, digital strategy, design thinking.",
+          "excerpt": "business analytics, SQL, financial modelling, digital strategy, design thinking",
+          "source": "https://bmuonline.org/programs"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND (not printed on programme page)",
+        "source": null
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://bmuonline.org/programs"
+      },
+      "examMode": {
+        "value": "NOT FOUND (FAQ answer does not render)",
+        "source": "https://bmuonline.org/programs"
+      },
+      "careerSupport": [],
+      "copy": "BML Munjal's two-year online MBA is aimed at working professionals and fresh graduates. Alongside marketing, finance, strategy, HR and operations, it covers analytics, SQL, financial modelling and design thinking. Year 1 includes Business Statistics and Spreadsheets and Managerial Economics."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "naac",
+      "ours": "(none)",
+      "official": "A (portal and bmu.edu.in; NAAC list r138, A, 21-03-2024)",
+      "source": "https://bmuonline.org/"
+    }
+  ],
+  "notes": "The 95% job placement figure is university-wide with no base or year and should not be presented as an online MBA outcome. Year 2 curriculum sits behind a tab and did not render. FAQ answers (exam mode, live classes, placement) are not in HTML; a headed render may be needed. Faculty list carries designations only.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 33,
+  "copy": {
+    "intro": "BML Munjal University is a private university set up under the Haryana Private Universities Act, 2014, and part of the Hero Group legacy. It holds a NAAC A grade, and its online MBA is on the DEB register for 2026-27. Teaching combines live sessions, recorded lectures and personalised academic support on an LMS.",
+    "usps": "The portal states 50+ industry and academic partnerships. Across the whole university, it states 3000+ students and 15+ programmes.",
+    "learning": "Learners work hands-on with Excel analytics, SQL, dashboards and financial analysis, and case studies use real datasets from Indian and international brands. Every course maps to programme outcomes.",
+    "career": null,
+    "faculty": "Sunil Kant Munjal is Chancellor and Shyam Menon is Vice Chancellor, and the CDOE faculty are listed below."
+  }
+}

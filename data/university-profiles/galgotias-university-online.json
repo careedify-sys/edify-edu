@@ -1,0 +1,400 @@
+{
+  "id": "galgotias-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.galgotiasuniversity.edu.in/",
+  "onlinePortal": "https://galgotiasonline.edu.in/",
+  "portalOfficialEvidence": "Our lib/data.ts officialUrl. The portal footer links to galgotiasuniversity.edu.in pages (privacy, terms, careers) and lists a director.guol@galgotiasuniversity.edu.in contact. The main-site link to the portal was not separately checked today.",
+  "established": {
+    "value": "Began operations in the 2011-12 session; first batch July 2011",
+    "source": "https://galgotiasonline.edu.in/about-us.php"
+  },
+  "type": {
+    "value": "Private University",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Greater Noida",
+    "state": "Uttar Pradesh",
+    "source": "https://galgotiasonline.edu.in/"
+  },
+  "leadership": [
+    {
+      "name": "Mr. Suneel Galgotia",
+      "designation": "Chancellor",
+      "source": "https://galgotiasonline.edu.in/leadership.php"
+    },
+    {
+      "name": "Dr. Dhruv Galgotia",
+      "designation": "CEO",
+      "source": "https://galgotiasonline.edu.in/leadership.php"
+    },
+    {
+      "name": "Prof. (Dr.) Avadesh Kumar",
+      "designation": "Officiating Vice Chancellor",
+      "source": "https://galgotiasonline.edu.in/leadership.php"
+    },
+    {
+      "name": "Ms. Aradhana Galgotia",
+      "designation": "Director Operations",
+      "source": "https://galgotiasonline.edu.in/leadership.php"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Mansi Batra Kawatra",
+      "designation": "Assistant Professor",
+      "qualification": "",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://galgotiasonline.edu.in/our-faculties.php"
+    },
+    {
+      "name": "Dr. Gopal Bihari Saraswat",
+      "designation": "Associate Professor",
+      "qualification": "",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://galgotiasonline.edu.in/our-faculties.php"
+    },
+    {
+      "name": "Ms. Nazia Hasan",
+      "designation": "Assistant Professor",
+      "qualification": "",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://galgotiasonline.edu.in/our-faculties.php"
+    },
+    {
+      "name": "Mr. Gagandeep Singh",
+      "designation": "Assistant Professor",
+      "qualification": "",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://galgotiasonline.edu.in/our-faculties.php"
+    },
+    {
+      "name": "Ms. Gajra Bhatnagar",
+      "designation": "Assistant Professor",
+      "qualification": "",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://galgotiasonline.edu.in/our-faculties.php"
+    },
+    {
+      "name": "Dr. Baljit Kaur",
+      "designation": "Assistant Professor",
+      "qualification": "",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://galgotiasonline.edu.in/our-faculties.php"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Learning runs on GULP, the Galgotias University Learning Platform, which delivers content, assessments and progress insights.",
+      "excerpt": "The Galgotias University Learning Platform (GULP) delivers content, assessments and progress insights",
+      "source": "https://galgotiasonline.edu.in/"
+    },
+    {
+      "claim": "The platform offers live classes, recorded lectures, assessments and discussion forums.",
+      "excerpt": "live classes, recorded lectures, assessments, and interactive discussion forums",
+      "source": "https://galgotiasonline.edu.in/"
+    },
+    {
+      "claim": "Courses follow planned schedules and regular assessments rather than pure self-study.",
+      "excerpt": "Structured, Not Self-Left",
+      "source": "https://galgotiasonline.edu.in/about-us.php"
+    },
+    {
+      "claim": "Faculty engage learners through live sessions, discussions and academic guidance.",
+      "excerpt": "Through live sessions, discussions and academic guidance",
+      "source": "https://galgotiasonline.edu.in/about-us.php"
+    },
+    {
+      "claim": "The portal says courses have evening and weekend options.",
+      "excerpt": "courses are structured with evening and weekend options",
+      "source": "https://galgotiasonline.edu.in/"
+    },
+    {
+      "claim": "The portal lists offline engagements as part of the learning model, and an Outcome-Based Education framework.",
+      "excerpt": "Holistic Learning with Offline Engagements",
+      "source": "https://galgotiasonline.edu.in/"
+    },
+    {
+      "claim": "Digital marksheets and degree certificates are issued through platforms such as DigiLocker.",
+      "excerpt": "Access digital marksheets and degree certificates through official platforms such as DigiLocker.",
+      "source": "https://galgotiasonline.edu.in/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "The portal offers 'Career & Placement Assistance' (assistance, not a guarantee).",
+      "excerpt": "Career & Placement Assistance",
+      "kind": "service",
+      "source": "https://galgotiasonline.edu.in/"
+    },
+    {
+      "claim": "Professional development workshops cover resume building, interview preparation and LinkedIn use.",
+      "excerpt": "resume building, interview preparedness, and professional networking skills",
+      "kind": "service",
+      "source": "https://galgotiasonline.edu.in/"
+    },
+    {
+      "claim": "Faculty-led mentoring supports academic progress and career clarity.",
+      "excerpt": "Faculty-led mentoring to support academic progress, career clarity",
+      "kind": "service",
+      "source": "https://galgotiasonline.edu.in/"
+    },
+    {
+      "claim": "A Skill Development Series and an Industry Insight Series run regular sessions with industry professionals.",
+      "excerpt": "Interactions with industry professionals offering practical insights",
+      "kind": "service",
+      "source": "https://galgotiasonline.edu.in/"
+    },
+    {
+      "claim": "The portal claims 500+ hiring partners.",
+      "excerpt": "500+ Hiring Partners",
+      "kind": "university-claim",
+      "source": "https://galgotiasonline.edu.in/"
+    },
+    {
+      "claim": "The portal claims 89K+ learners.",
+      "excerpt": "89K+ Learners",
+      "kind": "university-claim",
+      "source": "https://galgotiasonline.edu.in/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "The university says it achieved NAAC A+ in its first cycle, with a score of 3.37 out of 4.",
+      "excerpt": "NAAC A+ accreditation in the first cycle",
+      "source": "https://galgotiasonline.edu.in/about-us.php"
+    },
+    {
+      "claim": "The university has more than 30K students across 20 schools and 200+ programmes.",
+      "excerpt": "with 20 schools offering over 200 programs",
+      "source": "https://galgotiasonline.edu.in/about-us.php"
+    },
+    {
+      "claim": "The portal says online degrees carry the same academic value as on-campus programmes.",
+      "excerpt": "UGC-DEB entitled online degrees that hold the same academic value as on-campus programmes.",
+      "source": "https://galgotiasonline.edu.in/"
+    },
+    {
+      "claim": "The portal lists entrepreneurial support for learners who want to start ventures.",
+      "excerpt": "support are available for students who want to start or grow their own ventures",
+      "source": "https://galgotiasonline.edu.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27 July: MBA, MCA, M.Com, MA (Economics, English, Political Science), BBA, BCA",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "Portal: A+, first cycle, 3.37. NAAC list (as on 14-08-2025): A+, cycle 1, CGPA 3.37, declared 16-08-2022",
+      "source": "https://galgotiasonline.edu.in/about-us.php",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://galgotiasonline.edu.in/online-mba-programs-india.php",
+      "highlights": [
+        {
+          "claim": "Learners can pursue two major specialisations (dual major).",
+          "excerpt": "Opportunity to pursue two major specialisations",
+          "source": "https://galgotiasonline.edu.in/online-mba-programs-india.php"
+        },
+        {
+          "claim": "Majors: Marketing, Finance, HR, Operations, Healthcare Management, Business Analytics and IT, International Business.",
+          "excerpt": "Major Specialization Marketing Finance HR Operations Healthcare Management",
+          "source": "https://galgotiasonline.edu.in/online-mba-programs-india.php"
+        },
+        {
+          "claim": "Includes a Master's thesis.",
+          "excerpt": "Inclusion of a Master's Thesis",
+          "source": "https://galgotiasonline.edu.in/online-mba-programs-india.php"
+        },
+        {
+          "claim": "Semester 3 includes a summer internship or live industry project; semester 4 an industry research capstone.",
+          "excerpt": "Summer Internship / Live Industry Project",
+          "source": "https://galgotiasonline.edu.in/online-mba-programs-india.php"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Marketing and Growth Management, Accounting for Managers, Managing Self Teams and Organizations, Managerial Statistics, Legal Aspects, Managerial Economics, Written Analysis and Communication-I, Understanding the Firm.",
+          "source": "https://galgotiasonline.edu.in/online-mba-programs-india.php"
+        },
+        {
+          "claim": "Semester 2: Business Analytics for Managers, Corporate Finance, Business Research Methods, Operations and Process Management, Innovation and Commercialisation, Corporate Governance/Ethics/ESG, AI and Frontier Technologies for Business.",
+          "source": "https://galgotiasonline.edu.in/online-mba-programs-india.php"
+        },
+        {
+          "claim": "Semester 3: Strategic Management, Data Visualisation and Storytelling, four major electives, internship or live project. Semester 4: four major electives and an industry research capstone.",
+          "source": "https://galgotiasonline.edu.in/online-mba-programs-india.php"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduation pass (no percentage printed)",
+        "source": "https://galgotiasonline.edu.in/online-mba-programs-india.php"
+      },
+      "duration": {
+        "value": "2 years (24 months, 4 semesters)",
+        "source": "https://galgotiasonline.edu.in/online-mba-programs-india.php"
+      },
+      "examMode": {
+        "value": "Online examinations (portal home page). An Examination Guidelines PDF exists but was not read.",
+        "source": "https://galgotiasonline.edu.in/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Industry Insight Sessions and a Skill Development Series build analytics, AI and digital marketing skills.",
+          "excerpt": "through Industry Insight Sessions & Skill Development Series",
+          "source": "https://galgotiasonline.edu.in/online-mba-programs-india.php"
+        }
+      ],
+      "copy": "Learners in the two-year online MBA can take a dual major, with options such as Healthcare Management, Business Analytics and IT, and International Business. Semester 2 brings in AI and Frontier Technologies for Business next to Corporate Finance. Semester 3 includes a summer internship or live project, and the programme also includes an industry research capstone and a Master's thesis."
+    },
+    "MCA": {
+      "pageUrl": "https://galgotiasonline.edu.in/online-mca-programs-india.php",
+      "highlights": [
+        {
+          "claim": "Semester 1 opens with Introduction to Artificial Intelligence and Database Management Systems.",
+          "excerpt": "Introduction to Artificial Intelligence Database Management Systems",
+          "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduation pass (no percentage or subject requirement printed)",
+        "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+      },
+      "duration": {
+        "value": "2 years (24 months, 4 semesters)",
+        "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+      },
+      "examMode": null,
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://galgotiasonline.edu.in/online-bba-programs-india.php",
+      "highlights": [
+        {
+          "claim": "Majors: Marketing, Finance, HR, Operations.",
+          "excerpt": "Major Specialization Marketing Finance HR Operations",
+          "source": "https://galgotiasonline.edu.in/online-bba-programs-india.php"
+        },
+        {
+          "claim": "Case studies and projects are used, with focus on soft skills.",
+          "excerpt": "Case studies and projects help in understanding how businesses actually operate.",
+          "source": "https://galgotiasonline.edu.in/online-bba-programs-india.php"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": {
+        "value": "3 years",
+        "source": "https://galgotiasonline.edu.in/online-bba-programs-india.php"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": "The online BBA offers majors in Marketing, Finance, HR and Operations. Teaching uses case studies and projects, with a focus on soft skills. It runs for three years."
+    },
+    "BCA": {
+      "pageUrl": "https://galgotiasonline.edu.in/online-bca-programs-india.php",
+      "highlights": [
+        {
+          "claim": "Regular lab work, assignments and small projects; early exposure to web development and data handling.",
+          "excerpt": "Regular lab work, assignments and small projects",
+          "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": {
+        "value": "3 years",
+        "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+      },
+      "examMode": null,
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://galgotiasonline.edu.in/online-mcom-courses-india.php",
+      "highlights": [
+        {
+          "claim": "Covers accounting, taxation, finance and business law, with a research component.",
+          "excerpt": "accounting, taxation, finance and business law",
+          "source": "https://galgotiasonline.edu.in/online-mcom-courses-india.php"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduation pass",
+        "source": "https://galgotiasonline.edu.in/online-mcom-courses-india.php"
+      },
+      "duration": {
+        "value": "2 years (24 months, 4 semesters)",
+        "source": "https://galgotiasonline.edu.in/online-mcom-courses-india.php"
+      },
+      "examMode": null,
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php",
+      "highlights": [
+        {
+          "claim": "Three online MAs: English, Economics and Political Science; each includes a dissertation.",
+          "excerpt": "Includes a dissertation that helps build structured writing and research skills.",
+          "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduation pass",
+        "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
+      },
+      "duration": {
+        "value": "2 years (24 months, 4 semesters)",
+        "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
+      },
+      "examMode": null,
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "approvals: WES Recognised",
+      "ours": "'WES Recognised'",
+      "official": "No WES mention found on the portal pages read",
+      "source": "https://galgotiasonline.edu.in/"
+    },
+    {
+      "field": "approvals: NIRF 101-125 (Management band)",
+      "ours": "'NIRF 101-125 (Management band)'",
+      "official": "No NIRF text on the portal pages read; nirfindia.org 403, not verifiable today",
+      "source": "https://galgotiasonline.edu.in/awards-rankings-and-certifications.php"
+    }
+  ],
+  "notes": "Fees are printed on programme pages (out of scope). The BCA, M.Com and MA pages carry a 'Major Specialization' block listing MBA majors (Marketing, Finance, HR, Healthcare, etc.), which looks like a template carry-over; not recorded as programme facts. The home page MCA card shows '3 Years' while the MCA page says 2 years; the MCA page value is recorded. The awards/rankings page is image-only. Faculty list shows names and designations only; Dr. Kalpana Rawat and Dr. Sakshi Soneja had no clear designation and were skipped.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 61,
+  "copy": {
+    "intro": "Galgotias University, a private university in Greater Noida, began operations in the 2011-12 session. Its online programmes run on GULP, the Galgotias University Learning Platform, with live classes, recorded lectures and assessments. The portal says courses have evening and weekend options.",
+    "usps": "The university says it achieved NAAC A+ in its first cycle, with a score of 3.37 out of 4. It has more than 30K students across 20 schools, and the portal says online degrees carry the same academic value as on-campus ones.",
+    "learning": "Courses follow planned schedules and regular assessments rather than pure self-study. Marksheets and degree certificates are issued digitally through platforms such as DigiLocker.",
+    "career": "The portal lists career and placement assistance. Workshops cover resume building, interview preparation and LinkedIn, and an Industry Insight Series brings in industry professionals.",
+    "faculty": "Prof. (Dr.) Avadesh Kumar is Officiating Vice Chancellor, and the MBA faculty includes Dr. Gopal Bihari Saraswat and Dr. Mansi Batra Kawatra."
+  }
+}

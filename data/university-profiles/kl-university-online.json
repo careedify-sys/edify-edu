@@ -1,0 +1,292 @@
+{
+  "id": "kl-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.kluniversity.in/",
+  "onlinePortal": "https://www.kluonline.edu.in/",
+  "portalOfficialEvidence": "The main site www.kluniversity.in links to https://www.kluonline.edu.in (href found in the home page HTML today). The portal names itself KLEF Centre for Online Education.",
+  "established": {
+    "value": "NOT FOUND",
+    "source": null
+  },
+  "type": {
+    "value": "Deemed to be University (portal testimonial and FAQ refer to KLEF Deemed to be University); portal says UGC and MHRD declared it a Category 1 Institution in 2019",
+    "source": "https://kluonline.edu.in/"
+  },
+  "campus": {
+    "city": "NOT FOUND",
+    "state": "NOT FOUND",
+    "source": null
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Online MBA offers weekend live classes and anytime access to learning resources.",
+      "excerpt": "flexible weekend live classes and anytime access to learning resources",
+      "source": "https://kluonline.edu.in/mba"
+    },
+    {
+      "claim": "Content for all programmes is available digitally on the LMS; students receive a user ID after registration.",
+      "excerpt": "content for all the programs is available in digital format",
+      "source": "https://kluonline.edu.in/faq"
+    },
+    {
+      "claim": "Support during the programme includes an onboarding session, academic calendar, weekly learning schedule, LMS, faculty and mentor connect, and exam preparation guidance.",
+      "excerpt": "Faculty and Mentor Connect",
+      "source": "https://kluonline.edu.in/mba"
+    },
+    {
+      "claim": "Evaluation combines continuous assessment (home assignments, quizzes) with term-end exams with subjective questions.",
+      "excerpt": "continuous assessments in the form of home assignments and Quiz and Term End exams",
+      "source": "https://kluonline.edu.in/faq"
+    },
+    {
+      "claim": "Online MCA page says students can attend examinations online.",
+      "excerpt": "learn at your own pace and attend examinations online",
+      "source": "https://kluonline.edu.in/online-mca"
+    },
+    {
+      "claim": "Medium of instruction is English for all Centre for Online Education programmes.",
+      "excerpt": "English is the medium of instruction for all the Programs",
+      "source": "https://kluonline.edu.in/faq"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Portal lists Placement Assistance among reasons to choose KL University.",
+      "excerpt": "Placement Assistance",
+      "source": "https://kluonline.edu.in/",
+      "kind": "service"
+    },
+    {
+      "claim": "Online BBA page lists Placement Support as a key highlight.",
+      "excerpt": "Placement Support",
+      "source": "https://kluonline.edu.in/online-bachelor-business-administration",
+      "kind": "service"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Portal cites NIRF 2025 rank 26 in the University category.",
+      "excerpt": "NIRF 2025 Rankings - #26 in University",
+      "source": "https://kluonline.edu.in/"
+    },
+    {
+      "claim": "Portal says UGC and MHRD declared it a Category 1 Institution in 2019.",
+      "excerpt": "In 2019, the UGC and MHRD declared this institution a Category 1 Institution.",
+      "source": "https://kluonline.edu.in/"
+    },
+    {
+      "claim": "Portal says it was rated Diamond under QS I-Gauge in 2021.",
+      "excerpt": "ranked Diamond by QS under QS I-Gauge in 2021",
+      "source": "https://kluonline.edu.in/"
+    },
+    {
+      "claim": "Online MBA, BCA and MCA pages list dual degree opportunity and live weekend classes as highlights.",
+      "excerpt": "Dual Degree Opportunities ... Live Weekend Classes",
+      "source": "https://kluonline.edu.in/online-mca"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "2026-27 July Online(OL): MBA; MBA (Data Science); MBA (Digital Marketing). No separate rows for Entrepreneurship or LSCM",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NIRF",
+      "value": "#26 University 2025 (portal claim)",
+      "source": "https://kluonline.edu.in/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "QS",
+      "value": "QS I-Gauge Diamond 2021 (portal claim)",
+      "source": "https://kluonline.edu.in/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "AICTE",
+      "value": "Portal says programmes are AICTE-approved",
+      "source": "https://kluonline.edu.in/online-mca",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://kluonline.edu.in/mba",
+      "highlights": [
+        {
+          "claim": "Specialisations named on the MBA page: Finance, Human Resources, Marketing, Logistics & Supply Chain Management, Entrepreneurship. Separate pages exist for MBA Data Science and MBA Digital Marketing.",
+          "excerpt": "Finance, Human Resources, Marketing, Logistics & Supply Chain Management, or Entrepreneurship",
+          "source": "https://kluonline.edu.in/mba"
+        },
+        {
+          "claim": "Key highlights listed: UGC Recognized, Learning Flexibility, Global Acceptance, Learner Centric, Job-Ready Specializations.",
+          "excerpt": "UGC Recognized Learning Flexibility Global Acceptance",
+          "source": "https://kluonline.edu.in/mba"
+        },
+        {
+          "claim": "Sectoral electives offered in Banking, Retailing, and Healthcare & Hospitality Management.",
+          "excerpt": "Sectoral Electives Banking ... Retailing ... Healthcare & Hospitality Management",
+          "source": "https://kluonline.edu.in/mba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Quantitative Methods, POM & Organizational Behavior, Business Economics, Financial and Management Accounting, Marketing Management, Business Environment, Business Legislation, Business Communication.",
+          "source": "https://kluonline.edu.in/mba"
+        },
+        {
+          "claim": "Sem 2: Design Thinking and Innovation, Business Analysis & R Programming, Business Research Methodology, HRM, Operations Management, Informatics Management, Information Systems & ERP, Soft Skills for Managers.",
+          "source": "https://kluonline.edu.in/mba"
+        },
+        {
+          "claim": "Sem 3: Strategic Management, Entrepreneurship & Family Business, four electives, one sectoral elective.",
+          "source": "https://kluonline.edu.in/mba"
+        },
+        {
+          "claim": "Sem 4: Business Ethics & Corporate Governance, four electives, one sectoral elective, Management Research Project.",
+          "source": "https://kluonline.edu.in/mba"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduates in any discipline",
+        "source": "https://kluonline.edu.in/mba"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://kluonline.edu.in/mba"
+      },
+      "examMode": {
+        "value": "Term-end exams with subjective questions plus continuous assessment; online vs centre not stated on MBA page",
+        "source": "https://kluonline.edu.in/faq"
+      },
+      "careerSupport": [
+        {
+          "claim": "Page lists career options (recruiter, financial analyst, brand manager, supply chain coordinator, etc.). It does not print placement numbers.",
+          "excerpt": "Career Options",
+          "source": "https://kluonline.edu.in/mba"
+        }
+      ],
+      "copy": "KL's online MBA spans four semesters, moving from quantitative methods and accounting to strategy, electives and a management research project. Specialisations include Finance, Human Resources, Marketing, Logistics & Supply Chain Management and Entrepreneurship, with sectoral electives in Banking, Retailing, and Healthcare & Hospitality Management."
+    },
+    "MCA": {
+      "pageUrl": "https://kluonline.edu.in/online-mca",
+      "highlights": [
+        {
+          "claim": "Highlights: Dual Degree Opportunities, Live Weekend Classes, Unlimited Course Material Access, Learning Tailored to Your Schedule.",
+          "excerpt": "Live Weekend Classes Unlimited Course Material Access",
+          "source": "https://kluonline.edu.in/online-mca"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Professional Communication Skills, Computer Networks and Communications, Data Structures and Algorithms, Operating Systems Concepts, Database Systems.",
+          "source": "https://kluonline.edu.in/online-mca"
+        }
+      ],
+      "eligibility": {
+        "value": "15/16 years of education or Bachelor's degree or equivalent",
+        "source": "https://kluonline.edu.in/online-mca"
+      },
+      "duration": {
+        "value": "2 Years (4 Semesters)",
+        "source": "https://kluonline.edu.in/online-mca"
+      },
+      "examMode": {
+        "value": "Online (page says students attend examinations online)",
+        "source": "https://kluonline.edu.in/online-mca"
+      },
+      "careerSupport": [],
+      "copy": "Dual degree opportunities and live weekend classes are among the listed highlights of the two-year online MCA. Semester one covers data structures and algorithms, operating systems, computer networks and database systems."
+    },
+    "BBA": {
+      "pageUrl": "https://kluonline.edu.in/online-bachelor-business-administration",
+      "highlights": [
+        {
+          "claim": "Highlights: Job Oriented, Learning flexibility, Placement Support, Multiple Mode of Communication.",
+          "excerpt": "Job Oriented Learning flexibility Placement Support",
+          "source": "https://kluonline.edu.in/online-bachelor-business-administration"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Integrated Professional English, Business Mathematics, Business Environment, Business Economics, Perspectives of Management, IT for Business Managers, Ecology & Environment.",
+          "source": "https://kluonline.edu.in/online-bachelor-business-administration"
+        }
+      ],
+      "eligibility": {
+        "value": "+2 or equivalent",
+        "source": "https://kluonline.edu.in/online-bachelor-business-administration"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters",
+        "source": "https://kluonline.edu.in/online-bachelor-business-administration"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Placement Support listed as a highlight; no numbers printed.",
+          "excerpt": "Placement Support",
+          "source": "https://kluonline.edu.in/online-bachelor-business-administration"
+        }
+      ],
+      "copy": "KL's online BBA runs three years over six semesters and lists placement support among its highlights. The first semester covers business mathematics, economics, management and IT for business managers."
+    },
+    "BCA": {
+      "pageUrl": "https://kluonline.edu.in/online-bachelor-computer-applications",
+      "highlights": [
+        {
+          "claim": "Highlights: Dual Degree, Live classes during Weekends, Repeated Access to the Course Material, UGC Approved, Flexibility of Learning.",
+          "excerpt": "Live classes during Weekends",
+          "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Integrated Professional English, Mathematics for Computer Science, Problem Solving through Programming, Computer Organization & Architecture, Ecology & Environment, Essentials of Information Technology.",
+          "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+        }
+      ],
+      "eligibility": {
+        "value": "+2 or equivalent",
+        "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters",
+        "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "This three-year, six-semester degree lists live weekend classes and a dual degree option as highlights. First-semester courses include problem solving through programming, computer organization and mathematics for computer science."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "naac",
+      "ours": "A++",
+      "official": "Not in NAAC valid-accreditation list as on 14-08-2025; portal prints only a 3.57/4 score",
+      "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx"
+    }
+  ],
+  "notes": "The MBA page says job chances are 'guaranteed' by the specialisations; that is marketing copy and must not be carried as a placement guarantee. MCA page says 'UGC and AICTE Accredited'; AICTE approves rather than accredits, so do not reuse that wording. Portal testimonials are named students and were not recorded. No faculty or leadership names on portal pages read. NAAC row carried from audits/verify/kl-university-online-mba-2026-11-28.md and the 19 Nov NAAC audit.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 31,
+  "copy": {
+    "intro": "KLEF, a deemed-to-be university, runs KL's online programmes through its Centre for Online Education. The online MBA has live weekend classes, and course content stays on the LMS for anytime access.",
+    "usps": null,
+    "learning": "Students get an onboarding session, a weekly learning schedule and faculty and mentor connect. Evaluation mixes continuous assessment with term-end exams that use subjective questions, and all teaching is in English.",
+    "career": "KL's portal lists placement assistance among its reasons to choose the university, and the online BBA page names placement support as a highlight.",
+    "faculty": null
+  }
+}

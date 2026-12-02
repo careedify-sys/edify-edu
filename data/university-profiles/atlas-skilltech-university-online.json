@@ -1,0 +1,263 @@
+{
+  "id": "atlas-skilltech-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://atlasuniversity.edu.in/",
+  "onlinePortal": "https://atlasonline.edu.in/",
+  "portalOfficialEvidence": "atlasuniversity.edu.in links https://atlasonline.edu.in (per audits/verify/atlas-skilltech-university-online-mba-2026-11-28.md); portal is titled ATLAS SkillTech University and lists the university's Chancellor and Vice Chancellor.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Private university",
+    "source": "https://atlasuniversity.edu.in/"
+  },
+  "campus": {
+    "city": "Mumbai (BKC)",
+    "state": "Maharashtra",
+    "source": "https://atlasonline.edu.in/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. Indu Shahani",
+      "designation": "Chancellor & Founding President",
+      "source": "https://atlasonline.edu.in/"
+    },
+    {
+      "name": "Siddharth Shahani",
+      "designation": "Co-Founder and Executive President",
+      "source": "https://atlasonline.edu.in/"
+    },
+    {
+      "name": "Dr. Rajan Welukar",
+      "designation": "Vice Chancellor",
+      "source": "https://atlasonline.edu.in/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Each subject has synchronous live sessions (1 hour per week) and discussion forums (2 hours per week), plus e-tutorials and e-content on the LMS.",
+      "excerpt": "Synchronous Live Sessions (1 Hour Per Week)",
+      "source": "https://atlasonline.edu.in/course-delivery"
+    },
+    {
+      "claim": "Study hours are planned at 30 hours per credit.",
+      "excerpt": "Total Hours of Study (Based on 30 Hours per Credit)",
+      "source": "https://atlasonline.edu.in/course-delivery"
+    },
+    {
+      "claim": "AI-first learning experience.",
+      "excerpt": "AI-First Learning Experience",
+      "source": "https://atlasonline.edu.in/"
+    },
+    {
+      "claim": "MBA projects use tools such as Claude, Perplexity, Lovable, Bolt.new, PostHog and GA4 to build a Builder Score.",
+      "excerpt": "Learn Claude, Perplexity, Lovable, Bolt.new, PostHog, and GA4 through projects",
+      "source": "https://atlasonline.edu.in/online-mba"
+    },
+    {
+      "claim": "Masterclasses by industry leaders and global academics.",
+      "excerpt": "Masterclasses led by industry leaders and global academic experts",
+      "source": "https://atlasonline.edu.in/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Career readiness and placement support.",
+      "excerpt": "Career Readiness & Placement Support",
+      "kind": "service",
+      "source": "https://atlasonline.edu.in/online-mba"
+    },
+    {
+      "claim": "Internshala Student Pro access.",
+      "excerpt": "Internshala Student Pro Access",
+      "kind": "service",
+      "source": "https://atlasonline.edu.in/online-mba"
+    },
+    {
+      "claim": "Corporate mentorship sessions.",
+      "excerpt": "Corporate Mentorship Sessions",
+      "kind": "service",
+      "source": "https://atlasonline.edu.in/online-mba"
+    },
+    {
+      "claim": "Live projects, corporate interactions and business challenges with organisations.",
+      "excerpt": "Collaborate with leading organisations through live projects, corporate interactions",
+      "kind": "service",
+      "source": "https://atlasonline.edu.in/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "University calls its online MBA India's first AI-native MBA (university claim).",
+      "excerpt": "India's first AI-Native MBA",
+      "source": "https://atlasonline.edu.in/online-mba"
+    },
+    {
+      "claim": "Graduates receive a Builder Score and a Human Edge Index alongside the degree.",
+      "excerpt": "Graduate with your Builder Score & Human Edge Index",
+      "source": "https://atlasonline.edu.in/online-mba"
+    },
+    {
+      "claim": "University states 60+ global university partnerships.",
+      "excerpt": "60+ Global University Partnerships",
+      "source": "https://atlasonline.edu.in/"
+    },
+    {
+      "claim": "Curriculum described as co-created by industry veterans.",
+      "excerpt": "Co-Created by Industry Veterans",
+      "source": "https://atlasonline.edu.in/"
+    },
+    {
+      "claim": "Campus situated in BKC, Mumbai.",
+      "excerpt": "Situated in the heart of BKC",
+      "source": "https://atlasonline.edu.in/"
+    },
+    {
+      "claim": "VC and startup partnership for learners building ventures.",
+      "excerpt": "VC & Startup Partnership",
+      "source": "https://atlasonline.edu.in/online-mba"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "'A' accreditation / NAAC A Grade",
+      "source": "https://atlasonline.edu.in/online-mba",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "UGC Recognised Degrees; UGC-recognised MBA",
+      "source": "https://atlasonline.edu.in/online-mba",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Internshala (Student Pro access)",
+      "what": "industry",
+      "source": "https://atlasonline.edu.in/online-mba"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://atlasonline.edu.in/online-mba",
+      "highlights": [
+        {
+          "claim": "Build and deploy AI products, AI agents and an AI venture across four semesters.",
+          "excerpt": "Develop & deploy AI products, AI agents and build your own AI venture",
+          "source": "https://atlasonline.edu.in/online-mba"
+        },
+        {
+          "claim": "Dual specialisation pairs across Business Analytics, Marketing, Finance, HRM and Operations & Supply Chain.",
+          "excerpt": "Business Analytics and Marketing",
+          "source": "https://atlasonline.edu.in/online-mba"
+        },
+        {
+          "claim": "87 credits; up to 4 years to complete.",
+          "excerpt": "Up to 4 Years to Complete",
+          "source": "https://atlasonline.edu.in/online-mba"
+        },
+        {
+          "claim": "Taught fully online through live and recorded classes (FAQ); programme card on home page says format 'Blended'.",
+          "excerpt": "It is taught fully online through live and recorded classes",
+          "source": "https://atlasonline.edu.in/online-mba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Courses include Geopolitics & International Business, Financial Statement Analysis, The 21st Century Marketing, Entrepreneurship & Family Business 101, Driving Decisions by Excel & Modern Age AI Tools, Introduction to Digital Marketing, Professional Communication and Presentation Skills.",
+          "source": "https://atlasonline.edu.in/online-mba"
+        }
+      ],
+      "eligibility": {
+        "value": "Recognised undergraduate degree with a minimum of 50% aggregate marks",
+        "source": "https://atlasonline.edu.in/online-mba"
+      },
+      "duration": {
+        "value": "2 Years (up to 4 years to complete)",
+        "source": "https://atlasonline.edu.in/"
+      },
+      "examMode": {
+        "value": "Online, remotely proctored term-end examinations",
+        "source": "https://atlasonline.edu.in/online-mba"
+      },
+      "careerSupport": [
+        {
+          "claim": "Career readiness and placement support, Internshala Pro access, corporate mentorship.",
+          "excerpt": "Career Readiness & Placement Support",
+          "source": "https://atlasonline.edu.in/online-mba"
+        }
+      ],
+      "copy": "Expect two years for the online MBA, though its 87 credits can take up to 4 years to complete. Across four semesters, learners build and deploy AI products, AI agents and an AI venture, with dual specialisation pairs across Business Analytics, Marketing, Finance, HRM and Operations & Supply Chain. The FAQ says it is taught fully online, though the home page card lists the format as Blended."
+    },
+    "BBA": {
+      "pageUrl": "https://atlasonline.edu.in/online-bba",
+      "highlights": [
+        {
+          "claim": "University calls it India's first AI-native BBA (university claim).",
+          "excerpt": "India's first AI-native BBA",
+          "source": "https://atlasonline.edu.in/online-bba"
+        },
+        {
+          "claim": "Internships and global immersions.",
+          "excerpt": "Internships & Global Immersions",
+          "source": "https://atlasonline.edu.in/online-bba"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent from a recognised board with at least 50% aggregate marks",
+        "source": "https://atlasonline.edu.in/online-bba"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters (up to 6 years to complete)",
+        "source": "https://atlasonline.edu.in/online-bba"
+      },
+      "examMode": {
+        "value": "NOT FOUND on the BBA page text read",
+        "source": "https://atlasonline.edu.in/online-bba"
+      },
+      "careerSupport": [
+        {
+          "claim": "Career readiness and placement support.",
+          "excerpt": "Career Readiness & Placement Support",
+          "source": "https://atlasonline.edu.in/online-bba"
+        }
+      ],
+      "copy": "ATLAS calls its three-year online BBA India's first AI-native BBA. The programme includes internships and global immersions."
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://atlasuniversity.edu.in/complianceOL/",
+      "reason": "robots"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "NAAC",
+      "ours": "naac '' (none shown)",
+      "official": "Portal states NAAC 'A'; NAAC list row r250 A, cycle 1, 08-08-2025",
+      "source": "https://atlasonline.edu.in/online-mba"
+    },
+    {
+      "field": "city",
+      "ours": "city ''",
+      "official": "Mumbai (BKC)",
+      "source": "https://atlasonline.edu.in/"
+    }
+  ],
+  "notes": "No named faculty on the pages read; masterclass speakers appear only as titles. The home page 'Advisory Team' lists industry figures (for example Deepak Parekh, Ronnie Screwvala, Anant Goenka) with titles from their own organisations; not recorded as university leadership. Home programme card says MBA format 'Blended' while the MBA FAQ says taught fully online; worth a look before printing a mode. Course delivery page says admission is provisional pending eligibility verification within a month of batch close. Regulator checks: UGC-DEB MBA Online 2026-27 and NAAC A per audits/verify/atlas-skilltech-university-online-mba-2026-11-28.md; BBA DEB row not checked. Fees out of scope (the MBA FAQ prints a total, not recorded here).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 30,
+  "copy": {
+    "intro": "ATLAS SkillTech University is a private university with its campus in BKC, Mumbai, and a NAAC 'A' grade. It calls its online MBA India's first AI-native MBA, with projects built around AI tools. Graduates receive a Builder Score and a Human Edge Index alongside the degree.",
+    "usps": "ATLAS puts AI at the centre of its pitch. The university states 60+ global university partnerships and describes its curriculum as co-created by industry veterans.",
+    "learning": "Each subject has one hour of live sessions and two hours of discussion forums a week, plus e-tutorials and e-content on the LMS. MBA projects use tools such as Claude, Perplexity, Lovable and GA4.",
+    "career": "ATLAS lists career readiness and placement support, corporate mentorship sessions and Internshala Student Pro access. Learners also take on live projects and business challenges with organisations.",
+    "faculty": "Dr. Indu Shahani is Chancellor & Founding President, and Dr. Rajan Welukar is Vice Chancellor."
+  }
+}

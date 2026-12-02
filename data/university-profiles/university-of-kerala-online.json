@@ -1,0 +1,152 @@
+{
+  "id": "university-of-kerala-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.keralauniversity.ac.in/",
+  "onlinePortal": "http://www.ideku.net/",
+  "portalOfficialEvidence": "keralauniversity.ac.in links its 'Centre for Distance and Online Education (CDOE) School of Distance Education' to http://www.ideku.net (recorded in the prior verify sheet; the page names the CDOE in its menu). ideku.net works over http only today.",
+  "established": {
+    "value": "1937, as the University of Travancore; School of Distance Education started in 1976",
+    "source": "http://www.ideku.net/about.php"
+  },
+  "type": {
+    "value": "State University (as listed on the UGC-DEB register)",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Thiruvananthapuram (SDE at Kariavattom Campus)",
+    "state": "Kerala",
+    "source": "http://www.ideku.net/about.php"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "SDE objectives include career advancement by updating knowledge and training in soft and technical skills.",
+      "excerpt": "To promote career advancement by encouraging diversification and updating of knowledge.",
+      "source": "http://www.ideku.net/about.php"
+    },
+    {
+      "claim": "Described as one of the pioneering distance-learning centres in Kerala, started in 1976.",
+      "excerpt": "one of the pioneering centre of distance learning in the state",
+      "source": "http://www.ideku.net/about.php"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "Re-accredited with A++ Grade",
+      "source": "http://www.ideku.net/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "University page lists UGC-approved online programmes from 2024-25: BBA, BCom, MCom, MBA",
+      "source": "https://www.keralauniversity.ac.in/ugc-approved-odl-program",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.keralauniversity.ac.in/ugc-approved-odl-program",
+      "highlights": [
+        {
+          "claim": "MBA is on the university's list of UGC-approved online programmes from 2024-25. The DEB register titles it MBA (General).",
+          "excerpt": "UGC approved ONLINE programmes from the academic year 2024-2025.",
+          "source": "https://www.keralauniversity.ac.in/ugc-approved-odl-program"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "BBA": {
+      "pageUrl": "https://www.keralauniversity.ac.in/ugc-approved-odl-program",
+      "highlights": [
+        {
+          "claim": "BBA is on the list of UGC-approved online programmes from 2024-25.",
+          "excerpt": "UGC approved ONLINE programmes from the academic year 2024-2025.",
+          "source": "https://www.keralauniversity.ac.in/ugc-approved-odl-program"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "B.Com": {
+      "pageUrl": "https://www.keralauniversity.ac.in/ugc-approved-odl-program",
+      "highlights": [
+        {
+          "claim": "BCom is on the list of UGC-approved online programmes from 2024-25.",
+          "excerpt": "UGC approved ONLINE programmes from the academic year 2024-2025.",
+          "source": "https://www.keralauniversity.ac.in/ugc-approved-odl-program"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "M.Com": {
+      "pageUrl": "https://www.keralauniversity.ac.in/ugc-approved-odl-program",
+      "highlights": [
+        {
+          "claim": "MCom is on the list of UGC-approved online programmes from 2024-25.",
+          "excerpt": "UGC approved ONLINE programmes from the academic year 2024-2025.",
+          "source": "https://www.keralauniversity.ac.in/ugc-approved-odl-program"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.ideku.net/",
+      "reason": "403"
+    },
+    {
+      "url": "https://www.nirfindia.org/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "programDetails.MBA specialisations",
+      "ours": "Finance, Marketing, Human Resource Management, Operations Management, Data Science, Digital Marketing, International Business",
+      "official": "No specialisations published; DEB register title is MBA (General)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+    },
+    {
+      "field": "forWho",
+      "ours": "Students in Kochi and nearby cities",
+      "official": "University and SDE are in Thiruvananthapuram",
+      "source": "http://www.ideku.net/about.php"
+    }
+  ],
+  "notes": "The CDOE site is almost all exam notices and circulars, many of them 2017-2020 ODL items. No programme page, learning description, career service, faculty list or leadership page for the online programmes was found on ideku.net. The https version of ideku.net fails the TLS handshake (recorded as 403 for lack of a better code); http works. NAAC and DEB checks come from audits/verify/university-of-kerala-online-mba-2026-11-28.md (NAAC xlsx A++, CGPA 3.67; DEB row 11177 MBA (General), Online). The prospectus PDF http://www.ideku.net/resources/Prospectus2025-26.pdf was not re-read here; the prior sheet found nothing MBA-specific in it. The keralauniversity.ac.in VC and leadership pages were not opened.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 8,
+  "thin": false,
+  "copy": {
+    "intro": "The University of Kerala began in 1937 as the University of Travancore, and its School of Distance Education opened in 1976 at the Kariavattom campus in Thiruvananthapuram. This state university, re-accredited by NAAC with an A++ grade, lists BBA, BCom, MCom and MBA among its UGC-approved online programmes from 2024-25.",
+    "usps": "The university describes its SDE as one of the pioneering distance-learning centres in Kerala. Its stated aims centre on career advancement through updated knowledge and skills training.",
+    "learning": null,
+    "career": null,
+    "faculty": null
+  }
+}

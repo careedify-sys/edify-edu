@@ -1,0 +1,287 @@
+{
+  "id": "manonmaniam-sundaranar-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.msuniv.ac.in/",
+  "onlinePortal": "https://www.msuonline.in/",
+  "portalOfficialEvidence": "msuniv.ac.in distance-education page links 'ONLINE Programme' to msuonline.in (recorded in audits/verify/manonmaniam-sundaranar-university-online-mba-2026-11-28.md); portal footer 'Copyright 2026 Of Manonmaniam Sundaranar University'.",
+  "established": {
+    "value": "7 September 1990 (by the Government of Tamil Nadu)",
+    "source": "https://www.msuonline.in/"
+  },
+  "type": {
+    "value": "State university (teaching-cum-affiliating, established by the Government of Tamil Nadu)",
+    "source": "https://www.msuonline.in/"
+  },
+  "campus": {
+    "city": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "source": "https://www.msuonline.in/"
+  },
+  "leadership": [
+    {
+      "name": "Thiru. Rajendra Vishwanath Arlekar",
+      "designation": "Chancellor and Governor of Tamil Nadu",
+      "source": "https://www.msuonline.in/"
+    },
+    {
+      "name": "Thiru. P. Viswanathan",
+      "designation": "Pro-Chancellor; Minister for Higher Education, Tamil Nadu",
+      "source": "https://www.msuonline.in/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Learning resources per subject include e-books (SLM PDFs), chapter study guides, practice question banks and simulated case studies.",
+      "excerpt": "PDF Content of Self Learning Material",
+      "source": "https://www.msuonline.in/"
+    },
+    {
+      "claim": "Recorded tutorial videos and live interactive sessions (webinars).",
+      "excerpt": "Live Interactive Sessions (Webinar)",
+      "source": "https://www.msuonline.in/"
+    },
+    {
+      "claim": "Lab environment for related subjects where necessary; animated or gamified modules.",
+      "excerpt": "Animated / Gamified Module",
+      "source": "https://www.msuonline.in/"
+    },
+    {
+      "claim": "LMS, discussion forum and live-session sections in the Student Corner.",
+      "excerpt": "Discussion Forum",
+      "source": "https://www.msuonline.in/"
+    },
+    {
+      "claim": "Exams: 2 hours, 75 marks, 54 MCQs plus descriptive part; online proctored from home, or at university premises by prior permission.",
+      "excerpt": "appear for the examination through online mode on their premises",
+      "source": "https://www.msuonline.in/Examination-Guidelines.php"
+    },
+    {
+      "claim": "Internal assignments are handwritten, uploaded as PDF, with hard copy sent to the CDOE Director.",
+      "excerpt": "upload the answer script (handwritten) in the student portal",
+      "source": "https://www.msuonline.in/Examination-Guidelines.php"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Public notice: the university says it has not appointed any agent or third-party client for admissions.",
+      "excerpt": "has not appointed any Agent or Third-Party Client",
+      "source": "https://www.msuonline.in/"
+    },
+    {
+      "claim": "Option to sit exams at university premises for learners without internet access.",
+      "excerpt": "interested students / rural area / no internet facilities available",
+      "source": "https://www.msuonline.in/Examination-Guidelines.php"
+    },
+    {
+      "claim": "Updated MBA syllabus from July 2026 includes Executive, Managerial and Corporate Readiness Labs.",
+      "excerpt": "Executive Readiness Lab (Practical)",
+      "source": "https://www.msuonline.in/mba-fm.php"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Portal links a 'DEB- APPROVAL FOR Online Learning (OL) mode' document",
+      "source": "https://www.msuonline.in/",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.msuonline.in/mba-fm.php",
+      "highlights": [
+        {
+          "claim": "Degree is MBA (General) in a Choice Based Credit System, with electives in semesters 3 and 4.",
+          "excerpt": "offers MBA(General) program in Choice Based Credit System",
+          "source": "https://www.msuonline.in/mba-fm.php"
+        },
+        {
+          "claim": "Practical readiness labs each semester.",
+          "excerpt": "Managerial Readiness Lab (Practical)",
+          "source": "https://www.msuonline.in/mba-fm.php"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Management Principles and Business Ethics, Behavior Science, Microeconomics, Accounting Analysis for Managers, Quantitative Analysis, Business Research Methods, Executive Readiness Lab.",
+          "source": "https://www.msuonline.in/mba-fm.php"
+        },
+        {
+          "claim": "Sem 2: Marketing, Financial Management, Managing People and Performance, Operations and Logistics Systems, Macroeconomics, Innovation and Entrepreneurship.",
+          "source": "https://www.msuonline.in/mba-fm.php"
+        },
+        {
+          "claim": "Sem 3: Operations Research, Legal Aspects of Business and Sustainability, Corporate Readiness Lab, three electives.",
+          "source": "https://www.msuonline.in/mba-fm.php"
+        }
+      ],
+      "eligibility": {
+        "value": "Minimum 50% in graduation, or below 50% with 2 years' minimum experience.",
+        "source": "https://www.msuonline.in/mba-fm.php"
+      },
+      "duration": {
+        "value": "Minimum 2 years, maximum 4 years",
+        "source": "https://www.msuonline.in/mba-fm.php"
+      },
+      "examMode": {
+        "value": "Online proctored from home, or at university premises by permission",
+        "source": "https://www.msuonline.in/Examination-Guidelines.php"
+      },
+      "careerSupport": [],
+      "copy": "Manonmaniam Sundaranar University offers its online MBA as an MBA (General) under a Choice Based Credit System, with electives in semesters three and four. Each semester has a practical readiness lab, starting with the Executive Readiness Lab in semester one. The programme takes a minimum of two years and a maximum of four."
+    },
+    "BA": {
+      "pageUrl": "https://www.msuonline.in/ba-english.php",
+      "highlights": [
+        {
+          "claim": "Offered as B.A. English; includes Tamil language papers.",
+          "excerpt": "B.A. English Degree Course",
+          "source": "https://www.msuonline.in/ba-english.php"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Includes British, American, Indian English and African literature, and English for Competitive Examinations.",
+          "source": "https://www.msuonline.in/ba-english.php"
+        }
+      ],
+      "eligibility": {
+        "value": "12th Standard pass",
+        "source": "https://www.msuonline.in/ba-english.php"
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": "Online proctored from home, or at university premises by permission",
+        "source": "https://www.msuonline.in/Examination-Guidelines.php"
+      },
+      "careerSupport": [],
+      "copy": "The online B.A. English covers British, American, Indian English and African literature, along with a paper on English for Competitive Examinations. Tamil language papers are also part of the course. Applicants need a 12th Standard pass."
+    },
+    "B.Com": {
+      "pageUrl": "https://www.msuonline.in/bcom-listing.php",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "Sem 1-2 include Financial Accounting, Principles of Management, Business Law, Business Environment, plus Tamil and English.",
+          "source": "https://www.msuonline.in/bcom-listing.php"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 or its equivalent",
+        "source": "https://www.msuonline.in/bcom-listing.php"
+      },
+      "duration": {
+        "value": "Minimum 3 years, maximum 6 years",
+        "source": "https://www.msuonline.in/bcom-listing.php"
+      },
+      "examMode": {
+        "value": "Online proctored from home, or at university premises by permission",
+        "source": "https://www.msuonline.in/Examination-Guidelines.php"
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://www.msuonline.in/bba-listing.php",
+      "highlights": [
+        {
+          "claim": "'Learn by Doing' hands-on training is a stated objective.",
+          "excerpt": "focus on 'Learn by Doing' Approach",
+          "source": "https://www.msuonline.in/bba-listing.php"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Includes Principles of Management, Organisational Behaviour, HRM, Marketing, Financial Management, MIS, ERP, Company Law, Business Entrepreneurship.",
+          "source": "https://www.msuonline.in/bba-listing.php"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 or its equivalent",
+        "source": "https://www.msuonline.in/bba-listing.php"
+      },
+      "duration": {
+        "value": "Minimum 3 years, maximum 6 years",
+        "source": "https://www.msuonline.in/bba-listing.php"
+      },
+      "examMode": {
+        "value": "Online proctored from home, or at university premises by permission",
+        "source": "https://www.msuonline.in/Examination-Guidelines.php"
+      },
+      "careerSupport": [],
+      "copy": "The online BBA lists a 'Learn by Doing' approach to hands-on training among its objectives. Papers include Principles of Management, Organisational Behaviour, HRM, Marketing, Financial Management, MIS, ERP and Company Law. It takes a minimum of three years and up to six."
+    },
+    "MA": {
+      "pageUrl": "https://www.msuonline.in/ma-listing.php",
+      "highlights": [
+        {
+          "claim": "MA options: Tamil, Economics, English, Journalism & Mass Communication, History.",
+          "excerpt": "MA Specialisations",
+          "source": "https://www.msuonline.in/ma-listing.php"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://www.msuonline.in/mcom-listing.php",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "MBA specialisations",
+      "ours": "5: Financial Management, Entrepreneurship, Marketing Management, HRM, Production and Logistics Management",
+      "official": "MBA (General) with elective groups (Entrepreneurship, Finance, HR, Marketing, Production, Logistics, System)",
+      "source": "https://www.msuonline.in/mba-fm.php"
+    },
+    {
+      "field": "MBA eligibility",
+      "ours": "Graduation with 50% marks",
+      "official": "50% in graduation, or below 50% with 2 years' experience",
+      "source": "https://www.msuonline.in/mba-fm.php"
+    }
+  ],
+  "notes": "Portal shows signs of a reused vendor template: the VC message says the university is 'located at Karaikudi' with NAAC CGPA 3.64 third cycle (MSU is in Tirunelveli; regulator shows cycle 4, CGPA 3.46); links carry '?source=ALAGAPPA'; the MBA objectives describe the Media and Entertainment industry; the B.Com syllabus lists 'Economics Environment in Rajasthan'. Do not copy those passages. No faculty list, placement or career support found on the portal. Fees seen but not recorded. Regulator checks reused from the 28 Nov MBA verify sheet.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 23,
+  "copy": {
+    "intro": "Set up by the Government of Tamil Nadu on 7 September 1990, Manonmaniam Sundaranar University is a state university in Tirunelveli that both teaches and affiliates colleges. Its online programmes pair PDF self-learning material with recorded tutorial videos and live webinars. Exams can be taken online from home.",
+    "usps": "The university has issued a public notice saying it has appointed no agents or third-party clients for admissions. Learners without internet access can ask to write their exams at the university instead.",
+    "learning": "Each subject comes with e-books, chapter study guides, practice question banks and simulated case studies. Exams run for two hours, and internal assignments are handwritten and uploaded as PDFs.",
+    "career": null,
+    "faculty": "The Chancellor is Thiru. Rajendra Vishwanath Arlekar, Governor of Tamil Nadu, and the Pro-Chancellor is Thiru. P. Viswanathan, Tamil Nadu's Minister for Higher Education."
+  }
+}

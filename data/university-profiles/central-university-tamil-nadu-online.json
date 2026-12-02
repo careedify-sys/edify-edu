@@ -1,0 +1,217 @@
+{
+  "id": "central-university-tamil-nadu-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://cutn.ac.in/",
+  "onlinePortal": "https://www.cutnonline.in/",
+  "portalOfficialEvidence": "cutn.ac.in links https://www.cutnonline.in/ (per audits/verify/central-university-tamil-nadu-online-mba-2026-11-28.md); portal footer states 'cutnonline.in is owned by cutn.ac.in'.",
+  "established": {
+    "value": "Central Universities Act, 2009 (linked as the governing Act; founding year not printed on pages read)",
+    "source": "https://cutn.ac.in/"
+  },
+  "type": {
+    "value": "Central",
+    "source": "https://cutn.ac.in/"
+  },
+  "campus": {
+    "city": "Thiruvarur",
+    "state": "Tamil Nadu",
+    "source": "https://cutn.ac.in/"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Portal describes the mode as self-paced.",
+      "excerpt": "Mode Self-Paced",
+      "source": "https://www.cutnonline.in/"
+    },
+    {
+      "claim": "Recorded lectures, assessments and academic support on the online learning platform, not a fixed class timetable.",
+      "excerpt": "Students access recorded lectures, assessments and academic support",
+      "source": "https://www.cutnonline.in/online-mcom"
+    },
+    {
+      "claim": "LMS access starts once admission is confirmed; study material is included.",
+      "excerpt": "you log in to the LMS and can start learning right away",
+      "source": "https://www.cutnonline.in/online-mcom"
+    },
+    {
+      "claim": "Projects, case studies and real-world applications.",
+      "excerpt": "Gain hands-on exposure through projects, case studies",
+      "source": "https://www.cutnonline.in/"
+    },
+    {
+      "claim": "Credit-based MOOCs supplement the MBA.",
+      "excerpt": "Credit-Based MOOCs",
+      "source": "https://www.cutnonline.in/online-mba"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Career advancement support: resume enhancement, interview preparation and career mentoring.",
+      "excerpt": "resume enhancement, interview preparation, and career mentoring",
+      "kind": "service",
+      "source": "https://www.cutnonline.in/"
+    },
+    {
+      "claim": "Learners get an Internshala student account to explore internships.",
+      "excerpt": "Access an Internshala student account to explore internships",
+      "kind": "service",
+      "source": "https://www.cutnonline.in/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "One of India's youngest central universities, with NAAC A+.",
+      "excerpt": "Study at one of India's youngest Central Universities with NAAC A+",
+      "source": "https://www.cutnonline.in/"
+    },
+    {
+      "claim": "MBA covers rural business: agribusiness, microfinance and rural development.",
+      "excerpt": "Explore emerging opportunities in agribusiness, microfinance, rural and development.",
+      "source": "https://www.cutnonline.in/online-mba"
+    },
+    {
+      "claim": "Business Intelligence is built into MBA Semester 1.",
+      "excerpt": "Business Intelligence integrated into Semester 1",
+      "source": "https://www.cutnonline.in/online-mba"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+",
+      "source": "https://www.cutnonline.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Entitled by UGC; online MBA on DEB register 2026-27",
+      "source": "https://www.cutnonline.in/",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Internshala",
+      "what": "industry",
+      "source": "https://www.cutnonline.in/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.cutnonline.in/online-mba",
+      "highlights": [
+        {
+          "claim": "Two-year, four-semester online MBA with electives in Marketing, Finance, Operations Management and HRM.",
+          "excerpt": "2 years (4 semesters)",
+          "source": "https://www.cutnonline.in/online-mba"
+        },
+        {
+          "claim": "Semester 4 has a final project worth 12 credits.",
+          "excerpt": "Semester 4 includes a final project worth 12 credits",
+          "source": "https://www.cutnonline.in/online-mba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Management Principles and Practices, Economics for Managers, Organizational Behaviour, Accounting for Managers, Professional Skills, Legal Aspects of Business, Business Statistics (4 credits each).",
+          "source": "https://www.cutnonline.in/online-mba"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree from a recognised university; minimum 50% General, 45% OBC (NCL)/EWS, 40% SC/ST/PwD",
+        "source": "https://www.cutnonline.in/online-mba"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://www.cutnonline.in/online-mba"
+      },
+      "examMode": {
+        "value": "Exams each semester with registration; mode (online or centre) not printed",
+        "source": "https://www.cutnonline.in/online-mba"
+      },
+      "careerSupport": [
+        {
+          "claim": "Resume, interview preparation and career mentoring; Internshala account for internships.",
+          "excerpt": "Internship Support Through Internshala",
+          "source": "https://www.cutnonline.in/"
+        }
+      ],
+      "copy": "Four semesters make up the online MBA, with electives in Marketing, Finance, Operations Management and HRM. Semester 1 covers subjects such as Management Principles and Practices, Accounting for Managers and Business Statistics. The final semester carries a 12-credit project."
+    },
+    "M.Com": {
+      "pageUrl": "https://www.cutnonline.in/online-mcom",
+      "highlights": [
+        {
+          "claim": "Two-year online M.Com with recorded lectures on the LMS.",
+          "excerpt": "Live vs Recorded Sessions",
+          "source": "https://www.cutnonline.in/online-mcom"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Minimum 55% General, 50% EWS/OBC (NCL) (qualifying degree wording not captured)",
+        "source": "https://www.cutnonline.in/online-mcom"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.cutnonline.in/"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://www.cutnonline.in/online-ma-english",
+      "highlights": [
+        {
+          "claim": "Online MA in English and in Hindi.",
+          "excerpt": "Online MA in Hindi",
+          "source": "https://www.cutnonline.in/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree from a recognised university; minimum 55% General, 50% OBC/EWS (NCL) (same on MA English and MA Hindi)",
+        "source": "https://www.cutnonline.in/online-ma-english"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.cutnonline.in/"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "naac",
+      "ours": "(none)",
+      "official": "A+ (portal; NAAC list r393, A+, 23-05-2024)",
+      "source": "https://www.cutnonline.in/"
+    },
+    {
+      "field": "city",
+      "ours": "(blank)",
+      "official": "Thiruvarur",
+      "source": "https://cutn.ac.in/"
+    }
+  ],
+  "notes": "Portal shows '300+ Enrolled' badges on MA English, MA Hindi and M.Com cards; not recorded as a fact. Portal states MBA is 'Online' and the homepage mode is 'Self-Paced'; no live-class claim found in rendered HTML (FAQ answers are collapsed). No faculty or leadership names on the portal; cutn.ac.in leadership pages not read. Fees seen but not recorded.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 19,
+  "copy": {
+    "intro": "Central University of Tamil Nadu sits in Thiruvarur and comes under the Central Universities Act, 2009. It describes itself as one of India's youngest central universities and holds NAAC A+. Online study is self-paced, built on recorded lectures and assessments rather than a fixed class timetable.",
+    "usps": "The MBA has a rural business angle, covering agribusiness, microfinance and rural development. It also puts Business Intelligence into Semester 1.",
+    "learning": "LMS access and study material start once admission is confirmed. Coursework mixes projects and case studies, and credit-based MOOCs add to the MBA.",
+    "career": "Resume help, interview preparation and career mentoring are on offer, according to the university. Learners also get an Internshala student account to look for internships.",
+    "faculty": null
+  }
+}

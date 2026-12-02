@@ -1,0 +1,327 @@
+{
+  "id": "icfai-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.ifheindia.org/",
+  "onlinePortal": "https://online.ifheindia.org/",
+  "portalOfficialEvidence": "Sits on the university's own domain (ifheindia.org) and is linked from www.ifheindia.org as 'Online MBA' (recorded in audits/verify/icfai-university-online-mba-2026-11-28.md). Run by the Centre for Distance and Online Education (CDOE), IFHE.",
+  "established": {
+    "value": "ICFAI Group established 1984; IFHE declared Deemed-to-be-University under Section 3 of the UGC Act (year not printed on the page read)",
+    "source": "https://online.ifheindia.org/about-us"
+  },
+  "type": {
+    "value": "Deemed-to-be-University (Section 3, UGC Act 1956)",
+    "source": "https://online.ifheindia.org/about-us"
+  },
+  "campus": {
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "source": "https://online.ifheindia.org/about-us"
+  },
+  "leadership": [
+    {
+      "name": "Sri N J Yasaswy",
+      "designation": "Founder, ICFAI Group",
+      "source": "https://online.ifheindia.org/about-us"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "U L Sunitha",
+      "designation": "Associate Professor and Program Coordinator (MBA)",
+      "qualification": "MPhil, MCom, UGC-NET",
+      "area": "Financial Management, Accounting and Finance",
+      "programme": "MBA",
+      "source": "https://online.ifheindia.org/faculty-profiles"
+    },
+    {
+      "name": "Ramesh Krishnan",
+      "designation": "Associate Professor and Course Coordinator",
+      "qualification": "PGDM (IIM Ahmedabad), BE (Hons) Mechanical (BITS Pilani)",
+      "area": "Marketing, Finance and Operations",
+      "programme": "MBA",
+      "source": "https://online.ifheindia.org/faculty-profiles"
+    },
+    {
+      "name": "R Prasad",
+      "designation": "Professor and Course Mentor",
+      "qualification": "PhD (JNTU Hyderabad), PGDM (IIM Kolkata), BTech",
+      "area": "Strategy, Entrepreneurship",
+      "programme": "MBA",
+      "source": "https://online.ifheindia.org/faculty-profiles"
+    },
+    {
+      "name": "B Srinivas Raj",
+      "designation": "Associate Professor and Course Coordinator",
+      "qualification": "PhD, MBA",
+      "area": "Information Technology, MIS, E-commerce",
+      "programme": "MBA",
+      "source": "https://online.ifheindia.org/faculty-profiles"
+    },
+    {
+      "name": "C.V. Krishna",
+      "designation": "Assistant Professor and Course Coordinator",
+      "qualification": "Ph.D (Utkal University), MBA, B.Sc, UGC NET",
+      "area": "Marketing Management, Retail Management, IMC",
+      "programme": "MBA",
+      "source": "https://online.ifheindia.org/faculty-profiles"
+    },
+    {
+      "name": "Ch. Naga Ramya Kiran",
+      "designation": "Assistant Professor and Course Coordinator",
+      "qualification": "Ph.D (Acharya Nagarjuna University), MBA",
+      "area": "Services Marketing, Sales and Distribution, Digital Marketing",
+      "programme": "MBA",
+      "source": "https://online.ifheindia.org/faculty-profiles"
+    },
+    {
+      "name": "Sweta Anand",
+      "designation": "Faculty Member and Course Coordinator",
+      "qualification": "MBA, PGDIM (XISS Ranchi), BBA (BIT Ranchi)",
+      "area": "Human Resource Management, Soft Skills",
+      "programme": "MBA",
+      "source": "https://online.ifheindia.org/faculty-profiles"
+    },
+    {
+      "name": "Pran Kumar M",
+      "designation": "Assistant Professor and Course Coordinator",
+      "qualification": "Ph.D, M.Phil, M.Sc (Statistics)",
+      "area": "Quantitative Methods, Operations Research",
+      "programme": "MBA",
+      "source": "https://online.ifheindia.org/faculty-profiles"
+    },
+    {
+      "name": "T. Sundara Vardhan",
+      "designation": "Assistant Professor and Course Coordinator",
+      "qualification": "M.Phil, MA; PhD (ongoing) in Economics",
+      "area": "Economics",
+      "programme": "MBA",
+      "source": "https://online.ifheindia.org/faculty-profiles"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Multi-format content in 2 to 15 minute nuggets: case videos, animated concept videos, faculty live videos, enriched text.",
+      "excerpt": "Content is presented as nuggets in multiple formats",
+      "source": "https://online.ifheindia.org/online-learning"
+    },
+    {
+      "claim": "One-hour live faculty sessions in evenings or weekends, scheduled on student demand, with recordings.",
+      "excerpt": "Attend a one hour live sessions by Faculty",
+      "source": "https://online.ifheindia.org/teaching-and-learning"
+    },
+    {
+      "claim": "About 2 to 2.5 hours a week of practice exercises at foundation, problem-identification and application levels.",
+      "excerpt": "About 2 – 2.5 hrs of P2P exercises every week",
+      "source": "https://online.ifheindia.org/online-learning"
+    },
+    {
+      "claim": "LMS with discussion forums, blogs, virtual sessions and chats on desktop, tablet and mobile; gamification built in.",
+      "excerpt": "integrated features like Discussion Forums, Blogs, Virtual Sessions, and Chats",
+      "source": "https://online.ifheindia.org/teaching-and-learning"
+    },
+    {
+      "claim": "Working students may submit a Workplace Narration in place of some continuous assessment sections.",
+      "excerpt": "Those who are working can submit a Workplace Narration",
+      "source": "https://online.ifheindia.org/teaching-and-learning"
+    },
+    {
+      "claim": "Weekly 'CEO Inspiration' sessions delivered virtually.",
+      "excerpt": "get 'CEO Inspiration' every week (virtually though)",
+      "source": "https://online.ifheindia.org/keyhighlights-insights"
+    },
+    {
+      "claim": "Dedicated mentor support and thousands of micro cases.",
+      "excerpt": "Thousands of micro cases, Dedicated mentor support",
+      "source": "https://online.ifheindia.org/online-mba-program"
+    },
+    {
+      "claim": "Students can pick workplace projects and choose electives across functions.",
+      "excerpt": "Students can select their own projects at their workplace.",
+      "source": "https://online.ifheindia.org/online-mba-program"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Expert-led online workshops on resumes, cover letters and digital portfolios.",
+      "excerpt": "expert led online workshops",
+      "kind": "service",
+      "source": "https://online.ifheindia.org/career"
+    },
+    {
+      "claim": "Mock interviews with video-based feedback and communication skills workshops.",
+      "excerpt": "Mock interview sessions with constructive video-based feedback.",
+      "kind": "service",
+      "source": "https://online.ifheindia.org/career"
+    },
+    {
+      "claim": "Guest lectures, webinars and virtual networking with alumni and industry leaders.",
+      "excerpt": "guest lectures, webinars, and virtual networking sessions",
+      "kind": "service",
+      "source": "https://online.ifheindia.org/career"
+    },
+    {
+      "claim": "Lifelong access to IFHE's industry interface network; companies named include Bajaj Capital, Bharti Airtel Services, CRISIL, HDFC Bank, ICICI Bank, Kotak Securities, Tech Mahindra.",
+      "excerpt": "you gain lifelong access to this network",
+      "kind": "university-claim",
+      "source": "https://online.ifheindia.org/career"
+    },
+    {
+      "claim": "A job board is being set up (not yet live per the page).",
+      "excerpt": "We are in the process of setting up a job board",
+      "kind": "service",
+      "source": "https://online.ifheindia.org/career"
+    },
+    {
+      "claim": "Some career activities start for semester 4 students from the next academic year.",
+      "excerpt": "will be initiated for Semester 4 students starting from the next academic year",
+      "kind": "service",
+      "source": "https://online.ifheindia.org/career"
+    },
+    {
+      "claim": "Student profile mapped at admission; periodic feedback and counselling feed a Personal Development Plan.",
+      "excerpt": "At the time of admission, the student profile is mapped.",
+      "kind": "service",
+      "source": "https://online.ifheindia.org/career"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "NAAC A++ with institutional CGPA 3.59.",
+      "excerpt": "\"A++\" Grade with an impressive score (Institutional CGPA) of 3.59",
+      "source": "https://online.ifheindia.org/about-us"
+    },
+    {
+      "claim": "Member of the Association of Commonwealth Universities and AIU; CDOE is an institutional member of AMDISA; SAQS accredited.",
+      "excerpt": "CDOE is an Institutional Member of AMDISA",
+      "source": "https://online.ifheindia.org/"
+    },
+    {
+      "claim": "Ten elective courses offered with Grant Thornton Bharat LLP.",
+      "excerpt": "10 courses in association with Grant Thornton Bharat LLP",
+      "source": "https://online.ifheindia.org/program-structure"
+    },
+    {
+      "claim": "Learners can choose content type, study plan and assessment type.",
+      "excerpt": "the liberty to pick your content type, study plan and assessment type",
+      "source": "https://online.ifheindia.org/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++, CGPA 3.59",
+      "source": "https://online.ifheindia.org/about-us",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Portal calls the online MBA UGC approved; Aug 2026 DEB list shows BBA and MBA for IFHE",
+      "source": "https://online.ifheindia.org/online-mba-program",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NIRF",
+      "value": "Home page: '#39 on Overall basis ... for its MBA Program, NIRF Ranking 2024' (as printed by the university)",
+      "source": "https://online.ifheindia.org/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "SAQS (AMDISA)",
+      "value": "Accredited by SAQS",
+      "source": "https://online.ifheindia.org/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "ACU / AIU",
+      "value": "Member",
+      "source": "https://online.ifheindia.org/about-us",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Grant Thornton Bharat LLP",
+      "what": "certification",
+      "source": "https://online.ifheindia.org/program-structure"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://online.ifheindia.org/online-mba-program",
+      "highlights": [
+        {
+          "claim": "Two-year fully online MBA for graduates, working professionals and entrepreneurs.",
+          "excerpt": "The Two Year Fully Online MBA is Open to Graduates, Working Professional",
+          "source": "https://online.ifheindia.org/online-mba-program"
+        },
+        {
+          "claim": "70:20:10 model: 70% on-the-job learning, 20% peer learning, 10% theory.",
+          "excerpt": "70% on job learning makes you the master of trades",
+          "source": "https://online.ifheindia.org/online-mba-program"
+        },
+        {
+          "claim": "Cafeteria-style electives across Finance, Marketing, HR, and IT and Operations.",
+          "excerpt": "the cafeteria approach to elective choices",
+          "source": "https://online.ifheindia.org/online-mba-program"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Electives from four streams (Finance, Marketing, Human Resource Management, IT and Operations): three of 19 in semester III and three of 16 in semester IV; 10 Grant Thornton courses also available as electives.",
+          "source": "https://online.ifheindia.org/program-structure"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduate in any discipline with 50% and above from a recognised university, with English as the medium of instruction",
+        "source": "https://online.ifheindia.org/admissions"
+      },
+      "duration": {
+        "value": "Minimum 2 years; maximum 4 years",
+        "source": "https://online.ifheindia.org/admissions"
+      },
+      "examMode": {
+        "value": "Continuous assessment 30%; semester-end examination 70%, conducted online with technology-enabled proctoring, 3 hours",
+        "source": "https://online.ifheindia.org/academic-evaluation"
+      },
+      "careerSupport": [
+        {
+          "claim": "Resume, interview and networking workshops plus access to IFHE's industry network (see top-level careerSupport).",
+          "excerpt": "we also strive to provide career and placement support services",
+          "source": "https://online.ifheindia.org/career"
+        }
+      ],
+      "copy": "ICFAI's two-year online MBA is aimed at graduates, working professionals and entrepreneurs. It follows a 70:20:10 model with most learning done on the job, and electives come cafeteria-style from Finance, Marketing, HR, and IT and Operations, plus 10 Grant Thornton courses."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "nirfMgt / approvals 'NIRF #46 (Management)'",
+      "ours": "46",
+      "official": "Portal prints #39 (NIRF 2024, 'Overall basis ... for its MBA Program') and 27 (NIRF 2021, Management). It does not print 46; nirfindia.org returned 403 so the 2025 rank was not checked",
+      "source": "https://online.ifheindia.org/"
+    },
+    {
+      "field": "programs",
+      "ours": "['MBA']",
+      "official": "Portal also offers an Online BBA (https://online.ifheindia.org/bba/); Aug 2026 DEB list includes BBA",
+      "source": "https://online.ifheindia.org/"
+    },
+    {
+      "field": "programDetails.MBA.specs",
+      "ours": "Finance, Human Resource Management, Marketing",
+      "official": "Four elective streams incl. IT and Operations",
+      "source": "https://online.ifheindia.org/program-structure"
+    }
+  ],
+  "notes": "The About page also cites rankings from a CLAUDE.md-blacklisted aggregator and Education World; because the aggregator is blacklisted, those rankings were not recorded as usps. AACSB is printed for the campus MBA of IBS Hyderabad only; do not attach it to the online MBA. Vice Chancellor not named on the portal pages read. Distance MBA (cdoe.ifheindia.org) is a different mode and was not used. NAAC regulator check: naac.gov.in xlsx via audits/naac-audit-2026-11-19.md (A++, c3, 3.59, 13-09-2022). Fees, EMI and payment plans seen on the portal were not recorded (out of scope).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 47,
+  "copy": {
+    "intro": "IFHE, the Hyderabad deemed-to-be university under Section 3 of the UGC Act, belongs to the ICFAI Group, which dates to 1984. Online learners get content in 2 to 15 minute nuggets and one-hour live faculty sessions in evenings or weekends.",
+    "usps": "IFHE holds a NAAC A++ grade with a CGPA of 3.59. Learners can choose their own content type, study plan and assessment type.",
+    "learning": "Study material comes as case videos, animated concept videos and enriched text, with recordings of every live session. Working students can submit a Workplace Narration in place of some continuous assessment.",
+    "career": "Online workshops on resumes and cover letters, mock interviews with video feedback, and networking with alumni and industry leaders are all listed. The page says its job board is still being set up.",
+    "faculty": "Sri N J Yasaswy is named as founder of the ICFAI Group, and the faculty below include the MBA programme coordinator and course mentors."
+  }
+}

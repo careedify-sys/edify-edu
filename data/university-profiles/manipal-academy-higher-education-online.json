@@ -1,0 +1,441 @@
+{
+  "id": "manipal-academy-higher-education-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://manipal.edu/",
+  "onlinePortal": "https://www.onlinemanipal.com/",
+  "portalOfficialEvidence": "Portal FAQ: 'an online learning platform by the Manipal Group' offering MAHE, MUJ and SMU degrees; the MAHE institution page carries messages from the MAHE Vice-Chancellor and the Director, Directorate of Online Education. officialUrl in lib/data.ts and the earlier verify sheet use the same portal.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Institution of Eminence (portal ranking captions also list MAHE among private and deemed universities)",
+    "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
+  },
+  "campus": {
+    "city": "Manipal",
+    "state": "Karnataka",
+    "source": "https://www.onlinemanipal.com/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. Sharath Kumar Rao K",
+      "designation": "Vice-chancellor, Manipal Academy of Higher Education (MAHE)",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
+    },
+    {
+      "name": "Dr. Manojkumar Nagasampige",
+      "designation": "Director, Directorate of Online Education (DOE), MAHE",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Rajasekharan Pillai",
+      "designation": "Professor",
+      "qualification": null,
+      "area": "Teaches MBA; supervises Ph.D. scholars",
+      "programme": "MBA",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
+    },
+    {
+      "name": "Dr. Raveendra Rao",
+      "designation": "Associate Professor",
+      "qualification": null,
+      "area": "Marketing Management, Quality Management (MBA)",
+      "programme": "MBA",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
+    },
+    {
+      "name": "Dr. KP Nandan Prabhu",
+      "designation": "Associate Professor and Coordinator",
+      "qualification": null,
+      "area": "Accounting, finance",
+      "programme": "MBA",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
+    },
+    {
+      "name": "Dr. Varun Kumar S G",
+      "designation": "Assistant Professor - Selection Grade, Manipal Institute of Management",
+      "qualification": null,
+      "area": "Business Statistics across three MBA programmes",
+      "programme": "MBA",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
+    },
+    {
+      "name": "Mr. Raghavendra Nayak",
+      "designation": "Assistant Professor (Senior Scale), Manipal School of Commerce and Economics",
+      "qualification": "MA Economics, MCom, UGC-NET, K-SET",
+      "area": "Economics (teaches on Online MBA)",
+      "programme": "MBA",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
+    },
+    {
+      "name": "Dr. Parthesh R. Shanbhag",
+      "designation": "Assistant Professor and Chair (Office of Evaluation), TAPMI, Bengaluru",
+      "qualification": null,
+      "area": "Marketing communication, consumer behaviour",
+      "programme": "MBA",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
+    },
+    {
+      "name": "Dr. Mathew Thomas Gil",
+      "designation": "Assistant Professor - Senior Scale, Manipal School of Commerce and Economics",
+      "qualification": null,
+      "area": "Commerce",
+      "programme": "centre",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
+    },
+    {
+      "name": "Dr. Asha Kamath",
+      "designation": "Associate Director - PSPH; Professor & Head, Department of Data Science",
+      "qualification": null,
+      "area": "Data science",
+      "programme": "centre",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Recorded video lectures, interactive forums and weekend live classes on the LMS.",
+      "excerpt": "recorded video lectures, interactive forums, and weekend live classes",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+    },
+    {
+      "claim": "Programmes built on Learning Experience Design principles (Director, DOE).",
+      "excerpt": "designed using Learning Experience Design principles",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
+    },
+    {
+      "claim": "Coursera access to 10,000+ courses and professional certificates alongside the degree.",
+      "excerpt": "Choose from 10,000+ courses & professional certifications",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+    },
+    {
+      "claim": "MBA includes Coursera-based Skill Lab courses in semesters 2 and 3.",
+      "excerpt": "curated learning experiences on Coursera",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+    },
+    {
+      "claim": "Fully online enrolment, classes, assignments, exams and placement, plus campus immersion.",
+      "excerpt": "Fully online experience with campus immersion",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+    },
+    {
+      "claim": "Dedicated course mentors and 24x7 student support.",
+      "excerpt": "Get assistance from dedicated course mentors and 24×7 stud",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+    },
+    {
+      "claim": "Weekly webinars with industry leaders.",
+      "excerpt": "Weekly webinars with industry leaders",
+      "source": "https://www.onlinemanipal.com/"
+    },
+    {
+      "claim": "MBA study load stated as 15 to 20 hours per week, 92 credits.",
+      "excerpt": "15 to 20 hours per week",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Portal advertises 100% placement assistance (assistance, not placement).",
+      "excerpt": "100% Placement Assistance",
+      "kind": "service",
+      "source": "https://www.onlinemanipal.com/"
+    },
+    {
+      "claim": "AI-powered placement portal with unlimited mock interviews and job applications.",
+      "excerpt": "AI-powered placement portal allows learners to prepare for interviews",
+      "kind": "service",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+    },
+    {
+      "claim": "1,700+ self-paced role-based and skill modules (verbal ability, employability, functional skills).",
+      "excerpt": "Our 1700+ curated role-based & skill-focused learning modules",
+      "kind": "service",
+      "source": "https://www.onlinemanipal.com/placements"
+    },
+    {
+      "claim": "Placement drives and job fairs with recruiters across industries.",
+      "excerpt": "Placement Drives and Job Fairs",
+      "kind": "service",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+    },
+    {
+      "claim": "Live industry interaction sessions with experts.",
+      "excerpt": "Live industry interaction sessions",
+      "kind": "service",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "MAHE holds Institution of Eminence status and NAAC A++.",
+      "excerpt": "NAAC A++ rating and prestigious Institution of Eminence (IoE) recognition",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
+    },
+    {
+      "claim": "Online MBA integrates the IRM (UK) Level-1 Enterprise Risk Management certification.",
+      "excerpt": "integrated with the Level-1 Enterprise Risk Management (ERM) certification",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+    },
+    {
+      "claim": "Online MBA is designed for working professionals; portal says over 80% of learners are working professionals.",
+      "excerpt": "over 80% of learners are working professionals",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+    },
+    {
+      "claim": "Degrees evaluated by WES, ICAS of Canada and IQAS.",
+      "excerpt": "Degrees Evaluated by - World Education Services",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
+    },
+    {
+      "claim": "BCom (Professional) is ACCA-accredited.",
+      "excerpt": "ACCA-accredited Online BCom (Professional) Degree from MAHE",
+      "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+    },
+    {
+      "claim": "Manipal alumni status and network access.",
+      "excerpt": "Prestigious MAHE alumni status",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "UGC-entitled online degrees",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A++",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "Institution of Eminence",
+      "value": "IoE status",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "AICTE",
+      "value": "AICTE Approved Programs (portal)",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "WES",
+      "value": "Degrees evaluated by World Education Services",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "ICAS / IQAS",
+      "value": "Degrees evaluated by ICAS of Canada and IQAS",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Coursera",
+      "what": "LMS",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+    },
+    {
+      "name": "Institute of Risk Management (IRM), UK",
+      "what": "certification",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+    },
+    {
+      "name": "ACCA",
+      "what": "certification",
+      "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe",
+      "highlights": [
+        {
+          "claim": "Seven specialisations listed: Hospital and Healthcare, Pharmaceutical, Finance, Marketing, Operations, HRM, Logistics & Supply Chain (benefits text says 9).",
+          "excerpt": "Specializations Offered",
+          "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+        },
+        {
+          "claim": "Credit-linked IRM Level-1 ERM (FoRM) certification is part of semester 2.",
+          "excerpt": "Credit-Linked IRM Global Certification",
+          "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+        },
+        {
+          "claim": "Case studies, simulations and projects; capstone project in semester 4.",
+          "excerpt": "Access and work on popular case studies, simulations, and projects",
+          "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Managing People & Organizations, Financial Reporting & Statement Analysis, Managerial Economics, Business Statistics, business communication.",
+          "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+        },
+        {
+          "claim": "Sem 2: Financial Management, Marketing Management, strategy, Fundamentals of Risk Management, Business Law, Skill Lab I.",
+          "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+        },
+        {
+          "claim": "Sem 3-4: Cost and Management Accounting, Business Research Methods, electives, Skill Lab II, Entrepreneurship and Innovation, Business Leadership, Capstone Project.",
+          "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2+3-year bachelor's (or AIU-recognised equivalent) with minimum 50% in graduation; work experience required, fresh graduates submit an SOP video.",
+        "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+      },
+      "duration": {
+        "value": "24 months (4 semesters)",
+        "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+      },
+      "examMode": {
+        "value": "End Term Proctored Online Examination each semester",
+        "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+      },
+      "careerSupport": [
+        {
+          "claim": "AI-powered placement portal with unlimited mock interviews.",
+          "excerpt": "With unlimited mock interviews",
+          "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+        },
+        {
+          "claim": "Placement drives and job fairs.",
+          "excerpt": "Placement Drives and Job Fairs",
+          "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+        }
+      ],
+      "copy": "MAHE's online MBA runs 24 months over four semesters and lists specialisations such as Hospital and Healthcare, Pharmaceutical, Finance and Logistics & Supply Chain. A credit-linked IRM risk management certification sits in semester 2, and the course ends with a capstone project."
+    },
+    "MCA": {
+      "pageUrl": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe",
+      "highlights": [
+        {
+          "claim": "MCA positioned for working professionals; Full Stack Development variant has its own page.",
+          "excerpt": "Online MCA for Working Professionals from MAHE",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Working professionals with min 50% in graduation (page summary tile)",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      },
+      "duration": {
+        "value": "24 months (4 semesters)",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://www.onlinemanipal.com/online-bba-honors-mahe",
+      "highlights": [
+        {
+          "claim": "MAHE offers BBA / BBA (Honours) with Healthcare Management, Business Analytics, FinTech and Marketing Management tracks.",
+          "excerpt": "BBA (Honours) in Healthcare Management",
+          "source": "https://www.onlinemanipal.com/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "50% marks in 10+2 / 10+3",
+        "source": "https://www.onlinemanipal.com/online-bba-honors-mahe"
+      },
+      "duration": {
+        "value": "36 months (6 semesters); Honours 36/48 months",
+        "source": "https://www.onlinemanipal.com/online-bba-honors-mahe"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "https://www.onlinemanipal.com/online-bcom-professional-mahe",
+      "highlights": [
+        {
+          "claim": "BCom (Professional) is ACCA-accredited; ACCA trainers listed among faculty.",
+          "excerpt": "ACCA-accredited Online BCom (Professional) Degree from MAHE",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "50% marks in 10+2 / 10+3",
+        "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+      },
+      "duration": {
+        "value": "36 months (6 semesters)",
+        "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MSc": {
+      "pageUrl": "https://www.onlinemanipal.com/online-msc-data-science",
+      "highlights": [
+        {
+          "claim": "MAHE MSc options on the portal: Data Science, Business Analytics, Biostatistics, Financial Economics.",
+          "excerpt": "Master of Science (Biostatistics)",
+          "source": "https://www.onlinemanipal.com/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Min. 50% in graduation (Data Science and Biostatistics pages)",
+        "source": "https://www.onlinemanipal.com/online-msc-data-science"
+      },
+      "duration": {
+        "value": "24 months (4 semesters)",
+        "source": "https://www.onlinemanipal.com/online-msc-data-science"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "MBA eligibility",
+      "ours": "Graduation with 50% marks",
+      "official": "50% in graduation (10+2+3) plus work experience; freshers need an SOP video",
+      "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
+    },
+    {
+      "field": "rankingBadge",
+      "ours": "NIRF #39 (Management)",
+      "official": "That is TAPMI's rank per earlier verify sheet; portal does not claim a Management rank for MAHE Online",
+      "source": "https://www.onlinemanipal.com/institution/manipal-academy-of-higher-education"
+    }
+  ],
+  "notes": "MAHE online portal is shared with MUJ and SMU; placement statistics on the portal are Online-Manipal-wide, not MAHE-only. Many listed faculty are industry practitioners; only those whose role reads as teaching were recorded. Established year not printed on pages read; manipal.edu not fetched. Regulator checks reused from audits/verify/manipal-academy-higher-education-online-mba-2026-11-28.md. Fees seen but not recorded.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 52,
+  "copy": {
+    "intro": "MAHE, in Manipal, Karnataka, runs its online programmes through the Directorate of Online Education. Learners get recorded video lectures, interactive forums and weekend live classes on the LMS.",
+    "usps": "MAHE holds a NAAC A++ grade. The portal says over 80% of its online MBA learners are working professionals, and it describes the online BCom (Professional) as ACCA-accredited.",
+    "learning": "Programmes follow Learning Experience Design principles, according to the Director of Online Education, and come with Coursera access. The MBA asks for 15 to 20 hours a week across 92 credits.",
+    "career": "MAHE lists placement assistance, an AI-powered placement portal with mock interviews, and placement drives and job fairs. Learners also get over 1,700 self-paced skill modules.",
+    "faculty": "Dr. Sharath Kumar Rao K is Vice-chancellor of MAHE, and Dr. Manojkumar Nagasampige directs its Directorate of Online Education. The faculty below come from the Manipal Institute of Management, the Manipal School of Commerce and Economics, TAPMI and other MAHE schools."
+  }
+}

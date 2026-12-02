@@ -1,5 +1,51 @@
 # Fix log
 
+## 2026-12-02 · Profile data load: 103 final profiles into data/university-profiles (branch feat/profile-enrichment, not pushed)
+
+- **Why:** the profile pages and hubs are thin (audits/profile-enrichment-plan-2026-11-28.md). The 103 reviewed profiles in
+  audits/verify/profiles-final/ are copied unchanged into data/university-profiles/<id>.json, except for the items
+  check-university-profiles blocked. Those items were removed from the data. The gate and validator were not changed.
+- **Removals (127):** 101 faculty rows over the 10-person limit (leadership plus faculty; leadership and
+  the first faculty rows kept) across 28 universities, plus these 26 items:
+  - bits-pilani-work-integrated-online | learning[4] | removed | contains a house-style filler word | 'Continuous assessment through graded assignments, quizzes, mid-semester and comprehensive exams.'
+  - bml-munjal-university-online | learning[4] | removed | contains a house-style filler word | 'Modules on self-awareness, emotional intelligence, mindfulness and leadership (Personal Journey of Excellence)'
+  - bml-munjal-university-online | programmes.MBA.curriculum[0] | removed | contains a house-style filler word | 'Year 1 includes Business Statistics and Spreadsheets, Managerial Economics, Managerial and Financial Accountin'
+  - choudhary-charan-singh-university-online | programmes.MBA.curriculum[2] | removed | contains a house-style filler word | 'Sem III: Business Policy & Strategic Analysis, Entrepreneurship and Small Business Management, Organizational '
+  - choudhary-charan-singh-university-online | programmes.MBA.highlights[1] | removed | contains a house-style filler word | 'Includes a summer training report with viva-voce (Sem III), a research report and a comprehensive viva (Sem IV'
+  - dr-babasaheb-ambedkar-open-university-online | recognitions[2] | removed | regulatorCheck is DIFFERS | 'UGC-DEB'
+  - dr-br-ambedkar-open-university-online | programmes.MBA | removed whole programme | dr-br-ambedkar-open-university-online has no MBA in lib/data.ts programs
+  - dr-br-ambedkar-university-online | careerSupport[1] | removed | looks like a fee (₹/Rs/INR/lakh amount or fee/EMI/instalment wording) | 'The portal claims more than 5 lakh alumni across India.'
+  - gujarat-university-online | programmes.BCA.copy | set to null | contains a URL or domain | 'The online BCA carries 132 credits over 4 years, including an internship and a system development project. Cou'
+  - gujarat-university-online | programmes.BCA.curriculum[0] | removed | contains a URL or domain | 'Covers C, data structures, web technologies, MySQL, Java, operating systems, software engineering, SQL, ASP.NE'
+  - guru-kashi-university-online | learning[3] | removed | contains a URL or domain | 'Learners use an e-learning LMS at elearn.gkuonline.in; the portal lists e-learning material details there.'
+  - mahatma-gandhi-university-online | programmes.MBA.curriculum[3] | removed | contains a house-style filler word | 'Sem 4: Strategic Management, elective, problem-centred project work and comprehensive viva voce.'
+  - mahatma-gandhi-university-online | programmes.MBA.curriculum[1] | removed | contains a house-style filler word | 'Sem 2: HRM, Financial Management, Marketing Management, Operations Management, MIS, Organisational Behaviour, '
+  - mahatma-gandhi-university-online | programmes.MBA.careerSupport[0] | removed | contains a house-style filler word | 'Semester 2 includes an internship with comprehensive viva voce; placement assistance listed as a service.'
+  - noida-international-university-online | partners[0] | removed | looks like a fee (₹/Rs/INR/lakh amount or fee/EMI/instalment wording) | 'D2L (Brightspace) LMS at studyonline.niuonline.edu.in'
+  - northcap-university-online | programmes.B.Com.curriculum[0] | removed | contains a house-style filler word | 'Includes Financial Accounting, Income Tax, Banking, Cost Accounting, Auditing, Microfinance, electives, compre'
+  - sharda-university-online | recognitions[1] | removed | regulatorCheck is DIFFERS | 'NAAC'
+  - shiv-nadar-university-online | recognitions[1] | removed | regulatorCheck is DIFFERS | 'UGC-DEB'
+  - sri-siddhartha-academy-online | recognitions[0] | removed | regulatorCheck is DIFFERS | 'UGC-DEB'
+  - srm-institute-science-technology-online | copy.learning | set to null | looks like a fee (₹/Rs/INR/lakh amount or fee/EMI/instalment wording) | 'Students watch recorded lectures through the week and join live expert sessions at weekends. Assessment uses e'
+  - srm-institute-science-technology-online | learning[5] | removed | looks like a fee (₹/Rs/INR/lakh amount or fee/EMI/instalment wording) | 'The portal links a D2L learning platform.'
+  - srm-institute-science-technology-online | partners[0] | removed | looks like a fee (₹/Rs/INR/lakh amount or fee/EMI/instalment wording) | 'D2L (Brightspace LMS)'
+  - subharti-university-online | learning[3] | removed | contains a URL or domain | 'The portal links an LMS at lms.subhartidde.com.'
+  - vignan-university-online | recognitions[2] | removed | regulatorCheck is DIFFERS | 'NAAC'
+  - amity-university-online | usps[2] | removed | excerpt contains an em dash (check-em-dash gate) | 'AI and industry certifications embedded into the degree.'
+  - op-jindal-global-university-online | programmes.MBA.highlights[1] | removed | excerpt contains an em dash (check-em-dash gate) | 'Curriculum runs on two verticals, business management and analytics, with core and elective courses.'
+  The last two: the excerpts are verbatim quotes and are never rendered, but check-em-dash blocks any staged em dash, and
+  editing a quote would falsify it, so the whole item went.
+- **False positives worth a look (not loosened):** "D2L" (an LMS name) matches the lakh shorthand rule, so the NIU and SRM
+  D2L partner rows and an SRM learning item were dropped; "5 lakh alumni" (Dr BR Ambedkar) is not a fee but contains lakh;
+  "comprehensive viva" and "Personal Journey of Excellence" are programme names caught by the filler rule. Any change to
+  the rules is a decision for Rishi, not a data-load fix.
+- **Checks:** the gate exits 0 on 103 files and its self-test still catches 24 injected defects. In a local build, 103 profile
+  pages and 193 hubs carry new sections, and no spec page does. On every page with new sections: no rupee or lakh text, no
+  href, no Edify brand, no NAAC/NIRF/UGC-DEB row and no excerpt field. Every excerpt in the data is 15 words or fewer, and
+  267 appear only because the paraphrased claim or copy contains them. Head tags (title, meta, canonical, robots, JSON-LD)
+  show 0 diffs from the previous tip across 1,786 /universities pages. Visible text changes on exactly 296 pages, once the
+  build-date "last verified" month is masked.
+
 ## 2026-11-28 · Profile enrichment: rendering side for official-site profiles (branch feat/profile-enrichment, not pushed)
 
 - **Why:** Rishi reports the university profile pages and programme hubs are thin (audits/profile-enrichment-plan-2026-11-28.md).

@@ -1,0 +1,318 @@
+{
+  "id": "bharati-vidyapeeth-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.bvuniversity.edu.in/",
+  "onlinePortal": "https://bharatividyapeethonline.com/",
+  "portalOfficialEvidence": "bvuniversity.edu.in links to https://bharatividyapeethonline.com/ (recorded in audits/verify/bharati-vidyapeeth-university-online-mba-2026-11-28.md); portal contact email is on the bharatividyapeeth.edu domain.",
+  "established": {
+    "value": "Bharati Vidyapeeth ESTD 1964 (parent body); year of deemed-university status not printed on pages read",
+    "source": "https://bharatividyapeethonline.com/"
+  },
+  "type": {
+    "value": "Deemed (Bharati Vidyapeeth Deemed to be University)",
+    "source": "https://bharatividyapeethonline.com/"
+  },
+  "campus": {
+    "city": "Pune",
+    "state": "Maharashtra",
+    "source": "https://bharatividyapeethonline.com/"
+  },
+  "leadership": [
+    {
+      "name": "Prof. Dr. Shivajirao Kadam",
+      "designation": "Chancellor",
+      "source": "https://bharatividyapeethonline.com/"
+    },
+    {
+      "name": "Prof. Dr. Vivek A. Saoji",
+      "designation": "Vice Chancellor",
+      "source": "https://bharatividyapeethonline.com/"
+    },
+    {
+      "name": "Dr. Vishwajeet Kadam",
+      "designation": "Pro-Vice Chancellor, Secretary",
+      "source": "https://bharatividyapeethonline.com/"
+    },
+    {
+      "name": "Dr. Ajit Dinkar More",
+      "designation": "Incharge Director, School of Online Education",
+      "source": "https://bharatividyapeethonline.com/faculty/"
+    },
+    {
+      "name": "Dr. Nilesh Ramchandra Mate",
+      "designation": "Assistant Director",
+      "source": "https://bharatividyapeethonline.com/faculty/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Rajita Yogesh Dixit",
+      "designation": "Associate Professor",
+      "qualification": "B.C.S, M.B.A, M.Phil., Ph.D.",
+      "area": "Management and IT",
+      "programme": "MBA",
+      "source": "https://bharatividyapeethonline.com/faculty/"
+    },
+    {
+      "name": "Dr. Ravi Ashok Phadke",
+      "designation": "Assistant Professor",
+      "qualification": "Ph.D., MBA (International Business), PGDFT, PGDMLM, B.Com.",
+      "area": "International Business and Strategic Management",
+      "programme": "MBA",
+      "source": "https://bharatividyapeethonline.com/faculty/"
+    },
+    {
+      "name": "Dr. Snehal Kedar Tare",
+      "designation": "Associate Professor",
+      "qualification": "Ph.D., MBA, M.Sc.",
+      "area": "HRM",
+      "programme": "MBA",
+      "source": "https://bharatividyapeethonline.com/faculty/"
+    },
+    {
+      "name": "Mr. Soham Mohite",
+      "designation": "Assistant Professor",
+      "qualification": "Ph.D. (pursuing), M.B.A., M.Sc.",
+      "area": "Statistics and Marketing",
+      "programme": "MBA",
+      "source": "https://bharatividyapeethonline.com/faculty/"
+    },
+    {
+      "name": "Dr. Seema Abhay Tarnekar",
+      "designation": "Associate Professor",
+      "qualification": "B.Sc., MCM, MCA, Ph.D.",
+      "area": "Not printed",
+      "programme": "MCA/BCA",
+      "source": "https://bharatividyapeethonline.com/faculty/"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Lectures are conducted live on the LMS.",
+      "excerpt": "With the help of LMS, lectures will be conducted live",
+      "source": "https://bharatividyapeethonline.com/courses/mba/"
+    },
+    {
+      "claim": "Learning on the CDOE LMS combines recorded videos, discussion forums and synchronous sessions.",
+      "excerpt": "CDOE - LMS, recorded videos, discussion forums, and the synchronous sessions",
+      "source": "https://bharatividyapeethonline.com/"
+    },
+    {
+      "claim": "Portal links National Digital Library of India, MOOCs, dual degree and open course selection under Essentials.",
+      "excerpt": "National Digital Library of India",
+      "source": "https://bharatividyapeethonline.com/"
+    },
+    {
+      "claim": "Expert sessions are offered to learners.",
+      "excerpt": "Expert Session",
+      "source": "https://bharatividyapeethonline.com/"
+    },
+    {
+      "claim": "Helplines for academic and non-academic queries.",
+      "excerpt": "Assistance on Academic & Non Academic Queries",
+      "source": "https://bharatividyapeethonline.com/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Placement services listed: career counselling, placement training and grooming sessions, online mock tests, virtual placement drive, online campus to corporate.",
+      "excerpt": "Virtual Placement Drive",
+      "kind": "service",
+      "source": "https://bharatividyapeethonline.com/placement-2/"
+    },
+    {
+      "claim": "FAQ states CDOE does not give placement; it helps students connect with companies and the interview decides the outcome.",
+      "excerpt": "CDOE does not give any placement.",
+      "kind": "service",
+      "source": "https://bharatividyapeethonline.com/placement-2/"
+    },
+    {
+      "claim": "Resume development, personality and skill development, leadership and teamwork, and career guidance modules.",
+      "excerpt": "Professional Resume Development Tips",
+      "kind": "service",
+      "source": "https://bharatividyapeethonline.com/placement-2/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Portal states 70000+ students, 1600+ teachers and 60+ years of excellence for the university (university claim).",
+      "excerpt": "70000 + Students",
+      "source": "https://bharatividyapeethonline.com/"
+    },
+    {
+      "claim": "MBA offers dual specialisation from 14 groups including niche tracks such as Agribusiness, Event, Hospitality, Sports and Infrastructure.",
+      "excerpt": "Dual Specialization",
+      "source": "https://bharatividyapeethonline.com/courses/mba/"
+    },
+    {
+      "claim": "BBA and BCA run as 3-year degrees or 4-year Honours.",
+      "excerpt": "3 years / 4 years (Honors)",
+      "source": "https://bharatividyapeethonline.com/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "UGC Entitled Programs; online MBA on DEB register 2026-27",
+      "source": "https://bharatividyapeethonline.com/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A++",
+      "source": "https://bharatividyapeethonline.com/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "AICTE Approved (portal claim)",
+      "source": "https://bharatividyapeethonline.com/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "SWAYAM",
+      "what": "LMS",
+      "source": "https://bharatividyapeethonline.com/"
+    },
+    {
+      "name": "National Digital Library of India",
+      "what": "LMS",
+      "source": "https://bharatividyapeethonline.com/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://bharatividyapeethonline.com/courses/mba/",
+      "highlights": [
+        {
+          "claim": "Two-year online MBA, 4 semesters, 38 courses plus an internship project, 124 credits.",
+          "excerpt": "38 Courses + 1 Internship Project",
+          "source": "https://bharatividyapeethonline.com/courses/mba/"
+        },
+        {
+          "claim": "14 specialisations: Marketing, Finance, HR, International Business, Production and Operations, IT, Business Analytics, Agribusiness, Retail, Project, Event, Hospitality, Sports, Infrastructure.",
+          "excerpt": "Specializations offered",
+          "source": "https://bharatividyapeethonline.com/courses/mba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1 starts with Management Concepts and Applications, Managerial Economics, Financial and Management Accounting; semester credits 31, 35, 39 plus project, 19.",
+          "source": "https://bharatividyapeethonline.com/courses/mba/"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduate (10+2+3) from any recognised university with at least 50% aggregate (45% SC/ST)",
+        "source": "https://bharatividyapeethonline.com/courses/mba/"
+      },
+      "duration": {
+        "value": "24 months; must complete within four academic years",
+        "source": "https://bharatividyapeethonline.com/courses/mba/"
+      },
+      "examMode": {
+        "value": "Examinations held at the end of each semester; internal 30%, final 70%; medium English (proctoring mode not stated)",
+        "source": "https://bharatividyapeethonline.com/courses/mba/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Placement assistance only; CDOE states it does not give placement.",
+          "excerpt": "We just provide assistance.",
+          "source": "https://bharatividyapeethonline.com/placement-2/"
+        }
+      ],
+      "copy": "Bharati Vidyapeeth's online MBA runs for 24 months over 4 semesters, with 38 courses, an internship project and 124 credits. Learners pick a dual specialisation from 14 options, including Marketing, Finance, Business Analytics, Agribusiness and Hospitality. It must be completed within four academic years."
+    },
+    "MCA": {
+      "pageUrl": "https://bharatividyapeethonline.com/courses/mca/",
+      "highlights": [
+        {
+          "claim": "Dual electives from tracks including Data Science, Mobile Computing, Information Systems, Big Data, Cyber Security, Open-Source Technologies, Data Management, Dot Net, IoT.",
+          "excerpt": "Dual Electives",
+          "source": "https://bharatividyapeethonline.com/courses/mca/"
+        },
+        {
+          "claim": "28 courses and 3 projects over two years.",
+          "excerpt": "28 Courses and 3 Projects",
+          "source": "https://bharatividyapeethonline.com/courses/mca/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "BCA or bachelor's in CS/engineering; or B.Sc/B.Com/B.A with bridge courses; or any graduation preferably with mathematics at 10+2 or graduation",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      "duration": {
+        "value": "24 months",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      "examMode": {
+        "value": "Examinations held at the end of each semester",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      "careerSupport": [],
+      "copy": "The 24-month online MCA has 28 courses and 3 projects. Learners choose dual electives from tracks such as Data Science, Cyber Security, Big Data and IoT."
+    },
+    "BBA": {
+      "pageUrl": "https://bharatividyapeethonline.com/courses/bba/",
+      "highlights": [
+        {
+          "claim": "BBA (Honours) 48-month, 160-credit programme with 35 courses; 3-year exit available.",
+          "excerpt": "BBA is a 48 month, 160 credit hour program",
+          "source": "https://bharatividyapeethonline.com/courses/bba/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 in any stream or equivalent from a recognised board",
+        "source": "https://bharatividyapeethonline.com/courses/bba/"
+      },
+      "duration": {
+        "value": "3 years (156 weeks) / 4 years with Honours (208 weeks)",
+        "source": "https://bharatividyapeethonline.com/courses/bba/"
+      },
+      "examMode": {
+        "value": "NOT FOUND on programme page",
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://bharatividyapeethonline.com/courses/bca/",
+      "highlights": [
+        {
+          "claim": "BCA 36 months plus 12 months Honours, 165 credits, 45 courses with minor and major projects.",
+          "excerpt": "165 credit programme with distinct 45 courses",
+          "source": "https://bharatividyapeethonline.com/courses/bca/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 in any stream or equivalent from a recognised board",
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      },
+      "duration": {
+        "value": "3 years / 4 years (Honours)",
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      },
+      "examMode": {
+        "value": "NOT FOUND on programme page",
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [],
+  "notes": "Home page carries two near-duplicate blocks ('60 Years old legacy ... CDOE-LMS' and an older '55 Years old legacy ... Swayam LMS'); recorded only the CDOE-LMS version as current. 'BVDU Hiring Partners' logos on the placement page carry no names in HTML, so none recorded. Interactive Q&A block contains Lorem ipsum placeholder text. NAAC cross-check: audits/naac-audit-2026-11-19.md r226, A++ cycle 4, 08-11-2024. Fees seen but not recorded.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 36,
+  "copy": {
+    "intro": "Bharati Vidyapeeth Deemed to be University is based in Pune, and its parent body dates from 1964. It holds NAAC A++, and its online MBA is UGC entitled and on the DEB register for 2026-27. Lectures run live on the CDOE LMS, alongside recorded videos and discussion forums.",
+    "usps": "The portal states 70000+ students and 1600+ teachers for the university. Its MBA offers a dual specialisation from 14 groups, including niche tracks such as Agribusiness, Sports and Infrastructure.",
+    "learning": "Learners get live lectures, recorded videos and synchronous sessions on the CDOE LMS, plus helplines for academic and non-academic queries. The portal also links the National Digital Library of India and MOOCs.",
+    "career": "Career counselling, placement training, online mock tests and a virtual placement drive all appear on the portal. Its FAQ is clear that CDOE does not give placement: it helps students connect with companies, and the interview decides the outcome.",
+    "faculty": "Prof. Dr. Shivajirao Kadam is Chancellor and Prof. Dr. Vivek A. Saoji is Vice Chancellor, and the faculty below include specialists in HRM, IT and marketing."
+  }
+}

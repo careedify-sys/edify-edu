@@ -1,0 +1,203 @@
+{
+  "id": "sathyabama-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.sathyabama.ac.in/",
+  "onlinePortal": "https://sist.sathyabama.ac.in/odl/",
+  "portalOfficialEvidence": "Portal sits on a sathyabama.ac.in subdomain and links back to www.sathyabama.ac.in and its accreditation page.",
+  "established": {
+    "value": "CDOE established 2020 (university founding year not printed on pages read)",
+    "source": "https://sist.sathyabama.ac.in/odl/"
+  },
+  "type": {
+    "value": null,
+    "source": null
+  },
+  "campus": {
+    "city": "Chennai (Jeppiaar Nagar, Rajiv Gandhi Salai)",
+    "state": "Tamil Nadu",
+    "source": "https://sist.sathyabama.ac.in/odl/"
+  },
+  "leadership": [
+    {
+      "name": "Col. Dr. Jeppiaar",
+      "designation": "Founder Chancellor",
+      "source": "https://sist.sathyabama.ac.in/odl/"
+    },
+    {
+      "name": "Dr. Mariazeena Johnson",
+      "designation": "Chancellor",
+      "source": "https://sist.sathyabama.ac.in/odl/"
+    },
+    {
+      "name": "Dr. Marie Johnson",
+      "designation": "President",
+      "source": "https://sist.sathyabama.ac.in/odl/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Courses are delivered electronically using the UGC four-quadrant approach.",
+      "excerpt": "following the four quadrant approach directed by UGC",
+      "source": "https://sist.sathyabama.ac.in/odl/"
+    },
+    {
+      "claim": "A virtual learning environment delivers recorded videos, learning material and discussion forums.",
+      "excerpt": "recorded videos, learning material, discussion forums",
+      "source": "https://sist.sathyabama.ac.in/odl/"
+    },
+    {
+      "claim": "Classes are held online on a meeting platform; e-content is uploaded to the ODL web portal.",
+      "excerpt": "The classes are conducted in online using online meeting platform.",
+      "source": "https://sist.sathyabama.ac.in/odl/coursepage-mba.html"
+    },
+    {
+      "claim": "Continuous assessment through assignments, tutorials, discussions and seminars counts towards internal marks.",
+      "excerpt": "Continuous Assessment, Assignments, Tutorials, Discussions, Seminars will be conducted",
+      "source": "https://sist.sathyabama.ac.in/odl/coursepage-mba.html"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "The CDOE objectives include enhancing placement and job elevation opportunities for learners (an aim, not a service description).",
+      "excerpt": "To enhance the placement and job elevation opportunities",
+      "kind": "service",
+      "source": "https://sist.sathyabama.ac.in/odl/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "CDOE was established in 2020.",
+      "excerpt": "was established in 2020",
+      "source": "https://sist.sathyabama.ac.in/odl/"
+    },
+    {
+      "claim": "The portal pitches online study as a second chance regardless of age or location.",
+      "excerpt": "your second chance despite your age or location",
+      "source": "https://sist.sathyabama.ac.in/odl/"
+    },
+    {
+      "claim": "No maximum age limit for the online programmes.",
+      "excerpt": "No maximum age limit required to pursue this programme",
+      "source": "https://sist.sathyabama.ac.in/odl/coursepage-mba.html"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Master of Business Administration, Online(OL), 2026-27 July",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "NAAC list: A++, cycle 3, CGPA 3.73, declared 19-05-2023 (portal links to the university accreditation page; grade not printed on the portal)",
+      "source": "https://www.sathyabama.ac.in/about-us/accreditation-and-accolades",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://sist.sathyabama.ac.in/odl/coursepage-mba.html",
+      "highlights": [
+        {
+          "claim": "Built for professionals with multiple priorities.",
+          "excerpt": "designed for professionals with multiple priorities",
+          "source": "https://sist.sathyabama.ac.in/odl/coursepage-mba.html"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Core courses include Organizational Dynamics; Managerial Economics; Financial Reporting and Analysis; Legal Aspects of Business; Corporate Accountability; Managerial Computing; Statistics for Management; Managerial Communication; Marketing, HR, Financial and Operations Management; Strategic Management; Research Methods in Management; Entrepreneurship and Venture Creation",
+          "source": "https://sist.sathyabama.ac.in/odl/coursepage-mba.html"
+        },
+        {
+          "claim": "Two specialisations through eight functional electives plus three non-functional electives; elective pools in Finance, Marketing, Human Resource Management, Systems/IT and Innovation/Digital",
+          "source": "https://sist.sathyabama.ac.in/odl/coursepage-mba.html"
+        }
+      ],
+      "eligibility": {
+        "value": "Passed undergraduate with a minimum of 50% marks; no maximum age",
+        "source": "https://sist.sathyabama.ac.in/odl/coursepage-mba.html"
+      },
+      "duration": {
+        "value": "Two years",
+        "source": "https://sist.sathyabama.ac.in/odl/coursepage-mba.html"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Sathyabama's online MBA is a two-year programme built for professionals with multiple priorities. Core courses include Organizational Dynamics, Financial Reporting and Analysis, Managerial Computing, and Entrepreneurship and Venture Creation. Learners take two specialisations through eight functional electives, drawn from pools such as Finance, Marketing, Systems/IT and Innovation/Digital."
+    },
+    "MSc": {
+      "pageUrl": "https://sist.sathyabama.ac.in/odl/coursepage-mscmaths.html",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "M.Sc. Mathematics, two years in four semesters",
+          "source": "https://sist.sathyabama.ac.in/odl/coursepage-mscmaths.html"
+        }
+      ],
+      "eligibility": {
+        "value": "Passed B.E./B.Tech, B.Sc. (Mathematics), B.Sc. (Mathematics with Computer Science Applications) or another relevant degree with Mathematics; no maximum age",
+        "source": "https://sist.sathyabama.ac.in/odl/coursepage-mscmaths.html"
+      },
+      "duration": {
+        "value": "Two years (four semesters)",
+        "source": "https://sist.sathyabama.ac.in/odl/coursepage-mscmaths.html"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Passed 12th standard or any equivalent exam; no maximum age",
+        "source": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html"
+      },
+      "duration": {
+        "value": "Three years",
+        "source": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://sist.sathyabama.ac.in/odl/online-programmes.html",
+      "reason": "404"
+    },
+    {
+      "url": "https://sist.sathyabama.ac.in/odl/faculty.html",
+      "reason": "404"
+    },
+    {
+      "url": "https://sist.sathyabama.ac.in/odl/learner-support-centre.html",
+      "reason": "404"
+    }
+  ],
+  "conflictsWithOurSite": [],
+  "notes": "SPAM: general.html carries an injected block of outbound links to unrelated domains (e.g. amps303.org, artframingservices.com, several foreign university hosts). None were followed. The MBA course page also carries a B.Com FAQ block (template reuse). Faculty and learner support pages linked from the portal return 404. sathyabama.cognibot.in is a third-party chatbot host and was not used.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 23,
+  "thin": false,
+  "copy": {
+    "intro": "Sathyabama set up its CDOE in 2020 at its Chennai campus on Rajiv Gandhi Salai. Courses follow the UGC four-quadrant approach, with recorded videos, learning material and discussion forums in a virtual learning environment.",
+    "usps": "The portal pitches online study as a second chance, regardless of age or location. There is no maximum age limit for the online programmes.",
+    "learning": "Classes run online on a meeting platform, and e-content goes up on the ODL web portal. Assignments, tutorials, discussions and seminars count towards internal marks.",
+    "career": null,
+    "faculty": "Dr. Mariazeena Johnson is Chancellor and Dr. Marie Johnson is President, with Col. Dr. Jeppiaar listed as Founder Chancellor."
+  }
+}

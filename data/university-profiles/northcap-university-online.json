@@ -1,0 +1,206 @@
+{
+  "id": "northcap-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.ncuindia.edu/",
+  "onlinePortal": "https://www.ncuonline.edu.in/",
+  "portalOfficialEvidence": "www.ncuindia.edu links 'Online Programme' to https://www.ncuonline.edu.in/; portal footer 'The NorthCap University © 2024. Centre for Distance and Online Education' and contact emails on ncuindia.edu.",
+  "established": {
+    "value": "1996 (portal: 'Delivering Excellence in Education Since 1996')",
+    "source": "https://www.ncuonline.edu.in/about-ncu/"
+  },
+  "type": {
+    "value": "Private university ('A Leading Private University in Delhi NCR'); recognised by UGC",
+    "source": "https://www.ncuonline.edu.in/about-ncu/"
+  },
+  "campus": {
+    "city": "Gurugram (Sector 23-A)",
+    "state": "Haryana",
+    "source": "https://www.ncuonline.edu.in/"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "300+ video lectures plus e-content (PPTs and self-study material).",
+      "excerpt": "300+ Video Lectures",
+      "source": "https://www.ncuonline.edu.in/"
+    },
+    {
+      "claim": "Live lectures, online counselling, mentoring sessions and personality development classes.",
+      "excerpt": "Personality Development Classes",
+      "source": "https://www.ncuonline.edu.in/"
+    },
+    {
+      "claim": "Canvas LMS platform supports delivery.",
+      "excerpt": "CDOE lends support from Canvas, a comprehensive LMS platform",
+      "source": "https://www.ncuonline.edu.in/"
+    },
+    {
+      "claim": "Discussion forums, industry interactions, masterclasses and project presentations.",
+      "excerpt": "Attending Masterclasses",
+      "source": "https://www.ncuonline.edu.in/"
+    },
+    {
+      "claim": "24x7 learning support and doubt-clearing sessions.",
+      "excerpt": "24*7 Learning Support",
+      "source": "https://www.ncuonline.edu.in/"
+    },
+    {
+      "claim": "MOOC courses embedded in the curriculum for self-learning.",
+      "excerpt": "Self learning through MOOC courses.",
+      "source": "https://www.ncuonline.edu.in/programme/bba/"
+    },
+    {
+      "claim": "Dedicated course coordinators.",
+      "excerpt": "Dedicated Course Coordinators",
+      "source": "https://www.ncuonline.edu.in/programme/bba/"
+    },
+    {
+      "claim": "University e-library accessible remotely through VPN.",
+      "excerpt": "dedicated VPN facility to access the e-library from remote login",
+      "source": "https://www.ncuonline.edu.in/programme/faqs/"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "NAAC Grade A accredited university.",
+      "excerpt": "NAAC) Grade A accredited university",
+      "source": "https://www.ncuonline.edu.in/about-ncu/"
+    },
+    {
+      "claim": "Member of AIU and the Association of Commonwealth Universities (UK); recognised by UGC and BCI.",
+      "excerpt": "member of the Association of Commonwealth Universities (ACU) UK",
+      "source": "https://www.ncuonline.edu.in/about-ncu/"
+    },
+    {
+      "claim": "Dual/simultaneous degree, credit transfer and multiple exit options.",
+      "excerpt": "Multiple Exit Option",
+      "source": "https://www.ncuonline.edu.in/"
+    },
+    {
+      "claim": "Community service courses run through the BBA and B.Com curricula.",
+      "excerpt": "Community Service-I",
+      "source": "https://www.ncuonline.edu.in/programme/bba/"
+    },
+    {
+      "claim": "Annual convocation for ODL and OL graduates.",
+      "excerpt": "holds convocation for the pass-out students once in a year",
+      "source": "https://www.ncuonline.edu.in/programme/faqs/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Programmes run in ODL and OL modes per UGC 2020 regulations; portal links deb.ugc.ac.in",
+      "source": "https://www.ncuonline.edu.in/programme/faqs/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "NAAC",
+      "value": "Grade A",
+      "source": "https://www.ncuonline.edu.in/about-ncu/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "AIU / ACU / BCI",
+      "value": "Member of AIU and ACU (UK); recognised by BCI",
+      "source": "https://www.ncuonline.edu.in/about-ncu/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Canvas (LMS)",
+      "what": "LMS",
+      "source": "https://www.ncuonline.edu.in/"
+    }
+  ],
+  "programmes": {
+    "BBA": {
+      "pageUrl": "https://www.ncuonline.edu.in/programme/bba/",
+      "highlights": [
+        {
+          "claim": "Electives in Marketing, Finance and HR from semester 5.",
+          "excerpt": "a choice of electives in the domain of Marketing, Finance and HR",
+          "source": "https://www.ncuonline.edu.in/programme/bba/"
+        },
+        {
+          "claim": "Case studies, entrepreneurial skills and MOOCs.",
+          "excerpt": "Practical exposure through case studies",
+          "source": "https://www.ncuonline.edu.in/programme/bba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Includes Business Communication, Principles of Management, Financial Accounting, Legal Aspects, Income Tax, Marketing, Banking, E-Commerce, OB, Entrepreneurship, HRM, Cost Accounting, Strategic Management, Leadership.",
+          "source": "https://www.ncuonline.edu.in/programme/bba/"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 with minimum 40% marks; minimum age 17 years as on 30.06.2026",
+        "source": "https://www.ncuonline.edu.in/"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://www.ncuonline.edu.in/programme/bba/"
+      },
+      "examMode": {
+        "value": "Portal mentions 'online examination opportunities'; mode details not stated",
+        "source": "https://www.ncuonline.edu.in/"
+      },
+      "careerSupport": [],
+      "copy": "The NorthCap University runs its online BBA for three years, with electives in Marketing, Finance and HR from semester five. Papers include Financial Accounting, Income Tax, Banking, E-Commerce and Strategic Management. Teaching uses case studies and MOOCs."
+    },
+    "B.Com": {
+      "pageUrl": "https://www.ncuonline.edu.in/programme/b-com/",
+      "highlights": [
+        {
+          "claim": "MOOCs embedded in the curriculum; computer and soft skills.",
+          "excerpt": "MOOCs embedded in curriculum",
+          "source": "https://www.ncuonline.edu.in/programme/b-com/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 with minimum 40% marks (homepage eligibility block)",
+        "source": "https://www.ncuonline.edu.in/"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://www.ncuonline.edu.in/programme/b-com/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Financial Accounting, Income Tax, Auditing and Microfinance are among the subjects in the online B.Com, which closes with a viva voce and a major project. MOOCs, computer skills and soft skills are part of the curriculum."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "eligibility",
+      "ours": "Graduation with 50% marks from recognized university",
+      "official": "10+2 with minimum 40% (UG programmes only)",
+      "source": "https://www.ncuonline.edu.in/"
+    },
+    {
+      "field": "officialUrl",
+      "ours": "none on record",
+      "official": "https://www.ncuonline.edu.in/ (linked from ncuindia.edu)",
+      "source": "https://www.ncuindia.edu/"
+    }
+  ],
+  "notes": "No earlier verify sheet for this id. Homepage features list both 'Canvas' LMS and 'Swayam – User-friendly Learning Management System'; recorded Canvas from the CDOE paragraph. About page says 11000+ alumni while homepage counter says 15000; not reconciled. No CDOE leadership or faculty names on portal pages read. NAAC and DEB not checked against regulators in this pass. Fees out of scope.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 22,
+  "copy": {
+    "intro": "The NorthCap University is a private university in Sector 23-A, Gurugram, and its portal dates its teaching to 1996. Online learners get 300+ video lectures, live classes and mentoring sessions, delivered on the Canvas LMS.",
+    "usps": "Learners get options for dual degrees, credit transfer and multiple exits. Community service courses run through the BBA and B.Com, and the university holds a convocation once a year for its ODL and online graduates.",
+    "learning": "MOOC courses are part of the curriculum, and the university e-library opens remotely through a VPN. Course coordinators and 24x7 doubt-clearing support back up the live sessions.",
+    "career": null,
+    "faculty": null
+  }
+}

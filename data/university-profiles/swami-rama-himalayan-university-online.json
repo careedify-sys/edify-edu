@@ -1,0 +1,247 @@
+{
+  "id": "swami-rama-himalayan-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.srhu.edu.in/",
+  "onlinePortal": "https://srhuonline.com/",
+  "portalOfficialEvidence": "Linked from https://www.srhu.edu.in (recorded in audits/verify/swami-rama-himalayan-university-online-mba-2026-11-28.md); the portal carries SRHU's Jolly Grant address, mandatory disclosure and UGC-DEB notifications.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Private University (DEB register)",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Dehradun (Swami Ram Nagar, Jolly Grant)",
+    "state": "Uttarakhand",
+    "source": "https://srhuonline.com/"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Live classes, recorded lectures, case studies and projects, studied at the learner's pace.",
+      "excerpt": "Learn through live classes, recorded lectures, real-world case studies",
+      "source": "https://srhuonline.com/mba-ol.html"
+    },
+    {
+      "claim": "All continuous internal assessment runs online through the LMS; CIA is 30% of the final score.",
+      "excerpt": "All assessments are conducted online through the Learning Management System (LMS)",
+      "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+    },
+    {
+      "claim": "Students must complete at least 75% of programme activities (classes, assignments, discussions) to sit the end-semester exam.",
+      "excerpt": "You must complete at least 75% of all programme activities",
+      "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+    },
+    {
+      "claim": "Elective may be changed once per semester within a notified window via the online portal.",
+      "excerpt": "You may change your elective course only once per semester",
+      "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Degree-with-internship variants let students add work experience through internships alongside the degree.",
+      "excerpt": "Intern and Study Together",
+      "kind": "service",
+      "source": "https://srhuonline.com/"
+    },
+    {
+      "claim": "A Work-Linked MBA option gives a work opportunity alongside the degree at admission (separate programme).",
+      "excerpt": "SRHU also provides a Work-Linked MBA",
+      "kind": "service",
+      "source": "https://srhuonline.com/mba-ol.html"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "NAAC 'A+' grade, as stated by the university.",
+      "excerpt": "accredited with an 'A+' Grade",
+      "source": "https://srhuonline.com/"
+    },
+    {
+      "claim": "Concurrent (dual) degree programme route offered.",
+      "excerpt": "Concurrent Degree Program",
+      "source": "https://srhuonline.com/"
+    },
+    {
+      "claim": "Students are promoted to the next semester regardless of pending courses, clearing them within the maximum duration.",
+      "excerpt": "automatically promoted to the next semester",
+      "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27: MBA, MCA, BBA (Hons) 4 years, BCA 4 years, B.Com (Hons) 4 years",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A+",
+      "source": "https://srhuonline.com/",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://srhuonline.com/mba-ol.html",
+      "highlights": [
+        {
+          "claim": "Single or dual specialization chosen for Semesters 3 and 4.",
+          "excerpt": "Single specialization: select Semester 3 specialization.",
+          "source": "https://srhuonline.com/mba-ol.html"
+        },
+        {
+          "claim": "Capstone project and electives alongside core management subjects.",
+          "excerpt": "case studies, electives, and a capstone project",
+          "source": "https://srhuonline.com/mba-ol.html"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Core subjects include Management Principles & Organizational Behavior, Statistics for Managers, Financial Accounting, Economics for Business, Marketing Management, Financial Management and Operations & Supply Chain.",
+          "source": "https://srhuonline.com/mba-ol.html"
+        }
+      ],
+      "eligibility": {
+        "value": "Any graduation with at least 50% (45% reserved); professional qualifications such as CA also listed; or a bachelor's in any discipline with minimum 2 years' work experience",
+        "source": "https://srhuonline.com/mba-ol.html"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://srhuonline.com/mba-ol.html"
+      },
+      "examMode": {
+        "value": "End-semester exam with AI-assisted remote proctoring (facial recognition and biometric login, AI video/audio monitoring, possible human proctoring); ESE 70%, CIA 30%, pass at 40% composite",
+        "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+      },
+      "careerSupport": [],
+      "copy": "The online MBA runs two years over four semesters. Core subjects include Statistics for Managers, Financial Accounting, Marketing Management and Operations & Supply Chain. Students pick a single or dual specialization for Semesters 3 and 4 and complete a capstone project."
+    },
+    "MCA": {
+      "pageUrl": "https://srhuonline.com/mca-ol.html",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "BCA / B.Sc (CS or IT) / B.E. or B.Tech (CSE or IT) or equivalent, preferably with Mathematics at 10+2 or graduation, at least 50% (45% reserved)",
+        "source": "https://srhuonline.com/mca-ol.html"
+      },
+      "duration": {
+        "value": "2 years, four semesters",
+        "source": "https://srhuonline.com/mca-ol.html"
+      },
+      "examMode": {
+        "value": "AI-assisted remote proctoring (university-wide regulation for online UG and PG)",
+        "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "BBA": {
+      "pageUrl": "https://srhuonline.com/online-bba-hons.html",
+      "highlights": [
+        {
+          "claim": "BBA (Hons), 4 years, online; an internship variant exists.",
+          "excerpt": "Mode of Learning Online",
+          "source": "https://srhuonline.com/online-bba-hons.html"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "12th or equivalent from a recognised board",
+        "source": "https://srhuonline.com/online-bba-hons.html"
+      },
+      "duration": {
+        "value": "4 Years",
+        "source": "https://srhuonline.com/online-bba-hons.html"
+      },
+      "examMode": {
+        "value": "AI-assisted remote proctoring (university-wide regulation)",
+        "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "BCA": {
+      "pageUrl": "https://srhuonline.com/online-bca-hons.html",
+      "highlights": [
+        {
+          "claim": "BCA (Hons), 4 years, online; an internship variant exists.",
+          "excerpt": "Mode of Learning Online",
+          "source": "https://srhuonline.com/online-bca-hons.html"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent from a recognised board",
+        "source": "https://srhuonline.com/online-bca-hons.html"
+      },
+      "duration": {
+        "value": "4 Years",
+        "source": "https://srhuonline.com/online-bca-hons.html"
+      },
+      "examMode": {
+        "value": "AI-assisted remote proctoring (university-wide regulation)",
+        "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "B.Com": {
+      "pageUrl": "https://srhuonline.com/online-bcom-hons.html",
+      "highlights": [
+        {
+          "claim": "B.Com (Hons), 4 years, online; an internship variant exists.",
+          "excerpt": "Mode of Learning Online",
+          "source": "https://srhuonline.com/online-bcom-hons.html"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent from a recognised board",
+        "source": "https://srhuonline.com/online-bcom-hons.html"
+      },
+      "duration": {
+        "value": "4 Years",
+        "source": "https://srhuonline.com/online-bcom-hons.html"
+      },
+      "examMode": {
+        "value": "AI-assisted remote proctoring (university-wide regulation)",
+        "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+      },
+      "careerSupport": [],
+      "copy": null
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "naac (lib/data.ts)",
+      "ours": "'' (no grade)",
+      "official": "NAAC A+ (portal); naac.gov.in r428 A+ cycle 1, 3.27, 18-10-2024",
+      "source": "https://srhuonline.com/"
+    },
+    {
+      "field": "city (lib/data.ts)",
+      "ours": "'' (empty)",
+      "official": "Dehradun (Jolly Grant)",
+      "source": "https://srhuonline.com/"
+    }
+  ],
+  "notes": "President, Vice Chancellor and Director message pages rendered no names in static HTML, so leadership is empty. No faculty list, placement service or industry partners published on the portal. Durations in lib/data.ts (MBA/MCA 2, BBA/BCA/B.Com 4 years) agree with the portal.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 32,
+  "thin": false,
+  "copy": {
+    "intro": "Swami Rama Himalayan University sits at Swami Ram Nagar, Jolly Grant, in Dehradun, and the UGC-DEB register lists it as a private university. Its online MBA, MCA and four-year honours degrees in BBA, BCA and B.Com mix live classes, recorded lectures, case studies and projects. Learners study at their own pace.",
+    "usps": "SRHU holds a NAAC A+ grade and offers a concurrent dual-degree route. Students move up to the next semester even with pending courses, though they must still clear them within the maximum duration.",
+    "learning": "Continuous internal assessment runs entirely online through the LMS and counts for 30% of the final score. To sit the end-semester exam, students must complete at least 75% of programme activities, including classes, assignments and discussions.",
+    "career": "Degree-with-internship variants let students add internships alongside study. SRHU also offers a separate Work-Linked MBA that comes with a work opportunity at admission.",
+    "faculty": null
+  }
+}

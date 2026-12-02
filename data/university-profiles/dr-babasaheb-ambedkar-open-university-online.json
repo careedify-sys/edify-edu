@@ -1,0 +1,272 @@
+{
+  "id": "dr-babasaheb-ambedkar-open-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://baou.edu.in/",
+  "onlinePortal": "https://baouonline.edu.in/",
+  "portalOfficialEvidence": "https://baou.edu.in/ links to baouonline.edu.in. The portal is the university's Centre for Online Education (COE) and publishes the UGC entitlement letter for online programmes.",
+  "established": {
+    "value": "1994 (Gujarat Act No.14 of 1994, passed 13 April 1994, assented 27 July 1994)",
+    "source": "https://baouonline.edu.in/"
+  },
+  "type": {
+    "value": "State Open University (Gujarat State Act); recognised under section 2(f) of the UGC Act",
+    "source": "https://baouonline.edu.in/"
+  },
+  "campus": {
+    "city": "Ahmedabad ('Jyotirmay' Parisar, Sarkhej-Gandhinagar Highway, Chharodi)",
+    "state": "Gujarat",
+    "source": "https://baouonline.edu.in/"
+  },
+  "leadership": [
+    {
+      "name": "Shri Acharya Devvrat",
+      "designation": "Governor of Gujarat and Chancellor, BAOU",
+      "source": "https://baouonline.edu.in/"
+    },
+    {
+      "name": "Prof. Ami U. Upadhyay",
+      "designation": "Vice Chancellor",
+      "source": "https://baouonline.edu.in/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Himanshu N. Patel",
+      "designation": "Assistant Professor; Programme Coordinator, MCA",
+      "qualification": "",
+      "area": "Computer Applications",
+      "programme": "MCA",
+      "source": "https://baouonline.edu.in/index.php/mca"
+    },
+    {
+      "name": "Dr. Ankit Kumar Parmar",
+      "designation": "Assistant Professor; Programme Coordinator, MA (English)",
+      "qualification": "",
+      "area": "English",
+      "programme": "MA",
+      "source": "https://baouonline.edu.in/index.php/meg"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Programme pages provide video lectures, self-learning material, assignments and counselling sessions per subject.",
+      "excerpt": "Video Lecture / SLM / Assignment",
+      "source": "https://baouonline.edu.in/index.php/mcom"
+    },
+    {
+      "claim": "Learners reach instructors through discussion groups, bulletin boards and chat, as set out in each course.",
+      "excerpt": "discussion groups, bulletin boards, chat",
+      "source": "https://baouonline.edu.in/index.php/faqs"
+    },
+    {
+      "claim": "The university runs its own e-learning and media services: Omkar-E, Swadhyay TV, Swadhyay Radio and a community radio station.",
+      "excerpt": "Online Services Omkar-E Omkar Swadhyay TV Swadhyay Radio",
+      "source": "https://baouonline.edu.in/"
+    },
+    {
+      "claim": "Evaluation is 30% continuous (assignments) and 70% term-end examination.",
+      "excerpt": "Term-End Evaluation (Weightage: 70%)",
+      "source": "https://baouonline.edu.in/index.php/bcom"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "NAAC A++ with CGPA 3.55 on a 4-point scale.",
+      "excerpt": "A++ Grade (3.55 CGPA on 4 Point Scale)",
+      "source": "https://baouonline.edu.in/"
+    },
+    {
+      "claim": "The university has 7 regional centres and more than 280 study centres across Gujarat.",
+      "excerpt": "07 Regional Centres across Gujarat",
+      "source": "https://baouonline.edu.in/"
+    },
+    {
+      "claim": "The Centre for Online Education was set up under the UGC ODL and Online Programmes Regulations, 2020.",
+      "excerpt": "established in accordance with the University Grants Commission",
+      "source": "https://baouonline.edu.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++ (CGPA 3.55)",
+      "source": "https://baouonline.edu.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC 2(f)",
+      "value": "Recognised under section 2(f) of the UGC Act",
+      "source": "https://baouonline.edu.in/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": []
+    },
+    "MCA": {
+      "pageUrl": "https://baouonline.edu.in/index.php/mca",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "Sem 1 includes Data Structure and Algorithms, Relational Database Management System, Web Development Technologies and Operating Systems.",
+          "source": "https://baouonline.edu.in/index.php/mca"
+        }
+      ],
+      "eligibility": {
+        "value": "BCA / B.Sc. (CS or IT) / B.E. or B.Tech (CSE or IT) or equivalent, or any graduation preferably with Mathematics at 10+2 or graduation (bridge course if no Mathematics); at least 50% (45% reserved)",
+        "source": "https://baouonline.edu.in/index.php/mca"
+      },
+      "duration": null,
+      "examMode": {
+        "value": "Internal assessment through assignments plus term-end examination (70% weightage); mode (online or centre) not stated",
+        "source": "https://baouonline.edu.in/index.php/mca"
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://baouonline.edu.in/index.php/bca",
+      "highlights": [
+        {
+          "claim": "Lateral entry: a 10+3 diploma in CE/IT/CS or 10+2 with one-year DCA allows direct admission to semester 3; an Advance Diploma in Computer Application allows entry to year 3.",
+          "excerpt": "ELIGIBLE FOR THE DIRECT ADMISSION IN THE THIRD SEMESTER",
+          "source": "https://baouonline.edu.in/index.php/bca"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1 includes Fundamentals of Programming using C, Fundamentals of Computer & IT, Introduction to Internet Technologies and HTML, Financial Accounting and Management.",
+          "source": "https://baouonline.edu.in/index.php/bca"
+        }
+      ],
+      "eligibility": {
+        "value": "12th or equivalent; 10th + ITI (2+ years) + NCVT/GCVT + 12th English exam; or 10th + 3-year diploma",
+        "source": "https://baouonline.edu.in/index.php/bca"
+      },
+      "duration": {
+        "value": "Three years; maximum duration 8 years",
+        "source": "https://baouonline.edu.in/index.php/bca"
+      },
+      "examMode": {
+        "value": "Continuous evaluation 30% plus term-end evaluation; mode not stated",
+        "source": "https://baouonline.edu.in/index.php/bca"
+      },
+      "careerSupport": [],
+      "copy": "BAOU's BCA takes three years, with up to 8 years allowed. Sem 1 covers programming in C, computer and IT fundamentals, internet technologies and HTML, and financial accounting. A 10+3 diploma in CE, IT or CS, or 10+2 with a one-year DCA, allows direct entry to semester 3."
+    },
+    "B.Com": {
+      "pageUrl": "https://baouonline.edu.in/index.php/bcom",
+      "highlights": [
+        {
+          "claim": "Several core subjects are listed bilingually in Gujarati and English.",
+          "excerpt": "Commercial Communication–I",
+          "source": "https://baouonline.edu.in/index.php/bcom"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "First year core: Commercial Communication I, Compulsory English, Financial Accounting, Business Organization & Management, Micro Economics.",
+          "source": "https://baouonline.edu.in/index.php/bcom"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 or equivalent, or successful in the B.P.P. examination",
+        "source": "https://baouonline.edu.in/index.php/bcom"
+      },
+      "duration": null,
+      "examMode": {
+        "value": "Continuous evaluation 30% (assignments) plus term-end evaluation 70%; mode not stated",
+        "source": "https://baouonline.edu.in/index.php/bcom"
+      },
+      "careerSupport": [],
+      "copy": "Several core subjects in the B.Com are listed in both Gujarati and English. First-year core covers Commercial Communication I, Compulsory English, Financial Accounting, Business Organization & Management and Micro Economics."
+    },
+    "M.Com": {
+      "pageUrl": "https://baouonline.edu.in/index.php/mcom",
+      "highlights": [
+        {
+          "claim": "Covers management, accounting, finance, taxation, economics and business law.",
+          "excerpt": "Advanced knowledge of Management, Accounting, Finance, Taxation, Economics, Business Law",
+          "source": "https://baouonline.edu.in/index.php/mcom"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1 core: Principles of Management, Financial Accounting, Marketing Management, with an elective such as Cost Accounting.",
+          "source": "https://baouonline.edu.in/index.php/mcom"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduation (B.Com., BBA, or CA/ICWA/CS intermediate) from a recognised university",
+        "source": "https://baouonline.edu.in/index.php/mcom"
+      },
+      "duration": null,
+      "examMode": {
+        "value": "Internal assessment through assignments plus term-end examination",
+        "source": "https://baouonline.edu.in/index.php/mcom"
+      },
+      "careerSupport": [],
+      "copy": "The M.Com spans management, accounting, finance, taxation, economics and business law. Sem 1 core covers Principles of Management, Financial Accounting and Marketing Management, with an elective such as Cost Accounting."
+    },
+    "MA": {
+      "pageUrl": "https://baouonline.edu.in/index.php/meg",
+      "highlights": [
+        {
+          "claim": "Online MA is offered in English, Gujarati and Sociology, plus an MA in Journalism and Mass Communication.",
+          "excerpt": "Master of Arts (English) / Master of Arts (Gujarati) / Master of Arts (Sociology)",
+          "source": "https://baouonline.edu.in/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "MA English Sem 1: Indian Writing in English, History of English Literature (1550-1660), Western Literary Criticism, Translation Studies.",
+          "source": "https://baouonline.edu.in/index.php/meg"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree of any recognised university or a professional degree (MA English)",
+        "source": "https://baouonline.edu.in/index.php/meg"
+      },
+      "duration": null,
+      "examMode": {
+        "value": "Assignments plus term-end evaluation (70% weightage)",
+        "source": "https://baouonline.edu.in/index.php/meg"
+      },
+      "careerSupport": [],
+      "copy": "Online MA options are English, Gujarati and Sociology, plus an MA in Journalism and Mass Communication. MA English opens with Indian Writing in English, Western Literary Criticism and Translation Studies."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "programs (MBA online)",
+      "ours": "programs includes 'MBA' with examMode 'Online'",
+      "official": "Online portal lists no MBA; DEB register 2026-27 lists the BAOU MBA as ODL only",
+      "source": "https://baouonline.edu.in/"
+    },
+    {
+      "field": "city",
+      "ours": "'' (empty)",
+      "official": "Ahmedabad",
+      "source": "https://baouonline.edu.in/"
+    }
+  ],
+  "notes": "baouonline.edu.in and baou.edu.in robots.txt both 404 (allow all). Programme pages carry no duration line in text; the evaluation text on several pages describes yearly admission and exams after one year, which reads like ODL wording reused on online pages. Home-page counters (lakh learners, counsellors, video sessions) printed without all numbers, so none were recorded. Programme coordinator phone numbers appear on the pages and were deliberately not recorded. Fees not recorded.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 37,
+  "copy": {
+    "intro": "Dr. Babasaheb Ambedkar Open University was established under a Gujarat State Act in 1994 and is based in Ahmedabad. The university says it set up its Centre for Online Education under the UGC ODL and Online Programmes Regulations, 2020. Each subject comes with video lectures, self-learning material, assignments and counselling sessions.",
+    "usps": "The university holds NAAC A++ with a CGPA of 3.55. Its network spans 7 regional centres and more than 280 study centres across Gujarat.",
+    "learning": "BAOU runs its own media services, including Omkar-E, Swadhyay TV and Swadhyay Radio. Evaluation is 30% assignments and 70% term-end examination.",
+    "career": null,
+    "faculty": "Prof. Ami U. Upadhyay is Vice Chancellor, and Dr. Himanshu N. Patel coordinates the MCA."
+  }
+}

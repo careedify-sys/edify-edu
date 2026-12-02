@@ -1,0 +1,198 @@
+{
+  "id": "jamia-millia-islamia-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.jmi.ac.in/",
+  "onlinePortal": null,
+  "portalOfficialEvidence": "No separate online portal. CDOE pages sit on jmi.ac.in; the CDOE Prospectus 2026-27 is on admission.jmi.ac.in (university domain). The prospectus also names cdoejmi.ac.in as the official CDOE webpage; it was not fetched.",
+  "established": {
+    "value": "Began 1920 at Aligarh, moved to Delhi 1925; Central University by Act of Parliament in 1988",
+    "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+  },
+  "type": {
+    "value": "Central (Public) University, by Act of Parliament",
+    "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+  },
+  "campus": {
+    "city": "New Delhi",
+    "state": "Delhi",
+    "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+  },
+  "leadership": [
+    {
+      "name": "Prof. Mazhar Asif",
+      "designation": "Vice-Chancellor",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "name": "Prof. Md. Mahtab Alam Rizvi",
+      "designation": "Registrar",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "name": "Prof. Aslam Khan",
+      "designation": "Director, CDOE",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "name": "Prof. Ahteshamul Haque",
+      "designation": "Controller of Examinations (Offg.)",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "For online (OL) programmes, all counselling sessions and other academic activities run purely online.",
+      "excerpt": "all the counselling sessions and all other academic activities are conducted in purely online mode",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "claim": "Each theory course has six counselling sessions of two hours, taken by faculty and field experts; schedules shared through Google Classroom.",
+      "excerpt": "6 sessions of 2 hours each",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "claim": "Multi-media delivery: self-learning material (PDF), audio/video, assignments, counselling, discussion forums, workshops.",
+      "excerpt": "the multi-media approach",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "claim": "Online mode is paperless: no printed SLM on demand.",
+      "excerpt": "Online mode is devoted towards a paperless and environmentally sustainable approach",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "claim": "Audio and video lectures and streamed counselling sessions on the CDOE JMI official YouTube channel.",
+      "excerpt": "providing audio and video lectures through the CDOE JMI Official YouTube Channel",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "claim": "Assignments are compulsory and submitted through the programme's Google Classroom.",
+      "excerpt": "The assignments are submitted through the Google Classroom",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "claim": "A Media Lab was set up for content development and recording.",
+      "excerpt": "a Media Lab has been established to strengthen content development",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Ranked 4th among universities in NIRF 2025.",
+      "excerpt": "ranked at 04 th position in the country amongst universities in NIRF 2025",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "claim": "NAAC A++ in the second cycle (2021).",
+      "excerpt": "accredited with the highest grade of 'A++' by the NAAC",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "claim": "The VC message says 17,778 students are enrolled in ODL and online mode across 40 programmes.",
+      "excerpt": "17,778 students are enrolled in ODL and Online mode in 40 different",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "claim": "Two admission cycles a year (July and January).",
+      "excerpt": "opens twice in an academic year i.e. in July and January",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "claim": "University has twice received the 'Research award of President of India' (university-wide).",
+      "excerpt": "received the prestigious “Research award of President of India” twice",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++, second cycle, 2021",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NIRF",
+      "value": "4th, University category, NIRF 2025",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Aug 2026 DEB list includes MBA (online) among 13 programmes for JMI",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Google Classroom",
+      "what": "LMS",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf",
+      "highlights": [
+        {
+          "claim": "Admission by merit (UG marks, 70) plus online personal interview (30).",
+          "excerpt": "Online Personal Interview 30 Marks",
+          "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree with at least 50% in any discipline; 5% relaxation for SC/ST/OBC (NCL)/PwD",
+        "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+      },
+      "duration": {
+        "value": "4 semesters",
+        "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+      },
+      "examMode": {
+        "value": "Proctored online mode as per UGC guidelines",
+        "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "city",
+      "ours": "'' (empty)",
+      "official": "New Delhi",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "field": "programDetails.MBA.specs",
+      "ours": "Financial, Marketing, Human Resource, Operations Management",
+      "official": "Section 4.3.1 names no specialisations",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "field": "programDetails.MBA.topCompanies / avgSalary",
+      "ours": "TCS, Infosys, Wipro, HDFC Bank; Rs 4L-12L",
+      "official": "NOT FOUND in the CDOE prospectus",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    },
+    {
+      "field": "eligibility",
+      "ours": "Graduation with 50% marks",
+      "official": "Matches 50%, but the prospectus adds 5% relaxation and an online personal interview",
+      "source": "https://admission.jmi.ac.in/application/assets/pdfFile/prospectus/CDOEProspectus/Prospectus_2026_27_July.pdf"
+    }
+  ],
+  "notes": "No online-specific career support, no MBA curriculum and no faculty list found in the prospectus text. NIRF 2025 University rank 4 matches our record's nirf 4 (prospectus claim; nirfindia.org 403, though the earlier sheet read NIRF via Obscura). NAAC via audits/naac-audit-2026-11-19.md (A++, c2, 3.61, 14-12-2021). Fees in section 4.3.1 not recorded (out of scope).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 27,
+  "copy": {
+    "intro": "Jamia Millia Islamia started at Aligarh in 1920, moved to Delhi in 1925 and became a central university by Act of Parliament in 1988. In its online programmes every counselling session and academic activity happens online, using self-learning material, audio and video lectures and discussion forums.",
+    "usps": "JMI holds a NAAC A++ grade from its second cycle in 2021. The Vice-Chancellor's message puts ODL and online enrolment at 17,778 students across 40 programmes, and admissions open twice a year, in July and January.",
+    "learning": "Each theory course gets six two-hour counselling sessions, taken by faculty and field experts and scheduled through Google Classroom. The online mode is paperless, so there is no printed study material on demand.",
+    "career": null,
+    "faculty": "Prof. Mazhar Asif is Vice-Chancellor, and Prof. Aslam Khan directs the Centre for Distance and Online Education."
+  }
+}

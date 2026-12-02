@@ -1,0 +1,152 @@
+{
+  "id": "mizoram-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://mzu.edu.in/",
+  "onlinePortal": "https://mzu.edu.in/cdoe/",
+  "portalOfficialEvidence": "CDOE page sits on the university's own domain (mzu.edu.in) and is linked from the main menu 'Online Programs'.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Central University established by an Act of Parliament",
+    "source": "https://mzu.edu.in/"
+  },
+  "campus": {
+    "city": "Aizawl",
+    "state": "Mizoram",
+    "source": "NAAC xlsx as on 14-08-2025, row 273 (naac.gov.in); Tanhril, Aizawl"
+  },
+  "leadership": [
+    {
+      "name": "Smt. Droupadi Murmu",
+      "designation": "Visitor (President of India)",
+      "source": "https://mzu.edu.in/"
+    },
+    {
+      "name": "Gen. (Dr) Vijay Kumar Singh, PVSM, AVSM, YSM (Retd.)",
+      "designation": "Chief Rector (Governor of Mizoram)",
+      "source": "https://mzu.edu.in/"
+    },
+    {
+      "name": "Prof. Dibakar Chandra Deka",
+      "designation": "Vice-Chancellor",
+      "source": "https://mzu.edu.in/"
+    }
+  ],
+  "faculty": [],
+  "learning": [],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Online programmes from a Central University.",
+      "excerpt": "A Central University Established by an Act of Parliament",
+      "source": "https://mzu.edu.in/"
+    },
+    {
+      "claim": "University states NAAC A+ in 2025 (3rd cycle).",
+      "excerpt": "A+ by NAAC in 2025 (3rd Cycle)",
+      "source": "https://mzu.edu.in/"
+    },
+    {
+      "claim": "University states NIRF rank 82 in the University category, 2025.",
+      "excerpt": "NIRF Ranking – 82 (University Category – 2025)",
+      "source": "https://mzu.edu.in/"
+    },
+    {
+      "claim": "MBA offered in six named specialisations, each with its own syllabus document.",
+      "excerpt": "MBA (Big Data Analytics)",
+      "source": "https://mzu.edu.in/cdoe/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Main site has a 'Notifications / Approvals for online courses' page (not read); DEB 2026-27 register lists six MBA specialisations, Online",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A+, 2025, 3rd cycle",
+      "source": "https://mzu.edu.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NIRF",
+      "value": "82, University category, 2025 (university claim)",
+      "source": "https://mzu.edu.in/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://mzu.edu.in/cdoe/",
+      "highlights": [
+        {
+          "claim": "Specialisations: Marketing Management, Financial Management, Entrepreneurship, Big Data Analytics, Logistics & Supply Chain Management, Human Resource Management.",
+          "excerpt": "MBA-(Logistics & Supply Chain Management)",
+          "source": "https://mzu.edu.in/cdoe/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND on CDOE page",
+        "source": "https://mzu.edu.in/cdoe/"
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": "https://mzu.edu.in/cdoe/"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": "https://mzu.edu.in/cdoe/"
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://mzu.edu.in/cdoe/",
+      "highlights": [
+        {
+          "claim": "CDOE lists M.A Education (and a PG Psychology syllabus).",
+          "excerpt": "M.A Education",
+          "source": "https://mzu.edu.in/cdoe/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "MBA specialisations",
+      "ours": "5: LSCM, Big Data Analytics, Marketing Management, Financial Management, Entrepreneurship",
+      "official": "6: the same five plus Human Resource Management",
+      "source": "https://mzu.edu.in/cdoe/"
+    }
+  ],
+  "notes": "Python TLS to mzu.edu.in fails (certificate chain), so the toolkit misread robots as disallow-all; robots.txt fetched with curl only disallows '/*?*' and a few paths, so /cdoe/ and the homepage were fetched with curl using the honest UA. The CDOE page is fee tables, syllabus links (Google Drive, not followed) and results; it carries no learning, support or faculty content. CDOE also offers BBA (e-Business), B.Com (e-Commerce / e-Accountancy), M.Com (e-Commerce), BCA and MSW per syllabus and result lists; not in our programs array. Fees out of scope. Regulator checks from audits/verify/mizoram-university-online-mba-2026-11-28.md.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 12,
+  "copy": {
+    "intro": "Mizoram University in Aizawl is a Central University established by an Act of Parliament. Its CDOE lists an online MBA and an M.A in Education.",
+    "usps": "Mizoram University states it received NAAC A+ in 2025, in its third cycle. The online MBA comes in six specialisations, including Big Data Analytics and Logistics & Supply Chain Management, each with its own syllabus document.",
+    "learning": null,
+    "career": null,
+    "faculty": "Prof. Dibakar Chandra Deka is Vice-Chancellor, and the President of India, Smt. Droupadi Murmu, is the university's Visitor."
+  }
+}

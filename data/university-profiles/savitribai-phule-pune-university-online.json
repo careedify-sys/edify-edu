@@ -1,0 +1,204 @@
+{
+  "id": "savitribai-phule-pune-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://unipune.ac.in/",
+  "onlinePortal": "https://www.cdoe.sppuef.in/Home",
+  "portalOfficialEvidence": "SPPU's CDOE admissions page (https://unipune.ac.in/cdoe/admissionjuly2026.html) links 'Admission for Online Programmes M.B.A., M.C.A., B.B.A., B.C.A.' to https://www.cdoe.sppuef.in/Home. Portal footer: 'Website Maintained By SPPU EDUTECH FOUNDATION', office address Pune University campus, Ganeshkhind.",
+  "established": {
+    "value": "1949 (university, per portal footer 'since 1949'); CDOE established 2018",
+    "source": "https://www.cdoe.sppuef.in/Home"
+  },
+  "type": {
+    "value": "State University with UGC graded autonomy",
+    "source": "https://www.cdoe.sppuef.in/Home"
+  },
+  "campus": {
+    "city": "Pune (Ganeshkhind)",
+    "state": "Maharashtra",
+    "source": "https://www.cdoe.sppuef.in/course-libary"
+  },
+  "leadership": [
+    {
+      "name": "Prof.(Dr) Sanjeev A. Sonawane",
+      "designation": "Director, CDOE",
+      "source": "https://unipune.ac.in/cdoe/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Recorded lectures on demand for self-paced learning.",
+      "excerpt": "On-demand access to lectures, enabling flexible and self-paced learning.",
+      "source": "https://www.cdoe.sppuef.in/Home"
+    },
+    {
+      "claim": "Live real-time classes.",
+      "excerpt": "Engaging real-time classes that promote interactive and immersive learning.",
+      "source": "https://www.cdoe.sppuef.in/Home"
+    },
+    {
+      "claim": "Structured doubt-solving sessions with expert guidance.",
+      "excerpt": "Structured sessions focused on resolving academic queries with expert guidance.",
+      "source": "https://www.cdoe.sppuef.in/Home"
+    },
+    {
+      "claim": "Discussion forums for collaborative learning.",
+      "excerpt": "Dedicated platforms for intellectual exchange and collaborative learning.",
+      "source": "https://www.cdoe.sppuef.in/Home"
+    },
+    {
+      "claim": "Self-assessment tools to track progress.",
+      "excerpt": "Insightful evaluation tools to monitor academic progress and mastery.",
+      "source": "https://www.cdoe.sppuef.in/Home"
+    },
+    {
+      "claim": "Curated study material.",
+      "excerpt": "Well-curated academic content designed to complement and enhance learning.",
+      "source": "https://www.cdoe.sppuef.in/Home"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "SPPU is popularly known as the 'Oxford of the East', per the portal.",
+      "excerpt": "It is popularly known as the 'Oxford of the East'.",
+      "source": "https://www.cdoe.sppuef.in/Home"
+    },
+    {
+      "claim": "SPPU has 46 academic departments across Science, Arts, Engineering, Management, Law and more.",
+      "excerpt": "SPPU has 46 academic departments",
+      "source": "https://www.cdoe.sppuef.in/Home",
+      "kind": "university-claim"
+    },
+    {
+      "claim": "Network of about 307 recognised research institutes and 612 linked colleges, per the portal.",
+      "excerpt": "around 307 recognized research institutes and 612 colleges linked to it",
+      "source": "https://www.cdoe.sppuef.in/Home",
+      "kind": "university-claim"
+    },
+    {
+      "claim": "SPPU holds graded autonomy status granted by UGC.",
+      "excerpt": "has the status of graded autonomy granted by the UGC",
+      "source": "https://www.cdoe.sppuef.in/Home"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "2026-27 July, Online(OL), Savitribai Phule Pune University, Master of Business Administration (ODL row also listed)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC graded autonomy",
+      "value": "Graded autonomy granted by UGC (portal statement)",
+      "source": "https://www.cdoe.sppuef.in/Home",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.cdoe.sppuef.in/course-libary",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "Six specialisations listed: IBM; Business Analytics; Human Resource; Operations; Marketing; Finance",
+          "source": "https://www.cdoe.sppuef.in/course-libary"
+        }
+      ],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": "2 Years",
+        "source": "https://www.cdoe.sppuef.in/course-libary"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MCA": {
+      "pageUrl": "https://www.cdoe.sppuef.in/course-libary",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://www.cdoe.sppuef.in/course-libary",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "Three specialisations listed: HR; Finance; Marketing",
+          "source": "https://www.cdoe.sppuef.in/course-libary"
+        }
+      ],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": "3 Years",
+        "source": "https://www.cdoe.sppuef.in/course-libary"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://www.cdoe.sppuef.in/Home",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": "3 Years",
+        "source": "https://www.cdoe.sppuef.in/Home"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "naac / approvals",
+      "ours": "NAAC A++",
+      "official": "No SPPU university row in NAAC list as on 14-08-2025; the portal text read does not print a NAAC grade",
+      "source": "https://www.cdoe.sppuef.in/Home"
+    }
+  ],
+  "notes": "Portal is JavaScript-rendered; read with Obscura --obey-robots. The MCA card on the programme library shows 'Marketing, Finance, Operations, HRM' as specialisations, which looks like a portal template error and was not recorded. A 2026 Admission Prospectus PDF on unipune.ac.in covers the ODL programmes (study centres, end-semester exams at study centres) and was not used for the online programmes. The MBA admission flow mentions a CET ('CET result out'); eligibility for the online MBA is not printed on the pages read. Two people are both labelled Vice Chancellor on the CDOE page (likely former and current); designations recorded as printed. Portal blog posts are marketing articles and were not used.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 18,
+  "thin": false,
+  "copy": {
+    "intro": "SPPU, a state university that has run from its Ganeshkhind campus in Pune since 1949, set up its CDOE in 2018. Online learners get recorded lectures on demand, live classes and structured doubt-solving sessions.",
+    "usps": "SPPU has 46 academic departments, and the portal counts about 307 recognised research institutes and 612 linked colleges in its network. It also notes the university is popularly known as the 'Oxford of the East'.",
+    "learning": "Learners get curated study material, discussion forums and self-assessment tools to check their progress.",
+    "career": null,
+    "faculty": null
+  }
+}

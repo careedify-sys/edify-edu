@@ -1,0 +1,141 @@
+{
+  "id": "sri-siddhartha-academy-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://ssahe.edu.in/",
+  "onlinePortal": "https://www.ssaheonline.com/",
+  "portalOfficialEvidence": "ssahe.edu.in (ssahe.in redirects there) links to www.ssaheonline.com from its homepage; the portal carries SSAHE's address, chancellor and VC messages and hosts the UGC-DEB screening committee document for its online MCA.",
+  "established": {
+    "value": "2008 (MHRD notification dated 30/05/2008)",
+    "source": "https://www.ssaheonline.com/about-university.html"
+  },
+  "type": {
+    "value": "Deemed-to-be University under Section 3 of the UGC Act, 1956",
+    "source": "https://www.ssaheonline.com/about-university.html"
+  },
+  "campus": {
+    "city": "Tumakuru (Agalakote, B.H. Road)",
+    "state": "Karnataka",
+    "source": "https://www.ssaheonline.com/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. G. Parameshwara",
+      "designation": "Chancellor",
+      "source": "https://ssahe.edu.in/message-from-chancellor.html"
+    },
+    {
+      "name": "Dr. K.B. Linge Gowda",
+      "designation": "Vice Chancellor",
+      "source": "https://ssahe.edu.in/message-from-vice-chancellor.html"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Lectures, assignments and exams can be accessed from anywhere.",
+      "excerpt": "Access lectures, assignments, and exams from anywhere",
+      "source": "https://www.ssaheonline.com/"
+    },
+    {
+      "claim": "The MCA is delivered fully online.",
+      "excerpt": "100% online learning",
+      "source": "https://www.ssaheonline.com/mca.html"
+    },
+    {
+      "claim": "Self-paced study with digital resources and interaction with faculty.",
+      "excerpt": "learn at their own pace, access high-quality digital resources",
+      "source": "https://www.ssaheonline.com/faqs.html"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Industry-relevant curriculum covering current tools, programming languages and frameworks.",
+      "excerpt": "Learn in demand tools, programming languages, and frameworks",
+      "source": "https://www.ssaheonline.com/"
+    },
+    {
+      "claim": "MCA curriculum includes AI, cloud computing, advanced Java and AR/VR.",
+      "excerpt": "Advanced Java, cloud computing, AI",
+      "source": "https://www.ssaheonline.com/mca.html"
+    },
+    {
+      "claim": "University highlights 17+ years since establishment.",
+      "excerpt": "17+ Years of Legacy",
+      "source": "https://www.ssaheonline.com/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+ (2nd cycle)",
+      "source": "https://ssahe.edu.in/",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MCA": {
+      "pageUrl": "https://www.ssaheonline.com/mca.html",
+      "highlights": [
+        {
+          "claim": "Aimed at software engineering, data analytics, cloud computing, AI, big data and IoT careers.",
+          "excerpt": "Software Engineering, Data Analytics, Cloud Computing, AI, Big Data, IoT",
+          "source": "https://www.ssaheonline.com/mca.html"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Subjects include DBMS, Data Structures and Algorithms, Advanced Web Programming, Mathematical Foundations, Unix and Shell Programming, Research Methodology and IPR, Advanced Java, Data Analytics using Python, AR/VR, C#, NLP, Object Oriented Modeling and ERP, plus professional electives.",
+          "source": "https://www.ssaheonline.com/mca.html"
+        }
+      ],
+      "eligibility": {
+        "value": "BCA / B.E. CSE or equivalent, or B.Sc / B.Com / B.A. with Mathematics at 10+2 or graduation (bridge courses as per norms), minimum 50% aggregate (45% for SC/ST/Category I)",
+        "source": "https://www.ssaheonline.com/mca.html"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://www.ssaheonline.com/mca.html"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Subjects in the two-year, four-semester online MCA include DBMS, data structures, Advanced Java, Data Analytics using Python, AR/VR and NLP, plus professional electives. The university aims it at careers in software engineering, data analytics, cloud computing, AI, big data and IoT."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "approvals 'UGC DEB' (lib/data.ts)",
+      "ours": "UGC DEB (implied listed on register)",
+      "official": "Not in the deb.ugc.ac.in register; university shows a UGC screening-committee compliance note for MCA from Feb 2026 session",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+    },
+    {
+      "field": "naac (lib/data.ts)",
+      "ours": "'' (no grade)",
+      "official": "Accredited 'A+' by NAAC (2nd cycle)",
+      "source": "https://ssahe.edu.in/"
+    },
+    {
+      "field": "city (lib/data.ts)",
+      "ours": "'' (empty)",
+      "official": "Tumakuru",
+      "source": "https://www.ssaheonline.com/"
+    }
+  ],
+  "notes": "Only one online programme is offered (MCA), per the portal FAQ. No faculty, placement, live-class or exam-mode details are published on ssaheonline.com. NAAC: naac.gov.in valid list r194, A+ cycle 2, CGPA 3.4, 12-08-2023 (audits/naac-audit-2026-11-19.md); the UGC committee note also records NAAC 3.40 valid up to 11.08.2028. The UGC-DEB register gap should be rechecked; the committee note is generated 21/01/2026 and the register may lag. Footer copyright on portal reads 2024.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 14,
+  "thin": false,
+  "copy": {
+    "intro": "Sri Siddhartha Academy, in Agalakote, Tumakuru, became a deemed-to-be university under Section 3 of the UGC Act through a 2008 MHRD notification. Its online programme is an MCA.",
+    "usps": "SSAHE pitches its MCA on a curriculum built around current tools, languages and frameworks, with AI, cloud computing and AR/VR on the syllabus. It also points to more than 17 years since its establishment.",
+    "learning": "Lectures, assignments and exams in the MCA all happen online and can be reached from anywhere. Study is self-paced, using digital resources, with faculty available for interaction.",
+    "career": null,
+    "faculty": "The Chancellor, Dr. G. Parameshwara, and the Vice Chancellor, Dr. K.B. Linge Gowda, lead the university."
+  }
+}

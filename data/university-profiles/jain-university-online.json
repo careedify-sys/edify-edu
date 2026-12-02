@@ -1,0 +1,380 @@
+{
+  "id": "jain-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.jainuniversity.ac.in/",
+  "onlinePortal": "https://onlinejain.com/",
+  "portalOfficialEvidence": "The main site www.jainuniversity.ac.in links https://onlinejain.com/ as 'JAIN Online Programs'. robots.txt on onlinejain.com explicitly allows ClaudeBot.",
+  "established": {
+    "value": "JAIN (Deemed-to-be University) founded 2009 (per JAIN Group timeline); JAIN Group founded early 1990s",
+    "source": "https://onlinejain.com/about-us"
+  },
+  "type": {
+    "value": "Deemed-to-be University",
+    "source": "https://onlinejain.com/about-us"
+  },
+  "campus": {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "source": "https://onlinejain.com/about-us"
+  },
+  "leadership": [
+    {
+      "name": "Dr. Chenraj Roychand",
+      "designation": "Chancellor, JAIN (Deemed-to-be University); founder of JAIN Group",
+      "source": "https://onlinejain.com/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Live and recorded classes.",
+      "excerpt": "Live + Recorded Classes",
+      "source": "https://onlinejain.com/online-mba"
+    },
+    {
+      "claim": "Taught and mentored by faculty from JAIN, IITs, IIMs and other universities, plus industry professionals.",
+      "excerpt": "Taught and mentored by faculty from JAIN, IITs, IIMs and leading universities",
+      "source": "https://onlinejain.com/"
+    },
+    {
+      "claim": "AI tools and micro-credentials built into every semester; portal lists 52+ AI tools.",
+      "excerpt": "with AI fluency and micro-credentials built into every semester",
+      "source": "https://onlinejain.com/"
+    },
+    {
+      "claim": "Each programme ends with an AI-augmented portfolio project and credentials.",
+      "excerpt": "AI-augmented portfolio project",
+      "source": "https://onlinejain.com/online-mba"
+    },
+    {
+      "claim": "Value-added courses (technical, managerial, personal development) taught by practitioners and IIT/IIM faculty.",
+      "excerpt": "Value-added courses taught by leading practitioners and faculty from IITs and IIMs.",
+      "source": "https://onlinejain.com/"
+    },
+    {
+      "claim": "Three support pillars: JAIN Evolve (capabilities), JAIN Engage (connections), JAIN Elevate (career).",
+      "excerpt": "three connected pillars of support",
+      "source": "https://onlinejain.com/"
+    },
+    {
+      "claim": "Exams are online and proctored.",
+      "excerpt": "Exams are conducted online through a proctored environment",
+      "source": "https://mba.onlinejain.com/"
+    },
+    {
+      "claim": "Discussion forums for peer learning.",
+      "excerpt": "stimulate peer learning and intellectual dialogue through discussion forums",
+      "source": "https://onlinejain.com/about-us"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Resume building and LinkedIn/profile optimisation.",
+      "excerpt": "Resume Building & Optimization",
+      "kind": "service",
+      "source": "https://onlinejain.com/online-mba"
+    },
+    {
+      "claim": "Interview preparation across HR, role-based and hiring-manager rounds, including common-question strategies.",
+      "excerpt": "Training on how to approach interviews at different career levels",
+      "kind": "service",
+      "source": "https://onlinejain.com/online-mba"
+    },
+    {
+      "claim": "Business and professional communication training and job-search guidance.",
+      "excerpt": "Business & Professional Communication",
+      "kind": "service",
+      "source": "https://onlinejain.com/online-mba"
+    },
+    {
+      "claim": "Portal states 2000+ hiring corporates.",
+      "excerpt": "2000+ Hiring Corporates",
+      "kind": "university-claim",
+      "source": "https://onlinejain.com/"
+    },
+    {
+      "claim": "Portal states 15,454+ jobs facilitated.",
+      "excerpt": "15,454+ Jobs Facilitated",
+      "kind": "university-claim",
+      "source": "https://onlinejain.com/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "NAAC A++ accredited.",
+      "excerpt": "Accredited by NAAC with an 'A++' grade",
+      "source": "https://onlinejain.com/"
+    },
+    {
+      "claim": "BBA, MBA, BCA and MCA approved by AICTE.",
+      "excerpt": "BBA, MBA, BCA and MCA Programs are approved by All India Council",
+      "source": "https://onlinejain.com/"
+    },
+    {
+      "claim": "Accredited by WES and recognised in the USA and Canada.",
+      "excerpt": "Accredited by WES and recognized in the USA and Canada",
+      "source": "https://onlinejain.com/"
+    },
+    {
+      "claim": "5-star rating from Karnataka State Higher Education Council under KSURF.",
+      "excerpt": "Awarded 5 Star Rating by Karnataka State Higher Education Council under KSURF",
+      "source": "https://onlinejain.com/"
+    },
+    {
+      "claim": "Community of 50,000+ learners from 21+ countries.",
+      "excerpt": "A Growing Community of 50,000+ Learners",
+      "source": "https://onlinejain.com/about-us"
+    },
+    {
+      "claim": "MBA International Finance elective is accredited by ACCA, UK.",
+      "excerpt": "International Finance (Accredited by ACCA, UK)",
+      "source": "https://onlinejain.com/online-mba"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++",
+      "source": "https://onlinejain.com/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "UGC-entitled programmes; Aug 2026 DEB list shows BBA, BCA, B.Com, M.Com, MA (English, JMC, Economics, Public Policy, Jainology), MBA, MCA",
+      "source": "https://onlinejain.com/about-us",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "BBA, MBA, BCA, MCA approved",
+      "source": "https://onlinejain.com/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "WES",
+      "value": "Accredited by WES",
+      "source": "https://onlinejain.com/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "KSURF",
+      "value": "5 Star Rating, Karnataka State Higher Education Council",
+      "source": "https://onlinejain.com/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "ACCA",
+      "value": "MBA International Finance elective accredited by ACCA, UK",
+      "source": "https://onlinejain.com/online-mba",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "ACCA, UK",
+      "what": "certification",
+      "source": "https://onlinejain.com/online-mba"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://onlinejain.com/online-mba",
+      "highlights": [
+        {
+          "claim": "Common business core in year 1; year 2 specialisation with field-specific AI tools.",
+          "excerpt": "Every MBA shares a common business core in Year 1.",
+          "source": "https://onlinejain.com/online-mba"
+        },
+        {
+          "claim": "Electives include Business Intelligence and Analytics, HRM and Finance, Marketing and HRM, Digital Marketing and e-Commerce, Finance and Business Analytics, Marketing and Business Analytics, Supply Chain/Production/Operations, HR and Business Analytics, Data Science and AI, International Finance (ACCA).",
+          "excerpt": "International Finance (Accredited by ACCA, UK)",
+          "source": "https://onlinejain.com/online-mba"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "3-year bachelor's from a UGC-recognised university with minimum 50% aggregate; 5% relaxation for SC/ST; final-semester students may apply (read 18 Nov)",
+        "source": "https://onlinejain.com/online-mba/finance"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://onlinejain.com/online-mba"
+      },
+      "examMode": {
+        "value": "Online proctored examinations",
+        "source": "https://mba.onlinejain.com/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Resume, LinkedIn, interview and communication training (portal-wide career readiness block).",
+          "excerpt": "Get job-ready with practical training",
+          "source": "https://onlinejain.com/online-mba"
+        }
+      ],
+      "copy": "JAIN's online MBA starts with a common business core in year one. Year two is for the specialisation, with electives such as Business Intelligence and Analytics, Digital Marketing and e-Commerce, Data Science and AI, and International Finance (ACCA)."
+    },
+    "MCA": {
+      "pageUrl": "https://onlinejain.com/online-mca",
+      "highlights": [
+        {
+          "claim": "Electives listed: Computer Science and IT, Cyber Security and AI, AI and Machine Learning, Data Science and AI (and others behind 'View All').",
+          "excerpt": "Cyber Security and Artificial Intelligence",
+          "source": "https://onlinejain.com/online-mca"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://onlinejain.com/online-mca"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Same career readiness block as the MBA.",
+          "excerpt": "Resume Building & Optimization",
+          "source": "https://onlinejain.com/online-mca"
+        }
+      ]
+    },
+    "BBA": {
+      "pageUrl": "https://onlinejain.com/online-bba",
+      "highlights": [
+        {
+          "claim": "Electives shown: Finance, Marketing, Human Resource Management, Data Science and AI, Digital Marketing; roles listed include business development, digital marketing and product operations executive.",
+          "excerpt": "DIGITAL MARKETING EXECUTIVE",
+          "source": "https://onlinejain.com/online-bba"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://onlinejain.com/online-bba"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://onlinejain.com/online-bca",
+      "highlights": [
+        {
+          "claim": "Electives: Computer Science and IT, Cyber Security and AI, Data Science and AI, AI and Machine Learning; roles listed include application and technical support engineer.",
+          "excerpt": "Data Science and Artificial Intelligence",
+          "source": "https://onlinejain.com/online-bca"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://onlinejain.com/online-bca"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://onlinejain.com/online-mcom",
+      "highlights": [
+        {
+          "claim": "Electives: Accounting and Finance, AI for International Finance, Professional Accounting and Finance.",
+          "excerpt": "Professional Accounting and Finance",
+          "source": "https://onlinejain.com/online-mcom"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://onlinejain.com/online-mcom"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://onlinejain.com/online-ma",
+      "highlights": [
+        {
+          "claim": "One concentration offered: Jainology, Comparative Religion and Philosophy. Year 1 covers Jain philosophy, Prakrit and Sanskrit and comparative method.",
+          "excerpt": "a foundation in Jain philosophy, Prakrit and Sanskrit, and comparative method",
+          "source": "https://onlinejain.com/online-ma"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://onlinejain.com/online-ma"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "programDetails.*.topCompanies / avgSalary",
+      "ours": "TCS, Infosys, Wipro, HDFC Bank, ICICI Bank, Reliance, Accenture, EY, KPMG, Amazon; MBA Rs 5L-18L",
+      "official": "NOT FOUND: portal names no recruiters and prints no salary range; it prints only aggregate claims (2000+ hiring corporates, 65% average salary hike)",
+      "source": "https://onlinejain.com/"
+    },
+    {
+      "field": "programDetails.BBA.specs",
+      "ours": "Finance, Marketing, Digital Marketing, Data Science, Human Resource Management",
+      "official": "Data Science elective is named 'Data Science and Artificial Intelligence'",
+      "source": "https://onlinejain.com/online-bba"
+    },
+    {
+      "field": "programDetails.M.Com.specs",
+      "ours": "Accounting & Finance, Professional Accounting & Finance (CPA US), International Finance & Accounting (ACCA)",
+      "official": "Accounting and Finance, AI for International Finance, Professional Accounting and Finance (CPA US / ACCA labels not printed on the listing)",
+      "source": "https://onlinejain.com/online-mcom"
+    },
+    {
+      "field": "programDetails.MCA.specs",
+      "ours": "AI/ML, Cybersecurity, Data Science, IoT, Full Stack, Cloud, General, Blockchain",
+      "official": "Listing shows CS and IT, Cyber Security and AI, AI and ML, Data Science and AI; others hidden behind 'View All' and not verified",
+      "source": "https://onlinejain.com/online-mca"
+    }
+  ],
+  "notes": "Eligibility and exam mode for programmes other than MBA are rendered client-side and did not appear in the static HTML; left null. MBA eligibility and exam mode come from the 18 Nov sheet audits/verify/jain-university-online-2026-11-18.md. Industry mentors print first names only; no full faculty list was found. The QS claim prints no rank (memory note: qsRank fields are QS Asia, not World). NAAC via audits/naac-audit-2026-11-19.md (A++, c2, 3.71, 06-12-2021; cycle 2 reaches five years on 06-12-2026). Fees seen on elective cards were not recorded (out of scope).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 47,
+  "copy": {
+    "intro": "JAIN (Deemed-to-be University) in Bengaluru was founded in 2009, and the JAIN Group behind it dates to the early 1990s. Online learners get live and recorded classes, with AI tools and micro-credentials built into every semester.",
+    "usps": "JAIN holds a NAAC A++ grade, and the portal describes a community of 50,000+ learners from 21+ countries.",
+    "learning": "Faculty from JAIN, IITs, IIMs and other universities teach and mentor students, alongside industry professionals. Each programme ends with an AI-augmented portfolio project, and exams are online and proctored.",
+    "career": "Career support covers resume building, LinkedIn profile work and interview preparation across HR, role-based and hiring-manager rounds, the university says. The portal also states 2000+ hiring corporates.",
+    "faculty": null
+  }
+}

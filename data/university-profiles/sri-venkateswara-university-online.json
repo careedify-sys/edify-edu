@@ -1,0 +1,237 @@
+{
+  "id": "sri-venkateswara-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://svuniversity.edu.in/",
+  "onlinePortal": "https://www.svuonline.in/",
+  "portalOfficialEvidence": "svuniversity.edu.in links www.svuonline.in (2026-27 online admissions banner) and the SVU CDOE site's Online Programmes menu points to it (recorded in audits/verify/sri-venkateswara-university-online-mba-2026-11-28.md). The portal footer states 'svuonline.in is owned by svuniversity.edu.in'.",
+  "established": {
+    "value": "1954",
+    "source": "https://www.svuonline.in/about-us"
+  },
+  "type": {
+    "value": "State University, governed by the Government of Andhra Pradesh",
+    "source": "https://www.svuonline.in/about-us"
+  },
+  "campus": {
+    "city": "Tirupati",
+    "state": "Andhra Pradesh",
+    "source": "https://www.svuonline.in/"
+  },
+  "leadership": [
+    {
+      "name": "Prof. V. Srikanth Reddy",
+      "designation": "Vice-Chancellor",
+      "source": "https://svuniversity.edu.in/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Teaching through an interactive LMS with live and recorded sessions.",
+      "excerpt": "Learn through an interactive LMS with live and recorded sessions",
+      "source": "https://www.svuonline.in/online-mba"
+    },
+    {
+      "claim": "Students can choose between attending live sessions and watching recordings.",
+      "excerpt": "Choose between attending live sessions and watching recorded sessions via LMS",
+      "source": "https://www.svuonline.in/online-mba"
+    },
+    {
+      "claim": "Projects, case studies and practical assessments are part of the learning.",
+      "excerpt": "Apply your learning through projects, case studies, and practical assessments.",
+      "source": "https://www.svuonline.in/"
+    },
+    {
+      "claim": "MCA includes lab work every semester.",
+      "excerpt": "lab work every semester",
+      "source": "https://www.svuonline.in/online-mca"
+    },
+    {
+      "claim": "M.Com offers MOOC, SWAYAM and NPTEL credit pathways for eligible options.",
+      "excerpt": "MOOC, SWAYAM, and NPTEL credit pathways",
+      "source": "https://www.svuonline.in/online-mcom-in-financial-management"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "The degree is awarded by Sri Venkateswara University itself.",
+      "excerpt": "The degree is awarded by Sri Venkateswara University.",
+      "source": "https://www.svuonline.in/online-mba"
+    },
+    {
+      "claim": "Five online master's programmes are offered.",
+      "excerpt": "5 Online Master's Programs",
+      "source": "https://www.svuonline.in/"
+    },
+    {
+      "claim": "Alumni named on the portal include Nara Chandrababu Naidu, Chief Minister of Andhra Pradesh.",
+      "excerpt": "A Legacy of Inspiring Alumni",
+      "source": "https://www.svuonline.in/"
+    },
+    {
+      "claim": "Programmes pitched at working professionals and government-job aspirants.",
+      "excerpt": "Government Job Aspirants",
+      "source": "https://www.svuonline.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27: MBA, MCA, M.Com (Financial Management), MA English, MA Economics",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A+",
+      "source": "https://www.svuonline.in/online-mba",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.svuonline.in/online-mba",
+      "highlights": [
+        {
+          "claim": "Specialization in Marketing, Finance or Human Resource Management, studied in Semesters III and IV.",
+          "excerpt": "Choose from Marketing, Finance & HRM",
+          "source": "https://www.svuonline.in/online-mba"
+        },
+        {
+          "claim": "Semester III includes an Industrial Project Course and a Project Viva Voce.",
+          "excerpt": "Semester III includes an Industrial Project Course and a Project Viva Voce",
+          "source": "https://www.svuonline.in/online-mba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester I: Principles of Management, Organizational Behaviour, Management Communication, Managerial Economics, Research Methodology and Business Analytics, Accounting for Managers, IT for Management, plus an audit course in Human Values and Professional Ethics. Semester II includes Marketing, HR, Financial and Production Management, Operations Research and MIS.",
+          "source": "https://www.svuonline.in/online-mba"
+        }
+      ],
+      "eligibility": {
+        "value": "Any bachelor's degree of minimum 3 years with 10+2 or equivalent (no minimum percentage stated)",
+        "source": "https://www.svuonline.in/online-mba"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://www.svuonline.in/online-mba"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Career prospects listed (Digital Marketing Manager, HR Manager, Talent Acquisition Manager, project roles); no placement service described.",
+          "excerpt": "Career Prospects After Online MBA",
+          "source": "https://www.svuonline.in/online-mba"
+        }
+      ],
+      "copy": "Semester I of this two-year, four-semester online MBA covers foundations such as Principles of Management, Managerial Economics and Accounting for Managers, plus an audit course in Human Values and Professional Ethics. Students then specialise in Marketing, Finance or Human Resource Management in Semesters III and IV, and Semester III includes an industrial project with a viva voce."
+    },
+    "MCA": {
+      "pageUrl": "https://www.svuonline.in/online-mca",
+      "highlights": [
+        {
+          "claim": "Moves from programming, data structures, OS, databases and networks into software engineering, web technologies and computer graphics.",
+          "excerpt": "a full software and computing degree",
+          "source": "https://www.svuonline.in/online-mca"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "BCA, Computer Science Engineering or any 3-year bachelor's with 10+2 or equivalent with Mathematics (further conditions truncated on page)",
+        "source": "https://www.svuonline.in/online-mca"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://www.svuonline.in/online-mca"
+      },
+      "examMode": {
+        "value": "Sessional and end-semester examinations as per university regulations (mode not stated)",
+        "source": "https://www.svuonline.in/online-mca"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "M.Com": {
+      "pageUrl": "https://www.svuonline.in/online-mcom-in-financial-management",
+      "highlights": [
+        {
+          "claim": "M.Com in Financial Management with MOOC/SWAYAM/NPTEL credit pathways.",
+          "excerpt": "MOOC, SWAYAM, and NPTEL credit pathways",
+          "source": "https://www.svuonline.in/online-mcom-in-financial-management"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "B.Com, BBA or any bachelor's degree of minimum 3 years",
+        "source": "https://www.svuonline.in/online-mcom-in-financial-management"
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": "Online remote-proctored examinations and continuous assessment",
+        "source": "https://www.svuonline.in/online-mcom-in-financial-management"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "MA": {
+      "pageUrl": "https://www.svuonline.in/online-ma-english",
+      "highlights": [
+        {
+          "claim": "MA English open to graduates of any discipline; MA Economics (separate page) requires Economics at degree level.",
+          "excerpt": "prior study of English at the undergraduate level is not required",
+          "source": "https://www.svuonline.in/online-ma-english"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree of minimum three years from a recognised university (MA English); MA Economics needs Economics at UG level",
+        "source": "https://www.svuonline.in/online-ma-english"
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": "End-semester examinations as per university regulations (MA English); MA Economics: online examinations/assessments as prescribed",
+        "source": "https://www.svuonline.in/online-ma-english"
+      },
+      "careerSupport": [],
+      "copy": null
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "naac (lib/data.ts)",
+      "ours": "'' (no grade)",
+      "official": "NAAC A+ (portal); naac.gov.in list r4 A+ cycle 4, 14-03-2023",
+      "source": "https://www.svuonline.in/online-mba"
+    },
+    {
+      "field": "city (lib/data.ts)",
+      "ours": "'' (empty)",
+      "official": "Tirupati",
+      "source": "https://www.svuonline.in/"
+    }
+  ],
+  "notes": "The MBA page body still carries what look like unedited writer notes: 'The relevant ranking category should be specified and verified before publishing' (beside the NIRF 87 claim) and 'AICTE approval has not been included because it is not confirmed'. Treat the NIRF claim as unverified; nirfindia.org is 403 so not checked. Exam mode differs by programme page (M.Com says remote-proctored; MBA says confirm with SVU). No placement service, faculty list or partners are published on the portal.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 28,
+  "thin": false,
+  "copy": {
+    "intro": "Sri Venkateswara University in Tirupati dates to 1954 and is a state university governed by the Government of Andhra Pradesh. It runs five online master's programmes, and the degree is awarded by the university itself.",
+    "usps": "The programmes are pitched at working professionals and government-job aspirants. The portal names Nara Chandrababu Naidu, Chief Minister of Andhra Pradesh, among its alumni.",
+    "learning": "Sessions run live and recorded on an LMS, so students pick whichever suits them. Projects, case studies and practical assessments form part of the coursework, and the MCA adds lab work every semester.",
+    "career": null,
+    "faculty": null
+  }
+}

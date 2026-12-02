@@ -1,0 +1,192 @@
+{
+  "id": "meenakshi-academy-higher-education-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://maher.ac.in/",
+  "onlinePortal": "https://online.maher.ac.in/",
+  "portalOfficialEvidence": "maher.ac.in menu 'Online Programs' and 'Discover & Join MAHER Online Courses' link to https://online.maher.ac.in; portal is a subdomain of the university domain.",
+  "established": {
+    "value": "Centre for Online Education established 2024 (university founding year not printed on pages read)",
+    "source": "https://online.maher.ac.in/"
+  },
+  "type": {
+    "value": "Deemed to be University",
+    "source": "https://maher.ac.in/"
+  },
+  "campus": {
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "source": "https://maher.ac.in/"
+  },
+  "leadership": [
+    {
+      "name": "Mrs. Jayanthi Radhakrishnan",
+      "designation": "Chancellor",
+      "source": "https://maher.ac.in/chancellor/"
+    },
+    {
+      "name": "Prof. Dr. C. Sridhar",
+      "designation": "Vice-Chancellor (MD, FIMSA)",
+      "source": "https://maher.ac.in/vicechancellor/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Courses follow the UGC four-quadrant model: e-tutorials, e-content, web resources and self-assessments.",
+      "excerpt": "e-tutorials, e-content, web resources, and self-assessments",
+      "source": "https://online.maher.ac.in/"
+    },
+    {
+      "claim": "A Virtual Learning Environment gives access to recorded lectures, forums and learning materials.",
+      "excerpt": "easy access to recorded lectures, interactive forums, and diverse learning materials",
+      "source": "https://online.maher.ac.in/"
+    },
+    {
+      "claim": "Faculty engage learners through interactive activities.",
+      "excerpt": "Expert Faculty Engagement",
+      "source": "https://online.maher.ac.in/"
+    },
+    {
+      "claim": "Technical help and academic advising from a support team.",
+      "excerpt": "From tech help to academic advising",
+      "source": "https://online.maher.ac.in/"
+    },
+    {
+      "claim": "End-term exams are proctored; 75% participation in online activities is required to sit them.",
+      "excerpt": "minimum of 75% participation in online program activities",
+      "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025.pdf"
+    },
+    {
+      "claim": "Two intakes a year, August and January.",
+      "excerpt": "Intake for online programs shall happen twice a year: August and January",
+      "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025.pdf"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Small catalogue in humanities and commerce: B.Com General, B.A. English, M.A. English.",
+      "excerpt": "offers undergraduate and postgraduate programs in Humanities and Commerce",
+      "source": "https://online.maher.ac.in/"
+    },
+    {
+      "claim": "MA includes an internship (online or offline) with a minimum of 60 hours in year one.",
+      "excerpt": "require a minimum of 60 hours of engagement",
+      "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025.pdf"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Portal says programmes are offered as per UGC 2020 Online Learning regulations; Mandatory Disclosure has a 'UGC Recognition' item",
+      "source": "https://online.maher.ac.in/md/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "BA": {
+      "pageUrl": "https://online.maher.ac.in/",
+      "highlights": [
+        {
+          "claim": "Offered as B.A. English.",
+          "excerpt": "B.A English",
+          "source": "https://online.maher.ac.in/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "https://online.maher.ac.in/",
+      "highlights": [
+        {
+          "claim": "Offered as B.Com General.",
+          "excerpt": "B.Com General",
+          "source": "https://online.maher.ac.in/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025.pdf",
+      "highlights": [
+        {
+          "claim": "M.A. English; 92 credits including core, elective, extra-disciplinary, soft-skill courses and an internship.",
+          "excerpt": "Total- 92 credits",
+          "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025.pdf"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "16 core courses including project, 4 electives, 2 extra-disciplinary and 4 soft-skill courses.",
+          "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025.pdf"
+        }
+      ],
+      "eligibility": {
+        "value": "BA English or any degree from a recognised university with minimum 50% in English (Foundation Course or English minor); 45% for SC/ST.",
+        "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025.pdf"
+      },
+      "duration": {
+        "value": "Normal 2 years (4 semesters); maximum 4 years",
+        "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025.pdf"
+      },
+      "examMode": {
+        "value": "Proctored end-semester examinations",
+        "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025.pdf"
+      },
+      "careerSupport": [],
+      "copy": "The online M.A. English carries 92 credits across core, elective, extra-disciplinary and soft-skill courses, plus an internship. It has 16 core courses including a project, and four electives. The normal length is two years, with up to four allowed."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "approvals (AICTE)",
+      "ours": "AICTE",
+      "official": "NOT FOUND on the online portal; the three online programmes (BA, B.Com, MA English) are not AICTE-regulated courses",
+      "source": "https://online.maher.ac.in/"
+    },
+    {
+      "field": "officialUrl",
+      "ours": "none on record",
+      "official": "https://online.maher.ac.in/ (linked from maher.ac.in)",
+      "source": "https://maher.ac.in/"
+    }
+  ],
+  "notes": "No earlier verify sheet for this id. Portal is a MasterStudy LMS WordPress site; FAQ and Guidelines pages are empty shells. The PG regulation PDF is headed 'Regulations for three years undergraduate' but its content is the PG (M.A.) regulation, so it was used only for MA facts. UG regulation not found as a readable page (links go to Google Drive, not followed). No faculty, placement or career support found. NAAC grade and DEB status not checked against regulators in this pass. Fees out of scope.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 15,
+  "copy": {
+    "intro": "MAHER is a deemed-to-be university in Chennai, and its Centre for Online Education was set up in 2024. The online catalogue covers B.Com General, B.A. English and M.A. English, with intakes in August and January.",
+    "usps": "The M.A. English requires an internship of at least 60 hours in year one. Learners can do it online or offline.",
+    "learning": "Courses follow the UGC four-quadrant model, and a Virtual Learning Environment holds the recorded lectures, forums and materials. To sit the proctored end-term exams, learners need 75% participation in online activities.",
+    "career": null,
+    "faculty": "Mrs. Jayanthi Radhakrishnan is Chancellor, and Prof. Dr. C. Sridhar is Vice-Chancellor."
+  }
+}

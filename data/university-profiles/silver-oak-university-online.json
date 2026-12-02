@@ -1,0 +1,275 @@
+{
+  "id": "silver-oak-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://silveroakuni.ac.in/",
+  "onlinePortal": "https://ol.silveroakuni.ac.in/",
+  "portalOfficialEvidence": "Subdomain of the university's own domain, linked from silveroakuni.ac.in (header/CDOE links to ol.silveroakuni.ac.in and oladmission.silveroakuni.ac.in). Contact email on the portal is info.cdoe@silveroakuni.ac.in.",
+  "established": {
+    "value": "2009 as printed (the same page also says 2009 was as an affiliated college that later grew into a State Private University; university year not stated separately)",
+    "source": "https://silveroakuni.ac.in/about"
+  },
+  "type": {
+    "value": "State Private University (Gujarat Private Universities Act, 2009)",
+    "source": "https://silveroakuni.ac.in/about"
+  },
+  "campus": {
+    "city": "Ahmedabad (Gota)",
+    "state": "Gujarat",
+    "source": "https://ol.silveroakuni.ac.in/"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Subject-wise video lectures developed by the university's own faculty, delivered through the online portal.",
+      "excerpt": "subject-wise video lectures developed by experienced faculty members",
+      "source": "https://ol.silveroakuni.ac.in/about"
+    },
+    {
+      "claim": "Students can use the university's digital library (e-books, e-journals, research databases) through the portal.",
+      "excerpt": "The university's digital library is accessible for students through this portal.",
+      "source": "https://ol.silveroakuni.ac.in/about"
+    },
+    {
+      "claim": "Self-paced study of lectures and materials, aimed at working professionals and remote learners.",
+      "excerpt": "explore lectures and study materials at their own pace",
+      "source": "https://ol.silveroakuni.ac.in/about"
+    },
+    {
+      "claim": "Remote access to lectures and study materials for uninterrupted learning.",
+      "excerpt": "The online portal provides remote access to lectures and other study materials.",
+      "source": "https://ol.silveroakuni.ac.in/about"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Holds NAAC Grade 'A' accreditation (university statement).",
+      "excerpt": "holds a Grade 'A' accreditation from NAAC",
+      "source": "https://silveroakuni.ac.in/about"
+    },
+    {
+      "claim": "Large student network: 25,000+ peers, as printed on the online portal.",
+      "excerpt": "Join a diverse student network of 25,000+ peers",
+      "source": "https://ol.silveroakuni.ac.in/",
+      "kind": "university-claim"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27: MBA (General, Marketing, Human Resources, Finance), MCA, BBA, BCA, B.Com (Hons) 4 years, M.Com, MA English Literature, B.Sc and M.Sc Data Science",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "Grade 'A'",
+      "source": "https://silveroakuni.ac.in/about",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://ol.silveroakuni.ac.in/mba",
+      "highlights": [
+        {
+          "claim": "Later semesters add specialisation electives in areas such as finance, marketing, HR and operations.",
+          "excerpt": "specialisation-oriented electives that allow focused learning in their chosen domain",
+          "source": "https://ol.silveroakuni.ac.in/mba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Early semesters cover management fundamentals including Indian ethos and business ethics; outcomes include analytics and IT tools for data-based decisions, entrepreneurship, communication, leadership and international business.",
+          "source": "https://ol.silveroakuni.ac.in/mba"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduation in any stream with minimum 50% aggregate (5% relaxation for SC/ST/SEBC/PwD); working professionals from other streams may be considered under university norms",
+        "source": "https://ol.silveroakuni.ac.in/mba"
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Silver Oak University's online MBA begins with management fundamentals, including Indian ethos and business ethics. Later semesters add specialisation electives in areas such as finance, marketing, HR and operations. Stated outcomes include analytics and IT tools for data-based decisions, entrepreneurship and international business."
+    },
+    "MCA": {
+      "pageUrl": "https://ol.silveroakuni.ac.in/mca",
+      "highlights": [
+        {
+          "claim": "Practical learning through projects, case studies and application-based assignments.",
+          "excerpt": "emphasises practical learning through projects, case studies",
+          "source": "https://ol.silveroakuni.ac.in/mca"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Programming languages, data structures, DBMS, operating systems, computer networks and software engineering, then application-oriented subjects.",
+          "source": "https://ol.silveroakuni.ac.in/mca"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree in any discipline, preferably CS/IT, with minimum 50% aggregate",
+        "source": "https://ol.silveroakuni.ac.in/mca"
+      },
+      "duration": {
+        "value": "Two years",
+        "source": "https://ol.silveroakuni.ac.in/mca"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "The online MCA runs for two years, starting with programming languages, data structures, DBMS and operating systems before moving to application-oriented subjects. Projects, case studies and application-based assignments cover the practical side."
+    },
+    "BBA": {
+      "pageUrl": "https://ol.silveroakuni.ac.in/bba",
+      "highlights": [
+        {
+          "claim": "Specialisations named: Finance, Marketing, HRM, Information Technology, Aviation, and Logistics & Supply Chain Management.",
+          "excerpt": "Finance, Marketing, Human Resource Management, Information Technology, Aviation",
+          "source": "https://ol.silveroakuni.ac.in/bba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Principles of Management, Financial Accounting, Business Statistics, Marketing Management, Human Behaviour and Communication Skills.",
+          "source": "https://ol.silveroakuni.ac.in/bba"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 from a recognised board or equivalent",
+        "source": "https://ol.silveroakuni.ac.in/bba"
+      },
+      "duration": {
+        "value": "Three years, six semesters",
+        "source": "https://ol.silveroakuni.ac.in/bba"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Silver Oak's online BBA runs over six semesters and names specialisations in Finance, Marketing, HRM, Information Technology, Aviation, and Logistics & Supply Chain Management. Core papers include Principles of Management, Financial Accounting and Business Statistics."
+    },
+    "BCA": {
+      "pageUrl": "https://ol.silveroakuni.ac.in/bca",
+      "highlights": [
+        {
+          "claim": "Hands-on programming tasks and projects; later subjects include Web Development, Java, Python, Software Engineering and Computer Networks.",
+          "excerpt": "practical learning through projects, assignments and hands-on programming tasks",
+          "source": "https://ol.silveroakuni.ac.in/bca"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Programming in C/C++, Data Structures, DBMS, Operating Systems, Computer Fundamentals and Mathematics for Computing.",
+          "source": "https://ol.silveroakuni.ac.in/bca"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 from a recognised board or equivalent",
+        "source": "https://ol.silveroakuni.ac.in/bca"
+      },
+      "duration": {
+        "value": "Three years",
+        "source": "https://ol.silveroakuni.ac.in/bca"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "The three-year online BCA starts with Programming in C/C++, Data Structures, DBMS and Mathematics for Computing. Later subjects include Web Development, Java and Python, with hands-on programming tasks and projects."
+    },
+    "M.Com": {
+      "pageUrl": "https://ol.silveroakuni.ac.in/mcom",
+      "highlights": [
+        {
+          "claim": "Focus areas such as Accounting, Finance, Taxation, Banking, Auditing or Business Analytics.",
+          "excerpt": "Accounting, Finance, Taxation, Banking, Auditing or Business Analytics",
+          "source": "https://ol.silveroakuni.ac.in/mcom"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Advanced Financial Accounting, Business Economics, Corporate Laws, Cost Accounting, Taxation and Research Methodology.",
+          "source": "https://ol.silveroakuni.ac.in/mcom"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree (B.Com, BBA or equivalent) with minimum 50% aggregate (5% relaxation for reserved categories)",
+        "source": "https://ol.silveroakuni.ac.in/mcom"
+      },
+      "duration": {
+        "value": "Two years",
+        "source": "https://ol.silveroakuni.ac.in/mcom"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "The two-year online M.Com covers Advanced Financial Accounting, Corporate Laws, Cost Accounting and Research Methodology. Learners can focus on areas such as Taxation, Banking, Auditing or Business Analytics."
+    },
+    "MA": {
+      "pageUrl": "https://ol.silveroakuni.ac.in/ma",
+      "highlights": [
+        {
+          "claim": "Online MA in English; emphasis on research, writing and analytical application through projects and assignments.",
+          "excerpt": "emphasizes research, writing and analytical application",
+          "source": "https://ol.silveroakuni.ac.in/ma"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree, preferably with English major/honours, minimum 50% aggregate (5% relaxation for reserved categories)",
+        "source": "https://ol.silveroakuni.ac.in/ma"
+      },
+      "duration": {
+        "value": "Two years",
+        "source": "https://ol.silveroakuni.ac.in/ma"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "campus.city (lib/data.ts)",
+      "ours": "'' (empty)",
+      "official": "Gota, Ahmedabad, Gujarat 382481",
+      "source": "https://ol.silveroakuni.ac.in/"
+    },
+    {
+      "field": "MBA specs (lib/data.ts)",
+      "ours": "['General']",
+      "official": "Portal lists MBA, MBA (Marketing), MBA (Human Resources), MBA (Finance)",
+      "source": "https://ol.silveroakuni.ac.in/"
+    }
+  ],
+  "notes": "Online programme pages are client-rendered (Next.js); text was read from the server-sent RSC payload and the page chunk, same content a browser renders. The 28 Nov MBA sheet recorded silveroakuni.ac.in as Cloudflare-blocked; today it answered 200 to a plain curl, no challenge. The online portal publishes no placement, faculty, live-class or exam-mode details. NAAC A matches naac.gov.in valid list (as on 14-08-2025) r109, A cycle 1, 06-06-2025, per audits/naac-audit-2026-11-19.md; our site shows no grade. The portal also lists programmes not in lib/data.ts (B.Com Hons, M.Com US Taxation, B.Sc/M.Sc Data Science, M.Sc Cyber Security).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 30,
+  "thin": false,
+  "copy": {
+    "intro": "Silver Oak University is a state private university in Gota, Ahmedabad, under the Gujarat Private Universities Act, 2009. Its online portal carries subject-wise video lectures made by the university's own faculty.",
+    "usps": "Silver Oak states it holds NAAC Grade 'A' accreditation, and its online portal cites a student network of 25,000+ peers.",
+    "learning": "Study is self-paced, aimed at working professionals and remote learners. E-books, e-journals and research databases from the digital library open through the same portal.",
+    "career": null,
+    "faculty": null
+  }
+}

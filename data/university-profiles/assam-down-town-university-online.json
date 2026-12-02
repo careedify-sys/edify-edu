@@ -1,0 +1,241 @@
+{
+  "id": "assam-down-town-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://adtu.in/",
+  "onlinePortal": "https://adtuonline.in/",
+  "portalOfficialEvidence": "adtu.in home page links https://adtuonline.in/; portal names the Centre for Distance and Online Education of Assam down town University and gives the Panikhaiti, Guwahati campus address.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Private university",
+    "source": "https://adtuonline.in/about-adtu-cdoe.html"
+  },
+  "campus": {
+    "city": "Panikhaiti, Guwahati",
+    "state": "Assam",
+    "source": "https://adtuonline.in/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. Narendra Nath Dutta",
+      "designation": "Chancellor/President",
+      "source": "https://adtuonline.in/leadership.html"
+    },
+    {
+      "name": "Mr. Joutishman Dutta",
+      "designation": "Vice President",
+      "source": "https://adtuonline.in/leadership.html"
+    },
+    {
+      "name": "Prof. (Dr.) Narayan Chandra Talukdar",
+      "designation": "Vice Chancellor",
+      "source": "https://adtuonline.in/leadership.html"
+    },
+    {
+      "name": "Prof. Pranveer Singh",
+      "designation": "Pro Vice Chancellor (PhD, IIT Kanpur)",
+      "source": "https://adtuonline.in/leadership.html"
+    },
+    {
+      "name": "Prof. Bandana Dutta",
+      "designation": "Dean of Studies",
+      "source": "https://adtuonline.in/leadership.html"
+    },
+    {
+      "name": "Prof. Mahendra Kumar Modi",
+      "designation": "Executive Dean",
+      "source": "https://adtuonline.in/leadership.html"
+    },
+    {
+      "name": "Dr. Mala Dutta",
+      "designation": "Director, Centre for Distance and Online Education",
+      "source": "https://adtuonline.in/our-team.html"
+    },
+    {
+      "name": "Dr. Mrinal Goswami",
+      "designation": "Deputy Director, e-Learning and Distance Education",
+      "source": "https://adtuonline.in/our-team.html"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Manoj Sarma",
+      "designation": "",
+      "qualification": "M.Tech (IT), PhD (Pursuing)",
+      "area": "Computer Applications",
+      "programme": "centre",
+      "source": "https://adtuonline.in/our-team.html"
+    },
+    {
+      "name": "Subhrojit Saikia",
+      "designation": "",
+      "qualification": "MCA, PhD (Pursuing)",
+      "area": "Computer Applications",
+      "programme": "centre",
+      "source": "https://adtuonline.in/our-team.html"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live online classes for real-time doubt resolution.",
+      "excerpt": "Attend live online classes for real-time doubt resolution",
+      "source": "https://adtuonline.in/about-adtu-cdoe.html"
+    },
+    {
+      "claim": "Interactive digital content and video tutorials.",
+      "excerpt": "Engage with interactive digital content, video tutorials and effective examinations.",
+      "source": "https://adtuonline.in/about-adtu-cdoe.html"
+    },
+    {
+      "claim": "Structured self-learning materials, interactive contact sessions and digital support.",
+      "excerpt": "structured self-learning materials, interactive contact sessions, dedicated digital support",
+      "source": "https://adtuonline.in/"
+    },
+    {
+      "claim": "Video lectures, quizzes and real-world projects.",
+      "excerpt": "Engage with video lectures, quizzes, and real-world projects",
+      "source": "https://adtuonline.in/"
+    },
+    {
+      "claim": "Continuous internal assessment (assignments, quizzes, participation) plus end-semester exams.",
+      "excerpt": "Includes assignments, quizzes, and participation in learning activities.",
+      "source": "https://adtuonline.in/evaluation-system.html"
+    },
+    {
+      "claim": "End-semester exams online through a secure, AI-enabled proctored system.",
+      "excerpt": "Conducted online through a secure, AI-enabled proctored system.",
+      "source": "https://adtuonline.in/evaluation-system.html"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Career guidance to plan careers, refine job search and prepare for interviews.",
+      "excerpt": "Personalized guidance to help you plan your career",
+      "kind": "service",
+      "source": "https://adtuonline.in/"
+    },
+    {
+      "claim": "Resume writing and LinkedIn masterclass.",
+      "excerpt": "Resume Writing & Linkedin Masterclass",
+      "kind": "service",
+      "source": "https://adtuonline.in/"
+    },
+    {
+      "claim": "Mock interviews and internship support.",
+      "excerpt": "Mock Interviews & Internship Support",
+      "kind": "service",
+      "source": "https://adtuonline.in/"
+    },
+    {
+      "claim": "Placement assistance and job-readiness training.",
+      "excerpt": "Placement Assistance & Job Readiness Training",
+      "kind": "service",
+      "source": "https://adtuonline.in/"
+    },
+    {
+      "claim": "Industry networking events and alumni benefits.",
+      "excerpt": "Industry Networking & Alumni Benefits",
+      "kind": "service",
+      "source": "https://adtuonline.in/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "University calls itself India's first private university in the North East to earn NAAC A+ (university claim).",
+      "excerpt": "India's first private university in the North East to earn NAAC A+",
+      "source": "https://adtuonline.in/about-adtu-cdoe.html"
+    },
+    {
+      "claim": "Courses co-developed with industry experts.",
+      "excerpt": "Study in-demand courses co-developed with leading industry experts",
+      "source": "https://adtuonline.in/about-adtu-cdoe.html"
+    },
+    {
+      "claim": "Startup incubation cells, patent support and entrepreneurship mentoring.",
+      "excerpt": "access to startup incubation cells, patent support, and entrepreneurship mentoring",
+      "source": "https://adtuonline.in/about-adtu-cdoe.html"
+    },
+    {
+      "claim": "One-on-one guidance and career support.",
+      "excerpt": "One-on-one guidance and career support",
+      "source": "https://adtuonline.in/"
+    },
+    {
+      "claim": "Students from various countries.",
+      "excerpt": "internationally recognized university with students from various countries",
+      "source": "https://adtuonline.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "NAAC A+",
+      "source": "https://adtuonline.in/about-adtu-cdoe.html",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "UGC-entitled online degrees, adhering to UGC-DEB guidelines",
+      "source": "https://adtuonline.in/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "ISO",
+      "value": "GLOCERT ISO 9001:2015",
+      "source": "https://adtuonline.in/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MCA": {
+      "pageUrl": "https://adtuonline.in/mca.html",
+      "highlights": [
+        {
+          "claim": "100% online with live and recorded sessions.",
+          "excerpt": "100% Online with Live & Recorded Sessions",
+          "source": "https://adtuonline.in/mca.html"
+        },
+        {
+          "claim": "One specialisation chosen in the third semester and kept to the end; Data Science is named on the page.",
+          "excerpt": "Learners will be allowed to select any one specialization during the third semester",
+          "source": "https://adtuonline.in/mca.html"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "First semester includes Programming and Data Structures (with lab, 5 credits), Operating Systems, Computer Organization and Architecture, Fundamentals of Discrete Mathematics.",
+          "source": "https://adtuonline.in/mca.html"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's Degree (no further detail in page text)",
+        "source": "https://adtuonline.in/mca.html"
+      },
+      "duration": {
+        "value": "2 Years (4 Semesters)",
+        "source": "https://adtuonline.in/mca.html"
+      },
+      "examMode": {
+        "value": "Online end-semester exams through a secure, AI-enabled proctored system",
+        "source": "https://adtuonline.in/evaluation-system.html"
+      },
+      "careerSupport": [],
+      "copy": "Assam down town University runs its online MCA for two years over four semesters, fully online with live and recorded sessions. Learners choose one specialisation in the third semester and keep it to the end, and Data Science is one named option. The first semester includes Programming and Data Structures with a lab."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [],
+  "notes": "Portal shows web-template leftovers on every page: a shopping-cart widget listing books (for example 'Rich Dad Poor Dad', priced in $) and a 'Our Top Course' block (React Js, Java Program, Web Design) with '(15 Reviews)'. These are not university claims and were not recorded. Faculty on the Our Team page carry qualifications but no designations. The portal also offers BBA, BCA and MBA; our programs array is MCA only. Established year (our site says 2010) is not printed on the pages read; AdtU_Act.pdf not opened. NAAC A+ matches the NAAC list (r27, cycle 2, 09-05-2025) per audits/naac-audit-2026-11-19.md. UGC-DEB online MCA row not checked. Fees out of scope. Review 2026-11-28: Portal template leftovers (book shopping cart, 'Our Top Course' block) were already excluded by the scraper; no item came from them.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 37,
+  "copy": {
+    "intro": "Assam down town University is a private university in Panikhaiti, Guwahati, with NAAC A+ accreditation. Its online programmes pair live classes with video tutorials, quizzes and real-world projects, backed by structured self-learning material.",
+    "usps": "The university calls itself India's first private university in the North East to earn NAAC A+. It also lists courses co-developed with industry experts and startup incubation cells.",
+    "learning": "Live online classes let learners clear doubts in real time. Grades combine continuous internal assessment with end-semester exams taken through a secure proctored system.",
+    "career": "The portal lists career guidance, resume writing, a LinkedIn masterclass, mock interviews and internship support. Placement assistance, job-readiness training and industry networking events appear there too.",
+    "faculty": "Dr. Narendra Nath Dutta is Chancellor/President and Prof. (Dr.) Narayan Chandra Talukdar is Vice Chancellor, and the faculty named below teach computer applications and management."
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "id": "university-of-lucknow-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.lkouniv.ac.in/",
+  "onlinePortal": "https://www.luonlineeducation.in/",
+  "portalOfficialEvidence": "lkouniv.ac.in links 'LUCODE (Online Education)' to https://www.luonlineeducation.in/ (recorded in audits/verify/university-of-lucknow-online-mba-2026-11-28.md). The portal names the university's Chancellor, Vice-Chancellor and LUCODE directors.",
+  "established": {
+    "value": "1920 (the university's history page dates the establishment of Lucknow University to late 1920)",
+    "source": "https://www.lkouniv.ac.in/en/page/history"
+  },
+  "type": {
+    "value": "State university; the portal calls it a NAAC A++ and Category 1 university entitled for online education",
+    "source": "https://www.luonlineeducation.in/"
+  },
+  "campus": {
+    "city": "Lucknow",
+    "state": "Uttar Pradesh",
+    "source": "https://www.luonlineeducation.in/"
+  },
+  "leadership": [
+    {
+      "name": "Smt. Anandiben Patel",
+      "designation": "Governor of Uttar Pradesh and Chancellor, University of Lucknow",
+      "source": "https://www.luonlineeducation.in/"
+    },
+    {
+      "name": "Prof. Jai Prakash Saini",
+      "designation": "Vice-Chancellor",
+      "source": "https://www.luonlineeducation.in/"
+    },
+    {
+      "name": "Prof. Piyush Bhargava",
+      "designation": "Director, LUCODE",
+      "source": "https://www.luonlineeducation.in/"
+    },
+    {
+      "name": "Prof. Geetika Tandon Kapoor",
+      "designation": "Deputy Director, LUCODE",
+      "source": "https://www.luonlineeducation.in/"
+    },
+    {
+      "name": "Prof. Arpana Godbole",
+      "designation": "Assistant Director, LUCODE",
+      "source": "https://www.luonlineeducation.in/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "All study material, PDFs and videos are provided online.",
+      "excerpt": "All the study material, pdf and videos, will be available to the students online",
+      "source": "https://www.luonlineeducation.in/"
+    },
+    {
+      "claim": "Mentors answer student queries online.",
+      "excerpt": "their queries would also be answered by the mentors, online",
+      "source": "https://www.luonlineeducation.in/"
+    },
+    {
+      "claim": "Syllabus is the same as the university's regular programmes, six subjects per semester.",
+      "excerpt": "The syllabus is same as that of regular programmes.",
+      "source": "https://www.luonlineeducation.in/"
+    },
+    {
+      "claim": "Students visit the campus once per six-month semester for a pen-and-paper semester exam.",
+      "excerpt": "come to the campus only once for the semester examination",
+      "source": "https://www.luonlineeducation.in/"
+    },
+    {
+      "claim": "An induction programme is held for the July 2026 batch.",
+      "excerpt": "Induction Program July 2026",
+      "source": "https://www.luonlineeducation.in/"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Online degrees are equivalent to the university's regular degrees.",
+      "excerpt": "These degrees are equivalent to respective regular degrees of the University of Lucknow.",
+      "source": "https://www.luonlineeducation.in/"
+    },
+    {
+      "claim": "Aimed at students who cannot join a regular course or attend campus regularly.",
+      "excerpt": "not able to come to the campus regularly",
+      "source": "https://www.luonlineeducation.in/"
+    },
+    {
+      "claim": "Online programmes run in B.Com, BBA, M.Com, MBA, MA (Political Science, English, Economics, Sanskrit) and MSW.",
+      "excerpt": "programmes are ongoing under online education program",
+      "source": "https://www.luonlineeducation.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++",
+      "source": "https://www.luonlineeducation.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC Category 1",
+      "value": "Category 1 university entitled for online education per UGC-DEB",
+      "source": "https://www.luonlineeducation.in/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Entitled for online education; DEB register 2026-27 lists MBA Online",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.luonlineeducation.in/Photo/Syllabus/MBA%20COURSE%20STRUCTURE.pdf",
+      "highlights": [
+        {
+          "claim": "2026-27 structure has three specialisation groups (Financial Management, Marketing, Human Resource) and students pick one in Semester III (per the prior verify sheet's read of the PDF).",
+          "excerpt": "ANY ONE SPECIALISATION",
+          "source": "https://www.luonlineeducation.in/Photo/Syllabus/MBA%20COURSE%20STRUCTURE.pdf"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Six subjects per semester across four semesters; syllabus as the regular MBA.",
+          "source": "https://www.luonlineeducation.in/"
+        }
+      ],
+      "eligibility": {
+        "value": "Only Indian citizens residing in India may apply; academic eligibility is not printed on the portal home or brochure",
+        "source": "https://www.luonlineeducation.in/"
+      },
+      "duration": {
+        "value": "Four semesters (two years)",
+        "source": "https://www.luonlineeducation.in/"
+      },
+      "examMode": {
+        "value": "Pen-and-paper semester exam on campus, once per semester",
+        "source": "https://www.luonlineeducation.in/"
+      },
+      "careerSupport": [],
+      "copy": "With six subjects per semester and the same syllabus as the regular MBA, the online MBA runs four semesters over two years. In Semester III, students choose one of three specialisation groups: Financial Management, Marketing or Human Resource."
+    },
+    "BBA": {
+      "pageUrl": "https://www.luonlineeducation.in/Photo/Syllabus/BBA%20Sructure.pdf",
+      "highlights": [
+        {
+          "claim": "Syllabus same as the regular BBA; six subjects per semester.",
+          "excerpt": "The syllabus is same as that of regular programmes.",
+          "source": "https://www.luonlineeducation.in/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": {
+        "value": "Six semesters (three years)",
+        "source": "https://www.luonlineeducation.in/"
+      },
+      "examMode": {
+        "value": "Pen-and-paper semester exam on campus, once per semester",
+        "source": "https://www.luonlineeducation.in/"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "B.Com": {
+      "pageUrl": "https://www.luonlineeducation.in/Photo/Syllabus/B.Com%20Online%20Structure_NEP_2026.pdf",
+      "highlights": [
+        {
+          "claim": "Syllabus same as the regular B.Com; six subjects per semester; a 2026-27 NEP structure is published.",
+          "excerpt": "B.com Course Structure Effective from 2026-2027",
+          "source": "https://www.luonlineeducation.in/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": {
+        "value": "Six semesters (three years)",
+        "source": "https://www.luonlineeducation.in/"
+      },
+      "examMode": {
+        "value": "Pen-and-paper semester exam on campus, once per semester",
+        "source": "https://www.luonlineeducation.in/"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "M.Com": {
+      "pageUrl": "https://www.luonlineeducation.in/Photo/Syllabus/M.Com.%20Online%20course_structure_NEP.pdf",
+      "highlights": [
+        {
+          "claim": "Syllabus same as the regular M.Com; six subjects per semester; a 2026-27 structure is published.",
+          "excerpt": "M.Com course Structure Effective from 2026-2027",
+          "source": "https://www.luonlineeducation.in/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": {
+        "value": "Four semesters (two years)",
+        "source": "https://www.luonlineeducation.in/"
+      },
+      "examMode": {
+        "value": "Pen-and-paper semester exam on campus, once per semester",
+        "source": "https://www.luonlineeducation.in/"
+      },
+      "careerSupport": [],
+      "copy": null
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "examMode",
+      "ours": "Online",
+      "official": "On-campus pen-and-paper semester exam",
+      "source": "https://www.luonlineeducation.in/"
+    },
+    {
+      "field": "officialUrl",
+      "ours": "not set",
+      "official": "https://www.luonlineeducation.in/",
+      "source": "https://www.lkouniv.ac.in/"
+    }
+  ],
+  "notes": "No career, placement or faculty content was found on the portal. The English notice still says the university will 'very soon' apply to UGC for further programmes; this looks like stale text. MBA specialisations come from the prior verify sheet's read of the course-structure PDF, which was not re-read here. NAAC (xlsx A++, CGPA 3.55) and DEB (row 6372, MBA Online) are from audits/verify/university-of-lucknow-online-mba-2026-11-28.md. The portal also runs MA and MSW, which our programs array does not list.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 30,
+  "thin": false,
+  "copy": {
+    "intro": "The University of Lucknow, a state university with a NAAC A++ grade, dates its establishment to late 1920. Its online programmes, run by LUCODE, cover B.Com, BBA, M.Com, MBA, several MA subjects and MSW.",
+    "usps": "The university's main claim is equivalence: online degrees count the same as its regular ones. It aims the programmes at students who cannot join a regular course or attend campus often.",
+    "learning": "Material, PDFs and videos are all online, and mentors answer queries online too. The syllabus matches the regular programmes at six subjects per semester, with one campus visit per semester for the written exam.",
+    "career": null,
+    "faculty": "Smt. Anandiben Patel is Chancellor and Prof. Jai Prakash Saini is Vice-Chancellor. Prof. Piyush Bhargava directs LUCODE, with Prof. Geetika Tandon Kapoor as deputy director."
+  }
+}

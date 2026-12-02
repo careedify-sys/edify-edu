@@ -1,0 +1,403 @@
+{
+  "id": "vivekananda-global-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://vgu.ac.in/",
+  "onlinePortal": "https://onlinevgu.com/",
+  "portalOfficialEvidence": "vgu.ac.in links 'Online MBA' and 'Online MBA-IF' to onlinevgu.com (per audits/verify/vivekananda-global-university-online-mba-2026-11-28.md). The portal names the VGU leadership and the CDOE Director.",
+  "established": {
+    "value": "2012",
+    "source": "https://onlinevgu.com/about"
+  },
+  "type": {
+    "value": "Private University (DEB register); the portal page does not state the type",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Jagatpura, Jaipur",
+    "state": "Rajasthan",
+    "source": "https://onlinevgu.com/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. K. Ram, IPS (Retd.)",
+      "designation": "Chief Patron, VGU",
+      "source": "https://onlinevgu.com/about"
+    },
+    {
+      "name": "Dr. Lalit K. Panwar, IAS (Retd.)",
+      "designation": "Chairperson, VGU",
+      "source": "https://onlinevgu.com/about"
+    },
+    {
+      "name": "Dr. K.R. Bagaria",
+      "designation": "Founder & Vice Chairperson, VGU",
+      "source": "https://onlinevgu.com/about"
+    },
+    {
+      "name": "Prof. (Dr.) D.V.S. Bhagavanulu",
+      "designation": "President, VGU",
+      "source": "https://onlinevgu.com/about"
+    },
+    {
+      "name": "Prof. (Dr.) Baldev Singh",
+      "designation": "Pro President, VGU",
+      "source": "https://onlinevgu.com/about"
+    },
+    {
+      "name": "Dr. Praveen Choudhry",
+      "designation": "Registrar, VGU",
+      "source": "https://onlinevgu.com/about"
+    },
+    {
+      "name": "Dr. Arvind Kumar Singh",
+      "designation": "Director, CDOE, VGU",
+      "source": "https://onlinevgu.com/about"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Priyanka Shandilya",
+      "designation": "",
+      "qualification": "M.Com, M.Phil, Ph.D",
+      "area": "",
+      "programme": "centre",
+      "source": "https://onlinevgu.com/"
+    },
+    {
+      "name": "Dr Mukesh Agnihotri",
+      "designation": "Professor",
+      "qualification": "Ph.D",
+      "area": "",
+      "programme": "centre",
+      "source": "https://onlinevgu.com/"
+    },
+    {
+      "name": "Dr Seema Dayama",
+      "designation": "Associate Professor",
+      "qualification": "Ph.D, NET",
+      "area": "",
+      "programme": "centre",
+      "source": "https://onlinevgu.com/"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Weekend live classes with faculty, including real-time Q&A and doubt clearing.",
+      "excerpt": "Weekend live sessions with faculty, with real-time Q&A and doubt-clearing built in.",
+      "source": "https://onlinevgu.com/about"
+    },
+    {
+      "claim": "Every live session is recorded and available to rewatch.",
+      "excerpt": "Every live session is recorded and stays available to rewatch anytime.",
+      "source": "https://onlinevgu.com/about"
+    },
+    {
+      "claim": "Video lectures with AI-generated summaries and topic breakdowns.",
+      "excerpt": "Structured video modules with AI-generated summaries and topic breakdowns",
+      "source": "https://onlinevgu.com/about"
+    },
+    {
+      "claim": "Auto-graded quizzes and proctored exams.",
+      "excerpt": "Auto-graded quizzes and proctored exams",
+      "source": "https://onlinevgu.com/about"
+    },
+    {
+      "claim": "Peer and faculty discussion boards for every course.",
+      "excerpt": "Peer and faculty discussion boards for every course",
+      "source": "https://onlinevgu.com/about"
+    },
+    {
+      "claim": "Online students come to campus multiple times a year for workshops and labs.",
+      "excerpt": "Step onto campus multiple times a year for workshops, labs",
+      "source": "https://onlinevgu.com/about"
+    },
+    {
+      "claim": "Online students are invited to campus events (fest, workshops, hackathons) at no extra cost.",
+      "excerpt": "Online students are invited to VGU's signature campus events. No extra cost.",
+      "source": "https://onlinevgu.com/"
+    },
+    {
+      "claim": "Two LMS platforms: LMS 1 for BBA and MBA; LMS 2 for BA, BCA, MCA, M.Sc, MA English and MAJMC.",
+      "excerpt": "LMS 1 (BBA, MBA)",
+      "source": "https://onlinevgu.com/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Resume workshops, mock interviews and LinkedIn optimisation sessions throughout the programme.",
+      "excerpt": "Resume workshops, mock interviews, and LinkedIn optimisation sessions",
+      "kind": "service",
+      "source": "https://onlinevgu.com/about"
+    },
+    {
+      "claim": "Hackathons and bootcamps with industry mentors, ending in a pitch to recruiters.",
+      "excerpt": "Build real products in 48 hours with industry mentors, then pitch to recruiters",
+      "kind": "service",
+      "source": "https://onlinevgu.com/"
+    },
+    {
+      "claim": "Homepage headline '50,000 careers changed' in 14 years.",
+      "excerpt": "14 years . 50,000 careers changed.",
+      "kind": "university-claim",
+      "source": "https://onlinevgu.com/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "A Coursera licence is bundled with every programme.",
+      "excerpt": "Every VGU program comes bundled with a full Coursera licence.",
+      "source": "https://onlinevgu.com/"
+    },
+    {
+      "claim": "LinkedIn Learning access is included for the full programme.",
+      "excerpt": "Every VGU program also includes LinkedIn Learning access.",
+      "source": "https://onlinevgu.com/"
+    },
+    {
+      "claim": "No entrance exam, no campus visit for admission; enrol fully online.",
+      "excerpt": "No entrance exam. No campus visit.",
+      "source": "https://onlinevgu.com/"
+    },
+    {
+      "claim": "33,000+ learners across India and 40+ countries.",
+      "excerpt": "trusted by 33,000+ learners across India and 40+ countries",
+      "source": "https://onlinevgu.com/",
+      "kind": "university-claim"
+    },
+    {
+      "claim": "Faculty described as consulting for Fortune 500 companies and publishing research (marketing claim; no names attached).",
+      "excerpt": "Professors who consult for Fortune 500 companies and publish active research",
+      "source": "https://onlinevgu.com/about"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+, CGPA 3.29, first cycle 2022 (portal says 'valid through 2027'). The portal wrongly calls A+ 'the highest NAAC grade'; A++ is higher.",
+      "source": "https://onlinevgu.com/about",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "DEB 2026-27 July Online: MBA and MBA (International Finance)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "AICTE Approved (portal)",
+      "source": "https://onlinevgu.com/about",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "WES",
+      "value": "WES Canada recognised (portal claim)",
+      "source": "https://onlinevgu.com/about",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "AIU",
+      "value": "AIU member (portal claim)",
+      "source": "https://onlinevgu.com/about",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Coursera",
+      "what": "certification",
+      "source": "https://onlinevgu.com/"
+    },
+    {
+      "name": "LinkedIn Learning",
+      "what": "certification",
+      "source": "https://onlinevgu.com/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://onlinevgu.com/programs/online-mba",
+      "highlights": [
+        {
+          "claim": "Choose from 12 specialisations, including MBA-DFAA (Digital Finance and Accounting Analytics), HRM, Finance, Marketing, Digital Marketing, Agri Business and IT Management (list per the prior verify sheet).",
+          "excerpt": "Choose from 12 specialisations",
+          "source": "https://onlinevgu.com/programs/online-mba"
+        },
+        {
+          "claim": "A separate MBA in International Finance is aimed at ACCA, CMA or CFO-track finance professionals.",
+          "excerpt": "For finance pros targeting ACCA, CMA, or CFO roles.",
+          "source": "https://onlinevgu.com/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Any bachelor's degree in any discipline from any recognised university; no entrance exam; no percentage printed",
+        "source": "https://onlinevgu.com/programs/online-mba"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://onlinevgu.com/programs/online-mba"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Learners in the two-year, four-semester online MBA choose from 12 specialisations such as Digital Finance and Accounting Analytics, Agri Business and IT Management. A separate MBA in International Finance targets ACCA, CMA or CFO-track finance professionals."
+    },
+    "MCA": {
+      "pageUrl": "https://onlinevgu.com/programs/online-mca",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Any bachelor's degree, any discipline, from any recognised university; no entrance exam (as printed)",
+        "source": "https://onlinevgu.com/programs/online-mca"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://onlinevgu.com/programs/online-mca"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "BBA": {
+      "pageUrl": "https://onlinevgu.com/programs/online-bba",
+      "highlights": [
+        {
+          "claim": "5 electives: General Management, Digital Marketing, Retail Management, FinTech, AAFT (Accounting Analytics & Financial Technology).",
+          "excerpt": "5 electives: General Management, Digital Marketing, Retail Management, FinTech, AAFT",
+          "source": "https://onlinevgu.com/programs/online-bba"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 pass in any stream from any recognised board",
+        "source": "https://onlinevgu.com/programs/online-bba"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://onlinevgu.com/programs/online-bba"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "BCA": {
+      "pageUrl": "https://onlinevgu.com/programs/online-bca",
+      "highlights": [
+        {
+          "claim": "Full-stack web development skills built into the curriculum.",
+          "excerpt": "including full-stack web development skills built into every outcome",
+          "source": "https://onlinevgu.com/programs/online-bca"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 pass in any stream from any recognised board",
+        "source": "https://onlinevgu.com/programs/online-bca"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters",
+        "source": "https://onlinevgu.com/programs/online-bca"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "BA": {
+      "pageUrl": "https://onlinevgu.com/programs/online-ba",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 pass in any stream from any recognised board",
+        "source": "https://onlinevgu.com/programs/online-ba"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters",
+        "source": "https://onlinevgu.com/programs/online-ba"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "MSc": {
+      "pageUrl": "https://onlinevgu.com/programs/online-msc",
+      "highlights": [
+        {
+          "claim": "M.Sc in Mathematics.",
+          "excerpt": "Master of Science in Mathematics",
+          "source": "https://onlinevgu.com/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": {
+        "value": "2 years",
+        "source": "https://onlinevgu.com/programs/online-msc"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "MA": {
+      "pageUrl": "https://onlinevgu.com/programs/online-ma",
+      "highlights": [
+        {
+          "claim": "MA English; a separate MA in Journalism and Mass Communication (MAJMC) also exists.",
+          "excerpt": "Master of Arts in English",
+          "source": "https://onlinevgu.com/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Any bachelor's degree, any discipline, from any recognised university",
+        "source": "https://onlinevgu.com/programs/online-ma"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://onlinevgu.com/programs/online-ma"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "programDetails.MBA specialisations",
+      "ours": "General Management, Digital Marketing, Retail Management, Fintech, Human Resource Management, Operations Management",
+      "official": "12 MBA specialisations (DFAA, HRM, Finance, Marketing, Digital Marketing, Agri Business, IT Management and others). Our first four match the BBA elective list, which suggests a BBA-to-MBA mix-up",
+      "source": "https://onlinevgu.com/programs/online-bba"
+    },
+    {
+      "field": "MBA eligibility",
+      "ours": "Graduation with 50% marks",
+      "official": "Any bachelor's degree; no percentage printed",
+      "source": "https://onlinevgu.com/programs/online-mba"
+    },
+    {
+      "field": "examMode",
+      "ours": "Online",
+      "official": "Contradictory on the official page (online proctored vs hybrid with on-campus proctors)",
+      "source": "https://onlinevgu.com/programs/online-mba"
+    }
+  ],
+  "notes": "Do not republish the portal's claim that NAAC A+ is 'the highest NAAC grade'; it is false, since A++ is higher. The WES, AIU and NIRF badges are portal claims and were not checked; NIRF gives no rank. The faculty grid has about 20 names without programme mapping, so all are tagged 'centre'. The portal also offers MAJMC and BBA-AAFT, which are not in our programs array. The MCA eligibility ('any bachelor's, any discipline') is recorded as printed; it has no mathematics condition.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 57,
+  "thin": false,
+  "copy": {
+    "intro": "Vivekananda Global University was established in 2012 at Jagatpura, Jaipur, and appears on the UGC-DEB register as a private university. It holds a NAAC A+ grade, and its CDOE runs the online programmes on two LMS platforms.",
+    "usps": "VGU bundles a Coursera licence and LinkedIn Learning access with every programme. Admission needs no entrance exam or campus visit, and the university states it has 33,000+ learners across India and 40+ countries.",
+    "learning": "Live classes happen at weekends, and every session is recorded. Courses add AI-generated video summaries, auto-graded quizzes, proctored exams and discussion boards, and online students come to campus several times a year for workshops and labs.",
+    "career": "VGU runs resume workshops, mock interviews and LinkedIn optimisation sessions throughout the programme. Hackathons and bootcamps with industry mentors end in a pitch to recruiters, and the university states it has changed 50,000 careers in 14 years.",
+    "faculty": "Prof. (Dr.) D.V.S. Bhagavanulu is President of VGU and Dr. Arvind Kumar Singh directs its CDOE. The online faculty includes Dr Mukesh Agnihotri, a professor, and Dr Seema Dayama, an associate professor."
+  }
+}

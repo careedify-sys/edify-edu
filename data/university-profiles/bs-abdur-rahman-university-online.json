@@ -1,0 +1,229 @@
+{
+  "id": "bs-abdur-rahman-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://crescent.education/",
+  "onlinePortal": "https://online.crescent-institute.edu.in/",
+  "portalOfficialEvidence": "crescent.education links 'ONLINE EDUCATION' to online.crescent-institute.edu.in (per audits/verify/bs-abdur-rahman-university-online-mba-2026-11-28.md); portal email domain is crescent.education.",
+  "established": {
+    "value": "1984",
+    "source": "https://online.crescent-institute.edu.in/"
+  },
+  "type": {
+    "value": "Deemed (Institute of Science and Technology; type wording not printed on portal pages read)",
+    "source": "https://online.crescent-institute.edu.in/"
+  },
+  "campus": {
+    "city": "Vandalur, Chennai",
+    "state": "Tamil Nadu",
+    "source": "https://online.crescent-institute.edu.in/"
+  },
+  "leadership": [
+    {
+      "name": "Alhaj Dr. B.S. Abdur Rahman",
+      "designation": "Founder",
+      "source": "https://online.crescent-institute.edu.in/visionary-team"
+    },
+    {
+      "name": "Mr. BSA Arif Buhary Rahman",
+      "designation": "President",
+      "source": "https://online.crescent-institute.edu.in/visionary-team"
+    },
+    {
+      "name": "Mrs. Qurrath Jameela",
+      "designation": "Chancellor",
+      "source": "https://online.crescent-institute.edu.in/visionary-team"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. S.K.G. Ganesh",
+      "designation": "HoD",
+      "qualification": "Not printed",
+      "area": "Management Studies",
+      "programme": "MBA",
+      "source": "https://online.crescent-institute.edu.in/mba-people"
+    },
+    {
+      "name": "Dr. V. Agalya",
+      "designation": "Assistant Professor, Programme Coordinator",
+      "qualification": "Not printed",
+      "area": "Management Studies",
+      "programme": "MBA",
+      "source": "https://online.crescent-institute.edu.in/mba-people"
+    },
+    {
+      "name": "Dr. S. Thowseaf",
+      "designation": "Assistant Professor",
+      "qualification": "Not printed",
+      "area": "Management Studies",
+      "programme": "MBA",
+      "source": "https://online.crescent-institute.edu.in/mba-people"
+    },
+    {
+      "name": "Dr. Sharmila Sankar",
+      "designation": "Dean",
+      "qualification": "Not printed",
+      "area": "Computer Applications",
+      "programme": "MCA",
+      "source": "https://online.crescent-institute.edu.in/mca-people"
+    },
+    {
+      "name": "Dr. M. Syed Masood",
+      "designation": "Not printed",
+      "qualification": "Not printed",
+      "area": "Computer Applications",
+      "programme": "MCA",
+      "source": "https://online.crescent-institute.edu.in/mca-people"
+    },
+    {
+      "name": "Dr. E. Jeslin Renjith",
+      "designation": "Not printed",
+      "qualification": "Not printed",
+      "area": "Computer Applications",
+      "programme": "MCA",
+      "source": "https://online.crescent-institute.edu.in/mca-people"
+    },
+    {
+      "name": "Dr. P. Maheswari",
+      "designation": "Not printed",
+      "qualification": "Not printed",
+      "area": "Computer Applications",
+      "programme": "MCA",
+      "source": "https://online.crescent-institute.edu.in/mca-people"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Interactive session with faculty every working day, 6:30 to 8:30 PM IST.",
+      "excerpt": "every working day the online learners will have an interactive session",
+      "source": "https://online.crescent-institute.edu.in/faq"
+    },
+    {
+      "claim": "Self-learning material is provided, so no books need to be bought, plus interactive video lectures.",
+      "excerpt": "you don't need to buy any books",
+      "source": "https://online.crescent-institute.edu.in/faq"
+    },
+    {
+      "claim": "Curriculum and syllabus match the regular MBA, delivered online.",
+      "excerpt": "similar to our regular MBA programme",
+      "source": "https://online.crescent-institute.edu.in/mba"
+    },
+    {
+      "claim": "Teaching-learning environment with LMS support.",
+      "excerpt": "Excellent teaching-learning environment along with LMS support.",
+      "source": "https://online.crescent-institute.edu.in/mba"
+    },
+    {
+      "claim": "Admissions twice a year, June and January.",
+      "excerpt": "The registration process happens two times a year",
+      "source": "https://online.crescent-institute.edu.in/faq"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Offers 55 programmes grouped under 12 schools.",
+      "excerpt": "With 55 programmes, grouped under 12 different Schools",
+      "source": "https://online.crescent-institute.edu.in/"
+    },
+    {
+      "claim": "Online MBA and MCA are stated as AICTE approved and UGC entitled.",
+      "excerpt": "approved by the All India Council of Technical Education (AICTE) and UGC Entitled",
+      "source": "https://online.crescent-institute.edu.in/mba"
+    },
+    {
+      "claim": "MBA offers electives in all functional areas with a dual specialisation option.",
+      "excerpt": "option for dual specialization",
+      "source": "https://online.crescent-institute.edu.in/mba"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "UGC entitled; online MBA on DEB register 2026-27",
+      "source": "https://online.crescent-institute.edu.in/mba",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "OL programmes approved by AICTE (portal claim; AICTE NOC linked)",
+      "source": "https://online.crescent-institute.edu.in/mba",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://online.crescent-institute.edu.in/mba",
+      "highlights": [
+        {
+          "claim": "Two-year online MBA in semester pattern, built under UGC OL Regulations 2020.",
+          "excerpt": "Offers 2 year OL MBA programme with semester pattern.",
+          "source": "https://online.crescent-institute.edu.in/mba"
+        },
+        {
+          "claim": "Admission on UG marks plus the CSBAT test; valid CAT, MAT, XAT or TANCET scores exempt applicants.",
+          "excerpt": "exempted from appearing CSBAT",
+          "source": "https://online.crescent-institute.edu.in/mba"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Any bachelor's degree (minimum 3 years) with minimum CGPA 5.0 / 50%",
+        "source": "https://online.crescent-institute.edu.in/mba"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://online.crescent-institute.edu.in/faq"
+      },
+      "examMode": {
+        "value": "Online through the LMS",
+        "source": "https://online.crescent-institute.edu.in/faq"
+      },
+      "careerSupport": [],
+      "copy": "Under the UGC OL Regulations 2020, the online MBA runs for two years in a semester pattern. Admission uses UG marks and the CSBAT test, though a valid CAT, MAT, XAT or TANCET score exempts you from it. Exams are held online through the LMS."
+    },
+    "MCA": {
+      "pageUrl": "https://online.crescent-institute.edu.in/mca",
+      "highlights": [
+        {
+          "claim": "Department of Computer Applications has offered MCA since 1994; online MCA is two years, semester pattern.",
+          "excerpt": "offers Master of Computer Applications (MCA) since 1994",
+          "source": "https://online.crescent-institute.edu.in/mca"
+        },
+        {
+          "claim": "Admission on UG marks plus the CPGEE test; valid TANCET scores exempt applicants.",
+          "excerpt": "exempted from appearing CPGEE",
+          "source": "https://online.crescent-institute.edu.in/mca"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "UG in Computer Applications, CS or Engineering; or UG in Maths, Physics, Chemistry, or Commerce with Maths at graduation or 12th; minimum CGPA 5.0 / 50%",
+        "source": "https://online.crescent-institute.edu.in/mca"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://online.crescent-institute.edu.in/mca"
+      },
+      "examMode": {
+        "value": "Online through the LMS",
+        "source": "https://online.crescent-institute.edu.in/faq"
+      },
+      "careerSupport": [],
+      "copy": "The Department of Computer Applications has offered the MCA since 1994, and the online version takes two years in semesters. Applicants sit the CPGEE test unless they hold a valid TANCET score. Exams run online through the LMS."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [],
+  "notes": "No placement or career service is described by the CDOE; only a student testimonial mentions placement support, which is not a university claim and was not recorded. The portal also offers BA Islamic Studies online, not in our programs array. NAAC cross-check: audits/naac-audit-2026-11-19.md r381, A+ cycle 2, 08-02-2021, POSSIBLY LAPSED (declared more than 5 years ago, no newer cycle found); our site shows A+. Fees seen but not recorded. Review 2026-11-28: learning.3 reworded to drop the headquarters computer-lab detail (campus facility).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 25,
+  "copy": {
+    "intro": "Set up in 1984 in Vandalur, Chennai, B.S. Abdur Rahman is a deemed institution of science and technology. Its online MBA and MCA run on an LMS, and self-learning material is provided, so learners don't need to buy books.",
+    "usps": "The institution offers 55 programmes across 12 schools. Its online MBA has electives in all functional areas, with an option for dual specialisation.",
+    "learning": "Teaching follows a fixed evening slot, with a two-hour interactive session from 6:30 to 8:30 PM IST on working days. The university says the online MBA syllabus is similar to its regular MBA.",
+    "career": null,
+    "faculty": "Dr. S.K.G. Ganesh heads Management Studies for the MBA, and Dr. Sharmila Sankar is Dean for Computer Applications."
+  }
+}

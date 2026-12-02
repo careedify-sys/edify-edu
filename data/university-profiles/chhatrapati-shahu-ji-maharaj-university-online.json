@@ -1,0 +1,260 @@
+{
+  "id": "chhatrapati-shahu-ji-maharaj-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://csjmu.ac.in/",
+  "onlinePortal": "https://csjmu.ac.in/decode/",
+  "portalOfficialEvidence": "The CDOE (D-CODE) portal sits on the university's own domain csjmu.ac.in. The footer says only csjmu.ac.in and kanpuruniversity.org are official.",
+  "established": {
+    "value": "1966",
+    "source": "https://csjmu.ac.in/"
+  },
+  "type": {
+    "value": "State University (UGC Category-I, per the university's PPR header)",
+    "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf"
+  },
+  "campus": {
+    "city": "Kalyanpur, Kanpur",
+    "state": "Uttar Pradesh",
+    "source": "https://csjmu.ac.in/decode/"
+  },
+  "leadership": [
+    {
+      "name": "Smt. Anandiben Patel",
+      "designation": "Chancellor",
+      "source": "https://csjmu.ac.in/decode/"
+    },
+    {
+      "name": "Prof. Vinay Kumar Pathak",
+      "designation": "Vice Chancellor",
+      "source": "https://csjmu.ac.in/decode/"
+    },
+    {
+      "name": "Dr. S.K. Dwivedi",
+      "designation": "Director, Centre for Distance and Online Education (CDOE)",
+      "source": "https://csjmu.ac.in/decode/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "The PPR provides one programme coordinator, one course coordinator and one course mentor per batch of 50 students.",
+      "excerpt": "1-Programme Coordinator, 1- Course Coordinator, 1-Course Mentor per batch of 50 students",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf"
+    },
+    {
+      "claim": "Self-learning material is developed in print, with audio-visual material supplementing it.",
+      "excerpt": "Self-Learning Materials (SLM), in print media, shall be developed.",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf"
+    },
+    {
+      "claim": "The PPR describes learner resources such as multimedia content, online lectures, discussion forums and interactive simulations.",
+      "excerpt": "multimedia content, online lectures, discussion forums, and interactive simulations",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf"
+    },
+    {
+      "claim": "Assessment is split between continuous internal assessment (projects and assignments) and an end-semester examination.",
+      "excerpt": "continuous internal assessment (CIA) through projects and assignment",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf"
+    },
+    {
+      "claim": "The CDOE portal links learners to the National Digital Library, the U.P. Digital Library and a question bank.",
+      "excerpt": "National Digital Library / U.P. Digital Library",
+      "source": "https://csjmu.ac.in/decode/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Student support covers advice before, during and after admission, academic advising schedules, and help with registration and examination queries. No placement service is described.",
+      "excerpt": "Advice before admission, during admission, and after admission.",
+      "kind": "service",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "The MBA PPR cites highly qualified faculty who bring professional experience into the classroom.",
+      "excerpt": "Highly qualified faculty who bring professional experience into the classroom.",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf"
+    },
+    {
+      "claim": "The centre offers both ODL and Online (OL) modes, with separate UGC-DEB permission letters published for each.",
+      "excerpt": "UGC-DEB Permission Letter- Online Mode",
+      "source": "https://csjmu.ac.in/decode/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC Category-I",
+      "value": "UGC Category-I University (PPR header)",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "UGC-DEB Permission Letter for Online Mode published on the CDOE portal; DEB register lists the MBA Online(OL) 2026-27 (see audits/verify/chhatrapati-shahu-ji-maharaj-university-online-mba-2026-11-28.md)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf",
+      "highlights": [
+        {
+          "claim": "The final semester includes a dissertation based on industrial training (18 credits).",
+          "excerpt": "Dissertation based on Industrial Training",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf"
+        },
+        {
+          "claim": "Semester I includes an industrial training component and Semester II a survey project.",
+          "excerpt": "Industrial Training",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester I core: Principles and Practices of Management, Financial and Management Accounting, Organizational Behaviour, Managerial Economics and Environment, Quantitative Techniques.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf"
+        },
+        {
+          "claim": "Semester II core includes Financial Management, Fundamentals of Marketing, Management of Human Resources and Operations Management.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf"
+        },
+        {
+          "claim": "Semester III core: Managing Innovation and Entrepreneurship; Business Ethics and Corporate Governance; specialisation courses in finance (e.g. SAPM, International Financial Management), marketing (e.g. Digital Marketing, Consumer Behaviour) and HR.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduation from a recognised university or AIU-recognised equivalent, in any discipline, with minimum 50% marks",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf"
+      },
+      "examMode": {
+        "value": "End-semester evaluation through online examination, plus continuous internal assessment",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MBA%20OL.pdf"
+      },
+      "careerSupport": [],
+      "copy": "The two-year MBA puts industrial training into Semester I and a survey project into Semester II. Semester III adds specialisation courses in finance, marketing and HR, and the final semester ends with an 18-credit dissertation based on industrial training. End-semester exams are held online."
+    },
+    "MCA": {
+      "pageUrl": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Relevant undergraduate programme from a recognised university; Mathematics at 10+2 and/or graduation level",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+      },
+      "examMode": {
+        "value": "End-semester evaluation through offline examination, plus continuous internal assessment",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 from a recognised board or AIU-recognised equivalent, any discipline",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
+      },
+      "examMode": {
+        "value": "End-semester evaluation through offline examination, plus continuous internal assessment",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 with Mathematics from a recognised board",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf"
+      },
+      "examMode": {
+        "value": "End-semester evaluation through offline examination, plus continuous internal assessment",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf"
+      },
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 from a recognised board or AIU-recognised equivalent, any discipline",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
+      },
+      "examMode": {
+        "value": "End-semester evaluation through offline examination, plus continuous internal assessment",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20B.Com%20OL.pdf"
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf"
+      },
+      "examMode": {
+        "value": "End-semester evaluation through offline examination, plus continuous internal assessment",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20M.Com%20OL.pdf"
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "examMode (non-MBA programmes)",
+      "ours": "'Online' (university-level examMode)",
+      "official": "PPRs for MCA, BBA, BCA, B.Com and M.Com say end-semester evaluation is through offline examination; only the MBA PPR says online",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BBA%20OL.pdf"
+    }
+  ],
+  "notes": "Source is the Programme Project Reports (PPRs) for the Online (OL) mode, linked from https://csjmu.ac.in/decode/program-project-report-of-ol/. PPRs are regulatory documents, not marketing pages, so USP and career content is thin. No faculty list or placement figures found. The M.Com PPR's admission line reads 10+2, likely a template copy error.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 19,
+  "copy": {
+    "intro": "Chhatrapati Shahu Ji Maharaj University dates to 1966 and is a state university in Kalyanpur, Kanpur, with NAAC A++. Its Centre for Distance and Online Education runs both ODL and online modes. Self-learning material comes in print, with audio-visual content alongside.",
+    "usps": "The MBA programme report cites faculty with professional experience. The centre also publishes separate UGC-DEB permission letters for its ODL and online modes.",
+    "learning": "Each batch of 50 students gets a programme coordinator, a course coordinator and a course mentor. Grades combine internal assessment through projects and assignments with an end-semester exam.",
+    "career": null,
+    "faculty": "Prof. Vinay Kumar Pathak is Vice Chancellor, and Dr. S.K. Dwivedi directs the CDOE."
+  }
+}

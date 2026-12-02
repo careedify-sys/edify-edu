@@ -1,0 +1,137 @@
+{
+  "id": "alagappa-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.alagappauniversity.ac.in/",
+  "onlinePortal": "http://ws.alagappauniversity.ac.in/CDOE/OL",
+  "portalOfficialEvidence": "Subdomain of alagappauniversity.ac.in, linked from the university home page as CDOE OL. Related official subdomains: online.alagappauniversity.ac.in (ALUOP study-material login) and mis.alagappauniversity.ac.in/online_programme (online exam system).",
+  "established": {
+    "value": "1985, by an Act of the Tamil Nadu State Legislature",
+    "source": "http://ws.alagappauniversity.ac.in/CDOE/About_University?Mode=2"
+  },
+  "type": {
+    "value": "State University",
+    "source": "https://www.alagappauniversity.ac.in/"
+  },
+  "campus": {
+    "city": "Karaikudi (Sivaganga District)",
+    "state": "Tamil Nadu",
+    "source": "http://ws.alagappauniversity.ac.in/CDOE/About_University?Mode=2"
+  },
+  "leadership": [
+    {
+      "name": "Prof. J. Jeyakanthan",
+      "designation": "Vice-Chancellor (Officiating)",
+      "source": "http://ws.alagappauniversity.ac.in/CDOE/Authorities?Page=2@3"
+    },
+    {
+      "name": "Dr. E. Kannapiran",
+      "designation": "Director, CDOE",
+      "source": "http://ws.alagappauniversity.ac.in/CDOE/Authorities?Page=2@5"
+    },
+    {
+      "name": "Dr. P. Eswaran",
+      "designation": "Deputy Director, CDOE",
+      "source": "http://ws.alagappauniversity.ac.in/CDOE/Authorities?Page=2@6"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "CDOE runs both Open & Distance Learning and Online Learning wings, renamed from DDE under UGC-DEB Regulations 2020.",
+      "excerpt": "both Open & Distance Learning (ODL) and Online Learning (OL) wings are in operation",
+      "source": "http://ws.alagappauniversity.ac.in/CDOE/OL"
+    },
+    {
+      "claim": "Students view and download current-semester study materials on the ALU Online Platform (ALUOP).",
+      "excerpt": "Select Study Materials _ Current Semester Menu to View/Download Study Materials",
+      "source": "https://online.alagappauniversity.ac.in/"
+    },
+    {
+      "claim": "A CDOE mobile app (APK) is offered for download.",
+      "excerpt": "Click Here to Download APK",
+      "source": "http://ws.alagappauniversity.ac.in/CDOE/OL"
+    },
+    {
+      "claim": "Online programme examinations are held online, with a December 2026 exam notification issued by the Controller of Examinations.",
+      "excerpt": "ONLINE PROGRAMME EXAMINATIONS",
+      "source": "https://www.alagappauniversity.ac.in/docs/Admission_notification/online_noti_dec_2026.pdf"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "3 UG and 5 PG online programmes were offered in the July 2023 session.",
+      "excerpt": "3 UG and 5 PG programmes were offered in July 2023 session.",
+      "source": "http://ws.alagappauniversity.ac.in/CDOE/OL"
+    },
+    {
+      "claim": "Graded Category-I University by MHRD-UGC.",
+      "excerpt": "Graded as Category - I University by MHRD - UGC",
+      "source": "http://ws.alagappauniversity.ac.in/CDOE/OL"
+    },
+    {
+      "claim": "420-acre campus at Karaikudi; 44 departments and 44 affiliated colleges.",
+      "excerpt": "situated at Karaikudi (in 420 acre lush green campus)",
+      "source": "http://ws.alagappauniversity.ac.in/CDOE/About_University?Mode=2"
+    },
+    {
+      "claim": "Rooted in institutions founded in the 1950s by Padma Bhushan Dr. RM. Alagappa Chettiar.",
+      "excerpt": "founded during 1950`s by the Padma Bhushan Dr.RM.Alagappa Chettiar",
+      "source": "http://ws.alagappauniversity.ac.in/CDOE/About_University?Mode=2"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++ Grade (CGPA 3.59), Fourth Cycle, under dual mode",
+      "source": "http://ws.alagappauniversity.ac.in/CDOE/OL",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC Category-I",
+      "value": "Graded as Category-I University by MHRD-UGC",
+      "source": "http://ws.alagappauniversity.ac.in/CDOE/OL",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "B.Com": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND (Programme Offered and Eligibility pages did not render content in http or Obscura reads)",
+        "source": "http://ws.alagappauniversity.ac.in/CDOE/OL"
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "examMode": {
+        "value": "Online examinations (portal-wide December 2026 notification; no B.Com-specific detail)",
+        "source": "https://www.alagappauniversity.ac.in/docs/Admission_notification/online_noti_dec_2026.pdf"
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "city",
+      "ours": "city ''",
+      "official": "Karaikudi",
+      "source": "http://ws.alagappauniversity.ac.in/CDOE/About_University?Mode=2"
+    }
+  ],
+  "notes": "The CDOE site is a JavaScript app. Learners Corner, Programme Offered, Eligibility, FAQs and PPR pages rendered only the menu, so the online B.Com could not be confirmed or described from the portal. DEB register not checked for a B.Com Online row. The CDOE About page is stale: it says NAAC A+ (CGPA 3.64, 3rd cycle) while the portal header says A++ (CGPA 3.59, 4th cycle). The NAAC list matches the header: A++, cycle 4, 3.59, 13-02-2025, per audits/naac-audit-2026-11-19.md. The Chancellor page heading says Governor of Tamil Nadu but the bio describes the Governor of Kerala, so the Chancellor entry was left out. No faculty names, learning-model detail or career services found. Fees out of scope.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 13,
+  "copy": {
+    "intro": "Alagappa University was set up in 1985 by an Act of the Tamil Nadu State Legislature and sits on a 420-acre campus in Karaikudi. It is a state university with NAAC A++ accreditation from its fourth cycle. Its CDOE runs separate wings for Open & Distance Learning and Online Learning.",
+    "usps": "Alagappa traces its roots to institutions that Padma Bhushan Dr. RM. Alagappa Chettiar founded in the 1950s. Today it has 44 departments and 44 affiliated colleges.",
+    "learning": "Study material sits on the ALU Online Platform (ALUOP), where learners view and download the current semester's content. Exams for online programmes are held online too.",
+    "career": null,
+    "faculty": "Prof. J. Jeyakanthan is Vice-Chancellor (Officiating), and Dr. E. Kannapiran and Dr. P. Eswaran lead the CDOE as Director and Deputy Director."
+  }
+}

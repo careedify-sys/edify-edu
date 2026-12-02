@@ -1,0 +1,136 @@
+{
+  "id": "subharti-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://subharti.org/",
+  "onlinePortal": "https://subhartionline.in/",
+  "portalOfficialEvidence": "subharti.org links to subhartionline.in twice ('SUBHARTI ONLINE LEARNING (OL PROGRAMS)' and 'Subharti Online Learning'), per audits/verify/subharti-university-online-mba-2026-11-28.md; the portal hosts the university's DEB/UGC compliance, CIQA and OL approval documents and the SVSU address in Meerut.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Private University (DEB register)",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Meerut (Subhartipuram, NH-58)",
+    "state": "Uttar Pradesh",
+    "source": "https://subhartionline.in/"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Live and recorded classes with interactive e-learning resources.",
+      "excerpt": "Interactive e-Learning Resources – live & recorded classes",
+      "source": "https://subhartionline.in/"
+    },
+    {
+      "claim": "Flexible online modules with case studies, projects and interactive learning.",
+      "excerpt": "Case studies, projects, and interactive learning",
+      "source": "https://subhartionline.in/"
+    },
+    {
+      "claim": "Student support through email and helplines.",
+      "excerpt": "Dedicated Student Support through email & helplines",
+      "source": "https://subhartionline.in/"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Experienced faculty and mentors (no names published).",
+      "excerpt": "Experienced Faculty & Mentors",
+      "source": "https://subhartionline.in/"
+    },
+    {
+      "claim": "The university says it ranks among the top 10% of universities in THE Impact Rankings 2026.",
+      "excerpt": "Ranked among the top 10% universities",
+      "source": "https://subharti.org/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27: MBA (General), MA (Buddhist Studies)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "NAAC 'A' Accredited",
+      "source": "https://subharti.org/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "THE Impact Rankings",
+      "value": "Top 10% (THE Impact Rankings 2026, university claim)",
+      "source": "https://subharti.org/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://subhartionline.in/",
+      "highlights": [
+        {
+          "claim": "Official title is 'Master of Business Administration (General) Online', aimed at future leaders, managers and entrepreneurs.",
+          "excerpt": "Master of Business Administration (General) Online",
+          "source": "https://subhartionline.in/"
+        },
+        {
+          "claim": "Recorded and live lectures by faculty.",
+          "excerpt": "Access to recorded & live lectures by expert faculty",
+          "source": "https://subhartionline.in/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Evaluation scheme published as a PDF (MBA EVALUATION SCHEME (OL) 2025-26).",
+          "source": "https://subhartionline.in/mba-syllabus.php"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduation in any discipline from a recognised university",
+        "source": "https://subhartionline.in/"
+      },
+      "duration": {
+        "value": "2 Years (4 Semesters)",
+        "source": "https://subhartionline.in/"
+      },
+      "examMode": {
+        "value": "Semester theory exam schedules published (Dec 2026); mode (home-proctored or centre) not stated",
+        "source": "https://subhartionline.in/examination-schedule.php"
+      },
+      "careerSupport": [],
+      "copy": "Officially titled Master of Business Administration (General) Online, this MBA (General) is a two-year, four-semester programme. The university aims it at future leaders, managers and entrepreneurs, and faculty deliver both recorded and live lectures. Its 2025-26 evaluation scheme is published as a PDF."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "MBA programme name / specs (lib/data.ts)",
+      "ours": "'MBA' with specialisation list",
+      "official": "Master of Business Administration (General) Online; DEB register MBA - (GENERAL) only",
+      "source": "https://subhartionline.in/"
+    },
+    {
+      "field": "examMode (lib/data.ts)",
+      "ours": "Online",
+      "official": "Mode not stated",
+      "source": "https://subhartionline.in/examination-schedule.php"
+    }
+  ],
+  "notes": "subhartionline.in/program.php is an unfinished template: it shows placeholder text ('Digital marketing demo', 'Subtotal: $224', 'eduna@gmail.com3', '32/Jenin, London'). Use only the homepage programme cards. The portal also offers MA Buddhist Studies (DEB-listed, not in lib/data.ts). No faculty names, placement service or partners published. Homepage banner 'Last date for online admission 13 th October 2026' is past. NAAC A matches naac.gov.in r466 (A, cycle 2, 3.22, 10-08-2022).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 15,
+  "thin": false,
+  "copy": {
+    "intro": "Subharti University is a private university at Subhartipuram on NH-58 in Meerut, Uttar Pradesh, with NAAC 'A' accreditation. Its 2026-27 UGC-DEB online listing covers an MBA (General) and an MA in Buddhist Studies.",
+    "usps": null,
+    "learning": "Students get live and recorded classes, with modules built around case studies and projects. Support comes through email and helplines, and the portal links its own LMS.",
+    "career": null,
+    "faculty": null
+  }
+}

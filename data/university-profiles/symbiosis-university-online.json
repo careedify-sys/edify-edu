@@ -1,0 +1,368 @@
+{
+  "id": "symbiosis-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://siu.edu.in/",
+  "onlinePortal": "https://ssodl.edu.in/",
+  "portalOfficialEvidence": "ssodl.edu.in is the university's own CDOE site (Notification No.1265 names SSODL as the Centre for Distance and Online Education of SIU), carries a 'Visit SIU Website' link and the SIU Lavale campus address, and hosts SIU's UGC and AICTE approval documents. It is lib/data.ts officialUrl.",
+  "established": {
+    "value": "1971 (Symbiosis founded by Prof. Dr. S.B. Mujumdar)",
+    "source": "https://ssodl.edu.in/about-organization"
+  },
+  "type": {
+    "value": "Deemed University (Symbiosis International (Deemed University)); UGC Category-I",
+    "source": "https://ssodl.edu.in/about-organization"
+  },
+  "campus": {
+    "city": "Pune (Lavale, Taluka Mulshi)",
+    "state": "Maharashtra",
+    "source": "https://ssodl.edu.in/master-of-business-administration"
+  },
+  "leadership": [
+    {
+      "name": "Prof. Dr. S. B. Mujumdar",
+      "designation": "Founder and President, Symbiosis",
+      "source": "https://ssodl.edu.in/about-leadership"
+    },
+    {
+      "name": "Dr. Vidya Yeravdekar",
+      "designation": "Principal Director, Symbiosis; Chancellor, SIU",
+      "source": "https://ssodl.edu.in/about-leadership"
+    },
+    {
+      "name": "Dr. Rajiv Yeravdekar",
+      "designation": "Provost, Faculty of Medical & Health Sciences, SIU",
+      "source": "https://ssodl.edu.in/about-leadership"
+    },
+    {
+      "name": "Dr. Ramakrishnan Raman",
+      "designation": "Vice Chancellor, SIU",
+      "source": "https://ssodl.edu.in/about-leadership"
+    },
+    {
+      "name": "Dr. Parimala Veluvali",
+      "designation": "Director, SSODL",
+      "source": "https://ssodl.edu.in/about-leadership"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. G.M. Jayaseelan",
+      "designation": "Deputy Director",
+      "qualification": "PhD (Management), MPhil, MBA",
+      "area": "Marketing and International Business, Business Strategy, Entrepreneurship",
+      "programme": "MBA",
+      "source": "https://ssodl.edu.in/course-coordinators"
+    },
+    {
+      "name": "Dr. Parimala Veluvali",
+      "designation": "Director, SSODL",
+      "qualification": "M.A, FCS, PhD (Law)",
+      "area": "Legal Aspects of Business & Corporate Governance",
+      "programme": "MBA",
+      "source": "https://ssodl.edu.in/course-coordinators"
+    },
+    {
+      "name": "Mayuresh Godse",
+      "designation": "Professor of Practice",
+      "qualification": "BA, MMS, Singapore Certified Management Consultant",
+      "area": "Digital Marketing and Marketing Management",
+      "programme": "MBA",
+      "source": "https://ssodl.edu.in/course-coordinators"
+    },
+    {
+      "name": "Dr. Shradha Gupta",
+      "designation": "Assistant Professor",
+      "qualification": "M.Com, NET & SET, PhD (Commerce)",
+      "area": "Accounting and Finance",
+      "programme": "MBA",
+      "source": "https://ssodl.edu.in/course-coordinators"
+    },
+    {
+      "name": "Dr. Soumya Soni",
+      "designation": "",
+      "qualification": "PhD (Management), MPhil, MCom",
+      "area": "Marketing, Consumer Behaviour & Insights, Service Marketing",
+      "programme": "MBA",
+      "source": "https://ssodl.edu.in/course-coordinators"
+    },
+    {
+      "name": "Dr. Sneha Kumari",
+      "designation": "Programme Coordinator and Assistant Professor",
+      "qualification": "PhD (Biotech), M.Sc.",
+      "area": "Research Methodology, Hospital and Healthcare",
+      "programme": "MBA",
+      "source": "https://ssodl.edu.in/course-coordinators"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live teacher-student lectures and interaction.",
+      "excerpt": "Live Teacher - student lectures & interactions",
+      "source": "https://ssodl.edu.in/master-of-business-administration"
+    },
+    {
+      "claim": "Recorded sessions allow self-paced learning.",
+      "excerpt": "Access to recorded sessions- learn at your own pace",
+      "source": "https://ssodl.edu.in/master-of-business-administration"
+    },
+    {
+      "claim": "Peer-to-peer doubt-solving sessions.",
+      "excerpt": "Peer-to-peer doubt sharing & solving sessions",
+      "source": "https://ssodl.edu.in/master-of-business-administration"
+    },
+    {
+      "claim": "Curriculum developed by experts from Symbiosis institutes.",
+      "excerpt": "Curriculum developed by experts from top 10 Symbiosis Institutes",
+      "source": "https://ssodl.edu.in/master-of-business-administration"
+    },
+    {
+      "claim": "100% online programmes; no campus visit required.",
+      "excerpt": "100% Online Programmes- No campus visit required",
+      "source": "https://ssodl.edu.in/master-of-business-administration"
+    },
+    {
+      "claim": "Interactive learning, case studies and management development modules in the MBA.",
+      "excerpt": "interactive learning, case studies, and management development modules",
+      "source": "https://ssodl.edu.in/master-of-business-administration"
+    },
+    {
+      "claim": "Student support tools include an 'SSODL Student Buddy', guest sessions and webinars, and student clubs.",
+      "excerpt": "SSODL Student Buddy",
+      "source": "https://ssodl.edu.in/about-organization"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Talent Connect Club: student-driven networking and industry-engagement platform linking learners with industry professionals, recruiters, employers and alumni. It is a club, not a placement cell.",
+      "excerpt": "student-driven professional networking and industry engagement initiative",
+      "kind": "service",
+      "source": "https://ssodl.edu.in/talent-connect"
+    },
+    {
+      "claim": "Alumni Connect section for graduates.",
+      "excerpt": "Alumni Connect",
+      "kind": "service",
+      "source": "https://ssodl.edu.in/alumni-connect"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "SIU holds UGC Category-I status and NAAC 'A++'.",
+      "excerpt": "awarded the Category-I status by UGC, and an 'A++' grade by NAAC",
+      "source": "https://ssodl.edu.in/about-organization"
+    },
+    {
+      "claim": "MBA offers a wide specialization set including Agri Operations, FinTech, ESG & Sustainability and Hospital and Health Care Management.",
+      "excerpt": "List of specializations offered",
+      "source": "https://ssodl.edu.in/master-of-business-administration"
+    },
+    {
+      "claim": "MBA core includes AI and ML for Business Management and Generative AI use cases.",
+      "excerpt": "AI and ML for Business Management",
+      "source": "https://ssodl.edu.in/master-of-business-administration"
+    },
+    {
+      "claim": "Programmes aimed at working professionals in management, computer studies, humanities and healthcare.",
+      "excerpt": "designed especially for working professionals",
+      "source": "https://ssodl.edu.in/about-organization"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27 under 'SYMBIOSIS International': MBA, BBA, BCA, B.Sc (Hons) Economics, M.Sc Data Science, M.Sc Computer Applications, M.Sc Economics, M.Sc Applied Statistics, MA Mass Communication, MA International Studies",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A++ (Symbiosis International (Deemed University))",
+      "source": "https://ssodl.edu.in/about-organization",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "AICTE approval documents for MBA, BBA and BCA (AY 24-25 and 25-26) listed",
+      "source": "https://ssodl.edu.in/about-organization",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "NIRF",
+      "value": "32nd, Universities category, NIRF 2023 (as printed; older edition)",
+      "source": "https://ssodl.edu.in/about-organization",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "UGC Category-I",
+      "value": "Category-I status by UGC",
+      "source": "https://ssodl.edu.in/about-organization",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://ssodl.edu.in/master-of-business-administration",
+      "highlights": [
+        {
+          "claim": "Specializations include HRM, Logistics & Supply Chain, Agri Operations, International Business, Hospital and Health Care, Finance, Marketing, Operations, Business Analytics, FinTech and ESG & Sustainability (one chosen).",
+          "excerpt": "Choose Any one Specialization",
+          "source": "https://ssodl.edu.in/master-of-business-administration"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "July 2026 batch core includes Legal Aspects of Business, HRM, Enterprise Risk Management, Organizational Behaviour, Generative AI and use cases, Consumer Behaviour, Corporate Governance and Ethics, Crisis Management, and AI and ML for Business Management.",
+          "source": "https://ssodl.edu.in/master-of-business-administration"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduate from any recognised university / INI with minimum 50% (45% SC/ST); selection on eligibility and documents",
+        "source": "https://ssodl.edu.in/master-of-business-administration"
+      },
+      "duration": {
+        "value": "24 months (Online), semester pattern",
+        "source": "https://ssodl.edu.in/master-of-business-administration"
+      },
+      "examMode": {
+        "value": "30% internal and 70% external university examination; homepage says online assessments as per UGC guidelines, no campus visit",
+        "source": "https://ssodl.edu.in/master-of-business-administration"
+      },
+      "careerSupport": [],
+      "copy": "It takes 24 months to finish the online MBA, which follows a semester pattern. Students choose one specialization from a list that includes HRM, Business Analytics, FinTech, and Hospital and Health Care. The July 2026 core includes Enterprise Risk Management, Corporate Governance and Ethics, Crisis Management, and a course on Generative AI and its use cases."
+    },
+    "BBA": {
+      "pageUrl": "https://ssodl.edu.in/bachelor-of-business-administration",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent with minimum 50% (45% SC/ST)",
+        "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+      },
+      "duration": {
+        "value": "36 months (Online)",
+        "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+      },
+      "examMode": {
+        "value": "30% internal / 70% external, with some courses 100% continuous assessment (Annexure A)",
+        "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "BCA": {
+      "pageUrl": "https://ssodl.edu.in/bachelor-of-computer-application",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or government-approved Diploma in Engineering/Technology with minimum 50% (45% SC/ST)",
+        "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+      },
+      "duration": {
+        "value": "36 months (Online)",
+        "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+      },
+      "examMode": {
+        "value": "30% internal / 70% external university examination",
+        "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "MSc": {
+      "pageUrl": "https://ssodl.edu.in/master-of-science-data-science",
+      "highlights": [
+        {
+          "claim": "M.Sc offered in Data Science, Computer Applications and Economics.",
+          "excerpt": "Master of Science (Data Science)",
+          "source": "https://ssodl.edu.in/master-of-science-data-science"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduate from any recognised university / INI with minimum 50% (45% SC/ST) (M.Sc Data Science)",
+        "source": "https://ssodl.edu.in/master-of-science-data-science"
+      },
+      "duration": {
+        "value": "24 months (Online)",
+        "source": "https://ssodl.edu.in/master-of-science-data-science"
+      },
+      "examMode": {
+        "value": "30% internal / 70% external university examination",
+        "source": "https://ssodl.edu.in/master-of-science-data-science"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "BSc": {
+      "pageUrl": "https://ssodl.edu.in/bsc-economics-honours",
+      "highlights": [
+        {
+          "claim": "B.Sc (Economics) Honours online.",
+          "excerpt": "Bachelor of Science (Economic )Honours",
+          "source": "https://ssodl.edu.in/bsc-economics-honours"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent with minimum 50% (45% SC/ST)",
+        "source": "https://ssodl.edu.in/bsc-economics-honours"
+      },
+      "duration": {
+        "value": "36 months (Online)",
+        "source": "https://ssodl.edu.in/bsc-economics-honours"
+      },
+      "examMode": {
+        "value": "30% internal / 70% external university examination",
+        "source": "https://ssodl.edu.in/bsc-economics-honours"
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "MA": {
+      "pageUrl": "https://ssodl.edu.in/master-of-arts",
+      "highlights": [
+        {
+          "claim": "MA (Mass Communication); an MA (International Studies) page also exists.",
+          "excerpt": "Master of Arts (Mass Communication)",
+          "source": "https://ssodl.edu.in/master-of-arts"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduate from any recognised university / INI with minimum 50% (45% SC/ST)",
+        "source": "https://ssodl.edu.in/master-of-arts"
+      },
+      "duration": {
+        "value": "24 months (Online)",
+        "source": "https://ssodl.edu.in/master-of-arts"
+      },
+      "examMode": {
+        "value": "30% internal / 70% external university examination",
+        "source": "https://ssodl.edu.in/master-of-arts"
+      },
+      "careerSupport": [],
+      "copy": null
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "approvals 'NIRF #24 (University)' (lib/data.ts)",
+      "ours": "NIRF #24 University (no year)",
+      "official": "SSODL page prints 32nd, Universities, NIRF 2023 (older edition). nirfindia.org 403, so the current rank was not verified",
+      "source": "https://ssodl.edu.in/about-organization"
+    }
+  ],
+  "notes": "SPAM/THIRD-PARTY LINK: the ssodl.edu.in footer 'Online Student Query' points to https://ogad-agency.page.gd/ssodl-form/ (free third-party host, not a Symbiosis domain). Not followed. Flag it before linking any SSODL footer. On the course-coordinators page the bio under 'Dr. Sachitaa Srivastava' begins 'Dr. Pratibha is...' (name mismatch on their page); the heading name is recorded. Old .php URLs (Master-of-arts.php, Master-of-science(Data_Science).php) redirect to /404; use the slug URLs. MBA highlights 'Admissions will open soon' plus 'Admission open for Healthcare JANUARY 2027 Batch' on the same page. NAAC A++ matches naac.gov.in r228 (A++, cycle 3, 3.56, 20-12-2022). No placement percentages or hiring-partner counts published. officialSite siu.edu.in is the target of the 'Visit SIU Website' link; not fetched.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 55,
+  "thin": false,
+  "copy": {
+    "intro": "Prof. Dr. S. B. Mujumdar founded Symbiosis in 1971, and Symbiosis International (Deemed University) now has its campus at Lavale near Pune. Its online school, SSODL, runs programmes 100% online with no campus visit.",
+    "usps": "SIU holds a NAAC A++ grade. The MBA's specialization list is wide and includes Agri Operations, FinTech and ESG & Sustainability, and its core includes AI and ML for Business Management.",
+    "learning": "Lectures run live, and recorded sessions let students catch up at their own pace. The university adds peer doubt-solving, guest sessions, webinars, student clubs and a tool it calls the SSODL Student Buddy.",
+    "career": "Career support centres on the Talent Connect Club, a student-driven platform linking learners with industry professionals, recruiters and alumni. It is a club, not a placement cell, and graduates also get an Alumni Connect section.",
+    "faculty": "Dr. Vidya Yeravdekar is Chancellor of SIU and Dr. Ramakrishnan Raman its Vice Chancellor. Dr. Parimala Veluvali directs SSODL, and programme coordinators such as Dr. Sneha Kumari and Dr. Shantanu Kanade run individual programmes."
+  }
+}

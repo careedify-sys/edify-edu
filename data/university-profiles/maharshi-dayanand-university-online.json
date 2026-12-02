@@ -1,0 +1,195 @@
+{
+  "id": "maharshi-dayanand-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://mdu.ac.in/",
+  "onlinePortal": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43",
+  "portalOfficialEvidence": "The CDOE page sits on the university's own domain (mdu.ac.in/Department/OfficeMain.aspx?Dept=43) and is linked from the mdu.ac.in menu as 'Centre for Distance and Online Education'. The admissions portal ddemduadm.samarth.edu.in is also linked from mdu.ac.in. The older CDOE site www.mdudde.net returned 404 today.",
+  "established": {
+    "value": "State University established under Haryana Act No. XXV of 1975; CDOE began as a Correspondence cell in 1988, renamed Centre for Distance and Online Education from 01.04.2022",
+    "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+  },
+  "type": {
+    "value": "State University (Haryana Act No. XXV of 1975)",
+    "source": "https://mdu.ac.in/"
+  },
+  "campus": {
+    "city": "Rohtak",
+    "state": "Haryana",
+    "source": "https://mdu.ac.in/"
+  },
+  "leadership": [
+    {
+      "name": "Prof. Milap Punia",
+      "designation": "Vice Chancellor",
+      "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+    },
+    {
+      "name": "Senior Prof. Randeep Rana",
+      "designation": "Dean, Academic Affairs",
+      "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+    },
+    {
+      "name": "Prof. Sandeep Bansal",
+      "designation": "Registrar",
+      "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+    },
+    {
+      "name": "Prof. Dr Anil Kumar Chhillar",
+      "designation": "Director, Centre for Distance and Online Education (CDOE)",
+      "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+    },
+    {
+      "name": "Prof. B. Narasimhan",
+      "designation": "Director, Centre for Internal Quality Assurance",
+      "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+    },
+    {
+      "name": "Dr. Babita Khosla",
+      "designation": "Deputy Director, CDOE (e-Learning and Technical)",
+      "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+    },
+    {
+      "name": "Dr. Harkesh Sehrawat",
+      "designation": "Co-ordinator, CDOE",
+      "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "CDOE says it uses digital pedagogy, self-learning materials and academic support, aligned with NEP 2020.",
+      "excerpt": "modern digital pedagogy, comprehensive self-learning materials, and dedicated academic support",
+      "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+    },
+    {
+      "claim": "Student Support Services Camps (SSSCs) let learners meet counsellors and peers; they cover soft skills, career counselling and guidance.",
+      "excerpt": "Through SSSCs, learners get an opportunity to interact with counsellors and the peer group.",
+      "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+    },
+    {
+      "claim": "E-contents and an LMS portal are linked from the CDOE page.",
+      "excerpt": "E-contents ... LMS Portal",
+      "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "SSSCs include career counselling and guidance.",
+      "excerpt": "inculcating soft skills, career counselling & guidance",
+      "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43",
+      "kind": "service"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "CDOE motto is to 'reach the unreached', serving rural learners, homemakers and working people.",
+      "excerpt": "reach the unreached",
+      "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+    },
+    {
+      "claim": "Distance education at MDU dates back to a correspondence cell set up in 1988.",
+      "excerpt": "established a Correspondence cell in 1988",
+      "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "'A+' Grade (university landing page)",
+      "source": "https://mdu.ac.in/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "BA": {
+      "pageUrl": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43",
+      "highlights": [
+        {
+          "claim": "Bachelor of Arts is listed among CDOE online programmes (also offered in ODL).",
+          "excerpt": "Online Programmes Bachelor of Arts",
+          "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43",
+      "highlights": [
+        {
+          "claim": "Online MA subjects listed: Hindi, Political Science, History, Economics, Public Administration. English, Sanskrit and JMC are listed under ODL only.",
+          "excerpt": "Master of Arts (Hindi) Master of Arts (Political Science)",
+          "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43",
+      "highlights": [
+        {
+          "claim": "Master of Commerce is listed among CDOE online programmes.",
+          "excerpt": "Master of Commerce (M.Com)",
+          "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "http://mdudde.net/",
+      "reason": "404"
+    }
+  ],
+  "conflictsWithOurSite": [],
+  "notes": "No programme-level eligibility, duration or exam mode was printed on the CDOE page; course detail sits behind 'Explore Course' links not followed. CDOE online list also includes M.Sc (Mathematics), not on our record. NAAC 'A+' matches our record but was not cross-checked against naac.gov.in today. Contact phone and email on the page were deliberately not recorded. The CDOE page is about 2 MB and loads all programme cards server-side.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 17,
+  "copy": {
+    "intro": "MDU in Rohtak is a state university set up under Haryana Act No. XXV of 1975. Its Centre for Distance and Online Education grew out of a correspondence cell started in 1988 and uses digital pedagogy and self-learning materials.",
+    "usps": "MDU frames its online offer around access. The CDOE says it serves rural learners, homemakers and working people.",
+    "learning": "CDOE pairs self-learning materials with e-content and an LMS portal. Student Support Services Camps let learners meet counsellors and peers.",
+    "career": null,
+    "faculty": "Prof. Milap Punia is Vice Chancellor and Prof. Dr Anil Kumar Chhillar directs the CDOE, with the deputy director and co-ordinator listed below."
+  }
+}

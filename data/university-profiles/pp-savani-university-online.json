@@ -1,0 +1,283 @@
+{
+  "id": "pp-savani-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.ppsu.ac.in/",
+  "onlinePortal": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+  "portalOfficialEvidence": "CDOE page sits on the university's own domain ppsu.ac.in.",
+  "established": {
+    "value": "2017",
+    "source": "https://www.ppsu.ac.in/"
+  },
+  "type": {
+    "value": "Private University (Sponsoring Body: P P Savani Knowledge City)",
+    "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+  },
+  "campus": {
+    "city": "Surat (Dhamdod, Kosamba)",
+    "state": "Gujarat",
+    "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+  },
+  "leadership": [
+    {
+      "name": "Shri. Vallabhbhai Savani",
+      "designation": "President, PP Savani University",
+      "source": "https://www.ppsu.ac.in/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "All CDOE programmes run on an LMS with video lectures and multimedia content.",
+      "excerpt": "Video lectures and multimedia content.",
+      "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+    },
+    {
+      "claim": "LMS includes e-books, quizzes and practice exercises.",
+      "excerpt": "E-books, quizzes, and practice exercises.",
+      "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+    },
+    {
+      "claim": "Discussion forums and peer interaction on the LMS.",
+      "excerpt": "Discussion forums and peer interactions.",
+      "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+    },
+    {
+      "claim": "Live classes and expert webinars for online-mode learners.",
+      "excerpt": "Live classes and expert webinars (for online mode)",
+      "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+    },
+    {
+      "claim": "LMS works on desktop and mobile devices.",
+      "excerpt": "accessible via desktop and mobile devices",
+      "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+    },
+    {
+      "claim": "Recorded lectures, e-content, live doubt-solving sessions and discussion forums.",
+      "excerpt": "live doubt-solving sessions, and discussion forums",
+      "source": "https://www.ppsu.ac.in/downloads/CDOE_Brochure(1).pdf"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Dedicated learner support services.",
+      "excerpt": "Dedicated learner support services",
+      "kind": "service",
+      "source": "https://www.ppsu.ac.in/downloads/CDOE_Brochure(1).pdf"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "PPSU states it is the only university in South Gujarat with NAAC A+.",
+      "excerpt": "only university in South Gujarat with NAAC A+",
+      "source": "https://www.ppsu.ac.in/downloads/CDOE_Brochure(1).pdf"
+    },
+    {
+      "claim": "Curriculum designed with inputs from industry experts.",
+      "excerpt": "Curriculum designed with inputs from industry experts",
+      "source": "https://www.ppsu.ac.in/downloads/CDOE_Brochure(1).pdf"
+    },
+    {
+      "claim": "UGC-entitled programmes under the UGC ODL and Online Programme Regulations.",
+      "excerpt": "UGC Entitled Programmes",
+      "source": "https://www.ppsu.ac.in/downloads/CDOE_Brochure(1).pdf"
+    },
+    {
+      "claim": "Quality audits by the Centre for Internal Quality Assurance (CIQA).",
+      "excerpt": "Regular audits and quality assurance processes are conducted by the Centre",
+      "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+    },
+    {
+      "claim": "Networking with a diverse peer group across regions and industries.",
+      "excerpt": "network with a diverse peer group across regions and industries",
+      "source": "https://www.ppsu.ac.in/downloads/CDOE_Brochure(1).pdf"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "2026-27 July, Online(OL): MBA; MBA (Hospital Administration); MBA (International Business); MBA (Logistics & Supply Chain)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A+ (university statement); NAAC list: A+, cycle 1, CGPA 3.38, declared 20-03-2025",
+      "source": "https://www.ppsu.ac.in/",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+      "highlights": [
+        {
+          "claim": "Live interactive sessions plus recorded lectures.",
+          "excerpt": "Live interactive sessions + recorded lectures",
+          "source": "https://www.ppsu.ac.in/downloads/CDOE_Brochure(1).pdf"
+        },
+        {
+          "claim": "Case-study-based learning with real-world applications.",
+          "excerpt": "Case-study-based learning with real-world applications",
+          "source": "https://www.ppsu.ac.in/downloads/CDOE_Brochure(1).pdf"
+        },
+        {
+          "claim": "Minor specialisation available in Marketing, Finance or Human Resource Management.",
+          "excerpt": "MINOR SPECIALISATION AVAILABLE: Marketing, Finance, Human Resource Management.",
+          "source": "https://www.ppsu.ac.in/downloads/CDOE_Brochure(1).pdf"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Online MBA variants listed: MBA; MBA (Hospital Administration); MBA (International Business); MBA (Logistics & Supply Chain)",
+          "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree in any discipline; General minimum 50% aggregate, Reserved minimum 45%; no age limit",
+        "source": "https://www.ppsu.ac.in/downloads/CDOE_Brochure(1).pdf"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      },
+      "examMode": {
+        "value": "Continuous assessment and end-semester examinations online",
+        "source": "https://www.ppsu.ac.in/downloads/CDOE_Brochure(1).pdf"
+      },
+      "careerSupport": [],
+      "copy": "PP Savani University's online MBA comes in four variants: the general MBA, plus Hospital Administration, International Business, and Logistics & Supply Chain. Classes mix live sessions with recorded lectures and case studies. A minor specialisation is available in Marketing, Finance or Human Resource Management."
+    },
+    "BBA": {
+      "pageUrl": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent from a recognised board",
+        "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduation in a relevant discipline from a recognised university (detail in brochure)",
+        "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent from a recognised board",
+        "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+      "highlights": [],
+      "curriculum": [
+        {
+          "claim": "MA (English) and MA (French) listed as OL-mode entitled programmes; only MA (French) appears in the 'List of the Programme (Online Mode)'",
+          "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduation in a relevant discipline from a recognised university",
+        "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MSc": {
+      "pageUrl": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+      "highlights": [
+        {
+          "claim": "M.Sc. Data Science curriculum covers AI, ML and analytics tools, with hands-on projects and a project portfolio.",
+          "excerpt": "Industry-relevant curriculum covering AI, ML, and analytics tools",
+          "source": "https://www.ppsu.ac.in/downloads/CDOE_Brochure(1).pdf"
+        },
+        {
+          "claim": "Recorded and live classes with guidance from faculty and industry experts.",
+          "excerpt": "Flexible learning with recorded and live classes",
+          "source": "https://www.ppsu.ac.in/downloads/CDOE_Brochure(1).pdf"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Programme: Master of Science (Data Science), online mode",
+          "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's in CS/IT/Mathematics/Statistics/Engineering, or any discipline with Mathematics/Statistics at 10+2 or graduation; General 50%, Reserved 45%; no age limit",
+        "source": "https://www.ppsu.ac.in/downloads/CDOE_Brochure(1).pdf"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "The online M.Sc. Data Science covers AI, ML and analytics tools through hands-on projects, and learners build a project portfolio. Classes are both recorded and live, with guidance from faculty and industry experts."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "city",
+      "ours": "'' (empty)",
+      "official": "Surat (Dhamdod, Kosamba), Gujarat",
+      "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+    }
+  ],
+  "notes": "Brochure is the July 2025 cycle edition. BBA and MA (English) appear under 'UGC-Entitled Programmes (OL Mode)' but not in the 'List of the Programme (Online Mode)', so current online availability of those two is unclear. No faculty or MBA-specific placement claims published on the CDOE page.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 23,
+  "copy": {
+    "intro": "PP Savani University opened in 2017 at Dhamdod, Kosamba, in Surat, Gujarat, with P P Savani Knowledge City as its sponsoring body. Every CDOE programme runs on an LMS with video lectures, e-books and quizzes. Online-mode learners also get live classes and expert webinars.",
+    "usps": "PPSU states it is the only university in South Gujarat with NAAC A+. Its programmes are UGC-entitled, and the Centre for Internal Quality Assurance runs quality audits.",
+    "learning": "The LMS works on desktop and mobile. Recorded lectures come with live doubt-solving sessions and discussion forums.",
+    "career": null,
+    "faculty": null
+  }
+}

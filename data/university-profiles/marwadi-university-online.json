@@ -1,0 +1,381 @@
+{
+  "id": "marwadi-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.marwadiuniversity.ac.in/",
+  "onlinePortal": "https://marwadiuniversity.online/",
+  "portalOfficialEvidence": "Portal footer '© Copyright Marwadi University'; leadership page names Dr Rajesh Patel as Director, Centre for Distance and Online Education; lib/data.ts officialUrl and the 28 Nov verify sheet use the same portal.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "State private university (portal cites 'Amongst Top 50 State Private Universities', Outlook I Care 2021)",
+    "source": "https://marwadiuniversity.online/about-us/"
+  },
+  "campus": {
+    "city": "Rajkot",
+    "state": "Gujarat",
+    "source": "https://marwadiuniversity.online/"
+  },
+  "leadership": [
+    {
+      "name": "Mr Ketan Marwadi",
+      "designation": "Founder & President",
+      "source": "https://marwadiuniversity.online/leadership/"
+    },
+    {
+      "name": "Mr Jitubhai Chandarana",
+      "designation": "Co-Founder & Vice-Chairman",
+      "source": "https://marwadiuniversity.online/leadership/"
+    },
+    {
+      "name": "Prof. (Dr) Rajendrasinh Jadeja",
+      "designation": "Provost",
+      "source": "https://marwadiuniversity.online/leadership/"
+    },
+    {
+      "name": "Dr. Sanjeet Singh",
+      "designation": "Pro Vice-Chancellor",
+      "source": "https://marwadiuniversity.online/leadership/"
+    },
+    {
+      "name": "Mr Naresh Jadeja",
+      "designation": "Executive Registrar",
+      "source": "https://marwadiuniversity.online/leadership/"
+    },
+    {
+      "name": "Dr Rajesh Patel",
+      "designation": "Dean, Student Welfare & Director, Centre for Distance and Online Education",
+      "source": "https://marwadiuniversity.online/leadership/"
+    },
+    {
+      "name": "Dr Ramdevsinh Jhala",
+      "designation": "Principal, Professor and Controller of Examination",
+      "source": "https://marwadiuniversity.online/leadership/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Kirti Dutta",
+      "designation": "Dean, Faculty of Management Studies",
+      "qualification": null,
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://marwadiuniversity.online/leadership/"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live interactive sessions by university faculty, held on weekends.",
+      "excerpt": "Engaging LIVE lectures conducted on weekends",
+      "source": "https://marwadiuniversity.online/"
+    },
+    {
+      "claim": "400+ hours of recorded video lectures for self-paced study.",
+      "excerpt": "Access to 400+ hours of high-quality recorded video lectures",
+      "source": "https://marwadiuniversity.online/"
+    },
+    {
+      "claim": "24/7 academic support through the LMS and a mobile app.",
+      "excerpt": "Round-the-clock academic assistance through a robust Learning Management System",
+      "source": "https://marwadiuniversity.online/"
+    },
+    {
+      "claim": "Online proctored exams with learner-chosen exam schedule.",
+      "excerpt": "flexibility to choose your own examination schedule",
+      "source": "https://marwadiuniversity.online/"
+    },
+    {
+      "claim": "Guest lectures and masterclasses by industry professionals.",
+      "excerpt": "Regular guest lectures and masterclasses",
+      "source": "https://marwadiuniversity.online/"
+    },
+    {
+      "claim": "Three-layer 'Discover You' model: Knowledge, Skills, Development.",
+      "excerpt": "three layers of Discover You",
+      "source": "https://marwadiuniversity.online/three-layer-education/"
+    },
+    {
+      "claim": "Online learners get co-curricular activities at par with on-campus students.",
+      "excerpt": "at par with on-campus students",
+      "source": "https://marwadiuniversity.online/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "A dedicated Career Development vertical supports the three-layer model.",
+      "excerpt": "specially created vertical of Career Development",
+      "kind": "service",
+      "source": "https://marwadiuniversity.online/three-layer-education/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "NAAC A+ (CGPA 3.31) for 2023-2028.",
+      "excerpt": "NAAC A+ [CGPA 3.31/4] Accreditation during the Period 2023-2028",
+      "source": "https://marwadiuniversity.online/status-accreditation/"
+    },
+    {
+      "claim": "Government of Gujarat 'Centre of Excellence' status.",
+      "excerpt": "awarded the University with a status of “Centre of Excellence”",
+      "source": "https://marwadiuniversity.online/status-accreditation/"
+    },
+    {
+      "claim": "Online MBA and MCA are stated as AICTE-approved.",
+      "excerpt": "AICTE-approved Online MBA and Online MCA",
+      "source": "https://marwadiuniversity.online/"
+    },
+    {
+      "claim": "Industry speakers listed include a former AMUL MD, a Morgan Stanley senior advisor and an IIM Bangalore professor.",
+      "excerpt": "A Hub for Industry Engagement",
+      "source": "https://marwadiuniversity.online/"
+    },
+    {
+      "claim": "Online MBA learners get on-campus privileges (labs, library of 50,000+ books, events).",
+      "excerpt": "Online Learning, On-Campus Privileges",
+      "source": "https://marwadiuniversity.online/master-of-business-administration-online-mba-programs/"
+    },
+    {
+      "claim": "MoU with ICAI listed under collaborations.",
+      "excerpt": "MARWADI UNIVERSITY SIGNS MOU WITH ICAI",
+      "source": "https://marwadiuniversity.online/mou-collaborations/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "UGC-entitled degree programmes",
+      "source": "https://marwadiuniversity.online/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A+, CGPA 3.31, 2023-2028",
+      "source": "https://marwadiuniversity.online/status-accreditation/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "Online MBA and MCA AICTE-approved (portal)",
+      "source": "https://marwadiuniversity.online/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "Centre of Excellence (Gujarat)",
+      "value": "State Government status",
+      "source": "https://marwadiuniversity.online/status-accreditation/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "Outlook I Care",
+      "value": "Amongst Top 50 State Private Universities, 2021",
+      "source": "https://marwadiuniversity.online/about-us/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "ICAI (MoU)",
+      "what": "industry",
+      "source": "https://marwadiuniversity.online/mou-collaborations/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://marwadiuniversity.online/master-of-business-administration-online-mba-programs/",
+      "highlights": [
+        {
+          "claim": "100% online, aimed at working professionals, entrepreneurs and family-business members.",
+          "excerpt": "Family business members seeking structured business education",
+          "source": "https://marwadiuniversity.online/master-of-business-administration-online-mba-programs/"
+        },
+        {
+          "claim": "Single common course outline; no specialisation named on the page.",
+          "excerpt": "Course Outline",
+          "source": "https://marwadiuniversity.online/master-of-business-administration-online-mba-programs/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Includes Accounting for Managers, Economics, Statistics, Organisational Behaviour, Entrepreneurship, Cyber Security and Privacy, Financial Management, HRM, Marketing, Business Research Methods.",
+          "source": "https://marwadiuniversity.online/master-of-business-administration-online-mba-programs/"
+        },
+        {
+          "claim": "Also Automation in Production Systems, Costing, Introduction to GST, Digital and Social Media, Strategic Management, Legal Aspects, International Business, Business Ethics, MIS.",
+          "source": "https://marwadiuniversity.online/master-of-business-administration-online-mba-programs/"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2+3 bachelor's (AIU-recognised equivalent) with minimum 50% in graduation (45% reserved categories).",
+        "source": "https://marwadiuniversity.online/master-of-business-administration-online-mba-programs/"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://marwadiuniversity.online/master-of-business-administration-online-mba-programs/"
+      },
+      "examMode": {
+        "value": "Online proctored, learner-chosen schedule",
+        "source": "https://marwadiuniversity.online/"
+      },
+      "careerSupport": [],
+      "copy": "Marwadi University's online MBA is fully online and aimed at working professionals, entrepreneurs and members of family businesses. It follows one common course outline with no named specialisation. Papers include Accounting for Managers, Cyber Security and Privacy, Introduction to GST and Strategic Management, spread over four semesters."
+    },
+    "MCA": {
+      "pageUrl": "https://marwadiuniversity.online/online-mca-degree-program/",
+      "highlights": [
+        {
+          "claim": "Covers AI, cloud and data science technologies.",
+          "excerpt": "Proficiency in next-gen technologies like AI, cloud, and data science",
+          "source": "https://marwadiuniversity.online/online-mca-degree-program/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2+3 bachelor's with minimum 50% in graduation (45% reserved).",
+        "source": "https://marwadiuniversity.online/online-mca-degree-program/"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://marwadiuniversity.online/online-mca-degree-program/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "https://marwadiuniversity.online/bachelor-of-commerce/",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "40%+ in 12th, or 50%+ in a 3-year polytechnic diploma.",
+        "source": "https://marwadiuniversity.online/bachelor-of-commerce/"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://marwadiuniversity.online/bachelor-of-commerce/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://marwadiuniversity.online/bachelor-of-business-administration-degree-online-bba-fees/",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "40%+ in 12th, or 50%+ in a 3-year polytechnic diploma.",
+        "source": "https://marwadiuniversity.online/bachelor-of-business-administration-degree-online-bba-fees/"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://marwadiuniversity.online/bachelor-of-business-administration-degree-online-bba-fees/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Passed 12th (10+2) from a recognised board.",
+        "source": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/",
+      "highlights": [
+        {
+          "claim": "Offered as MA English.",
+          "excerpt": "Master of Arts (English)",
+          "source": "https://marwadiuniversity.online/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree in English or a related field.",
+        "source": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MSc": {
+      "pageUrl": "https://marwadiuniversity.online/online-msc-mathematics-program/",
+      "highlights": [
+        {
+          "claim": "Offered as MSc Mathematics.",
+          "excerpt": "Master of Science (Mathematics)",
+          "source": "https://marwadiuniversity.online/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduate degree with mathematics as a compulsory subject, 50% or above aggregate.",
+        "source": "https://marwadiuniversity.online/online-msc-mathematics-program/"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://marwadiuniversity.online/online-msc-mathematics-program/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "city",
+      "ours": "''",
+      "official": "Rajkot, Gujarat",
+      "source": "https://marwadiuniversity.online/"
+    },
+    {
+      "field": "MBA specialisations",
+      "ours": "Finance, Marketing, Human Resource Management",
+      "official": "No specialisation named; DEB register lists MBA (General)",
+      "source": "https://marwadiuniversity.online/master-of-business-administration-online-mba-programs/"
+    },
+    {
+      "field": "approvals (WES)",
+      "ours": "WES Recognised",
+      "official": "NOT FOUND on any portal page read",
+      "source": "https://marwadiuniversity.online/about-us/"
+    }
+  ],
+  "notes": "Portal placement numbers are university-wide and unlabelled as to cohort; the '100% Students Placed' block on About has no context, do not reuse. 'No. 1 Among All Private Universities in Gujarat' has a footnote basing it on UGC count and NAAC A+ data, not a ranking. No CDOE faculty list found beyond deans. Established year not printed. Fees seen but not recorded.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 35,
+  "copy": {
+    "intro": "Based in Rajkot, Gujarat, Marwadi University is a state private university. Online learners attend weekend live sessions taught by university faculty and get 400+ hours of recorded lectures for self-paced study.",
+    "usps": "Marwadi holds NAAC A+ for 2023-2028. Online MBA learners can use the campus labs, a library of 50,000+ books and campus events, and the university lists an MoU with ICAI.",
+    "learning": "Live sessions run on weekends, with recorded lectures and 24/7 academic support through the LMS and a mobile app in between. Learners choose their own schedule for online proctored exams.",
+    "career": null,
+    "faculty": "Mr Ketan Marwadi is Founder & President, and Dr Rajesh Patel is Dean, Student Welfare & Director, Centre for Distance and Online Education."
+  }
+}

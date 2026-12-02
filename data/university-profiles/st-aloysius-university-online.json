@@ -1,0 +1,167 @@
+{
+  "id": "st-aloysius-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://staloysius.edu.in/",
+  "onlinePortal": null,
+  "portalOfficialEvidence": "Candidate portal https://staloysiusonline.com (footer '© 2026 St Aloysius (Deemed to be University), Mangaluru') is NOT counted as official under the brief's rule: staloysius.edu.in (homepage and the launch event page) does not hyperlink to it and it is not on the university's domain. The university's event page does say the 'St. Aloysius Online website' was unveiled at the launch, powered by Future First. Portal content was therefore not used here.",
+  "established": {
+    "value": "1880 (institution; Deemed-to-be University status now)",
+    "source": "https://staloysius.edu.in/events/st-aloysius-goes-online-powered-by-future-first"
+  },
+  "type": {
+    "value": "Deemed-to-be University (DEB register: Deemed University)",
+    "source": "https://staloysius.edu.in/events/st-aloysius-goes-online-powered-by-future-first"
+  },
+  "campus": {
+    "city": "Mangaluru",
+    "state": "Karnataka",
+    "source": "https://staloysius.edu.in/events/st-aloysius-goes-online-powered-by-future-first"
+  },
+  "leadership": [
+    {
+      "name": "Rev. Fr. Dionysius Vaz SJ",
+      "designation": "Chancellor",
+      "source": "https://staloysius.edu.in/events/st-aloysius-goes-online-powered-by-future-first"
+    },
+    {
+      "name": "Rev. Fr. Brian Pereira SJ",
+      "designation": "Pro-Chancellor",
+      "source": "https://staloysius.edu.in/events/st-aloysius-goes-online-powered-by-future-first"
+    },
+    {
+      "name": "Rev. Dr. Praveen Martis SJ",
+      "designation": "Vice Chancellor",
+      "source": "https://staloysius.edu.in/events/st-aloysius-goes-online-powered-by-future-first"
+    },
+    {
+      "name": "Rev. Dr. Melwyn D'Cunha SJ",
+      "designation": "Pro-Vice Chancellor",
+      "source": "https://staloysius.edu.in/events/st-aloysius-goes-online-powered-by-future-first"
+    },
+    {
+      "name": "Dr. Ronald Nazareth",
+      "designation": "Registrar",
+      "source": "https://staloysius.edu.in/events/st-aloysius-goes-online-powered-by-future-first"
+    },
+    {
+      "name": "Rev. Dr. Kiran Cotha SJ",
+      "designation": "Director, AIMIT",
+      "source": "https://staloysius.edu.in/events/st-aloysius-goes-online-powered-by-future-first"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Online programmes are delivered with Future First, which provides technology-enabled learning, digital infrastructure, student engagement and operational enablement.",
+      "excerpt": "technology-enabled learning, digital infrastructure, student engagement",
+      "source": "https://staloysius.edu.in/events/st-aloysius-goes-online-powered-by-future-first"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "146-year-old institution (founded 1880) extending its programmes online.",
+      "excerpt": "Established in 1880, St. Aloysius has spent 146 years",
+      "source": "https://staloysius.edu.in/events/st-aloysius-goes-online-powered-by-future-first"
+    },
+    {
+      "claim": "Online launch covers postgraduate MBA, MCA and M.Com for students, working professionals and lifelong learners.",
+      "excerpt": "postgraduate programmes in MBA, MCA and M.Com",
+      "source": "https://staloysius.edu.in/events/st-aloysius-goes-online-powered-by-future-first"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27 under 'St. Aloysius': MBA, MCA, M.Com",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Future First (education growth and learning enablement organisation)",
+      "what": "LMS",
+      "source": "https://staloysius.edu.in/events/st-aloysius-goes-online-powered-by-future-first"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "MCA": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": null
+    },
+    "M.Com": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": null
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "city (lib/data.ts)",
+      "ours": "'' (empty)",
+      "official": "Mangaluru",
+      "source": "https://staloysius.edu.in/events/st-aloysius-goes-online-powered-by-future-first"
+    }
+  ],
+  "notes": "NAAC: the university claims A++, but naac.gov.in's valid list has no university row; the A++ cycle-4 row in the Colleges sheet is St Aloysius College (Autonomous), Mangaluru (audits/naac-audit-2026-11-19.md). Do not print A++ for the deemed university without a NAAC row. Our site shows no grade, which is the safe state. The portal staloysiusonline.com has full MBA pages (7 electives) already logged in audits/verify/st-aloysius-university-online-mba-2026-11-28.md; if Rishi accepts the launch announcement as proof of ownership, rerun this profile from the portal.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 11,
+  "thin": false,
+  "copy": {
+    "intro": "St. Aloysius in Mangaluru is a deemed-to-be university with roots going back to 1880. Its online programmes are delivered with Future First, which provides technology-enabled learning and digital infrastructure.",
+    "usps": "After 146 years in education, St. Aloysius has taken three postgraduate degrees online: the MBA, MCA and M.Com. It aims them at students, working professionals and lifelong learners.",
+    "learning": null,
+    "career": null,
+    "faculty": "Rev. Fr. Dionysius Vaz SJ is Chancellor and Rev. Dr. Praveen Martis SJ is Vice Chancellor. Rev. Dr. Kiran Cotha SJ directs AIMIT."
+  }
+}

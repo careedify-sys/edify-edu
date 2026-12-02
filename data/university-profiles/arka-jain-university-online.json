@@ -1,0 +1,164 @@
+{
+  "id": "arka-jain-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.arkajainuniversity.ac.in/",
+  "onlinePortal": "https://onlineaju.ac.in/",
+  "portalOfficialEvidence": "arkajainuniversity.ac.in home page links https://onlineaju.ac.in/; portal gives the ARKA JAIN University campus address (Mohanpur, Gamharia, Seraikela Kharsawan).",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "State private university",
+    "source": "https://www.arkajainuniversity.ac.in/"
+  },
+  "campus": {
+    "city": "Mohanpur, Gamharia, Seraikela Kharsawan (admission office in Jamshedpur)",
+    "state": "Jharkhand",
+    "source": "https://onlineaju.ac.in/"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Live interactive sessions on Saturdays and Sundays.",
+      "excerpt": "Classes conducted on Saturdays and Sundays.",
+      "source": "https://onlineaju.ac.in/"
+    },
+    {
+      "claim": "Examinations scheduled in the evening.",
+      "excerpt": "Examinations scheduled in the evening",
+      "source": "https://onlineaju.ac.in/"
+    },
+    {
+      "claim": "24x7 access to learning material and pre-recorded lectures on an LMS the university calls UGC-approved (SWAYAM).",
+      "excerpt": "UGC-approved 24×7 LMS (SWAYAM)",
+      "source": "https://onlineaju.ac.in/"
+    },
+    {
+      "claim": "Programmes are entirely online, including live interactive sessions.",
+      "excerpt": "The programs are entirely online (including live interactive sessions).",
+      "source": "https://onlineaju.ac.in/"
+    },
+    {
+      "claim": "An outcome-focused learning approach.",
+      "excerpt": "An outcome-focused learning approach",
+      "source": "https://onlineaju.ac.in/"
+    },
+    {
+      "claim": "MBA learning includes self-paced resources and a hands-on learning environment.",
+      "excerpt": "Self-Paced Learning Resources",
+      "source": "https://onlineaju.ac.in/mba/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Career-focused skill development aligned with professional growth.",
+      "excerpt": "Career-Focused Skill Development",
+      "kind": "service",
+      "source": "https://onlineaju.ac.in/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Part of the JAIN Group of Institutions, Bengaluru legacy.",
+      "excerpt": "JAIN Group of Institutions, Bengaluru Legacy",
+      "source": "https://onlineaju.ac.in/"
+    },
+    {
+      "claim": "University calls itself a regional pioneer in online programmes.",
+      "excerpt": "Regional Pioneer in Online Programs",
+      "source": "https://onlineaju.ac.in/"
+    },
+    {
+      "claim": "Online degrees fully equivalent to ARKA JAIN University's on-campus degrees.",
+      "excerpt": "Fully equivalent to the on-campus degrees of ARKA JAIN University, Jharkhand.",
+      "source": "https://onlineaju.ac.in/"
+    },
+    {
+      "claim": "First state private university in Bihar, Jharkhand and West Bengal to get NAAC 'A' in its first cycle (university claim).",
+      "excerpt": "the first State Private University in Bihar, Jharkhand and West Bengal",
+      "source": "https://onlineaju.ac.in/mba/"
+    },
+    {
+      "claim": "First state private university in the Kolhan region (university claim).",
+      "excerpt": "the first state private university in the Kolhan region",
+      "source": "https://www.arkajainuniversity.ac.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "'A' Grade in the First Cycle",
+      "source": "https://onlineaju.ac.in/mba/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Approved by UGC-DEB to offer online MBA, BBA, BCA, MCA, B Com",
+      "source": "https://onlineaju.ac.in/",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://onlineaju.ac.in/mba/",
+      "highlights": [
+        {
+          "claim": "Specialisations listed in the menu include Human Resource Management, Data Analytics & AI, Operations & Supply Chain Management, Project Management, Healthcare Management.",
+          "excerpt": "MBA Specializations",
+          "source": "https://onlineaju.ac.in/mba/"
+        },
+        {
+          "claim": "Live online sessions.",
+          "excerpt": "Live online sessions",
+          "source": "https://onlineaju.ac.in/mba/"
+        },
+        {
+          "claim": "Course on Generative AI for Online Learners in the syllabus.",
+          "excerpt": "Generative AI for Online Learners",
+          "source": "https://onlineaju.ac.in/mba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Syllabus includes Business Economics, Sustainability and Ethics, Financial Reporting and Corporate Finance, OB and HRM, Quantitative Techniques, Entrepreneurship, Marketing Management, Operations Research, Business Law and Corporate Governance, Business Analytics and AI, Business Research Methods, Operations Management.",
+          "source": "https://onlineaju.ac.in/mba/"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree of minimum 3 years with at least 50% (45% for reserved category); final-semester students may apply",
+        "source": "https://onlineaju.ac.in/mba/"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters; medium of instruction and examination English only",
+        "source": "https://onlineaju.ac.in/mba/"
+      },
+      "examMode": {
+        "value": "Evening examinations (location or proctoring not stated)",
+        "source": "https://onlineaju.ac.in/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Lists target roles such as Digital Marketing Manager, Financial Analyst, Human Resources Manager.",
+          "excerpt": "Top Trending Roles",
+          "source": "https://onlineaju.ac.in/mba/"
+        }
+      ],
+      "copy": "ARKA JAIN teaches and examines its online MBA in English only, over two years and four semesters. Specialisations include Human Resource Management, Data Analytics & AI, Operations & Supply Chain Management, Project Management and Healthcare Management. The syllabus includes a course on Generative AI for Online Learners."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [],
+  "notes": "Faculty section ('Meet our top-ranked faculty') renders no names in either http or Obscura reads, so faculty is empty. No leadership on the portal pages read. The SWAYAM-as-LMS wording is the university's own. Home FAQ says international students are not eligible; PG eligibility FAQ gives 5% relaxation to SC/ST while the MBA page says reserved category. Portal also has BBA, BCA, B.Com and MCA pages; our programs array is MBA only, so they were not read. Regulator checks: UGC-DEB MBA Online 2026-27 and NAAC A (cycle 1, 22-02-2024) per audits/verify/arka-jain-university-online-mba-2026-11-28.md. Fees out of scope.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 19,
+  "copy": {
+    "intro": "ARKA JAIN University is a state private university at Mohanpur, Gamharia, in Jharkhand's Seraikela Kharsawan district, with an admission office in Jamshedpur. It is part of the JAIN Group of Institutions and holds a NAAC 'A' grade from its first cycle. UGC-DEB has approved it to offer online MBA, BBA, BCA, MCA and B Com programmes.",
+    "usps": "The university says its online degrees are fully equivalent to its on-campus degrees. It also claims to be the first state private university in Bihar, Jharkhand and West Bengal to get NAAC 'A' in its first cycle.",
+    "learning": "Live interactive sessions run on Saturdays and Sundays, and exams are scheduled in the evening. Pre-recorded lectures and learning material stay available 24x7 on the LMS.",
+    "career": null,
+    "faculty": null
+  }
+}

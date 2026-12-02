@@ -1,0 +1,205 @@
+{
+  "id": "karunya-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.karunya.edu/",
+  "onlinePortal": "https://kcode.karunya.edu/",
+  "portalOfficialEvidence": "kcode.karunya.edu is a subdomain of the university's domain karunya.edu and titles itself Karunya Centre for Online and Distance Education. No link to it was seen on the www.karunya.edu home page (per the MBA verify sheet today).",
+  "established": {
+    "value": "1986",
+    "source": "https://kcode.karunya.edu/"
+  },
+  "type": {
+    "value": "Deemed to be University (per audits/verify/karunya-university-online-mba-2026-11-28.md)",
+    "source": "https://kcode.karunya.edu/"
+  },
+  "campus": {
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "source": "https://kcode.karunya.edu/courses/bachelor-of-commerce"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Self-learning materials are made available to students on the website, prepared by subject-expert faculty.",
+      "excerpt": "giving open access to its self-learning materials to all its students",
+      "source": "https://kcode.karunya.edu/"
+    },
+    {
+      "claim": "Orientation session for newly admitted online students covering academic structure, processes and career counselling.",
+      "excerpt": "orientation session to the newly admitted Online Education students",
+      "source": "https://kcode.karunya.edu/"
+    },
+    {
+      "claim": "KITS Eduserve is the online platform used for academic activities.",
+      "excerpt": "KITS Eduserve is an extraordinary and easy to use online platform",
+      "source": "https://kcode.karunya.edu/"
+    },
+    {
+      "claim": "Portal states that all teachers in ODL and online modes hold doctorates with at least two decades of teaching experience.",
+      "excerpt": "All the teachers involved in ODL and OL modes are doctorates with minimum 2 decades",
+      "source": "https://kcode.karunya.edu/"
+    },
+    {
+      "claim": "Online MBA assessment: 30 marks internal (MCQs, assignments, short answers) and 70 marks end-of-semester exam (MCQ, short answer, compulsory case study).",
+      "excerpt": "Internal: 30 Marks ... External: 70 Marks",
+      "source": "https://kcode.karunya.edu/courses/master-of-business-administration"
+    },
+    {
+      "claim": "Online examinations may be held at designated test centres or through technology-mediated remote proctoring; the page restates UGC rules rather than naming one mode.",
+      "excerpt": "It can also conduct online examination through technology mediated proctoring.",
+      "source": "https://kcode.karunya.edu/admission/examination-details"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Orientation includes career counselling.",
+      "excerpt": "processes, features, career counselling and other details",
+      "source": "https://kcode.karunya.edu/",
+      "kind": "service"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "School of Management lists 100+ publications in Scopus and Web of Science indexed journals.",
+      "excerpt": "over 100+ publications",
+      "source": "https://kcode.karunya.edu/courses/master-of-business-administration"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online MBA, 2026-27 July, Online(OL)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A++, cycle 2, CGPA 3.53, declared 16-08-2022",
+      "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [
+    {
+      "name": "ACCA (United Kingdom)",
+      "what": "certification",
+      "source": "https://kcode.karunya.edu/courses/master-of-business-administration"
+    },
+    {
+      "name": "National Stock Exchange",
+      "what": "industry",
+      "source": "https://kcode.karunya.edu/courses/master-of-business-administration"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://kcode.karunya.edu/courses/master-of-business-administration",
+      "highlights": [
+        {
+          "claim": "Specialisations listed: Finance, Marketing, HR, Logistics and Supply Chain Management, Information Systems, Business Analytics, Entrepreneurship.",
+          "excerpt": "Finance | Marketing | HR | Logistics and Supply Chain Management | Information Systems",
+          "source": "https://kcode.karunya.edu/courses/master-of-business-administration"
+        },
+        {
+          "claim": "102 credits: 60 core, 20 electives, 2 minor project (summer internship), 20 major project.",
+          "excerpt": "Total 102",
+          "source": "https://kcode.karunya.edu/courses/master-of-business-administration"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Accounting for Managers, Marketing for Business, Organizational Behaviour and Management, Business Communication, Managerial Economics.",
+          "source": "https://kcode.karunya.edu/courses/master-of-business-administration"
+        },
+        {
+          "claim": "Sem 2: Business Research Methods, Quantitative Techniques, MIS, Financial Management, HRM, Operations Management.",
+          "source": "https://kcode.karunya.edu/courses/master-of-business-administration"
+        },
+        {
+          "claim": "Sem 3: Legal Aspects of Business, Corporate Strategy, three electives, Summer Internship.",
+          "source": "https://kcode.karunya.edu/courses/master-of-business-administration"
+        },
+        {
+          "claim": "Sem 4: Innovation and Entrepreneurship, Ethics and CSR, two electives, Major Project (20 credits).",
+          "source": "https://kcode.karunya.edu/courses/master-of-business-administration"
+        }
+      ],
+      "eligibility": {
+        "value": "Any degree from a UGC-recognised institution (10+2+3 or 10+2+4) with a minimum aggregate of 50%; English proficiency",
+        "source": "https://kcode.karunya.edu/admission/eligibility-criteria"
+      },
+      "duration": {
+        "value": "2 Years",
+        "source": "https://kcode.karunya.edu/"
+      },
+      "examMode": {
+        "value": "UNCLEAR: exam page allows test-centre or remote-proctored online exams; mode for the MBA not stated",
+        "source": "https://kcode.karunya.edu/admission/examination-details"
+      },
+      "careerSupport": [
+        {
+          "claim": "Summer internship (2 credits) in semester 3 and a 20-credit major project in semester 4.",
+          "excerpt": "Summer Internship 0:0:0:2",
+          "source": "https://kcode.karunya.edu/courses/master-of-business-administration"
+        }
+      ],
+      "copy": "Karunya's online MBA carries 102 credits, including a summer internship and a 20-credit major project. Specialisations listed include Finance, Marketing, HR, Logistics and Supply Chain Management, Business Analytics and Entrepreneurship."
+    },
+    "B.Com": {
+      "pageUrl": "https://kcode.karunya.edu/courses/bachelor-of-commerce",
+      "highlights": [
+        {
+          "claim": "Programme says it prepares students for CA, CMA, CS and international qualifications such as ACCA, US CMA, US CPA, and for CAT/GMAT.",
+          "excerpt": "pursue International Qualifications such as ACCA (UK), USCMA, USCPA",
+          "source": "https://kcode.karunya.edu/courses/bachelor-of-commerce"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: English for Communication, Financial Accounting I, Business Organization, Business Economics, Principles of Marketing (19 credits).",
+          "source": "https://kcode.karunya.edu/courses/bachelor-of-commerce"
+        },
+        {
+          "claim": "Sem 2: Professional English, Financial Accounting II, Banking Theory Law and Practice, Company Law and Secretarial Practice, Business Statistics with R.",
+          "source": "https://kcode.karunya.edu/courses/bachelor-of-commerce"
+        },
+        {
+          "claim": "Sem 3 includes Business Law, Advanced Accounting, Income Tax, Business Research Methods.",
+          "source": "https://kcode.karunya.edu/courses/bachelor-of-commerce"
+        }
+      ],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "duration": {
+        "value": "3 Years",
+        "source": "https://kcode.karunya.edu/courses/bachelor-of-commerce"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "The three-year online B.Com opens with financial accounting, business economics and marketing, then adds business law, advanced accounting and income tax. The programme says it prepares students for CA, CMA, CS and international qualifications such as ACCA."
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://kcode.karunya.edu/about",
+      "reason": "404"
+    }
+  ],
+  "conflictsWithOurSite": [],
+  "notes": "The KCODE home page lists only the MBA under Our Program; the B.Com page exists but does not say whether it is online or ODL mode, and its UGC-DEB online status was not checked today. The MBA page alumni-employer list includes Jaro Education, a blacklisted competitor; do not reproduce that list verbatim. The employer list and 3000+ figure are School of Management (campus) claims and should not be presented as online-MBA placement outcomes. Fees excluded per brief. Regulator rows carried from audits/verify/karunya-university-online-mba-2026-11-28.md, checked today.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 23,
+  "copy": {
+    "intro": "Karunya, a deemed-to-be university in Coimbatore, was established in 1986. Online students get self-learning materials prepared by subject-expert faculty and use the KITS Eduserve platform for academic work.",
+    "usps": null,
+    "learning": "New online students start with an orientation on the academic structure, processes and career counselling. The portal states that all ODL and online teachers hold doctorates with at least two decades of teaching experience.",
+    "career": null,
+    "faculty": null
+  }
+}

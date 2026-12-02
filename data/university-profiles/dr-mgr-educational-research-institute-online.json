@@ -1,0 +1,269 @@
+{
+  "id": "dr-mgr-educational-research-institute-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://drmgrdu.ac.in/",
+  "onlinePortal": "https://onlineprograms.drmgrdu.ac.in/",
+  "portalOfficialEvidence": "Subdomain of the university domain drmgrdu.ac.in; the portal's CIQA link points to drmgrdu.ac.in/center-for-online-programs/. The prospectus PDF is linked from the portal MBA page.",
+  "established": {
+    "value": "Deemed to be University status conferred in 2003; constituent Dr. M.G.R. Engineering College founded 1988",
+    "source": "https://storage.googleapis.com/gcloud-website-images/Online%20Programms/1%20ONLINE%20PROSPECTUS%20-%20LATEST%20EDITION.pdf"
+  },
+  "type": {
+    "value": "Deemed to be University",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Chennai (Maduravoyal)",
+    "state": "Tamil Nadu",
+    "source": "https://onlineprograms.drmgrdu.ac.in/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. A.C. Shanmugam",
+      "designation": "Chairman",
+      "source": "https://onlineprograms.drmgrdu.ac.in/online-leadership-executive-leadership-programs-online-2026/"
+    },
+    {
+      "name": "Er. A.C.S. Arun Kumar",
+      "designation": "President",
+      "source": "https://onlineprograms.drmgrdu.ac.in/online-leadership-executive-leadership-programs-online-2026/"
+    },
+    {
+      "name": "Prof. Dr. S. Geethalakshmi",
+      "designation": "Vice Chancellor",
+      "source": "https://onlineprograms.drmgrdu.ac.in/online-leadership-executive-leadership-programs-online-2026/"
+    },
+    {
+      "name": "Dr. Malini Pande",
+      "designation": "Director, Dr. M.G.R. Online Programs",
+      "source": "https://onlineprograms.drmgrdu.ac.in/meet-your-director-best-online-colleges-tamil-nadu/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Malini Pande",
+      "designation": "Director, Online Programs",
+      "qualification": "Ph.D Economics (International Finance), PG Dip. in Econometrics, UGC NET JRF",
+      "area": "Economics",
+      "programme": "centre",
+      "source": "https://onlineprograms.drmgrdu.ac.in/meet-your-director-best-online-colleges-tamil-nadu/"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Learning follows a 'Four Quadrant Approach': e-tutorial (live and recorded video), e-content, e-assessment and discussion forum.",
+      "excerpt": "E Tutorial – live & recorded videos, E Content, E Assessment, & Discussion Forum",
+      "source": "https://onlineprograms.drmgrdu.ac.in/meet-your-director-best-online-colleges-tamil-nadu/"
+    },
+    {
+      "claim": "The university runs its own LMS, accessible on desktop and mobile, with integrated live webinar tools.",
+      "excerpt": "Integrated live webinar tools enabling two-way interaction",
+      "source": "https://storage.googleapis.com/gcloud-website-images/Online%20Programms/1%20ONLINE%20PROSPECTUS%20-%20LATEST%20EDITION.pdf"
+    },
+    {
+      "claim": "LMS resources include live sessions, tutorials, simulated case studies, discussion forums, digital textbooks, gamified practice tests and practice assignments.",
+      "excerpt": "Live Interactive Online Sessions Tutorials Quick Learning Book Simulated Case Studies",
+      "source": "https://onlineprograms.drmgrdu.ac.in/mba/"
+    },
+    {
+      "claim": "Exams are AI-proctored and do not need physical presence.",
+      "excerpt": "AI-proctored exams ensure secure, fair assessments without requiring physical presence.",
+      "source": "https://onlineprograms.drmgrdu.ac.in/"
+    },
+    {
+      "claim": "Each subject is assessed 25% by continuous evaluation and 75% by semester-end exam.",
+      "excerpt": "Continuous Evaluation : 25% and Semester End Exams : 75%.",
+      "source": "https://onlineprograms.drmgrdu.ac.in/mba/"
+    },
+    {
+      "claim": "A 7-day online orientation, Deeksharambh, inducts each new batch.",
+      "excerpt": "structured 7-Day Online Orientation & Induction Programme",
+      "source": "https://storage.googleapis.com/gcloud-website-images/Online%20Programms/1%20ONLINE%20PROSPECTUS%20-%20LATEST%20EDITION.pdf"
+    },
+    {
+      "claim": "An in-person 'Meet your Batchmates' event brings online learners together; three editions held.",
+      "excerpt": "Meet your Batchmates is our in-person gathering",
+      "source": "https://storage.googleapis.com/gcloud-website-images/Online%20Programms/1%20ONLINE%20PROSPECTUS%20-%20LATEST%20EDITION.pdf"
+    },
+    {
+      "claim": "Learners get personalised mentorship from experienced mentors.",
+      "excerpt": "Personalized Mentorship & guidance from experienced mentors",
+      "source": "https://onlineprograms.drmgrdu.ac.in/mba/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Placement support listed: career counselling, resume and interview workshops, recruitment drives and job fairs, industry mentorship, soft-skills training, internships and pre-placement opportunities.",
+      "excerpt": "Personalized Career Counseling & Mapping Resume Building & Interview Preparation Workshops",
+      "kind": "service",
+      "source": "https://storage.googleapis.com/gcloud-website-images/Online%20Programms/1%20ONLINE%20PROSPECTUS%20-%20LATEST%20EDITION.pdf"
+    },
+    {
+      "claim": "The prospectus describes 'placement assistance' and career guidance (not a guarantee).",
+      "excerpt": "Dedicated career guidance and placement assistance",
+      "kind": "service",
+      "source": "https://storage.googleapis.com/gcloud-website-images/Online%20Programms/1%20ONLINE%20PROSPECTUS%20-%20LATEST%20EDITION.pdf"
+    },
+    {
+      "claim": "Home page shows an 'Our Recruiters' logo strip (image files named Accenture, Amazon, Capgemini, Cognizant, Deloitte, HCL, IBM, Infosys, TCS and others). No hiring numbers are printed.",
+      "excerpt": "Our Recruiters",
+      "kind": "university-claim",
+      "source": "https://onlineprograms.drmgrdu.ac.in/"
+    },
+    {
+      "claim": "Home page claims 20+ industry partners.",
+      "excerpt": "20+ Industry Partners",
+      "kind": "university-claim",
+      "source": "https://onlineprograms.drmgrdu.ac.in/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "UGC approved 13 online degree programmes in June 2021; the first online batch started in July 2021.",
+      "excerpt": "In June 2021, the University received UGC approval to offer 13 Online Degree Programs",
+      "source": "https://storage.googleapis.com/gcloud-website-images/Online%20Programms/1%20ONLINE%20PROSPECTUS%20-%20LATEST%20EDITION.pdf"
+    },
+    {
+      "claim": "The prospectus states online student strength exceeds 2,000, with the tenth batch in January 2026.",
+      "excerpt": "with a student strength exceeding 2,000, our tenth batch (January 2026)",
+      "source": "https://storage.googleapis.com/gcloud-website-images/Online%20Programms/1%20ONLINE%20PROSPECTUS%20-%20LATEST%20EDITION.pdf"
+    },
+    {
+      "claim": "Curriculum is described as following AICTE norms.",
+      "excerpt": "Industry relevant curriculum curated as per AICTE norms.",
+      "source": "https://onlineprograms.drmgrdu.ac.in/mba/"
+    },
+    {
+      "claim": "The Director's page says the university holds 'Graded Autonomy Status'.",
+      "excerpt": "accredited by NAAC with 'A+' grade & 'Graded Autonomy Status'",
+      "source": "https://onlineprograms.drmgrdu.ac.in/meet-your-director-best-online-colleges-tamil-nadu/"
+    },
+    {
+      "claim": "Online learners also get foreign-language courses, skill-based value-add programmes and guest lectures.",
+      "excerpt": "Foreign language courses Skill-based value-add programs Guest lectures by industry experts",
+      "source": "https://storage.googleapis.com/gcloud-website-images/Online%20Programms/1%20ONLINE%20PROSPECTUS%20-%20LATEST%20EDITION.pdf"
+    },
+    {
+      "claim": "Awards cited: Times Now Education Summit 2025 'South India's Leader in Online Education' and Katral Awards 2021 from News 18.",
+      "excerpt": "\"South India's Leader in Online Education\" Award from Times Now",
+      "source": "https://onlineprograms.drmgrdu.ac.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27 July: MBA, M.Com (General), B.Com, MA (JMC), M.Sc (Statistics), M.Sc (Data Science and AI)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "Portal: NAAC A+. NAAC list (as on 14-08-2025): A+, cycle 3, CGPA 3.48, declared 02-08-2022",
+      "source": "https://onlineprograms.drmgrdu.ac.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "Portal lists AICTE and links an AICTE EoA PDF (not read)",
+      "source": "https://onlineprograms.drmgrdu.ac.in/wp-content/uploads/2024/07/AICTE-EoA.pdf",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "ISO 21001:2018",
+      "value": "Listed under Accreditations on the portal home page",
+      "source": "https://onlineprograms.drmgrdu.ac.in/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Coursera",
+      "what": "certification",
+      "source": "https://onlineprograms.drmgrdu.ac.in/courses-on-coursera/"
+    },
+    {
+      "name": "AlmaConnect (alumni platform)",
+      "what": "industry",
+      "source": "https://onlineprograms.drmgrdu.ac.in/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://onlineprograms.drmgrdu.ac.in/mba/",
+      "highlights": [
+        {
+          "claim": "No work experience is required.",
+          "excerpt": "No work experience required.",
+          "source": "https://onlineprograms.drmgrdu.ac.in/mba/"
+        },
+        {
+          "claim": "Open to working professionals, entrepreneurs and graduate home-makers.",
+          "excerpt": "Graduated home-makers looking to start their career.",
+          "source": "https://onlineprograms.drmgrdu.ac.in/mba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Programme objectives cover entrepreneurial skills, research tools for business analysis, ethics and multi-disciplinary problem solving.",
+          "source": "https://onlineprograms.drmgrdu.ac.in/mba/"
+        }
+      ],
+      "eligibility": {
+        "value": "Any UG degree from a recognised university; no percentage printed; no work experience required",
+        "source": "https://onlineprograms.drmgrdu.ac.in/mba/"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://onlineprograms.drmgrdu.ac.in/mba/"
+      },
+      "examMode": {
+        "value": "AI-enabled proctored online exams; 25% continuous evaluation, 75% semester-end exam",
+        "source": "https://onlineprograms.drmgrdu.ac.in/mba/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Prospectus lists internship and project support and placement assistance for online learners.",
+          "excerpt": "Internship & Project Support",
+          "source": "https://storage.googleapis.com/gcloud-website-images/Online%20Programms/1%20ONLINE%20PROSPECTUS%20-%20LATEST%20EDITION.pdf"
+        }
+      ],
+      "copy": "No work experience is needed for the online MBA, which takes two years over four semesters. It is open to working professionals, entrepreneurs and graduate home-makers. Its stated objectives cover entrepreneurial skills, research tools for business analysis and ethics."
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "MBA specs",
+      "ours": "6 specs: HRM, Finance, Marketing, Operations, Hospital & Healthcare, Information Systems",
+      "official": "MBA page says 8 and lists Logistics and Supply Chain, IT Management and AI in Business as well; the prospectus lists the same 6 as ours. The official sources disagree with each other.",
+      "source": "https://onlineprograms.drmgrdu.ac.in/mba/"
+    },
+    {
+      "field": "MBA eligibility",
+      "ours": "Any graduation with minimum 50% marks",
+      "official": "Any UG degree from a recognised university; no percentage printed",
+      "source": "https://onlineprograms.drmgrdu.ac.in/mba/"
+    },
+    {
+      "field": "description",
+      "ours": "'8-week mandatory field project'",
+      "official": "Not found on the MBA page or prospectus pages read",
+      "source": "https://onlineprograms.drmgrdu.ac.in/mba/"
+    }
+  ],
+  "notes": "Our programs array has MBA only; the portal also offers B.Com and M.Com online, and DEB lists more. No programme-wise faculty list found. Testimonials on the portal are not recorded. The MBA overview text says 'six in-demand specializations' while the page header says 8. The 8-week field project claim in our description was not found in the sources read (prior verify sheet did not confirm it either).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 39,
+  "copy": {
+    "intro": "Dr. M.G.R. Educational and Research Institute became a deemed to be university in 2003, and its constituent Dr. M.G.R. Engineering College dates to 1988. The Maduravoyal, Chennai institution holds NAAC A+. UGC approved 13 of its online degree programmes in June 2021, and the first online batch began that July.",
+    "usps": "The prospectus puts online student strength above 2,000, with the tenth batch in January 2026. Beyond the core degree, learners get foreign-language courses, skill-based value-add programmes and guest lectures.",
+    "learning": "Each new batch starts with Deeksharambh, a 7-day online orientation. Exams are AI-proctored, so you don't have to attend in person, and each subject is graded 25% continuous and 75% semester-end.",
+    "career": "According to the university, it offers placement assistance and career guidance. Support covers career counselling, resume and interview workshops, recruitment drives and internships.",
+    "faculty": "Dr. Malini Pande directs the online programmes, and Prof. Dr. S. Geethalakshmi is Vice Chancellor."
+  }
+}

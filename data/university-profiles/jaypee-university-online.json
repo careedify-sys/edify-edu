@@ -1,0 +1,342 @@
+{
+  "id": "jaypee-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.jiit.ac.in/",
+  "onlinePortal": "https://www.jiitonline.com/",
+  "portalOfficialEvidence": "www.jiit.ac.in links to https://www.jiitonline.com (recorded in audits/verify/jaypee-university-online-mba-2026-11-28.md). The portal is JIIT's Centre for Distance & Online Education.",
+  "established": {
+    "value": "2001",
+    "source": "https://www.jiitonline.com/about/about-us/"
+  },
+  "type": {
+    "value": "Deemed to be University (AICTE approved, NAAC accredited), part of the Jaypee Group",
+    "source": "https://www.jiitonline.com/about/about-us/"
+  },
+  "campus": {
+    "city": "Noida (Sector 62 and Sector 128)",
+    "state": "Uttar Pradesh",
+    "source": "https://www.jiitonline.com/about/about-us/"
+  },
+  "leadership": [
+    {
+      "name": "Prof. (Dr.) Vikas Saxena",
+      "designation": "Director, Centre for Distance & Online Education",
+      "source": "https://www.jiitonline.com/about/director-message/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Sangmitra Sawant",
+      "designation": "Industry expert / faculty mentor (Director & Assistant General Counsel, Procter & Gamble)",
+      "qualification": "not stated",
+      "area": "Legal Aspect of Business",
+      "programme": "MBA",
+      "source": "https://www.jiitonline.com/about/industry-experts/"
+    },
+    {
+      "name": "Dhruv Sawhney",
+      "designation": "Industry expert / faculty mentor (CEO & Co-Founder, Shipskart)",
+      "qualification": "not stated",
+      "area": "Pitch Deck & Start Up Valuation",
+      "programme": "MBA",
+      "source": "https://www.jiitonline.com/about/industry-experts/"
+    },
+    {
+      "name": "Jigar Rathod",
+      "designation": "Industry expert / faculty mentor (Digital Media Manager, Adidas)",
+      "qualification": "not stated",
+      "area": "Performance Marketing",
+      "programme": "MBA",
+      "source": "https://www.jiitonline.com/about/industry-experts/"
+    },
+    {
+      "name": "Akanksha Vohra (printed 'Akaknsha')",
+      "designation": "Industry expert / faculty mentor (Head of Projects, Jubilant Foodworks)",
+      "qualification": "not stated",
+      "area": "Design Thinking",
+      "programme": "MBA",
+      "source": "https://www.jiitonline.com/about/industry-experts/"
+    },
+    {
+      "name": "Anurag Pol",
+      "designation": "Industry expert / faculty mentor (Director Research & Advisory, Gartner)",
+      "qualification": "not stated",
+      "area": "Market Research",
+      "programme": "MBA",
+      "source": "https://www.jiitonline.com/about/industry-experts/"
+    },
+    {
+      "name": "Vicky Daswani",
+      "designation": "Industry expert / faculty mentor (Strategic Consulting)",
+      "qualification": "not stated",
+      "area": "Business Strategy",
+      "programme": "MBA",
+      "source": "https://www.jiitonline.com/about/industry-experts/"
+    },
+    {
+      "name": "Hitesh Mehta",
+      "designation": "Industry expert / faculty mentor (Amazon)",
+      "qualification": "not stated",
+      "area": "Product Development, Software Development",
+      "programme": "MBA",
+      "source": "https://www.jiitonline.com/about/industry-experts/"
+    },
+    {
+      "name": "Nishant Khurana",
+      "designation": "Industry expert / faculty mentor (Director Sales, Mediasmart)",
+      "qualification": "not stated",
+      "area": "Media Sales",
+      "programme": "MBA",
+      "source": "https://www.jiitonline.com/about/industry-experts/"
+    },
+    {
+      "name": "Mudit Kohli",
+      "designation": "Industry expert / faculty mentor (AVP Brand & Media Communication, IndusInd Bank)",
+      "qualification": "not stated",
+      "area": "Marketing Communication",
+      "programme": "MBA",
+      "source": "https://www.jiitonline.com/about/industry-experts/"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live interactive sessions plus recorded learning resources.",
+      "excerpt": "Live interactive sessions and recorded learning resources",
+      "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+    },
+    {
+      "claim": "Classes delivered from 'Bodh Kaksha' studio-enabled classrooms.",
+      "excerpt": "advanced Bodh Kaksha studio-enabled classrooms",
+      "source": "https://www.jiitonline.com/"
+    },
+    {
+      "claim": "Faculty trained at Berkeley, Harvard, INSEAD, BITS, IITs, IIMs, FMS; CXOs share industry perspectives online.",
+      "excerpt": "Experienced Academicians trained at Berkeley, Harvard, INSEAD, BITS, IITs, IIMs, FMS",
+      "source": "https://www.jiitonline.com/about/about-us/"
+    },
+    {
+      "claim": "Personalised learning paths assisted by AI tutoring systems.",
+      "excerpt": "Personalized learning paths assisted by advanced AI tutoring systems.",
+      "source": "https://www.jiitonline.com/"
+    },
+    {
+      "claim": "Annual meetups, webinars, hackathons and networking events.",
+      "excerpt": "exclusive annual meetups and engagement events",
+      "source": "https://www.jiitonline.com/"
+    },
+    {
+      "claim": "BBA offers recorded lectures anytime plus weekend live sessions.",
+      "excerpt": "Weekend live sessions designed around learner convenience",
+      "source": "https://www.jiitonline.com/academics/online-bba-programs/"
+    },
+    {
+      "claim": "Online proctored exams via an exam portal, with published exam guidelines and date sheets.",
+      "excerpt": "Proctored Exam Instructions and Guidelines",
+      "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Placement assurance support for the top 100 learners, based on performance criteria.",
+      "excerpt": "Placement assurance support for top 100 learners",
+      "kind": "university-claim",
+      "source": "https://www.jiitonline.com/"
+    },
+    {
+      "claim": "Career counselling, interview preparation, industry networking and placement support initiatives; the page states no institution can guarantee employment.",
+      "excerpt": "While no institution can guarantee employment",
+      "kind": "service",
+      "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+    },
+    {
+      "claim": "HRFY.ai AI-powered interview preparation access.",
+      "excerpt": "HRFY.ai access for AI-powered interview preparation.",
+      "kind": "service",
+      "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+    },
+    {
+      "claim": "Up to 6 professional certifications included (Harvard Business School certifications mentioned for MBA).",
+      "excerpt": "Access to up to 6 professional certifications",
+      "kind": "service",
+      "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+    },
+    {
+      "claim": "Free Grammarly subscription and a welcome kit.",
+      "excerpt": "Free Grammarly subscription for professional communication.",
+      "kind": "service",
+      "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Portal marks 25 years of academic excellence for JIIT.",
+      "excerpt": "25 Years of Academic Excellence",
+      "source": "https://www.jiitonline.com/"
+    },
+    {
+      "claim": "Curriculum co-created with industry leaders.",
+      "excerpt": "Curriculum co-created with industry leaders",
+      "source": "https://www.jiitonline.com/"
+    },
+    {
+      "claim": "MBA: one Major and one Minor specialisation.",
+      "excerpt": "You can choose 1 Major and 1 Minor Specialisation.",
+      "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "'A Grade by NAAC' (portal title)",
+      "source": "https://www.jiitonline.com/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "MBA and BBA described as UGC-entitled and DEB-recognised; register 2026-27 July row 13647 lists online MBA",
+      "source": "https://www.jiitonline.com/academics/online-mba-programs/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "JIIT described as AICTE approved",
+      "source": "https://www.jiitonline.com/about/about-us/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Harvard Business School (certifications)",
+      "what": "certification",
+      "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+    },
+    {
+      "name": "HRFY.ai",
+      "what": "industry",
+      "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+    },
+    {
+      "name": "Grammarly",
+      "what": "industry",
+      "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.jiitonline.com/academics/online-mba-programs/",
+      "highlights": [
+        {
+          "claim": "Two-year, four-semester programme for working professionals and graduates.",
+          "excerpt": "Two-year structured learning pathway across four semesters",
+          "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+        },
+        {
+          "claim": "Majors: HRM, Financial Management, Marketing Management, IT & Business Analytics; minors include General Management, Operations, AI & Data Science, Fintech, Hospital & Healthcare Management.",
+          "excerpt": "Major Specialisations (Choose 6 out of 8 Courses)",
+          "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+        },
+        {
+          "claim": "Harvard Business School certifications and value-added learning.",
+          "excerpt": "Harvard Business School certifications and value-added learning opportunities",
+          "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester I foundations include Economics for Business and Government, Financial Accounting, Business Statistics using Excel, Corporate Skill Development, Digital Transformation in Business.",
+          "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+        },
+        {
+          "claim": "Semester II includes HRM, Innovation and Entrepreneurship, India's Diversity & Business; Semester III includes AI in Business; Semester IV is specialisation and capstone.",
+          "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+        }
+      ],
+      "eligibility": {
+        "value": "Minimum 3-year degree from a recognised institution with at least 40% aggregate, all subjects cleared",
+        "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+      },
+      "examMode": {
+        "value": "Online proctored exams (exam portal and proctored exam guidelines)",
+        "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Career counselling, interview preparation, industry networking, placement support initiatives (no employment guarantee).",
+          "excerpt": "structured career support helps students strengthen their professional profiles",
+          "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+        }
+      ],
+      "copy": "JIIT's online MBA runs two years over four semesters and is aimed at working professionals and graduates. Students take a Major such as HRM, Financial Management, Marketing Management or IT & Business Analytics, plus a Minor, and semester III includes AI in Business."
+    },
+    "BBA": {
+      "pageUrl": "https://www.jiitonline.com/academics/online-bba-programs/",
+      "highlights": [
+        {
+          "claim": "Three-year, six-semester BBA with a Generative AI Excellence Certificate.",
+          "excerpt": "BBA with Generative AI Excellence Certificate",
+          "source": "https://www.jiitonline.com/academics/online-bba-programs/"
+        },
+        {
+          "claim": "Specialisations named: Finance, Business Analytics, Sales and Marketing, Human Resource Management.",
+          "excerpt": "specializations in Finance, Marketing, HR, and Analytics",
+          "source": "https://www.jiitonline.com/academics/online-bba-programs/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Early courses include Principles of Business Management, Introduction to Spreadsheets, Global Business Environment.",
+          "source": "https://www.jiitonline.com/academics/online-bba-programs/"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 passed in all subjects with minimum 40% marks",
+        "source": "https://www.jiitonline.com/academics/online-bba-programs/"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters",
+        "source": "https://www.jiitonline.com/academics/online-bba-programs/"
+      },
+      "examMode": {
+        "value": "Online proctored exams (portal-wide exam portal)",
+        "source": "https://www.jiitonline.com/"
+      },
+      "careerSupport": [],
+      "copy": "A Generative AI Excellence Certificate comes with the three-year online BBA. Specialisations named are Finance, Business Analytics, Sales and Marketing, and Human Resource Management."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "eligibility / eligibilityPct",
+      "ours": "Graduation with 50% marks (50)",
+      "official": "MBA: 3-year degree with at least 40%; BBA: 10+2 with 40%",
+      "source": "https://www.jiitonline.com/academics/online-mba-programs/"
+    },
+    {
+      "field": "programDetails.BBA.specs",
+      "ours": "['General Management']",
+      "official": "Finance, Business Analytics, Sales and Marketing, Human Resource Management",
+      "source": "https://www.jiitonline.com/academics/online-bba-programs/"
+    },
+    {
+      "field": "programs",
+      "ours": "['MBA', 'BBA']",
+      "official": "Portal also offers online BCA and MCA",
+      "source": "https://www.jiitonline.com/"
+    }
+  ],
+  "notes": "Industry experts are listed as 'Industry Experts & Faculty Mentors'; no core faculty list was found, so the faculty entries are industry mentors (employer shown in designation). 'Placement assurance support for top 100 learners' is the portal's own wording; do not upgrade to 'placement guarantee' (the MBA page itself says no institution can guarantee employment). The Week / India Today rankings are magazine rankings for the campus, not regulator data. NAAC: JIIT Noida is A (c2, 3.1, 24-01-2023) per audits/naac-audit-2026-11-19.md; do not confuse with JUIT Waknaghat (A+). The CEO named on the CEO message page was not captured in text. Fees, EMI and scholarships were seen and not recorded (out of scope).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 50,
+  "copy": {
+    "intro": "JIIT in Noida dates to 2001 and is a deemed-to-be university within the Jaypee Group. Online classes combine live interactive sessions with recorded resources, taught from its 'Bodh Kaksha' studio-enabled classrooms.",
+    "usps": "The JIIT portal stresses a curriculum co-created with industry leaders. MBA students also pick one Major and one Minor specialisation.",
+    "learning": "Faculty trained at Berkeley, Harvard, INSEAD, BITS, IITs, IIMs and FMS teach the courses, and CXOs share industry views online. Exams are online and proctored through an exam portal with published date sheets.",
+    "career": "Career counselling, interview preparation and placement support are on offer, the university says, and its page adds that no institution can promise employment. Placement assurance support goes to the 100 strongest learners, judged on performance criteria.",
+    "faculty": "Prof. (Dr.) Vikas Saxena directs the Centre for Distance & Online Education, and the mentors below include industry experts from firms such as Procter & Gamble and Adidas."
+  }
+}

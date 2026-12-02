@@ -1,0 +1,442 @@
+{
+  "id": "amity-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.amity.edu/",
+  "onlinePortal": "https://amityonline.com/",
+  "portalOfficialEvidence": "lib/data.ts officialUrl is https://amityonline.com; the portal names Amity University Online in its consent text and lists Amity University leadership (Founder President, Chancellors, VC of Amity University Uttar Pradesh). Main-domain link not re-checked today.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": null,
+    "source": null
+  },
+  "campus": {
+    "city": null,
+    "state": null,
+    "source": "https://amityonline.com/about-us"
+  },
+  "leadership": [
+    {
+      "name": "Dr. Ashok K. Chauhan",
+      "designation": "Founder President, Ritnand Balved Education Foundation",
+      "source": "https://amityonline.com/about-us"
+    },
+    {
+      "name": "Dr. Atul Chauhan",
+      "designation": "Chancellor, Amity University; President, RBEF; CEO, AKC Group of Companies",
+      "source": "https://amityonline.com/about-us"
+    },
+    {
+      "name": "Dr. Aseem Chauhan",
+      "designation": "Chancellor, Amity University; Additional President, RBEF; CEO, Amity Capital Ventures",
+      "source": "https://amityonline.com/about-us"
+    },
+    {
+      "name": "Mr. Ajit Chauhan",
+      "designation": "Chairman, Amity Online, Amity Skills & Vocational Training; Deputy President, RBEF",
+      "source": "https://amityonline.com/about-us"
+    },
+    {
+      "name": "Dr. B. Shukla",
+      "designation": "Vice Chancellor, Amity University Uttar Pradesh (M.Tech IIT Kharagpur, Ph.D. Queen's University UK)",
+      "source": "https://amityonline.com/about-us"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Coral Jasmine Barboza",
+      "designation": "Deputy Director",
+      "qualification": "PhD in General Management",
+      "area": "General, HR, Strategic and Marketing Management, Organisational Behaviour",
+      "programme": "MBA",
+      "source": "https://amityonline.com/master-of-business-administration-online"
+    },
+    {
+      "name": "Dr. Divya Bansal",
+      "designation": "Deputy Director",
+      "qualification": "PhD in Management, MBA in Marketing & Entrepreneurship",
+      "area": "Marketing, entrepreneurship, business analytics",
+      "programme": "MBA",
+      "source": "https://amityonline.com/master-of-business-administration-online"
+    },
+    {
+      "name": "Dr. Mona Chaudhary",
+      "designation": "Assistant Professor",
+      "qualification": "B.Com (Hons), MBA, Diploma in Labour Laws",
+      "area": "HRM, OB, Labour Laws",
+      "programme": "MBA",
+      "source": "https://amityonline.com/master-of-business-administration-online"
+    },
+    {
+      "name": "Dr. Sunil Kumar",
+      "designation": "Associate Professor",
+      "qualification": "Ph.D. in Management",
+      "area": "Supply chain and quality",
+      "programme": "MBA",
+      "source": "https://amityonline.com/master-of-business-administration-online"
+    },
+    {
+      "name": "Dr. Rashmi Saxena",
+      "designation": "Assistant Professor",
+      "qualification": "Ph.D. in Management, MBA",
+      "area": "Management",
+      "programme": "MBA",
+      "source": "https://amityonline.com/master-of-business-administration-online"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Self-paced study through video lessons, visual explainers and interactive practice exercises.",
+      "excerpt": "Learn at your own pace",
+      "source": "https://amityonline.com/master-of-business-administration-online"
+    },
+    {
+      "claim": "AI learning companion Prof. AMI 3.0 helps with assignments and doubts.",
+      "excerpt": "Prof. AMI 3.0 guides you through assignments, clears doubts instantly",
+      "source": "https://amityonline.com/"
+    },
+    {
+      "claim": "Platform offers AI summaries, smart practice questions and built-in note tools.",
+      "excerpt": "AI summaries, smart practice questions, built-in note tools",
+      "source": "https://amityonline.com/"
+    },
+    {
+      "claim": "Gamified business simulations and live industry projects in the MBA.",
+      "excerpt": "Gamified Business Simulations",
+      "source": "https://amityonline.com/master-of-business-administration-online"
+    },
+    {
+      "claim": "Orientations, meetups and convocation at Amity campuses across India.",
+      "excerpt": "Attend orientations, meetups, and convocation across Amity campuses",
+      "source": "https://amityonline.com/"
+    },
+    {
+      "claim": "beSocial virtual student hub for networking, clubs and events.",
+      "excerpt": "beSocial: Your Virtual Student Hub",
+      "source": "https://amityonline.com/"
+    },
+    {
+      "claim": "MBA page describes 24x7 mentorship and simulations.",
+      "excerpt": "personalized learning, 24x7 mentorship, and cutting-edge simulations",
+      "source": "https://amityonline.com/master-of-business-administration-online"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "AI resume builder, AI job matching, role matching and mock interview practice.",
+      "excerpt": "Build industry-ready resumes instantly with AI.",
+      "kind": "service",
+      "source": "https://amityonline.com/"
+    },
+    {
+      "claim": "1-on-1 sessions with certified career coaches and a customised career roadmap.",
+      "excerpt": "1-on-1 sessions with certified career coaches.",
+      "kind": "service",
+      "source": "https://amityonline.com/"
+    },
+    {
+      "claim": "Job readiness via certifications, industry visits, workshops and masterclasses.",
+      "excerpt": "Real-world learning via industry visits.",
+      "kind": "service",
+      "source": "https://amityonline.com/"
+    },
+    {
+      "claim": "University states 1,00,000+ job opportunities created.",
+      "excerpt": "1,00,000+ Job opportunities created",
+      "kind": "university-claim",
+      "source": "https://amityonline.com/"
+    },
+    {
+      "claim": "University states 450+ top hiring partners.",
+      "excerpt": "450+ Top hiring partners",
+      "kind": "university-claim",
+      "source": "https://amityonline.com/"
+    },
+    {
+      "claim": "University states 100% placement assistance (assistance, not placement).",
+      "excerpt": "100% Placement assistance",
+      "kind": "university-claim",
+      "source": "https://amityonline.com/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "University states a learner community of 250,000+.",
+      "excerpt": "250,000+ Learners",
+      "source": "https://amityonline.com/"
+    },
+    {
+      "claim": "University states learners across 150+ countries.",
+      "excerpt": "learners across 150+ countries",
+      "source": "https://amityonline.com/about-us"
+    },
+    {
+      "claim": "Live industry projects with project certifications.",
+      "excerpt": "Earn project certifications and build a recruiter-ready portfolio",
+      "source": "https://amityonline.com/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "UGC-entitled online degree, equivalent to on-campus programs",
+      "source": "https://amityonline.com/master-of-business-administration-online",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "WASC",
+      "value": "Accredited by the Western Association of Schools and Colleges (WASC), per the university (exclusivity claim not verified, so not repeated)",
+      "source": "https://amityonline.com/master-of-business-administration-online",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "QAA (UK)",
+      "value": "Accredited by the UK's Quality Assurance Agency",
+      "source": "https://amityonline.com/master-of-business-administration-online",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "WES",
+      "value": "Degrees recognized by World Education Services (WES) Canada & USA",
+      "source": "https://amityonline.com/master-of-business-administration-online",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "QS",
+      "value": "QS Ranked Online MBA, top 10 in Asia Pacific, 2024",
+      "source": "https://amityonline.com/master-of-business-administration-online",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Paytm",
+      "what": "industry",
+      "source": "https://amityonline.com/master-of-computer-applications-online"
+    },
+    {
+      "name": "TCS iON",
+      "what": "industry",
+      "source": "https://amityonline.com/master-of-computer-applications-online"
+    },
+    {
+      "name": "HCLTech",
+      "what": "industry",
+      "source": "https://amityonline.com/master-of-computer-applications-online"
+    },
+    {
+      "name": "KPMG",
+      "what": "industry",
+      "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+    },
+    {
+      "name": "PMI (PMP, CAPM, PMI-CPMAI certification pathways)",
+      "what": "certification",
+      "source": "https://amityonline.com/"
+    },
+    {
+      "name": "ACCA (MBA International Finance)",
+      "what": "certification",
+      "source": "https://amityonline.com/master-of-business-administration-online"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://amityonline.com/master-of-business-administration-online",
+      "highlights": [
+        {
+          "claim": "Specialisation tabs include Digital Marketing, Entrepreneurship & Leadership, Finance & Accounting, HRM, IT Management, International Business, International Finance (ACCA), Marketing & Sales, Production & Operations, Hospital & Healthcare, Construction Project Management.",
+          "excerpt": "International Finance (ACCA)",
+          "source": "https://amityonline.com/master-of-business-administration-online"
+        },
+        {
+          "claim": "Further tracks: Career Restart Pathway, PMI Certification Pathways, Dual Specialization, General Management.",
+          "excerpt": "MBA with PMI® Certification Pathways",
+          "source": "https://amityonline.com/master-of-business-administration-online"
+        },
+        {
+          "claim": "AI Tools and Applications is a listed course.",
+          "excerpt": "AI Tools and Applications",
+          "source": "https://amityonline.com/master-of-business-administration-online"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Courses listed include Statistics for Management, Professional Communication, Accounting for Managers, Legal Aspects of Business, Business Research Methods, Human Resource Management, Conflict Resolution and Management, plus four specialisation electives.",
+          "source": "https://amityonline.com/master-of-business-administration-online"
+        }
+      ],
+      "eligibility": {
+        "value": "NOT FOUND in today's page text (eligibility section did not render). The 2026-11-18 verify sheet read: graduation in any discipline with minimum 40% (below 40%: admission test).",
+        "source": "https://amityonline.com/master-of-business-administration-online"
+      },
+      "duration": {
+        "value": "2 years, 4 semesters",
+        "source": "https://amityonline.com/master-of-business-administration-online"
+      },
+      "examMode": {
+        "value": "NOT FOUND in today's page text. The 2026-11-18 verify sheet read: online exams 100% remote and digitally proctored.",
+        "source": "https://amityonline.com/master-of-business-administration-online"
+      },
+      "careerSupport": [
+        {
+          "claim": "Same career services block as the home page: AI resume tools, career coaching, job-readiness initiatives.",
+          "excerpt": "Personalized Career Coaching & Counselling",
+          "source": "https://amityonline.com/master-of-business-administration-online"
+        }
+      ],
+      "copy": "Amity's online MBA runs for two years over four semesters. Specialisations include Digital Marketing, HRM, International Finance (ACCA) and Construction Project Management, and there are tracks such as a Career Restart Pathway, PMI Certification Pathways and Dual Specialization. Courses include Statistics for Management and Business Research Methods, and AI Tools and Applications is a listed course."
+    },
+    "MCA": {
+      "pageUrl": "https://amityonline.com/master-of-computer-applications-online",
+      "highlights": [
+        {
+          "claim": "Industry-aligned MCA specialisations built with Paytm, TCS iON and HCLTech.",
+          "excerpt": "Industry-aligned MCA specializations in collaboration with Paytm, TCS iON & HCLTech.",
+          "source": "https://amityonline.com/master-of-computer-applications-online"
+        },
+        {
+          "claim": "Industry-driven projects on live business problems.",
+          "excerpt": "Solve live business problems through industry-driven projects",
+          "source": "https://amityonline.com/master-of-computer-applications-online"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Courses include Data Structures using Python Programming, Advanced Database Management Systems, Advanced Software Engineering Principles.",
+          "source": "https://amityonline.com/master-of-computer-applications-online"
+        }
+      ],
+      "eligibility": {
+        "value": "NOT FOUND in page text",
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      },
+      "duration": {
+        "value": "2 Years",
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      },
+      "careerSupport": [],
+      "copy": "Specialisations in the two-year online MCA are built with Paytm, TCS iON and HCLTech. Projects use live business problems, and courses include Data Structures using Python Programming and Advanced Database Management Systems."
+    },
+    "BBA": {
+      "pageUrl": "https://amityonline.com/bachelor-of-business-administration-online",
+      "highlights": [
+        {
+          "claim": "Specialisations in Data Analytics (with HCLTech) and Travel and Tourism Management.",
+          "excerpt": "Data Analytics (in collaboration with HCLTech) and Travel and Tourism Management",
+          "source": "https://amityonline.com/bachelor-of-business-administration-online"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Courses include Fundamentals of HRM, Fundamentals of Financial Management, Principles of Organizational Behaviour, Essentials of Production and Operations Management.",
+          "source": "https://amityonline.com/bachelor-of-business-administration-online"
+        }
+      ],
+      "eligibility": {
+        "value": "NOT FOUND in page text",
+        "source": "https://amityonline.com/bachelor-of-business-administration-online"
+      },
+      "duration": {
+        "value": "3 Years",
+        "source": "https://amityonline.com/bachelor-of-business-administration-online"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": "https://amityonline.com/bachelor-of-business-administration-online"
+      },
+      "careerSupport": [],
+      "copy": "Amity's three-year online BBA offers a Data Analytics specialisation built with HCLTech, and another in Travel and Tourism Management. Courses include Fundamentals of HRM and Principles of Organizational Behaviour."
+    },
+    "BCA": {
+      "pageUrl": "https://amityonline.com/bachelor-of-computer-applications-online",
+      "highlights": [
+        {
+          "claim": "Industry-aligned BCA specialisations created with HCLTech, Paytm, TCS iON and KPMG.",
+          "excerpt": "Industry-aligned BCA specializations created with HCLTech, Paytm, TCS iON & KPMG",
+          "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Courses include Software Engineering and Modeling, Introduction to Database Management Systems, Object Oriented Programming Using Java.",
+          "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+        }
+      ],
+      "eligibility": {
+        "value": "NOT FOUND in page text",
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      },
+      "duration": {
+        "value": "3 Years",
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      },
+      "careerSupport": [],
+      "copy": "The three-year BCA comes with specialisations created with HCLTech, Paytm, TCS iON and KPMG. Courses include Software Engineering and Modeling and Object Oriented Programming Using Java."
+    },
+    "B.Com": {
+      "pageUrl": "https://amityonline.com/bachelor-of-commerce-online",
+      "highlights": [
+        {
+          "claim": "University claims India's first UGC-recognised online B.Com.",
+          "excerpt": "India's First UGC-Recognized Online B.Com",
+          "source": "https://amityonline.com/bachelor-of-commerce-online"
+        },
+        {
+          "claim": "Leadership practice through business-leader role simulations.",
+          "excerpt": "Step into a business leader's role",
+          "source": "https://amityonline.com/bachelor-of-commerce-online"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Courses include Fundamentals of Financial Management, Ethics and Corporate Governance, International Financial Management, Investment Analysis and Portfolio Management.",
+          "source": "https://amityonline.com/bachelor-of-commerce-online"
+        }
+      ],
+      "eligibility": {
+        "value": "NOT FOUND in page text",
+        "source": "https://amityonline.com/bachelor-of-commerce-online"
+      },
+      "duration": {
+        "value": "3 Years",
+        "source": "https://amityonline.com/bachelor-of-commerce-online"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": "https://amityonline.com/bachelor-of-commerce-online"
+      },
+      "careerSupport": [],
+      "copy": "Role simulations in the three-year online B.Com put learners in the position of business leaders. Courses include Ethics and Corporate Governance and Investment Analysis and Portfolio Management."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "NAAC",
+      "ours": "naac 'A+' and approvals 'NAAC A+'",
+      "official": "NAAC valid list (14-08-2025) has no row for Amity University Uttar Pradesh; amityonline.com pages read today print no NAAC grade",
+      "source": "audits/naac-audit-2026-11-19.md (naac.gov.in list)"
+    }
+  ],
+  "notes": "Faculty bio inconsistencies on the portal: Dr. Sachit Paliwal is headed Associate Professor with 12+ years but the bio says Assistant Professor with 14 years; Dr. Sunil Kumar 10+ vs 11+ years. The 'India's only' QS and WASC claims are the university's own and unverified (memory notes an earlier false 'ONLY QS-ranked' tagline issue). Student testimonials on the pages were not recorded. Eligibility and exam mode sections did not render in either http or Obscura reads today. Fees, scholarships and EMI out of scope. Amity has many more programmes (BA, MA, M.Com, M.Sc) than our programs array; only MBA, MCA, BBA, BCA, B.Com covered. Review 2026-11-28: WASC value reworded to drop the unverified 'India's only' exclusivity.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 56,
+  "copy": {
+    "intro": "Amity Online is the online wing of Amity University, chaired by Mr. Ajit Chauhan. The university states a learner community of 250,000+ across 150+ countries. An AI learning companion, Prof. AMI 3.0, helps learners with assignments and doubts.",
+    "usps": "Amity leans on industry tie-ins. AI and industry certifications are built into the degree, and live industry projects earn project certifications.",
+    "learning": "Learners study at their own pace through video lessons, visual explainers and practice exercises, with AI summaries and note tools on the platform. Orientations, meetups and convocation take place at Amity campuses across India.",
+    "career": "Career services include an AI resume builder, job matching, mock interviews and 1-on-1 sessions with certified career coaches. The university states it gives 100% placement assistance and has 450+ hiring partners.",
+    "faculty": "Founder President Dr. Ashok K. Chauhan heads the leadership list, and the faculty named below include Deputy Directors Dr. Coral Jasmine Barboza and Dr. Divya Bansal."
+  }
+}

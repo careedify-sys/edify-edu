@@ -1,0 +1,161 @@
+{
+  "id": "graphic-era-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://geu.ac.in/",
+  "onlinePortal": null,
+  "portalOfficialEvidence": "NOT CONFIRMED. geuonline.com presents itself as GEU's online programmes site (its apply buttons go to apply.geu.ac.in and it lists admissions.ddoe@geu.ac.in), but it is not on the geu.ac.in domain and neither the geu.ac.in home page, the about page nor the geu.ac.in sitemap links to it (checked today). Under the brief's rule its content was not used.",
+  "established": {
+    "value": "Deemed-to-be University status granted in 2008 under section 3 of the UGC Act 1956; origins as a computer centre in 1993",
+    "source": "https://geu.ac.in/about-us/about-overview"
+  },
+  "type": {
+    "value": "Deemed to be University",
+    "source": "https://geu.ac.in/about-us/about-overview"
+  },
+  "campus": {
+    "city": "Dehradun",
+    "state": "Uttarakhand",
+    "source": "https://geu.ac.in/about-us/about-overview"
+  },
+  "leadership": [
+    {
+      "name": "Prof. (Dr.) Kamal Ghanshala",
+      "designation": "Founder; President, Graphic Era Educational Society (GEES)",
+      "source": "https://geu.ac.in/about-us/about-overview"
+    }
+  ],
+  "faculty": [],
+  "learning": [],
+  "careerSupport": [
+    {
+      "claim": "The university claims 50,000+ alumni worldwide.",
+      "excerpt": "50,000+ Alumni Across The Globe",
+      "kind": "university-claim",
+      "source": "https://geu.ac.in/about-us/about-overview"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "The university says it placed among the top 50 universities in India in NIRF 2025.",
+      "excerpt": "secured a place among the top 50 universities in India",
+      "source": "https://geu.ac.in/about-us/about-overview"
+    },
+    {
+      "claim": "The university says it set up India's first Centre of Excellence in AI, Skill Development and Innovation, with NVIDIA and Apple/Infosys collaborations.",
+      "excerpt": "India's very first Centre of Excellence in Artificial Intelligence, Skill Development & Innovation",
+      "source": "https://geu.ac.in/about-us/about-overview"
+    },
+    {
+      "claim": "The university reports 7 NBA-accredited programmes and about 37,000 students.",
+      "excerpt": "07 NBA Accredited Programs",
+      "source": "https://geu.ac.in/about-us/about-overview"
+    },
+    {
+      "claim": "It runs a DST-recognised Technology Business Incubator (TBI-GEU).",
+      "excerpt": "a DST-recognized hub supporting startups and entrepreneurship in Uttarakhand",
+      "source": "https://geu.ac.in/about-us/about-overview"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27 July, listed as 'Graphic Era', Deemed University: MBA, MCA, BBA, BCA, B.Com (Hons)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "University site: 'A+' NAAC grade. NAAC list (as on 14-08-2025): A+, cycle 2, CGPA 3.29, declared 23-08-2022",
+      "source": "https://geu.ac.in/about-us/about-overview",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NIRF",
+      "value": "University site: among top 50 universities in India in NIRF 2025 (no exact rank printed in the text read)",
+      "source": "https://geu.ac.in/about-us/about-overview",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "AICTE",
+      "value": "AICTE and UGC logos listed on the about page",
+      "source": "https://geu.ac.in/about-us/about-overview",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "NVIDIA",
+      "what": "industry",
+      "source": "https://geu.ac.in/about-us/about-overview"
+    },
+    {
+      "name": "Apple/Infosys (iOS development)",
+      "what": "industry",
+      "source": "https://geu.ac.in/about-us/about-overview"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": []
+    },
+    "MCA": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": null,
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [],
+  "notes": "Portal problem: geuonline.com is not linked from geu.ac.in, so it fails the brief's official-portal test and was not used. It also carries unedited website-template filler: the leadership page lists fictional people with @email.com addresses (e.g. 'Harriet Erickson, Vice President, Student Affairs'), the MBA page shows dummy course codes ('Rhetoric of Social Movements ESTU 873') and a New York address, and the about page has a stock testimonial ('Emma Matthews, BA Literary Studies'). Its genuine-looking lines name Chancellor Dr. Vijay Kumar Saraswat, Vice Chancellor Prof. (Dr.) Narpinder Singh and Director DDOE Dr. H. Nagaraja Udupa, and claim GEU is the 'first and only University in Uttarakhand' approved for online education; none of this is recorded above because of the portal rule. If Rishi accepts geuonline.com as official (the earlier sheet audits/verify/graphic-era-university-online-mba-2026-11-28.md raised this as a question), those facts plus MBA duration (2-5 years), eligibility (10+2+3 in any stream) and the Major/Minor specialisation model can be added. Our site's NIRF #48 / #52 Management figures are not printed as numbers in the geu.ac.in text read, and nirfindia.org returns 403.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 15,
+  "copy": {
+    "intro": "Graphic Era began as a computer centre in 1993 and received deemed-to-be-university status in 2008. The Dehradun university holds NAAC A+. Its online catalogue covers the MBA, MCA, BBA, BCA and B.Com (Hons).",
+    "usps": "By its own account, the university set up India's first Centre of Excellence in AI, Skill Development and Innovation, with NVIDIA and Apple/Infosys collaborations. It also runs a Technology Business Incubator, TBI-GEU, for startups.",
+    "learning": null,
+    "career": null,
+    "faculty": null
+  }
+}

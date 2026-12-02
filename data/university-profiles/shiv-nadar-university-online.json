@@ -1,0 +1,148 @@
+{
+  "id": "shiv-nadar-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://snu.edu.in/",
+  "onlinePortal": "https://ace.snu.edu.in/mba-online-admission/",
+  "portalOfficialEvidence": "ace.snu.edu.in is a subdomain of snu.edu.in (Academy of Continuing Education, listed under Schools and Centers on snu.edu.in).",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Institution of Eminence (recognised by the Ministry of Education on 3 August 2022)",
+    "source": "https://snu.edu.in/home/"
+  },
+  "campus": {
+    "city": "Delhi-NCR (Gautam Buddha Nagar)",
+    "state": "Uttar Pradesh",
+    "source": "https://snu.edu.in/home/"
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Blended model: interactive live online lectures with self-study material, recorded sessions and hands-on assignments.",
+      "excerpt": "interactive live Online lectures combined with self-study material, recorded sessions",
+      "source": "https://ace.snu.edu.in/mba-online-admission/"
+    },
+    {
+      "claim": "900+ learning hours, as stated.",
+      "excerpt": "900+ LEARNING HOURS",
+      "source": "https://ace.snu.edu.in/mba-online-admission/",
+      "kind": "university-claim"
+    },
+    {
+      "claim": "Campus residency for networking with peers and faculty and hands-on learning.",
+      "excerpt": "An immersive experience for students with invaluable networking opportunities",
+      "source": "https://ace.snu.edu.in/mba-online-admission/"
+    },
+    {
+      "claim": "Learners connect with faculty, industry experts and peers in an experiential environment.",
+      "excerpt": "connect with faculty, industry experts, peers",
+      "source": "https://ace.snu.edu.in/mba-online-admission/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Graduates gain alumni status of Shiv Nadar Institution of Eminence.",
+      "excerpt": "Gain the coveted alumni status of Shiv Nadar Institute of Eminence",
+      "kind": "service",
+      "source": "https://ace.snu.edu.in/mba-online-admission/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Two-year MBA in online mode with a campus residency, designed for working professionals.",
+      "excerpt": "2 YEAR MBA DEGREE with CAMPUS RESIDENCY",
+      "source": "https://ace.snu.edu.in/mba-online-admission/"
+    },
+    {
+      "claim": "40 faculty from prestigious universities with industry experience, per the university.",
+      "excerpt": "40 WORLD-CLASS FACULTY",
+      "source": "https://ace.snu.edu.in/mba-online-admission/",
+      "kind": "university-claim"
+    },
+    {
+      "claim": "Curriculum emphasises digital transformation, entrepreneurship and business strategy.",
+      "excerpt": "skills for managing digital transformation, entrepreneurship, and business strategy",
+      "source": "https://ace.snu.edu.in/mba-online-admission/"
+    },
+    {
+      "claim": "Shiv Nadar states it became the youngest university recognised as an Institution of Eminence (3 Aug 2022).",
+      "excerpt": "became the youngest university to be recognized as an Institution of Eminence",
+      "source": "https://snu.edu.in/home/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "Institution of Eminence",
+      "value": "Recognised by the Ministry of Education, 3 August 2022",
+      "source": "https://snu.edu.in/home/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://ace.snu.edu.in/mba-online-admission/",
+      "highlights": [
+        {
+          "claim": "Participants from different geographies network with professionals across functions and industries.",
+          "excerpt": "network with professionals from diverse functions, managerial levels",
+          "source": "https://ace.snu.edu.in/mba-online-admission/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Four specialisations: Data Science & Analytics; Digital Finance; Human Resources; Marketing",
+          "source": "https://ace.snu.edu.in/mba-online-admission/"
+        }
+      ],
+      "eligibility": {
+        "value": "Bachelor's degree or equivalent with at least 50% marks or equivalent CGPA from recognised universities, deemed universities, INIs or a professional body (ICAI, ICSI, ICWAI)",
+        "source": "https://ace.snu.edu.in/mba-online-admission/"
+      },
+      "duration": {
+        "value": "2 years, with campus residency",
+        "source": "https://ace.snu.edu.in/mba-online-admission/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Shiv Nadar University's online MBA is a two-year programme with a campus residency, designed for working professionals. Learners choose from four specialisations: Data Science & Analytics, Digital Finance, Human Resources and Marketing. Participants come from different geographies, functions and industries."
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://snu.edu.in/programs/mba-degree-in-online-mode",
+      "reason": "404"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "UGC-DEB",
+      "ours": "UGC DEB approved",
+      "official": "No 2026-27 online MBA row in the DEB register (last row 2025-26)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+    },
+    {
+      "field": "examMode",
+      "ours": "Online",
+      "official": "Not stated; delivery includes a campus residency",
+      "source": "https://ace.snu.edu.in/mba-online-admission/"
+    }
+  ],
+  "notes": "The snu.edu.in online MBA programme page that our sources referenced now returns 404; the ACE admission page is undated and names no faculty. No placement or career-service claims are printed. Established year and VC name not printed in the home page text read.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 15,
+  "thin": false,
+  "copy": {
+    "intro": "Shiv Nadar University is based in Gautam Buddha Nagar in Delhi-NCR. Its online MBA runs for two years with a campus residency, combining live online lectures, recorded sessions and hands-on assignments.",
+    "usps": "The university states it has 40 faculty with industry experience. Its curriculum puts weight on digital transformation, entrepreneurship and business strategy.",
+    "learning": "The blended model mixes live lectures with self-study material, and the university puts the total at 900+ learning hours. A campus residency brings learners together with peers and faculty.",
+    "career": null,
+    "faculty": null
+  }
+}

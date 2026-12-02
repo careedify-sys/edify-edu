@@ -1,0 +1,235 @@
+{
+  "id": "shivaji-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.unishivaji.ac.in/",
+  "onlinePortal": "https://online.unishivaji.ac.in/",
+  "portalOfficialEvidence": "Portal is a subdomain of unishivaji.ac.in, run by the university's Centre for Distance and Online Education (cdoe@unishivaji.ac.in) and carrying messages from the Vice Chancellor and Registrar.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "State University",
+    "source": "https://online.unishivaji.ac.in/mba/"
+  },
+  "campus": {
+    "city": "Kolhapur",
+    "state": "Maharashtra",
+    "source": "https://online.unishivaji.ac.in/mba/"
+  },
+  "leadership": [
+    {
+      "name": "Prof. (Dr.) Rajnish K. Kamat",
+      "designation": "Hon'ble Vice Chancellor",
+      "source": "https://online.unishivaji.ac.in/"
+    },
+    {
+      "name": "Prof. (Dr.) Jyoti P. Jadhav",
+      "designation": "Hon'ble Pro-Vice Chancellor",
+      "source": "https://online.unishivaji.ac.in/"
+    },
+    {
+      "name": "Dr. Vilas N. Shinde",
+      "designation": "Hon'ble Registrar",
+      "source": "https://online.unishivaji.ac.in/"
+    },
+    {
+      "name": "Prof. (Dr.) P. S. Patankar",
+      "designation": "Director, CDOE",
+      "source": "https://online.unishivaji.ac.in/"
+    },
+    {
+      "name": "Shri. Vinay B. Shinde",
+      "designation": "Deputy Registrar",
+      "source": "https://online.unishivaji.ac.in/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Dedicated learning management system.",
+      "excerpt": "Dedicated and User Friendly Learning Management System",
+      "source": "https://online.unishivaji.ac.in/"
+    },
+    {
+      "claim": "Weekly discussion forums.",
+      "excerpt": "Weekly Discussion Forums",
+      "source": "https://online.unishivaji.ac.in/"
+    },
+    {
+      "claim": "Live sessions and discussion forums in the MBA.",
+      "excerpt": "Interactive Programme through Live Sessions/Discussion Forums.",
+      "source": "https://online.unishivaji.ac.in/mba/"
+    },
+    {
+      "claim": "Study materials prepared to AICTE/UGC standards.",
+      "excerpt": "Study materials with standards as per AICTE / UGC",
+      "source": "https://online.unishivaji.ac.in/"
+    },
+    {
+      "claim": "Personalised mentorship.",
+      "excerpt": "Personalized Mentorship",
+      "source": "https://online.unishivaji.ac.in/"
+    },
+    {
+      "claim": "M.Com offers both live interactive sessions and recorded lectures.",
+      "excerpt": "live interactive sessions and recorded lectures for flexible learning",
+      "source": "https://online.unishivaji.ac.in/mcom"
+    },
+    {
+      "claim": "24x7 connectivity through social media.",
+      "excerpt": "24 x 7 online connectivity through social media",
+      "source": "https://online.unishivaji.ac.in/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Career-oriented training and placement assistance is provided.",
+      "excerpt": "Provision for Career Oriented Training and Placement Assistance",
+      "kind": "service",
+      "source": "https://online.unishivaji.ac.in/mba/"
+    },
+    {
+      "claim": "The portal headline mentions placement opportunities and assistance; it is not a placement guarantee.",
+      "excerpt": "100% Opportunities of Placement and Assistance for it",
+      "kind": "service",
+      "source": "https://online.unishivaji.ac.in/"
+    },
+    {
+      "claim": "MBA emphasises employability skills.",
+      "excerpt": "Emphasis on Employability Skills and Abilities.",
+      "kind": "service",
+      "source": "https://online.unishivaji.ac.in/mba/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "AICTE-approved MBA run by a state university.",
+      "excerpt": "AICTE Approved Programme run by State University.",
+      "source": "https://online.unishivaji.ac.in/mba/"
+    },
+    {
+      "claim": "The portal says the university is celebrating 60 years.",
+      "excerpt": "Celebrating 60 years of Excellence",
+      "source": "https://online.unishivaji.ac.in/"
+    },
+    {
+      "claim": "Dual elective policy: MBA learners choose two of five electives.",
+      "excerpt": "Learner may choose any two electives among 05 given below",
+      "source": "https://online.unishivaji.ac.in/mba/"
+    },
+    {
+      "claim": "Per the FAQ, the online M.Com is treated as equivalent to a regular M.Com degree.",
+      "excerpt": "treated equivalent to a regular M.Com degree",
+      "source": "https://online.unishivaji.ac.in/mcom"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "2026-27 July, Online(OL), Shivaji University, Master of Business Administration",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A++ (Registrar's message on portal); NAAC list: U-0325, cycle 4, CGPA 3.52, A++, declared 31-03-2021",
+      "source": "https://online.unishivaji.ac.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "Online MBA described as AICTE approved; portal links an AICTE approval PDF (not read)",
+      "source": "https://online.unishivaji.ac.in/mba/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://online.unishivaji.ac.in/mba/",
+      "highlights": [
+        {
+          "claim": "Dynamic and need-based learning system.",
+          "excerpt": "Dynamic and Need Based Learning System.",
+          "source": "https://online.unishivaji.ac.in/mba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Electives from 2024-25 (choose any two): Marketing Management; Human Resource Management; Financial Management; Production and Operations Management; International Business",
+          "source": "https://online.unishivaji.ac.in/mba/"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduate from any faculty; Maharashtra General 50%, Reserved 45%; other candidates minimum 50%; foreign students need an AIU equivalence certificate",
+        "source": "https://online.unishivaji.ac.in/mba/"
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Roles listed after the MBA include Marketing Manager, HR Manager, Business Analytics Consultant, Data Analyst, Entrepreneur.",
+          "excerpt": "Opportunities after MBA",
+          "source": "https://online.unishivaji.ac.in/mba/"
+        }
+      ],
+      "copy": "Shivaji University's online MBA follows what it calls a dynamic, need-based learning system. From 2024-25, learners choose any two electives from Marketing Management, Human Resource Management, Financial Management, Production and Operations Management and International Business. Roles listed after the degree include Marketing Manager, HR Manager and Data Analyst."
+    },
+    "M.Com": {
+      "pageUrl": "https://online.unishivaji.ac.in/mcom",
+      "highlights": [
+        {
+          "claim": "No entrance exam; admission on academic qualifications.",
+          "excerpt": "No entrance exam is required.",
+          "source": "https://online.unishivaji.ac.in/mcom"
+        },
+        {
+          "claim": "Builds expertise in accounting, finance, taxation and management.",
+          "excerpt": "Build expertise in accounting, finance, taxation, and management.",
+          "source": "https://online.unishivaji.ac.in/mcom"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "B.Com or equivalent from a recognized university; minimum 50% aggregate (open), 45% (reservation)",
+        "source": "https://online.unishivaji.ac.in/mcom"
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Career options listed: Accountant, Financial Analyst, Auditor, Banking Executive, teaching and research.",
+          "excerpt": "Accountant, Financial Analyst, Auditor, Banking Executive",
+          "source": "https://online.unishivaji.ac.in/mcom"
+        }
+      ],
+      "copy": "The online M.Com at Shivaji University has no entrance exam, and admission rests on academic qualifications. It builds expertise in accounting, finance, taxation and management. Career options listed include Accountant, Auditor and Banking Executive."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [],
+  "notes": "Exam mode not stated. Pre-registration uses rb.gy short links (not followed). No faculty names published on the portal pages read. Founding year not printed; 'Diamond Jubilee ... 60 years' is the only age statement.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 30,
+  "thin": false,
+  "copy": {
+    "intro": "Shivaji University is a state university in Kolhapur, Maharashtra, and its portal says it is celebrating 60 years. Its online programmes run on a dedicated LMS with live sessions, weekly discussion forums and personalised mentorship.",
+    "usps": "Shivaji University holds a NAAC A++ grade. MBA learners pick two of five electives, and the FAQ says the online M.Com is treated as equivalent to a regular M.Com degree.",
+    "learning": "The M.Com offers both live interactive sessions and recorded lectures, and the MBA pairs live sessions with discussion forums. Learners stay connected 24x7 through social media.",
+    "career": "The university states it provides career-oriented training and placement assistance. The MBA puts emphasis on employability skills.",
+    "faculty": "Prof. (Dr.) Rajnish K. Kamat is Vice Chancellor, and Prof. (Dr.) P. S. Patankar is Director of the CDOE."
+  }
+}

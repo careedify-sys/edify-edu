@@ -1,0 +1,199 @@
+{
+  "id": "bangalore-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://bangaloreuniversity.karnataka.gov.in/",
+  "onlinePortal": "https://www.ddebubonline.in/",
+  "portalOfficialEvidence": "The university homepage (bangaloreuniversity.karnataka.gov.in) links 'Directorate of Distance Education' to https://ddebubonline.in/index.html, and its Online Services page links 'Online Learning at Bangalore University' and the CDOE mandatory disclosures.",
+  "established": {
+    "value": "July 1964",
+    "source": "https://www.ddebubonline.in/index.html"
+  },
+  "type": {
+    "value": "State (Government of Karnataka university; affiliating university)",
+    "source": "https://bangaloreuniversity.karnataka.gov.in/"
+  },
+  "campus": {
+    "city": "Bengaluru",
+    "state": "Karnataka",
+    "source": "https://www.ddebubonline.in/index.html"
+  },
+  "leadership": [
+    {
+      "name": "Prof. C. Shivaraju",
+      "designation": "Vice-Chancellor",
+      "source": "https://bangaloreuniversity.karnataka.gov.in/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Live classes run three days a week, Friday to Sunday, with recorded sessions for missed lectures.",
+      "excerpt": "scheduled to be held three days a week (Friday to Sunday)",
+      "source": "https://www.ddebubonline.in/faq.html"
+    },
+    {
+      "claim": "Delivery runs through a dedicated Learning Management System for lectures and study material.",
+      "excerpt": "delivered online through a dedicated Learning Management System",
+      "source": "https://www.ddebubonline.in/faq.html"
+    },
+    {
+      "claim": "A student portal and the Digivarsity mobile app (Android and iOS) are linked from the portal.",
+      "excerpt": "Digivarsity App Download (Android)",
+      "source": "https://www.ddebubonline.in/index.html"
+    },
+    {
+      "claim": "University states faculty come from eminent institutions alongside industry experts with at least 10 years' experience.",
+      "excerpt": "industry experts boasting a minimum of 10 years of rich, relevant experience",
+      "source": "https://www.ddebubonline.in/faq.html"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Established in July 1964 as an offshoot of the University of Mysore.",
+      "excerpt": "established in July 1964 as an off shoot of the University of Mysore",
+      "source": "https://www.ddebubonline.in/index.html"
+    },
+    {
+      "claim": "Portal states all programmes hosted by the DDE are UGC entitled.",
+      "excerpt": "All programs hosted by Bangalore University DDE are UGC Entitled courses.",
+      "source": "https://www.ddebubonline.in/faq.html"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++",
+      "source": "https://www.ddebubonline.in/index.html",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "QS",
+      "value": "QS University Rankings: BRICS 2016, 151st (university claim, 2016)",
+      "source": "https://www.ddebubonline.in/index.html",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Programmes stated as UGC entitled",
+      "source": "https://www.ddebubonline.in/faq.html",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Digivarsity app",
+      "what": "LMS",
+      "source": "https://www.ddebubonline.in/index.html"
+    }
+  ],
+  "programmes": {
+    "B.Com": {
+      "pageUrl": "https://www.ddebubonline.in/bachelor-of-commerce-general.html",
+      "highlights": [
+        {
+          "claim": "B.Com (General) covering finance, accounting, marketing, management, economics and business law.",
+          "excerpt": "a wide range of subjects including finance, accounting, marketing, management",
+          "source": "https://www.ddebubonline.in/bachelor-of-commerce-general.html"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "12th pass from a recognized Board",
+        "source": "https://www.ddebubonline.in/bachelor-of-commerce-general.html"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://www.ddebubonline.in/bachelor-of-commerce-general.html"
+      },
+      "examMode": {
+        "value": "Online examinations (MCQs, case studies, descriptive questions)",
+        "source": "https://www.ddebubonline.in/faq.html"
+      },
+      "careerSupport": [
+        {
+          "claim": "Lists career roles only (Financial Analyst, Marketing Coordinator, HR Specialist and others); no placement service is described.",
+          "excerpt": "Career Opportunities",
+          "source": "https://www.ddebubonline.in/bachelor-of-commerce-general.html"
+        }
+      ]
+    },
+    "MA": {
+      "pageUrl": "https://www.ddebubonline.in/master-of-arts-english.html",
+      "highlights": [
+        {
+          "claim": "MA offered online in Economics, English, History, Sociology, Political Science, Hindi and Kannada.",
+          "excerpt": "Master Of Arts (Economics)",
+          "source": "https://www.ddebubonline.in/index.html"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "MA English courses include British Literature and Literary Criticism and Critical Reading.",
+          "source": "https://www.ddebubonline.in/master-of-arts-english.html"
+        }
+      ],
+      "eligibility": {
+        "value": "MA English: three-year B.A/B.Sc/B.Com with English, not less than 50% in the subject, or a PG Diploma in English (other MA subjects not read)",
+        "source": "https://www.ddebubonline.in/master-of-arts-english.html"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.ddebubonline.in/faq.html"
+      },
+      "examMode": {
+        "value": "Online examinations",
+        "source": "https://www.ddebubonline.in/faq.html"
+      },
+      "careerSupport": [],
+      "copy": "Bangalore University offers the two-year online MA in Economics, English, History, Sociology, Political Science, Hindi and Kannada. MA English courses include British Literature and Literary Criticism and Critical Reading."
+    },
+    "M.Com": {
+      "pageUrl": "https://www.ddebubonline.in/master-of-commerce-general.html",
+      "highlights": [
+        {
+          "claim": "M.Com (General) with groups including Accounting and Taxation and Finance and Banking.",
+          "excerpt": "GROUP - I: ACCOUNTING & TAXATION",
+          "source": "https://www.ddebubonline.in/master-of-commerce-general.html"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Courses include Monetary System, International Business Environment, Managerial Finance, Global Talent Management, Modern Indian Banking, Risk Management and Derivatives, Digital Marketing, Artificial and Business Intelligence.",
+          "source": "https://www.ddebubonline.in/master-of-commerce-general.html"
+        }
+      ],
+      "eligibility": {
+        "value": "B.Com/BBM of Bangalore University or equivalent with not less than 50% aggregate in commerce subjects",
+        "source": "https://www.ddebubonline.in/master-of-commerce-general.html"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.ddebubonline.in/master-of-commerce-general.html"
+      },
+      "examMode": {
+        "value": "Online examinations",
+        "source": "https://www.ddebubonline.in/faq.html"
+      },
+      "careerSupport": [],
+      "copy": "The two-year online M.Com (General) has groups including Accounting and Taxation and Finance and Banking. Courses include Managerial Finance, Modern Indian Banking, Digital Marketing, and Artificial and Business Intelligence."
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://bangaloreuniversity.ac.in/",
+      "reason": "robots"
+    }
+  ],
+  "conflictsWithOurSite": [],
+  "notes": "No placement or career-service claim found on the portal, so careerSupport is empty. No faculty names on portal pages. Portal also lists M.Sc Mathematics, which is not in our programs array. The B.Com fee table repeats the 'III & IV' label for the final year (portal typo). NAAC cross-check: audits/naac-audit-2026-11-19.md r166, A++ cycle 4, 10-06-2023. UGC-DEB register not checked for this university in this task.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 17,
+  "copy": {
+    "intro": "Bangalore University was established in July 1964 as an offshoot of the University of Mysore. It is a Government of Karnataka affiliating university with NAAC A++, and its DDE runs the online programmes. Online MA subjects include Economics, English, Hindi and Kannada.",
+    "usps": null,
+    "learning": "Live classes run Friday to Sunday, and recorded sessions cover missed lectures. Learners use an LMS, a student portal and the Digivarsity mobile app on Android and iOS.",
+    "career": null,
+    "faculty": null
+  }
+}

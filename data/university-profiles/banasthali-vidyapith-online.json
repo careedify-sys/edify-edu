@@ -1,0 +1,184 @@
+{
+  "id": "banasthali-vidyapith-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "http://www.banasthali.org/banasthali/wcms/en/home/",
+  "onlinePortal": null,
+  "portalOfficialEvidence": "No separate portal. Online programmes sit on the main domain at Admissions > Higher Education > Online Education. banasthali.org refuses HTTPS; read over HTTP, robots.txt allows.",
+  "established": {
+    "value": "Shri Shantabai Shiksha Kutir started October 1935; deemed university status granted by UGC in 1983",
+    "source": "http://www.banasthali.org/banasthali/wcms/en/home/about-us/history/index.html"
+  },
+  "type": {
+    "value": "Deemed university (notified under Section 3 of the UGC Act)",
+    "source": "http://www.banasthali.org/banasthali/wcms/en/home/"
+  },
+  "campus": {
+    "city": null,
+    "state": null,
+    "source": null
+  },
+  "leadership": [],
+  "faculty": [],
+  "learning": [],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Education based on the 'Panchmukhi Shiksha' (five-fold education) concept for all-round development.",
+      "excerpt": "Its educational programme is based on the concept of \"Panchmukhi Shiksha\"",
+      "source": "http://www.banasthali.org/banasthali/wcms/en/home/"
+    },
+    {
+      "claim": "Aims to combine spiritual values with scientific achievement of East and West.",
+      "excerpt": "aims at the synthesis of spiritual values and scientific achievements",
+      "source": "http://www.banasthali.org/banasthali/wcms/en/home/"
+    },
+    {
+      "claim": "Began in 1935 as a small school for girls in mud huts.",
+      "excerpt": "started in October 1935 in the mud huts",
+      "source": "http://www.banasthali.org/banasthali/wcms/en/home/about-us/history/index.html"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "'A++' with CGPA 3.63/4.00",
+      "source": "http://www.banasthali.org/banasthali/wcms/en/home/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC",
+      "value": "Notified under Section 3 of the UGC Act (deemed university)",
+      "source": "http://www.banasthali.org/banasthali/wcms/en/home/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "A Bachelor's degree recognised by the Association of Indian Universities with a minimum of 50% aggregate marks",
+        "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"
+      },
+      "duration": {
+        "value": "NOT FOUND for MBA specifically (PG table prints 2 Years against M.Com)",
+        "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduation in Commerce / Management / Economics",
+        "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"
+      },
+      "duration": {
+        "value": "2 Years",
+        "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",
+      "highlights": [
+        {
+          "claim": "Online MA in English, Economics, History, Political Science and Sociology.",
+          "excerpt": "M.A. English M.A. Economics M.A. History",
+          "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree from Banasthali Vidyapith or a university it recognises as equivalent (MA English row)",
+        "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"
+      },
+      "duration": {
+        "value": "NOT FOUND per programme",
+        "source": null
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BA": {
+      "pageUrl": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",
+      "highlights": [
+        {
+          "claim": "Students choose three electives, one from each subject group (for example Hindi/Economics/Public Administration; English/Sociology/Sanskrit/History/Mathematics; Political Science/Statistics/Applied Statistics).",
+          "excerpt": "the students have to opt for three elective subjects",
+          "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Senior Secondary (10+2) from Banasthali or a recognised equivalent, with Arts / Science / Home Science",
+        "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"
+      },
+      "duration": {
+        "value": "NOT FOUND for BA specifically",
+        "source": null
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Senior Secondary School Certificate of Banasthali or a recognised equivalent in any stream; admission on merit of the qualifying exam",
+        "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.banasthali.org/",
+      "reason": "HTTPS connection refused (read over HTTP)"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "officialUrl",
+      "ours": "none in lib/data.ts",
+      "official": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",
+      "source": "http://www.banasthali.org/banasthali/admissions/"
+    }
+  ],
+  "notes": "The online-education page is a bare admissions table: programmes, eligibility, application steps. It describes no learning model, LMS, live classes, exam mode, faculty or career support, so those arrays are empty. The table also lists BBA, M.Sc. Mathematics and M.Sc. Statistics online. Admission is merit-based. The page does not say whether online admission is open only to women, so nothing is recorded on that point. Regulator checks: UGC-DEB MBA Online 2026-27 and NAAC A++ (cycle 3, declared 11-03-2020, over 5 years ago) per audits/verify/banasthali-vidyapith-online-mba-2026-11-28.md and audits/naac-audit-2026-11-19.md. Fees out of scope.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 7,
+  "copy": {
+    "intro": "Banasthali Vidyapith began in October 1935 as a small school for girls in mud huts, and UGC granted it deemed university status in 1983. It holds NAAC A++ with a CGPA of 3.63. Its online MA covers English, Economics, History, Political Science and Sociology.",
+    "usps": "Teaching rests on Panchmukhi, or five-fold, education. The institution aims to combine spiritual values with the scientific achievement of East and West.",
+    "learning": null,
+    "career": null,
+    "faculty": null
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "id": "andhra-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.andhrauniversity.edu.in/",
+  "onlinePortal": "https://onlineausde.andhrauniversity.edu.in/",
+  "portalOfficialEvidence": "Portal is a subdomain of andhrauniversity.edu.in; footer states \"onlineausde.andhrauniversity.edu.in is owned by andhrauniversity.edu.in\" and uses @andhrauniversity.edu.in contact addresses.",
+  "established": {
+    "value": "1926 (constituted by the Madras Act of 1926)",
+    "source": "https://onlineausde.andhrauniversity.edu.in/about-us"
+  },
+  "type": {
+    "value": "State/public university",
+    "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mba"
+  },
+  "campus": {
+    "city": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "source": "https://onlineausde.andhrauniversity.edu.in/"
+  },
+  "leadership": [
+    {
+      "name": "Sir C.R. Reddy",
+      "designation": "Founder Vice-Chancellor (historical)",
+      "source": "https://onlineausde.andhrauniversity.edu.in/about-us"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "LMS organised into semester-wise buckets with live interactive online sessions, FAQs and web resources.",
+      "excerpt": "The LMS is organised into semester-wise buckets",
+      "source": "https://onlineausde.andhrauniversity.edu.in/online-conduction"
+    },
+    {
+      "claim": "Live and recorded sessions on the online learning platform.",
+      "excerpt": "Live and Recorded Sessions",
+      "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mba"
+    },
+    {
+      "claim": "Flexible learning with an exclusive mobile app.",
+      "excerpt": "Flexible Learning With Exclusive Mobile App",
+      "source": "https://onlineausde.andhrauniversity.edu.in/"
+    },
+    {
+      "claim": "Curriculum described as industry-aligned and at par with on-campus programmes.",
+      "excerpt": "Industry-aligned curriculum, at par with on-campus programs.",
+      "source": "https://onlineausde.andhrauniversity.edu.in/"
+    },
+    {
+      "claim": "Masterclasses led by industry experts.",
+      "excerpt": "Masterclasses Led by Industry Experts",
+      "source": "https://onlineausde.andhrauniversity.edu.in/"
+    },
+    {
+      "claim": "Continuous evaluation (30%) through two MCQ assignments per subject on the LMS; semester-end exams 70%.",
+      "excerpt": "Continuous Evaluation: 30%; Semester-End Exams: 70%.",
+      "source": "https://onlineausde.andhrauniversity.edu.in/examination-guidelines"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Expert advice on career planning, industry trends and skill development.",
+      "excerpt": "Get expert advice on career planning, industry trends, and skill development.",
+      "kind": "service",
+      "source": "https://onlineausde.andhrauniversity.edu.in/"
+    },
+    {
+      "claim": "Access to opportunities, internships and placement assistance.",
+      "excerpt": "Access opportunities, internships, and placement assistance",
+      "kind": "service",
+      "source": "https://onlineausde.andhrauniversity.edu.in/"
+    },
+    {
+      "claim": "Skill-building workshops for professional skills and employability.",
+      "excerpt": "Participate in sessions and training designed to enhance professional skills",
+      "kind": "service",
+      "source": "https://onlineausde.andhrauniversity.edu.in/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "The portal marks 100 years of academic history (constituted in 1926).",
+      "excerpt": "100 Years of Academic Excellence.",
+      "source": "https://onlineausde.andhrauniversity.edu.in/"
+    },
+    {
+      "claim": "First university conceived as residential and teaching-cum-affiliating, devoted mainly to postgraduate teaching and research.",
+      "excerpt": "first to be conceived as a residential and teaching-cum-affiliating University",
+      "source": "https://onlineausde.andhrauniversity.edu.in/about-us"
+    },
+    {
+      "claim": "Dr. Sarvepalli Radhakrishnan served as one of its Vice-Chancellors.",
+      "excerpt": "Dr. Sarvepalli Radhakrishnan was one of its Vice-Chancellors",
+      "source": "https://onlineausde.andhrauniversity.edu.in/about-us"
+    },
+    {
+      "claim": "Names former Vice President Sri M. Venkaiah Naidu among illustrious alumni.",
+      "excerpt": "Sri M. Venkaiah Naidu Former Vice President of India",
+      "source": "https://onlineausde.andhrauniversity.edu.in/"
+    },
+    {
+      "claim": "Up to 8 Grant Thornton Bharat certifications (Generative AI, AI Professional Mastery, Cybersecurity Fundamentals).",
+      "excerpt": "with up to 8 certifications across different stages",
+      "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mba"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online MBA is a UGC-entitled program",
+      "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mba",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Grant Thornton Bharat",
+      "what": "certification",
+      "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mba"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mba",
+      "highlights": [
+        {
+          "claim": "Nine specialisations: Marketing, Finance, HRM, Digital Marketing, Business Analytics, Logistics & Supply Chain, Healthcare & Hospital, Project Management, Data Science & Analytics.",
+          "excerpt": "Choose From 9 In-demand Specialisations",
+          "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mba"
+        },
+        {
+          "claim": "Exposure to real-world case studies.",
+          "excerpt": "Exposure to Real-World Case Studies",
+          "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mba"
+        },
+        {
+          "claim": "Grant Thornton Bharat certification pathways.",
+          "excerpt": "Get Certified by Grant Thornton Bharat",
+          "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Core courses listed include Management Process & Behaviour, Quantitative Techniques for Managerial Decisions, Accounting for Decision Making.",
+          "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mba"
+        }
+      ],
+      "eligibility": {
+        "value": "Any bachelor's degree of minimum 3 years with 10+2 and at least 50% marks (45% for reserved category)",
+        "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mba"
+      },
+      "duration": {
+        "value": "Two years over four semesters",
+        "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mba"
+      },
+      "examMode": {
+        "value": "Online, proctored semester-end exams: 70 MCQs, 70 marks, 2 hours 30 minutes per subject; results within 30 days",
+        "source": "https://onlineausde.andhrauniversity.edu.in/examination-guidelines"
+      },
+      "careerSupport": [
+        {
+          "claim": "Lists career paths in marketing, finance, HR, digital marketing, analytics, supply chain, healthcare, project management and data science.",
+          "excerpt": "Explore high-demand careers in Marketing, Finance, HR, Digital Marketing",
+          "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mba"
+        }
+      ],
+      "copy": "Andhra University's online MBA runs for two years over four semesters and offers nine specialisations, including Business Analytics, Healthcare & Hospital and Project Management. Core courses include Management Process & Behaviour and Accounting for Decision Making. Grant Thornton Bharat certification pathways sit alongside the degree."
+    },
+    "MA": {
+      "pageUrl": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology",
+      "highlights": [
+        {
+          "claim": "Online MA is offered in Sociology only, combining sociological theory with professional and research skills.",
+          "excerpt": "combines an in-depth study of sociological theory with the acquisition of professional and research skills",
+          "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Course structure includes Classical Sociological Theories.",
+          "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"
+        }
+      ],
+      "eligibility": {
+        "value": "Any bachelor's degree with 10+2 (APOSS, NIOS and ITI mentioned; full text truncated in page)",
+        "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"
+      },
+      "duration": {
+        "value": "NOT FOUND (FAQ answer not printed in page text)",
+        "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"
+      },
+      "examMode": {
+        "value": "Online, proctored semester-end exams (portal exam guidelines; MA pass needs combined 40)",
+        "source": "https://onlineausde.andhrauniversity.edu.in/examination-guidelines"
+      },
+      "careerSupport": [],
+      "copy": "Andhra's online MA is offered in Sociology only. It combines sociological theory with professional and research skills, and the course structure includes Classical Sociological Theories."
+    },
+    "MCA": {
+      "pageUrl": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca",
+      "highlights": [
+        {
+          "claim": "Study anytime, anywhere through live and recorded classes.",
+          "excerpt": "Study anytime, anywhere through live and recorded classes",
+          "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca"
+        },
+        {
+          "claim": "Project-oriented learning.",
+          "excerpt": "Experience Project-Oriented Learning",
+          "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca"
+        },
+        {
+          "claim": "Grant Thornton Bharat certification pathways.",
+          "excerpt": "Get Certified by Grant Thornton Bharat",
+          "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "BCA / B.E. CSE or equivalent, or B.Sc/B.Com/BA with mathematics at 10+2 or graduation (bridge courses as per norms), with at least 50% (text truncated)",
+        "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca"
+      },
+      "examMode": {
+        "value": "Online, proctored semester-end exams (portal exam guidelines; MCA pass needs combined 50)",
+        "source": "https://onlineausde.andhrauniversity.edu.in/examination-guidelines"
+      },
+      "careerSupport": [
+        {
+          "claim": "Roles named: Software Developer, System Analyst, Database Administrator, Network Administrator, IT Project Manager.",
+          "excerpt": "Software Developer, System Analyst, Database Administrator",
+          "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca"
+        }
+      ],
+      "copy": "Live and recorded classes let learners study the two-year online MCA anytime. It is project-oriented and includes Grant Thornton Bharat certification pathways."
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [],
+  "notes": "Masterclass speakers are shown by title only (Group Product Director, Angel Investor & TEDx Speaker, Legal & Treasury Leader); no names in text, so not recorded. No faculty or current leadership printed on the portal. Online conduction page says admission is provisional and confirmed by an eligibility check about one month before exams. Regulator checks: UGC-DEB MBA Online 2026-27 and NAAC A++ (cycle 4, 09-11-2023) per audits/verify/andhra-university-online-mba-2026-11-28.md; the portal itself prints no NAAC/NIRF text. MA and MCA DEB rows not checked. Fees out of scope.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 28,
+  "copy": {
+    "intro": "Andhra University in Visakhapatnam was constituted by the Madras Act of 1926, and its online portal marks 100 years of academic history. It is a state university, and its online MBA is a UGC-entitled programme. Learning runs on an LMS with live and recorded sessions and its own mobile app.",
+    "usps": "History counts for a lot here. Dr. Sarvepalli Radhakrishnan served as one of its Vice-Chancellors, and the university names former Vice President Sri M. Venkaiah Naidu among its alumni. Online learners can also earn up to 8 Grant Thornton Bharat certifications.",
+    "learning": "Each semester has its own section on the LMS, with live online sessions, FAQs and web resources. Assessment is 30% continuous, through two MCQ assignments per subject, and 70% semester-end exams.",
+    "career": "Learners get career planning advice, skill-building workshops, internships and placement assistance, the university says.",
+    "faculty": null
+  }
+}

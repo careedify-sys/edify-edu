@@ -1,0 +1,318 @@
+{
+  "id": "dayalbagh-educational-institute-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.dei.ac.in/dei/",
+  "onlinePortal": "https://www.dei.ac.in/dei/distanceEducation",
+  "portalOfficialEvidence": "The Distance and Online Education pages sit on the university's own domain (dei.ac.in) and are linked from the DEI home page. The learning platform named in the CIQA report is https://vidyaprasar.dei.ac.in/ (not opened).",
+  "established": {
+    "value": "Inception in 1981 (per the CIQA report)",
+    "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+  },
+  "type": {
+    "value": "Deemed-To-Be-University (HEI ID DEB-U-0507)",
+    "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+  },
+  "campus": {
+    "city": "Dayalbagh, Agra",
+    "state": "Uttar Pradesh",
+    "source": "https://www.dei.ac.in/dei/"
+  },
+  "leadership": [
+    {
+      "name": "Prof. C. Patvardhan",
+      "designation": "Vice Chancellor (Director); Chairperson, CIQA Committee",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    {
+      "name": "Prof. V.B. Gupta",
+      "designation": "Coordinator, Distance Education",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    {
+      "name": "Dr. Saurabh Mani",
+      "designation": "Director, CIQA (MBM, Ph.D)",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Prof. Sanjeev Swami",
+      "designation": "Head, Management (CIQA committee member)",
+      "qualification": "Ph.D",
+      "area": "Management",
+      "programme": "BBA",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    {
+      "name": "Prof. Pramod Kumar",
+      "designation": "B.Com Programme Coordinator",
+      "qualification": "Ph.D",
+      "area": "Commerce",
+      "programme": "B.Com",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    {
+      "name": "Prof. Swami Prasad Saxena",
+      "designation": "Senior teacher (CIQA committee member)",
+      "qualification": "Ph.D",
+      "area": "Commerce",
+      "programme": "centre",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    {
+      "name": "Dr. Rubina Saxena",
+      "designation": "Senior teacher (CIQA committee member)",
+      "qualification": "Ph.D",
+      "area": "Theology",
+      "programme": "MA",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    {
+      "name": "Prof. Lajwant Singh",
+      "designation": "Senior teacher (CIQA committee member)",
+      "qualification": "Ph.D",
+      "area": "Social Science",
+      "programme": "BA",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Learning resources are hosted on the LearnDash LMS that DEI purchased, on its Vidya Prasar platform.",
+      "excerpt": "LearnDash Learning Management System",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    {
+      "claim": "Study material follows UGC's four-quadrant approach and is uploaded to the Vidya Prasar e-learning platform.",
+      "excerpt": "Following UGC's four-quadrant approach",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    {
+      "claim": "In online programmes each mentor counsels fewer than 50 students.",
+      "excerpt": "each mentor counsels fewer than 50 students",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    {
+      "claim": "Study material is created by subject-expert teams from university departments, with input from senior corporate professionals.",
+      "excerpt": "high-quality study material created by top academics and senior corporate professionals",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "An Alumni Placement Assistance Cell (APAC) supports online learners and gives input to make programmes more employment-oriented.",
+      "excerpt": "Alumni Placement Assistance Cell (APAC)",
+      "kind": "service",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    {
+      "claim": "The report describes 5-month internships arranged in the final year to improve employability.",
+      "excerpt": "5-month internships, arranged",
+      "kind": "service",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    {
+      "claim": "The CIQA report states an average pass rate of nearly 90% across five UGC-approved programmes.",
+      "excerpt": "the average pass rate is nearly 90%",
+      "kind": "university-claim",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "DEI describes its education as value-based, with a mission of evolving a 'complete man'.",
+      "excerpt": "evolving a 'complete man'",
+      "source": "https://www.dei.ac.in/dei/distanceEducation"
+    },
+    {
+      "claim": "Distance education has run since 2004, aimed at weaker sections and women in remote areas.",
+      "excerpt": "launched in the year 2004",
+      "source": "https://www.dei.ac.in/dei/distanceEducation"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A+ (home page)",
+      "source": "https://www.dei.ac.in/dei/",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Online B.Com (Hons), BBA, BA (Hons) Social Science, M.Com International Business, MA Theology recognised under F.No. 1-10/2025 (DEB-SR), 3 October 2025",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "AICTE",
+      "value": "Distance page links 'Programmes Approved by AICTE' (not opened)",
+      "source": "https://www.dei.ac.in/dei/distanceEducation",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "LearnDash (LMS, hosted on DigitalOcean)",
+      "what": "LMS",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    {
+      "name": "Internshala (registration mentioned)",
+      "what": "industry",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    }
+  ],
+  "programmes": {
+    "BA": {
+      "pageUrl": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf",
+      "highlights": [
+        {
+          "claim": "Online programme is BA (Hons) Social Science, 178 credits.",
+          "excerpt": "BA (Hons) Social Science",
+          "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "XIIth pass",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+      },
+      "examMode": {
+        "value": "Proctored conventional pen-paper examinations at designated centres (no computer-based or remote-proctored exam)",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+      },
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf",
+      "highlights": [
+        {
+          "claim": "Online programme is B.Com (Hons), 182 credits.",
+          "excerpt": "B. Com (Hons) 3 182",
+          "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "XIIth pass",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+      },
+      "examMode": {
+        "value": "Proctored conventional pen-paper examinations at designated centres",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf",
+      "highlights": [
+        {
+          "claim": "BBA, 160 credits; e-content for the BBA was developed with subject experts.",
+          "excerpt": "BBA 3 160 XIIth Pass",
+          "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "XIIth pass",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+      },
+      "duration": {
+        "value": "3 years",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+      },
+      "examMode": {
+        "value": "Proctored conventional pen-paper examinations at designated centres",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf",
+      "highlights": [
+        {
+          "claim": "Online MA is in Theology, 76 credits.",
+          "excerpt": "M.A. (Theology)",
+          "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduate with Honours, or Graduate with at least 55% marks or CGPA 5.5/10",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+      },
+      "examMode": {
+        "value": "Proctored conventional pen-paper examinations at designated centres",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf",
+      "highlights": [
+        {
+          "claim": "Online M.Com is in International Business, 84 credits.",
+          "excerpt": "M.Com - International Business",
+          "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduate with Honours, or Graduate with at least 55% marks or CGPA 5.5/10 in Commerce or Business Management",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+      },
+      "duration": {
+        "value": "2 years",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+      },
+      "examMode": {
+        "value": "Proctored conventional pen-paper examinations at designated centres",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "examMode",
+      "ours": "'Online'",
+      "official": "Proctored conventional pen-paper exams at designated centres; DEI states it does not conduct computer-based online exams",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    {
+      "field": "eligibility (PG)",
+      "ours": "50% in graduation",
+      "official": "Graduate with Honours, or Graduate with at least 55% or CGPA 5.5/10 (M.Com in Commerce/Business Management)",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    {
+      "field": "programme specialisations",
+      "ours": "BA, B.Com, BBA, MA, M.Com (generic)",
+      "official": "Online: BA (Hons) Social Science, B.Com (Hons), BBA, MA (Theology), M.Com (International Business)",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    }
+  ],
+  "notes": "www.dei.ac.in robots.txt returns 404 via curl (allow all); the Python toolkit could not reach it, so pages were fetched with curl using the same honest user agent. DEI has no marketing-style online portal; facts come from the CIQA Annual Report for Online Mode 2025-26 (a regulatory self-report). Fees appear in that report and were not recorded. Faculty listed are CIQA committee members from the offering departments, not a published online-faculty roster.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 45,
+  "copy": {
+    "intro": "Dating to 1981, Dayalbagh Educational Institute is a deemed-to-be-university in Dayalbagh, Agra. It has run distance education since 2004, and its online programmes host study material on the Vidya Prasar e-learning platform.",
+    "usps": "DEI describes its education as value-based, with a mission of evolving a 'complete man'. Its distance programmes are aimed at weaker sections and women in remote areas.",
+    "learning": "Study material follows UGC's four-quadrant approach and comes from subject-expert teams in university departments, with input from senior corporate professionals. In online programmes, each mentor counsels fewer than 50 students.",
+    "career": "An Alumni Placement Assistance Cell supports online learners and helps make programmes more employment-oriented, the university says. Its report also describes 5-month internships arranged in the final year.",
+    "faculty": "Prof. C. Patvardhan is Vice Chancellor, and Prof. V.B. Gupta coordinates distance education."
+  }
+}

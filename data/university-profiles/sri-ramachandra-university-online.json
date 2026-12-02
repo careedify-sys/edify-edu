@@ -1,0 +1,233 @@
+{
+  "id": "sri-ramachandra-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://sriramachandra.edu/",
+  "onlinePortal": "https://sriramachandraonline.edu.in/",
+  "portalOfficialEvidence": "sriramachandra.edu UGC Mandatory Disclosure page links 'List of UGC-recognized ODL/Online programs' to sriramachandradigilearn.edu.in, which 301-redirects to sriramachandraonline.edu.in. The portal hosts the UGC-DEB application, PPRs and CIQA documents.",
+  "established": {
+    "value": "1985",
+    "source": "https://sriramachandraonline.edu.in/about-sri-ramachandra-online/"
+  },
+  "type": {
+    "value": "Deemed University (DEB register: Deemed University)",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Chennai (Porur)",
+    "state": "Tamil Nadu",
+    "source": "https://sriramachandraonline.edu.in/"
+  },
+  "leadership": [
+    {
+      "name": "Thiru. V.R.Venkataachalam",
+      "designation": "Chancellor",
+      "source": "https://sriramachandra.edu/leadership-official/"
+    },
+    {
+      "name": "Thiru. R.V.Sengutuvan",
+      "designation": "Pro-Chancellor",
+      "source": "https://sriramachandra.edu/leadership-official/"
+    },
+    {
+      "name": "Dr. Uma Sekar",
+      "designation": "Vice-Chancellor",
+      "source": "https://sriramachandra.edu/leadership-official/"
+    },
+    {
+      "name": "Dr. Mahesh Vakamudi",
+      "designation": "Pro Vice-Chancellor",
+      "source": "https://sriramachandra.edu/leadership-official/"
+    },
+    {
+      "name": "Dr. S. Senthil Kumar",
+      "designation": "Registrar",
+      "source": "https://sriramachandra.edu/leadership-official/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Shibe Rimo",
+      "designation": "Associate Professor",
+      "qualification": "",
+      "area": "",
+      "programme": "centre",
+      "source": "https://sriramachandraonline.edu.in/faculty/"
+    },
+    {
+      "name": "Dr. L. Sankari Priya",
+      "designation": "Assistant Professor",
+      "qualification": "",
+      "area": "",
+      "programme": "centre",
+      "source": "https://sriramachandraonline.edu.in/faculty/"
+    },
+    {
+      "name": "Mr. N. Sushil Kannan",
+      "designation": "Mentor (B.Sc Data Science)",
+      "qualification": "MSc (IT), Sikkim Manipal University; Big Data Analysis, IIT Kanpur; PMP",
+      "area": "Big data, AI/ML",
+      "programme": "BSc",
+      "source": "https://sriramachandraonline.edu.in/online-bsc-data-science-program/"
+    },
+    {
+      "name": "Dr. T.K. Senthil Kumar",
+      "designation": "Mentor (B.Sc Data Science); Senior Solutions Architect GenAI, HCLTech",
+      "qualification": "Dr.",
+      "area": "Generative AI, computer vision, machine learning",
+      "programme": "BSc",
+      "source": "https://sriramachandraonline.edu.in/online-bsc-data-science-program/"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live sessions, interactive and recorded videos, self-learning material, practice quizzes, micro-learning, question bank, learning plan and discussion forum.",
+      "excerpt": "Self-Learning Material Live Sessions Interactive Videos Recorded Videos",
+      "source": "https://sriramachandraonline.edu.in/"
+    },
+    {
+      "claim": "Pedagogy built on constructive alignment, Bloom's Taxonomy, the ARCS motivation model and microlearning.",
+      "excerpt": "Built on Constructive Alignment, Bloom's Taxonomy",
+      "source": "https://sriramachandraonline.edu.in/"
+    },
+    {
+      "claim": "LMS gives access to syllabus, learning plan, self-learning material, slides, e-books, articles and lecture videos, plus self-assessment.",
+      "excerpt": "self-learning material, power point presentations, e-books, and articles",
+      "source": "https://sriramachandraonline.edu.in/about-lms/"
+    },
+    {
+      "claim": "Virtual classrooms and live sessions with real-time Q&A, screen sharing and whiteboards.",
+      "excerpt": "Virtual classrooms and live sessions facilitate real-time interaction",
+      "source": "https://sriramachandraonline.edu.in/about-lms/"
+    },
+    {
+      "claim": "Students need 75% attendance in live sessions and required LMS activity to sit the end-semester exam.",
+      "excerpt": "securing 75% attendance in live sessions",
+      "source": "https://sriramachandraonline.edu.in/examination-pattern/"
+    },
+    {
+      "claim": "Orientation and student induction, academic counselling and exam-preparation guidance.",
+      "excerpt": "Robust orientation and student induction",
+      "source": "https://sriramachandraonline.edu.in/why-choose-sriher/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Homepage lists career support and internships among the online programmes' features (no detail given).",
+      "excerpt": "Career Support & Internships",
+      "kind": "service",
+      "source": "https://sriramachandraonline.edu.in/"
+    },
+    {
+      "claim": "Industry-interface policy published as a PDF on the portal.",
+      "excerpt": "Industry Interface",
+      "kind": "service",
+      "source": "https://sriramachandraonline.edu.in/wp-content/uploads/2025/10/policy-on-industry-interface.pdf"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Learners can earn one online degree alongside one regular degree.",
+      "excerpt": "Earn one Online Degree and one Regular Degree",
+      "source": "https://sriramachandraonline.edu.in/"
+    },
+    {
+      "claim": "B.Sc (Hons) Data Science is a 4-year programme with an exit at 3 years with a B.Sc Data Science degree.",
+      "excerpt": "can exit at 3-years with BSc Data science degree",
+      "source": "https://sriramachandraonline.edu.in/online-bsc-data-science-program/"
+    },
+    {
+      "claim": "SRIHER hosts over 6,500 students across more than 150 programmes (university claim).",
+      "excerpt": "With over 6,500 students and more than 150 diverse programs",
+      "source": "https://sriramachandraonline.edu.in/about-sri-ramachandra-online/",
+      "kind": "university-claim"
+    },
+    {
+      "claim": "Programme-specific skill courses on tools such as Tableau, Advanced SQL, PySpark and Microsoft Azure AI.",
+      "excerpt": "Tableau for Data Visualization",
+      "source": "https://sriramachandraonline.edu.in/online-bsc-data-science-program/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27: B.Sc (Hons) (Data Science) and M.Sc (Data Analytics)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "BSc": {
+      "pageUrl": "https://sriramachandraonline.edu.in/online-bsc-data-science-program/",
+      "highlights": [
+        {
+          "claim": "Listed standout features: UGC entitled category, dual-degree opportunity, career focus, flexibility.",
+          "excerpt": "Under Entitled Category of UGC",
+          "source": "https://sriramachandraonline.edu.in/online-bsc-data-science-program/"
+        },
+        {
+          "claim": "Entry-level roles named: Data Analyst, Business Analyst, Junior Data Scientist, ML/AI Associate.",
+          "excerpt": "Entry-level Career Options After B.Sc. Data Science",
+          "source": "https://sriramachandraonline.edu.in/online-bsc-data-science-program/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Electives include Healthcare Data Analytics, Predictive Analytics, Time Series, Deep Learning, Computer Vision, Big Data, NLP, Reinforcement Learning and Cryptography; skill courses include Advanced Excel, Tableau, Advanced SQL, PySpark, DevOps and Azure AI.",
+          "source": "https://sriramachandraonline.edu.in/online-bsc-data-science-program/"
+        }
+      ],
+      "eligibility": {
+        "value": "At least 50% in 12th grade, preferably with Mathematics; candidates without Mathematics can also apply",
+        "source": "https://sriramachandraonline.edu.in/online-bsc-data-science-program/"
+      },
+      "duration": {
+        "value": "4 years, 8 semesters (exit at 3 years with B.Sc Data Science)",
+        "source": "https://sriramachandraonline.edu.in/online-bsc-data-science-program/"
+      },
+      "examMode": {
+        "value": "Continuous internal assessment (2 assignments + MCQ quiz, 30% weight) and a 100-mark end-semester theory exam (70% weight); 50/100 overall to pass. The page does not state whether the end-semester exam is online or at a centre.",
+        "source": "https://sriramachandraonline.edu.in/examination-pattern/"
+      },
+      "careerSupport": [],
+      "copy": "The online B.Sc (Hons) Data Science runs four years over eight semesters, with an exit at three years carrying a B.Sc Data Science degree. Electives range across healthcare data analytics, deep learning and NLP, and skill courses cover Tableau, Advanced SQL and PySpark. The university names data analyst and junior data scientist among the entry-level roles."
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.sriramachandra.edu.in/",
+      "reason": "robots"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "BSc duration (lib/data.ts)",
+      "ours": "3 Years",
+      "official": "4-year B.Sc (Hons), 8 semesters, exit at 3 years with B.Sc",
+      "source": "https://sriramachandraonline.edu.in/online-bsc-data-science-program/"
+    },
+    {
+      "field": "eligibility (lib/data.ts)",
+      "ours": "Graduation with 50% marks from recognized university",
+      "official": "At least 50% in 12th grade (for the B.Sc)",
+      "source": "https://sriramachandraonline.edu.in/online-bsc-data-science-program/"
+    },
+    {
+      "field": "examMode (lib/data.ts)",
+      "ours": "Online",
+      "official": "Exam pattern published, location/mode of the end-semester exam not stated",
+      "source": "https://sriramachandraonline.edu.in/examination-pattern/"
+    }
+  ],
+  "notes": "www.sriramachandra.edu.in robots.txt is 'Disallow: /', so it was not crawled; the university now runs sriramachandra.edu, which allows crawling. The sriramachandra.edu B.Sc Data Science page is the campus programme (labs, State Board HSC eligibility), not the online one; do not mix them. The portal also offers an online M.Sc Data Analytics and an MBA PPR, neither in lib/data.ts programs. A 'Our Recruiters' block on the homepage rendered no names in static HTML. Academic-leadership page lists programme heads for the PG certificates (e.g. Dr. Kalpana Balakrishnan, Dean (Research)), not the B.Sc. NAAC: naac.gov.in valid list r373 shows A++ cycle 3 declared 25-01-2021 (POSSIBLY LAPSED class in audits/naac-audit-2026-11-19.md); the portal pages read do not print a grade.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 28,
+  "thin": false,
+  "copy": {
+    "intro": "Sri Ramachandra, a deemed university in Porur, Chennai, dates to 1985 and runs its online degrees through a separate online portal. Its 2026-27 UGC-DEB online listing covers a B.Sc (Hons) in Data Science and an M.Sc in Data Analytics. Classes mix live sessions with recorded videos, self-learning material and practice quizzes.",
+    "usps": "Learners can study for one online degree alongside a regular one. SRIHER says it hosts over 6,500 students across more than 150 programmes.",
+    "learning": "Teaching runs on an LMS that pairs live virtual classes with recorded lectures and self-study material. Attendance counts, since students need 75% in live sessions to sit the end-semester exam.",
+    "career": "Career support and internships appear among the portal's features, without further detail, and the portal also publishes an industry-interface policy.",
+    "faculty": "Dr. Uma Sekar is Vice-Chancellor. The online faculty includes two B.Sc Data Science mentors, among them Dr. T.K. Senthil Kumar, a Senior Solutions Architect for GenAI at HCLTech."
+  }
+}

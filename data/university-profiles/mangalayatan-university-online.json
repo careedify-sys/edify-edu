@@ -1,0 +1,381 @@
+{
+  "id": "mangalayatan-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.mangalayatan.in/",
+  "onlinePortal": "https://www.muonline.ac.in/",
+  "portalOfficialEvidence": "Portal About page calls itself the official digital learning platform of Mangalayatan University; footer address is CDOE, Tapti Block, Mangalayatan University, Aligarh. Main-site linkage recorded in audits/verify/mangalayatan-university-online-mba-2026-11-28.md.",
+  "established": {
+    "value": "2006 (UP Act No. 32 of 2006, Gazette dated 30 October 2006)",
+    "source": "https://www.muonline.ac.in/accrediations.php"
+  },
+  "type": {
+    "value": "State private university (established by Uttar Pradesh Act)",
+    "source": "https://www.muonline.ac.in/accrediations.php"
+  },
+  "campus": {
+    "city": "Aligarh",
+    "state": "Uttar Pradesh",
+    "source": "https://www.muonline.ac.in/"
+  },
+  "leadership": [
+    {
+      "name": "Shri Achyutanand Mishra",
+      "designation": "Chancellor",
+      "source": "https://www.mangalayatan.in/about-mangalayatan/chancellor/"
+    },
+    {
+      "name": "Prof. P.K. Dashora",
+      "designation": "Vice Chancellor (since 2 December 2022)",
+      "source": "https://www.mangalayatan.in/about-mangalayatan/vice-chancellor/"
+    },
+    {
+      "name": "Commander Manoj K (Retd.)",
+      "designation": "Registrar (since 18 May 2026)",
+      "source": "https://www.mangalayatan.in/about-mangalayatan/registrar/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Classes run through the LMS with both recorded and live lectures.",
+      "excerpt": "feature both recorded and live lectures",
+      "source": "https://www.muonline.ac.in/"
+    },
+    {
+      "claim": "Recorded lectures of live sessions are available for revision and for students who missed a class.",
+      "excerpt": "replay the captured live lectures",
+      "source": "https://www.muonline.ac.in/student-support.php"
+    },
+    {
+      "claim": "LMS training and multimedia learning materials, with progress tracking.",
+      "excerpt": "Students will receive multimedia learning materials",
+      "source": "https://www.muonline.ac.in/student-support.php"
+    },
+    {
+      "claim": "Practical projects with virtual lab access.",
+      "excerpt": "Practical Projects with Virtual Lab Access",
+      "source": "https://www.muonline.ac.in/"
+    },
+    {
+      "claim": "24/7 student support.",
+      "excerpt": "24/7 Student Support",
+      "source": "https://www.muonline.ac.in/"
+    },
+    {
+      "claim": "Mock exam available via question bank from the support team; exams are proctored.",
+      "excerpt": "practice with a mock exam by receiving question bank",
+      "source": "https://www.muonline.ac.in/student-support.php"
+    },
+    {
+      "claim": "Portal says instructors, curriculum and assessment follow the same standards as on-campus programmes.",
+      "excerpt": "made to the same standards as those upheld in programs on campus",
+      "source": "https://www.muonline.ac.in/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Career-focused programmes with placement assistance.",
+      "excerpt": "Career Focused Program with Placement Assistance",
+      "kind": "service",
+      "source": "https://www.muonline.ac.in/"
+    },
+    {
+      "claim": "Training sessions include mock interviews, resume building and domain knowledge.",
+      "excerpt": "mock interviews, resume building, and strengthening their domain knowledge",
+      "kind": "service",
+      "source": "https://www.muonline.ac.in/recruitments.php"
+    },
+    {
+      "claim": "Final-year students receive career updates by email, message or LMS; expert-led discussions for students and alumni.",
+      "excerpt": "Final year students receive emails or message even updates on LMS",
+      "kind": "service",
+      "source": "https://www.muonline.ac.in/student-support.php"
+    },
+    {
+      "claim": "MBA page offers academic support and career guidance from industry experts for interview preparation.",
+      "excerpt": "career guidance from industry experts for interview preparation",
+      "kind": "service",
+      "source": "https://muonline.ac.in/courses/mba"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Portal states AICTE permission for MBA and MCA via distance and online delivery.",
+      "excerpt": "permission to offer the MBA and MCA programs via distance learning and online",
+      "source": "https://www.muonline.ac.in/accrediations.php"
+    },
+    {
+      "claim": "Portal markets '20 Years of Trust'.",
+      "excerpt": "20 Years of Trust",
+      "source": "https://www.muonline.ac.in/"
+    },
+    {
+      "claim": "Exit options: PG Diploma after first year of MBA (PGDBM).",
+      "excerpt": "Exit option of PGDBM after completing 2 semesters",
+      "source": "https://muonline.ac.in/courses/mba"
+    },
+    {
+      "claim": "Wide catalogue: UG, PG, UG diploma and PG diploma programmes, including MBA Plus and several MA subjects.",
+      "excerpt": "undergraduate, postgraduate, UG Diploma, and PG Diploma programs",
+      "source": "https://www.muonline.ac.in/about-us.php"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "UGC entitled to offer online degree programmes",
+      "source": "https://www.muonline.ac.in/accrediations.php",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "A+, first cycle, CGPA 3.34",
+      "source": "https://www.muonline.ac.in/accrediations.php",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "Permission for MBA and MCA via distance and online (portal claim)",
+      "source": "https://www.muonline.ac.in/accrediations.php",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "AIU",
+      "value": "Member of the Association of Indian Universities (portal claim)",
+      "source": "https://www.muonline.ac.in/accrediations.php",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "State Act",
+      "value": "UP Act No. 32 of 2006",
+      "source": "https://www.muonline.ac.in/accrediations.php",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://muonline.ac.in/courses/mba",
+      "highlights": [
+        {
+          "claim": "Four specialisations: HR, Marketing, Operations and Finance (elective tracks in semesters 3 and 4).",
+          "excerpt": "Choose one specialization",
+          "source": "https://muonline.ac.in/courses/mba"
+        },
+        {
+          "claim": "Exit with PGDBM after two semesters.",
+          "excerpt": "Exit option of PGDBM",
+          "source": "https://muonline.ac.in/courses/mba"
+        },
+        {
+          "claim": "Dissertation in semester 4.",
+          "excerpt": "Dissertation MGD-7200",
+          "source": "https://muonline.ac.in/courses/mba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Sem 1: Principles and Practices of Management, Managerial Economics, Accounting for Managers, Business Statistics, Communication for Management.",
+          "source": "https://muonline.ac.in/courses/mba"
+        },
+        {
+          "claim": "Sem 2: Entrepreneurship & SMEs Management, Business Environment, Research Methodology, Business Laws, HRM.",
+          "source": "https://muonline.ac.in/courses/mba"
+        },
+        {
+          "claim": "Sem 3-4: Strategic Management, Organizational Behavior, Business Ethics and Corporate Governance, Global Business Management, plus electives.",
+          "source": "https://muonline.ac.in/courses/mba"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 from a recognised board and a graduation degree from a recognised university. No percentage printed.",
+        "source": "https://muonline.ac.in/courses/mba"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://muonline.ac.in/courses/mba"
+      },
+      "examMode": {
+        "value": "Proctored exams (student support page); remote or centre not stated",
+        "source": "https://www.muonline.ac.in/student-support.php"
+      },
+      "careerSupport": [
+        {
+          "claim": "Career guidance from industry experts for interview preparation.",
+          "excerpt": "career guidance from industry experts",
+          "source": "https://muonline.ac.in/courses/mba"
+        }
+      ],
+      "copy": "Mangalayatan's online MBA runs four semesters, with elective tracks in HR, Marketing, Operations and Finance in semesters 3 and 4. Students can exit with a PGDBM after two semesters, and those who continue write a dissertation in semester 4."
+    },
+    "MCA": {
+      "pageUrl": "https://www.muonline.ac.in/courses/mca",
+      "highlights": [
+        {
+          "claim": "Has an exit option (PG Diploma).",
+          "excerpt": "Exit option of",
+          "source": "https://www.muonline.ac.in/courses/mca"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 from a recognised board and BCA or equivalent graduation.",
+        "source": "https://www.muonline.ac.in/courses/mca"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://www.muonline.ac.in/courses/mca"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BBA": {
+      "pageUrl": "https://www.muonline.ac.in/courses/bba",
+      "highlights": [
+        {
+          "claim": "Has an exit option (UG diploma).",
+          "excerpt": "Exit option of",
+          "source": "https://www.muonline.ac.in/courses/bba"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 from a recognised board.",
+        "source": "https://www.muonline.ac.in/courses/bba"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://www.muonline.ac.in/courses/bba"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://www.muonline.ac.in/courses/bca",
+      "highlights": [
+        {
+          "claim": "Has an exit option (UG diploma).",
+          "excerpt": "Exit option of",
+          "source": "https://www.muonline.ac.in/courses/bca"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 from a recognised board.",
+        "source": "https://www.muonline.ac.in/courses/bca"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://www.muonline.ac.in/courses/bca"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://www.muonline.ac.in/courses/mcom",
+      "highlights": [],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 and a commerce graduation degree from an accredited university.",
+        "source": "https://www.muonline.ac.in/courses/mcom"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://www.muonline.ac.in/courses/mcom"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MSc": {
+      "pageUrl": "https://www.muonline.ac.in/courses/msc-mathematics",
+      "highlights": [
+        {
+          "claim": "Offered as M.Sc. Mathematics.",
+          "excerpt": "M.Sc. - Mathematics",
+          "source": "https://www.muonline.ac.in/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 and a Science (PCM) graduation degree.",
+        "source": "https://www.muonline.ac.in/courses/msc-mathematics"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://www.muonline.ac.in/courses/msc-mathematics"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "BA": {
+      "pageUrl": "https://www.muonline.ac.in/courses/ba",
+      "highlights": [
+        {
+          "claim": "Curriculum includes Western political thought, English grammar and international economics.",
+          "excerpt": "study Western political thought",
+          "source": "https://www.muonline.ac.in/courses/ba"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 from a recognised board.",
+        "source": "https://www.muonline.ac.in/courses/ba"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://www.muonline.ac.in/courses/ba"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "approvals (WES)",
+      "ours": "WES Recognised",
+      "official": "NOT FOUND: no WES mention on portal home, about, accreditations or programme pages read",
+      "source": "https://www.muonline.ac.in/accrediations.php"
+    },
+    {
+      "field": "MBA specialisations",
+      "ours": "8: Marketing Management, Finance, HRM, Business Analytics, Operations Management, Logistics & Supply Chain Management, International Business, Digital Marketing",
+      "official": "4: HR Management, Marketing, Operations Management, Finance Management",
+      "source": "https://muonline.ac.in/courses/mba"
+    },
+    {
+      "field": "MBA eligibility",
+      "ours": "Graduation with 50% marks",
+      "official": "10+2 and graduation from a recognised university; no percentage printed",
+      "source": "https://muonline.ac.in/courses/mba"
+    }
+  ],
+  "notes": "No faculty list found on the portal pages read (About page mentions 'expert faculty' with no names); faculty left empty rather than inferred. Homepage lists past convocation guests (PM, ministers); not recorded as endorsements. Memory note: Mangalayatan is named in a Dec-2024 MoE complaint and an advisory suppresses a title on our site; not re-checked here. Fees seen but not recorded.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 35,
+  "copy": {
+    "intro": "Mangalayatan University in Aligarh is a state private university created by UP Act No. 32 of 2006. Its online classes run on the LMS with live and recorded lectures, and recordings stay available for revision.",
+    "usps": "MBA students can exit with a PG Diploma (PGDBM) after two semesters. The catalogue spans UG, PG, UG diploma and PG diploma programmes, including MBA Plus and several MA subjects.",
+    "learning": "Students get LMS training, multimedia material with progress tracking and virtual lab access for practical projects. Exams are proctored, and the support team offers a mock exam from its question bank.",
+    "career": "The university states it offers placement assistance, mock interviews and resume building. Final-year students receive career updates by email, message or the LMS.",
+    "faculty": "Shri Achyutanand Mishra is Chancellor, Prof. P.K. Dashora has been Vice Chancellor since 2 December 2022, and Commander Manoj K (Retd.) is Registrar."
+  }
+}

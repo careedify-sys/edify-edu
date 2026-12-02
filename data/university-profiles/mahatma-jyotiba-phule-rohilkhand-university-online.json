@@ -1,0 +1,163 @@
+{
+  "id": "mahatma-jyotiba-phule-rohilkhand-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://mjpru.ac.in/",
+  "onlinePortal": "https://mjpru.ac.in/CODEAbout.aspx",
+  "portalOfficialEvidence": "CDOE pages sit on the university's own domain (mjpru.ac.in/CODE*.aspx) and are linked from the mjpru.ac.in menu. CDOE admissions run on mjprucdoeadm.samarth.edu.in, linked from mjpru.ac.in. onlinemjpru.in (linked from the home page for fee payment and entrance results) refused connections today; it is not a programme portal.",
+  "established": {
+    "value": "NOT FOUND",
+    "source": null
+  },
+  "type": {
+    "value": "State Public University, Government of Uttar Pradesh; UGC Category-I University",
+    "source": "https://mjpru.ac.in/AboutMJP.aspx"
+  },
+  "campus": {
+    "city": "Bareilly",
+    "state": "Uttar Pradesh",
+    "source": "https://mjpru.ac.in/AboutMJP.aspx"
+  },
+  "leadership": [
+    {
+      "name": "Professor (Dr.) Anil Kumar Rai",
+      "designation": "Vice-Chancellor (named in a home-page link label)",
+      "source": "https://mjpru.ac.in/"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "CDOE programmes are supported by study materials, online resources and guidance from faculty, for self-paced study.",
+      "excerpt": "supported by comprehensive study materials, online resources, and guidance from experienced faculty",
+      "source": "https://mjpru.ac.in/CODEAbout.aspx"
+    },
+    {
+      "claim": "CDOE describes its mode as flexible and technology-enabled across Arts, Commerce and Science.",
+      "excerpt": "a flexible and technology-enabled mode of education",
+      "source": "https://mjpru.ac.in/CODEAbout.aspx"
+    },
+    {
+      "claim": "Programme page offers downloadable study material by course and unit.",
+      "excerpt": "Course Nanme Download",
+      "source": "https://mjpru.ac.in/CODEProgrammsOffered.aspx"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "University header describes it as NAAC A++ accredited and a UGC Category-I university.",
+      "excerpt": "NAAC A++ Accredited; UGC Category-I University",
+      "source": "https://mjpru.ac.in/AboutMJP.aspx"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++ (header text); CDOE ranking page links a 'NAAC Certificate 2025'",
+      "source": "https://mjpru.ac.in/CODEUniversityRanking.aspx",
+      "regulatorCheck": "NOT CHECKED"
+    },
+    {
+      "name": "UGC",
+      "value": "UGC Category-I (header text)",
+      "source": "https://mjpru.ac.in/AboutMJP.aspx",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "BA": {
+      "pageUrl": "https://mjpru.ac.in/CODEProgrammsOffered.aspx",
+      "highlights": [
+        {
+          "claim": "Study material listed for BA (3 years) in Hindi, Urdu, History, Political Science, English, Education, Sociology, Economics. Some files are labelled ODL; online mode is not stated.",
+          "excerpt": "Bachelor of Arts ( Hindi ) 03 Years",
+          "source": "https://mjpru.ac.in/CODEProgrammsOffered.aspx"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://mjpru.ac.in/CODEProgrammsOffered.aspx",
+      "highlights": [
+        {
+          "claim": "Study material listed for MA (2 years) in English and Hindi. Mode (online vs ODL) not stated.",
+          "excerpt": "Master of Arts ( English ) 2 Years",
+          "source": "https://mjpru.ac.in/CODEProgrammsOffered.aspx"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://mjpru.ac.in/CODEProgrammsOffered.aspx",
+      "highlights": [
+        {
+          "claim": "Study material listed for M.Com (General), 2 years. Mode not stated.",
+          "excerpt": "Master of Commerce ( General ) 2 Years",
+          "source": "https://mjpru.ac.in/CODEProgrammsOffered.aspx"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "duration": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "examMode": {
+        "value": "NOT FOUND",
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://onlinemjpru.in/",
+      "reason": "403"
+    },
+    {
+      "url": "https://mjpru.ac.in/CODEFAQs.aspx",
+      "reason": "404"
+    }
+  ],
+  "conflictsWithOurSite": [],
+  "notes": "CDOE pages do not say which programmes run in online mode as opposed to ODL; our record treats BA, MA and M.Com as online, and that is unconfirmed here (UGC-DEB register not checked in this run). The CDOE sidebar shows 'Head Prof. S.S. Bedi, Establishment 1995, Courses B.Tech (CSIT), M.C.A., Ph.D.' which looks like a template block from another department; it was not recorded as CDOE leadership. onlinemjpru.in 'blocked' entry is really connection refused (no listed reason fits). Ranking page lists India Today, IIRF and SCImago items without values; not recorded. Phone and email were deliberately left out.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 10,
+  "copy": {
+    "intro": "Mahatma Jyotiba Phule Rohilkhand University is a state public university of the Government of Uttar Pradesh, based in Bareilly. Its CDOE offers self-paced study across Arts, Commerce and Science, supported by study materials, online resources and faculty guidance.",
+    "usps": null,
+    "learning": "The CDOE describes its mode as flexible and technology-enabled. Study material can be downloaded by course and unit from the programme page.",
+    "career": null,
+    "faculty": null
+  }
+}

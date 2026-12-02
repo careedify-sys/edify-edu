@@ -1,0 +1,351 @@
+{
+  "id": "dr-br-ambedkar-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://www.dbrau.ac.in/",
+  "onlinePortal": "https://www.dbrauagracdoe.com/",
+  "portalOfficialEvidence": "Linked from the https://www.dbrau.ac.in home page (recorded in audits/verify/dr-br-ambedkar-university-online-mba-2026-11-28.md). The portal names itself the university's Centre for Distance & Online Education and carries the Vice-Chancellor's message.",
+  "established": {
+    "value": "1927 (as Agra University; renamed Dr. Bhimrao Ambedkar University in 1995)",
+    "source": "https://www.dbrauagracdoe.com/about.html"
+  },
+  "type": {
+    "value": "State University",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Agra",
+    "state": "Uttar Pradesh",
+    "source": "https://www.dbrauagracdoe.com/about.html"
+  },
+  "leadership": [
+    {
+      "name": "Smt. Anandiben Patel",
+      "designation": "Chancellor",
+      "source": "https://www.dbrauagracdoe.com/about.html"
+    },
+    {
+      "name": "Prof. Ashu Rani",
+      "designation": "Vice Chancellor",
+      "source": "https://www.dbrauagracdoe.com/vice-chancellor.html"
+    },
+    {
+      "name": "Prof. Sharad Chand Upadhyaya",
+      "designation": "Director, Centre for Distance and Online Education (CDOE)",
+      "source": "https://www.dbrauagracdoe.com/director-message.html"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "Programmes run on a learning management system with recorded lectures, live sessions, self-learning material and continuous assessment.",
+      "excerpt": "structured Learning Management System with recorded and live sessions, self-learning material",
+      "source": "https://www.dbrauagracdoe.com/vice-chancellor.html"
+    },
+    {
+      "claim": "Recorded video lectures are available 24/7, and live sessions let learners ask faculty questions directly.",
+      "excerpt": "live sessions where you can ask questions directly",
+      "source": "https://www.dbrauagracdoe.com/director-message.html"
+    },
+    {
+      "claim": "Self-learning material is prepared by the university's own faculty.",
+      "excerpt": "study material prepared by our own faculty",
+      "source": "https://www.dbrauagracdoe.com/director-message.html"
+    },
+    {
+      "claim": "The portal says printed books are delivered to the learner's doorstep, with digital resources on the LMS.",
+      "excerpt": "Receive printed books at your doorstep and access digital resources on our LMS",
+      "source": "https://www.dbrauagracdoe.com/"
+    },
+    {
+      "claim": "The Vice-Chancellor states the curriculum, faculty and evaluation standards are the same as regular programmes.",
+      "excerpt": "The curriculum, faculty and evaluation standards are the same as our regular programmes",
+      "source": "https://www.dbrauagracdoe.com/vice-chancellor.html"
+    },
+    {
+      "claim": "Live doubt-clearing sessions and guidance from university professors are offered.",
+      "excerpt": "Live doubt-clearing sessions and individualized guidance from experienced university professors.",
+      "source": "https://www.dbrauagracdoe.com/director-message.html"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "The portal lists helpline, counselling and academic support through the course.",
+      "excerpt": "Helpline, counseling, and academic support throughout your learning journey.",
+      "kind": "service",
+      "source": "https://www.dbrauagracdoe.com/"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "The university was founded in 1927 and is in its centenary year.",
+      "excerpt": "Our University is running in the Centenary year of establishment.",
+      "source": "https://www.dbrauagracdoe.com/vice-chancellor.html"
+    },
+    {
+      "claim": "UGC-DEB approved eight online programmes: B.Com, BBA, BCA, M.Com, MBA, MCA, MBA (Travel and Tourism Management) and MA Sociology.",
+      "excerpt": "8 UGC-DEB Approved Online Degree Programmes",
+      "source": "https://www.dbrauagracdoe.com/vice-chancellor.html"
+    },
+    {
+      "claim": "The portal says CDOE degrees hold the same value as regular mode degrees.",
+      "excerpt": "degrees awarded through CDOE hold the same value as regular mode degrees",
+      "source": "https://www.dbrauagracdoe.com/"
+    },
+    {
+      "claim": "Programmes are aimed at working professionals, women resuming study, adult learners, rural learners and Indians abroad.",
+      "excerpt": "Working Professionals Women Resuming Education Adult Degree Completers",
+      "source": "https://www.dbrauagracdoe.com/vice-chancellor.html"
+    },
+    {
+      "claim": "Programmes are described as aligned with NEP 2020.",
+      "excerpt": "Aligned with the National Education Policy 2020",
+      "source": "https://www.dbrauagracdoe.com/vice-chancellor.html"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27 July: MBA, MBA (Travel and Tourism Management), MCA, M.Com, MA Sociology, BBA, BCA, B.Com",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "NAAC",
+      "value": "Portal: NAAC Grade 'A+'. NAAC list (as on 14-08-2025): A+, cycle 3, CGPA 3.33, declared 08-11-2024",
+      "source": "https://www.dbrauagracdoe.com/about.html",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AIU",
+      "value": "Logo listed under 'Recognized & Accredited'; no detail printed",
+      "source": "https://www.dbrauagracdoe.com/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.dbrauagracdoe.com/online-mba.html",
+      "highlights": [
+        {
+          "claim": "Specialisations offered are Marketing, Finance, Human Resources and Operations.",
+          "excerpt": "offers specialisations in Marketing, Finance, Human Resources, and Operations",
+          "source": "https://www.dbrauagracdoe.com/online-mba.html"
+        },
+        {
+          "claim": "The programme is delivered fully online.",
+          "excerpt": "Learning Mode 100% Online",
+          "source": "https://www.dbrauagracdoe.com/online-mba.html"
+        },
+        {
+          "claim": "A separate online MBA in Travel and Tourism Management is also offered.",
+          "excerpt": "M.B.A. (Travel & Tourism Management)",
+          "source": "https://www.dbrauagracdoe.com/vice-chancellor.html"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester I: Management Concepts and Practices, Managerial Economics, Organizational Behaviour, Accounting for Managers, Business Environment, Quantitative Techniques, Communication and Soft Skills.",
+          "source": "https://www.dbrauagracdoe.com/online-mba.html"
+        },
+        {
+          "claim": "Semester II: Marketing, HRM, Financial Management, Operations and Supply Chain, Legal Aspects of Business, IT Applications in Management, and a viva on an industry analysis report.",
+          "source": "https://www.dbrauagracdoe.com/online-mba.html"
+        },
+        {
+          "claim": "Semester III: Entrepreneurship and Small Business Development, Operations Research, two specialisation papers, Business Analytics and Research Methods, and a viva based on an internship.",
+          "source": "https://www.dbrauagracdoe.com/online-mba.html"
+        },
+        {
+          "claim": "Semester IV: Corporate Strategic Management, Governance and Business Value System, two specialisation papers, Digital Transformation in Business, and a project report and viva-voce.",
+          "source": "https://www.dbrauagracdoe.com/online-mba.html"
+        }
+      ],
+      "eligibility": {
+        "value": "Graduation in any stream from a recognised university with minimum 45% aggregate (40% for SC, ST, OBC)",
+        "source": "https://www.dbrauagracdoe.com/online-mba.html"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://www.dbrauagracdoe.com/online-mba.html"
+      },
+      "examMode": null,
+      "careerSupport": [
+        {
+          "claim": "The page lists possible roles (business analyst, brand manager, relationship manager, operations coordinator) and says outcomes depend on the learner.",
+          "excerpt": "Career outcomes depend on a learner's prior experience, skills, specialisation",
+          "source": "https://www.dbrauagracdoe.com/online-mba.html"
+        }
+      ],
+      "copy": "Marketing, Finance, Human Resources and Operations are the specialisations on offer in the two-year online MBA. Each later semester carries a viva: on an industry analysis report in Semester II, an internship in Semester III and a project report in Semester IV. A separate online MBA in Travel and Tourism Management is also offered."
+    },
+    "MCA": {
+      "pageUrl": "https://www.dbrauagracdoe.com/online-mca.html",
+      "highlights": [
+        {
+          "claim": "Covers artificial intelligence, cloud computing, big data, software engineering and advanced application development.",
+          "excerpt": "artificial intelligence, cloud computing, big data, software engineering",
+          "source": "https://www.dbrauagracdoe.com/online-mca.html"
+        },
+        {
+          "claim": "Bridge courses are available for graduates from non-IT backgrounds.",
+          "excerpt": "Bridge courses available for graduates from non-IT backgrounds.",
+          "source": "https://www.dbrauagracdoe.com/online-mca.html"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "BCA or B.Sc. (CS/IT) or graduation with Mathematics, minimum 50% aggregate (45% reserved categories)",
+        "source": "https://www.dbrauagracdoe.com/online-mca.html"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://www.dbrauagracdoe.com/online-mca.html"
+      },
+      "examMode": null,
+      "careerSupport": [],
+      "copy": "Artificial intelligence, cloud computing, big data, software engineering and advanced application development all appear in the online MCA. Graduates from non-IT backgrounds can take bridge courses. It runs over four semesters."
+    },
+    "BBA": {
+      "pageUrl": "https://www.dbrauagracdoe.com/online-bba.html",
+      "highlights": [
+        {
+          "claim": "Specialisations offered are Marketing, Finance, Human Resources and Operations.",
+          "excerpt": "offers specialisations in Marketing, Finance, Human Resources, and Operations",
+          "source": "https://www.dbrauagracdoe.com/online-bba.html"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 in any discipline or equivalent with minimum 45%; SC/ST relaxation as per university norms",
+        "source": "https://www.dbrauagracdoe.com/online-bba.html"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://www.dbrauagracdoe.com/online-bba.html"
+      },
+      "examMode": null,
+      "careerSupport": []
+    },
+    "BCA": {
+      "pageUrl": "https://www.dbrauagracdoe.com/online-bca.html",
+      "highlights": [
+        {
+          "claim": "Covers software development, database management, programming and web technologies.",
+          "excerpt": "software development, database management, programming, and web technologies",
+          "source": "https://www.dbrauagracdoe.com/online-bca.html"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 from a recognised board with minimum 45% aggregate (40% reserved categories)",
+        "source": "https://www.dbrauagracdoe.com/online-bca.html"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://www.dbrauagracdoe.com/online-bca.html"
+      },
+      "examMode": null,
+      "careerSupport": []
+    },
+    "B.Com": {
+      "pageUrl": "https://www.dbrauagracdoe.com/online-bcom.html",
+      "highlights": [
+        {
+          "claim": "Covers accounting, finance, taxation, auditing and business principles.",
+          "excerpt": "accounting, finance, taxation, auditing, and business principles",
+          "source": "https://www.dbrauagracdoe.com/online-bcom.html"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 from a recognised board (no percentage printed)",
+        "source": "https://www.dbrauagracdoe.com/online-bcom.html"
+      },
+      "duration": {
+        "value": "3 years (6 semesters)",
+        "source": "https://www.dbrauagracdoe.com/online-bcom.html"
+      },
+      "examMode": null,
+      "careerSupport": []
+    },
+    "M.Com": {
+      "pageUrl": "https://www.dbrauagracdoe.com/online-mcom.html",
+      "highlights": [
+        {
+          "claim": "Covers commerce, finance, accounting, taxation, financial analysis and corporate practices.",
+          "excerpt": "advanced knowledge in commerce, finance, accounting, taxation",
+          "source": "https://www.dbrauagracdoe.com/online-mcom.html"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "B.Com or equivalent undergraduate degree with minimum 50% aggregate (45% reserved categories)",
+        "source": "https://www.dbrauagracdoe.com/online-mcom.html"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://www.dbrauagracdoe.com/online-mcom.html"
+      },
+      "examMode": null,
+      "careerSupport": []
+    },
+    "MA": {
+      "pageUrl": "https://www.dbrauagracdoe.com/online-ma-sociology.html",
+      "highlights": [
+        {
+          "claim": "The online MA is in Sociology, covering social theory, research methods and social change.",
+          "excerpt": "introduces learners to social theories, research methods, and the study of social change",
+          "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Graduation in any stream from a recognised university",
+        "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"
+      },
+      "duration": {
+        "value": "2 years (4 semesters)",
+        "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"
+      },
+      "examMode": null,
+      "careerSupport": []
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "reason": "403"
+    }
+  ],
+  "conflictsWithOurSite": [
+    {
+      "field": "naac",
+      "ours": "'' (no grade)",
+      "official": "NAAC A+ (portal; NAAC list A+, CGPA 3.33, 08-11-2024)",
+      "source": "https://www.dbrauagracdoe.com/about.html"
+    },
+    {
+      "field": "city",
+      "ours": "''",
+      "official": "Agra",
+      "source": "https://www.dbrauagracdoe.com/about.html"
+    },
+    {
+      "field": "MBA eligibility",
+      "ours": "Graduation in any discipline (eligibilityPct 0)",
+      "official": "Graduation with minimum 45% (40% SC, ST, OBC)",
+      "source": "https://www.dbrauagracdoe.com/online-mba.html"
+    }
+  ],
+  "notes": "Portal uses marketing lines such as 'top-ranked Online MBA', '75% Seats Filled' and 'Industry-Relevant Curriculum ... with industry experts'. These are not recorded as facts (no basis printed). No faculty list was found on the portal. No industry partners named. Fees are printed on programme pages but are out of scope. The portal robots.txt sets crawl-delay 10; requests were spaced. Site description of 'seven degree types' is consistent with the eight DEB entries.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 51,
+  "copy": {
+    "intro": "Founded in 1927 as Agra University, Dr. Bhimrao Ambedkar University took its current name in 1995 and is now in its centenary year. The state university's CDOE in Agra runs eight UGC-DEB approved online programmes. Recorded lectures stay available 24/7, and printed books are delivered to the learner's doorstep.",
+    "usps": "The portal says CDOE degrees hold the same value as regular mode degrees. Programmes target working professionals, women resuming study, rural learners and Indians abroad, among others.",
+    "learning": "University faculty prepare the self-learning material, and live sessions let learners put questions to faculty directly. The Vice-Chancellor states that curriculum and evaluation standards match the regular programmes.",
+    "career": "Helpline, counselling and academic support through the course are listed on the portal.",
+    "faculty": "Prof. Ashu Rani is Vice Chancellor and Prof. Sharad Chand Upadhyaya directs the CDOE."
+  }
+}

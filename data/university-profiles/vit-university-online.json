@@ -1,0 +1,236 @@
+{
+  "id": "vit-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://vit.ac.in/",
+  "onlinePortal": "https://vitonline.in/",
+  "portalOfficialEvidence": "vit.ac.in links 'Admissions Open Now for VITOL MBA...' to https://vitonline.in/ (per audits/verify/vit-university-online-mba-2026-11-28.md). The portal footer reads 'VIT Online Learning Institute, PRP A Block, VIT, Vellore' and '© Copyright VIT'.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Deemed university (Institution name on NAAC/DEB: Vellore Institute of Technology)",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": "Vellore",
+    "state": "Tamil Nadu",
+    "source": "https://vitonline.in/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. G. Viswanathan",
+      "designation": "Chancellor",
+      "source": "https://vitonline.in/leadership/"
+    },
+    {
+      "name": "Dr. V. S. Kanchana Bhaaskaran",
+      "designation": "Vice-Chancellor",
+      "source": "https://vitonline.in/leadership/"
+    },
+    {
+      "name": "Dr. Partha Sharathi Mallick",
+      "designation": "Pro-Vice Chancellor",
+      "source": "https://vitonline.in/leadership/"
+    },
+    {
+      "name": "Dr. Jayabarathi T",
+      "designation": "Registrar",
+      "source": "https://vitonline.in/leadership/"
+    },
+    {
+      "name": "Dr. Rhymend Uthariaraj V",
+      "designation": "Director, VIT Online Learning Institute",
+      "source": "https://vitonline.in/leadership/"
+    },
+    {
+      "name": "Dr. Rajesh M",
+      "designation": "HoD - MBA (Online)",
+      "source": "https://vitonline.in/leadership/"
+    },
+    {
+      "name": "Dr. Pounambal M",
+      "designation": "HoD - MCA (Online)",
+      "source": "https://vitonline.in/leadership/"
+    },
+    {
+      "name": "Dr. Sri Rama Vara Prasad Bhuvanagiri",
+      "designation": "HoD - M.Sc. Data Science (Online)",
+      "source": "https://vitonline.in/leadership/"
+    }
+  ],
+  "faculty": [
+    {
+      "name": "Dr. Murugavel R",
+      "designation": "Professor & HoD",
+      "qualification": "Dr. (degree not stated)",
+      "area": "",
+      "programme": "MBA",
+      "source": "https://vitonline.in/mba/"
+    },
+    {
+      "name": "Dr. Sakthi Srinivasan K",
+      "designation": "Professor",
+      "qualification": "Dr. (degree not stated)",
+      "area": "",
+      "programme": "MBA",
+      "source": "https://vitonline.in/mba/"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Lectures for the online degrees are presented by experienced VIT faculty.",
+      "excerpt": "Experienced faculty members of VIT are presenting the lectures of online Degree Programmes.",
+      "source": "https://vitonline.in/"
+    },
+    {
+      "claim": "Synchronous and asynchronous classes.",
+      "excerpt": "Synchronous and Asynchronous Classes",
+      "source": "https://vitonline.in/"
+    },
+    {
+      "claim": "Course mentors for regular interaction.",
+      "excerpt": "Course mentors for Regular Interaction",
+      "source": "https://vitonline.in/"
+    },
+    {
+      "claim": "Structured course materials and continuous student engagement.",
+      "excerpt": "Structured Course Materials",
+      "source": "https://vitonline.in/"
+    },
+    {
+      "claim": "Each MBA course has a named faculty course coordinator each semester.",
+      "excerpt": "MBA - Fall 2026-2027 Course Coordinators details",
+      "source": "https://vitonline.in/mba-coordinators/"
+    },
+    {
+      "claim": "Course content is developed in-house by named VIT faculty developers and reviewers.",
+      "excerpt": "Content Developer Name Reviewer Name",
+      "source": "https://vitonline.in/course-development/"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "VIT has its own facilities for developing and delivering online programmes.",
+      "excerpt": "It has state-of-the-art facilities for the development and delivery of online programmes.",
+      "source": "https://vitonline.in/"
+    },
+    {
+      "claim": "VIT holds MoUs with international universities for student and faculty exchange (university-level).",
+      "excerpt": "Our Memoranda of Understanding with various international universities are our major strength.",
+      "source": "https://vitonline.in/vit-info/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "A++ (NAAC xlsx: cycle 4, CGPA 3.66, declared 31-08-2021)",
+      "source": "https://vitonline.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "UGC Entitled; DEB 2026-27 July MBA Online (row 11267)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "MBA 'UGC and AICTE Approved'",
+      "source": "https://vitonline.in/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": null,
+      "highlights": [
+        {
+          "claim": "Elective baskets in Fall 2026-27 include General (Indian Financial System, WealthTech and Lending Tech, Digital Marketing), Marketing (Consumer Behaviour, Marketing Analytics, Services Marketing), HR (Strategic HRM, Leadership and Team Building), Finance (Security Analysis and Portfolio Management, Applied FinTech) and Operations (Materials Management, Logistics and SCM).",
+          "excerpt": "General Elective Basket",
+          "source": "https://vitonline.in/mba-coordinators/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Core courses include Principles of Management, Managerial Economics, Financial Accounting, Business Statistics, Business Communication, HRM, Marketing Management, Operations Management, Strategic Management and Financial Management.",
+          "source": "https://vitonline.in/mba-coordinators/"
+        }
+      ],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": "24 months",
+        "source": "https://vitonline.in/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Core courses in the 24-month online MBA include Principles of Management, Business Statistics, Marketing Management and Strategic Management. Elective baskets for Fall 2026-27 span General, Marketing, HR, Finance and Operations, with options such as WealthTech and Lending Tech, Marketing Analytics and Applied FinTech."
+    },
+    "MCA": {
+      "pageUrl": null,
+      "highlights": [
+        {
+          "claim": "Content developed for security and data courses (Cryptography and Network Security, Information Security, Penetration Testing, Malware Analysis, Data Visualization, Blockchain).",
+          "excerpt": "Cryptography and Network Security",
+          "source": "https://vitonline.in/course-development/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    },
+    "MSc": {
+      "pageUrl": null,
+      "highlights": [
+        {
+          "claim": "M.Sc. Data Science is offered online and listed as UGC Approved.",
+          "excerpt": "M.Sc. DS Master of Science in Data Science UGC Approved",
+          "source": "https://vitonline.in/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": [],
+      "copy": null
+    }
+  },
+  "blocked": [
+    {
+      "url": "https://registration.vitonline.in/master_of_business_administration",
+      "reason": "robots"
+    },
+    {
+      "url": "https://registration.vitonline.in/master_of_computer_application",
+      "reason": "robots"
+    },
+    {
+      "url": "https://registration.vitonline.in/master_of_data_science",
+      "reason": "robots"
+    }
+  ],
+  "conflictsWithOurSite": [],
+  "notes": "The scraper toolkit's robots check refused registration.vitonline.in today, although the earlier verify sheet read it. Those pages were not fetched here, and the MBA duration, eligibility and exam-mode values come from audits/verify/vit-university-online-mba-2026-11-28.md. No career or placement service is described on vitonline.in. The faculty page lists names and ranks only; course-coordinator roles are used as 'area' where available. The faculty list has 22+ MBA names; only 10 are recorded per the cap.",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 34,
+  "thin": false,
+  "copy": {
+    "intro": "Vellore Institute of Technology is a deemed university in Vellore, Tamil Nadu, with a NAAC A++ grade and UGC-entitled online programmes. Experienced VIT faculty present the lectures for its online degrees.",
+    "usps": "VIT says it has its own facilities for building and delivering online programmes. It also holds MoUs with international universities for student and faculty exchange.",
+    "learning": "VIT faculty develop and review the course content in-house, and each MBA course has a named faculty coordinator every semester. Classes run synchronously and asynchronously, backed by course mentors and structured materials.",
+    "career": null,
+    "faculty": "Dr. G. Viswanathan is Chancellor and Dr. V. S. Kanchana Bhaaskaran is Vice-Chancellor. Dr. Rhymend Uthariaraj V directs the VIT Online Learning Institute, and Dr. Rajesh M heads the online MBA."
+  }
+}

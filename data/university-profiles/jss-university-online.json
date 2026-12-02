@@ -1,0 +1,273 @@
+{
+  "id": "jss-university-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://jssuni.edu.in/",
+  "onlinePortal": "https://jssuni.edu.in/jssaher/jssaher-oep-org/oep-home.html",
+  "portalOfficialEvidence": "The Online Education Programme (OEP) pages and course finder sit on the university's own domain jssuni.edu.in.",
+  "established": {
+    "value": null,
+    "source": null
+  },
+  "type": {
+    "value": "Deemed-to-be University (per UGC-DEB Aug 2026 list)",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "campus": {
+    "city": null,
+    "state": "Karnataka",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  },
+  "leadership": [],
+  "faculty": [
+    {
+      "name": "Dr Mamatha H.K",
+      "designation": "Professor & HOD",
+      "qualification": "not captured",
+      "area": "Health System Management Studies",
+      "programme": "MBA",
+      "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+    },
+    {
+      "name": "Dr Sujay M.J",
+      "designation": "Associate Professor",
+      "qualification": "BE, MBA, Ph.D",
+      "area": "Marketing, Services Quality, HRM, Consumer Behaviour",
+      "programme": "MBA",
+      "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+    },
+    {
+      "name": "Dr Divya A Kurthukoti",
+      "designation": "Associate Professor",
+      "qualification": "BDS, MHA, Ph.D",
+      "area": "Hospital operations, health administration, health insurance",
+      "programme": "MBA",
+      "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+    },
+    {
+      "name": "Dr Kanakavalli K Kundury",
+      "designation": "Associate Professor",
+      "qualification": "B.Sc, MHA, Ph.D",
+      "area": "Hospital administration, health informatics",
+      "programme": "MBA",
+      "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+    },
+    {
+      "name": "Dr Shalini N",
+      "designation": "Associate Professor",
+      "qualification": "not captured",
+      "area": "Hospital administration, service quality, operations research",
+      "programme": "MBA",
+      "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+    },
+    {
+      "name": "Dr Shylaja K C",
+      "designation": "Assistant Professor & Coordinator",
+      "qualification": "BDS, MHA",
+      "area": "Hospital Administration",
+      "programme": "MBA",
+      "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+    },
+    {
+      "name": "Mr Chethan Kumar R M",
+      "designation": "Assistant Professor",
+      "qualification": "B.Com, MBA",
+      "area": "Accounting, Financial Management, Taxation",
+      "programme": "MBA",
+      "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+    },
+    {
+      "name": "Dr Mahadevaswamy R M",
+      "designation": "Assistant Professor",
+      "qualification": "BBA, MBA",
+      "area": "Microfinance, Mergers and Acquisitions",
+      "programme": "MBA",
+      "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+    },
+    {
+      "name": "Ms Namitha T",
+      "designation": "Assistant Professor",
+      "qualification": "B.Sc, MHA",
+      "area": "Hospital Administration",
+      "programme": "MBA",
+      "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+    },
+    {
+      "name": "Dr Deeksha M Shetty",
+      "designation": "Assistant Professor",
+      "qualification": "B.Com, MHA, Ph.D",
+      "area": "Healthcare and pharmacy administration",
+      "programme": "MBA",
+      "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Faculty hold a one-hour live session per module each week for doubt clearing.",
+      "excerpt": "the faculty will be conducting a one-hour live session per week",
+      "source": "https://jssuni.edu.in/jssaher/jssaher-oep-org/faq.html"
+    },
+    {
+      "claim": "Course material shared electronically with 24x7 online access; self-paced with faculty guidance, projects and assignments.",
+      "excerpt": "dynamic course material shared electronically with 24 X 7 online learning facility",
+      "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+    },
+    {
+      "claim": "LMS described as approved by UGC, with a dedicated technical team.",
+      "excerpt": "the Learning Management System (LMS) approved by UGC",
+      "source": "https://jssuni.edu.in/jssaher/jssaher-oep-org/oep-home.html"
+    },
+    {
+      "claim": "Formative assessments and assignments are compulsory and count toward final marks.",
+      "excerpt": "it does carry weightage to my final exam",
+      "source": "https://jssuni.edu.in/jssaher/jssaher-oep-org/faq.html"
+    },
+    {
+      "claim": "Doubt-clearing sessions are online; no campus visit needed; counselling is provided.",
+      "excerpt": "a learner need not come to JSS AHER for doubt clearing sessions",
+      "source": "https://jssuni.edu.in/jssaher/jssaher-oep-org/faq.html"
+    },
+    {
+      "claim": "MBA Hospital Administration includes a hospital attachment for practical exposure.",
+      "excerpt": "undertaking and reporting at a hospital attachment",
+      "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+    }
+  ],
+  "careerSupport": [],
+  "usps": [
+    {
+      "claim": "Online MBAs are specialised for healthcare: Hospital Administration and Pharmacy Administration.",
+      "excerpt": "MBA in Hospital Administration (OEP)",
+      "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+    },
+    {
+      "claim": "No entrance exam ranking is used for admission.",
+      "excerpt": "JSS AHER does not consider entrance exam rankings for admission",
+      "source": "https://jssuni.edu.in/jssaher/jssaher-oep-org/faq.html"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "NAAC",
+      "value": "Not printed on the OEP pages read; naac.gov.in xlsx: JSS ACADEMY OF HIGHER EDUCATION & RESEARCH, A++, c3, 3.61, 18-10-2024",
+      "source": "https://www.naac.gov.in/",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "UGC-DEB",
+      "value": "Aug 2026 DEB list: BBA, MBA (Hospital Administration), MBA (Pharmacy Administration)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "OEP site links an 'AICTE Letter' (2022 PDF, not opened)",
+      "source": "https://jssuni.edu.in/jssaher/jssaher-oep-org/faq.html",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH",
+      "highlights": [
+        {
+          "claim": "MBA Hospital Administration (intake 180) prepares students for hospital leadership: planning, operations and project management.",
+          "excerpt": "prepares students and professionals for leadership roles in the Hospital Administration sector",
+          "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+        },
+        {
+          "claim": "MBA Pharmacy Administration (intake 120) trains for sales, marketing and business development roles in pharma.",
+          "excerpt": "challenging roles in sales and marketing",
+          "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBPA"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "MBA Pharmacy Administration courses include Management Principles and Practice, Marketing and Services Marketing, Managerial and Health Economics, Business Statistics & Research Methodology, MIS.",
+          "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBPA"
+        }
+      ],
+      "eligibility": {
+        "value": "Hospital Administration: any health professional graduate, or a graduate with 3 years' experience in a hospital or healthcare unit. Pharmacy Administration: pharmacy or health professional graduate (e.g. B.Pharm), or a graduate with 2 years' pharma industry experience",
+        "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+      },
+      "duration": {
+        "value": "2 years (4 semesters), online",
+        "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBPA"
+      },
+      "examMode": {
+        "value": "Proctored examinations (OEP publishes proctored examination instructions)",
+        "source": "https://jssuni.edu.in/jssaher/jssaher-oep-org/pdf/proctored-examinations-instructions.pdf"
+      },
+      "careerSupport": [
+        {
+          "claim": "Career prospects listed (Hospital Administration): public and private hospitals, NGOs, health insurance and TPA, medical tourism, healthcare IT, entrepreneurship, medico-legal consulting, equipment makers.",
+          "excerpt": "Health Insurance and TPA sector, Medical Tourism, Health care IT",
+          "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+        }
+      ],
+      "copy": "JSS offers two online MBAs, one in Hospital Administration and one in Pharmacy Administration. The hospital track covers planning, operations and project management and includes a hospital attachment, while the pharmacy track trains for sales, marketing and business development roles."
+    },
+    "BBA": {
+      "pageUrl": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=BBAOEP",
+      "highlights": [
+        {
+          "claim": "Online BBA in Hospital & Health System Management (listed on OEP home).",
+          "excerpt": "BBA in Hospital & Health System Management",
+          "source": "https://jssuni.edu.in/jssaher/jssaher-oep-org/oep-home.html"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": []
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "eligibility",
+      "ours": "Graduation with 50% marks from recognized university",
+      "official": "Health-professional graduates, or graduates with 3 years' hospital experience (HA) / 2 years' pharma experience (PA); no 50% rule printed",
+      "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+    },
+    {
+      "field": "programDetails.MBA/BBA.topCompanies",
+      "ours": "TCS, Infosys, Wipro, HDFC Bank",
+      "official": "Official career prospects are hospitals, NGOs, health insurance/TPA, medical tourism, healthcare IT; no IT-services or bank recruiters named",
+      "source": "https://jssuni.edu.in/jssaher/course-finder/CourseDetail.aspx?COLLC=JSS&COURC=OMBAH"
+    },
+    {
+      "field": "city",
+      "ours": "'' (empty)",
+      "official": "Not printed on the OEP pages read (DEB gives state Karnataka only)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+    },
+    {
+      "field": "nirf",
+      "ours": "21",
+      "official": "OEP home says 33rd (undated page); nirfindia.org 403",
+      "source": "https://jssuni.edu.in/jssaher/jssaher-oep-org/oep-home.html"
+    }
+  ],
+  "notes": "The BBA course-finder page returned an almost empty shell (content rendered client-side), so BBA eligibility and duration are null. Faculty list comes from the MBA Hospital Administration course page (Department of Health System Management Studies); emails and KMC/KSDC registration numbers printed there were not recorded. The OEP home page looks old (copyright 2019, 'two online courses'), so its NIRF 33 claim is probably stale. NAAC via audits/naac-audit-2026-11-19.md. Fees not recorded (out of scope).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 31,
+  "copy": {
+    "intro": "JSS Academy of Higher Education & Research is a deemed-to-be university in Karnataka. Its online MBAs are specialised for healthcare, in Hospital Administration and Pharmacy Administration, and an online BBA in Hospital & Health System Management is listed too.",
+    "usps": "Admission does not use entrance exam rankings. Doubt-clearing sessions run online, so learners need not visit campus, and counselling is provided.",
+    "learning": "Faculty hold a one-hour live session per module each week for doubt clearing, and course material is online around the clock. Formative assessments and assignments are compulsory and count toward final marks.",
+    "career": null,
+    "faculty": "The faculty listed below teach on the online programmes, with Dr Mamatha H.K as Professor & HOD."
+  }
+}

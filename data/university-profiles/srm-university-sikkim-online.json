@@ -1,0 +1,247 @@
+{
+  "id": "srm-university-sikkim-online",
+  "checkedOn": "2026-11-28",
+  "officialSite": "https://srmus.ac.in/",
+  "onlinePortal": "https://www.onlinesrm.in/",
+  "portalOfficialEvidence": "srmus.ac.in home template (https://srmus.ac.in/home.html, loaded by the Angular site) contains href=\"https://www.onlinesrm.in/\". The portal footer names SRM University Sikkim, 5th Mile, Tadong, Gangtok and links erp.srmus.ac.in/srmusonline student login and campusconnect.srmus.ac.in. Programme pages sit on degree.onlinesrm.in, linked from onlinesrm.in.",
+  "established": {
+    "value": "2013 (The Shri Ramasamy Memorial University, Sikkim Act 2013, passed 9 Oct 2013)",
+    "source": "https://srmus.ac.in/view/about/overview.html"
+  },
+  "type": {
+    "value": "Private University established by State Act (DEB register: Private University, as 'Shri Ramasamy Memorial University')",
+    "source": "https://srmus.ac.in/view/about/overview.html"
+  },
+  "campus": {
+    "city": "Gangtok (5th Mile, Tadong)",
+    "state": "Sikkim",
+    "source": "https://www.onlinesrm.in/"
+  },
+  "leadership": [
+    {
+      "name": "Dr. T. R. Paarivendhar",
+      "designation": "Founder Chancellor",
+      "source": "https://srmus.ac.in/view/governance/leadership.html"
+    },
+    {
+      "name": "Dr. P. Sathyanarayanan",
+      "designation": "Chancellor",
+      "source": "https://srmus.ac.in/view/governance/leadership.html"
+    },
+    {
+      "name": "Cdr. (Dr.) Gurdaman L. Sharma",
+      "designation": "Vice Chancellor",
+      "source": "https://srmus.ac.in/view/governance/leadership.html"
+    }
+  ],
+  "faculty": [],
+  "learning": [
+    {
+      "claim": "100% online, self-paced learning on an LMS, designed for working professionals.",
+      "excerpt": "self-paced learning model with flexible LMS access",
+      "source": "https://www.onlinesrm.in/"
+    },
+    {
+      "claim": "15-20 hours of structured learning per week.",
+      "excerpt": "15–20 hours of structured learning per week",
+      "source": "https://degree.onlinesrm.in/srmus-online-mba"
+    },
+    {
+      "claim": "Case-study based learning and industry-led projects.",
+      "excerpt": "Solve real-world business case studies",
+      "source": "https://degree.onlinesrm.in/srmus-online-mba"
+    },
+    {
+      "claim": "One-on-one mentorship from industry experts and academic mentors.",
+      "excerpt": "Get one-on-one guidance from industry experts and academic mentors",
+      "source": "https://degree.onlinesrm.in/srmus-online-mba"
+    },
+    {
+      "claim": "Access to Coursera: 10,000+ online courses and professional certificates.",
+      "excerpt": "Unlimited access to 10,000+ world class courses",
+      "source": "https://www.onlinesrm.in/"
+    }
+  ],
+  "careerSupport": [
+    {
+      "claim": "Career services: connections with companies seeking graduates, personalised career advice, resume and profile optimisation.",
+      "excerpt": "Connect directly with leading companies looking for skilled graduates.",
+      "kind": "service",
+      "source": "https://degree.onlinesrm.in/srmus-online-mba"
+    },
+    {
+      "claim": "Job boards exclusive to SRM students and alumni.",
+      "excerpt": "Access job listings exclusively available to SRM students and alumni.",
+      "kind": "service",
+      "source": "https://degree.onlinesrm.in/srmus-online-mba"
+    },
+    {
+      "claim": "Career mentoring workshops on interviews, resumes and networking.",
+      "excerpt": "workshops focusing on enhancing your interview skills, resume building",
+      "kind": "service",
+      "source": "https://degree.onlinesrm.in/srmus-online-mba"
+    },
+    {
+      "claim": "SRM alumni network of 200,000+ graduates (university claim).",
+      "excerpt": "over 200,000 successful alumni",
+      "kind": "university-claim",
+      "source": "https://degree.onlinesrm.in/srmus-online-mba"
+    }
+  ],
+  "usps": [
+    {
+      "claim": "Seven MBA specializations including Business Analytics & AI, Hospital & Health Care, and Hospitality & Tourism.",
+      "excerpt": "7 career-oriented specializations",
+      "source": "https://degree.onlinesrm.in/srmus-online-mba"
+    },
+    {
+      "claim": "Coursera access bundled with the programme.",
+      "excerpt": "Unlimited Coursera Access",
+      "source": "https://degree.onlinesrm.in/srmus-online-mba"
+    },
+    {
+      "claim": "Backed by the SRM Group's 55+ years in education.",
+      "excerpt": "With over 55 years of history in the education industry",
+      "source": "https://www.onlinesrm.in/"
+    },
+    {
+      "claim": "ISO 9001:2015 certified (university claim).",
+      "excerpt": "ISO 9001:2015 certified",
+      "source": "https://www.onlinesrm.in/"
+    }
+  ],
+  "recognitions": [
+    {
+      "name": "UGC-DEB",
+      "value": "Online (OL) 2026-27 under 'Shri Ramasamy Memorial University': MBA, MCA, BBA (General), BCA (General), B.Com (General), M.Com (General)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "regulatorCheck": "MATCH"
+    },
+    {
+      "name": "AICTE",
+      "value": "'AICTE approved programs' (portal wording)",
+      "source": "https://www.onlinesrm.in/",
+      "regulatorCheck": "NOT CHECKED"
+    }
+  ],
+  "partners": [
+    {
+      "name": "Coursera",
+      "what": "certification",
+      "source": "https://www.onlinesrm.in/"
+    }
+  ],
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://degree.onlinesrm.in/srmus-online-mba",
+      "highlights": [
+        {
+          "claim": "Specializations: Operations & Supply Chain, Marketing & Digital Technologies, HR & Emerging Technologies, Hospitality & Tourism, Hospital & Health Care, Business Analytics & AI (BAAI), plus one more counted in '7'.",
+          "excerpt": "Specializations offered in",
+          "source": "https://degree.onlinesrm.in/srmus-online-mba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Modules include Marketing, Production and Operations Management, Legal Aspects of Business, business analytics, Human Resource Management, strategy, Consumer Behaviour, specialization electives and Entrepreneurship and Design Thinking.",
+          "source": "https://degree.onlinesrm.in/srmus-online-mba"
+        }
+      ],
+      "eligibility": {
+        "value": null,
+        "source": null
+      },
+      "duration": {
+        "value": "24 months, 4 semesters",
+        "source": "https://degree.onlinesrm.in/srmus-online-mba"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Dedicated career services and placement support (support, not a guarantee).",
+          "excerpt": "Dedicated career services and placement support",
+          "source": "https://degree.onlinesrm.in/srmus-online-mba"
+        }
+      ],
+      "copy": "Plan on 24 months and four semesters for the online MBA. Modules cover marketing, operations, business analytics, HRM, strategy and consumer behaviour, plus Entrepreneurship and Design Thinking and specialization electives. Specialization options include Operations & Supply Chain, Hospitality & Tourism, and Business Analytics & AI."
+    },
+    "BBA": {
+      "pageUrl": "https://degree.onlinesrm.in/srmus-online-bba",
+      "highlights": [
+        {
+          "claim": "Aimed at 10+2 leavers targeting digital marketing, operations and finance careers.",
+          "excerpt": "future-ready careers in Digital Marketing, Operation, Finance",
+          "source": "https://degree.onlinesrm.in/srmus-online-bba"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Modules include Organisational Behaviour and Management Information Systems.",
+          "source": "https://degree.onlinesrm.in/srmus-online-bba"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2 or equivalent, academic or vocational stream",
+        "source": "https://degree.onlinesrm.in/srmus-online-bba"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters",
+        "source": "https://www.onlinesrm.in/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "The online BBA is a three-year, six-semester programme for 10+2 leavers. It targets careers in digital marketing, operations and finance, with modules such as Organisational Behaviour and Management Information Systems."
+    },
+    "BCA": {
+      "pageUrl": "https://degree.onlinesrm.in/srmus-online-bca",
+      "highlights": [
+        {
+          "claim": "Programming, databases and emerging technology for IT careers.",
+          "excerpt": "Dive into programming, databases, and emerging tech",
+          "source": "https://www.onlinesrm.in/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "10+2 or equivalent in science stream; bridge course mandatory for non-science stream",
+        "source": "https://degree.onlinesrm.in/srmus-online-bca"
+      },
+      "duration": {
+        "value": "3 years, 6 semesters, 120 credits (BCA page). The portal homepage card says '2 Years / 4 Semesters' for BCA, which contradicts it.",
+        "source": "https://degree.onlinesrm.in/srmus-online-bca"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": null
+    }
+  },
+  "blocked": [],
+  "conflictsWithOurSite": [
+    {
+      "field": "naac (lib/data.ts) and approvals 'NAAC A+'",
+      "ours": "A+",
+      "official": "University portal also claims A+, but naac.gov.in valid list (as on 14-08-2025) and Standing Committee results 220-265 have no SRM University Sikkim row (audits/naac-audit-2026-11-19.md, NOT LISTED; Q42)",
+      "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx"
+    }
+  ],
+  "notes": "DEB register lists the university as 'Shri Ramasamy Memorial University'. The DEB register also lists online MCA, B.Com and M.Com, which lib/data.ts programs (MBA, BBA, BCA) omit; the portal homepage shows MCA too. No faculty names in static HTML ('Our Expert Academicians' block rendered no names).",
+  "reviewedOn": "2026-11-28",
+  "approvedItemCount": 30,
+  "thin": false,
+  "copy": {
+    "intro": "SRM University Sikkim, listed with UGC-DEB as Shri Ramasamy Memorial University, came into being under a 2013 Sikkim state act and has its campus at 5th Mile, Tadong, in Gangtok. Its programmes run 100% online and self-paced on an LMS, with working professionals in mind. Coursera access comes bundled with them.",
+    "usps": "The online MBA offers seven specialisations, including Business Analytics & AI and Hospital & Health Care. The university also points to the SRM Group's 55+ years in education and says it holds ISO 9001:2015 certification.",
+    "learning": "Plan on 15 to 20 hours of structured study a week. Learning mixes case studies and industry-led projects, with one-on-one mentorship from industry and academic mentors.",
+    "career": "Career services, according to the university, connect students with companies, offer personalised career advice and help optimise resumes and profiles. The university also lists student-only job boards, career mentoring workshops and an alumni network it puts at 200,000+ graduates.",
+    "faculty": "Founder Chancellor Dr. T. R. Paarivendhar, Chancellor Dr. P. Sathyanarayanan and Vice Chancellor Cdr. (Dr.) Gurdaman L. Sharma lead the university."
+  }
+}
