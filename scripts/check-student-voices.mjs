@@ -37,6 +37,16 @@
 //  hazaar count as fees. Degree names (B.Com, M.Sc, Ph.D ...) are not domains
 //  and a year range (2024-2026) is not a phone number: the self-test holds
 //  must-pass cases for both, beside the injected defects.
+//
+//  Round 4 (QA rerun2) made the tricks structural: any digit outside 0-9
+//  after normalising fails; any word mixing Latin with another script fails;
+//  the competitor match strips combining marks after NFKD; one slash class
+//  (/ \ | ／ ∕ ⁄). Fees in words ("50 thousand", "fifty thousand", hazar,
+//  hazaar, hajar, crore, rupees/rupaye/rs with a number). "user: x" and
+//  "username x" fail; "one redditor said" passes. URLs: no # fragment, path
+//  rules on the percent-decoded path, Reddit /s/ share links fail, query keys
+//  and values both checked (YouTube v, t as 42 / 42s / 1m30s, lc; Reddit
+//  none; Quora share=1). Encodings beyond these are advisory.
 //  fields     every field present; monthYear "Month YYYY" and not in the
 //             future; addedOn YYYY-MM-DD and not in the future; sentiment one
 //             of positive/negative/mixed; platform agrees with the host;
@@ -92,9 +102,14 @@ export const FIXTURE_MARKER = '_selfTestFixture'
 // QA round 2 (audits/qa/2026-12-02-student-voices-premerge-rerun.md) hid a link
 // behind a zero-width space, a fee in Devanagari or fullwidth digits and a
 // handle behind a fullwidth slash. Every text rule runs on normalise(text):
-// NFKC (folds fullwidth digits and slashes), format characters stripped
-// (zero-width space/joiners, word joiner, BOM, soft hyphen, all of \p{Cf}),
-// Devanagari digits mapped to 0-9.
+// NFKC (folds fullwidth digits and slashes, math letters), format characters
+// stripped (zero-width space/joiners, word joiner, BOM, soft hyphen, all of
+// \p{Cf}), Devanagari digits mapped to 0-9.
+//
+// Round 4 (rerun2) made the rest structural instead of growing lists one
+// character at a time: any digit outside 0-9 left after this fails, any word
+// mixing Latin letters with another script fails, the competitor match strips
+// combining marks after NFKD, and one slash class covers every lookalike.
 const FORMAT_RE = /[­​-‍⁠﻿]|\p{Cf}/gu
 export function normalise(s) {
   return String(s)
@@ -103,18 +118,35 @@ export function normalise(s) {
     .replace(/[०-९]/g, d => String(d.charCodeAt(0) - 0x0966))
 }
 
+// Any decimal digit that is not 0-9 after normalise(): Bengali, Gujarati,
+// Tamil, Arabic-Indic and every other \p{Nd} block.
+const FOREIGN_DIGIT_RE = /(?![0-9])\p{Nd}/u
+
+/** Words (letters, marks, digits) holding a Latin letter and a letter of any other script. */
+export function mixedScriptWords(s) {
+  const words = normalise(s).match(/[\p{L}\p{M}\p{N}_]+/gu) || []
+  return words.filter(w => /\p{Script=Latin}/u.test(w) && /(?!\p{Script=Latin})\p{L}/u.test(w))
+}
+
 // ── text rules ────────────────────────────────────────────────────────────
 // QA round 1 (audits/qa/2026-12-02-student-voices-premerge.md) got a handle
 // past with a space ("u /name", "u/ name", "/u /name", "@ name"), a link past
 // with a TLD the list did not know (bit.ly), plain-digit fees past ("1,50,000",
 // "150000", "1.5lac") and competitor names past in the text. Each pattern below
-// tolerates whitespace and casing for that reason. Round 2 added the backslash
-// as a slash, "user <name>" / "reddit user <name>", spelled-out links and the
-// Hindi number words.
-const HANDLE_RE = /(^|[^a-z0-9])[\/\\]?\s*u\s*[\/\\]\s*[a-z0-9_-]+/i
-// "reddit user rahul_mba", "redditor rahul_mba": any token. "user rahul_mba":
-// a token holding an underscore or a digit, so "as a user it was fine" passes.
-const USER_WORD_RE = /\b(reddit\s*user|redditor)\s+[a-z0-9_-]+|\buser\s+[a-z0-9-]*[_0-9][a-z0-9_-]*/i
+// tolerates whitespace and casing for that reason.
+//
+// Every slash lookalike counts as a slash: / \ | ／ ∕ (U+2215) ⁄ (U+2044).
+const SL = '[\\/\\\\|\\uFF0F\\u2215\\u2044]'
+const HANDLE_RE = new RegExp(`(^|[^a-z0-9])${SL}?\\s*u\\s*${SL}\\s*[a-z0-9_-]+`, 'i')
+// A name token holds an underscore or a digit, so ordinary words after
+// "user" or "redditor" ("as a user it was", "one redditor said") pass.
+const NAME_TOKEN = '[a-z0-9-]*[_0-9][a-z0-9_-]*'
+const USER_WORD_RE = new RegExp([
+  '\\breddit[\\s_-]*user\\s*[:=]?\\s*[a-z0-9_-]+', // "reddit user x", "Reddit-user x": any token
+  '\\busername\\s*[:=]?\\s*[a-z0-9_-]+',             // "username x", "username: x": any token
+  '\\buser\\s*[:=]\\s*[a-z0-9_-]+',                  // "user: x": any token
+  `\\b(user|redditor)\\s+${NAME_TOKEN}`,             // "user rahul_mba", "redditor rahul_mba"
+].join('|'), 'i')
 const AT_RE = /@\s*[a-z0-9_.]/i
 const EMAIL_RE = /[a-z0-9._%+-]+\s*@\s*[a-z0-9.-]+\.[a-z]{2,}/i
 const PHONE_RE = /\+?\d[\d\s().-]{7,}\d/g
@@ -130,13 +162,25 @@ const URL_RE = new RegExp([
 ].join('|'), 'i')
 // "bit dot ly slash abc", "example dot com".
 const SPELLED_URL_RE = /\b[a-z0-9-]+\s*(\(|\[)?\s*dot\s*(\)|\])?\s*(com|in|org|net|edu|co|io|ly|me|gl|gy|it|be|ai|app|info|tv|us|uk|online|site|link|to)\b/i
+// Dot lookalikes for the URL test: "[.]", "(.)", ideographic and halfwidth stops.
+const DOT_LOOKALIKE_RE = /\s*[\[(]\s*\.\s*[\])]\s*|[。｡．]/g
 // Degree abbreviations are programme names, not domains: B.Com, M.Com, B.Sc,
 // M.Sc, B.Tech, M.Tech, B.Ed, M.Ed, B.A, M.A, B.Des, B.Arch, B.Pharm, Ph.D,
-// M.Phil, LL.B, LL.M. Removed (never before a slash) for the URL test only.
-const DEGREE_RE = /\b(?:[BM]\s?\.\s?(?:Com|Sc|Tech|Ed|A|Des|Arch|Pharm|Lib|Voc|Ba)|Ph\s?\.\s?D|M\s?\.\s?Phil|LL\s?\.\s?[BM])\b\.?(?!\s*\/)/gi
-const FEE_SIGN_RE = /₹|\bRs\.?(?=\s|\d|$)|\bINR\b|(?:\b|(?<=\d))(lakhs?|lacs?|lkh)\b/i
+// M.Phil, LL.B, LL.M. Removed for the URL test only, and never when a slash or
+// a letter follows its final dot ("b.com/abc" and "B.A.com" still fail).
+const DEGREE_RE = /\b(?:[BM]\s?\.\s?(?:Com|Sc|Tech|Ed|A|Des|Arch|Pharm|Lib|Voc|Ba)|Ph\s?\.\s?D|M\s?\.\s?Phil|LL\s?\.\s?[BM])\b\.?(?!\.?[a-z]|\s*\/)/gi
+const FEE_SIGN_RE = /₹|\bRs\.?(?=\s|\d|$)|\bINR\b|(?:\b|(?<=\d))(lakhs?|lacs?|lkh|crores?|karod|karor)\b/i
 // Hindi: lakh, lakhs, crore, thousand (both spellings), rupee/rupees.
 const FEE_HINDI_RE = /लाख|करोड|हज़?ार|रुपय|रुपए|रुपये/
+// Romanised "thousand": always a money word in a short forum quote.
+const FEE_HAZAR_RE = /\b(hazaa?r|hajaa?r|hazzar)\b/i
+// Number words, English and romanised Hindi.
+const NUMBER_WORDS = 'one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|fifteen|twenty|twenty[\\s-]?five|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|half|ek|do|teen|char|paanch|panch|das|bees|pachis|tees|chalis|pachas|pachaas|saath|sattar|assi|nabbe|sau|dedh|dhai|dhaai'
+// "50 thousand", "fifty thousand".
+const FEE_THOUSAND_RE = new RegExp(`(\\d|\\b(${NUMBER_WORDS}))\\s*(thousand|k)\\b`, 'i')
+// Rupee words next to any number, digit or word, anywhere in the quote.
+const RUPEE_WORD_RE = /\b(rupees?|rupaye|rupaiye|rupaiya|rupiya|rupye|rs)\b/i
+const ANY_NUMBER_RE = new RegExp(`\\d|\\b(${NUMBER_WORDS}|thousand|lakhs?|crores?)\\b`, 'i')
 // Any k / L / lakh figure, fee word or not ("80k", "1.2L", "2 lac").
 const FEE_UNIT_RE = /\d(\.\d+)?\s*(k|l|lakhs?|lacs?|lkh)\b/i
 // Grouped amounts, Indian or western ("1,50,000", "150,000").
@@ -168,16 +212,26 @@ function hasPhone(text) {
   return false
 }
 
-// Latin lookalikes from Cyrillic and Greek, folded before the competitor match
-// ("Shіksha" with a Cyrillic i, "CollegeDekhо" with a Cyrillic o).
+function hasFeeInWords(text) {
+  return FEE_HAZAR_RE.test(text) || FEE_THOUSAND_RE.test(text) || (RUPEE_WORD_RE.test(text) && ANY_NUMBER_RE.test(text.replace(RUPEE_WORD_RE, ' ')))
+}
+
+// Latin lookalikes from Cyrillic and Greek, plus Latin letters with no
+// decomposition (dotless i), folded before the competitor match. A word that
+// mixes scripts fails on its own (mixedScriptWords), so this map is a second
+// line, not the only one.
 const HOMOGLYPHS = {
   'а': 'a', 'в': 'b', 'с': 'c', 'ԁ': 'd', 'е': 'e', 'ё': 'e', 'һ': 'h', 'н': 'h', 'і': 'i', 'ї': 'i', 'ј': 'j',
   'к': 'k', 'ӏ': 'l', 'м': 'm', 'о': 'o', 'р': 'p', 'ԛ': 'q', 'ѕ': 's', 'т': 't', 'у': 'y', 'х': 'x', 'ԝ': 'w', 'ү': 'y',
   'α': 'a', 'β': 'b', 'ε': 'e', 'η': 'n', 'ι': 'i', 'κ': 'k', 'ν': 'v', 'ο': 'o', 'ρ': 'p', 'τ': 't', 'υ': 'u', 'χ': 'x',
-  'γ': 'y', 'ω': 'w', 'ϲ': 'c', 'ϳ': 'j',
+  'γ': 'y', 'ω': 'w', 'ϲ': 'c', 'ϳ': 'j', 'օ': 'o', 'ս': 'u', 'ı': 'i', 'ȷ': 'j', 'ł': 'l', 'ø': 'o', 'đ': 'd', 'ħ': 'h',
 }
 function foldHomoglyphs(s) {
-  return normalise(s).toLowerCase().replace(/[^\x00-\x7F]/g, c => HOMOGLYPHS[c] ?? c)
+  return normalise(s)
+    .normalize('NFKD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[^\x00-\x7F]/g, c => HOMOGLYPHS[c] ?? c)
 }
 const flatten = s => s.replace(/[^a-z0-9]/g, '')
 // Digit lookalikes: 0 as o, 1 as l or i. Applied to both sides, so
@@ -185,8 +239,9 @@ const flatten = s => s.replace(/[^a-z0-9]/g, '')
 const digitFolds = s => [s, s.replace(/0/g, 'o').replace(/1/g, 'l'), s.replace(/0/g, 'o').replace(/1/g, 'i')]
 
 /**
- * Competitor stems found in a string, matched after normalisation, homoglyph
- * folding and digit folding, with case, spaces and punctuation removed.
+ * Competitor stems found in a string, matched after normalisation, NFKD with
+ * combining marks stripped, homoglyph and digit folding, with case, spaces and
+ * punctuation removed.
  */
 export function competitorIn(s) {
   const flat = flatten(foldHomoglyphs(s))
@@ -203,15 +258,19 @@ export function textProblems(raw) {
   const text = normalise(raw)
   const words = text.trim().split(/\s+/).length
   if (words > MAX_WORDS) out.push(`text has ${words} words (max ${MAX_WORDS})`)
+  if (FOREIGN_DIGIT_RE.test(text)) out.push('text contains a digit outside 0-9 (fee or phone in another script)')
+  const mixed = mixedScriptWords(text)
+  if (mixed.length) out.push(`text has a word mixing Latin with another script (${mixed.join(', ')})`)
   if (HANDLE_RE.test(text)) out.push('text contains a u/ handle')
   if (USER_WORD_RE.test(text)) out.push('text names a user ("user <name>")')
   if (EMAIL_RE.test(text)) out.push('text contains an email address')
   else if (AT_RE.test(text)) out.push('text contains an @ handle')
   if (hasPhone(text)) out.push('text contains a phone number')
-  const urlText = text.replace(DEGREE_RE, ' ')
+  const urlText = text.replace(DOT_LOOKALIKE_RE, '.').replace(DEGREE_RE, ' ')
   if (URL_RE.test(urlText) || SPELLED_URL_RE.test(urlText)) out.push('text contains a URL or domain')
-  if (FEE_SIGN_RE.test(text) || FEE_HINDI_RE.test(text)) out.push('text contains a fee figure (rupee sign, Rs, INR, lakh or lac)')
+  if (FEE_SIGN_RE.test(text) || FEE_HINDI_RE.test(text)) out.push('text contains a fee figure (rupee sign, Rs, INR, lakh, lac or crore)')
   else if (FEE_UNIT_RE.test(text)) out.push('text contains a fee figure (number with k, L, lakh or lac)')
+  else if (hasFeeInWords(text)) out.push('text contains a fee figure in words (thousand, hazaar, rupees with a number)')
   else if (FEE_GROUPED_RE.test(text) || hasAmount(text)) out.push('text contains a fee figure (amount of 4 or more digits)')
   const comp = competitorIn(text)
   if (comp.length) out.push(`text names a blacklisted competitor (${comp.join(', ')})`)
@@ -220,11 +279,18 @@ export function textProblems(raw) {
 }
 
 // ── url rules ─────────────────────────────────────────────────────────────
-// Query keys allowed per platform. Anything else fails: YouTube adds
-// &ab_channel=<channel name> when a link is copied from the address bar, and a
-// Quora ?target_type=answer&oid= query reopens the answer link the path rule
-// closes (QA round 2).
-const QUERY_KEYS = { YouTube: new Set(['v', 't', 'si']), Reddit: new Set(), Quora: new Set(['share']) }
+// Query keys allowed per platform, each with the shape its value must have.
+// Anything else fails: YouTube adds &ab_channel=<channel name> when a link is
+// copied from the address bar and ?si=<token> from its Share button (a token
+// tied to the sharer); a Quora ?target_type=answer&oid= query reopens the
+// answer link the path rule closes (QA rounds 2 and 3).
+const T_VALUE = /^(\d+s?|(\d+h)?(\d+m)?(\d+s)?)$/
+const ID_VALUE = /^[A-Za-z0-9_-]+$/
+const QUERY_KEYS = {
+  YouTube: { v: ID_VALUE, t: T_VALUE, lc: ID_VALUE },
+  Reddit: {},
+  Quora: { share: /^1$/ },
+}
 
 export function urlProblems(url, platform) {
   let u
@@ -232,17 +298,24 @@ export function urlProblems(url, platform) {
   const out = []
   if (u.protocol !== 'https:') out.push('url is not https')
   if (u.username || u.password) out.push('url carries userinfo (name@host)')
+  if (u.hash) out.push('url has a # fragment')
   const host = u.hostname.toLowerCase()
   const flat = host.replace(/[.-]/g, '')
   const hit = BLACKLIST.find(b => flat.includes(b))
   if (hit) out.push(`url host ${host} is a blacklisted competitor (${hit})`)
   if (!HOSTS[host]) out.push(`url host ${host} is not on the allowlist`)
   else if (platform && HOSTS[host] !== platform) out.push(`platform "${platform}" does not match host ${host} (${HOSTS[host]})`)
-  const p = u.pathname
+  // Path rules read the decoded path, so /%40name and /user%2Fname are seen
+  // as /@name and /user/name.
+  let p
+  try { p = decodeURIComponent(u.pathname) } catch { out.push('url path does not percent-decode'); p = u.pathname }
   // Profile paths on any allowed host: Reddit /user/ and /u/, Quora /profile/,
   // YouTube /channel/, /c/, /user/ and /@name.
   if (/(^|\/)(u|user|profile|channel|c)\//i.test(p)) out.push('url points at a user profile')
-  if (/(^|\/)@/.test(p)) out.push('url points at a user channel')
+  if (/(^|\/)@/.test(p) || /@/.test(p)) out.push('url points at a user channel')
+  // Reddit app share links (/r/<sub>/s/<code>) are a redirect carrying a share
+  // id tied to the sharer, not the thread.
+  if (HOSTS[host] === 'Reddit' && /\/s\//i.test(p + '/')) out.push('Reddit share link (/s/<code>); open it and copy the thread address from the browser')
   // A Quora answer permalink carries the author's name in its path
   // (/Question/answer/Rahul-Sharma-12), which would put a username in the
   // href. Only the question URL itself is accepted: quora.com/<question-slug>.
@@ -250,9 +323,14 @@ export function urlProblems(url, platform) {
     if (/\/answers?\//i.test(p + '/')) out.push('Quora answer link carries the author name; use the question URL (quora.com/<question-slug>)')
     else if (!/^\/[^/]+\/?$/.test(p)) out.push('Quora url is not a question URL (quora.com/<question-slug>)')
   }
-  const allowed = QUERY_KEYS[HOSTS[host]] || new Set()
-  const badKeys = [...new Set([...u.searchParams.keys()])].filter(k => !allowed.has(k))
-  if (badKeys.length) out.push(`url query key(s) not allowed for ${HOSTS[host] || host}: ${badKeys.join(', ')} (allowed: ${[...allowed].join(', ') || 'none'})`)
+  const allowed = QUERY_KEYS[HOSTS[host]] || {}
+  const badKeys = [], badValues = []
+  for (const [k, v] of u.searchParams) {
+    if (!Object.prototype.hasOwnProperty.call(allowed, k)) badKeys.push(k)
+    else if (!allowed[k].test(v)) badValues.push(`${k}=${v}`)
+  }
+  if (badKeys.length) out.push(`url query key(s) not allowed for ${HOSTS[host] || host}: ${[...new Set(badKeys)].join(', ')} (allowed: ${Object.keys(allowed).join(', ') || 'none'})`)
+  if (badValues.length) out.push(`url query value(s) not allowed: ${badValues.join(', ')}`)
   if (p === '/' || p === '') out.push('url is a home page, not a thread')
   return out
 }
@@ -276,6 +354,7 @@ export function fieldProblems(q, uni, now) {
   }
   if (typeof q.sentiment === 'string' && q.sentiment && !SENTIMENTS.has(q.sentiment)) out.push(`sentiment "${q.sentiment}" is not positive, negative or mixed`)
   if (typeof q.community === 'string' && (HANDLE_RE.test(normalise(q.community)) || USER_WORD_RE.test(normalise(q.community)) || AT_RE.test(normalise(q.community)))) out.push('community names a user, not a forum')
+  if (typeof q.community === 'string' && mixedScriptWords(q.community).length) out.push(`community has a word mixing Latin with another script (${mixedScriptWords(q.community).join(', ')})`)
   if (typeof q.community === 'string' && competitorIn(q.community).length) out.push(`community names a blacklisted competitor (${competitorIn(q.community).join(', ')})`)
   if (uni && typeof q.programme === 'string' && q.programme && q.programme !== 'general' && !uni.programs.includes(q.programme)) {
     out.push(`programme "${q.programme}" is not one of ${uni.id}'s programmes (${uni.programs.join(', ')}) or "general"`)
@@ -462,6 +541,46 @@ if (process.argv.includes('--self-test')) {
     ['url: Quora target_type and oid', 'query key(s) not allowed', one(d => { d.quotes[2].url = 'https://www.quora.com/Fixture-question-about-online-MBA-selftest02?ch=10&oid=12345&share=abc&target_type=answer' })],
     ['text: degree-like host before a path', 'URL or domain', one(d => { d.quotes[0].text = 'Notes are at b.com/abc for everyone.' })],
     ['text: phone shaped like a year range', 'phone number', one(d => { d.quotes[0].text = 'Call 2024-202-6123 for the notes.' })],
+    // QA round 3 (rerun2) misses, one case each.
+    ['text: fee "50 thousand"', 'fee figure', one(d => { d.quotes[0].text = 'Paid 50 thousand per semester, not worth it.' })],
+    ['text: fee "fifty thousand"', 'fee figure', one(d => { d.quotes[0].text = 'Paid fifty thousand per semester, not worth it.' })],
+    ['text: fee "fifty thousand rupees"', 'fee figure', one(d => { d.quotes[0].text = 'Paid fifty thousand rupees per semester, not worth it.' })],
+    ['text: fee "75 hazar"', 'fee figure', one(d => { d.quotes[0].text = 'Around 75 hazar per semester for me.' })],
+    ['text: fee "pachas hazaar"', 'fee figure', one(d => { d.quotes[0].text = 'Pachas hazaar per semester, not worth it.' })],
+    ['text: fee "hajar"', 'fee figure', one(d => { d.quotes[0].text = 'Bees hajar extra for exams.' })],
+    ['text: fee "rupaye" with a number word', 'fee figure', one(d => { d.quotes[0].text = 'Do sau rupaye late fine every time.' })],
+    ['text: fee "rs" with a number word', 'fee figure', one(d => { d.quotes[0].text = 'Charged rs fifty for every certificate copy.' })],
+    ['text: fee "rupees" with a digit', 'fee figure', one(d => { d.quotes[0].text = 'Charged 500 rupees for every certificate copy.' })],
+    ['text: fee "two crore" in words', 'fee figure', one(d => { d.quotes[0].text = 'Not worth two crore of anyone money.' })],
+    ['text: fee "lakh" in words', 'fee figure', one(d => { d.quotes[0].text = 'Paid one lakh for this, not worth it.' })],
+    ['text: "user: <name>"', 'names a user', one(d => { d.quotes[0].text = 'Thanks user: rahul_mba for the notes.' })],
+    ['text: "username <name>"', 'names a user', one(d => { d.quotes[0].text = 'Username rahul_mba shared the exam notes.' })],
+    ['text: "redditor <name>"', 'names a user', one(d => { d.quotes[0].text = 'Redditor rahul_mba explained the exam pattern.' })],
+    ['text: "reddit-user <name>"', 'names a user', one(d => { d.quotes[0].text = 'Reddit-user rahul_mba explained the exam pattern.' })],
+    ['text: handle with division slash', 'u/ handle', one(d => { d.quotes[0].text = 'Ask u∕rahul_mba about the exams.' })],
+    ['text: handle with fraction slash', 'u/ handle', one(d => { d.quotes[0].text = 'Ask u⁄rahul_mba about the exams.' })],
+    ['text: handle with pipe', 'u/ handle', one(d => { d.quotes[0].text = 'Ask u|rahul_mba about the exams.' })],
+    ['text: combining acute in a competitor name', 'blacklisted competitor', one(d => { d.quotes[0].text = 'Shíksha reviews said it was fine.' })],
+    ['text: precomposed accent in a competitor name', 'blacklisted competitor', one(d => { d.quotes[0].text = 'Found it on Collègedekho, regret it.' })],
+    ['text: dotless i in a competitor name', 'blacklisted competitor', one(d => { d.quotes[0].text = 'Shıksha reviews said it was fine.' })],
+    ['text: Armenian o in a word (mixed script)', 'mixing Latin with another script', one(d => { d.quotes[0].text = 'Found it on CօllegeDekho, regret it.' })],
+    ['text: Cyrillic letter inside a Latin word', 'mixing Latin with another script', one(d => { d.quotes[0].text = 'The clаsses were fine for me.' })],
+    ['text: Bengali digits', 'digit outside 0-9', one(d => { d.quotes[0].text = 'Fees were ১,৫০,০০০ for two years.' })],
+    ['text: Gujarati digits', 'digit outside 0-9', one(d => { d.quotes[0].text = 'Fees were ૧૫૦૦૦૦ in total.' })],
+    ['text: Tamil digits', 'digit outside 0-9', one(d => { d.quotes[0].text = 'Fees were ௧௫௦௦௦௦ in total.' })],
+    ['text: Arabic-Indic digits', 'digit outside 0-9', one(d => { d.quotes[0].text = 'Fees were ١٥٠٠٠٠ in total.' })],
+    ['text: link "bit[.]ly"', 'URL or domain', one(d => { d.quotes[0].text = 'Notes at bit[.]ly/abc123 for everyone.' })],
+    ['text: link with ideographic stop', 'URL or domain', one(d => { d.quotes[0].text = 'Notes at bit。ly/abc123 for everyone.' })],
+    ['text: degree strip abuse "B.A.com"', 'URL or domain', one(d => { d.quotes[0].text = 'Notes are on B.A.com for everyone.' })],
+    ['community: mixed script', 'community has a word mixing', one(d => { d.quotes[0].community = 'r/Indiаn_Academia' })],
+    ['url: # fragment', 'fragment', one(d => { d.quotes[0].url = 'https://www.reddit.com/r/Indian_Academia/comments/selftest01/fixture_thread/#rahul_mba' })],
+    ['url: encoded @ in the path', 'user channel', one(d => { d.quotes[4].url = 'https://www.youtube.com/%40RahulMBA' })],
+    ['url: encoded slash in a profile path', 'user profile', one(d => { d.quotes[0].url = 'https://www.reddit.com/user%2Frahul_mba/' })],
+    ['url: Reddit share link /s/', 'Reddit share link', one(d => { d.quotes[0].url = 'https://www.reddit.com/r/Indian_Academia/s/AbC123xyz' })],
+    ['url: YouTube si token', 'query key(s) not allowed', one(d => { d.quotes[4].url = 'https://youtu.be/selftest04?si=Xy9_kLmN0pQrStUv' })],
+    ['url: YouTube t value with a name', 'query value(s) not allowed', one(d => { d.quotes[4].url = 'https://www.youtube.com/watch?v=selftest04&t=@rahul' })],
+    ['url: Quora share value not 1', 'query value(s) not allowed', one(d => { d.quotes[2].url = 'https://www.quora.com/Fixture-question-about-online-MBA-selftest02?share=RahulSharma' })],
+    ['url: uppercase AB_CHANNEL key', 'query key(s) not allowed', one(d => { d.quotes[4].url = 'https://www.youtube.com/watch?v=selftest04&AB_CHANNEL=RahulMBA' })],
     ['url: host not allowlisted', 'not on the allowlist', one(d => { d.quotes[0].url = 'https://www.facebook.com/groups/x/posts/1' })],
     ['url: blacklisted competitor', 'blacklisted competitor', one(d => { d.quotes[0].url = 'https://www.collegevidya.com/question/x/' })],
     ['url: user profile', 'user profile', one(d => { d.quotes[0].url = 'https://www.reddit.com/user/someone/comments/abc/' })],
@@ -498,7 +617,17 @@ if (process.argv.includes('--self-test')) {
     ['year range 2024 - 26', d => { d.quotes[0].text = 'Our 2024 - 26 batch had decent faculty.' }],
     ['"as a user" without a name', d => { d.quotes[0].text = 'As a user it was fine overall.' }],
     ['youtu.be with ?t=', d => { d.quotes[4].url = 'https://youtu.be/selftest04?t=42' }],
-    ['YouTube watch with v, t and si', d => { d.quotes[4].url = 'https://www.youtube.com/watch?v=selftest04&t=42&si=abcDEF' }],
+    ['YouTube watch with v, t and lc', d => { d.quotes[4].url = 'https://www.youtube.com/watch?v=selftest04&t=42&lc=UgxAbCdEf' }],
+    ['"one redditor said" without a name', d => { d.quotes[0].text = 'One redditor said the exams were easy.' }],
+    ['"redditors here agree"', d => { d.quotes[0].text = 'Most redditors here agree support is slow.' }],
+    ['B.Com. at a sentence end', d => { d.quotes[0].text = 'I finished my B.Com. Exams were fair.' }],
+    ['year range 2025/26', d => { d.quotes[0].text = 'The 2025/26 batch had better mentors.' }],
+    ['accented Latin word "cafe" with acute', d => { d.quotes[0].text = 'Felt like café chats, not classes.' }],
+    ['Devanagari word beside Latin words', d => { d.quotes[0].text = 'Padhai ठीक thi, exams were fair.' }],
+    ['"thousands of students" without a number', d => { d.quotes[0].text = 'Thousands of students in one live class.' }],
+    ['YouTube comment link with lc', d => { d.quotes[4].url = 'https://www.youtube.com/watch?v=selftest04&lc=UgxAbCdEf' }],
+    ['YouTube t in h/m/s form', d => { d.quotes[4].url = 'https://www.youtube.com/watch?v=selftest04&t=1m30s' }],
+    ['Reddit comment permalink', d => { d.quotes[0].url = 'https://www.reddit.com/r/Indian_Academia/comments/selftest01/fixture_thread/abc123/' }],
     ['Quora question with ?share=1', d => { d.quotes[2].url = 'https://www.quora.com/Fixture-question-about-online-MBA-selftest02?share=1' }],
   ]
   for (const [rule, mut] of passCases) {

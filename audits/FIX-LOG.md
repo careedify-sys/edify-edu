@@ -1,5 +1,46 @@
 # Fix log
 
+## 2026-12-02 · Student voices round 4: structural normalisation, fees in words, share links (branch feat/student-voices, local only, not pushed)
+
+- **Why:** QA rerun 2 (audits/qa/2026-12-02-student-voices-premerge-rerun2.md) found 30 misses and 2 over-blocks.
+  Three are what ordinary pasting produces, not tricks:
+  - "Paid 50 thousand per semester";
+  - Reddit app Share links (`/r/<sub>/s/<code>`, a redirect tied to the sharer);
+  - YouTube Share links with `?si=`, a token tied to the sharer.
+
+  The rest showed that growing lookalike lists one character at a time would never end. The coordinator asked for
+  this last round to be structural.
+- **Structural rules (scripts/check-student-voices.mjs):**
+  - any digit outside 0-9 after normalising fails (Bengali, Gujarati, Tamil, Arabic-Indic and every other p{Nd}
+    block);
+  - any word mixing Latin letters with another script fails, in the text and the community;
+  - the competitor match applies NFKD and strips combining marks before folding, and the map now also covers
+    dotless i and Armenian o;
+  - one slash class covers / \ | ／ ∕ ⁄.
+- **Realistic cases:**
+  - fees in words: a digit or number word (English or romanised Hindi) before thousand or k, and any
+    hazar/hazaar/hajar;
+  - crore/karod beside lakh;
+  - rupees/rupaye/rupaiye/rs anywhere with a number or number word;
+  - "user: x" and "username x" fail;
+  - "redditor" needs a name token (with _ or a digit) after it, so "One redditor said..." passes.
+- **URLs:**
+  - any # fragment fails, and path rules read the percent-decoded path (/%40name, /user%2Fname);
+  - Reddit /s/ share paths fail;
+  - query values are checked as well as keys: YouTube v and lc are ids, t must be 42, 42s or 1m30s form, and
+    Quora share must be 1;
+  - YouTube si is removed from the allowlist and lc is added (a comment permalink is the most exact source).
+  - Text links: [.], (.) and the ideographic and halfwidth stops count as dots. A degree name is stripped only when
+    no letter or slash follows its final dot, so "B.A.com" fails.
+- **INBOX.md:**
+  - shorter, with one skip list that matches what the gate catches, and one numbered link list;
+  - copy links from the browser address bar, not the app Share button;
+  - si removed, and only t and lc may stay on a YouTube link.
+- **Kept failing on purpose:** the coordinator's 7 accepted over-blocks (fine.it, 1000 students, 4K, doorasth
+  shiksha, online universities, @ home, u/s). Encodings beyond this round are advisory.
+- **Proof:** self-test 148 of 148 injected defects caught, and 23 of 23 must-pass quotes pass. The QA probe results
+  are in the hand-off.
+
 ## 2026-12-02 · Student voices round 3: normalised text, query allowlist, two over-blocks fixed (branch feat/student-voices, local only, not pushed)
 
 - **Why:** QA round 2 (audits/qa/2026-12-02-student-voices-premerge-rerun.md) got 14 defects past the gate:
