@@ -12,20 +12,24 @@
   Jamia Hamdard (portal prints Rs 26,250 per semester only, Q85) and Kerala keep their placeholder fields: rule 4d
   already suppresses both on the hub (counsellor line, unchanged), and clearing the fields made check-blog-fees
   fail on 7 posts that quote Jamia's Rs 75K to Rs 1.80L (jamia-hamdard-mba-2026 +10, six others +1 or +2). The
-  blog ratchet is not raised and the posts are not reworded here (Q93).
+  blog ratchet is not raised and the posts are not reworded here (C04-Q6).
   NOT removed, STOP-CASE (b): Subharti (Rs 80,000, portal prints Rs 30,000 per semester only) and CSJMU (Rs 50K to
   Rs 1.20L, portal prints no online MBA fee). Their rows pass rule 1 today, so clearing them takes check-fee-baseline
   from 205 to 207 and the hook blocked the first commit. The baseline is not raised (same call as Mysore, 205 to
-  206); both fee fields are back as on main and Q93 asks Rishi.
+  206); both fee fields are back as on main and C04-Q6 asks Rishi.
   ARKA JAIN now carries the printed totals: Rs 1,00,000 (MBA) and Rs 1,16,500 (dual MBA) in feePlans, with
   registration Rs 2,500 one-time and exam Rs 3,000 a year as separate extras. The old Rs 1,08,500 was our own sum of
   those parts and is printed nowhere. Shivaji fees were not touched (branch fix/c4-shivaji-mba owns them).
   The 3 ARKA content JSONs (hub, finance, marketing) said Rs 1,08,500 in 15 places and "all-inclusive"; they now
   say Rs 1,00,000 and that registration and exam fees are listed separately (check-hub-fee-text caught the hub).
-  The frozen review post and its internal-links label still say Rs 1,08,500 (Q89).
+  The frozen review post and its internal-links label still say Rs 1,08,500 (C04-Q2).
+  QA round (2 Dec): the hub JSON's unbacked "EMI through partner NBFCs" claims (EMI section, FAQs 2 and 10) now say
+  the MBA page publishes no EMI plan, and "seeking a NIRF-ranked online MBA" lost "NIRF-ranked" (the same tldr says
+  not listed in NIRF 2025). Neither sat in a frozen head.
 - **officialUrl (https, confirmed portal only):** Subharti, ARKA, Jamia Hamdard, DAVV, CSJMU, OP Jindal. Not set for
-  Kerala (CDOE is http only), Banasthali (http only), GJUST (main-site link blocked), GEU (geu.ac.in does not link
-  geuonline.com), DDU and Mody (robots or bot check, sheet not readable).
+  Kerala (CDOE is http only), Banasthali (http only), GJUST (main-site link blocked), GEU (not set
+  here; QA on 2 Dec found geuonline.com linked from geu.ac.in/quick-links/ugc, so it can be set as a follow-up), DDU
+  and Mody (robots or bot check, sheet not readable).
 - **Eligibility as printed:** Subharti, Jamia Hamdard, GEU, Banasthali (women only, 50%).
 - **Specs the portal does not offer:** removed from lib/data.ts, retired in spec-slug-consolidation.json, and every
   old URL plus its aliases 301s to the MBA hub (next.config.js, one regex-group entry per university). GEU, DAVV and
@@ -34,8 +38,10 @@
   Energy Management, Subharti IT Management, ARKA's extra tracks) were NOT created (content freeze). Jamia,
   Banasthali, Kerala, DDU, Mody and MATS keep their specs: the sheet row is NOT FOUND or BLOCKED, not DIFFERS.
 - **Programme-level mode gate (new, lib/data/mode-unverified-programmes.json):** MKU (MBA is ODL only), DAVV (own
-  site says online is "coming soon"), Mumbai (no MBA; MMS is ODL). The hub and spec pages render with a red
-  callout-warning, emit noindex,follow, leave the sitemap and lose Course JSON-LD. No URL is deleted.
+  site says online is "coming soon"), Mumbai (no MBA; MMS is ODL). DAVV's hub and spec pages render with a red
+  callout-warning, emit noindex,follow, leave the sitemap and lose Course JSON-LD. No URL is deleted. MKU and Mumbai
+  have no MBA programDetails, so their /mba hubs already 404 (before C04 too) and no callout renders there; their
+  entries are defensive. Their profile pages still list MBA (C04-Q7).
   scripts/prune-noindex-hub-urls.js now reads the file (invariant d), proven by its --check failing on the three hub
   URLs before the prune. OP Jindal is NOT in the file: it is a major, so its DEB doubt goes to Rishi instead.
 - **Exam mode:** Jamia Hamdard and CSJMU move to CONFIRMED_EXAM_MODE 'Online' (sheet rows FOUND).
@@ -45,7 +51,7 @@
   11 meta changes on indexed pages, which the no-title/no-meta rule forbids, so those 11 paths keep their exact
   main title and meta through
   applyHeadPin in the university, MBA hub and MBA spec generateMetadata. Same pattern as bba-fee-title-freeze.ts.
-  The heads keep the old figures until Rishi answers Q89 (ARKA) and Q92.
+  The heads keep the old figures until Rishi answers C04-Q2 (ARKA) and C04-Q5.
 - **Unchanged on purpose:** IIIT Bangalore (Q44), OP Jindal NAAC (Q42), MATS (Q87), DDU and Mody beyond forWho (sheets
   BLOCKED), NIRF everywhere, NAAC end dates, titles, metas on indexed pages.
 

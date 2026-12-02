@@ -7613,7 +7613,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     // the 2025-26 fee page, "INR 32000/-* Examination Fee Included" on the home
     // card) and no programme total. The ₹80,000 and ₹60K-₹2L figures are NOT
     // removed: clearing them moves check-fee-baseline 205 to 206, which may not
-    // be raised (same as Mysore, FIX-LOG). Listed for Rishi (Q93).
+    // be raised (same as Mysore, FIX-LOG). Listed for Rishi (C04-Q6).
     officialUrl: 'https://subhartionline.in',
     logo: '/logos/university_logos/subharti-university-online.webp',
     name: 'Swami Vivekanand Subharti University Online',
@@ -7763,7 +7763,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     // (Rs 26,250) and the CDOE 2026 sheet prints Rs 25,750 under another label.
     // The ₹75K-₹180K placeholder stays in the fields: rule 4d already suppresses
     // it on the hub (counsellor line), and clearing it moves check-blog-fees on 7
-    // posts that quote it (Q93). Eligibility as printed: no percentage.
+    // posts that quote it (C04-Q6). Eligibility as printed: no percentage.
     officialUrl: 'https://www.jamiahamdard.ac.in',
     logo: '/logos/university_logos/jamia-hamdard-online-logo.svg',
     name: 'Jamia Hamdard Online',
@@ -7949,7 +7949,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     // no online-MBA fee is published (CDOE prospectus 2025-26 and SDE fee sheet
     // carry none). The ₹90K-₹200K string is a shared placeholder that rule 4d
     // already suppresses on the hub; it stays in the fields because clearing it
-    // moves check-blog-fees (Q93). officialUrl is
+    // moves check-blog-fees (C04-Q6). officialUrl is
     // not set: the CDOE site ideku.net is linked from keralauniversity.ac.in but
     // answers on http only, and the field takes https only.
     feeMin: 90000,
@@ -8164,7 +8164,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     // fee fields untouched: Graphic Era is on Rishi's major-university list (28
     // Nov rule), so its fees are his to set; the portal's Rs 40,000 per year is
     // in FIX-LOG under "Major-university fee differences (not applied)".
-    // officialUrl is not set: geu.ac.in does not link to geuonline.com. Specs:
+    // officialUrl is not set here, though geu.ac.in/quick-links/ugc does link geuonline.com. Specs:
     // the scheme (July 2024 onwards) has Marketing, Finance, Human Resource,
     // Artificial Intelligence and LSCM as major/minor groups; the four template
     // specs it does not have were removed and redirect to the hub.
@@ -8998,7 +8998,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     // CDOE sits on csjmu.ac.in/decode/. The MBA OL project report defers the fee
     // to "CSJM University norms" and the only printed MBA fee is the ODL one. The
     // unsourced ₹50K-₹120K range is NOT removed: clearing it moves
-    // check-fee-baseline 205 to 206, which may not be raised (Q93). The same
+    // check-fee-baseline 205 to 206, which may not be raised (C04-Q6). The same
     // report states end-semester evaluation "through online
     // examination" and specialisation groups Finance, Marketing and Human
     // Resource; the four template specs it does not have redirect to the hub.

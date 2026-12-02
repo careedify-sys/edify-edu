@@ -5,7 +5,7 @@
 // FIX-LOG entry "C04: MBA facts for 17 universities"). The titles and metas are
 // derived from those fields, so the data fix alone would rewrite the head of
 // the pages below. A title change, and a meta change on an indexed page, need
-// Rishi's sign-off (QUESTIONS-FOR-RISHI.md Q89, Q92). Until then each path keeps
+// Rishi's sign-off (QUESTIONS-FOR-RISHI.md C04-Q2, C04-Q5). Until then each path keeps
 // its exact origin/main title and, where the page is indexed, its description,
 // while the page body shows the corrected facts. Remove a path to let its head
 // follow the data again. Values were copied from the origin/main (5ccbe37) build.
