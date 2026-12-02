@@ -1,5 +1,6 @@
 'use client'
 import { useState } from 'react'
+import { META_MBA_SPEC_COUNT } from '@/lib/seo/meta-freeze'
 import Link from 'next/link'
 import {
   MapPin, CheckCircle, BarChart2, ChevronRight, Award,
@@ -174,7 +175,9 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
     },
     {
       q:`What specialisations are available in ${u.name} ${displayProgram}?`,
-      a:`${u.name} ${displayProgram} offers specialisations including ${formatSpecList(pd?.specs, 5) || 'General, Finance, Marketing, HR'}. ${pd?.specs && pd.specs.length > 5 ? `A total of ${pd.specs.length} specialisations are available.` : ''} Specialisation choice typically happens at the time of application.`
+      // C01 (2026-11-28): an empty specs array means no published list (Marwadi,
+      // MMU MBA). Say so rather than fall back to a stock list.
+      a: pd?.specs && pd.specs.length === 0 ? `${u.name} does not publish ${/^[AEFHILMNORSX]/.test(displayProgram) ? 'an' : 'a'} ${displayProgram} specialisation list that edifyedu.in could verify. Ask the university which specialisations are open for the current session before you apply.` : `${u.name} ${displayProgram} offers specialisations including ${formatSpecList(pd?.specs, 5) || 'General, Finance, Marketing, HR'}. ${pd?.specs && pd.specs.length > 5 ? `A total of ${pd.specs.length} specialisations are available.` : ''} Specialisation choice typically happens at the time of application.`
     },
     {
       q:`What jobs can I get after ${u.name} ${displayProgram}?`,
@@ -522,7 +525,8 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                       { label: 'Total Fees', value: feeText(displayProgram) ?? 'Contact our counsellor for current fee details', icon: '💰' },
                       { label: 'Duration', value: pd.duration, icon: '⏱️' },
                       ...(pd.avgSalary ? [{ label: 'Avg Salary', value: pd.avgSalary, icon: '📈' }] : []),
-                      { label: 'Specialisations', value: `${pd.specs.length}+`, icon: '🎯' },
+                      // C01 QA round 3: a partial MBA list (lib/seo/meta-freeze.ts) gets no count tile.
+                      ...(displayProgram === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined ? [] : [{ label: 'Specialisations', value: pd.specs.length ? `${pd.specs.length}+` : 'Not published', icon: '🎯' }]),
                     ].map(item => (
                       <div key={item.label} className="bg-surface-2 rounded-lg p-4 text-center">
                         <div className="text-2xl mb-1">{item.icon}</div>

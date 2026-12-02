@@ -59,6 +59,7 @@ import ProgrammeModeNotice from './ProgrammeModeNotice'
 import { resolveFirstHand, fillFeeTokens } from '@/lib/first-hand'
 import FirstHandMbaSections from './FirstHandMbaSections'
 import DebIdBlock from './DebIdBlock'
+import { META_MBA_SPEC_COUNT } from '@/lib/seo/meta-freeze'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeUnknown, examUnknownLine } from '@/lib/exam-mode'
 
 interface Props {
@@ -206,7 +207,10 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
         ? `${bodyDebBasis(u.id, program)!.sentence} Confirm in writing that the ${program} meets the recognition your employer or recruiter asks for.`
         : `Yes. ${cleanName} is UGC-DEB approved. UGC-DEB approved online degrees are recognised as equivalent to on-campus degrees for higher education and government recruitment.` },
     ...(specs.length ? [{ q: `What specialisations does ${cleanName} offer in ${program}?`,
-      a: `${specs.length} specialisations: ${formatSpecList(specs)}.` }] : []),
+      // C01 QA round 3: a partial MBA list (lib/seo/meta-freeze.ts) prints no count.
+      a: program === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined
+        ? `${formatSpecList(specs)}, among others. edifyedu.in does not list every track, so confirm the full list with our counsellor.`
+        : `${specs.length} specialisations: ${formatSpecList(specs)}.` }] : []),
     { q: `Is ${cleanName} NAAC accredited?`,
       a: u.naac ? `Yes. ${cleanName} holds NAAC ${u.naac} accreditation${nirfSuffix}.` : `${cleanName} is UGC-DEB entitled for online delivery. No NAAC grade is published on this page yet, so confirm the current grade at naac.gov.in.` },
     // B3 batch 2: non-MBA pages printed the MBA rule (u.eligibility). They now

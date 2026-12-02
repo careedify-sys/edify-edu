@@ -18,6 +18,7 @@ import { formatUniversityDisplayName } from '@/lib/format'
 import { feePlanTableHtml, nmimsNoDistanceHtml, symbiosisDistanceAnswerHtml } from '@/lib/fee-plans'
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
 import { mbaDebBasis } from '@/lib/seo/mba-deb-gate'
+import { META_MBA_SPEC_COUNT, META_CITY_FROZEN } from '@/lib/seo/meta-freeze'
 import { getUniversityCover } from '@/lib/university-covers'
 import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
 import { applyHeadPin } from '@/lib/seo/c04-head-pins'
@@ -77,7 +78,8 @@ export async function generateMetadata(
     ? `NAAC ${u.naac}`
     : shouldIndexUniversity(u.id) ? 'UGC-DEB Entitled' : 'Delivery Mode Unconfirmed'
   const mainProg = u.programs[0] || 'MBA'
-  const specCount = Object.values(u.programDetails || {}).reduce((sum, pd) => sum + (pd?.specs?.length || 0), 0)
+  // C01 QA F2: the MBA share uses META_MBA_SPEC_COUNT where set (lib/seo/meta-freeze.ts).
+  const specCount = Object.entries(u.programDetails || {}).reduce((sum, [prog, pd]) => sum + (prog === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined ? META_MBA_SPEC_COUNT[u.id] : (pd?.specs?.length || 0)), 0)
   const nirfLabel = nirfForProgramme(u)
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
   const nirfHook = nirfLabel ? ` ${nirfLabel},` : ''
@@ -93,7 +95,7 @@ export async function generateMetadata(
     `${head} | edifyedu.in`,
   ].find(c => c.length <= 60) ?? head
   const specStr = specCount > 3 ? ` ${specCount}+ specialisations.` : ''
-  const cityStr = u.city && u.city !== 'Online' ? ` Based in ${u.city}.` : ''
+  const cityStr = u.city && u.city !== 'Online' && !META_CITY_FROZEN.has(u.id) ? ` Based in ${u.city}.` : ''
   // CTR-tuned description: numeric facts first, no "Compare/Explore" lead, micro-CTA at end.
   let description = `${cleanName} online courses: ${progStr}.${hasFee ? ` ${feeStr} fees.` : ''}${nirfHook} ${naacSeg}. ${debApprovedSentence(u.id)}${specStr}${cityStr} Check ${year} eligibility, syllabus & placement data free.`
   if (description.length < 150) {

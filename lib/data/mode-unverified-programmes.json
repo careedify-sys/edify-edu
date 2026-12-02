@@ -15,6 +15,11 @@
       "status": "The University of Mumbai does not offer an MBA in online mode or any other mode. Its MBA-equivalent is the MMS, which it offers in Open and Distance Learning mode.",
       "checkedOn": "2026-11-28",
       "sheet": "audits/verify/university-of-mumbai-online-mba-2026-11-28.md"
+    },
+    "dr-babasaheb-ambedkar-open-university-online|MBA": {
+      "status": "Dr. Babasaheb Ambedkar Open University does not offer this MBA in online mode. The UGC-DEB register for 2026-27 lists its MBA under Open and Distance Learning only, and its online postgraduate programmes do not include an MBA.",
+      "checkedOn": "2026-11-28",
+      "sheet": "audits/verify/dr-babasaheb-ambedkar-open-university-online-mba-2026-11-28.md"
     }
   }
 }

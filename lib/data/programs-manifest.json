@@ -8527,12 +8527,6 @@
   },
   {
     "university_slug": "marwadi-university-online",
-    "program": "mba",
-    "spec_slug": "human-resource-management",
-    "spec_name": "Human Resource Management"
-  },
-  {
-    "university_slug": "marwadi-university-online",
     "program": "mca",
     "spec_slug": "general",
     "spec_name": "General"
@@ -8671,36 +8665,6 @@
   },
   {
     "university_slug": "gls-university-online",
-    "program": "mba",
-    "spec_slug": "data-science-ai",
-    "spec_name": "Data Science & AI"
-  },
-  {
-    "university_slug": "gls-university-online",
-    "program": "mba",
-    "spec_slug": "international-finance-accounting-acca",
-    "spec_name": "International Finance & Accounting (ACCA)"
-  },
-  {
-    "university_slug": "gls-university-online",
-    "program": "mba",
-    "spec_slug": "supply-chain-logistics",
-    "spec_name": "Supply Chain & Logistics"
-  },
-  {
-    "university_slug": "gls-university-online",
-    "program": "mba",
-    "spec_slug": "cyber-security",
-    "spec_name": "Cyber Security"
-  },
-  {
-    "university_slug": "gls-university-online",
-    "program": "mba",
-    "spec_slug": "pharmaceutical-management",
-    "spec_name": "Pharmaceutical Management"
-  },
-  {
-    "university_slug": "gls-university-online",
     "program": "bba",
     "spec_slug": "fintech-ai",
     "spec_name": "FinTech & AI"
@@ -8746,18 +8710,6 @@
     "program": "bcom",
     "spec_slug": "applied-finance",
     "spec_name": "Applied Finance"
-  },
-  {
-    "university_slug": "maharishi-markandeshwar-university-online",
-    "program": "mba",
-    "spec_slug": "marketing-management",
-    "spec_name": "Marketing Management"
-  },
-  {
-    "university_slug": "maharishi-markandeshwar-university-online",
-    "program": "mba",
-    "spec_slug": "human-re",
-    "spec_name": "Human Re"
   },
   {
     "university_slug": "maharishi-markandeshwar-university-online",
@@ -8816,26 +8768,8 @@
   {
     "university_slug": "vivekananda-global-university-online",
     "program": "mba",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
-  },
-  {
-    "university_slug": "vivekananda-global-university-online",
-    "program": "mba",
     "spec_slug": "digital-marketing",
     "spec_name": "Digital Marketing"
-  },
-  {
-    "university_slug": "vivekananda-global-university-online",
-    "program": "mba",
-    "spec_slug": "retail-management",
-    "spec_name": "Retail Management"
-  },
-  {
-    "university_slug": "vivekananda-global-university-online",
-    "program": "mba",
-    "spec_slug": "fintech",
-    "spec_name": "Fintech"
   },
   {
     "university_slug": "vivekananda-global-university-online",
@@ -8974,36 +8908,6 @@
     "program": "mba",
     "spec_slug": "human-resource-management",
     "spec_name": "Human Resource Management"
-  },
-  {
-    "university_slug": "sgt-university-online",
-    "program": "mba",
-    "spec_slug": "data-science-ai",
-    "spec_name": "Data Science & AI"
-  },
-  {
-    "university_slug": "sgt-university-online",
-    "program": "mba",
-    "spec_slug": "international-finance-accounting-acca",
-    "spec_name": "International Finance & Accounting (ACCA)"
-  },
-  {
-    "university_slug": "sgt-university-online",
-    "program": "mba",
-    "spec_slug": "supply-chain-logistics",
-    "spec_name": "Supply Chain & Logistics"
-  },
-  {
-    "university_slug": "sgt-university-online",
-    "program": "mba",
-    "spec_slug": "cyber-security",
-    "spec_name": "Cyber Security"
-  },
-  {
-    "university_slug": "sgt-university-online",
-    "program": "mba",
-    "spec_slug": "pharmaceutical-management",
-    "spec_name": "Pharmaceutical Management"
   },
   {
     "university_slug": "sgt-university-online",

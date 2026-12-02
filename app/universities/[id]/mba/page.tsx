@@ -32,6 +32,7 @@ import { debApprovedSentence, bodyDebBasis } from '@/lib/seo/deb-basis'
 import { durationYears as parseDurationYears } from '@/lib/seo/duration'
 import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
 import { isMbaDebGated } from '@/lib/seo/mba-deb-gate'
+import { META_MBA_SPEC_COUNT } from '@/lib/seo/meta-freeze'
 
 // The review blog owns "{uni} online mba" and "{uni} online mba fees"
 // (Semrush tracking, 27 Oct 2026: blogs 4-10, hubs 33-54; Aug GSC: the blog
@@ -131,7 +132,13 @@ export async function generateMetadata(
   // abbreviated pd.fees ("₹1.61L" for a ₹1,61,600 fee).
   // Head freeze for a newly unlocked fee: see lib/seo/bba-fee-title-freeze.ts.
   const feeTok = MBA_HEAD_FROZEN_FEELESS.has(u.id) ? null : formatExactFeeShort(getExactFee(u, 'MBA'))
-  const specCount = pd?.specs?.length || 5
+  // C01 (2026-11-28): an empty specs array means the university publishes no
+  // MBA specialisation list (Marwadi, MMU). The `|| 5` fallback would claim
+  // "5+ specialisations" for them, so an empty list drops the clause instead.
+  // C01 QA F2: META_MBA_SPEC_COUNT keeps the official count origin/main printed
+  // where our spec list is shorter than the university's (lib/seo/meta-freeze.ts).
+  const specCount = META_MBA_SPEC_COUNT[u.id] ?? (pd?.specs?.length || 5)
+  const specClause = META_MBA_SPEC_COUNT[u.id] === undefined && pd?.specs && pd.specs.length === 0 ? '' : `${specCount}+ specialisations`
   const nirfLabel = nirfForProgramme(u, 'MBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
   // Sprint 1 FIX 2: fee comes from getDisplayFee (one canonical source).
@@ -145,8 +152,8 @@ export async function generateMetadata(
       )
     : clampTitle(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${naacPhrase(u.naac, "UGC-DEB Entitled")} [Review] | edifyedu.in`))
   const baseDescription = feeTok
-    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees, ${specCount}+ specialisations${naacSegment(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} See honest review, syllabus and placement data.`)
-    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${specCount}+ specialisations${naacSegment(u.naac)}${nirfStr}. Fee structure verified by our counsellor. ${debApprovedSentence(u.id)}`)
+    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees${specClause ? `, ${specClause}` : ''}${naacSegment(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} See honest review, syllabus and placement data.`)
+    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}${specClause ? `: ${specClause}` : ''}${naacSegment(u.naac)}${nirfStr}. Fee structure verified by our counsellor. ${debApprovedSentence(u.id)}`)
 
   const keywords = [
     `${u.name} online MBA fees`,
@@ -217,7 +224,7 @@ function MBAProgramSchema({
     '@context': 'https://schema.org',
     '@type': 'EducationalOccupationalProgram',
     name: `${brand} ${onlinePrefix(u.id)}MBA`,
-    description: `${bodyDebBasis(u.id, 'MBA') ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${bodyDebBasis(u.id, 'MBA') ? ` ${bodyDebBasis(u.id, 'MBA')!.metaSentence}` : ''}${naacAccredited(u.naac)} ${pd.specs?.length || 0}+ specialisations${getProgramSchemaFeeFragment(u, 'MBA')}.`,
+    description: `${bodyDebBasis(u.id, 'MBA') ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${bodyDebBasis(u.id, 'MBA') ? ` ${bodyDebBasis(u.id, 'MBA')!.metaSentence}` : ''}${naacAccredited(u.naac)}${pd.specs?.length && META_MBA_SPEC_COUNT[u.id] === undefined ? ` ${pd.specs.length}+ specialisations` : ''}${getProgramSchemaFeeFragment(u, 'MBA')}.`,
     url: pageUrl,
     provider: {
       '@type': 'CollegeOrUniversity',
