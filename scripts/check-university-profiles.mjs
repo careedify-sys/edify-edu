@@ -20,7 +20,12 @@
 // accreditor) fail unless a recognition named for that body has regulatorCheck
 // MATCH; "accredited" fails outside a NAAC sentence; India Today is a ranking and
 // never passes; "leading", "renowned", "reputed", "prestigious" style superlatives
-// fail. "Shiv Nadar Institution of Eminence" is masked only as that exact name.
+// fail. Round 4 (QA rerun 2): India Today, IoE and Institution(s) of Eminence
+// match in any case and with hyphens; any leftover "eminence" fails; the Shiv Nadar
+// mask covers only "alumni status of Shiv Nadar Institution of Eminence." ending a
+// sentence; ACCA recognised/endorsed, A.I.C.T.E. and the spelled-out SAQS fail; a
+// NAAC sentence that credits a second, unbacked accreditor fails; #1, number one,
+// no. 1, largest and pioneer join the superlatives.
 //
 // Run:        npx tsx scripts/check-university-profiles.mjs
 // Self-test:  npx tsx scripts/check-university-profiles.mjs --self-test (self-test only;
@@ -126,6 +131,39 @@ function selfTest() {
     ['eminent in faculty area', p => { p.faculty[0].area = 'Eminent scholar of finance' }, 'faculty[0]'],
     ['world-class', p => { p.learning[1].claim = 'World-class faculty for every learner.' }, 'learning[1]'],
     ['premier in partner', p => { p.partners[0].what = 'premier hiring partner' }, 'partners[0]'],
+    // QA rerun 2 (round 3) misses from scratchpad/qape3/inj3.out: each passed the gate at 0cf1f05b.
+    ['A.I.C.T.E. dotted', p => { p.usps[0].claim = 'The MBA is A.I.C.T.E. approved.' }, 'usps[0]'],
+    ['SAQS spelled out, no accredit word', p => { p.usps[0].claim = 'It is certified under the South Asian Quality Assurance System.' }, 'usps[0]'],
+    ['ACCA-recognised', p => { p.usps[0].claim = 'The BCom is ACCA-recognised.' }, 'usps[0]'],
+    ['ACCA recognized', p => { p.usps[0].claim = 'The BCom is ACCA recognized.' }, 'usps[0]'],
+    ['ACCA-endorsed', p => { p.usps[0].claim = 'The BCom is ACCA-endorsed.' }, 'usps[0]'],
+    ['India-Today hyphen', p => { p.usps[0].claim = 'Listed in the India-Today survey.' }, 'usps[0]'],
+    ['INDIA TODAY caps', p => { p.usps[0].claim = 'Listed in the INDIA TODAY survey.' }, 'usps[0]'],
+    ['india today lowercase', p => { p.usps[0].claim = 'Listed in the india today survey.' }, 'usps[0]'],
+    ['#1', p => { p.usps[0].claim = 'The #1 online university in the state.' }, 'usps[0]'],
+    ['number one', p => { p.usps[0].claim = 'The number one online university.' }, 'usps[0]'],
+    ['no. 1 lowercase', p => { p.copy.intro = 'Rated no. 1 by learners.' }, 'copy.intro'],
+    ['largest', p => { p.usps[0].claim = 'The largest online university in India.' }, 'usps[0]'],
+    ['pioneer', p => { p.usps[0].claim = 'A pioneer of online education.' }, 'usps[0]'],
+    ['pioneering', p => { p.learning[0].claim = 'One of the pioneering distance-learning centres.' }, 'learning[0]'],
+    ['IOE caps', p => { p.usps[0].claim = 'Granted IOE status in 2020.' }, 'usps[0]'],
+    ['I.o.E. dotted', p => { p.usps[0].claim = 'Granted I.o.E. status in 2020.' }, 'usps[0]'],
+    ['institution of eminence lowercase', p => { p.usps[0].claim = 'Declared an institution of eminence by the MoE.' }, 'usps[0]'],
+    ['Institutions of Eminence plural', p => { p.usps[0].claim = 'One of the Institutions of Eminence.' }, 'usps[0]'],
+    ['SN name + designation', p => { p.usps[0].claim = 'Shiv Nadar Institution of Eminence designation came in 2022.' }, 'usps[0]'],
+    ['SN name + Status capital', p => { p.usps[0].claim = 'Shiv Nadar Institution of Eminence Status came in 2022.' }, 'usps[0]'],
+    ['SN name hyphen-status', p => { p.usps[0].claim = 'Its Shiv Nadar Institution of Eminence-status came in 2022.' }, 'usps[0]'],
+    ['SN name was granted eminence', p => { p.usps[0].claim = 'Shiv Nadar Institution of Eminence was granted eminence by the MoE in 2020.' }, 'usps[0]'],
+    ['lowercase shiv nadar institution of eminence status', p => { p.usps[0].claim = 'shiv nadar institution of eminence status.' }, 'usps[0]'],
+    ['SN restored form + STATUS after', p => { p.usps[0].claim = 'Graduates gain alumni status of Shiv Nadar Institution of Eminence STATUS.' }, 'usps[0]'],
+    ['SN restored form, then granted eminence', p => { p.usps[0].claim = 'Graduates gain alumni status of Shiv Nadar Institution of Eminence. It was granted eminence in 2020.' }, 'usps[0]'],
+    ['SN restored form lowercase', p => { p.usps[0].claim = 'graduates gain alumni status of shiv nadar institution of eminence.' }, 'usps[0]'],
+    // NAAC sentence loophole (fixture NAAC is A+, so the NAAC part itself is fine).
+    ['NAAC and AMDISA', p => { p.usps[0].claim = 'Accredited by NAAC with A+ and by AMDISA.' }, 'usps[0]'],
+    ['NAAC and AMDISA short', p => { p.usps[0].claim = 'Accredited by NAAC and AMDISA.' }, 'usps[0]'],
+    ['NAAC A+ and accredited by IAO', p => { p.usps[0].claim = 'NAAC A+ and accredited by IAO.' }, 'usps[0]'],
+    ['NAAC-accredited and ABET accredited', p => { p.copy.intro = 'NAAC-accredited A+ and ABET accredited.' }, 'copy.intro'],
+    ['re-accredited by NAAC, accredited by IAO', p => { p.learning[0].claim = 'Re-accredited by NAAC, and accredited by IAO.' }, 'learning[0]'],
     ['unknown copy field', p => { p.copy.fees = 'x' }, 'copy.fees'],
     ['too many usps', p => { p.usps = Array.from({ length: 9 }, (_, i) => ({ ...base.usps[0], claim: `FIXTURE usp ${i}` })) }, 'usps'],
   ]
@@ -171,6 +209,10 @@ function selfTest() {
   ok2.usps[0].claim = 'FIXTURE: the B.Com prepares students for ACCA papers, leading to an MCA route.'
   ok2.usps[1].claim = 'Re-accredited by NAAC with an A+ grade.'
   ok2.careerSupport[0].claim = 'Graduates gain alumni status of Shiv Nadar Institution of Eminence.'
+  ok2.learning[0].claim = 'FIXTURE: B.Com learners can earn ACCA paper exemptions, and the elective maps to the ACCA qualification.'
+  ok2.learning[1].claim = 'Accredited by NAAC with an A+ grade. A NAAC-accredited university with an A+ grade. NAAC accreditation: A+ grade.'
+  ok2.copy.intro = 'Four semesters leading to the MBA. It holds NAAC A+ accreditation and UGC entitlement, and lists BBA, BCom and MBA.'
+  ok2.partners[0] = { name: 'ACCA', what: 'Professional qualification partner', source: 'https://fixture.example.edu.in/partners' }
   const ok2Probs = checkProfile(ok2, base.id, fakeUnis)
   if (ok2Probs.length) { console.error('  FALSE POSITIVE on qualification, route, NAAC or legal-name text:', ok2Probs); failed++ }
   // A recognition NAMED for the body with regulatorCheck MATCH does back the claim.

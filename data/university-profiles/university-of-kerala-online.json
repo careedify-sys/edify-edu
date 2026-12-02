@@ -26,11 +26,6 @@
       "claim": "SDE objectives include career advancement by updating knowledge and training in soft and technical skills.",
       "excerpt": "To promote career advancement by encouraging diversification and updating of knowledge.",
       "source": "http://www.ideku.net/about.php"
-    },
-    {
-      "claim": "Described as one of the pioneering distance-learning centres in Kerala, started in 1976.",
-      "excerpt": "one of the pioneering centre of distance learning in the state",
-      "source": "http://www.ideku.net/about.php"
     }
   ],
   "recognitions": [
@@ -144,7 +139,7 @@
   "thin": false,
   "copy": {
     "intro": "The University of Kerala began in 1937 as the University of Travancore, and its School of Distance Education opened in 1976 at the Kariavattom campus in Thiruvananthapuram. This state university, re-accredited by NAAC with an A++ grade, lists BBA, BCom, MCom and MBA among its UGC-approved online programmes from 2024-25.",
-    "usps": "The university describes its SDE as one of the pioneering distance-learning centres in Kerala. Its stated aims centre on career advancement through updated knowledge and skills training.",
+    "usps": "The SDE's stated aims centre on career advancement through updated knowledge and skills training.",
     "learning": null,
     "career": null,
     "faculty": null

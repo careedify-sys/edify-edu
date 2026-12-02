@@ -1,5 +1,50 @@
 # Fix log
 
+## 2026-12-02 · Profile enrichment QA round 4: gate regex gaps (branch feat/profile-enrichment, not pushed)
+
+- **Why:** QA rerun 2 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun2.md) found the round-3 gate weaker than its
+  comments. 21 of 100 injections in scratchpad/qape3/inj3.mts passed. Among them: "Shiv Nadar Institution of Eminence
+  Status" (the mask lookahead was case-sensitive and needed whitespace), "INDIA TODAY", "India-Today", "IOE", "I.o.E.",
+  "Institutions of Eminence", "ACCA-recognised", "A.I.C.T.E.", the spelled-out SAQS, "#1", "largest" and "pioneer".
+  A NAAC sentence also let a second accreditor through ("Accredited by NAAC and AMDISA"). No live file used these, but
+  a gate that admits them will admit them the next time a writer does.
+- **Gate (stricter only):**
+  - New RANK_CI_RE, case-insensitive and hyphen-aware: `india[\s-]*today`, `institutions?[\s-]+of[\s-]+eminence`,
+    `\bI\.?o\.?E\b`, and any leftover `eminence`. India Today and Institution of Eminence left the case-sensitive RANK_RE.
+  - The Shiv Nadar mask now covers only the restored sentence form, case-sensitive: "alumni status of Shiv Nadar
+    Institution of Eminence" followed by a full stop that ends the sentence. Anything else ("Status", "designation",
+    "-status", "STATUS", lowercase, "was granted eminence" in the next sentence) is unmasked and fails.
+  - ACCA: recognised, recognized, recognition, endorsed, endorsement after ACCA (space or hyphen), and "endorsed by ACCA".
+    ACCA papers, exemptions, the ACCA qualification and ACCA partner rows still pass.
+  - SAQS also matches "South Asian Quality Assurance"; AICTE also matches "A.I.C.T.E.".
+  - NAAC loophole: a sentence that names NAAC and says accredited now fails if it says accredit twice, credits a body
+    "by"/"from" other than NAAC, joins NAAC "and" another body within 25 characters, or puts an acronym other than NAAC
+    before "accredited". UGC, DEB and MATCH-backed bodies pass. Kerala's intro ("re-accredited by NAAC ..., lists BBA,
+    BCom, MCom and MBA") was a false hit on the first draft; the comma-free 25-character window fixed it.
+  - Superlatives add #1, number one, no. 1 (any case), largest, pioneer, pioneers, pioneering.
+  - Self-test 65 to 96 cases: every inj3 MISS row, plus extra mask probes and the NAAC-loophole cases. The reader-safe
+    control now also holds ACCA exemptions and qualification, an ACCA partner row, "leading to the MBA", three NAAC
+    accredited phrasings and a NAAC-plus-UGC-plus-programme-list sentence. inj3.mts now reports 100 cases, 0 not as
+    expected. End to end on silver-oak, "Shiv Nadar Institution of Eminence Status", "INDIA TODAY", "ACCA-recognised" and
+    "Accredited by NAAC and AMDISA" each exit 1, and the file was restored.
+- **Data the new superlative rule caught (103 files must stay clean):**
+  - ARKA JAIN usps[1] "regional pioneer": dropped, nothing else in the excerpt.
+  - Calicut usps[0]: now "The university has 25 departments, per its brief history." The excerpt still backs it.
+  - Kerala usps[1] "pioneering centres" dropped; copy.usps cut to the stated SDE aims, backed by usps[0].
+- **QA advisories applied:**
+  - Jamia Hamdard: copy.usps says the programmes run under the UGC (ODL and Online Programmes) Regulations 2020, and no
+    item backed it after round 3. New usps[1] from prospectus p12, with the 13-word excerpt "University Grants Commission
+    (Open and Distance Learning Programmes and Online Programmes) Regulations, 2020". Read from QA's downloaded copy of
+    the same prospectus URL (scratchpad/qape3/dl/jh.pdf, page 12).
+  - NMIMS: the bootcamp item dropped the portal's asterisk, so readers could take immersion as part of every programme.
+    It now reads "The FAQ says the on-campus immersion for the MBA (WX) is held in Term 6." The excerpt "Immersion
+    program for MBA Working Executive will be conducted in Term 6" is from online.nmims.edu/faq. The FAQ is
+    script-rendered, so WebFetch saw no answers; the text is in the page's embedded FAQ JSON (QA copy
+    scratchpad/qape3/dl/nfaq.html, og:url online.nmims.edu/faq).
+  - scratchpad/pefix/edit-log.tsv row 3 (Christ MCA) said DROP. It now says REWORD with the new excerpt, which is what
+    the commit did. Round-4 rows were appended.
+- **Out of scope, unchanged:** lib/fee-plans.ts "SCDL ... PGDBA ... AICTE-approved" (Symbiosis). No profile gate covers it.
+
 ## 2026-12-02 · Profile enrichment QA round 3: accreditor claims, superlatives, MGU backing, false-positive restores (branch feat/profile-enrichment, not pushed)
 
 - **Why:** the QA rerun (audits/qa/2026-12-02-profile-enrichment-premerge-rerun.md) failed 05753b7 narrowly. 16 AICTE
