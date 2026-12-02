@@ -63,6 +63,13 @@
 - **LPU eligibility:** adds the CA (ICAI) or CMA (Institute of Cost Accountants of India) route, as printed in lpuonline.com/online-mba-course Eligibility tab and FAQ, read 2026-12-02, in lib/data.ts and the blog FAQ.
 - **Not changed:** lib/data/spec-noindex-urls.json still lists 4 retired Bharathidasan URLs (harmless, QA N6); the orphaned CU fintech and Sharda SHRM page-content JSONs are left for a cleanup pass (N7).
 
+### QA rerun (2026-12-02, audits/qa/2026-12-02-mba-facts-c00-premerge-rerun.md)
+
+- **R1:** the lpu-vs-chandigarh body under the "12 vs 25" H2 now says Chandigarh offers 25 online MBA specialisations (it said 26).
+- **R2:** the online-mba-uttar-pradesh-2026 table row for Mangalayatan now prints ₹67,000 and "4 (Marketing, Finance, HR, Operations)", as the portal lists them (it printed ₹67K to ₹2.41L and 8 specs).
+- **N1:** the two generic "Strategic HR" track mentions in mba-hr-management-online-india-2026 are gone, since no university in the index now holds that track.
+- **N2:** the Sharda profile Specialisations tile follows the head freeze (6+) so the page no longer shows 5+ against a 15+ and 6+ head; the portal prints 7.
+
 ### Major-university fee differences (not applied)
 
 All read 2026-11-28. Left as they are under Rishi's 28 Nov rule.

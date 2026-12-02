@@ -12,6 +12,7 @@ import { SAMPLE_DEGREES, getSampleDegree } from '@/lib/sample-degrees'
 import type { Program, University } from '@/lib/data'
 import UniHighlights from './UniHighlights'
 import { formatSpecList } from '@/lib/data'
+import { frozenMbaSpecCount } from '@/lib/seo/spec-count-head-freeze'
 import { COUPONS, TIER_AMOUNTS } from '@/lib/coupons'
 import { COUPON_PAGES } from '@/lib/coupon-pages'
 import EnquiryModal from '@/components/EnquiryModal'
@@ -516,7 +517,8 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                       { label: 'Total Fees', value: feeText(displayProgram) ?? 'Contact our counsellor for current fee details', icon: '💰' },
                       { label: 'Duration', value: pd.duration, icon: '⏱️' },
                       ...(pd.avgSalary ? [{ label: 'Avg Salary', value: pd.avgSalary, icon: '📈' }] : []),
-                      ...(pd.specs.length > 0 ? [{ label: 'Specialisations', value: `${pd.specs.length}+`, icon: '🎯' }] : []),
+                      // Sharda's MBA tile follows its head freeze (6+, portal prints 7) so the page agrees with itself (C00 re-QA N2).
+                      ...(pd.specs.length > 0 ? [{ label: 'Specialisations', value: `${(displayProgram === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? pd.specs.length}+`, icon: '🎯' }] : []),
                     ].map(item => (
                       <div key={item.label} className="bg-surface-2 rounded-lg p-4 text-center">
                         <div className="text-2xl mb-1">{item.icon}</div>
