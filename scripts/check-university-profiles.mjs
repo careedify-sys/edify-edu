@@ -288,6 +288,55 @@ function selfTest() {
     ['ctl Hindi word', 'fx', 'PASS', 'Lectures are in English and Hindi (हिंदी).'],
     ['ctl curly apostrophe', 'fx', 'PASS', 'The university’s online MBA runs for two years.'],
   ]
+  // QA rerun 4 (scratchpad/qape5/inj5.mts): plain-ASCII superlatives, placement
+  // and rating claims, the competitor blacklist, and two false positives.
+  const competitorForms = [
+    ['CollegeVidya', 'College Vidya'], ['Shiksha', 'Shiksha.com'], ['Careers360', 'Careers 360'], ['Jaro Education', 'JaroEducation'],
+    ['Padhaao', 'Padhaao'], ['AdmissionDiy', 'Admission Diy'], ['SamarthEdu', 'Samarth Edu'], ['KollegeApply', 'Kollege Apply'],
+    ['PWMedharthi', 'PW Medharthi'], ['DistanceEducationSchool', 'distance-education-school'], ['DistanceEducation360', 'Distance Education 360'],
+    ['MBADistanceEducation', 'MBA-Distance-Education'], ['OnlineUniversities', 'online-universities.com'], ['CollegeDekho', 'college dekho'],
+  ]
+  r5.push(
+    ['biggest', 'fx', 'CATCH', 'The biggest online university in the state.'],
+    ['greatest', 'fx', 'CATCH', 'The greatest choice for working learners.'],
+    ['highest-rated', 'fx', 'CATCH', 'The highest-rated online MBA in Gujarat.'],
+    ['highest rated', 'fx', 'CATCH', 'The highest rated online MBA in Gujarat.'],
+    ['highest number of', 'fx', 'CATCH', 'Holds a record for the highest number of online lessons completed.'],
+    ['HIGHEST NUMBER OF caps', 'fx', 'CATCH', 'HIGHEST NUMBER OF ONLINE LESSONS COMPLETED.'],
+    ['most trusted', 'fx', 'CATCH', 'The most trusted online university in India.'],
+    ['most-trusted', 'fx', 'CATCH', 'A most-trusted name in online learning.'],
+    ['unrivalled', 'fx', 'CATCH', 'Unrivalled faculty teach every course.'],
+    ['unrivaled', 'fx', 'CATCH', 'Unrivaled faculty teach every course.'],
+    ['second to none', 'fx', 'CATCH', 'Its faculty are second to none.'],
+    ['placed 12th', 'fx', 'CATCH', 'Placed 12th among private universities in a national survey.'],
+    ['positioned 3rd', 'fx', 'CATCH', 'Positioned 3rd among online universities in a survey.'],
+    ['ranked 2nd', 'fx', 'CATCH', 'It was ranked 2nd in a national survey.'],
+    ['Rated AAA', 'fx', 'CATCH', 'Rated AAA in a national survey.'],
+    ['rated a+ lowercase', 'fx', 'CATCH', 'The MBA is rated a+ by a magazine.'],
+    ['RATED A++ caps', 'fx', 'CATCH', 'RATED A++ BY A MAGAZINE.'],
+    ["India's No. 1 still fails", 'fx', 'CATCH', "India's No. 1 online university."],
+    ['No 1 before a noun still fails', 'fx', 'CATCH', 'The No 1 choice for MBA learners.'],
+    ['top 10 still fails', 'fx', 'CATCH', 'A top 10 online university.'],
+    ...competitorForms.flatMap(([joined, spaced]) => [
+      [`competitor ${joined}`, 'fx', 'CATCH', `As listed by ${joined}.`],
+      [`competitor ${spaced}`, 'fx', 'CATCH', `As listed by ${spaced}.`],
+      [`competitor ${joined.toUpperCase()}`, 'fx', 'CATCH', `As listed by ${joined.toUpperCase()}.`],
+    ]),
+    ['Shiksha alone after a Hindi phrase', 'fx', 'CATCH', "The 'Panchmukhi Shiksha' concept, as reviewed by Shiksha."],
+    // controls that must pass
+    ['ctl Paper No. 1', 'fx', 'PASS', 'Paper No. 1 is Management Concepts, and Paper No. 2 is Accounting.'],
+    ['ctl Module No 1', 'fx', 'PASS', 'Module No 1 covers marketing basics.'],
+    ['ctl Unit No. 1', 'fx', 'PASS', 'Unit No. 1 introduces statistics.'],
+    ['ctl Sem No 1', 'fx', 'PASS', 'Sem No 1 covers accounting.'],
+    ['ctl Volume No. 1', 'fx', 'PASS', 'Volume No. 1 of the study material covers economics.'],
+    ['ctl top up credits', 'fx', 'PASS', 'Learners can top up credits through SWAYAM.'],
+    ['ctl top-up degree', 'fx', 'PASS', 'A one-year top-up degree is listed for diploma holders.'],
+    ['ctl Panchmukhi Shiksha', 'fx', 'PASS', "Education based on the 'Panchmukhi Shiksha' (five-fold education) concept."],
+    ['ctl online universities phrase', 'fx', 'PASS', 'Like other online universities, it uses an LMS.'],
+    ['ctl distance education school phrase', 'fx', 'PASS', 'The distance education school opened in 1976.'],
+    ['ctl positioned for', 'fx', 'PASS', 'The MCA is positioned for working professionals.'],
+    ['ctl integrated', 'fx', 'PASS', 'An integrated LMS and an industry-integrated curriculum.'],
+  )
   for (const [name, kind, want, text] of r5) {
     const p = clone()
     let id = base.id, unis = fakeUnis

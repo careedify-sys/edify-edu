@@ -1,5 +1,43 @@
 # Fix log
 
+## 2026-12-02 · Profile enrichment QA round 6: plain-ASCII superlatives, placement claims, competitor names (branch feat/profile-enrichment, not pushed)
+
+- **Why:** QA rerun 4 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun4.md) failed on rules (b) and (c) only. Five
+  realistic plain-ASCII claims exited 0 end to end ("The biggest online university", "highest-rated", "most trusted",
+  "Placed 12th among private universities", "Rated AAA by Careers360"). Careers360 is on the CLAUDE.md competitor
+  blacklist, which no gate enforced. Two legitimate phrasings were rejected: "Paper No. 1 is Management Concepts" and
+  "Learners can top up credits". Both false positives dated from round 2 (05753b7).
+- **Gate (lib/university-profiles.ts):**
+  - Superlatives: biggest, greatest, highest (which covers highest-rated and highest number of), most trusted /
+    most-trusted, unrivalled / unrivaled, second to none.
+  - Rankings: `\b(?:placed|positioned|ranked)\s+\d+(?:st|nd|rd|th)\b` and `\brated\s+[A-D]{1,3}\+*`, any case.
+    "positioned for working professionals" (MAHE MCA) has no ordinal and still passes.
+  - Competitor blacklist: all 14 CLAUDE.md names fail in rendered text, in any case, with or without spaces, hyphens or
+    dots, matched on a squashed copy of the text.
+    - Two narrow carve-outs, both with self-test controls:
+      - "Shiksha" is also a Hindi word. Banasthali's own usp "'Panchmukhi Shiksha' (five-fold education)" would have
+        failed, so named Hindi phrases (Panchmukhi, Samagra, Rashtriya, Uchchatar ... Shiksha; Shiksha Mantralaya,
+        Abhiyan, Niti) are removed before the squash. The bare brand still fails, even in the same sentence.
+      - OnlineUniversities, DistanceEducationSchool and MBADistanceEducation are ordinary English when spaced ("like
+        other online universities"). Squashing their spaces would block legitimate copy under rule (c). They fail only
+        when joined, or joined by a hyphen, dot or underscore (the brand and domain forms).
+  - False positives: "No. 1" / "No 1" is exempt after Paper, Module, Unit, Course, Semester, Sem, Term, Part, Section,
+    Block or Volume. "India's No. 1" and "The No 1 choice" still fail. "top up" and "top-up" are exempt from the
+    top/best rule; "top 10" still fails.
+- **Hindustan excerpt check:** "HIGHEST NUMBER OF ONLINE LESSONS COMPLETED" is only the excerpt of usps[3]. Excerpts are
+  never rendered, and the gate runs the full text rules on claim text; excerpts get only the fee test. The built
+  hindustan-institute-technology-online.html has 0 matches for "HIGHEST NUMBER". What renders is the attributed claim
+  "University holds an International Book of Records entry for most online lessons completed." plus the matching
+  copy.usps sentence. This is flagged for the coordinator, not changed: "most ... lessons" is a record claim in other
+  words, and the brief for this round was gate-only.
+- **Self-test:** 215 injected defects and 31 reader-safe controls, up from 152 and 19. Every inj5 MISS and control is
+  included, plus each competitor in joined, spaced and upper-case form.
+- **Results:** inj3 100, inj4 85 and inj5 87 cases, all with 0 not as expected; 103 files clean.
+  - End to end on silver-oak, the 5 E2E claims each exit 1.
+  - "Paper No. 1 ..." and "top up credits" each exit 0.
+  - The file was restored (`git status data/` empty).
+- **No data change.**
+
 ## 2026-12-02 · Profile enrichment QA round 5: structural gate hardening (branch feat/profile-enrichment, not pushed)
 
 - **Why:** QA rerun 3 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun3.md) showed that four rounds of added
