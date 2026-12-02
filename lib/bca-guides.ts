@@ -7,7 +7,7 @@
 // audits/verify/bca/<id>.json). Schema: the 2 Dec 2026 BCA guide brief.
 // Every section is optional:
 //   overview, structure, syllabus, learning, specialisations, eligibility,
-//   fit, careers, faqs
+//   examMode, fit, careers, faqs
 //
 // With no file for a university, getBcaGuide() returns null and the hub and
 // spec pages render exactly as they did before this module existed (the
@@ -33,6 +33,7 @@ import { getUniversityById, specName, specSlug as libSpecSlug } from './data'
 import type { SpecValue } from './data'
 import { sharedProfileTextProblem, sourceDomain } from './university-profiles'
 import type { ResolvedProgramme } from './university-profiles'
+import { examUnknownLine } from './exam-mode'
 
 // ── Raw schema (what the writers produce) ─────────────────────────────────────
 
@@ -52,6 +53,8 @@ export interface RawBcaGuide {
     learning?: { text?: string | null; items?: { text?: string | null; source?: string | null }[] | null; sources?: string[] | null } | null
     specialisations?: { name?: string | null; specSlug?: string | null; text?: string | null; source?: string | null; notOnSite?: boolean | null }[] | null
     eligibility?: { text?: string | null; source?: string | null } | null
+    /** The exam mode the university publishes for the BCA (or for all its online programmes). The only exam mode a BCA page prints (R1, audits/bca-decisions-2026-12-02.md). */
+    examMode?: { value?: string | null; source?: string | null } | null
     fit?: { suits?: { text?: string | null; basis?: string | null }[] | null; skip?: { text?: string | null; basis?: string | null }[] | null } | null
     careers?: { text?: string | null; roles?: string[] | null; support?: { text?: string | null; source?: string | null }[] | null; sources?: string[] | null } | null
     faqs?: { q?: string | null; a?: string | null; source?: string | null }[] | null
@@ -71,6 +74,7 @@ export interface ResolvedBcaGuide {
   learning: { text: string | null; items: string[]; domains: string[] } | null
   specialisations: { items: BcaGuideSpec[]; domains: string[] } | null
   eligibility: { text: string; domains: string[] } | null
+  examMode: { value: string; domains: string[] } | null
   fit: { suits: string[]; skip: string[]; domains: string[] } | null
   careers: { text: string | null; roles: string[]; support: string[]; domains: string[] } | null
   faqs: { items: { q: string; a: string; source: string }[]; domains: string[] } | null
@@ -436,6 +440,19 @@ export function validateBcaGuide(raw: unknown, expectedId: string, ctx: BcaGuide
     }
   }
 
+  // examMode: one short value, one source. Pages print it as a sentence.
+  let examMode: ResolvedBcaGuide['examMode'] = null
+  if (sec.examMode != null) {
+    const sp = sourceProblem(sec.examMode.source)
+    const v = text(sec.examMode.value, 'sections.examMode.value', 1)
+    if (v && sp) problems.push({ path: 'sections.examMode', reason: sp })
+    else if (v && v.length > 120) problems.push({ path: 'sections.examMode.value', reason: 'longer than 120 characters; keep it to the mode itself' })
+    else if (v) {
+      examMode = { value: v, domains: domainsOf([sec.examMode.source!.trim()]) }
+      cite(sec.examMode.source!.trim(), v)
+    }
+  }
+
   // careers (support items are university claims)
   let careers: ResolvedBcaGuide['careers'] = null
   if (sec.careers != null) {
@@ -477,8 +494,8 @@ export function validateBcaGuide(raw: unknown, expectedId: string, ctx: BcaGuide
   if (sec.fit != null) {
     const present: Record<BcaFitBasis, boolean> = {
       eligibility: !!eligibility, structure: !!structure, learning: !!learning, specialisations: !!specialisations, syllabus: !!syllabus,
-      // Exam mode has no section of its own; a structure item labelled "exam" carries it.
-      examMode: !!structure?.items.some(i => /exam|assessment/i.test(i.label)),
+      // The examMode section, or a structure item labelled "exam".
+      examMode: !!examMode || !!structure?.items.some(i => /exam|assessment/i.test(i.label)),
     }
     const bases = new Set<BcaFitBasis>()
     const bullets = (list: unknown, at: string): string[] => {
@@ -502,7 +519,8 @@ export function validateBcaGuide(raw: unknown, expectedId: string, ctx: BcaGuide
     if (suits.length || skip.length) {
       const doms = new Set<string>()
       bases.forEach(b => {
-        const s = b === 'examMode' ? structure : ({ eligibility, structure, learning, specialisations, syllabus } as Record<string, { domains: string[] } | null>)[b]
+        if (b === 'examMode' && examMode) examMode.domains.forEach(d => doms.add(d))
+        const s = b === 'examMode' ? (structure?.items.some(i => /exam|assessment/i.test(i.label)) ? structure : null) : ({ eligibility, structure, learning, specialisations, syllabus } as Record<string, { domains: string[] } | null>)[b]
         s?.domains.forEach(d => doms.add(d))
       })
       fit = { suits, skip, domains: Array.from(doms).sort() }
@@ -543,12 +561,12 @@ export function validateBcaGuide(raw: unknown, expectedId: string, ctx: BcaGuide
   }
 
   for (const k of Object.keys(sec)) {
-    if (!['overview', 'structure', 'syllabus', 'learning', 'specialisations', 'eligibility', 'fit', 'careers', 'faqs'].includes(k)) problems.push({ path: `sections.${k}`, reason: 'unknown section' })
+    if (!['overview', 'structure', 'syllabus', 'learning', 'specialisations', 'eligibility', 'examMode', 'fit', 'careers', 'faqs'].includes(k)) problems.push({ path: `sections.${k}`, reason: 'unknown section' })
   }
 
   const guide: ResolvedBcaGuide = {
     id: r.id, checkedOn: r.checkedOn, checkedOnText: checkedOnText!,
-    overview, structure, syllabus, learning, specialisations, eligibility, fit, careers, faqs,
+    overview, structure, syllabus, learning, specialisations, eligibility, examMode, fit, careers, faqs,
   }
   return { guide, problems, warnings, notOnSite }
 }
@@ -608,7 +626,7 @@ export function getBcaGuide(id: string): ResolvedBcaGuide | null {
   if (problems.length) {
     console.warn(`[bca-guides] ${id}.json: ${problems.length} item(s) dropped or invalid: ${problems.map(p => `${p.path} (${p.reason})`).join('; ')}`)
   }
-  const useful = guide && (guide.overview || guide.structure || guide.syllabus || guide.learning || guide.specialisations || guide.eligibility || guide.fit || guide.careers || guide.faqs) ? guide : null
+  const useful = guide && (guide.overview || guide.structure || guide.syllabus || guide.learning || guide.specialisations || guide.eligibility || guide.examMode || guide.fit || guide.careers || guide.faqs) ? guide : null
   cache.set(id, useful)
   return useful
 }
@@ -658,4 +676,81 @@ export function bcaGuideFaqsForSpec(guide: ResolvedBcaGuide | null, pageSpecName
   return guide.faqs.items
     .filter(f => !others.some(n => (f.q + ' ' + f.a).toLowerCase().includes(n.toLowerCase())))
     .map(f => ({ q: f.q, a: f.a }))
+}
+
+// ── BCA page rules (P0 cleanup, 2 Dec 2026) ───────────────────────────────────
+//
+// audits/bca-inventory-2026-12-02.md sections 2-4. BCA pages print only what a
+// source backs: eligibility from the guide or the profile's sourced BCA value,
+// an exam mode only from the guide (Rishi's sources-only rule, R1 in
+// audits/bca-decisions-2026-12-02.md). Every other programme is untouched:
+// callers branch on isBcaPage(program) before calling these.
+
+export const isBcaPage = (program: string | null | undefined): boolean => program === 'BCA'
+
+/** A value a writer left as a placeholder ("NOT FOUND in page text", "not stated"). */
+const PLACEHOLDER_RE = /\bnot\s+(?:found|stated|published|available|mentioned)\b|^n\/?a$|^none$|^unknown$/i
+
+export interface BcaProfileEligibility { text: string; domains: string[]; checkedOnText: string }
+
+/**
+ * Pure check of a profile's programmes.BCA.eligibility for the BCA pages. The
+ * profile validator does not render eligibility (lib/university-profiles.ts),
+ * so this is the only gate on it: a value, not a placeholder, passing the BCA
+ * text rules (which include the profile reviewer-note rule), with a source on
+ * an official domain for the university.
+ */
+export function validateBcaProfileEligibility(
+  raw: { value?: unknown; source?: unknown } | null | undefined,
+  allowedDomains: string[],
+): { value: string; source: string } | { problem: string } | null {
+  if (raw == null) return null
+  const value = clean(raw.value)
+  if (!value) return null
+  if (PLACEHOLDER_RE.test(value)) return { problem: `placeholder value "${value}"` }
+  const bad = bcaTextProblem(value, 2)
+  if (bad) return { problem: bad }
+  if (!isUrl(raw.source)) return { problem: 'no source URL' }
+  const host = sourceDomain(raw.source.trim())
+  if (!host) return { problem: 'source is not a valid URL' }
+  if (!isAllowedSourceHost(host, allowedDomains)) return { problem: `source domain ${host} is not an official domain for this university` }
+  return { value, source: raw.source.trim() }
+}
+
+const profileEligCache = new Map<string, BcaProfileEligibility | null>()
+
+/** The profile's sourced BCA eligibility, or null. Build time, server only. */
+export function getBcaProfileEligibility(id: string): BcaProfileEligibility | null {
+  if (profileEligCache.has(id)) return profileEligCache.get(id)!
+  let out: BcaProfileEligibility | null = null
+  if (/^[a-z0-9-]+$/.test(id)) {
+    const file = path.join(PROFILE_DIR_FOR_BCA, `${id}.json`)
+    if (fs.existsSync(file)) {
+      let raw: { checkedOn?: unknown; programmes?: Record<string, { eligibility?: { value?: unknown; source?: unknown } | null } | null> | null } | null = null
+      try { raw = JSON.parse(fs.readFileSync(file, 'utf-8')) } catch { raw = null }
+      const progs = raw?.programmes && typeof raw.programmes === 'object' ? raw.programmes : {}
+      const key = Object.keys(progs).find(k => k.toLowerCase().replace(/[^a-z0-9]/g, '') === 'bca')
+      const checked = typeof raw?.checkedOn === 'string' ? dateText(raw.checkedOn) : null
+      const v = key ? validateBcaProfileEligibility(progs[key]?.eligibility, bcaGuideContext(id).allowedDomains) : null
+      if (v && 'value' in v && checked) out = { text: v.value, domains: domainsOf([v.source]), checkedOnText: checked }
+    }
+  }
+  profileEligCache.set(id, out)
+  return out
+}
+
+/** No sourced eligibility: point the reader at the university, with no percentage. */
+export const bcaEligibilityNeutralLine = (cleanName: string): string =>
+  `${cleanName} sets the Class 12 (10+2) requirement for this BCA. Confirm the stream, subject and minimum-marks rule with the university before you apply.`
+
+/** The BCA eligibility answer: the guide, then the profile, then the neutral line. */
+export function bcaEligibilityAnswer(id: string, cleanName: string, guide: ResolvedBcaGuide | null): string {
+  const t = guide?.eligibility?.text ?? getBcaProfileEligibility(id)?.text
+  return t ? `Eligibility as ${cleanName} publishes it: ${t}${/[.)]$/.test(t) ? '' : '.'}` : bcaEligibilityNeutralLine(cleanName)
+}
+
+/** The BCA exam line: the guide's sourced exam mode, else the neutral line. Never u.examMode. */
+export function bcaExamLine(u: { id: string }, guide: ResolvedBcaGuide | null): string {
+  const v = guide?.examMode?.value
+  return v ? `${v}${/[.)]$/.test(v) ? '' : '.'}` : examUnknownLine(u)
 }

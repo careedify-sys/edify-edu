@@ -6,19 +6,22 @@ interface Props {
   u: University
   program: string
   cleanName: string
+  // BCA pages (P0, 2 Dec 2026): lib/bca-guides.ts bcaExamLine. Never u.examMode on BCA.
+  examLine?: string
 }
 
 // A9 (2026-11-18): a per-programme hours table ("8–10 hours/week" for every
 // MBA) and "Recorded for replay within 48 hours" printed on every hub. Neither
 // came from a university; BITS WILP publishes 7-8 hours a week and states no
 // 48-hour window. Weekly time is now a question to ask, not a figure we state.
-export default function SectionClasses({ u, program, cleanName }: Props) {
+export default function SectionClasses({ u, program, cleanName, examLine }: Props) {
   const items = [
     { icon: Video, label: 'Live Sessions', desc: 'Live online sessions with faculty. Timings and recording access are set by the university, so confirm both before you enrol.' },
     { icon: Clock, label: 'Weekly Time', desc: `${cleanName} sets the weekly study load for its ${program}. Ask for the expected hours per week in writing if you work full-time.` },
     { icon: Monitor, label: 'LMS Access', desc: 'Lecture recordings, study materials, assignments, and discussion forums on the university LMS portal.' },
-    { icon: FileText, label: 'Assessments', desc: isExamModeUnknown(u) ? examUnknownLine(u) : isExamCentre(u) ? EXAM_CENTRE_LINE : !isExamFromHome(u) ? EXAM_ONLINE_LINE : `${u.examMode} assessments. No mandatory campus visits for exams in most semesters.` },
-    { icon: Wifi, label: 'Connectivity', desc: 'Any device with a stable internet connection. Mobile apps available for on-the-go learning.' },
+    { icon: FileText, label: 'Assessments', desc: examLine !== undefined ? examLine : isExamModeUnknown(u) ? examUnknownLine(u) : isExamCentre(u) ? EXAM_CENTRE_LINE : !isExamFromHome(u) ? EXAM_ONLINE_LINE : `${u.examMode} assessments. No mandatory campus visits for exams in most semesters.` },
+    // BCA (P0, 2 Dec 2026): the mobile-app sentence has no source.
+    { icon: Wifi, label: 'Connectivity', desc: program === 'BCA' ? 'Any device with a stable internet connection.' : 'Any device with a stable internet connection. Mobile apps available for on-the-go learning.' },
   ]
 
   return (

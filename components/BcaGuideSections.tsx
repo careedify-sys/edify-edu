@@ -5,7 +5,8 @@
 // children at all. Server component, no hooks. No links to university sites:
 // sources are named as plain-text domains in the SourcesNote under each block.
 import Link from 'next/link'
-import type { BcaGuideSpec, ResolvedBcaGuide } from '@/lib/bca-guides'
+import type { BcaGuideSpec, ResolvedBcaGuide, BcaProfileEligibility } from '@/lib/bca-guides'
+import { bcaEligibilityNeutralLine } from '@/lib/bca-guides'
 import { sourceDomain } from '@/lib/university-profiles'
 import { SourcesNote } from './UniversityProfileSections'
 
@@ -209,5 +210,37 @@ export default function BcaGuideSections({ guide: g, parts, cleanName, specLinks
         }
       })}
     </>
+  )
+}
+
+/**
+ * BCA eligibility block (P0 cleanup, 2 Dec 2026). Every BCA hub and BCA spec
+ * page gets one, in the admission slot, because no BCA record carries a
+ * programme eligibility and u.eligibility is the postgraduate (MBA) rule.
+ * Order: the guide's sourced eligibility, then the profile's sourced
+ * programmes.BCA.eligibility, then a neutral line with no percentage.
+ */
+export function BcaEligibilityBlock({ guide, profile, cleanName }: {
+  guide: ResolvedBcaGuide | null
+  profile: BcaProfileEligibility | null
+  cleanName: string
+}) {
+  const sourced = guide?.eligibility
+    ? { text: guide.eligibility.text, domains: guide.eligibility.domains, date: guide.checkedOnText, id: 'bca-guide-eligibility' }
+    : profile ? { text: profile.text, domains: profile.domains, date: profile.checkedOnText, id: 'bca-eligibility' } : null
+  if (sourced) {
+    return (
+      <section className={`${HUB_SECTION} mt-6`} id={sourced.id}>
+        <h2 className={HUB_H2} style={H2_STYLE}>BCA eligibility as the university prints it</h2>
+        <p className={P}>{sourced.text}</p>
+        <SourcesNote checkedOnText={sourced.date} domains={sourced.domains} className={NOTE} />
+      </section>
+    )
+  }
+  return (
+    <section className={`${HUB_SECTION} mt-6`} id="bca-eligibility">
+      <h2 className={HUB_H2} style={H2_STYLE}>BCA eligibility</h2>
+      <p className={`${P} mb-0`}>{bcaEligibilityNeutralLine(cleanName)}</p>
+    </section>
   )
 }

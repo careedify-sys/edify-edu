@@ -6,9 +6,12 @@ interface Props {
   u: University
   program: string
   cleanName: string
+  // BCA pages (P0, 2 Dec 2026): the exam line from lib/bca-guides.ts bcaExamLine
+  // (the guide's sourced mode, else the neutral line). Never u.examMode on BCA.
+  examLine?: string
 }
 
-export default function SectionExams({ u, program, cleanName }: Props) {
+export default function SectionExams({ u, program, cleanName, examLine }: Props) {
   const isOnline = u.examMode === 'Online'
   const isAssignment = u.examMode === 'Assignment-based'
 
@@ -18,7 +21,9 @@ export default function SectionExams({ u, program, cleanName }: Props) {
       label: 'Exam Mode',
       // B7 / B7b (2026-11-28): no mode is printed without a confirmed record,
       // and "from home" only where the confirmed source says so.
-      desc: isExamModeUnknown(u)
+      desc: examLine !== undefined
+        ? examLine
+        : isExamModeUnknown(u)
         ? examUnknownLine(u)
         : isExamFromHome(u)
         ? 'Online proctored examinations from home. No exam centre visit required.'
@@ -41,11 +46,12 @@ export default function SectionExams({ u, program, cleanName }: Props) {
         ? `${cleanName} does not publish the internal and end-semester weighting on its ${program} page. Ask the university for it in writing.`
         : `Internal assessment contributes ${u.assessmentWeighting.internal}% and the end-semester examination ${u.assessmentWeighting.external}%, as the university publishes it.`,
     }] : []),
-    {
+    // BCA (P0, 2 Dec 2026): no university-specific source backs this line.
+    ...(program === 'BCA' ? [] : [{
       icon: Briefcase,
       label: 'Capstone / Project',
       desc: `Final semester includes an industry project or research dissertation. Project topic is chosen by the student with faculty guidance.`,
-    },
+    }]),
   ]
 
   return (

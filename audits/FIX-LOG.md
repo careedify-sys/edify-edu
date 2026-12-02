@@ -1,5 +1,67 @@
 # Fix log
 
+## 2026-12-02 · BCA P0 cleanup: unsourced hirers, MBA roles and copy, exam mode and eligibility on BCA pages (branch claude/bca-enrichment-8ae5aa, local only, not pushed)
+
+- **Why:** audits/bca-inventory-2026-12-02.md (sections 2-4, P0 list) found every BCA hub and spec page printing
+  unsourced or wrong-programme text: "Top Hiring Companies" with an alumni/placement line on 45 records, MBA roles on
+  16, MBA-written u.forWho lists, MBA/MCA spec copy with unsourced statistics (150,000+ cloud deficit, cyber-attack
+  ranking, McKinsey/BCG hiring through the 'data analytics' alias), weekend live sessions in the FAQ and its FAQPage,
+  "recognised for corporate hiring" on 40 hero lines, and a legacy syllabus that dropped semesters 5-6. No BCA page
+  printed eligibility, although 31 profiles hold a sourced value. Rishi's sources-only rule (R1 in
+  audits/bca-decisions-2026-12-02.md): a BCA page prints an exam mode only from a guide with a source; the
+  fact-checkers found "Online" unbacked or wrong for most BCA universities (IGNOU and CSJMU hold exams offline).
+- **What (BCA only; every change branches on program === 'BCA'):**
+  - TopHirers and BeyondAdmissionSection no longer render on BCA hubs (UniProgramBody) or BCA spec pages (UniSpecBody).
+  - SectionPlacements: no roles list and no "roles across management, operations, finance" fallback on BCA.
+  - SectionWhoCanApply gets hideLists on BCA, so u.forWho/u.notFor never render; with no programme eligibility the
+    card drops out and BcaEligibilityBlock takes its place.
+  - Eligibility: new BcaEligibilityBlock (components/BcaGuideSections.tsx) in the admission slot of every BCA hub and
+    spec page: the guide's eligibility, else the profile's programmes.BCA.eligibility with a SourcesNote, else a
+    neutral line ("sets the Class 12 (10+2) requirement ... confirm the stream, subject and minimum-marks rule"), no
+    percentage. The hub FAQ eligibility answer follows the same order (bcaEligibilityAnswer). u.eligibility and the
+    "Any Bachelor's degree with minimum 50%" fallback stay MBA-only. Profile values are checked by
+    validateBcaProfileEligibility: placeholders ("NOT FOUND") and reviewer notes are refused, source must be an
+    official domain. Result: 30 profiles print, 3 refused (Amity and Mohan Babu "NOT FOUND", UPES "(asterisked)").
+  - Exam mode: optional guide section examMode {value, source} (lib/bca-guides.ts, validated like the others, max
+    one sentence and 120 characters). bcaExamLine prints it, else examUnknownLine(u). Used by the hub FAQ, the spec
+    FAQs, SectionClasses, SectionExams, QuickFactsCard (no Exams row without a guide value), ComparisonTable (no
+    "Online Exam" tick on BCA) and SectionAbout (no exam clause on BCA). u.examMode never prints on a BCA page.
+  - Spec copy: lib/content.ts getBcaSpecContent, used by UniSpecBody for BCA instead of getSpecContent/getSpecFallback.
+    Only data science, cloud computing, cybersecurity and artificial intelligence; an alias counts only when the
+    page's spec name carries the subject word (no Full Stack, Software Engineering, Information Systems, Data
+    Analytics or General Management match); keeps the topic list and an overview with no programme name, figure or
+    superlative; drops whyChoose, careers, certifications, companies and salaries; no fallback. MBA entries unchanged.
+    The "Skills You'll Build" heading reads "Topics in {spec}" on BCA.
+  - Hidden template lines on BCA: "Live sessions on weekends, recordings available 24/7" (spec FAQ and FAQPage, now
+    the counsellor line), "recognised for corporate hiring" (UniHero strips the clause), the capstone exam item and
+    the capstone clause in SectionAbout, "Mobile apps available for on-the-go learning", "live sessions start within
+    7 days" (AdmissionSteps uses the existing neutral step). The spec syllabus FAQ no longer lists generic skills as
+    the university's syllabus.
+  - lib/syllabus.ts: BCA legacy MASTER_SYLLABUS rows keep sem5/sem6, rejoin "&amp |" splits, drop "standard ...
+    subjects" filler, and a row with a "Not Mentioned" cell is withheld whole (MMU now shows the request card).
+  - lib/university-profiles.ts: the comment that said the hub prints eligibility from lib/data.ts is corrected.
+  - scripts/check-bca-guides.mjs: 5 injected examMode defects, 6 refused profile eligibility values, 3 accepted
+    controls, exam-line and eligibility-answer helper checks; the plain run reports which profile values print.
+- **Proof:** self-test "71 injected defects caught, 2 warnings raised, 10 reader-safe controls accepted, fee leak
+  blocked, page helpers OK, 6 bad profile eligibility values refused". Build exit 0. Baseline diff (scratchpad
+  diffpages-joined.mjs, which also joins the RSC script-push boundaries that split a chunk hash): 16 of 16 files
+  IDENTICAL for Amity MBA, MUJ MBA, Amity MBA business-analytics, JAIN MBA, JAIN BBA, Amity BBA, MUJ MCA, LPU MCA
+  (html and rsc). The plain normaliser differed only on the Amity and MUJ MBA html, at a page-chunk hash split across
+  two pushes (UniHero is a client component, so its bundle hash changed). A scan of all 199 prerendered BCA pages
+  (visible HTML plus JSON-LD) finds none of the 24 banned strings; the same scan on the 8 pre-change baseline BCA
+  pages hits 17 of them. Eligibility block on 196 of 199 (the other 3 are the mode-unverified Hindustan, Madurai
+  Kamaraj and Mumbai hubs, which render no admission section).
+- **Not done / for Rishi:** H1 wording unchanged by rule: hubs "Online BCA {year}: Fees, Placement, Syllabus &
+  Reviews" (UniHero), spec pages "Online BCA in {spec}: Syllabus, Fees & Career Outcomes {year}"; neither page holds
+  placement data or reviews. Schema unchanged: hubs carry 2 BreadcrumbList plus EducationalOccupationalProgram
+  (bca/page.tsx) and Course (SchemaBlock). Still on BCA pages: the other careerOutcome strings ("builds IT
+  fundamentals for entry-level software careers", "accepted for MCA admission and IT entry-level roles", SRMIST
+  "with a focus on Data Science modules"), the 7 hub content-JSON FAQs (R10), RedFlags/HonestVerdict templates,
+  "No entrance exam required for most programs", the spec FAQ "identical to an on-campus degree", SectionAbout "live
+  and recorded sessions", and the MBA roles/careerOutcome strings inside the UniHero client props in the RSC payload
+  (not visible text; trimming the props would change every MBA page). The topCompanies and roles data in lib/data.ts
+  are untouched; only rendering stopped.
+
 ## 2026-12-02 · BCA guide pipeline: data/bca-guides, BcaGuideSections, check-bca-guides gate (branch claude/bca-enrichment-8ae5aa, local only, not pushed)
 
 - **Why:** the BCA inventory (audits/bca-inventory-2026-12-02.md) found 57 BCA hubs and 142 spec pages that hold

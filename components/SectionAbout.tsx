@@ -137,7 +137,7 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
               <p>{customIntro}</p>
             ) : (
               <p>
-                {cleanName} runs an Online {program} program{debGap ? '' : ` ${basis ? 'under UGC approval as an Institution of Eminence' : 'recognised by UGC DEB'}`}, designed for working professionals and fresh graduates aiming for careers in {isIT ? 'software development, data science, and IT management' : 'business management, finance, and leadership'}. The {yearsText} program is delivered through live and recorded sessions on an online platform{isExamCentre(u) ? ', with end-semester exams taken in person at designated centres' : isExamFromHome(u) ? ', with no mandatory campus visits' : ''}.
+                {cleanName} runs an Online {program} program{debGap ? '' : ` ${basis ? 'under UGC approval as an Institution of Eminence' : 'recognised by UGC DEB'}`}, designed for working professionals and fresh graduates aiming for careers in {isIT ? 'software development, data science, and IT management' : 'business management, finance, and leadership'}. The {yearsText} program is delivered through live and recorded sessions on an online platform{program === 'BCA' ? '' : isExamCentre(u) ? ', with end-semester exams taken in person at designated centres' : isExamFromHome(u) ? ', with no mandatory campus visits' : ''}.
               </p>
             )}
             <p>
@@ -147,7 +147,8 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
             </p>
             {pd.specs && pd.specs.length > 0 && (
               <p>
-                Students choose a specialisation from {formatSpecList(pd.specs, 4)}, completing the program with an industry project or capstone that reflects their chosen track.
+                {/* BCA (P0, 2 Dec 2026): no exam clause above (sources-only exam rule) and no capstone clause here; neither has a BCA source. */}
+                Students choose a specialisation from {formatSpecList(pd.specs, 4)}{program === 'BCA' ? '.' : ', completing the program with an industry project or capstone that reflects their chosen track.'}
               </p>
             )}
           </>

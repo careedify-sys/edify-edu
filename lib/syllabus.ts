@@ -126,7 +126,15 @@ export function getSyllabus(
   // Keys are like 'amity-university-online||MBA'
   const programUpper = program.toUpperCase()
   const master = getMasterSyllabus(uniId, programUpper)
-  if (master) {
+  // BCA (P0, 2 Dec 2026): the legacy BCA rows store sem5/sem6 (this path only
+  // copied sem56, so semesters 5 and 6 vanished), split "&amp;" into fake
+  // subjects ("Object Oriented Concepts &amp | Programming - I"), and carry
+  // placeholders ("Not Mentioned (Standard BCA core subjects)"). BCA only.
+  if (master && programUpper === 'BCA') {
+    const out = bcaLegacySyllabus(master as unknown as Record<string, unknown>)
+    if (out) return out
+    return null
+  } else if (master) {
     const { sem1, sem2, sem3, sem4, sem56, research, capstone } = master as any
     const base: SyllabusData = {}
     if (sem1)     base.sem1     = sem1
@@ -161,6 +169,35 @@ export function getSyllabus(
   }
 
   return null
+}
+
+// BCA legacy rows (MASTER_SYLLABUS): keep semesters 5 and 6, rejoin "&amp |"
+// splits and drop "standard ... subjects" filler. A row with a placeholder cell
+// ("Not Mentioned ...") is withheld whole, as getManifestCoreSyllabus withholds
+// a truncated one: a syllabus with missing semesters reads as complete. Returns
+// null then, so the page shows the request card.
+const BCA_PLACEHOLDER_CELL_RE = /not mentioned/i
+const BCA_FILLER_SUBJECT_RE = /standard .* subjects/i
+function bcaLegacyCell(v: unknown): string | undefined {
+  if (typeof v !== 'string' || !v.trim() || BCA_PLACEHOLDER_CELL_RE.test(v)) return undefined
+  const subjects = v
+    .replace(/\s*&amp;?\s*\|\s*/g, ' & ')
+    .replace(/&amp;/g, '&')
+    .split('|')
+    .map(x => x.trim().replace(/\.$/, ''))
+    .filter(x => x && !BCA_FILLER_SUBJECT_RE.test(x))
+  return subjects.length ? subjects.join(' | ') : undefined
+}
+function bcaLegacySyllabus(m: Record<string, unknown>): SyllabusData | null {
+  if (Object.values(m).some(v => typeof v === 'string' && BCA_PLACEHOLDER_CELL_RE.test(v))) return null
+  const out: SyllabusData = {}
+  for (const k of ['sem1', 'sem2', 'sem3', 'sem4', 'research', 'capstone'] as const) {
+    const c = bcaLegacyCell(m[k])
+    if (c) out[k] = c
+  }
+  const late = [bcaLegacyCell(m.sem56), bcaLegacyCell(m.sem5), bcaLegacyCell(m.sem6)].filter((x): x is string => !!x)
+  if (late.length) out.sem56 = late.join(' | ')
+  return Object.values(out).some(Boolean) ? out : null
 }
 
 /** Convenience check — true if getSyllabus would return non-null data */

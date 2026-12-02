@@ -574,8 +574,13 @@ export function validateUniversityProfile(raw: unknown, expectedId?: string, ctx
       if (bad) problems.push({ path: `${at}.copy`, reason: bad })
       else progCopy = t
     }
-    // eligibility, duration and examMode are not rendered: the hub already
-    // prints them from lib/data.ts, and two sources on one page can disagree.
+    // eligibility, duration and examMode are not resolved here. MBA hubs print
+    // eligibility, duration and exam mode from lib/data.ts, and two sources on
+    // one page can disagree. That is not true for every programme: no BCA
+    // record has a programme eligibility, so BCA pages read
+    // programmes.BCA.eligibility through lib/bca-guides.ts
+    // getBcaProfileEligibility (2 Dec 2026). Profile examMode is never printed:
+    // a BCA exam mode comes only from data/bca-guides/<id>.json.
     if (progCopy || highlights.length || curriculum.length || career.length) {
       programmes[normaliseProgrammeKey(key)] = {
         copy: progCopy, highlights, curriculum, careerSupport: career,

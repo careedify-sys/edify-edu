@@ -36,6 +36,7 @@ import { dirname, join, resolve, sep } from 'node:path'
 import {
   validateBcaGuide, bcaGuideContext, appendBcaGuideFaqs, foldProfileForBcaGuide,
   bcaGuideSpecFor, bcaGuideFaqsForSpec, isAllowedSourceHost,
+  validateBcaProfileEligibility, getBcaProfileEligibility, bcaExamLine, bcaEligibilityAnswer,
 } from '../lib/bca-guides.ts'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -64,6 +65,12 @@ function selfTest() {
 
   const S = 'sections'
   const cases = [
+    // examMode (sources-only exam rule, 2 Dec 2026)
+    ['exam mode with no source', p => { p[S].examMode.source = null }, 'sections.examMode'],
+    ['exam mode on another domain', p => { p[S].examMode.source = 'https://www.examplecolleges.com/jain-bca' }, 'sections.examMode'],
+    ['exam mode filler word', p => { p[S].examMode.value = 'Seamless online exams' }, 'sections.examMode.value'],
+    ['exam mode two sentences', p => { p[S].examMode.value = 'Online exams. Proctored from home.' }, 'sections.examMode.value'],
+    ['exam mode too long', p => { p[S].examMode.value = 'Online proctored examinations taken from home on the learning portal with a webcam and a stable connection for every term end assessment' }, 'sections.examMode.value'],
     // fee
     ['fee with ₹', p => { p[S].overview.text = 'The BCA costs ₹1,35,000 in total.' }, 'sections.overview.text'],
     ['fee word', p => { p[S].eligibility.text = 'Pay the first fee instalment to confirm the seat.' }, 'sections.eligibility.text'],
@@ -203,10 +210,35 @@ function selfTest() {
   if (bcaGuideSpecFor(guide, 'cloud-computing', 'Cloud Computing')?.name !== 'Cloud Computing') { console.error('  bcaGuideSpecFor missed by name'); failed++ }
   const specFaq = clone(); specFaq[S].faqs.push({ q: 'Is Cloud Computing hard?', a: 'Fixture answer.', source: 'https://onlinejain.com/online-bca' })
   if (bcaGuideFaqsForSpec(run(specFaq).guide, 'Computer Science & IT').some(f => /Cloud/.test(f.q))) { console.error('  bcaGuideFaqsForSpec kept another spec\'s FAQ'); failed++ }
+  // BCA page rules: exam line and eligibility answer.
+  const u0 = { id: 'jain-university-online' }
+  if (bcaExamLine(u0, guide) !== 'Fixture exam line: online proctored examinations.') { console.error('  bcaExamLine ignored the guide exam mode'); failed++ }
+  if (/online/i.test(bcaExamLine(u0, null))) { console.error('  bcaExamLine printed a mode without a guide'); failed++ }
+  if (!/^Eligibility as JAIN publishes it: Fixture eligibility line/.test(bcaEligibilityAnswer('jain-university-online', 'JAIN', guide))) { console.error('  bcaEligibilityAnswer ignored the guide eligibility'); failed++ }
+  if (/\d+\s*%/.test(bcaEligibilityAnswer('no-such-university', 'X', null))) { console.error('  neutral eligibility line states a percentage'); failed++ }
+  // Profile programmes.BCA.eligibility (rendered on BCA pages since 2 Dec 2026).
+  const ok = 'https://onlinejain.com/online-bca'
+  const doms = ['onlinejain.com']
+  const eligBad = [
+    ['placeholder NOT FOUND', { value: 'NOT FOUND in page text', source: ok }],
+    ['placeholder not stated', { value: 'Not stated on the BCA page', source: ok }],
+    ['reviewer note', { value: '10+2 with 45% marks* (asterisked)', source: ok }],
+    ['no source', { value: '10+2 from a recognised board', source: null }],
+    ['other domain', { value: '10+2 from a recognised board', source: 'https://www.examplecolleges.com/jain' }],
+    ['fee in eligibility', { value: '10+2 and a fee of ₹5,000', source: ok }],
+  ]
+  for (const [name, raw] of eligBad) {
+    const r = validateBcaProfileEligibility(raw, doms)
+    if (!r || !('problem' in r)) { console.error(`  MISSED profile eligibility ${name}:`, r); failed++ }
+  }
+  for (const v of ['10+2 or equivalent with minimum 45% aggregate (40% SC/ST and OBC)', '10+2 with Mathematics from a recognised board', '12th Pass']) {
+    const r = validateBcaProfileEligibility({ value: v, source: ok }, doms)
+    if (!r || !('value' in r)) { console.error(`  FALSE POSITIVE profile eligibility "${v}":`, r); failed++ }
+  }
   if (!isAllowedSourceHost('ugc.gov.in', []) || isAllowedSourceHost('evilugc.gov.in.example.com', [])) { console.error('  regulator domain rule wrong'); failed++ }
 
   if (failed) { console.error(`check-bca-guides --self-test: ${failed} rule(s) failed`); process.exit(1) }
-  console.log(`check-bca-guides --self-test: ${cases.length + ctxCases.length} injected defects caught, 2 warnings raised, ${controls.length} reader-safe controls accepted, fee leak blocked, page helpers OK, clean fixture passes`)
+  console.log(`check-bca-guides --self-test: ${cases.length + ctxCases.length} injected defects caught, 2 warnings raised, ${controls.length} reader-safe controls accepted, fee leak blocked, page helpers OK, ${eligBad.length} bad profile eligibility values refused, clean fixture passes`)
 }
 
 function readSheet(rel, id) {
@@ -222,9 +254,31 @@ function readSheet(rel, id) {
   return parts.join('\n')
 }
 
+// Profile programmes.BCA.eligibility, which BCA pages print when no guide
+// carries eligibility. A refused value falls back to the neutral line (safe),
+// so this reports rather than blocks; fix the profile to show the value.
+function reportProfileEligibility() {
+  const dir = join(ROOT, 'data', 'university-profiles')
+  if (!existsSync(dir)) return
+  const shown = [], refused = []
+  for (const f of readdirSync(dir).filter(x => x.endsWith('.json'))) {
+    const id = f.replace(/\.json$/, '')
+    let raw
+    try { raw = JSON.parse(readFileSync(join(dir, f), 'utf-8')) } catch { continue }
+    const progs = raw?.programmes ?? {}
+    const key = Object.keys(progs).find(k => k.toLowerCase().replace(/[^a-z0-9]/g, '') === 'bca')
+    if (!key || !progs[key]?.eligibility?.value) continue
+    if (getBcaProfileEligibility(id)) { shown.push(id); continue }
+    const r = validateBcaProfileEligibility(progs[key].eligibility, bcaGuideContext(id).allowedDomains)
+    refused.push(`${id} (${r && 'problem' in r ? r.problem : 'no checkedOn date'})`)
+  }
+  console.log(`check-bca-guides: profile BCA eligibility printed for ${shown.length} universities; ${refused.length} refused (neutral line instead)${refused.length ? ': ' + refused.join('; ') : ''}`)
+}
+
 function main() {
   selfTest()
   if (process.argv.includes('--self-test')) return
+  reportProfileEligibility()
   if (!existsSync(DIR)) { console.log('check-bca-guides: no data/bca-guides/ yet, nothing to check'); return }
   const files = readdirSync(DIR).filter(f => f.endsWith('.json'))
   let bad = 0

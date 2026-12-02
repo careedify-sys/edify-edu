@@ -11,7 +11,11 @@ interface Props {
 }
 
 export default function SectionPlacements({ pd, cleanName, program, deliveryUnconfirmed }: Props) {
-  const hasRoles = pd.roles && pd.roles.length > 0
+  // BCA (P0, 2 Dec 2026): the BCA roles lists are MBA roles on 16 records and
+  // unsourced on the rest, and the fallback line below names management
+  // sectors. Neither renders on a BCA page.
+  const isBca = program === 'BCA'
+  const hasRoles = !isBca && pd.roles && pd.roles.length > 0
 
   return (
     <section className="rounded-xl border border-slate-200 bg-white p-6">
@@ -57,7 +61,7 @@ export default function SectionPlacements({ pd, cleanName, program, deliveryUnco
         </div>
       )}
 
-      {!hasRoles && !pd.avgSalary && (
+      {!isBca && !hasRoles && !pd.avgSalary && (
         <p className="text-sm text-slate-500">
           {cleanName} {program} graduates take on roles across management, operations, finance, and technology sectors. Contact our counsellor for current placement reports specific to this program.
         </p>

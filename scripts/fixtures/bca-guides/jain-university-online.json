@@ -34,6 +34,10 @@
       { "name": "Cloud Computing", "specSlug": null, "text": "Fixture description of the Cloud Computing track.", "source": "https://onlinejain.com/online-bca" },
       { "name": "Fixture Elective Track", "specSlug": null, "text": "Fixture track the university lists that has no page here yet.", "source": "https://onlinejain.com/online-bca", "notOnSite": true }
     ],
+    "examMode": {
+      "value": "Fixture exam line: online proctored examinations",
+      "source": "https://onlinejain.com/online-bca"
+    },
     "eligibility": {
       "text": "Fixture eligibility line: a pass in Class 12 from a recognised board, as the university prints it.",
       "source": "https://onlinejain.com/online-bca"

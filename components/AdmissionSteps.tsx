@@ -25,7 +25,8 @@ export default function AdmissionSteps({ program, eligibility, noPaymentModes, d
   const steps = (noPaymentModes
     ? STEPS.map(s => (s.label === 'Pay Fees' ? { ...s, desc: 'Pay the fee as listed by the university' } : s))
     : STEPS)
-    .map(s => (deliveryUnconfirmed && s.label === 'Attend Class' ? { ...s, desc: 'Confirm the start date and study mode with the university' } : s))
+    // BCA (P0, 2 Dec 2026): "live sessions start within 7 days" has no source.
+    .map(s => ((deliveryUnconfirmed || program === 'BCA') && s.label === 'Attend Class' ? { ...s, desc: 'Confirm the start date and study mode with the university' } : s))
   return (
     <section className="rounded-xl border border-slate-200 bg-white p-6">
       <h2 className="text-lg font-bold text-navy mb-5" style={{ color: '#0B1533' }}>Admission Process</h2>

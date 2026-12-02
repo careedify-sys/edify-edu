@@ -90,10 +90,11 @@ export default function ComparisonTable({ current: u, peers, program, programSlu
                   <td className="px-3 py-2 text-center text-slate-600">{nirfCell(uni, program)}</td>
                 ),
               },
+              // BCA (P0, 2 Dec 2026): no u.examMode verdict on a BCA page (sources-only exam rule).
               {
                 label: 'Online Exam',
                 render: (uni: University) => (
-                  <td className="px-3 py-2 text-center">{cell(!isExamModeUnknown(uni) && (uni.examMode === 'Online' || uni.examMode === 'Assignment-based') ? 'yes' : 'mid')}</td>
+                  <td className="px-3 py-2 text-center">{cell(program !== 'BCA' && !isExamModeUnknown(uni) && (uni.examMode === 'Online' || uni.examMode === 'Assignment-based') ? 'yes' : 'mid')}</td>
                 ),
               },
               {

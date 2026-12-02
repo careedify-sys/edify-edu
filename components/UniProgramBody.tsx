@@ -70,8 +70,8 @@ import { isExamCentre, EXAM_CENTRE_LINE, isExamModeUnknown, examUnknownLine } fr
 import StudentVoices from './StudentVoices'
 import { getStudentVoicesFor } from '@/lib/student-voices'
 // BCA guide (2026-12-02): data/bca-guides/<id>.json, BCA hubs only.
-import { getBcaGuide, foldProfileForBcaGuide, appendBcaGuideFaqs } from '@/lib/bca-guides'
-import BcaGuideSections, { bcaPartsHaveData, type BcaGuidePart } from './BcaGuideSections'
+import { getBcaGuide, foldProfileForBcaGuide, appendBcaGuideFaqs, getBcaProfileEligibility, bcaEligibilityAnswer, bcaExamLine } from '@/lib/bca-guides'
+import BcaGuideSections, { bcaPartsHaveData, BcaEligibilityBlock, type BcaGuidePart } from './BcaGuideSections'
 
 interface Props {
   u: University
@@ -168,6 +168,12 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   // only; hidden in the cases that hide the content JSON (mode-unverified
   // university, programme doubt, delivery unconfirmed). null without a file.
   const bcaGuide = program === 'BCA' && shouldIndexProgramme(u.id, program) && !bodyDebBasis(u.id, program)?.deliveryUnconfirmed ? getBcaGuide(u.id) : null
+  // [BCA page rules] P0 cleanup, 2 Dec 2026 (audits/bca-inventory-2026-12-02.md
+  // sections 2-4, audits/bca-decisions-2026-12-02.md R1/R5). On BCA hubs only:
+  // no TopHirers, Beyond Admission or u.forWho lists; eligibility from the
+  // guide or the profile (never u.eligibility); an exam mode only from the guide.
+  const isBca = program === 'BCA'
+  const bcaExam = isBca ? bcaExamLine(u, bcaGuide) : undefined
   // With a guide, the profile's curriculum notes and career list give way to the
   // guide's learning and careers.support (one fact never shows twice).
   const profProg = foldProfileForBcaGuide(getProgrammeProfile(u.id, program), bcaGuide)
@@ -265,11 +271,13 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
     ...(program === 'MBA'
       ? [{ q: `What is the eligibility for ${program} at ${cleanName}?`,
           a: u.eligibility || `Any Bachelor's degree with minimum 50% aggregate marks. Final year students may apply.` }]
+      : isBca
+        ? [{ q: `What is the eligibility for ${program} at ${cleanName}?`, a: bcaEligibilityAnswer(u.id, cleanName, bcaGuide) }]
       : programmeEligibility(u, program)
         ? [{ q: `What is the eligibility for ${program} at ${cleanName}?`, a: programmeEligibility(u, program)! }]
         : []),
     { q: `What exam mode does ${cleanName} use?`,
-      a: isExamModeUnknown(u) ? examUnknownLine(u) : isExamCentre(u) ? EXAM_CENTRE_LINE : `${u.examMode} examinations.` },
+      a: bcaExam ?? (isExamModeUnknown(u) ? examUnknownLine(u) : isExamCentre(u) ? EXAM_CENTRE_LINE : `${u.examMode} examinations.`) },
     { q: `How long does the ${program} program take at ${cleanName}?`,
       a: `${pd.duration || '2 years'}.` },
     { q: `Can I study ${program} at ${cleanName} while working full-time?`,
@@ -456,7 +464,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               )}
 
               {/* §5 Who Can Apply */}
-              <SectionWhoCanApply u={u} program={program} cleanName={cleanName} hideLists={!!fh} />
+              <SectionWhoCanApply u={u} program={program} cleanName={cleanName} hideLists={!!fh || isBca} />
               {fh && <FirstHandMbaSections fh={fh} part="who" />}
 
               {/* §6 Class Schedule and §7 Exams describe online delivery, so they
@@ -466,8 +474,8 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                 <FirstHandMbaSections fh={fh} part="classes" />
               ) : shouldIndexProgramme(u.id, program) && (
                 <>
-                  <SectionClasses u={u} program={program} cleanName={cleanName} />
-                  <SectionExams u={u} program={program} cleanName={cleanName} />
+                  <SectionClasses u={u} program={program} cleanName={cleanName} examLine={bcaExam} />
+                  <SectionExams u={u} program={program} cleanName={cleanName} examLine={bcaExam} />
                 </>
               )}
 
@@ -531,7 +539,10 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               {/* §13 Admission */}
               {/* [BCA guide slot] eligibility as printed follows the steps. */}
               <div id="admission">
-                {withBca(fh
+                {/* [BCA page rules] every BCA hub gets BcaEligibilityBlock (guide, profile or neutral line). */}
+                {isBca
+                  ? <><AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} deliveryUnconfirmed={modeUnconfirmed} /><BcaEligibilityBlock guide={bcaGuide} profile={getBcaProfileEligibility(u.id)} cleanName={cleanName} /></>
+                  : withBca(fh
                   ? <FirstHandMbaSections fh={fh} part="admission" eligibility={programmeEligibility(u, program)} />
                   : <AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} deliveryUnconfirmed={modeUnconfirmed} />, ['eligibility'])}
               </div>
@@ -561,8 +572,10 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               {/* §14b Beyond Admission and §15 Top Hirers. Hidden on first-hand
                   hubs: Rishi is confirming whether the Beyond Admission service
                   exists, and the hirer lists have no source. */}
-              {!fh && <BeyondAdmissionSection cleanName={cleanName} />}
-              {!fh && <TopHirers pd={pd} program={program} cleanName={cleanName} />}
+              {/* [BCA page rules] neither renders on a BCA hub: the hirer lists and
+                  the alumni/placement line have no source. */}
+              {!fh && !isBca && <BeyondAdmissionSection cleanName={cleanName} />}
+              {!fh && !isBca && <TopHirers pd={pd} program={program} cleanName={cleanName} />}
               {fh && <FirstHandMbaSections fh={fh} part="notice" />}
 
               {/* §16 Reviews. CTA only until first-party rows exist. */}
@@ -669,7 +682,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                   defaultProgram={program}
                 />
                 {coupon && <CouponCard coupon={coupon} universityId={u.id} program={program} universityName={cleanName} />}
-                <QuickFactsCard u={u} pd={pd} program={program} />
+                <QuickFactsCard u={u} pd={pd} program={program} examValue={isBca ? (bcaGuide?.examMode?.value ?? null) : undefined} />
               </div>
             </aside>
           </div>

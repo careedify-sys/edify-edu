@@ -1169,6 +1169,51 @@ export function getSpecContent(spec: string): SpecContent | null {
   }
   return result
 }
+// ── BCA spec pages (P0 cleanup, 2 Dec 2026) ──────────────────────────────────
+// getSpecContent is written for MBA and MCA. On BCA spec pages it printed MBA
+// or MCA copy ("the most in-demand specialisation across both MBA and MCA
+// programs"), MBA analytics hiring claims through the 'data analytics' alias,
+// Cloud Computing text on Full Stack and Software Engineering pages, and
+// unsourced market statistics (audits/bca-inventory-2026-12-02.md, 2B).
+// getBcaSpecContent is the BCA-only lookup. It never falls back:
+// - only four entries are subject areas a BCA shares: data science, cloud
+//   computing, cybersecurity, artificial intelligence;
+// - an alias counts only when the page's own spec name carries that entry's
+//   subject word (no "full stack" -> cloud computing, no "data analytics" ->
+//   business analytics, no general management);
+// - it keeps the topic list (skills) and an overview only when the overview
+//   names no other programme and carries no figure or market superlative.
+//   whyChoose, careers, certifications, companies and salaries are dropped:
+//   none has a source.
+// Returns null when nothing BCA-appropriate is left. MBA, MCA and every other
+// programme still call getSpecContent, unchanged.
+const BCA_SPEC_TARGETS: Record<string, RegExp> = {
+  'data science': /\bdata science\b/,
+  'cloud computing': /\bcloud\b/,
+  'cybersecurity': /\bcyber\s?security\b|\bcyber\b/,
+  'artificial intelligence': /\bartificial intelligence\b|\bai\b|\bmachine learning\b/,
+}
+const BCA_UNSAFE_TEXT_RE = /\b(?:MBA|MCA|BBA|PGDM)\b|\d|\bmost\b|\bhighest\b|\bfastest\b|\bbest\b|\blargest\b|\bdeficit\b|\bmandatory\b|\bundersupplied\b|\bin-demand\b|\bMcKinsey\b|\bBCG\b|\bBain\b|\bDeloitte\b|\bIndia'?s\b/i
+
+export function getBcaSpecContent(spec: string): SpecContent | null {
+  const key = spec.toLowerCase().replace(/[^a-z0-9 &]/g, '').trim()
+  const direct = SPEC_CONTENT[key] ? key : SPEC_CONTENT[key.replace(/ & /g, ' ')] ? key.replace(/ & /g, ' ') : null
+  const target = direct ?? SPEC_ALIASES[key] ?? null
+  if (!target || !(target in BCA_SPEC_TARGETS)) return null
+  if (!direct && !BCA_SPEC_TARGETS[target].test(key)) return null
+  const src = SPEC_CONTENT[target]
+  if (!src) return null
+  const overview = src.overview && !BCA_UNSAFE_TEXT_RE.test(src.overview) ? src.overview : ''
+  const skills = (src.skills ?? []).filter(s => !/\b(?:MBA|MCA|BBA)\b/.test(s))
+  if (!overview && !skills.length) return null
+  return {
+    ...src,
+    overview, skills,
+    whyChoose: [], certifications: [], careerBeginner: [], careerMid: [], careerSenior: [],
+    projectIdeas: [], topCompanies: [], salaryRange: '', salaryGrowth: '', faqs: [],
+  }
+}
+
 export function getProgramContent(program: string): ProgramContent | null {
   return PROGRAM_CONTENT[program] || null
 }
