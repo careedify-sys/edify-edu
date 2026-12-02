@@ -151,6 +151,8 @@
   Q5 says the university offers more than edifyedu.in lists and shows the tracks we hold, and the UniProgramBody
   MBA FAQ lists them "among others". The frozen number is not printed in body copy, because those tracks are not
   listed. Metas are unchanged (still byte-identical to origin/main).
+  The same guard drops "3+ specialisations" from the hub Course schema and SchemaBlock, and the profile
+  Specialisations tile, for the SGT and VGU MBA.
 
 
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
