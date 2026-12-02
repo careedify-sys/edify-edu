@@ -2,6 +2,7 @@ import type { University, ProgramDetail } from '@/lib/data'
 import { Clock, Monitor, Award, BarChart2, GraduationCap, CheckCircle, FileText } from 'lucide-react'
 import { isExamCentre, isExamModeConfirmed } from '@/lib/exam-mode'
 import { bodyDebBasis } from '@/lib/seo/deb-basis'
+import { programmeModeDoubt } from '@/lib/seo/mode-unverified'
 
 interface Props {
   u: University
@@ -26,7 +27,8 @@ export default function QuickFactsCard({ u, pd, program }: Props) {
     ...(u.naac ? [{ icon: Award, label: 'NAAC Grade', value: u.naac }] : []),
     ...((u as any).nirfMgt && (u as any).nirfMgt > 0 && (u as any).nirfMgt < 200 ? [{ icon: BarChart2, label: 'NIRF Management', value: `#${(u as any).nirfMgt}${u.nirfYear ? ` (${u.nirfYear})` : ''}` }] : u.nirf > 0 && u.nirf < 500 ? [{ icon: BarChart2, label: 'NIRF University', value: `#${u.nirf}${u.nirfYear ? ` (${u.nirfYear})` : ''}` }] : []),
     { icon: GraduationCap, label: 'Degree', value: program },
-    { icon: CheckCircle, label: 'Approval', value: basis ? `${basis.badge} (${basis.badgeSub})` : 'UGC DEB' },
+    // MBA C02: a programme-level doubt (Shobhit MBA) does not claim UGC DEB here.
+    { icon: CheckCircle, label: 'Approval', value: !basis?.deliveryUnconfirmed && programmeModeDoubt(u.id, program) ? 'UGC DEB unconfirmed' : basis ? `${basis.badge} (${basis.badgeSub})` : 'UGC DEB' },
   ]
 
   return (

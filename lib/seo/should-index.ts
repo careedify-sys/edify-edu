@@ -50,7 +50,7 @@ export function shouldIndexProgrammeHub(
   // links, /programs/mba lists, hub answers, scripts/prune-noindex-hub-urls.js
   // invariant d) gets the same answer the page's robots tag gives (C03 QA F1).
   return {
-    // shouldIndexProgramme adds the programme-level mode gate (C04) to it.
+    // shouldIndexProgramme adds the programme-level mode gates (C02 Shobhit MBA, C04 JSON) to it.
     shouldIndex: shouldIndexProgramme(u.id, program) && !isMbaDebGated(u.id, program) && (hasContentJson || feeOk),
     hasContentJson,
     feeOk,

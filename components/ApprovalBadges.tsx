@@ -23,6 +23,9 @@ interface ApprovalBadgesProps {
   // When set and the university is in NOT_ON_DEB_REGISTER, the UGC DEB pill is
   // replaced by its recorded basis. Omitted: unchanged behaviour.
   universityId?: string
+  // MBA C02: programme-level DEB doubt (lib/seo/mode-unverified.ts). The UGC DEB
+  // pill then says the entitlement is unconfirmed instead of "Govt Approved".
+  debUnconfirmed?: boolean
   // C03 QA F2: the programme the badges sit beside. An MBA DEB-gated
   // university (lib/seo/mba-deb-gate.ts) shows the gap, not "UGC DEB".
   program?: string
@@ -209,6 +212,7 @@ export default function ApprovalBadges({
   highlight,
   layout = 'row',
   universityId,
+  debUnconfirmed = false,
   program,
 }: ApprovalBadgesProps) {
   const isColumn = layout === 'column'
@@ -251,8 +255,13 @@ export default function ApprovalBadges({
     <div style={container}>
       {/* UGC DEB, unless the university is recorded as not on the DEB register
           (lib/seo/deb-basis.ts), in which case its stated UGC basis shows. */}
-      {basis
-        ? <ApprovalPill def={{ ...ugcDef, key: 'UGC basis', logo: '', name: basis.badge, sub: basis.badgeSub, ...(basis.deliveryUnconfirmed ? { accentColor: '#ef4444' } : {}) }} column={isColumn} {...(basis.deliveryUnconfirmed ? { mark: '!' } : {})} />
+      {basis?.deliveryUnconfirmed
+        // integ merge 2026-12-02: delivery doubt (C04 JSON) wins over C02's entitlement doubt.
+        ? <ApprovalPill def={{ ...ugcDef, key: 'UGC basis', logo: '', name: basis.badge, sub: basis.badgeSub, accentColor: '#ef4444' }} column={isColumn} mark="!" />
+        : debUnconfirmed
+        ? <ApprovalPill def={{ ...ugcDef, sub: 'Entitlement unconfirmed' }} column={isColumn} />
+        : basis
+        ? <ApprovalPill def={{ ...ugcDef, key: 'UGC basis', logo: '', name: basis.badge, sub: basis.badgeSub }} column={isColumn} />
         : <ApprovalPill def={ugcDef} column={isColumn} />}
 
       {/* AICTE — only if explicitly approved (deemed-to-be unis with AICTE oversight) */}

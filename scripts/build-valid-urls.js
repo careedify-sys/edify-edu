@@ -48,6 +48,16 @@ function loadRedirectSourceDenylist() {
 }
 const REDIRECT_SOURCES = loadRedirectSourceDenylist()
 
+// Exact redirect sources from lib/data/redirects.json (spec URLs that 301 away).
+const SPEC_REDIRECT_SOURCES = (() => {
+  try {
+    const r = JSON.parse(fs.readFileSync(path.join(ROOT, 'lib', 'data', 'redirects.json'), 'utf8'))
+    return new Set((r.redirects || []).map(x => x.source))
+  } catch {
+    return new Set()
+  }
+})()
+
 // MBA spec slugs that redirect to canonical shorter slugs (Sprint 4, next.config.js).
 // When the Excel carries a verbose slug, replace it with the canonical target so the
 // sitemap emits only 200-status URLs. Map values are the canonical spec slug.
@@ -213,6 +223,7 @@ let fragmentRowsSkipped = 0
 // ── Build URL sets ────────────────────────────────────────────────────────────
 const uniSlugs      = new Set()
 const uniProgPairs  = new Set()
+const redirectSkippedPairs = new Set() // MBA C02: pairs that lost a row to the redirect-source skip
 const uniSpecTriples = new Set()
 const programs      = new Set()
 const programSpecs  = new Set()
@@ -281,6 +292,16 @@ for (const row of rows) {
     if (program === 'mba' && rawSlug && SPEC_SLUG_CANONICAL[rawSlug]) {
       finalSpecSlug = SPEC_SLUG_CANONICAL[rawSlug]
     }
+    // MBA C02 (2026-11-28): a spec URL that is an exact source in
+    // lib/data/redirects.json was withdrawn (MGU MBA Business Analytics and
+    // Operations, not offered per audits/verify/mahatma-gandhi-university-online-mba-2026-11-28.md).
+    // The Excel still carries the rows, so without this every build re-added
+    // them to the manifest and the resolver accepted a spec the hub no longer lists.
+    if (finalSpecSlug && SPEC_REDIRECT_SOURCES.has(`/universities/${uniSlug}/${program}/${finalSpecSlug}`)) {
+      skipped++
+      redirectSkippedPairs.add(`${uniSlug}|${program}`)
+      continue
+    }
 
     manifest.push({
       university_slug: uniSlug,
@@ -293,6 +314,19 @@ for (const row of rows) {
       uniSpecTriples.add(`${uniSlug}/${program}/${finalSpecSlug}`)
       programSpecs.add(`${program}/${finalSpecSlug}`)
     }
+  }
+}
+
+// MBA C02 merge (2026-12-02): when every spec row of a (university, programme)
+// pair is a redirect source, the skip above left the pair with no manifest row,
+// and scripts/backfill-manifest-from-data.js rebuilds valid-urls.json from the
+// manifest, so the indexable hub dropped out of the sitemap. Bharathidasan MBA
+// hit this once C00 redirected all its MBA spec URLs. Keep one hub-only row
+// (spec_slug ''), the same shape the multi-name-cell repair above writes.
+for (const pair of redirectSkippedPairs) {
+  const [uniSlug, program] = pair.split('|')
+  if (!manifest.some(r => r.university_slug === uniSlug && r.program === program)) {
+    manifest.push({ university_slug: uniSlug, program, spec_slug: '', spec_name: '' })
   }
 }
 

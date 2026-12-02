@@ -1,5 +1,6 @@
 // UniProgramBody.tsx — full 21-section template for uni×program pages (MBA, BBA, BCA, MCA)
 // Server component; embeds client sub-components where needed.
+import { specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import Link from 'next/link'
 import { ChevronRight } from 'lucide-react'
 
@@ -56,7 +57,7 @@ import { UniversityVideo } from './YouTubeVideo'
 import SiblingProgrammes from './SiblingProgrammes'
 import { getSiblingProgrammes, getUniversityOverviewLink, getVerifyPage, resolveSpecHref } from '@/lib/seo/safe-internal-links'
 import { feeSentence, emiSentence, programmeEmiFrom, NO_PROGRAMME_EMI, programmeEligibility } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity, shouldIndexProgramme } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, shouldIndexProgramme, programmeModeDoubt, programmeDoubtFaqs } from '@/lib/seo/mode-unverified'
 import ProgrammeModeNotice from './ProgrammeModeNotice'
 import { resolveFirstHand, fillFeeTokens } from '@/lib/first-hand'
 import FirstHandMbaSections from './FirstHandMbaSections'
@@ -209,14 +210,17 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
         ? `${bodyDebBasis(u.id, program)!.sentence} Confirm in writing that the ${program} meets the recognition your employer or recruiter asks for.`
         : `Yes. ${cleanName} is UGC-DEB approved. UGC-DEB approved online degrees are recognised as equivalent to on-campus degrees for higher education and government recruitment.` },
     ...(specs.length ? [{ q: `What specialisations does ${cleanName} offer in ${program}?`,
-      // C01 QA round 3: a partial MBA list (lib/seo/meta-freeze.ts) prints no count.
-      a: program === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined
+      // MBA C02 F1: where our list is shorter than the university's, print no count.
+      a: specCountBelowOfficial(u.id, program)
+        ? `Specialisations with a page on edifyedu.in: ${formatSpecList(specs)}. ${cleanName} lists more, so confirm the current list with the university.`
+        // C01 QA round 3: a partial MBA list (lib/seo/meta-freeze.ts) prints no count.
+        : program === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined
         ? `${formatSpecList(specs)}, among others. edifyedu.in does not list every track, so confirm the full list with our counsellor.`
         // C00 QA N1 follow-up (integ 2026-12-02): a frozen head count above the
         // held list (Sharda 6, portal 7, held 5) is stated as a floor, as in q5.
         : program === 'MBA' && (frozenMbaSpecCount(u.id) ?? 0) > specs.length
         ? `At least ${frozenMbaSpecCount(u.id)}. edifyedu.in holds these: ${formatSpecList(specs)}. Confirm the full list with our counsellor.`
-        : `${specs.length} specialisations: ${formatSpecList(specs)}.` }] : []),
+        : `${specs.length} specialisation${specs.length === 1 ? '' : 's'}: ${formatSpecList(specs)}.` }] : []),
     { q: `Is ${cleanName} NAAC accredited?`,
       a: u.naac ? `Yes. ${cleanName} holds NAAC ${u.naac} accreditation${nirfSuffix}.` : `${cleanName} is UGC-DEB entitled for online delivery. No NAAC grade is published on this page yet, so confirm the current grade at naac.gov.in.` },
     // B3 batch 2: non-MBA pages printed the MBA rule (u.eligibility). They now
@@ -243,7 +247,9 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   // degree, an exam mode and a specialisation list, and it also feeds the
   // FAQPage JSON-LD, so a wrong answer here becomes structured data. Replace the
   // whole set. See MODE_UNVERIFIED_UNIS in lib/seo/should-index.ts.
-  const faqs: { q: string; a: string }[] = shouldIndexUniversity(u.id) ? templateFaqs : [
+  // MBA C02: a programme-level doubt (Shobhit MBA) gets its own set.
+  const progDoubt = shouldIndexUniversity(u.id) ? programmeModeDoubt(u.id, program) : null
+  const faqs: { q: string; a: string }[] = progDoubt ? programmeDoubtFaqs(cleanName, program, progDoubt) : shouldIndexUniversity(u.id) ? templateFaqs : [
     { q: `Does ${cleanName} offer an online ${program}?`,
       a: `edifyedu.in cannot confirm that it does. The UGC DEB programme register does not list ${cleanName}, and the university advertises on-campus programmes only on its own website. Contact the university directly and check deb.ugc.ac.in.` },
     { q: `Why does ${cleanName} appear in the UGC list of August 2026?`,
@@ -348,7 +354,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               {/* §3 Approvals */}
               <div className="rounded-xl border border-slate-200 bg-white p-5">
                 <ApprovalBadges
-                  approvals={u.approvals} universityId={u.id} program={program}
+                  approvals={u.approvals} universityId={u.id} program={program} debUnconfirmed={!!progDoubt}
                   naac={u.naac}
                   nirf={u.nirf}
                   nirfMgt={u.nirfMgt}

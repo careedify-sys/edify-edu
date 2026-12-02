@@ -1,5 +1,28 @@
 # Fix log
 
+## 2026-12-02 · Merge integ 09a07cc9 (C02) into fix/integ-mode-gate-copy (branch not pushed)
+
+- **Why:** QA passed items 1 to 5 on 21f4164f and failed item 6: the branch did not merge cleanly with integ/2026-11-28
+  at 09a07cc9, which carries C02 (Shobhit MBA entitlement doubt, DBU spec floor, C01 partial counts). Nine files
+  conflicted. QA set how each conflict resolves; this entry records it.
+- **What:** lib/seo/mode-unverified.ts keeps both lists with a comment: C02 `MODE_UNVERIFIED_PROGRAMMES` is an
+  entitlement doubt (Shobhit, "UGC DEB entitlement unconfirmed"), the C04 JSON is a delivery doubt (DBAOU, Devi
+  Ahilya, "Delivery mode unconfirmed"). When both apply, delivery wins. UniHero, QuickFactsCard and ApprovalBadges keep
+  both gates in that order; ApprovalBadges keeps C02's `debUnconfirmed` pill, an optional `program` prop and the "!"
+  mark. Spec counts keep C02 precedence: DBU floor, then C01 partial, then C00 Sharda freeze, then the live list. The
+  UniProgramBody FAQ runs C02 floor, Sharda floor, then C02 singular/plural. C02's schema descriptions are wrapped in
+  `closeSchemaSentence` so none ends in "..". SectionAbout imports the union. FIX-LOG and QUESTIONS are unions with no
+  colliding ids; Q-IG4 (Sharda track names, 4 of 5 DIFFER on sheet row 12) and Q-IG5 (Sharda "6 specialisations" vs
+  portal 7) added, copy unchanged.
+- **Proof:** fresh `npm run build` of the merge and of 09a07cc9 (scratchpad integ-c02-base), both exit 0. Prerender
+  diff 2265/2265 pages: 12 change (the lpu-vs-chandigarh blog; Devi Ahilya and DBAOU MBA hubs and 3 spec pages each;
+  SGT, VGU and Sharda MBA hubs), 0 head changes, 0 pages added or removed. Live diff of 2,996 URLs: 0 status changes,
+  same 12 pages. The 8 gated pages are noindex,follow with no approval or online-delivery claim and no tick. Shobhit
+  MBA hub and 3 specs unchanged vs 09a07cc9, no DEB approval claim. DBU 6 (LD "6+"), SGT and VGU no count, Sharda 6 /
+  "At least 6", all as at 09a07cc9. /fees shows 125 and 61.
+- **Left open:** Shobhit's red flags still carry the generic line "an online UGC-DEB approved MBA is valid", as at
+  09a07cc9. It is not a claim about Shobhit; changing it is outside this merge.
+
 ## 2026-12-02 · Mode gate round 2: red flags, placements, ABC block, badge mark, Sharda FAQ count; C00 verify sheets (branch fix/integ-mode-gate-copy, not pushed)
 
 - **Why:** QA on e24154e0 (audits/qa/2026-12-02-integ-mode-gate-copy.md) failed item 1. The 8 gated MBA pages (DBAOU and
@@ -80,6 +103,147 @@
   "recognised by UGC DEB", 0 "is UGC-DEB approved", 0 live-session lines; status note present once; titles identical.
   /fees still "125 Universities Compared" and "published total fee for 59".
 
+## 2026-12-02 · MBA C02 QA R1 and merge onto integ 2efbd3fa (branch fix/mba-facts-c02, not pushed)
+
+- **R1 (audits/qa/2026-12-02-mba-facts-c02-premerge-rerun.md):** the DBU MBA hub QuickAnswers said "It offers 1
+  specialisations" (q2 lead, also in the FAQPage JSON-LD) and "Against: 1 specialisations, a narrow choice". dbuonline.in
+  lists 7. DBU now sits in C01's META_MBA_SPEC_COUNT (lib/seo/meta-freeze.ts) at 2, the count main printed, so
+  isPartialSpecList drops the count and the con from q2 and switches q5 to the partial-list wording. Built HTML: 0 hits
+  for "1 specialisation" or "narrow choice" in text or JSON-LD. The hub head ("2+") and profile head ("6+") match integ.
+- **Why the floor file stays:** step 3 allowed retiring lib/seo/spec-count-floor.ts only if C01's helpers gave identical
+  output apart from R1. They do not. C01 drops the count from the Program/Course JSON-LD, where main prints "2+", and
+  prints "Partial list" labels where C02 prints "n/a" or no count. So every line two chunks share checks in this order:
+  the C02 floor (DBU), then the C01 partial list (SGT, VGU), then the C00 head freeze (Sharda), then the live list. The
+  shared lines are the hub Program JSON-LD, SchemaBlock, UniHero, the UniProgramBody FAQ, CompareClient,
+  ProgramPageClient and ProgrammeComparisonTable. The built pages show DBU's /programs/mba row as "n/a" and VGU's as
+  "Partial list". Heads match integ on all 20 SGT, VGU, Sharda and DBU profile, hub and spec pages. Sharda's text and
+  JSON-LD counts also match integ.
+- **Merges:** integ 7058a96 (C01, C03), 27693c02 (city-state ratchet, nothing new) and 2efbd3fa (C00). They follow the
+  QA notes:
+  - One programme gate. shouldIndexUniversity(id, program) carries the C02 Shobhit doubt. shouldIndexProgramme adds the
+    C04 JSON. The hub decision and robots lines add C03's isMbaDebGated.
+  - app/sitemap.ts keeps the Shobhit exclusion beside C04's and C03's.
+  - The Shobhit hub keeps its breadcrumb JSON-LD and drops only the programme schema.
+  - /fees uses C05's pricedHead/publishedHead with TITLE_COUNT = max(pricedHead, 125).
+  - Fee tokens apply MBA_HEAD_FROZEN_FEELESS first, then mbaHeadFeeToken.
+  - redirects.json keeps both sides, with no duplicate sources.
+- **Bharathidasan MBA dropped out of the sitemap in the merge, and that is fixed.** C00 redirects every Bharathidasan
+  MBA spec URL. C02's redirect-source skip in scripts/build-valid-urls.js then left the pair with no manifest row.
+  backfill-manifest-from-data.js rebuilds valid-urls.json from the manifest, so the indexable hub vanished. The skip now
+  keeps one hub-only row (spec_slug '', the same shape the multi-name-cell repair writes) for a pair it would otherwise
+  empty. valid-urls.json now equals integ's. The sitemap differs from integ only by Shobhit MBA (2,258 vs 2,259).
+- **/fees:** the title is "125 Universities Compared". The meta says "published total fee for 61". That is integ's
+  frozen 59 plus MGU (Rs 1,00,000) and ADBU (Rs 96,000), which C02 gives printed totals; both read "On request" on integ.
+  The body says 62: C05's head view freezes one row, the same gap QA saw.
+- **21 posts dated 2026-12-02:** check-blog-updated-at compares with HEAD only. Integ had edited these posts on 28 Nov,
+  when they were already dated 2026-11-28. Accepted by the coordinator; the gate is unchanged.
+- **Gates:** fee-baseline 197, blog-fees 1672, em-dash 224, city-state 26. None rose. `npm run build` exits 0.
+
+- **QA fixes (2026-12-02, audits/qa/2026-11-28-mba-facts-c02-premerge.md):**
+  - F1, DBU spec counts. dbuonline.in lists 7 MBA specialisations; removing General Management left 1 in our data, and the
+    other six wait for Q-C02-7 (content freeze). New lib/seo/spec-count-floor.ts holds the heads at their old counts,
+    which stay true (hub "2+", profile "6+", program JSON-LD "2+"), like SPEC_TITLE_COUNT_FLOOR. Body copy prints no
+    count below the official one for a floored programme: the hero eyebrow and fallback sub, the hub FAQ (now "Specialisations
+    with a page on edifyedu.in ... lists more"), the profile stat tile, the programme comparison table, the /programs list
+    and /compare. The eyebrow and FAQ now say "1 Specialisation" in the singular for every university. Remove the entry when
+    Q-C02-7 adds the specs.
+  - F2, MGU and ADBU JSONs still said "talk to our counsellor for the current fee" / "does not yet hold a verified fee"
+    beside a shown fee. tldr, about, fees.body, red flags and the fee FAQs now state the printed totals with the indicative
+    note; ADBU describes its three printed options and sums nothing; MGU FAQ 9 says both list 3 specialisations (it said
+    MGU offers more), its admission step says 3 tracks (said 5), and its tldr/about say NAAC A++ as lib/data.ts and the
+    hero do (said A). Gated fields carry only figures getExactFee returns. A sweep of all 60 MBA hub JSONs for fee-less
+    wording beside a shown fee (detector proven on the old MGU file, 2 hits) finds only DY Patil and NIU, which state
+    their fee and then say to confirm it, so they are left.
+  - F3, integ C4 counts a labelled fee with only list + listLabel as "not a total". MGU, ADBU and KUK print a programme
+    total, so each breakdown now carries that total as its single mode. Display and head tokens are unchanged.
+  - N1, the Tamil Nadu post no longer credits Vels with an unsourced range ("Vels lists ₹35K to ₹1.4L" removed).
+- **Five fees held (Q-C02-8, coordinator decision, same as C01 and C03):** setting AMET, JMI, JSS, Karunya and Lucknow
+  MBA to "Not published" took check-fee-baseline from 205 to 208 (MGU and ADBU leave rule 4a, -2; the five enter rule 4c,
+  +5). The gate forbids a rise and the baseline may not be raised, so their feeMin/feeMax, MBA pd.fees and mirrors are
+  restored byte-identical to main, with a comment saying the portal prints only per-period figures (or nothing, or a
+  conflicting header). Holding is the status quo, not a new publication; removal waits for Rishi. Their hubs keep their
+  main index state. The baseline falls 205 to 203 (MGU and ADBU).
+- **Why:** the 19 fact-checker sheets audits/verify/{id}-mba-2026-11-28.md found online MBA facts on our pages that the
+  universities do not print: totals that are our own sums or placeholders, eligibility percentages no portal states,
+  specialisations not offered, a wrong exam mode, and one MBA with no current UGC-DEB row. Only rows with status FOUND
+  and verdict DIFFERS or MISSING were applied. Rishi's 28 Nov majors rule (VIT, Bharati Vidyapeeth, Alliance in this
+  chunk) overrides the brief for their fees.
+- **Fees set (published totals, with feeBreakdown source and feePlans rows as printed):**
+  - MGU: Rs 1,00,000 total fee, Rs 25,000 per semester (cdoe.mgu.ac.in), application and exam extras.
+  - ADBU: Rs 96,000 total programme fee, full payment. The Rs 48,850 per year and Rs 25,275 per semester figures are
+    instalment plans, so they sit in feePlans only, not feeBreakdown modes (modes feed ranges as totals).
+  - Kurukshetra: Rs 1,02,000 lumpsum label and Rs 25,500 per semester (no total on the semester row), re-appear fee.
+  - DBU: feePlans Rs 1,20,000 and the Rs 30,000 x 4 semester row DBU prints, plus Rs 1,500 exam fee per semester.
+- **Fees with no portal total, HELD (see the first bullet):** Karunya Rs 1,40,000 (prints Rs 35,000 per semester
+  only), JMI Rs 50K (prints Rs 35,000 a year plus Rs 1,500), Lucknow Rs 80K (prints Rs 25,000 per semester), JSS
+  Rs 1L-2L (prints INR 1,00,000 per year), AMET Rs 2L (prints no fee). Q-C02-1. The 60000/200000 placeholder pair is removed
+  from DBU and SPPU (feeMin/feeMax 0), which changes no suppression count and no index state.
+- **SPPU held:** its Rs 1,60,880 matches nothing in order PGS/2835 (Sem-I Rs 40,600, Part-II Rs 39,600), but
+  sppu-online-mba-review says Rishi confirmed Rs 40,220 per semester on 24 Aug and its seoTitle quotes Rs 1.61L.
+  Removing it would either change a title or leave the review contradicting the data. pd.fees kept; Q-C02-3.
+- **Index state (hub diff):** MGU and ADBU now show an exact fee. Shobhit MBA went NOINDEX through the new programme
+  gate (below). No other hub of the 537 changed.
+- **Head freeze:** the MBA hub and MBA spec heads are fee-led, so the fee fixes would have rewritten 2 heads.
+  lib/seo/mba-fee-title-freeze.ts keeps the old token (MGU and ADBU fee-less) until Rishi answers Q-C02-2,
+  mirroring the BBA freeze. The same token feeds the university profile head. Two count-led titles are held too: /fees keeps "125 Universities Compared"
+  (Math.max with priced.length, which fell to 123; the table compares every row) and
+  /programs/mba/specializations/business-analytics keeps "31+" (a floor; VIT offers it per its sheet, Q-C02-7).
+- **Meta changes left in (truthful counts, listed for QA):** MGU hub and profile spec count (5+ to 3+, and the
+  profile drops "5+ specialisations"), DBU hub and profile (2+ to 1+, 6+ to 5+), /fees "published total fee for"
+  61 to 63. Freezing them would keep a false count. Shobhit MBA hub and spec pages get the "cannot confirm" meta
+  (noindex now).
+- **Manifest regeneration:** prebuild rebuilds programs-manifest.json from the Excel, which still lists MGU MBA
+  Business Analytics and Operations. scripts/build-valid-urls.js now skips any spec row whose URL is an exact source in
+  lib/data/redirects.json, so a withdrawn spec stays out after every build (only those 2 rows matched today).
+- **Eligibility as printed:** DBU 45%, JIIT 40% aggregate with all subjects cleared, JSS profession-specific, AMET
+  as printed, and Kurukshetra and ADBU with no minimum percentage published (pct 0, the Galgotias pattern). The ADBU, JIIT and
+  Kurukshetra hub JSONs said 50% and were corrected.
+- **Exam mode:** Lucknow examMode 'Exam Centre' and added to CONFIRMED_EXAM_MODE (campus, pen and paper), so it takes
+  the centre tier. Tagline and forWho no longer say "dual specialisation".
+- **Specialisations:** MGU keeps HRM, Marketing and Finance (Business Analytics and Operations Management removed);
+  DBU drops General Management. The MGU hub JSON said 5 specialisations in 9 places; now 3. Manifest rows removed, spec
+  allowlist and canonical map rebuilt, and the 12 spec URLs that left the allowlist (10 MGU incl. aliases, 2 DBU)
+  301 to their MBA hub in lib/data/redirects.json, as MUJ/MAHE MSc did. No URL was deleted without a redirect.
+  Missing specs listed in Q-C02-7 (VIT, Karunya, DBU, GNDU); no pages created (content freeze).
+- **Shobhit MBA:** the DEB register has no Online MBA row for 2025-26 or 2026-27. lib/seo/mode-unverified.ts gains
+  MODE_UNVERIFIED_PROGRAMMES ('shobhit-university-online|MBA'): shouldIndexUniversity(id, program) is false for that
+  programme only. Call sites that state entitlement pass the programme (hub and spec robots and description,
+  programme JSON-LD, Course JSON-LD, hero eyebrow and sub and DEB line, About section, FAQs, class and exam sections,
+  the UGC DEB badge ("Entitlement unconfirmed"), the Quick Facts approval row, the sample-certificate equivalence line,
+  sitemap). Title and onlinePrefix sites do not, so no title changes and the university profile is untouched. The
+  wording says "cannot confirm", not "closed", because a missing DEB row has several meanings. Q-C02-5.
+- **officialUrl:** MGU cdoe.mgu.ac.in, VIT vitonline.in, Karunya kcode.karunya.edu, JMI admission.jmi.ac.in, ADBU
+  dbuniversity.ac.in/dbucdoe, Lucknow luonlineeducation.in, AMET ametuniv.ac.in/odl-programs, GNDU gndu-online.in
+  (each linked from or on the university's own domain). Not set: SPPU (sppuef.in lists no PG programme), SRM Sikkim
+  (srmus.ac.in does not link onlinesrm.in, Q-C02-6), Kurukshetra (no MBA-specific portal row FOUND).
+- **NAAC:** SRM Sikkim A+ added to data/naac-verified.json with validTill null (NAAC Sl 353, U-0764, "SHRI RAMASAMY
+  MEMORIAL UNIVERSITY SIKKIM", cycle 1, CGPA 3.26, declared 22-09-2023). It was wrongly NOT LISTED in
+  audits/naac-audit-2026-11-19.md because that search used "SRM University Sikkim"; removed from Q42 there and in
+  QUESTIONS. No end date computed.
+- **Blogs:** the blog fee ratchet showed 5 posts gaining unverified figures once those fees left lib/data.ts. The
+  false figures were removed, not allowlisted: online-mba-uttar-pradesh-2026 (Lucknow Rs 80K, "dual specialisation"),
+  online-mba-tamil-nadu-2026 (Karunya, AMET), online-mba-karnataka-2026 (JSS), online-mba-northeast-india-2026 (ADBU
+  placeholder replaced by Rs 96,000). updatedAt bumped. Baseline went down 1771 to 1762.
+- **Mirrors:** lib/data-slim.ts and data/fees-hub-data.json updated for the 9 changed feeMin/feeMax; llms.txt checked.
+- **Deferred:** SASTRA, Ganpat (BLOCKED sheets) and Shobhit beyond the DEB point: no change. VIT fee, EMI and
+  Business Analytics; BVP Rs 1,76,000 and backlog fee: majors rule, not applied. GNDU fee (sheet NOT FOUND) unchanged.
+  JMI specialisations (row NOT FOUND) unchanged. SRM Sikkim EMI Rs 4,584 not set (emiFrom is 0, no sourced field).
+  NIRF: no changes. The UP blog still says all 14 UP universities are UGC-DEB entitled, which includes Shobhit; listed
+  for the Shobhit answer (Q-C02-5) rather than rewritten here.
+
+### Major-university fee differences (not applied)
+
+| University | Field | lib/data.ts | Portal | URL |
+|---|---|---|---|---|
+| VIT | MBA programme fee | Rs 1,60,000 | "PROGRAMME FEE ₹1,80,000"; application fee Rs 1,200; Rs 10,000 at registration | https://registration.vitonline.in/master_of_business_administration |
+| VIT | Re-examination fee | not shown | INR 1,000 per course (FAQ) | same |
+| VIT | EMI | emiFrom unchanged | no monthly figure printed | same |
+| Bharati Vidyapeeth | MBA fee | Rs 1,78,000 (Rishi-confirmed 13 Nov) | "Program Fees (Tuition + Exam fees)" Rs 1,76,000 | https://bharatividyapeethonline.com/courses/mba/ |
+| Bharati Vidyapeeth | Backlog exam fee | not shown | Rs 400 per subject, charged separately | same |
+| Bharati Vidyapeeth | EMI | emiFrom unchanged | no EMI figure printed | same |
+| Alliance | none | | no fee difference in the sheet | |
+
+A Rs 400 BVP backlog row added to feePlans earlier in this branch was reverted under the rule.
 ## 2026-12-02 · Merge C01 (f90272d) into integ/2026-11-28 (local, not pushed)
 
 - **Why one mode gate:** C01 shipped its own programme gate (MODE_UNVERIFIED_PROGRAMMES in lib/seo/mode-unverified.ts) for

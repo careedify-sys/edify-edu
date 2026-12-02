@@ -1,5 +1,6 @@
 'use client'
 
+import { specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import { getSortRank } from '@/lib/data-slim'
 import { isPartialMbaSpecList } from '@/lib/seo/meta-freeze'
 import { useState, useEffect, useRef, Suspense } from 'react'
@@ -654,7 +655,7 @@ function UniCard({
         )}
         {specs.length > 0 && (
           <div className="px-4 py-3">
-            <span className="text-[11px] font-semibold text-slate-500 uppercase tracking-wider block mb-2">{isPartialMbaSpecList(u.id, program) ? 'Specialisations (partial list)' : `${specs.length} Specialisations`}</span>
+            <span className="text-[11px] font-semibold text-slate-500 uppercase tracking-wider block mb-2">{specCountBelowOfficial(u.id, program) ? 'Specialisations' : isPartialMbaSpecList(u.id, program) ? 'Specialisations (partial list)' : `${specs.length} Specialisations`}</span>
             <div className="flex flex-wrap gap-1">
               {specs.slice(0, 5).map(s => (
                 <span key={getSpecName(s)} className="px-2 py-1 rounded-md text-[11px] bg-slate-50 border border-slate-200 text-slate-700">{getSpecName(s)}</span>
@@ -821,7 +822,7 @@ function CompareContent() {
     if (!specs.length) return <span className="text-slate-400 text-xs">—</span>
     return (
       <div className="flex flex-col items-center gap-2">
-        {!isPartialMbaSpecList(u.id, program) && <span className="text-lg font-bold text-slate-700">{specs.length}</span>}
+        {!specCountBelowOfficial(u.id, program) && !isPartialMbaSpecList(u.id, program) && <span className="text-lg font-bold text-slate-700">{specs.length}</span>}
         <div className="flex flex-wrap justify-center gap-1">
           {specs.slice(0, 3).map(s => (
             <span key={getSpecName(s)} className="px-1.5 py-0.5 rounded text-[10px] bg-slate-100 text-slate-700">{getSpecName(s)}</span>

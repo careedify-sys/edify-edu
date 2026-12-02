@@ -1,5 +1,6 @@
 'use client'
 
+import { specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import Image from 'next/image'
 import { isPartialMbaSpecList } from '@/lib/seo/meta-freeze'
 import type { University, ProgramDetail, Program } from '@/lib/data'
@@ -8,7 +9,7 @@ import { getExactFee, formatExactFeeShort, formatExactFeeDetail, isLabelledFee, 
 import { TrendingUp } from 'lucide-react'
 import LOGOS_MANIFEST from '@/lib/data/logos-manifest.json'
 import RankingBadge from './RankingBadge'
-import { shouldIndexUniversity } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, programmeModeDoubt } from '@/lib/seo/mode-unverified'
 import { bodyDebBasis } from '@/lib/seo/deb-basis'
 import { programmeEligibility } from '@/lib/seo/display-guards'
 import { feeCheckedLine, debSessionLine } from '@/lib/provenance'
@@ -46,6 +47,11 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
   // word "Online" from the H1 and the approval claim from the eyebrow.
   // See lib/seo/mode-unverified.ts.
   const modeVerified = shouldIndexUniversity(u.id)
+  // MBA C02: a programme-level doubt (MODE_UNVERIFIED_PROGRAMMES, Shobhit MBA)
+  // removes the approval claim from the eyebrow, sub and DEB line only. The H1
+  // keeps the university-level gate so no heading text changes.
+  const doubt = programmeModeDoubt(u.id, program)
+  const claimOk = modeVerified && !doubt
 
   const onlinePrefix = modeVerified
     ? h1Name ?? (nameEndsOnline ? cleanName : cleanName + ' Online')
@@ -67,20 +73,27 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
   const debGap = mbaDebGap(u.id, program)
   // integ QA 2026-12-02: a programme in lib/data/mode-unverified-programmes.json
   // (DBAOU, Devi Ahilya MBA) keeps its H1, which C04 froze with the title, but
-  // the eyebrow and sub line make no approval or online-delivery claim.
+  // the eyebrow and sub line make no approval or online-delivery claim. Delivery
+  // doubt wins over C02's entitlement doubt when both apply (lib/seo/mode-unverified.ts).
   const deliveryUnconfirmed = !modeVerified || !!basis?.deliveryUnconfirmed
-  const approvalSuffix = deliveryUnconfirmed ? ' · Delivery mode unconfirmed' : debGap ? ' · UGC-DEB entitlement not found' : basis ? ` · ${basis.badge} (${basis.badgeSub})` : ' · UGC DEB Approved'
+  const approvalSuffix = deliveryUnconfirmed ? ' · Delivery mode unconfirmed' : doubt ? ' · UGC DEB entitlement unconfirmed' : debGap ? ' · UGC-DEB entitlement not found' : basis ? ` · ${basis.badge} (${basis.badgeSub})` : ' · UGC DEB Approved'
+  // MBA C02 F1 and C01: no count below the university's own count; singular for one.
+  const showSpecCount = specs.length > 0 && !specCountBelowOfficial(u.id, program) && !isPartialMbaSpecList(u.id, program)
+  // C00: Sharda keeps its pre-C00 count (lib/seo/spec-count-head-freeze.ts).
+  const specCountShown = (program === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? specs.length
   const eyebrow = spec
     ? `${level} · ${pd.duration || '2 Years'}${approvalSuffix}`
-    : `${level} · ${specs.length > 0 && !isPartialMbaSpecList(u.id, program) ? `${(program === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? specs.length} Specialisations · ` : ''}${pd.duration || '2 Years'}${approvalSuffix}`
+    : `${level} · ${showSpecCount ? `${specCountShown} Specialisation${specCountShown === 1 ? '' : 's'} · ` : ''}${pd.duration || '2 Years'}${approvalSuffix}`
 
   const sub = !modeVerified
     ? `edifyedu.in cannot confirm that ${cleanName} runs this programme online. Check deb.ugc.ac.in and contact the university directly.`
     : deliveryUnconfirmed
     ? `edifyedu.in cannot confirm that ${cleanName} runs this ${program} online. Talk to our counsellor before you apply.`
+    : doubt
+    ? `edifyedu.in cannot confirm that ${cleanName} holds UGC-DEB entitlement for this ${program} this session. ${doubt.register} Check deb.ugc.ac.in and contact the university directly.`
     : spec
     ? `${program} with ${spec} specialisation from ${cleanName}. ${basis ? basis.metaSentence : 'UGC DEB approved.'}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}`
-    : (cleanCareerOutcome(pd.careerOutcome || '') || `Advance your career with an Online ${program} from ${cleanName}. ${specs.length > 0 && !isPartialMbaSpecList(u.id, program) ? `Choose from ${specs.length}+ industry-relevant specialisations. ` : ''}Study while working.`)
+    : (cleanCareerOutcome(pd.careerOutcome || '') || `Advance your career with an Online ${program} from ${cleanName}. ${showSpecCount ? `Choose from ${specs.length}+ industry-relevant specialisations. ` : ''}Study while working.`)
 
   // MBA reads u.eligibility, the string the body and FAQ print, so the tile
   // cannot disagree with them (Amity said "Grad + 50%" here and 40% below).
@@ -140,7 +153,7 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
   // page can print a track fee, which provenance.fee does not cover.
   const feeChecked = !spec && feeValue !== FEE_COUNSELLOR_LINE ? feeCheckedLine(u, program) : null
   // B1: DEB session beside the approval, only where the eyebrow claims it.
-  const debLine = modeVerified && !basis ? debSessionLine(u, program) : null
+  const debLine = claimOk && !basis ? debSessionLine(u, program) : null
   // B4: answer-first rows (fee, eligibility, exam mode, each dated) on the MBA
   // hub of the ten queue universities. Spec pages are out of scope.
   const answerFirst = spec ? null : answerFirstRows(u, program)

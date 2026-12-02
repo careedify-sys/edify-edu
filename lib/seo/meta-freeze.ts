@@ -14,6 +14,14 @@
 export const META_MBA_SPEC_COUNT: Record<string, number> = {
   'sgt-university-online': 8,
   'vivekananda-global-university-online': 6,
+  // MBA C02 QA R1 (2026-12-02): dbuonline.in lists 7 online MBA specialisations
+  // (audits/verify/desh-bhagat-university-online-mba-2026-11-28.md); our data
+  // holds 1 after General Management went. 2 is the count origin/main printed in
+  // the hub meta (profile total 2 + 4 = 6), so both metas stay byte-identical.
+  // This also drops the count and the "narrow choice" con from the hub
+  // QuickAnswers (q2, q5). lib/seo/spec-count-floor.ts still holds the Program
+  // and Course JSON-LD "2+" and the C02 body wording for DBU.
+  'desh-bhagat-university-online': 2,
 }
 
 // Profile metas that must stay byte-identical to origin/main, so the

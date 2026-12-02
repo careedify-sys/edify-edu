@@ -109,6 +109,12 @@ const publishedHead = feesData.filter(row => {
   return false
 }).length
 
+// MBA C02 (2026-11-28): title freeze. Removing the 60,000-2,00,000 placeholder pair
+// from DBU and SPPU took the priced count from 125 to 123, which would rewrite
+// the title and H1. The table still compares every row (more than 125), so the old number stays
+// true. It rises with pricedHead.length; lowering it is a title change and needs Rishi's sign-off.
+const TITLE_COUNT = Math.max(pricedHead.length, 125)
+
 const programCounts = (() => {
   const counts: Record<string, number> = {}
   for (const u of feesData) for (const p of (u.programs || [])) counts[p] = (counts[p] || 0) + 1
@@ -120,7 +126,7 @@ const programCounts = (() => {
 // position 7 under a 79-character "Online University Fees" title that never
 // said MBA. The table is MBA-led but lists every university, hence "& Degree".
 export const metadata: Metadata = {
-  title: { absolute: `Online MBA & Degree Fees ${year}: ${pricedHead.length} Universities Compared` },
+  title: { absolute: `Online MBA & Degree Fees ${year}: ${TITLE_COUNT} Universities Compared` },
   description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities in one table, with a published total fee for ${publishedHead}. Filter by programme and region. Fees are indicative.`,
   keywords: [
     'online mba fees india 2026',
@@ -136,7 +142,7 @@ export const metadata: Metadata = {
   ].join(', '),
   alternates: { canonical: `${BASE}/fees` },
   openGraph: {
-    title: `Online MBA & Degree Fees ${year}: ${pricedHead.length} Universities Compared`,
+    title: `Online MBA & Degree Fees ${year}: ${TITLE_COUNT} Universities Compared`,
     description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities, with a published total fee for ${publishedHead}. Fees are indicative.`,
     url: `${BASE}/fees`,
     type: 'website',
@@ -258,7 +264,7 @@ export default function FeesPage() {
         <div className="bg-white border-b border-border">
           <div className="max-w-7xl mx-auto px-4 py-8 md:py-10">
             <h1 className="font-display text-2xl md:text-3xl font-bold text-navy mb-2">
-              Online MBA &amp; Degree Fees {year}: {pricedHead.length} Universities Compared
+              Online MBA &amp; Degree Fees {year}: {TITLE_COUNT} Universities Compared
             </h1>
             <p className="text-ink-2 text-sm md:text-base max-w-2xl">
               Published total fee for <strong>{published}</strong> of {feesData.length} UGC-DEB approved universities{labelledOnly > 0 ? `, and a labelled fee (not a total) for ${labelledOnly} more` : ''}; the rest show "On request".

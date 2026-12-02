@@ -44,6 +44,10 @@ export const CONFIRMED_EXAM_MODE: Readonly<Record<string, University['examMode']
   'vivekananda-global-university-online': 'Online',
   'vit-university-online': 'Exam Centre',
   'bits-pilani-work-integrated-online': 'Exam Centre',
+  // MBA C02 (2026-11-28): luonlineeducation.in says MBA students "come to the campus only
+  // once for the semester examination", written "by means of paper and pen".
+  // audits/verify/university-of-lucknow-online-mba-2026-11-28.md, row 7.
+  'university-of-lucknow-online': 'Exam Centre',
   // B7 (2026-11-28): the 16 Nov audit had DSU "not stated". The 18 Nov sheet
   // audits/verify/dayananda-sagar-university-online-2026-11-18.md (row M6,
   // MATCH) reads "Online Examination" on https://dsuonline.com/online-mba/ and a

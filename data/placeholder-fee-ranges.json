@@ -3,7 +3,7 @@
   "generatedAt": "2026-12-02",
   "minUniversities": 2,
   "rangeCount": 20,
-  "affectedRows": 73,
+  "affectedRows": 72,
   "ranges": [
     {
       "min": 48000,
@@ -72,25 +72,6 @@
       ]
     },
     {
-      "min": 60000,
-      "max": 200000,
-      "universities": [
-        "assam-don-bosco-university-online",
-        "chitkara-university-online",
-        "galgotias-university-online",
-        "gls-university-online",
-        "iift-online",
-        "mahatma-gandhi-university-online"
-      ],
-      "programmes": [
-        "B.Com",
-        "BBA",
-        "BCA",
-        "M.Com",
-        "MBA"
-      ]
-    },
-    {
       "min": 45000,
       "max": 108000,
       "universities": [
@@ -117,6 +98,24 @@
       ],
       "programmes": [
         "MA"
+      ]
+    },
+    {
+      "min": 60000,
+      "max": 200000,
+      "universities": [
+        "assam-don-bosco-university-online",
+        "chitkara-university-online",
+        "galgotias-university-online",
+        "gls-university-online",
+        "iift-online"
+      ],
+      "programmes": [
+        "B.Com",
+        "BBA",
+        "BCA",
+        "M.Com",
+        "MBA"
       ]
     },
     {

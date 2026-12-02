@@ -390,6 +390,10 @@
       "grade": "A+",
       "validTill": "2032-05-09"
     },
+    "srm-university-sikkim-online": {
+      "grade": "A+",
+      "validTill": null
+    },
     "choudhary-charan-singh-university-online": {
       "grade": "A++",
       "validTill": null

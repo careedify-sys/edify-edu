@@ -1626,6 +1626,66 @@
       "permanent": true
     },
     {
+      "source": "/universities/mahatma-gandhi-university-online/mba/business-analytics",
+      "destination": "/universities/mahatma-gandhi-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mahatma-gandhi-university-online/mba/production-and-operations-management",
+      "destination": "/universities/mahatma-gandhi-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mahatma-gandhi-university-online/mba/production-operations",
+      "destination": "/universities/mahatma-gandhi-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mahatma-gandhi-university-online/mba/production-operations-management",
+      "destination": "/universities/mahatma-gandhi-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mahatma-gandhi-university-online/mba/operations-management",
+      "destination": "/universities/mahatma-gandhi-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mahatma-gandhi-university-online/mba/operations",
+      "destination": "/universities/mahatma-gandhi-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mahatma-gandhi-university-online/mba/production-management",
+      "destination": "/universities/mahatma-gandhi-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mahatma-gandhi-university-online/mba/analytics",
+      "destination": "/universities/mahatma-gandhi-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mahatma-gandhi-university-online/mba/business-analytics-and-ai",
+      "destination": "/universities/mahatma-gandhi-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mahatma-gandhi-university-online/mba/data-analytics",
+      "destination": "/universities/mahatma-gandhi-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/desh-bhagat-university-online/mba/general-management",
+      "destination": "/universities/desh-bhagat-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/desh-bhagat-university-online/mba/general",
+      "destination": "/universities/desh-bhagat-university-online/mba",
+      "permanent": true
+    },
+    {
       "source": "/universities/mangalayatan-university-online/mba/analytics",
       "destination": "/universities/mangalayatan-university-online/mba",
       "permanent": true

@@ -18,6 +18,7 @@
 // guessing a fee. A table that admits what it does not know is the only thing
 // here a competitor cannot copy.
 
+import { specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import Link from 'next/link'
 import { getUniversitiesByProgram, getSpecs, type Program, type University } from '@/lib/data'
 import { getExactFee, formatExactFee } from '@/lib/fees'
@@ -66,7 +67,8 @@ export default function ProgrammeComparisonTable({
       // page exists to link to. Never fall back to a guessed slug: it would
       // send the reader to another institution's page.
       const verifySlug = (verifySlugMap as Record<string, string>)[u.id] ?? null
-      return { u, naac, nirf, fee, specCount: specs.length, verifySlug }
+      // F1: a count below the university's own count is not printed.
+      return { u, naac, nirf, fee, specCount: specCountBelowOfficial(u.id, program) ? 0 : specs.length, verifySlug }
     })
     // Best-evidenced first: a Management rank, then any rank, then grade, then name.
     .sort((a, b) => {
@@ -171,7 +173,7 @@ export default function ProgrammeComparisonTable({
                     <span className="text-xs text-ink-3">Not ranked</span>
                   )}
                 </td>
-                <td className="px-3 py-3 text-center text-ink-2">{isPartialMbaSpecList(u.id, program) ? 'Partial list' : (specCount || <span className="text-xs text-ink-3">n/a</span>)}</td>
+                <td className="px-3 py-3 text-center text-ink-2">{/* C02 floor (DBU) first: specCount is 0, so "n/a". Then C01's partial list (SGT, VGU). */}{!specCountBelowOfficial(u.id, program) && isPartialMbaSpecList(u.id, program) ? 'Partial list' : (specCount || <span className="text-xs text-ink-3">n/a</span>)}</td>
                 <td className="px-3 py-3 text-right">
                   {fee
                     ? <span className="font-semibold text-navy">{fee}</span>

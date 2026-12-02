@@ -13,6 +13,7 @@ import { getExactFee, formatExactFeeShort } from '@/lib/fees'
 import { pageKeywords } from '@/lib/page-keywords'
 import { naacSuffix, naacSegment, naacAccredited } from '@/lib/seo/display-guards'
 import { shouldIndexUniversity, shouldIndexProgramme, unverifiedDescription } from '@/lib/seo/mode-unverified'
+import { mbaHeadFeeToken } from '@/lib/seo/mba-fee-title-freeze'
 import { isSpecNoindexed } from '@/lib/seo/spec-noindex'
 import { debApprovedSentence } from '@/lib/seo/deb-basis'
 import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
@@ -54,7 +55,8 @@ export async function generateMetadata(
   // Exact rupees via getExactFee, list price for a discounted fee. This was
   // compactFee of raw pd.fees, or of the MBA-led feeMin, with no getDisplayFee
   // gate, so a suppressed or placeholder fee could still reach the title.
-  const feeExact = formatExactFeeShort(getExactFee(u, 'MBA'))
+  // MBA C02 head freeze for three corrected fees: see lib/seo/mba-fee-title-freeze.ts.
+  const feeExact = mbaHeadFeeToken(u.id, formatExactFeeShort(getExactFee(u, 'MBA')))
   // Head freeze: see lib/seo/bba-fee-title-freeze.ts. The title is always
   // frozen; the meta only on an indexed spec page (a noindexed page's meta may
   // carry the fee).
@@ -73,9 +75,10 @@ export async function generateMetadata(
   const baseDescription = clampDescription(`Online MBA in ${spec} from ${titleName}: ${metaFee ? `${metaFee} fees` : 'fees on request'}, eligibility, syllabus and admission ${year}.${naacSuffix(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} Compare before you enrol.`)
 
   // Mode-unverified universities: see lib/seo/mode-unverified.ts.
-  const description = shouldIndexUniversity(u.id)
+  // MBA C02: passing 'MBA' also applies the programme-level doubt (Shobhit).
+  const description = shouldIndexUniversity(u.id, 'MBA')
     ? baseDescription
-    : unverifiedDescription(u.name, 'MBA')
+    : unverifiedDescription(u.name, 'MBA', u.id)
 
   // C04 head pins: see lib/seo/c04-head-pins.ts.
   return applyHeadPin(`/universities/${u.id}/mba/${canonicalSlug}`, {

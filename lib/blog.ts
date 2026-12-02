@@ -5738,7 +5738,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'online-mba-for-working-professionals-india',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'Online MBA for Working Professionals India 2026: Guide',
     seoTitle: 'Online MBA for Working Professionals 2026: How to Choose',
     metaDescription: 'An online MBA suits working professionals when the university is UGC-DEB entitled for your session. How to choose one around a full-time job.',
@@ -12538,7 +12538,7 @@ export const BLOG_POSTS: BlogPost[] = [
   // ── ONLINE MBA PUNE ────────────────────────────────────────────────────────
   {
     slug: 'online-mba-pune-university-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'Online MBA Pune 2026: SPPU, Symbiosis and Top Programs',
     seoTitle: 'Online MBA Pune University 2026: SPPU vs SCDL, Fees, Admission',
     metaDescription: 'Online MBA Pune university 2026: UGC-approved programs, fees, Symbiosis SSODL, Parul, and top options for Pune-based professionals.',
@@ -14430,7 +14430,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
   {
     slug: 'online-mba-delhi-ncr-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'Online MBA Delhi NCR 2026: The Sub-Region Job Market Picker',
     seoTitle: 'Online MBA Delhi NCR 2026: Noida vs Delhi vs Gurgaon Picker | edifyedu.in',
     metaDescription: 'Online MBA Delhi NCR 2026: Noida vs Delhi vs Gurgaon vs Faridabad job market mapping, NAAC A+ options under Rs 2 lakh, Jamia Hamdard pick decoded.',
@@ -20148,7 +20148,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
   {
     slug: 'distance-mba-meaning-what-is-it-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'Distance MBA 2026: What It Is, Fees, and Complete Guide',
     seoTitle: 'Distance MBA 2026: Fees, Top Universities, Validity and How It Works',
     metaDescription: 'Distance MBA in India 2026: fees ₹66,000 to ₹2.25L. UGC-DEB validity, top universities, how exams work, online vs distance vs correspondence. Zero commission guide.',
@@ -22726,7 +22726,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
   {
     slug: 'jamia-hamdard-mba-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     // Sprint 1 Task 5: blog owns the "review" intent, hub page owns "fees" intent.
     // Word "Fees" removed from title/seoTitle; verified fee data lives on the hub page.
     title: 'Jamia Hamdard Online MBA Review 2026: Worth It or Skip It?',
@@ -35344,7 +35344,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 ,
   {
   "slug": "amity-online-bba-fees-2026",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-02",
   "title": "Amity Online BBA: One-Time vs EMI vs Semester Payment",
   "h1Title": "Amity Online BBA Fee Plans Compared: One-Time, EMI and Semester-Wise",
   "metaDescription": "Amity Online BBA fees 2026: ₹1,75,120 One-Time / ₹7,877/mo 0% EMI / ₹33,200 sem. Scholarships, comparison vs JAIN, NMIMS, Sharda, MUJ. Honest guide.",
@@ -35420,7 +35420,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
   },
   {
   "slug": "amity-online-bba-review-2026",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-02",
   "title": "Amity Online BBA Review 2026: Fees, Curriculum & Honest Take",
   "h1Title": "Amity Online BBA Review: Curriculum, Fees and Who It Suits",
   "metaDescription": "Amity Online BBA review 2026: ₹1,75,120 One-Time / ₹33,200 sem / 0% EMI ₹7,877 monthly. UGC-DEB, NAAC A+, NIRF #49, WASC, QAA, WES. Pros and cons.",
@@ -35569,7 +35569,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
   },
   {
   "slug": "online-bba-degree-india-validity-2026",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-02",
   "title": "Online BBA Degree in India 2026: Valid? Recognition & Jobs",
   "h1Title": "Is an Online BBA Degree Valid in India? Recognition, Jobs and Higher Study",
   "metaDescription": "Online BBA degree in India 2026: Is it valid? UGC-DEB legal status, jobs at TCS/Infosys/Amazon, MBA admissions at IIMs, government recognition. Honest guide.",
@@ -35606,7 +35606,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
   },
   {
   "slug": "online-bba-programs-india-2026",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-02",
   "title": "Online BBA Programs 2026: 10+ Specialisations Compared",
   "h1Title": "Online BBA Programmes in India: Specialisations Compared Side by Side",
   "metaDescription": "Online BBA programs 2026: 10+ specialisations across 20+ UGC-DEB universities. Marketing, Finance, HR, Analytics, Digital Marketing, Hospital Mgmt. Honest guide.",
@@ -35853,7 +35853,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
   },
   {
   "slug": "online-mba-event-management-india-2026",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-02",
   "title": "MBA in Event Management Online India 2026: Universities & Fees",
   "h1Title": "Online MBA in Event Management: Universities Offering It and Their Fees",
   "metaDescription": "MBA In Event Management Online 2026: Online MBA in Event Management 2026, fees ₹1.65L–₹1.76L, only 2 UGC-DEB approved universities (BVP, Chandigarh), syllabus, s...",
@@ -35919,7 +35919,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
   },
   {
   "slug": "online-mba-supply-chain-management-india-2026",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-02",
   "title": "MBA Supply Chain Management Online India 2026: 10 Universities",
   "h1Title": "Online MBA in Supply Chain Management: Universities Compared",
   "metaDescription": "MBA Supply Chain Management Online 2026: Online MBA Supply Chain Management 2026, 10 UGC-DEB universities. Fees ₹99.6K (UU Doon) to ₹3.7L (Symbiosis). MAHE, JAIN, ...",
@@ -36029,7 +36029,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
   },
   {
     slug: 'best-online-mba-colleges-india-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'Best Online MBA Colleges in India 2026: Top 15 UGC-DEB Ranked',
     seoTitle: 'Best Online MBA Colleges in India 2026: Top 15 NIRF Ranked',
     metaDescription: 'Best online MBA colleges in India 2026: top 15 UGC-DEB universities ranked by NIRF, NAAC, fees ₹66K to ₹3.15L. Honest comparison, zero commission.',
@@ -37070,7 +37070,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
   },
   {
     slug: 'imt-ghaziabad-online-mba-review-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: "IMT Ghaziabad Online MBA Review 2026: CDL PGDM Fees & Take",
     h1Title: "IMT Ghaziabad CDL Online PGDM Review: Fees, Format and Our Take",
     metaDescription: "IMT Ghaziabad CDL Online MBA 2026: ₹2.20L AICTE PGDM (not UGC-DEB). 6 specs, Delhi NCR brand. Honest review: fees, placement, and who should apply.",
@@ -37941,7 +37941,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
   {
     slug: 'amrita-online-bba-review-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'Amrita Online BBA Review 2026: AHEAD Fees, Honest Take',
     h1Title: 'Amrita AHEAD Online BBA: Fees and an Honest Take',
     metaDescription: 'Amrita online BBA review 2026: AHEAD programme ₹1,41,000 fees, NIRF top tier, NAAC A++, Amrita Vishwa Vidyapeetham brand at structurally accessible online tier.',
@@ -38150,7 +38150,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
   {
     slug: 'best-online-bba-colleges-india-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'Best Online BBA Colleges India 2026: NIRF Rank, Tier Verdict',
     h1Title: 'Best Online BBA Colleges in India: NIRF Rank and Tier Verdict',
     metaDescription: 'Best online bba colleges india 2026: 11 UGC-DEB approved universities ranked across Tier 1 (Symbiosis, MAHE, Amrita, NMIMS), Tier 2, Tier 3 with verified fees.',
@@ -38396,7 +38396,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
   {
     slug: 'lpu-online-bba-review-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'LPU Online BBA Review 2026: Fees, 20% Grant, Honest Take',
     h1Title: 'LPU Online BBA: Fees, 20% Grant and Honest Take',
     metaDescription: 'LPU online BBA review 2026: ₹1,22,400 net fees with 20% grant, NIRF #31 University, NAAC A++, Lovely Professional University Punjab North India IT corridor brand.',
@@ -38632,7 +38632,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
   {
     slug: 'mahe-online-bba-review-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'MAHE Online BBA Review 2026: Fees, Honors Track, Honest Take',
     h1Title: 'MAHE Online BBA: Fees, Honors Track and Honest Take',
     metaDescription: 'MAHE online BBA review 2026: ₹1,80,000 fees, NIRF #3 University, NAAC A++, BBA Honors 4-year track at CGPA 8, 5 specialisations, 15% first-sem scholarship.',
@@ -38862,7 +38862,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
   {
     slug: 'nmims-online-bba-review-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'NMIMS Online BBA Review 2026: Fees and Honest Take',
     h1Title: 'NMIMS Online BBA: Fees, BA Electives and Honest Take',
     metaDescription: 'NMIMS online BBA review 2026: ₹1,50,000 standard or ₹1,80,000 BA electives, NIRF top 100, NAAC A++, NMIMS deemed university Mumbai BFSI corridor brand.',
@@ -39982,7 +39982,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
   {
     slug: 'symbiosis-online-bba-review-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'Symbiosis Online BBA Review 2026: Fees, SSODL, Honest Take',
     h1Title: 'Symbiosis Online BBA (SSODL): Fees and Honest Take',
     metaDescription: 'Symbiosis online BBA review 2026: SSODL ₹1,65,000 fees, NIRF #24 University, NAAC A++, Symbiosis International Deemed University Pune branch, BBA progression to MBA.',
@@ -41459,7 +41459,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <p style="font-size:13px;color:#64748b;margin:0 0 20px"><em>Last updated 7 July 2026 by Rishi Kumar, Senior Education Researcher and Founder, edifyedu.in. University data sourced from official portals, UGC-DEB entitlement list, NAAC accreditation database, and current edifyedu.in university profiles.</em></p>
 
 <div class="callout-answer">
-<p><strong>Short answer:</strong> Uttar Pradesh has 14 UGC-DEB entitled universities offering online MBA programmes in 2026. If you want a central university brand, <a href="/universities/aligarh-muslim-university-online">Aligarh Muslim University Online</a> (NIRF #10, NAAC A+, ₹28K to ₹40K total) is the standout. If NAAC grade matters most, <a href="/universities/university-of-lucknow-online">University of Lucknow Online</a> (NAAC A++, ₹80K) holds NAAC A++. For premium private university positioning with global recognition, <a href="/universities/amity-university-online">Amity University Online</a> (NIRF #22, QS #45, ₹2.07L) leads. Below is the full comparison.</p>
+<p><strong>Short answer:</strong> Uttar Pradesh has 14 UGC-DEB entitled universities offering online MBA programmes in 2026. If you want a central university brand, <a href="/universities/aligarh-muslim-university-online">Aligarh Muslim University Online</a> (NIRF #10, NAAC A+, ₹28K to ₹40K total) is the standout. If NAAC grade matters most, <a href="/universities/university-of-lucknow-online">University of Lucknow Online</a> (NAAC A++) holds NAAC A++. For premium private university positioning with global recognition, <a href="/universities/amity-university-online">Amity University Online</a> (NIRF #22, QS #45, ₹2.07L) leads. Below is the full comparison.</p>
 </div>
 
 <h2>Why UP Deserves Its Own Online MBA Guide</h2>
@@ -41498,8 +41498,8 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <td style="padding:8px">Lucknow</td>
 <td style="padding:8px;text-align:center">A++</td>
 <td style="padding:8px;text-align:center">#98</td>
-<td style="padding:8px;text-align:right">₹80K</td>
-<td style="padding:8px">Marketing, Finance, HR (Dual)</td>
+<td style="padding:8px;text-align:right">On request</td>
+<td style="padding:8px">Marketing, Finance or HR (one)</td>
 </tr>
 <tr style="background:#f8fafc">
 <td style="padding:8px"><a href="/universities/mangalayatan-university-online">Mangalayatan Online</a></td>
@@ -41623,9 +41623,9 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
 <h3>University of Lucknow Online</h3>
 
-<p><a href="/universities/university-of-lucknow-online">University of Lucknow Online</a> holds NAAC A++ and offers an online MBA. At ₹80,000 total, it sits in the affordable bracket. The programme offers a dual-specialisation model where you pick any two from Marketing, Finance, and HR.</p>
+<p><a href="/universities/university-of-lucknow-online">University of Lucknow Online</a> holds NAAC A++ and offers an online MBA. The university prints a per-semester fee but no programme total, so check the current fee with our counsellor. You choose one specialisation from Marketing, Finance and HR in Semester III, and semester exams are written on campus.</p>
 
-<p>Lucknow University holds NIRF University rank #98 and NIRF Management rank #100. The dual-specialisation format at this price is rare. Most universities offering dual specs charge above ₹1.5 lakh.</p>
+<p>Lucknow University holds NIRF University rank #98 and NIRF Management rank #100.</p>
 
 <p>The brand carries strong recognition in eastern UP, Madhya Pradesh, and Bihar. For working professionals in Lucknow, Kanpur, Varanasi, or Allahabad, this is the hometown university with the highest NAAC grade in the state.</p>
 
@@ -41645,7 +41645,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
 <p><a href="/universities/galgotias-university-online">Galgotias Online</a> at ₹80,200 holds NAAC A+. It offers seven specialisations including Finance, HR, Marketing, Operations, Business Analytics, Healthcare Management, and International Business. The full <a href="/universities/galgotias-university-online/mba" class="ilink">Galgotias University online MBA fee breakdown</a> covers semester-wise costs and EMI options.</p>
 
-<p>Galgotias sits in the NIRF Management band 101-125. The fee is almost identical to University of Lucknow (₹80K) but without the government university tag. If you want specialisation flexibility at government-university pricing from a private institution, Galgotias delivers that combination.</p>
+<p>Galgotias sits in the NIRF Management band 101-125. It does not carry the government university tag that University of Lucknow does. If you want specialisation flexibility at government-university pricing from a private institution, Galgotias delivers that combination.</p>
 
 <h3>Sharda University Online (Greater Noida)</h3>
 
@@ -41677,7 +41677,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
 <h3>Swami Vivekanand Subharti University Online</h3>
 
-<p><a href="/universities/subharti-university-online">Subharti Online</a> (Meerut, ₹80K) offers Marketing, Finance, and HR specialisations with NAAC A accreditation. At ₹80,000, it matches University of Lucknow's pricing but without the A++ grade or government university backing. For candidates in western UP (Meerut, Muzaffarnagar, Saharanpur) who prioritise proximity to a local institution, Subharti is an option.</p>
+<p><a href="/universities/subharti-university-online">Subharti Online</a> (Meerut, ₹80K) offers Marketing, Finance, and HR specialisations with NAAC A accreditation. It does not have University of Lucknow's A++ grade or government university backing. For candidates in western UP (Meerut, Muzaffarnagar, Saharanpur) who prioritise proximity to a local institution, Subharti is an option.</p>
 
 <h3>Shobhit Institute Online and Shiv Nadar University Online</h3>
 
@@ -41688,7 +41688,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <h2>Government vs Private: The Real Trade-Off</h2>
 
 <div class="callout-key">
-<p><strong>Key fact:</strong> UP has two government universities (AMU and Lucknow) offering online MBA at ₹28K to ₹80K. The 12 private universities range from ₹67K to ₹5L. Government university degrees carry a structural edge in PSU hiring, banking interviews, and state government roles.</p>
+<p><strong>Key fact:</strong> UP has two government universities (AMU and Lucknow) offering online MBA. AMU charges ₹28K to ₹40K. The 12 private universities range from ₹67K to ₹5L. Government university degrees carry a structural edge in PSU hiring, banking interviews, and state government roles.</p>
 </div>
 
 <p>For private sector corporate roles, the university name and NAAC grade matter more than whether it is government or private. Amity (private, NAAC A+, NIRF #22) will open more MNC doors than Subharti (private, NAAC A, no NIRF rank), even though both are UP private universities.</p>
@@ -41711,7 +41711,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
 <p><strong>Lowest budget:</strong> <a href="/universities/aligarh-muslim-university-online">AMU Online</a> or <a href="/universities/teerthanker-mahaveer-university-online">TMU Online</a>. AMU is the stronger brand.</p>
 
-<p><strong>Mid budget, want government university:</strong> <a href="/universities/university-of-lucknow-online">University of Lucknow Online</a> (₹80K, NAAC A++, dual specialisation).</p>
+<p><strong>Mid budget, want government university:</strong> <a href="/universities/university-of-lucknow-online">University of Lucknow Online</a> (NAAC A++, one specialisation, fee on request).</p>
 
 <p><strong>Budget ₹50,000 to ₹1 lakh, want private university with specialisation choice:</strong> <a href="/universities/galgotias-university-online">Galgotias Online</a> (₹80.2K, NAAC A+, 7 specialisations) or <a href="/universities/noida-international-university-online">NIU Online</a> (₹1.18L, 10 specialisations including niche tracks).</p>
 
@@ -41838,7 +41838,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <td style="padding:8px">Coimbatore</td>
 <td style="padding:8px;text-align:center">A++</td>
 <td style="padding:8px;text-align:center">Not ranked</td>
-<td style="padding:8px;text-align:right">₹35K to ₹1.4L</td>
+<td style="padding:8px;text-align:right">On request</td>
 <td style="padding:8px">Finance</td>
 </tr>
 <tr>
@@ -41934,7 +41934,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <td style="padding:8px">Chennai</td>
 <td style="padding:8px;text-align:center">A</td>
 <td style="padding:8px;text-align:center">Not ranked</td>
-<td style="padding:8px;text-align:right">₹2L</td>
+<td style="padding:8px;text-align:right">On request</td>
 <td style="padding:8px">Shipping & Logistics</td>
 </tr>
 <tr>
@@ -42032,7 +42032,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <h3>Karunya Institute (KCODE) Online</h3>
 <p><strong>NAAC A++ | MBA ₹35,000 to ₹1,40,000 | Coimbatore</strong></p>
 
-<p>Karunya is a NAAC A++ deemed university in Coimbatore offering online MBA with Finance as its listed specialisation. The fee range (₹35K to ₹1.4L) suggests tiered pricing.</p>
+<p>Karunya is a NAAC A++ deemed university in Coimbatore offering online MBA with Finance as its listed specialisation. Karunya prints no programme total for the online MBA, so check the current fee with our counsellor.</p>
 
 <p>If you are based in Coimbatore or western Tamil Nadu and want a local A++ credential at an affordable price, Karunya fits. The limited specialisation choice (Finance only) is a constraint if you want Marketing or HR. <a href="/universities/karunya-university-online" class="ilink">Compare Karunya Online</a>.</p>
 
@@ -42041,7 +42041,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
 <p>Vels Institute of Science, Technology and Advanced Studies is a NAAC A++ deemed university in Pallavaram, near Chennai. It offers online MBA with specialisations in Marketing Management, Finance, and Human Resource Management.</p>
 
-<p>Pricing mirrors Karunya (₹35K to ₹1.4L). The Pallavaram location gives Vels better Chennai metro recognition than some of the smaller-town deemed universities. A reasonable mid-budget option for Chennai-based candidates who want an A++ tag without the ₹1.5L+ premium of SRM or VIT. <a href="/universities/vels-university-online" class="ilink">Compare Vels Online</a>.</p>
+<p>The Pallavaram location gives Vels better Chennai metro recognition than some of the smaller-town deemed universities. A reasonable mid-budget option for Chennai-based candidates who want an A++ tag without the ₹1.5L+ premium of SRM or VIT. <a href="/universities/vels-university-online" class="ilink">Compare Vels Online</a>.</p>
 
 <h3>Dr. MGR Educational and Research Institute Online</h3>
 <p><strong>NAAC A+ | MBA ₹1,41,000 | Chennai</strong></p>
@@ -42065,11 +42065,11 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <p>At ₹1.6 lakh, the fee competes directly with VIT. The broader specialisation menu is an advantage over VIT, but the NAAC grade is A+ (one tier below VIT's A++). Your call depends on whether specialisation choice or NAAC grade weighs more for your goals. <a href="/universities/bs-abdur-rahman-university-online" class="ilink">Compare B.S. Abdur Rahman Online</a>.</p>
 
 <h3>AMET University Online</h3>
-<p><strong>NAAC A | MBA ₹2,00,000 | Chennai</strong></p>
+<p><strong>NAAC A | MBA fee on request | Chennai</strong></p>
 
 <p>AMET (Academy of Maritime Education and Training) is a niche player. Its online MBA offers Shipping and Logistics as the specialisation.</p>
 
-<p>At ₹2 lakh with NAAC A (the lowest grade on this list), AMET is expensive relative to its accreditation peers. It makes sense only if you work in shipping, port management, or maritime logistics and want an MBA that signals that sector focus. For general MBA purposes, the universities above offer better value. <a href="/universities/amet-university-online" class="ilink">Compare AMET Online</a>.</p>
+<p>AMET holds NAAC A, the lowest grade on this list, and prints no programme total for the online MBA. It makes sense only if you work in shipping, port management, or maritime logistics and want an MBA that signals that sector focus. For general MBA purposes, the universities above offer better value. <a href="/universities/amet-university-online" class="ilink">Compare AMET Online</a>.</p>
 
 <div class="cta-box" style="background:#0f172a;color:#fff;padding:28px 24px;border-radius:12px;margin:32px 0">
 <p style="font-size:18px;font-weight:700;margin:0 0 10px">Not Sure Which TN University Fits Your Profile?</p>
@@ -42080,9 +42080,9 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <h2>Budget Tiers: What Your Money Gets You in Tamil Nadu</h2>
 
 <h3>Under ₹50,000: Maximum Savings</h3>
-<p><a href="/universities/university-of-madras-online">University of Madras</a> (₹20K-₹40K, NAAC A++), <a href="/universities/kalasalingam-university-online">Kalasalingam KARE</a> (₹30K-₹1.2L, NAAC A++), <a href="/universities/karunya-university-online">Karunya</a> (₹35K-₹1.4L, NAAC A++), <a href="/universities/vels-university-online">Vels</a> (₹35K-₹1.4L, NAAC A++), and <a href="/universities/sathyabama-university-online">Sathyabama</a> (₹45K-₹90K, NAAC A++).</p>
+<p><a href="/universities/university-of-madras-online">University of Madras</a> (₹20K-₹40K, NAAC A++), <a href="/universities/kalasalingam-university-online">Kalasalingam KARE</a> (₹30K-₹1.2L, NAAC A++), <a href="/universities/karunya-university-online">Karunya</a> (NAAC A++, fee on request), <a href="/universities/vels-university-online">Vels</a> (₹35K-₹1.4L, NAAC A++), and <a href="/universities/sathyabama-university-online">Sathyabama</a> (₹45K-₹90K, NAAC A++).</p>
 
-<p>Five NAAC A++ universities start below ₹50,000. Madras is the low-cost option. KARE, Karunya, and Vels show wide ranges that may depend on batch or scholarship. Sathyabama offers nine specialisations. This tier gives you an A++ credential for less than a single semester at many private B-schools.</p>
+<p>Four of them start below ₹50,000. Madras is the low-cost option. KARE and Vels show wide ranges that may depend on batch or scholarship. Sathyabama offers nine specialisations. This tier gives you an A++ credential for less than a single semester at many private B-schools.</p>
 
 <h3>₹50,000 to ₹1,50,000: The Middle Ground</h3>
 <p><a href="/universities/bharathidasan-university-online">Bharathidasan</a> (NAAC A+), <a href="/universities/sastra-university-online">SASTRA</a> (₹60K-₹2.4L, NAAC A++), <a href="/universities/manonmaniam-sundaranar-university-online">MSU</a> (₹80K, NAAC A+), <a href="/universities/hindustan-institute-technology-online">HITS</a> (₹1.2L, NAAC A+), <a href="/universities/anna-university-online">Anna University</a> (₹1.5L, NAAC A++), and <a href="/universities/dr-mgr-educational-research-institute-online">Dr. MGR</a> (₹1.41L, NAAC A+).</p>
@@ -42090,7 +42090,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <p>This range gives you either a state university brand (Bharathidasan, MSU, Anna) or a deemed university with healthcare or niche specialisations (Dr. MGR, HITS). Anna at ₹1.5L is the premium state university pick. SASTRA at the low end of its range (₹60K) offers arguably the best NIRF-rank-to-fee ratio in this entire list.</p>
 
 <h3>Above ₹1,50,000: Premium Positioning</h3>
-<p><a href="/universities/vit-university-online">VIT</a> (₹1.6L, NAAC A++, NIRF #14), <a href="/universities/bs-abdur-rahman-university-online">B.S. Abdur Rahman</a> (₹1.6L, NAAC A+), <a href="/universities/srm-institute-science-technology-online">SRM IST</a> (₹1.89L, NAAC A++, NIRF #11), and <a href="/universities/amet-university-online">AMET</a> (₹2L, NAAC A).</p>
+<p><a href="/universities/vit-university-online">VIT</a> (₹1.6L, NAAC A++, NIRF #14), <a href="/universities/bs-abdur-rahman-university-online">B.S. Abdur Rahman</a> (₹1.6L, NAAC A+), <a href="/universities/srm-institute-science-technology-online">SRM IST</a> (₹1.89L, NAAC A++, NIRF #11), and <a href="/universities/amet-university-online">AMET</a> (NAAC A, fee on request).</p>
 
 <p>SRM and VIT are the brand leaders here. Both are NAAC A++ with NIRF ranks in the top 15. The ₹29,000 premium of SRM over VIT buys you a marginally higher NIRF rank and access to SRM's larger alumni network. AMET belongs in this tier only for maritime sector professionals.</p>
 
@@ -42336,7 +42336,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
   {
     slug: 'online-mba-karnataka-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'Best Online MBA Universities in Karnataka 2026',
     h1Title: 'Best Online MBA in Karnataka: 12 Universities Compared',
     seoTitle: 'Best Online MBA in Karnataka 2026: 12 Universities Compared',
@@ -42401,7 +42401,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <tbody>
 <tr style="background:#f8fafc"><td style="padding:10px"><a href="/universities/manipal-academy-higher-education-online">MAHE Online</a></td><td>Manipal</td><td style="text-align:center">A++</td><td style="text-align:center">#3</td><td style="text-align:right">₹2.92L</td><td>Marketing, Finance, HR, Analytics, Operations, Logistics, Healthcare, Pharma, Data Science</td></tr>
 <tr><td style="padding:10px"><a href="/universities/jain-university-online">JAIN Online</a></td><td>Bengaluru</td><td style="text-align:center">A++</td><td style="text-align:center">#62</td><td style="text-align:right">₹1.6L to ₹2.98L</td><td>Marketing, Finance, HR, General, AI for Finance, Data Science and AI, Digital Marketing, Supply Chain + 8 more</td></tr>
-<tr style="background:#f8fafc"><td style="padding:10px"><a href="/universities/jss-university-online">JSS AHER Online</a></td><td>Mysore</td><td style="text-align:center">A++</td><td style="text-align:center">#21</td><td style="text-align:right">₹1L to ₹2L</td><td>Hospital Administration, Pharmacy Administration</td></tr>
+<tr style="background:#f8fafc"><td style="padding:10px"><a href="/universities/jss-university-online">JSS AHER Online</a></td><td>Mysore</td><td style="text-align:center">A++</td><td style="text-align:center">#21</td><td style="text-align:right">On request</td><td>Hospital Administration, Pharmacy Administration</td></tr>
 <tr><td style="padding:10px"><a href="/universities/alliance-university-online">Alliance University Online</a></td><td>Bangalore</td><td style="text-align:center">A+</td><td style="text-align:center">N/A</td><td style="text-align:right">₹1.74L</td><td>Finance, HR, Marketing, Operations, Business Analytics and AI</td></tr>
 <tr style="background:#f8fafc"><td style="padding:10px"><a href="/universities/university-of-mysore-online">University of Mysore Online</a></td><td>Mysore</td><td style="text-align:center">A</td><td style="text-align:center">#71</td><td style="text-align:right">Under revision</td><td>Logistics, Operations, HR, Finance, Marketing, Project Management</td></tr>
 <tr><td style="padding:10px"><a href="/universities/vtu-online">VTU Online</a></td><td>Belgaum</td><td style="text-align:center">B+</td><td style="text-align:center">N/A</td><td style="text-align:right">₹1.41L</td><td>Digital Marketing, HR, Marketing, Finance, Business Analytics</td></tr>
@@ -42469,7 +42469,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
 <p>JSS AHER holds NAAC A++ accreditation and NIRF #21 University rank, the second-highest in Karnataka after MAHE. The online MBA focuses exclusively on healthcare: Hospital Administration and Pharmacy Administration are the only two specialisations offered. This is not a general management MBA.</p>
 
-<p>Total fee: ₹1,00,000 to ₹2,00,000. If you work in hospital management, pharmaceutical distribution, or healthcare administration, JSS AHER offers the strongest combination of NAAC grade and healthcare specialisation in Karnataka. If you want a standard Finance or Marketing MBA, look elsewhere.</p>
+<p>JSS AHER publishes no single programme total for the online MBA, so check the current fee with our counsellor. If you work in hospital management, pharmaceutical distribution, or healthcare administration, JSS AHER offers the strongest combination of NAAC grade and healthcare specialisation in Karnataka. If you want a standard Finance or Marketing MBA, look elsewhere.</p>
 
 <h3>Yenepoya Online, Mangalore</h3>
 
@@ -42607,7 +42607,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
   },
   {
     slug: 'online-mba-northeast-india-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-02',
     title: 'Best Online MBA Universities in Northeast India 2026',
     h1Title: 'Best Online MBA in Northeast India: 4 Universities Across 3 States Compared',
     seoTitle: 'Best Online MBA in NE India 2026: 4 Unis, Fees ₹54K to ₹1.20L | edifyedu.in',
@@ -42645,7 +42645,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
 <p>The eight states of Northeast India (Assam, Sikkim, Meghalaya, Mizoram, Manipur, Nagaland, Tripura, and Arunachal Pradesh) share a problem that most "best online MBA" lists ignore: quality B-schools are physically scarce in the region. IIM Shillong is the only top-tier management institute in the entire Northeast. For a working professional in Guwahati, Gangtok, or Aizawl, the on-campus MBA path typically means relocating to Delhi, Bangalore, or Mumbai.</p>
 
-<p>Online MBA solves that access problem directly. Four NE-based universities now offer UGC-DEB approved online MBA programmes. The fee range runs from ₹54,000 (Mizoram University, a Central University) to ₹1,20,000 (Sikkim Manipal). That is more than a 2x difference for the same two-year degree format, and Assam Don Bosco quotes a wider band on top of that.</p>
+<p>Online MBA solves that access problem directly. Four NE-based universities now offer UGC-DEB approved online MBA programmes. The fee range runs from ₹54,000 (Mizoram University, a Central University) to ₹1,20,000 (Sikkim Manipal). That is more than a 2x difference for the same two-year degree format. Assam Don Bosco's fee sits inside that range.</p>
 
 <p>This guide serves two audiences. If you are a learner IN the Northeast, these are your home-region universities with local credibility and alumni networks. If you are a learner OUTSIDE the Northeast, Mizoram University and Sikkim Manipal are pan-India budget options with government or heritage credibility that compete directly with universities charging 2x to 5x more.</p>
 
@@ -42679,7 +42679,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 <td style="padding:8px">Guwahati, Assam</td>
 <td style="padding:8px;text-align:center">A</td>
 <td style="padding:8px;text-align:center">Not ranked</td>
-<td style="padding:8px;text-align:right">₹60K to ₹2L</td>
+<td style="padding:8px;text-align:right">₹96,000</td>
 <td style="padding:8px">Finance, HR, Marketing, Ops, Project Mgmt, SCM</td>
 </tr>
 <tr style="background:#f8fafc">
@@ -42722,7 +42722,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
 <p>Assam Don Bosco University (ADBU) is the only private university in Assam accredited by NAAC with an A grade. It is part of the global Salesian (Don Bosco) education network, which operates institutions across 130 countries. The MBA is offered through the Centre for Distance and Online Education (CDOE).</p>
 
-<p>The programme offers 6 specialisations including Project Management and Supply Chain Management, both of which are rare among budget online MBA options. Startup Management appears as a dedicated subject in Semester 3, which is unusual for any online MBA curriculum. Fee range: ₹60,000 to ₹2,00,000.</p>
+<p>The programme offers 6 specialisations including Project Management and Supply Chain Management, both of which are rare among budget online MBA options. Startup Management appears as a dedicated subject in Semester 3, which is unusual for any online MBA curriculum. Assam Don Bosco University states a total programme fee of ₹96,000.</p>
 
 <p>ADBU is based in Guwahati, the commercial hub of Northeast India. For candidates working in Assam's tea, oil, or logistics sectors, the local alumni network and institutional familiarity carry practical value that pan-India universities may not match.</p>
 

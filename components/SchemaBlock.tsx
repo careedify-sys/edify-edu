@@ -1,3 +1,4 @@
+import { headProgrammeSpecCount, specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import type { University, ProgramDetail, Program } from '@/lib/data'
 import { bodyDebApprovedSentence as debApprovedSentenceFor, isOnDebRegisterBody } from '@/lib/seo/deb-basis'
 import { META_MBA_SPEC_COUNT } from '@/lib/seo/meta-freeze'
@@ -60,9 +61,10 @@ export default function SchemaBlock({ u, pd, program, programSlug, spec, specSlu
     name: spec ? `${brand} Online ${program}: ${spec} Specialisation` : `${brand} Online ${program}`,
     description: spec
       ? `Online ${program} with ${spec} specialisation from ${brand}.${u.naac ? ` NAAC ${u.naac} accredited,` : ''} ${debApprovedSentenceFor(u.id, program, 'UGC DEB approved.')} Admissions open for ${year}.`
+      // Spec-count precedence: C02 floor (DBU), C01 partial list (SGT, VGU), C00 head freeze (Sharda), live list.
       // integ QA 2026-12-02: closeSchemaSentence, because a dropped count clause
       // left "NAAC A+ accredited.." on the SGT, VGU, MMU and SAGE MBA hubs.
-      : closeSchemaSentence(`${isOnDebRegisterBody(u.id, program) ? 'UGC DEB approved ' : ''}Online ${program} from ${brand}.${isOnDebRegisterBody(u.id, program) ? '' : ` ${debApprovedSentenceFor(u.id, program)}`}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}${program === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined ? '' : ((program === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? pd.specs?.length) ? ` ${(program === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? pd.specs?.length}+ specialisations` : ' No named specialisations'}${getProgramSchemaFeeFragment(u, program as Program)}`),
+      : closeSchemaSentence(`${isOnDebRegisterBody(u.id, program) ? 'UGC DEB approved ' : ''}Online ${program} from ${brand}.${isOnDebRegisterBody(u.id, program) ? '' : ` ${debApprovedSentenceFor(u.id, program)}`}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}${specCountBelowOfficial(u.id, program) ? ` ${headProgrammeSpecCount(u.id, program, pd.specs?.length || 0)}+ specialisations` : program === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined ? '' : ((program === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? pd.specs?.length) ? ` ${(program === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? pd.specs?.length}+ specialisations` : ' No named specialisations'}${getProgramSchemaFeeFragment(u, program as Program)}`),
     provider: {
       '@type': 'CollegeOrUniversity',
       name: u.name,

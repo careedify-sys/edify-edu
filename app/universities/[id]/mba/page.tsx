@@ -25,8 +25,10 @@ import { pageKeywords } from '@/lib/page-keywords'
 import { resolveProgramme } from '@/lib/seo/resolve-programme'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity, shouldIndexProgramme, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, isProgrammeModeUnverified, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { applyHeadPin } from '@/lib/seo/c04-head-pins'
+import { headProgrammeSpecCount, specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
+import { mbaHeadFeeToken } from '@/lib/seo/mba-fee-title-freeze'
 import { getProgramLinks } from '@/lib/internal-links'
 import { debApprovedSentence, bodyDebBasis } from '@/lib/seo/deb-basis'
 import { durationYears as parseDurationYears } from '@/lib/seo/duration'
@@ -132,7 +134,11 @@ export async function generateMetadata(
   // list-vs-discount fee. getDisplayFee's compact form was parsed from
   // abbreviated pd.fees ("₹1.61L" for a ₹1,61,600 fee).
   // Head freeze for a newly unlocked fee: see lib/seo/bba-fee-title-freeze.ts.
-  const feeTok = MBA_HEAD_FROZEN_FEELESS.has(u.id) ? null : formatExactFeeShort(getExactFee(u, 'MBA'))
+  // MBA C02 head freeze for three corrected fees: see lib/seo/mba-fee-title-freeze.ts.
+  const feeTok = MBA_HEAD_FROZEN_FEELESS.has(u.id) ? null : mbaHeadFeeToken(u.id, formatExactFeeShort(getExactFee(u, 'MBA')))
+  // C01 (2026-11-28): an empty specs array means the university publishes no
+  // MBA specialisation list (Marwadi, MMU). The `|| 5` fallback would claim
+  // "5+ specialisations" for them, so an empty list drops the clause instead.
   // C01 QA F2: META_MBA_SPEC_COUNT keeps the official count origin/main printed
   // where our spec list is shorter than the university's (lib/seo/meta-freeze.ts).
   // C00: Sharda keeps its pre-C00 count (lib/seo/spec-count-head-freeze.ts).
@@ -167,9 +173,10 @@ export async function generateMetadata(
   ].join(', ')
 
   // Mode-unverified universities: see lib/seo/mode-unverified.ts.
-  const description = shouldIndexUniversity(u.id)
+  // MBA C02: passing 'MBA' also applies the programme-level doubt (Shobhit).
+  const description = shouldIndexUniversity(u.id, 'MBA')
     ? baseDescription
-    : unverifiedDescription(u.name, 'MBA')
+    : unverifiedDescription(u.name, 'MBA', u.id)
 
   // C04 head pins: see lib/seo/c04-head-pins.ts.
   return applyHeadPin(`/universities/${u.id}/mba`, {
@@ -225,8 +232,10 @@ function MBAProgramSchema({
     '@context': 'https://schema.org',
     '@type': 'EducationalOccupationalProgram',
     name: `${brand} ${onlinePrefix(u.id)}MBA`,
+    // Spec-count precedence: C02 floor (DBU) first, then C01 partial list (SGT,
+    // VGU: no count), then C00 head freeze (Sharda), then the live list.
     // integ QA 2026-12-02: closeSchemaSentence ends it with one full stop ("accredited.." before).
-    description: closeSchemaSentence(`${bodyDebBasis(u.id, 'MBA') ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${bodyDebBasis(u.id, 'MBA') ? ` ${bodyDebBasis(u.id, 'MBA')!.metaSentence}` : ''}${naacAccredited(u.naac)}${META_MBA_SPEC_COUNT[u.id] !== undefined ? '' : (frozenMbaSpecCount(u.id) ?? pd.specs?.length) ? ` ${frozenMbaSpecCount(u.id) ?? pd.specs?.length}+ specialisations` : ' No named specialisations'}${getProgramSchemaFeeFragment(u, 'MBA')}`),
+    description: closeSchemaSentence(`${bodyDebBasis(u.id, 'MBA') ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${bodyDebBasis(u.id, 'MBA') ? ` ${bodyDebBasis(u.id, 'MBA')!.metaSentence}` : ''}${naacAccredited(u.naac)}${specCountBelowOfficial(u.id, 'MBA') ? ` ${headProgrammeSpecCount(u.id, 'MBA', pd.specs?.length || 0)}+ specialisations` : META_MBA_SPEC_COUNT[u.id] !== undefined ? '' : (frozenMbaSpecCount(u.id) ?? pd.specs?.length) ? ` ${frozenMbaSpecCount(u.id) ?? pd.specs?.length}+ specialisations` : ' No named specialisations'}${getProgramSchemaFeeFragment(u, 'MBA')}`),
     url: pageUrl,
     provider: {
       '@type': 'CollegeOrUniversity',
@@ -253,12 +262,18 @@ function MBAProgramSchema({
     ],
   }
 
+  // MBA C02: programSchema says "UGC-DEB approved" and educationalProgramMode
+  // 'Online'. Neither holds where the programme's entitlement is unconfirmed
+  // (MODE_UNVERIFIED_PROGRAMMES), so emit the breadcrumb only, as SchemaBlock does.
+  const emitProgram = shouldIndexUniversity(u.id, 'MBA')
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(programSchema) }}
-      />
+      {emitProgram && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(programSchema) }}
+        />
+      )}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
@@ -285,8 +300,10 @@ export default async function OnlineMBAPage(
   const reviewOwned = !!mbaLinks?.keywordLink && !mbaLinks.keepHubTitle
   return (
     <>
-      {/* C04: no programme JSON-LD for an MBA whose online mode is unverified. */}
-      {shouldIndexProgramme(u.id, 'MBA') && <MBAProgramSchema u={u} pd={pd} />}
+      {/* C04: no programme JSON-LD for an MBA whose online mode is unverified.
+          The C02 programme doubt (Shobhit) is handled inside MBAProgramSchema,
+          which keeps the breadcrumb and drops only the programme schema. */}
+      {shouldIndexUniversity(u.id) && !isProgrammeModeUnverified(u.id, 'MBA') && <MBAProgramSchema u={u} pd={pd} />}
       <UniProgramBody
         u={u}
         program="MBA"

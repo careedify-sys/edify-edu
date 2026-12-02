@@ -876,36 +876,6 @@
     "spec_name": ""
   },
   {
-    "university_slug": "bharathidasan-university-online",
-    "program": "mba",
-    "spec_slug": "finance",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "bharathidasan-university-online",
-    "program": "mba",
-    "spec_slug": "hr-management",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "bharathidasan-university-online",
-    "program": "mba",
-    "spec_slug": "marketing",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "bharathidasan-university-online",
-    "program": "mba",
-    "spec_slug": "operations",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "bharathidasan-university-online",
-    "program": "mba",
-    "spec_slug": "systems",
-    "spec_name": ""
-  },
-  {
     "university_slug": "bharati-vidyapeeth-university-online",
     "program": "bba",
     "spec_slug": "agribusiness",
@@ -1401,12 +1371,6 @@
     "university_slug": "chandigarh-university-online",
     "program": "mba",
     "spec_slug": "finance",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "chandigarh-university-online",
-    "program": "mba",
-    "spec_slug": "fintech",
     "spec_name": ""
   },
   {
@@ -4088,12 +4052,6 @@
   {
     "university_slug": "mahatma-gandhi-university-online",
     "program": "mba",
-    "spec_slug": "business-analytics",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "mahatma-gandhi-university-online",
-    "program": "mba",
     "spec_slug": "finance",
     "spec_name": ""
   },
@@ -4107,12 +4065,6 @@
     "university_slug": "mahatma-gandhi-university-online",
     "program": "mba",
     "spec_slug": "marketing",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "mahatma-gandhi-university-online",
-    "program": "mba",
-    "spec_slug": "operations",
     "spec_name": ""
   },
   {
@@ -5392,12 +5344,6 @@
     "program": "mba",
     "spec_slug": "marketing",
     "spec_name": "Marketing"
-  },
-  {
-    "university_slug": "sharda-university-online",
-    "program": "mba",
-    "spec_slug": "strategic-human-resource-management",
-    "spec_name": "Strategic Human Resource Management"
   },
   {
     "university_slug": "sharda-university-online",
@@ -7030,6 +6976,12 @@
     "program": "mba",
     "spec_slug": "digital-finance",
     "spec_name": "Digital Finance"
+  },
+  {
+    "university_slug": "bharathidasan-university-online",
+    "program": "mba",
+    "spec_slug": "",
+    "spec_name": ""
   },
   {
     "university_slug": "jain-university-online",
@@ -8930,12 +8882,6 @@
   {
     "university_slug": "mahatma-gandhi-university-online",
     "program": "mba",
-    "spec_slug": "operations-management",
-    "spec_name": "Operations Management"
-  },
-  {
-    "university_slug": "mahatma-gandhi-university-online",
-    "program": "mba",
     "spec_slug": "human-resource-management",
     "spec_name": "Human Resource Management"
   },
@@ -9310,12 +9256,6 @@
     "program": "mba",
     "spec_slug": "human-resource-management",
     "spec_name": "Human Resource Management"
-  },
-  {
-    "university_slug": "desh-bhagat-university-online",
-    "program": "mba",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
   },
   {
     "university_slug": "desh-bhagat-university-online",
