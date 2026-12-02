@@ -44042,7 +44042,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
     <tr><td style="padding:10px 14px;border-top:1px solid #e5e7eb"><strong>Total MBA Fee Range</strong></td><td style="padding:10px 14px;border-top:1px solid #e5e7eb">₹1.61L – ₹2.00L</td><td style="padding:10px 14px;border-top:1px solid #e5e7eb">₹1.75L – ₹1.90L after Early Bird (list ₹2.34L – ₹2.38L)</td></tr>
     <tr><td style="padding:10px 14px;border-top:1px solid #e5e7eb"><strong>Duration</strong></td><td style="padding:10px 14px;border-top:1px solid #e5e7eb">2 years, 4 semesters (<strong>extendable to 4 years</strong>)</td><td style="padding:10px 14px;border-top:1px solid #e5e7eb">2 years, 4 semesters</td></tr>
     <tr style="background:#f8fafc"><td style="padding:10px 14px"><strong>Exam Mode</strong></td><td style="padding:10px 14px">Online</td><td style="padding:10px 14px">Online</td></tr>
-    <tr><td style="padding:10px 14px;border-top:1px solid #e5e7eb"><strong>MBA Specialisations</strong></td><td style="padding:10px 14px;border-top:1px solid #e5e7eb">12</td><td style="padding:10px 14px;border-top:1px solid #e5e7eb"><strong>26</strong></td></tr>
+    <tr><td style="padding:10px 14px;border-top:1px solid #e5e7eb"><strong>MBA Specialisations</strong></td><td style="padding:10px 14px;border-top:1px solid #e5e7eb">12</td><td style="padding:10px 14px;border-top:1px solid #e5e7eb"><strong>25</strong></td></tr>
     <tr style="background:#f8fafc"><td style="padding:10px 14px"><strong>Programme Identity</strong></td><td style="padding:10px 14px">Dual specialisation option; QS Asia ranked institution</td><td style="padding:10px 14px">Triple Certification: Harvard Business Publishing, PwC India, PMI</td></tr>
   </tbody>
 </table>
@@ -44110,9 +44110,9 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 
 <h3>Chandigarh's 25 specialisations</h3>
 
-<p>All the LPU tracks plus: Airlines and Airport Management, Banking and Insurance, Brand Management, Disaster Management, Entertainment and Media, Event Management, Family Business, Foreign Exchange Management, General Management, International Relations, Product Management, Retail Management, Travel and Tourism Management, Data Science and Artificial Intelligence, Entrepreneurship.</p>
+<p>Ten of LPU's 12 tracks have a same-named or close match on Chandigarh's list. Chandigarh's other 15 are: Airlines and Airport Management, Banking and Insurance, Brand Management, Disaster Management, Entertainment and Media, Event Management, Family Business, Foreign Exchange Management, General Management, International Relations, Product Management, Retail Management, Travel and Tourism Management, Data Science and Artificial Intelligence, Entrepreneurship.</p>
 
-<p>The extra 13 are a mix of high-demand emerging fields (Product Management, Brand Management, Data Science and AI) and niche verticals (Airlines, Disaster, Event, Travel). If your career target is one of the emerging fields, Chandigarh's catalogue is a genuine advantage. If your target is a mainstream track, the extra specialisations do not add value; you would still enrol in Finance or HRM.</p>
+<p>These 15 are a mix of high-demand emerging fields (Product Management, Brand Management, Data Science and AI) and niche verticals (Airlines, Disaster, Event, Travel). If your career target is one of the emerging fields, Chandigarh's catalogue is a genuine advantage. If your target is a mainstream track, the extra specialisations do not add value; you would still enrol in Finance or HRM.</p>
 
 <div class="pull" style="background:#f1f5f9;border-left:4px solid #f97316;border-radius:8px;padding:16px 20px;margin:24px 0;font-size:16px;font-style:italic;color:#0f172a">
 The specialisation count is a marketing number. The one that matters is whether the specific track you plan to enrol in has a strong syllabus. Below we compare the syllabus semester by semester.
@@ -44235,11 +44235,11 @@ The specialisation count is a marketing number. The one that matters is whether 
 
 <h3>Where Chandigarh offers what LPU does not</h3>
 
-<p>Fourteen of Chandigarh's specialisations do not appear on LPU's list. Rather than fabricate LPU columns for these, we are calling them out plainly as a differentiator:</p>
+<p>Fifteen of Chandigarh's specialisations do not appear on LPU's list. Rather than fabricate LPU columns for these, we are calling them out plainly as a differentiator:</p>
 
-<p>Airlines and Airport Management, Banking and Insurance (LPU has Banking and Financial Services, which is a different framing), Brand Management, Disaster Management, Entertainment and Media, Event Management, Family Business, FinTech, Foreign Exchange Management, General Management, International Relations, Product Management, Retail Management, Travel and Tourism Management.</p>
+<p>Airlines and Airport Management, Banking and Insurance (LPU has Banking and Financial Services, which is a different framing), Brand Management, Data Science and Artificial Intelligence (LPU has Data Science, also a different framing), Disaster Management, Entertainment and Media, Entrepreneurship, Event Management, Family Business, Foreign Exchange Management, General Management, International Relations, Product Management, Retail Management, Travel and Tourism Management.</p>
 
-<p>If your target is <strong>FinTech, Product Management, or Brand Management</strong>, Chandigarh's dedicated specialisation is a genuine advantage; you will not find the same on LPU's shortlist. If your target is a niche vertical like Airlines, Disaster, or Event Management, Chandigarh is one of the few UGC-DEB online MBAs that runs a proper syllabus for it.</p>
+<p>If your target is <strong>Product Management or Brand Management</strong>, Chandigarh's dedicated specialisation is a genuine advantage; you will not find the same on LPU's shortlist. If your target is a niche vertical like Airlines, Disaster, or Event Management, Chandigarh is one of the few UGC-DEB online MBAs that runs a proper syllabus for it.</p>
 
 <h2 id="global-certifications">The Chandigarh Triple Certification: What It Adds</h2>
 
@@ -44282,7 +44282,7 @@ The specialisation count is a marketing number. The one that matters is whether 
 <ul>
   <li>You want the higher NIRF rank on your degree (#19 University, #32 Management). This reads faster in interviews than a grade explanation.</li>
   <li>You want industry certificates from PwC India and PMI, plus Harvard case content, appearing on your credential and resume.</li>
-  <li>Your target specialisation is one of the emerging fields (FinTech, Product Management, Brand Management, Data Science and AI) or a niche vertical (Airlines, Disaster, Event, Travel).</li>
+  <li>Your target specialisation is one of the emerging fields (Product Management, Brand Management, Data Science and AI) or a niche vertical (Airlines, Disaster, Event, Travel).</li>
   <li>You want the broader catalogue of specialisation choices even if you will end up picking one of the mainstream tracks.</li>
   <li>Your target roles are corporate finance, deal advisory, HR business partner in an MNC, brand management, B2B marketing, or IT consulting.</li>
   <li>You will complete the programme on the standard two-year timeline and do not need extension flexibility.</li>
@@ -44297,7 +44297,7 @@ The specialisation count is a marketing number. The one that matters is whether 
 <p>Both universities are UGC-DEB approved and both hold NAAC accreditation. The recognition risk is low. But before you enrol, three checks are worth doing:</p>
 
 <ol>
-  <li><strong>Confirm your specialisation is on the current session's list.</strong> Both universities open and close specialisations by intake. The 26 or 12 count is the catalogue, not necessarily what is running for your admission cycle.</li>
+  <li><strong>Confirm your specialisation is on the current session's list.</strong> Both universities open and close specialisations by intake. The 25 or 12 count is the catalogue, not necessarily what is running for your admission cycle.</li>
   <li><strong>Get the fee quote in writing.</strong> Sticker versus scholarship-adjusted quotes vary by intake and by lead-source. Ask the counsellor plainly what the discount is conditional on, whether it applies to all semesters or only the first, and whether it holds if you extend the programme duration. Our <a href="/blog/online-mba-scholarship-india-2026" class="ilink">online MBA scholarship guide</a> covers the full 8-point checklist to run before you pay.</li>
   <li><strong>Cross-check the NAAC and NIRF status.</strong> Both are refreshed annually. Our data reflects the 2025 NIRF cycle; verify the current cycle before you make the final call. Use our <a href="/verify" class="ilink">verify-a-university page</a> for a quick UGC-DEB and NAAC lookup.</li>
 </ol>
@@ -44324,7 +44324,7 @@ The specialisation count is a marketing number. The one that matters is whether 
   <li>If <strong>accreditation grade on the degree</strong> matters more to you, LPU (NAAC A++, and edifyedu.in records AICTE and WES for LPU).</li>
   <li>If <strong>NIRF rank and third-party industry certifications</strong> matter more to you, Chandigarh (#19 University, #32 Management, PwC and PMI stack).</li>
   <li>If your target specialisation is <strong>Business Analytics or Data Science as separately-named tracks</strong>, LPU.</li>
-  <li>If your target specialisation is <strong>FinTech, Product Management, Brand Management, or a niche vertical</strong>, Chandigarh.</li>
+  <li>If your target specialisation is <strong>Product Management, Brand Management, or a niche vertical</strong>, Chandigarh.</li>
   <li>If <strong>duration flexibility</strong> matters, LPU (extendable to four years).</li>
 </ul>
 

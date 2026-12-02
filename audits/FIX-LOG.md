@@ -1,5 +1,26 @@
 # Fix log
 
+## 2026-12-02 · C00 post-merge R3/N1/N2: CU specialisation counts in lpu-vs-chandigarh, Sharda Q5 count (branch fix/integ-mode-gate-copy, not pushed)
+
+- **Why:** audits/qa/2026-12-02-mba-facts-c00-postmerge.md R3 found lib/blog.ts lpu-vs-chandigarh-university-online-mba-2026
+  still printing CU as 26 (table cell, "The 26 or 12 count") and listing FinTech as a CU specialisation, while its own meta,
+  H2 and body say 25. audits/verify/chandigarh-university-online-mba-2026-11-28.md row 10: onlinecu.in lists 25, and
+  "MBA FinTech (Grant Thornton Bharat)" is a separate programme. N2: "All the LPU tracks plus" listed 15 names but said
+  "the extra 13".
+- **What:** table cell and "26 or 12" now 25. Against row 10 and the post's own LPU list, 10 of LPU's 12 have a
+  same-named or close CU match and CU's other 15 are exactly the 15 names the post already listed, so the intro now says
+  that and "These 15". The "do not appear on LPU's list" paragraph drops FinTech and adds the two sheet names it had left
+  out (Entrepreneurship; Data Science and Artificial Intelligence, flagged like Banking and Insurance as a different
+  framing of an LPU track), so it says Fifteen. Thirteen, as first briefed, would have contradicted the 15 two sections up
+  and undercounted CU's own list. FinTech is gone from the three "choose CU for" lines, because it is not an elective.
+  No fee sentence was touched; updatedAt was already 2026-12-02.
+- **Sharda (N1):** the Q5 answer said "offers 5 specialisations ... on the programme list edifyedu.in holds" beside the
+  frozen "6" in the hero, JSON-LD and heads (portal prints 7). q5 now reads frozenMbaSpecCount: when the freeze is above
+  the held list it says "at least 6" and shows the held tracks without a second count. No number was typed by hand; only
+  Sharda has a freeze entry.
+- **Proof:** in the next start build, the post has 0 "26", 0 "Fourteen" and 0 "FinTech" in text and JSON-LD; its head is
+  unchanged. Whole-site diff against 2efbd3fa: this commit changes only the post's text and the Sharda MBA hub's text.
+
 ## 2026-12-02 · Programme mode gate reaches the MBA body copy (branch fix/integ-mode-gate-copy, off integ 2efbd3fa, not pushed)
 
 - **Why:** the C01 post-merge QA (audits/qa/2026-12-02-mba-facts-c01-postmerge.md, item 2) failed the DBAOU MBA hub. C04's

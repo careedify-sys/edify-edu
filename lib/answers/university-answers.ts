@@ -410,6 +410,20 @@ function q5(u: University, n: string): AnswerSection | null {
       sources: ['lib/data.ts programDetails.MBA.specs (partial list)', 'lib/seo/meta-freeze.ts META_MBA_SPEC_COUNT'], backed: true,
     }
   }
+  // C00 QA N1 (integ 2026-12-02): a frozen head count (lib/seo/spec-count-head-freeze.ts,
+  // Sharda 6 while edifyedu.in holds 5 and the portal prints 7) is a floor, so the
+  // answer states it as one and does not print the shorter held count beside it.
+  const frozen = frozenMbaSpecCount(u.id)
+  if (frozen !== undefined && frozen > k) {
+    return {
+      key: 'specialisations', q: 'Q5', heading: `What specialisations does ${n} online MBA offer?`,
+      lead: `${n} offers at least ${frozen} specialisations in its online MBA. The tracks edifyedu.in holds are below. Confirm the full, current list with our counsellor before you pay any fee.`,
+      bullets: specs,
+      notPublished: 'Not recorded on edifyedu.in: the full specialisation list, whether a dual specialisation is offered, or a separate fee for any track.',
+      faq: { q: `What specialisations does ${n} online MBA offer?`, a: `At least ${frozen}. edifyedu.in holds these: ${specs.join(', ')}. Confirm the full list with our counsellor.` },
+      sources: ['lib/data.ts programDetails.MBA.specs', 'lib/seo/spec-count-head-freeze.ts SPEC_COUNT_HEAD_FREEZE'], backed: true,
+    }
+  }
   const lead = k === 1
     ? `${n} offers one specialisation in its online MBA on the programme list edifyedu.in holds: ${specs[0]}. If you want a different track, compare other universities before you apply, and confirm with our counsellor that this track is open for your intake.`
     : `${n} offers ${k} specialisations in its online MBA on the programme list edifyedu.in holds, from ${specs[0]} to ${specs[k - 1]}. The full list is below. Confirm with our counsellor that your chosen specialisation is open for your intake before you pay any fee.`
