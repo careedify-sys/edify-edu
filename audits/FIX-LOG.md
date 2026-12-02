@@ -1,5 +1,54 @@
 # Fix log
 
+## 2026-12-02 · BCA fact fixes D+E: hub content JSON corrections, unsourced template lines off BCA pages (branch claude/bca-enrichment-8ae5aa, local only, not pushed)
+
+- **Why:** decisions R10 (hub content JSON) and R5 plus brief section E (template lines with no source), and QA
+  audits/qa/2026-12-02-bca-pipeline-premerge.md F4, which found the same lines still on BCA pages after the P0 commit.
+- **D. lib/data/page-content/{id}-bca.json (R10):**
+  - dr-br-ambedkar-university-online-bca.json: the "fee not published" TL;DR line, red flag and fee FAQ now state the
+    printed total of ₹63,500, tuition, examination and registration included (https://www.dbrauagracdoe.com/online-bca.html,
+    read 2026-12-02).
+  - swami-rama-himalayan-university-online-bca.json: the same for ₹97,000 regular, ₹89,000 yearly and ₹85,000 one-time
+    (https://srhuonline.com/fee-structure.html), plus the exit after 3 years (6 semesters) with a BCA
+    (https://srhuonline.com/online-bca-hons.html); the unsourced "postgraduate and doctoral eligibility routes" line is gone.
+  - srinivas-university-online-bca.json: the same unsourced four-year eligibility line removed; "4 Years." stays.
+  - mohan-babu-university-online-bca.json: "Newly recognised" removed; "granted as a general programme" now reads "runs as
+    a fixed course list" (https://mbuonline.asia/online-bca.html shows one fixed course list).
+  - silver-oak-university-online-bca.json: "grants it 6 programmes" removed; the register grants it the BCA.
+  - gls-university-online-bca.json: every UGC-DEB approval claim rewritten to the register status (no Online BCA entry for
+    2026-27, last one 2025-26; deb.ugc.ac.in/Home/HEI_Prog_List, read 2026-12-02), the specialisation FAQ says the page
+    names no track, and "recognised BCA" became "a BCA they can study online". The page stays noindex (commit A+B+C).
+  - No JSON added for a hub without one (that flips indexing).
+- **E. Template lines, BCA only (other programmes unchanged):**
+  - careerOutcome: lib/format.ts bcaCareerOutcome drops "recognised for corporate hiring", "builds IT fundamentals for
+    entry-level software careers", "accepted for MCA admission and IT entry-level roles", "with a focus on Data Science
+    modules" and IGNOU's "valid for IT sector jobs and lateral entry into MCA programs". Used by UniHero (BCA hub hero),
+    UniversityPageClient (profile Career Outcome box on the BCA tab) and ProgramPageClient (/programs/bca cards, which also
+    lose the "Strong placement assistance" fallback). The data strings stay; other surfaces read them.
+  - components/UniSpecBody.tsx spec FAQ (visible and FAQPage): "The degree is identical to an on-campus degree." is
+    replaced on BCA by "Confirm in writing that the degree meets the recognition your employer asks for." (QA F4).
+  - components/SectionAbout.tsx: spec branch drops "same institutional weight ... government recruitment portals" on
+    BCA; hub branch drops "delivered through live and recorded sessions" and "strong institutional credibility with
+    employers" on BCA (QA F4). The BCA hub copy is a separate paragraph, so MBA, BBA and MCA keep byte-identical markup.
+  - components/AdmissionSteps.tsx: "Marksheets, ID proof, 2 minutes online" becomes "Documents as the university lists
+    them", and "No entrance exam required for most programs." becomes "Confirm the admission route, including any
+    entrance test, with the university." on BCA (QA F4).
+  - components/RedFlagsBlock.tsx BCA flags: three flags stated, with no data, that each university gives career
+    introductions, has no physical labs and is hired by IT services firms; they are now questions to ask the university.
+    HonestVerdict's BCA lists are audience fit, not facts about a university, and stay.
+- **Q-BCA rows (decisions file, Q-row bookkeeping):** 58 of the 67 Q-BCA rows are resolved by the decision rules and deleted
+  from audits/QUESTIONS-FOR-RISHI.md: exam mode by R1 (exam mode printed only when sourced: B02-2/4/5/7, 04-8/13, B03-5,
+  01-7/12/14/16/19); small-university fees by R2 (B02-3/8/9/12/16, 04-1, 04-12, B03-6/7/8/11, 01-23); major fees by R3,
+  recorded in the A+B+C entry (B03-9/10/12, 01-2/3/6/8/11/13/18); specialisations by R4 and R14 (B02-15, 04-7, 04-10/11,
+  B03-2, 01-9); template lines by R5 (01-1/5/10/17, B03-3); online status by R6 and R7 (B02-11, B03-1, B03-13, 01-21);
+  conflicting figures by R8 (B02-10, B03-4, 01-4); R10 and R11 (B02-13 GLS curriculum stays unprinted, 04-11 Mohan
+  Babu JSON); R12 (B02-1 GGV age limit, B02-6 Mysore eligibility); R13 (01-20); VGU portal (B02-14, facts read from
+  vgu.ac.in instead).
+  Kept, because no official source can settle them: Q-BCA04-2 (MATS site blocked), 04-3 and 04-4 (Mody sites blocked),
+  04-5 and 04-6 (SAGE has no online BCA page), 04-14 and 04-15 (Srinivas site blocked), Q-BCA01-15 (VTU fee page
+  unreadable) and Q-BCA01-22 (KSOU hosts block the crawler). Their text was rewritten to say what the site now
+  does for each (fee suppressed, cloned specs removed, KSOU noindex).
+
 ## 2026-12-02 · BCA fact fixes A+B+C: fees, specialisations, online status (branch claude/bca-enrichment-8ae5aa, local only, not pushed)
 
 - **Why:** the 2 Dec BCA verify sheets (audits/verify/<id>-online-bca-2026-12*.md, audits/verify/bca/<id>.json, their

@@ -4,7 +4,7 @@ import { specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import Image from 'next/image'
 import { isPartialMbaSpecList } from '@/lib/seo/meta-freeze'
 import type { University, ProgramDetail, Program } from '@/lib/data'
-import { cleanCareerOutcome, getProgramLevel } from '@/lib/format'
+import { cleanCareerOutcome, bcaCareerOutcome, getProgramLevel } from '@/lib/format'
 import { getExactFee, formatExactFeeShort, formatExactFeeDetail, isLabelledFee, FEE_COUNSELLOR_LINE } from '@/lib/fees'
 import { TrendingUp } from 'lucide-react'
 import LOGOS_MANIFEST from '@/lib/data/logos-manifest.json'
@@ -93,9 +93,9 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
     ? `edifyedu.in cannot confirm that ${cleanName} holds UGC-DEB entitlement for this ${program} this session. ${doubt.register} Check deb.ugc.ac.in and contact the university directly.`
     : spec
     ? `${program} with ${spec} specialisation from ${cleanName}. ${basis ? basis.metaSentence : 'UGC DEB approved.'}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}`
-    // BCA (P0, 2 Dec 2026): ", recognised for corporate hiring" sits on 40 BCA
-    // careerOutcome strings and no source backs it; the rest of the line stays.
-    : ((program === 'BCA' ? cleanCareerOutcome(pd.careerOutcome || '').replace(/,\s*recognised for corporate hiring(?=\.?$)/i, '') : cleanCareerOutcome(pd.careerOutcome || '')) || `Advance your career with an Online ${program} from ${cleanName}. ${showSpecCount ? `Choose from ${specs.length}+ industry-relevant specialisations. ` : ''}Study while working.`)
+    // BCA (P0 and fact fixes E, 2 Dec 2026): bcaCareerOutcome drops the
+    // unsourced outcome clauses on the BCA careerOutcome strings.
+    : ((program === 'BCA' ? bcaCareerOutcome(pd.careerOutcome || '') : cleanCareerOutcome(pd.careerOutcome || '')) || `Advance your career with an Online ${program} from ${cleanName}. ${showSpecCount ? `Choose from ${specs.length}+ industry-relevant specialisations. ` : ''}Study while working.`)
 
   // MBA reads u.eligibility, the string the body and FAQ print, so the tile
   // cannot disagree with them (Amity said "Grad + 50%" here and 40% below).

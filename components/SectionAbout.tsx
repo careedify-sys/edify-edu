@@ -128,6 +128,8 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
                 ? debGap.warning
                 : basis
                 ? basis.sentence
+                : program === 'BCA'
+                ? 'UGC DEB approval means the degree meets Indian regulatory standards for distance and online education. Confirm in writing that it meets the recognition your employer or next university asks for.'
                 : `The degree carries the same institutional weight as an on-campus ${program} and is valid for private sector employers, government recruitment portals, and further postgraduate studies. UGC DEB approval means the degree meets Indian regulatory standards for distance and online education.`}
             </p>
           </>
@@ -135,16 +137,29 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
           <>
             {customIntro ? (
               <p>{customIntro}</p>
+            ) : program === 'BCA' ? (
+              // BCA fact fixes E (2 Dec 2026): no source for live and recorded sessions on a BCA.
+              <p>
+                {cleanName} runs an Online {program} program{debGap ? '' : ` ${basis ? 'under UGC approval as an Institution of Eminence' : 'recognised by UGC DEB'}`}, designed for working professionals and fresh graduates aiming for careers in {isIT ? 'software development, data science, and IT management' : 'business management, finance, and leadership'}. The {yearsText} programme is studied online. Confirm the class schedule and study mode with the university.
+              </p>
             ) : (
               <p>
                 {cleanName} runs an Online {program} program{debGap ? '' : ` ${basis ? 'under UGC approval as an Institution of Eminence' : 'recognised by UGC DEB'}`}, designed for working professionals and fresh graduates aiming for careers in {isIT ? 'software development, data science, and IT management' : 'business management, finance, and leadership'}. The {yearsText} program is delivered through live and recorded sessions on an online platform{program === 'BCA' ? '' : isExamCentre(u) ? ', with end-semester exams taken in person at designated centres' : isExamFromHome(u) ? ', with no mandatory campus visits' : ''}.
               </p>
             )}
-            <p>
-              {u.naac ? `The university holds NAAC ${u.naac} accreditation` : debGap ? 'The university has no NAAC grade on record here' : 'The university is UGC-DEB entitled for online delivery'}
-              {(() => { const r = formatRank(u, preferForProgram(program)); return r.rank !== null ? ` and a ${r.label} rank` : '' })()}, giving the {program} degree strong institutional credibility with employers.
-              {u.psuEligible ? ' The degree is also eligible for PSU recruitment portals.' : ''}
-            </p>
+            {program === 'BCA' ? (
+              <p>
+                {u.naac ? `The university holds NAAC ${u.naac} accreditation` : debGap ? 'The university has no NAAC grade on record here' : 'The university is UGC-DEB entitled for online delivery'}
+                {(() => { const r = formatRank(u, preferForProgram(program)); return r.rank !== null ? ` and a ${r.label} rank` : '' })()}.
+                {u.psuEligible ? ' The degree is also eligible for PSU recruitment portals.' : ''}
+              </p>
+            ) : (
+              <p>
+                {u.naac ? `The university holds NAAC ${u.naac} accreditation` : debGap ? 'The university has no NAAC grade on record here' : 'The university is UGC-DEB entitled for online delivery'}
+                {(() => { const r = formatRank(u, preferForProgram(program)); return r.rank !== null ? ` and a ${r.label} rank` : '' })()}, giving the {program} degree strong institutional credibility with employers.
+                {u.psuEligible ? ' The degree is also eligible for PSU recruitment portals.' : ''}
+              </p>
+            )}
             {pd.specs && pd.specs.length > 0 && (
               <p>
                 {/* BCA (P0, 2 Dec 2026): no exam clause above (sources-only exam rule) and no capstone clause here; neither has a BCA source. */}

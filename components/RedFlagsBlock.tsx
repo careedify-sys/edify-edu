@@ -40,9 +40,12 @@ function getBBAFlags(cleanName: string): string[] {
 function getBCAFlags(cleanName: string): string[] {
   return [
     `A BCA alone is rarely sufficient for senior software engineering roles at product companies. You will need a strong project portfolio, MCA or M.Tech, or professional certifications alongside the degree from ${cleanName}.`,
-    `Placement assistance is not a placement guarantee. ${cleanName} provides career support and introductions. Technical roles require consistent coding practice, projects, and interview preparation beyond what any degree alone provides.`,
-    `Online BCA lab work is self-directed. Without physical lab sessions, students must independently set up development environments and build real projects. This gap is bridgeable but requires deliberate effort.`,
-    `BCA from an online program does not carry the brand recognition of residential colleges for MNC campus hiring. It is a strong credential for IT services companies, small tech firms, and freelancing but less so for elite product-company campus recruitment.`,
+    // BCA fact fixes E (2 Dec 2026): these three flags used to state, with no
+    // source, that each university gives career introductions, runs no physical
+    // labs, and is hired by IT services firms. They are now questions to ask.
+    `Placement assistance is not a placement guarantee. Ask ${cleanName} in writing which career services it offers online BCA learners. Technical roles need coding practice, projects and interview preparation beyond the degree.`,
+    `Ask ${cleanName} how lab work runs in the online BCA. If it is self-directed, plan to set up your own development environment and build projects.`,
+    `Ask the employers you target how they treat an online BCA before you enrol, and get the university's recognition in writing.`,
   ]
 }
 

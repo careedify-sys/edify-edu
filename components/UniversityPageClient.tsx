@@ -7,7 +7,7 @@ import {
   Briefcase, TrendingUp, Building2, Plus, BookOpen, Users
 } from 'lucide-react'
 import { getUniversitiesByProgram, getPeerUniversitiesSlim } from '@/lib/data-slim'
-import { cleanCareerOutcome, getShortUniversityName } from '@/lib/format'
+import { cleanCareerOutcome, bcaCareerOutcome, getShortUniversityName } from '@/lib/format'
 import { getProgramContent } from '@/lib/content'
 import { SAMPLE_DEGREES, getSampleDegree } from '@/lib/sample-degrees'
 import type { Program, University } from '@/lib/data'
@@ -592,7 +592,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                       <TrendingUp className="text-green-600 shrink-0 mt-0.5" size={20}/>
                       <div>
                         <div className="font-semibold text-green-800 mb-1">Career Outcome</div>
-                        <p className="text-sm text-green-700">{cleanCareerOutcome(pd.careerOutcome)}</p>
+                        <p className="text-sm text-green-700">{displayProgram === 'BCA' ? bcaCareerOutcome(pd.careerOutcome) : cleanCareerOutcome(pd.careerOutcome)}</p>
                       </div>
                     </div>
                   </div>

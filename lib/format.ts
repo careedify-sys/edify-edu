@@ -58,6 +58,28 @@ export function cleanCareerOutcome(text: string): string {
 }
 
 /**
+ * BCA careerOutcome (BCA fact fixes E, 2 Dec 2026): the data strings carry
+ * outcome clauses no source backs ("recognised for corporate hiring", "builds IT
+ * fundamentals for entry-level software careers", "accepted for MCA admission
+ * and IT entry-level roles", "with a focus on Data Science modules", "valid for IT
+ * sector jobs and lateral entry into MCA programs"). BCA pages print the line
+ * without them; the data strings stay, because other surfaces read them.
+ */
+const BCA_OUTCOME_CLAUSES: RegExp[] = [
+  /,\s*recognised for corporate hiring(?=\.?$)/i,
+  /\s+builds IT fundamentals for entry-level software careers(?=\.?$)/i,
+  /,\s*accepted for MCA admission and IT entry-level roles(?=\.?$)/i,
+  /,\s*with a focus on Data Science modules(?=\.?$)/i,
+  /\s+is valid for IT sector jobs and lateral entry into MCA programs(?=\.?$)/i,
+]
+export function bcaCareerOutcome(text: string): string {
+  let t = cleanCareerOutcome(text || '')
+  for (const re of BCA_OUTCOME_CLAUSES) t = t.replace(re, '')
+  t = t.trim()
+  return t && !/[.!?]$/.test(t) ? t + '.' : t
+}
+
+/**
  * Strips trailing "Online" / "(Online)" from a university display name so it can be
  * safely composed with " Online {Program}" without producing "Online Online".
  * Also strips "Deemed to be University", "Deemed University" parentheticals
