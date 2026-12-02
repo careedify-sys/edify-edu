@@ -170,6 +170,7 @@
   "programmes": {
     "MBA": {
       "pageUrl": "https://www.jamiahamdardonline.ac.in/programs",
+      "checkedOn": "2026-12-02",
       "highlights": [
         {
           "claim": "The CDOE programmes page lists the MBA in online mode among its UGC-DEB approved programmes.",
@@ -205,6 +206,7 @@
     },
     "MCA": {
       "pageUrl": "https://www.jamiahamdardonline.ac.in/programs",
+      "checkedOn": "2026-12-02",
       "highlights": [
         {
           "claim": "The CDOE programmes page lists the MCA in online mode among its UGC-DEB approved programmes.",

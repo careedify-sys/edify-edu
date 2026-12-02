@@ -12,7 +12,7 @@ import { getShortUniversityName } from '@/lib/format'
 import { COUPONS } from '@/lib/coupons'
 import type { Program } from '@/lib/data'
 import { getPageContent } from '@/lib/data/page-content'
-import { getUniversityProfile, getProgrammeProfile } from '@/lib/university-profiles'
+import { getProgrammeProfile } from '@/lib/university-profiles'
 import { ProgrammeProfileSections } from './UniversityProfileSections'
 import { getExactFee, formatExactFee, formatExactFeeListLabelled, feeAnswerSentences, isLabelledFee, FEE_COUNSELLOR_LINE } from '@/lib/fees'
 import { nirfForProgramme } from '@/lib/data-slim'
@@ -162,7 +162,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   // Official-site programme data (data/university-profiles/<id>.json,
   // programmes[KEY]). null for every hub without a file, which renders as before.
   const profProg = getProgrammeProfile(u.id, program)
-  const profDate = profProg ? getUniversityProfile(u.id)!.checkedOnText : ''
+  const profDate = profProg?.checkedOnText ?? ''
   // Each profile block rides in the JSX slot of the section it follows, so a
   // hub with no profile renders the exact same element tree (and RSC payload)
   // as before: no extra null children.

@@ -1,5 +1,22 @@
 # Fix log
 
+## 2026-12-02 · Programme content QA F1/F2: programme-level "Sources checked on" date, Desh Bhagat BBA copy (branch feat/programme-content-2026-12-02, local only, not pushed)
+
+- **Why (F1):** UniProgramBody printed the file-level `checkedOn` under every programme block. 39 of the 42 blocks
+  loaded today sit in files dated 28 Nov, so those hubs said "Sources checked on 28 Nov 2026" for text scraped,
+  reviewed and re-fetched on 2 Dec. For 9 blocks the named source domains were not in the 28 Nov file at all, so the
+  line was false. Bumping the file date would have made the /universities/<id> pages false instead, because the
+  university-level items were not re-checked on 2 Dec.
+- **What:** `"checkedOn": "2026-12-02"` added inside each of the 42 programme blocks changed in 30ccc050 (found by
+  diffing every programmes[KEY] between 049ab928 and 30ccc050; file-level `checkedOn` untouched).
+  lib/university-profiles.ts validates the optional programme date (YYYY-MM-DD, not in the future) and sets
+  `ResolvedProgramme.checkedOnText` to it, falling back to the file date. UniProgramBody passes
+  `profProg.checkedOnText`. Self-test gains 3 injected cases (bad format, non-string, future date) plus an
+  override and a fallback check; injected count 300 to 303.
+- **Why (F2):** the Desh Bhagat BBA copy said the plan "opens with Marketing Principles and Basic Accounting", but the
+  raw page (dbuonline_in_program_bba__f0ebf3.txt) lists Marketing Principles and Management in Semester 1 and Basic
+  Accounting in Semester 2. The copy now says exactly that.
+
 ## 2026-12-02 · Official-site programme content on hubs, plus 5 small-university data corrections (branch feat/programme-content-2026-12-02, local only, not pushed)
 
 - **Why:** most BBA, MCA, B.Com and M.Com hubs had no official-site programme content, and three MBA hubs

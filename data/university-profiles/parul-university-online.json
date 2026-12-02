@@ -267,6 +267,7 @@
     },
     "BBA": {
       "pageUrl": "https://paruluniversity.online/undergraduate/online-bba-program/",
+      "checkedOn": "2026-12-02",
       "highlights": [
         {
           "claim": "The BBA curriculum covers marketing, finance, human resource management, business communication and entrepreneurship.",
@@ -400,6 +401,7 @@
     },
     "M.Com": {
       "pageUrl": "https://paruluniversity.online/postgraduate/online-m-com-program/",
+      "checkedOn": "2026-12-02",
       "highlights": [
         {
           "claim": "The M.Com is aimed at roles in financial analysis, corporate accounting, taxation and business consultancy.",

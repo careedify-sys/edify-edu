@@ -279,6 +279,7 @@
     },
     "B.Com": {
       "pageUrl": "https://sgtonline.in/bcom",
+      "checkedOn": "2026-12-02",
       "highlights": [
         {
           "claim": "The B.Com is delivered fully online.",
@@ -414,6 +415,7 @@
     },
     "MCA": {
       "pageUrl": "https://sgtonline.in/mca",
+      "checkedOn": "2026-12-02",
       "highlights": [
         {
           "claim": "The MCA is delivered fully online.",

@@ -156,6 +156,7 @@
     },
     "MCA": {
       "pageUrl": "https://niuonline.edu.in/programme-detail/mca/",
+      "checkedOn": "2026-12-02",
       "highlights": [
         {
           "claim": "The MCA syllabus is offered in three tracks: AI & Data Science, Cyber Security, and AI & ML.",
@@ -238,6 +239,7 @@
     },
     "BBA": {
       "pageUrl": "https://niuonline.edu.in/programme-detail/bba/",
+      "checkedOn": "2026-12-02",
       "highlights": [
         {
           "claim": "The BBA covers management, finance, marketing, human resources and operations.",

@@ -87,6 +87,7 @@
   "programmes": {
     "MBA": {
       "pageUrl": "https://geuonline.com/mba/",
+      "checkedOn": "2026-12-02",
       "highlights": [
         {
           "claim": "The MBA offers a major and a minor specialisation; the choice is made at the start and cannot be changed later.",
@@ -145,6 +146,7 @@
     },
     "MCA": {
       "pageUrl": "https://geuonline.com/mca",
+      "checkedOn": "2026-12-02",
       "highlights": [
         {
           "claim": "Learners get support on an online portal plus personal counselling sessions.",
@@ -217,6 +219,7 @@
     },
     "BBA": {
       "pageUrl": "https://geuonline.com/bba/",
+      "checkedOn": "2026-12-02",
       "highlights": [
         {
           "claim": "Delivery: learning support on the online portal plus personal counselling sessions; login credentials give access to study material, video sessions, e-books, announcements and quizzes.",
@@ -253,6 +256,7 @@
     },
     "B.Com": {
       "pageUrl": "https://geuonline.com/bcom/",
+      "checkedOn": "2026-12-02",
       "highlights": [
         {
           "claim": "Delivery: learning support on the online portal plus personal counselling sessions; login credentials give access to study material, video sessions, e-books, announcements and quizzes.",

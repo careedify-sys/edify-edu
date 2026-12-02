@@ -179,6 +179,7 @@
   "programmes": {
     "B.Com": {
       "pageUrl": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com.",
+      "checkedOn": "2026-12-02",
       "highlights": [
         {
           "claim": "The programme mode is stated as fully online.",

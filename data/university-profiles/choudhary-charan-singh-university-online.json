@@ -151,6 +151,7 @@
     },
     "MCA": {
       "pageUrl": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html",
+      "checkedOn": "2026-12-02",
       "highlights": [
         {
           "claim": "The syllabus combines programming, databases, cloud computing and cybersecurity.",
@@ -210,6 +211,7 @@
     },
     "BBA": {
       "pageUrl": "https://www.ccsuniversitycdoe.com/bba-ol.html",
+      "checkedOn": "2026-12-02",
       "highlights": [
         {
           "claim": "The curriculum covers marketing, finance, HRM, entrepreneurship, analytics and leadership.",
