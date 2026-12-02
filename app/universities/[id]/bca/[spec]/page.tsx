@@ -1,5 +1,6 @@
 // app/universities/[id]/bca/[spec]/page.tsx
 import { headView } from '@/lib/seo/c05-head-freeze'
+import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 import { notFound, redirect } from 'next/navigation'
 import type { Metadata } from 'next'
 import { getUniversityById } from '@/lib/data'
@@ -10,7 +11,7 @@ import { getTitleName, getShortTitleName, shortenSpec, clampTitle, clampTitleSpe
 import { getExactFee, formatExactFeeShort } from '@/lib/fees'
 import { pageKeywords } from '@/lib/page-keywords'
 import { naacSuffix, naacSegment, naacAccredited } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity, unverifiedDescription } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, shouldIndexProgramme, unverifiedDescription } from '@/lib/seo/mode-unverified'
 import { isSpecNoindexed } from '@/lib/seo/spec-noindex'
 import { formatUniversityDisplayName } from '@/lib/format'
 
@@ -61,7 +62,8 @@ export async function generateMetadata(
     shortSpec,
   )
   const description = shouldIndexUniversity(u.id) ? clampDescription(`${formatUniversityDisplayName(u.name)} Online BCA in ${spec} ${year}: ${feeExact ? `${feeExact} fees` : 'fees on request'}${naacSegment(u.naac)}${nirfStr}. UGC-DEB approved 3-year degree. Check syllabus, eligibility & career scope free.`) : unverifiedDescription(u.name, 'BCA')
-  return {
+  // BCA fact fixes (2026-12-02): head pins keep the 840bb450 title and meta (lib/seo/bca-factfix-head-pins.ts).
+  return applyHeadPin(`/universities/${u.id}/bca/${canonicalSlug}`, {
     title,
     description,
     // Own OG/Twitter, so this page stops inheriting the university layout's
@@ -69,8 +71,11 @@ export async function generateMetadata(
     openGraph: { title, description, type: 'website', images: [{ url: 'https://edifyedu.in/og.png', width: 1200, height: 630 }] },
     twitter: { card: 'summary', title, description, images: ['https://edifyedu.in/og.png'] },
     alternates: { canonical: `https://edifyedu.in/universities/${u.id}/bca/${canonicalSlug}` },
-    robots: { index: shouldIndexUniversity(u.id) && !isSpecNoindexed(u.id, 'bca', canonicalSlug), follow: true },
-  }
+    // BCA fact fixes (2026-12-02): shouldIndexProgramme, so a BCA under a
+    // programme-level doubt (MODE_UNVERIFIED_PROGRAMMES or
+    // mode-unverified-programmes.json) takes its spec pages out with the hub.
+    robots: { index: shouldIndexProgramme(u.id, 'BCA') && !isSpecNoindexed(u.id, 'bca', canonicalSlug), follow: true },
+  })
 }
 
 // ── Page Component ────────────────────────────────────────────────────────────

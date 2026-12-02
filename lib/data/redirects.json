@@ -1889,6 +1889,941 @@
       "source": "/universities/chandigarh-university-online/mba/fintech-management",
       "destination": "/universities/chandigarh-university-online/mba",
       "permanent": true
+    },
+    {
+      "source": "/universities/assam-don-bosco-university-online/bca/computer-science-and-information-technology",
+      "destination": "/universities/assam-don-bosco-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chandigarh-university-online/bca/general",
+      "destination": "/universities/chandigarh-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chandigarh-university-online/bca/general-management",
+      "destination": "/universities/chandigarh-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/charusat-university-online/bca/general",
+      "destination": "/universities/charusat-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/charusat-university-online/bca/general-management",
+      "destination": "/universities/charusat-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/ai-and-ml",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/ai-ml",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/artificial-intelligence",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/artificial-intelligence-and-machine-learning",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/artificial-intelligence-machine-learning",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/cloud-computing",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/cloud-computing-and-internet-of-things",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/cloud-technology",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/computer-applications-data-science",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/cyber-security",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/cyber-security-and-forensics",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/cyber-security-forensics",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/cybersecurity",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/data-science",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/data-science--ai",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/data-science-ai",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/data-science-analytics",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/data-science-and-analytics",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/machine-learning",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/mobile-development",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca/web-development",
+      "destination": "/universities/chhatrapati-shahu-ji-maharaj-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/dayananda-sagar-university-online/bca/general",
+      "destination": "/universities/dayananda-sagar-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/dayananda-sagar-university-online/bca/general-management",
+      "destination": "/universities/dayananda-sagar-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/dr-babasaheb-ambedkar-open-university-online/bca/general",
+      "destination": "/universities/dr-babasaheb-ambedkar-open-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/dr-babasaheb-ambedkar-open-university-online/bca/general-management",
+      "destination": "/universities/dr-babasaheb-ambedkar-open-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/galgotias-university-online/bca/general",
+      "destination": "/universities/galgotias-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/galgotias-university-online/bca/general-management",
+      "destination": "/universities/galgotias-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gla-university-online/bca/computer-applications-data-science",
+      "destination": "/universities/gla-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gla-university-online/bca/computer-applications-financial-technology-ai",
+      "destination": "/universities/gla-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gls-university-online/bca/ai-machine-learning",
+      "destination": "/universities/gls-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gls-university-online/bca/artificial-intelligence",
+      "destination": "/universities/gls-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gls-university-online/bca/artificial-intelligence-machine-learning",
+      "destination": "/universities/gls-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gls-university-online/bca/computer-applications-data-science",
+      "destination": "/universities/gls-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gls-university-online/bca/cyber-security",
+      "destination": "/universities/gls-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gls-university-online/bca/cyber-security-and-forensics",
+      "destination": "/universities/gls-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gls-university-online/bca/cyber-security-forensics",
+      "destination": "/universities/gls-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gls-university-online/bca/cybersecurity",
+      "destination": "/universities/gls-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gls-university-online/bca/data-science",
+      "destination": "/universities/gls-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gls-university-online/bca/data-science--ai",
+      "destination": "/universities/gls-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gls-university-online/bca/data-science-ai",
+      "destination": "/universities/gls-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gls-university-online/bca/data-science-analytics",
+      "destination": "/universities/gls-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gls-university-online/bca/data-science-and-analytics",
+      "destination": "/universities/gls-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/gls-university-online/bca/machine-learning",
+      "destination": "/universities/gls-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/ai-and-ml",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/ai-ml",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/artificial-intelligence",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/artificial-intelligence-and-machine-learning",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/artificial-intelligence-machine-learning",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/cloud-computing",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/cloud-computing-and-internet-of-things",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/cloud-technology",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/computer-applications-data-science",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/cyber-security",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/cyber-security-and-forensics",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/cyber-security-forensics",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/cybersecurity",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/data-science",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/data-science--ai",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/data-science-ai",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/data-science-analytics",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/data-science-and-analytics",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/machine-learning",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/mobile-development",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/graphic-era-university-online/bca/web-development",
+      "destination": "/universities/graphic-era-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/guru-ghasidas-vishwavidyalaya-online/bca/computer-science-and-it",
+      "destination": "/universities/guru-ghasidas-vishwavidyalaya-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/guru-ghasidas-vishwavidyalaya-online/bca/computer-science-it",
+      "destination": "/universities/guru-ghasidas-vishwavidyalaya-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/ignou-online/bca/computing-information-technology-foundation",
+      "destination": "/universities/ignou-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/integral-university-online/bca/general",
+      "destination": "/universities/integral-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/integral-university-online/bca/general-management",
+      "destination": "/universities/integral-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/ai-and-ml",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/ai-ml",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/artificial-intelligence",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/artificial-intelligence-and-machine-learning",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/artificial-intelligence-machine-learning",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/cloud-computing",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/cloud-computing-and-internet-of-things",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/cloud-technology",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/computer-applications-data-science",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/cyber-security",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/cyber-security-and-forensics",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/cyber-security-forensics",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/cybersecurity",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/data-science",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/data-science--ai",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/data-science-ai",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/data-science-analytics",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/data-science-and-analytics",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/machine-learning",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/mobile-development",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jamia-hamdard-online/bca/web-development",
+      "destination": "/universities/jamia-hamdard-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/computer-applications-data-science",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/cyber-security",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/cyber-security-and-forensics",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/cyber-security-forensics",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/cybersecurity",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/data-science",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/data-science--ai",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/data-science-ai",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/data-science-analytics",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/data-science-and-analytics",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/full-stack",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/full-stack-development",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/full-stack-development-and-devops",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/full-stack-web-development",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/ai",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/lovely-professional-university-online/bca/web-development",
+      "destination": "/universities/lovely-professional-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/maharishi-markandeshwar-university-online/bca/general",
+      "destination": "/universities/maharishi-markandeshwar-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/maharishi-markandeshwar-university-online/bca/general-management",
+      "destination": "/universities/maharishi-markandeshwar-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/ai-and-ml",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/ai-ml",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/artificial-intelligence",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/artificial-intelligence-and-machine-learning",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/artificial-intelligence-machine-learning",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/cloud-computing",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/cloud-computing-and-internet-of-things",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/cloud-technology",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/computer-applications-data-science",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/cyber-security",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/cyber-security-and-forensics",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/cyber-security-forensics",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/cybersecurity",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/data-science",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/data-science--ai",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/data-science-ai",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/data-science-analytics",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/data-science-and-analytics",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/machine-learning",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/mobile-development",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mody-university-online/bca/web-development",
+      "destination": "/universities/mody-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/ai-and-ml",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/ai-ml",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/artificial-intelligence",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/artificial-intelligence-and-machine-learning",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/artificial-intelligence-machine-learning",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/cloud-computing",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/cloud-computing-and-internet-of-things",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/cloud-technology",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/computer-applications-data-science",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/cyber-security",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/cyber-security-and-forensics",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/cyber-security-forensics",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/cybersecurity",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/data-science",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/data-science--ai",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/data-science-ai",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/data-science-analytics",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/data-science-and-analytics",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/machine-learning",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/mobile-development",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sage-university-online/bca/web-development",
+      "destination": "/universities/sage-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sharda-university-online/bca/general",
+      "destination": "/universities/sharda-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sharda-university-online/bca/general-management",
+      "destination": "/universities/sharda-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/shobhit-university-online/bca/general",
+      "destination": "/universities/shobhit-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/shobhit-university-online/bca/general-management",
+      "destination": "/universities/shobhit-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/shoolini-university-online/bca/cloud-security",
+      "destination": "/universities/shoolini-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/shoolini-university-online/bca/cloud-technology-and-information-security",
+      "destination": "/universities/shoolini-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/shoolini-university-online/bca/cloud-technology-information-security",
+      "destination": "/universities/shoolini-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/shoolini-university-online/bca/information-security",
+      "destination": "/universities/shoolini-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/shoolini-university-online/bca/web-development",
+      "destination": "/universities/shoolini-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/srm-institute-science-technology-online/bca/analytics",
+      "destination": "/universities/srm-institute-science-technology-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/srm-institute-science-technology-online/bca/business-analytics",
+      "destination": "/universities/srm-institute-science-technology-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/srm-institute-science-technology-online/bca/business-analytics-and-ai",
+      "destination": "/universities/srm-institute-science-technology-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/srm-institute-science-technology-online/bca/data-analytics",
+      "destination": "/universities/srm-institute-science-technology-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/srm-university-sikkim-online/bca/general",
+      "destination": "/universities/srm-university-sikkim-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/srm-university-sikkim-online/bca/general-management",
+      "destination": "/universities/srm-university-sikkim-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/symbiosis-university-online/bca/general",
+      "destination": "/universities/symbiosis-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/symbiosis-university-online/bca/general-management",
+      "destination": "/universities/symbiosis-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/university-of-mysore-online/bca/general",
+      "destination": "/universities/university-of-mysore-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/university-of-mysore-online/bca/general-management",
+      "destination": "/universities/university-of-mysore-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vignan-university-online/bca/computer-applications-data-science",
+      "destination": "/universities/vignan-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vignan-university-online/bca/data-science",
+      "destination": "/universities/vignan-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vignan-university-online/bca/data-science--ai",
+      "destination": "/universities/vignan-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vignan-university-online/bca/data-science-ai",
+      "destination": "/universities/vignan-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vignan-university-online/bca/data-science-analytics",
+      "destination": "/universities/vignan-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vignan-university-online/bca/data-science-and-analytics",
+      "destination": "/universities/vignan-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vivekananda-global-university-online/bca/computer-applications-data-science",
+      "destination": "/universities/vivekananda-global-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vivekananda-global-university-online/bca/data-science",
+      "destination": "/universities/vivekananda-global-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vivekananda-global-university-online/bca/data-science--ai",
+      "destination": "/universities/vivekananda-global-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vivekananda-global-university-online/bca/data-science-ai",
+      "destination": "/universities/vivekananda-global-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vivekananda-global-university-online/bca/data-science-analytics",
+      "destination": "/universities/vivekananda-global-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vivekananda-global-university-online/bca/data-science-and-analytics",
+      "destination": "/universities/vivekananda-global-university-online/bca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vivekananda-global-university-online/bca/ux-design",
+      "destination": "/universities/vivekananda-global-university-online/bca",
+      "permanent": true
     }
   ]
 }

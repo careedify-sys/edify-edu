@@ -46,6 +46,24 @@ export const NO_UNSOURCED_FEE_COMPONENTS = new Set([
   'atlas-skilltech-university-online',
 ])
 
+// BCA fact fixes (2026-12-02): these universities got a sourced BCA fee in
+// lib/data.ts feeBreakdown.bca. None of their BCA pages or prospectuses names
+// a lending partner or says study material is included, so the template lines
+// stay off their BCA pages. Scoped to BCA so their other programmes' pages do
+// not change.
+export const NO_UNSOURCED_BCA_FEE_COMPONENTS = new Set([
+  'mangalayatan-university-online', 'university-of-mysore-online', 'guru-ghasidas-vishwavidyalaya-online',
+  'srm-university-sikkim-online', 'shobhit-university-online', 'dr-babasaheb-ambedkar-open-university-online',
+  'gujarat-university-online', 'charusat-university-online', 'vivekananda-global-university-online',
+  'jamia-hamdard-online', 'savitribai-phule-pune-university-online', 'assam-don-bosco-university-online',
+  'hindustan-institute-technology-online',
+])
+
+/** True when the generic lender and study-material lines must not print for this programme. */
+export function noUnsourcedFeeComponents(id: string, program: string): boolean {
+  return NO_UNSOURCED_FEE_COMPONENTS.has(id) || (program === 'BCA' && NO_UNSOURCED_BCA_FEE_COMPONENTS.has(id))
+}
+
 /**
  * True only when the fee source is known to name no payment plan: the id is in
  * NO_UNSOURCED_FEE_COMPONENTS AND its sourced feeBreakdown for this programme
@@ -56,7 +74,7 @@ export const NO_UNSOURCED_FEE_COMPONENTS = new Set([
  * this matches Shivaji's MBA only.
  */
 export function hasNoPublishedPaymentPlan(u: University, program: Program): boolean {
-  if (!NO_UNSOURCED_FEE_COMPONENTS.has(u.id)) return false
+  if (!noUnsourcedFeeComponents(u.id, program)) return false
   const key = program.toLowerCase().replace(/\./g, '') as keyof NonNullable<University['feeBreakdown']>
   const bd = u.feeBreakdown?.[key]
   const plans = (u.feePlans as Record<string, unknown[]> | undefined)?.[key]
@@ -141,9 +159,9 @@ export default function FeeBreakdown({ u, pd, program, cleanName, headingOverrid
       label: e.label,
       value: `${formatINR(e.amount)}${e.per ? ` ${e.per}` : ''}, charged separately`,
     })),
-    ...(NO_UNSOURCED_FEE_COMPONENTS.has(u.id) ? [] : [{ label: 'Study Material', value: 'Included (digital)' }]),
+    ...(noUnsourcedFeeComponents(u.id, program) ? [] : [{ label: 'Study Material', value: 'Included (digital)' }]),
   ]
-  const unsourcedOk = !NO_UNSOURCED_FEE_COMPONENTS.has(u.id)
+  const unsourcedOk = !noUnsourcedFeeComponents(u.id, program)
 
   return (
     <section className="rounded-xl border border-slate-200 bg-white p-6">

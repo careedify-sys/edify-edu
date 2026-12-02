@@ -4,6 +4,7 @@
 // resolveProgramme('bca'). See MBA route for the full class-A defect this
 // closes. Edge middleware /bca path (section 2d) turns class-A into HTTP 404.
 import { headView } from '@/lib/seo/c05-head-freeze'
+import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { UNIVERSITIES, getUniversityById } from '@/lib/data'
@@ -17,7 +18,7 @@ import UniProgramBody from '@/components/UniProgramBody'
 import { pageKeywords } from '@/lib/page-keywords'
 import { resolveProgramme } from '@/lib/seo/resolve-programme'
 import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, shouldIndexProgramme, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { durationYears as parseDurationYears } from '@/lib/seo/duration'
 
@@ -77,7 +78,8 @@ export async function generateMetadata(
     ? baseDescription
     : unverifiedDescription(u.name, 'BCA')
 
-  return {
+  // BCA fact fixes (2026-12-02): head pins keep the 840bb450 title and meta (lib/seo/bca-factfix-head-pins.ts).
+  return applyHeadPin(`/universities/${u.id}/bca`, {
     title,
     description,
     keywords,
@@ -85,7 +87,7 @@ export async function generateMetadata(
     openGraph: { title, description, type: 'website', images: [{ url: 'https://edifyedu.in/og.png', width: 1200, height: 630 }] },
     twitter: { card: 'summary', title, description, images: ['https://edifyedu.in/og.png'] },
     robots: { index: shouldIndexProgrammeHub(uReal, 'BCA').shouldIndex, follow: true },
-  }
+  })
 }
 
 function BCAProgramSchema({
@@ -104,7 +106,7 @@ function BCAProgramSchema({
     '@context': 'https://schema.org',
     '@type': 'EducationalOccupationalProgram',
     name: `${formatUniversityDisplayName(u.name)} ${onlinePrefix(u.id)}BCA`,
-    description: `UGC-DEB approved ${onlinePrefix(u.id)}BCA from ${u.name}.${naacAccredited(u.naac)} ${pd.specs?.length || 0}+ specialisations${getProgramSchemaFeeFragment(u, 'BCA')}.`,
+    description: `UGC-DEB approved ${onlinePrefix(u.id)}BCA from ${u.name}.${naacAccredited(u.naac)}${pd.specs?.length ? ` ${pd.specs.length}+ specialisations` : ''}${getProgramSchemaFeeFragment(u, 'BCA')}.`,
     url: pageUrl,
     provider: {
       '@type': 'CollegeOrUniversity',
@@ -131,12 +133,18 @@ function BCAProgramSchema({
     ],
   }
 
+  // BCA fact fixes (2026-12-02), as MBA C02: programSchema says "UGC-DEB
+  // approved" and educationalProgramMode 'Online'. Neither holds where the BCA
+  // is under a programme-level doubt, so emit the breadcrumb only.
+  const emitProgram = shouldIndexProgramme(u.id, 'BCA')
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(programSchema) }}
-      />
+      {emitProgram && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(programSchema) }}
+        />
+      )}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}

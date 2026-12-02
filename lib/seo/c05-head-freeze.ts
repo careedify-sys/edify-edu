@@ -48,11 +48,31 @@ export function isC05HeadFrozen(id: string): boolean {
   return id in BEFORE_C05
 }
 
+// BCA fact fixes (2026-12-02): these universities got their first sourced BCA
+// fee in lib/data.ts feeBreakdown.bca. Titles and metas are frozen (no title
+// changes), so the head templates and the /fees head count read the record
+// without it, exactly as before. Body copy uses the real record. Per-page head
+// pins for the same change are in lib/seo/bca-factfix-head-pins.ts.
+const BCA_FEE_ADDED_20261202: ReadonlySet<string> = new Set([
+  'mangalayatan-university-online', 'hindustan-institute-technology-online', 'guru-ghasidas-vishwavidyalaya-online',
+  'dr-babasaheb-ambedkar-open-university-online', 'university-of-mysore-online', 'gujarat-university-online',
+  'charusat-university-online', 'vivekananda-global-university-online', 'shobhit-university-online',
+  'assam-don-bosco-university-online', 'savitribai-phule-pune-university-online', 'srm-university-sikkim-online',
+  'jamia-hamdard-online', 'dr-br-ambedkar-university-online', 'swami-rama-himalayan-university-online',
+])
+
+function withoutBcaFee(u: University): University {
+  if (!u.feeBreakdown?.bca) return u
+  const { bca: _b, ...rest } = u.feeBreakdown as Record<string, unknown>
+  return { ...u, feeBreakdown: rest as University['feeBreakdown'] }
+}
+
 /** The record as the head templates saw it before c05. Titles, descriptions and keywords only. */
-export function headView<T extends University | undefined | null>(u: T): T {
-  if (!u) return u
+export function headView<T extends University | undefined | null>(u0: T): T {
+  if (!u0) return u0
+  const u = (BCA_FEE_ADDED_20261202.has(u0.id) ? withoutBcaFee(u0) : u0) as NonNullable<T>
   const b = BEFORE_C05[u.id]
-  if (!b) return u
+  if (!b) return u as T
   const v: University = { ...u }
   if (b.naac !== undefined) v.naac = b.naac
   if (b.city !== undefined) v.city = b.city

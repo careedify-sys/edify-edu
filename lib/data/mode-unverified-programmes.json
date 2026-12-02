@@ -20,6 +20,16 @@
       "status": "Dr. Babasaheb Ambedkar Open University does not offer this MBA in online mode. The UGC-DEB register for 2026-27 lists its MBA under Open and Distance Learning only, and its online postgraduate programmes do not include an MBA.",
       "checkedOn": "2026-11-28",
       "sheet": "audits/verify/dr-babasaheb-ambedkar-open-university-online-mba-2026-11-28.md"
+    },
+    "madurai-kamaraj-university-online|BCA": {
+      "status": "Madurai Kamaraj University does not offer this BCA in online mode. The UGC-DEB register lists no online BCA for 2026-27; it lists the BCA under Open and Distance Learning only.",
+      "checkedOn": "2026-12-02",
+      "sheet": "audits/verify/madurai-kamaraj-university-online-online-bca-2026-12.md"
+    },
+    "karnataka-state-open-university-online|BCA": {
+      "status": "Karnataka State Open University does not offer this BCA in online mode. The UGC-DEB register lists no online BCA for 2026-27; it lists the BCA under Open and Distance Learning only.",
+      "checkedOn": "2026-12-02",
+      "sheet": "audits/verify/karnataka-state-open-university-online-online-bca-2026-12.md"
     }
   }
 }

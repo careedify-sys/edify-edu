@@ -1,5 +1,107 @@
 # Fix log
 
+## 2026-12-02 · BCA fact fixes A+B+C: fees, specialisations, online status (branch claude/bca-enrichment-8ae5aa, local only, not pushed)
+
+- **Why:** the 2 Dec BCA verify sheets (audits/verify/<id>-online-bca-2026-12*.md, audits/verify/bca/<id>.json, their
+  "Resolution (2 Dec)" tables) and audits/bca-decisions-2026-12-02.md (R2, R4, R6, R7) found BCA pages printing fees
+  the universities never publish (placeholder ranges, our own 3 x yearly sums, an ODL prospectus fee), specialisations
+  no university offers ("General Management" on 13 BCAs, a 6-item template cloned across Jamia, Graphic Era, CSJMU,
+  Mody and SAGE), and four BCAs with no online entry in the UGC-DEB register for 2026-27.
+- **A. Fees (small universities only, printed as published, never summed)** in lib/data.ts feeBreakdown.bca:
+  - Totals: Mangalayatan ₹70,000 all inclusive (:1425, https://www.muonline.ac.in/courses/bca); Dr B.R. Ambedkar
+    ₹63,500 (:10629, https://www.dbrauagracdoe.com/online-bca.html); Swami Rama ₹97,000 regular, ₹89,000 yearly,
+    ₹85,000 one-time (:10906, https://srhuonline.com/fee-structure.html); Mysore ₹52,875 whole programme (:4031,
+    https://www.uni-mysore.in/online-bca-degree-program); GGV ₹1,47,200 (:3627, https://www.ggu.ac.in/cdoe-programs);
+    SRM Sikkim ₹1,17,000 total, ₹19,500 per semester (:6678, https://degree.onlinesrm.in/srmus-online-bca); Shobhit
+    ₹75,000 for 3 years, with exam ₹3,000 a year and admission ₹500 as feeExtras.bca (:5717, https://shobhit.online/bca/).
+  - Per period, no total: DBAOU ₹7,500 per semester (:3717, https://baouonline.edu.in/index.php/fees-structure);
+    Gujarat ₹13,125 first year and ₹12,000 a year after, duration '4 Years' (:4205, :4220,
+    https://online.gujaratuniversity.ac.in/pdf/National_Fees%20Structure_GU.pdf); CHARUSAT ₹50,000 per year (:4285,
+    https://charusat.online/programs/bca.html); VGU ₹44,000 per year (:4648,
+    https://vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education); Jamia ₹16,500 per semester,
+    admission and exam included (:8240, Prospectus 2026 p.21); SPPU tuition ₹43,720 per year, with exam ₹3,940 a year
+    and registration ₹1,000 as feeExtras.bca (:6597, https://www.cdoe.sppuef.in/BCA-Online); ADBU ₹25,000 per
+    semester, duration '3 Yrs' without "max 5" (:5901, :5975,
+    https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/BCA.pdf); Hindustan ₹39,000 per year and ₹19,500 per
+    semester (:3560, https://code.hindustanuniv.ac.in/bca/) plus a new programDetails.BCA block with no specs (:3593).
+    Its exam fee is self-contradictory on the page and is not printed.
+  - getFeeExtras (lib/fees.ts) and the feeExtras type now take a bca key.
+  - Suppressed (no official figure): GLS, Mody, SAGE, MATS (₹90,000 was our 3 x ₹30,000; its feeBreakdown.bca line
+    is deleted), CSJMU (₹17,000 is the ODL prospectus), VTU (2023 notification only), KSOU. Mechanism: the existing
+    DRIFT_PAIRS suppression in lib/fees.ts getExactFee. pd.fees strings are unchanged, so check-fee-baseline and hub
+    indexing (feeOk) do not move.
+  - components/FeeBreakdown.tsx: NO_UNSOURCED_BCA_FEE_COMPONENTS and noUnsourcedFeeComponents(id, program). None of
+    the new-fee universities' BCA pages names a lending partner or says study material is included, so those template
+    lines stay off their BCA pages only. DBRAU and SRHU were already in NO_UNSOURCED_FEE_COMPONENTS.
+  - SRM Sikkim feeMin ₹1,10,000 is the MBA total (onlinesrm.in/mba), not a BCA figure, so it stays.
+- **Majors: no fee changed. Portal differences for Rishi (sources in each sheet):** Amity one-time ₹1,54,000 vs our
+  ₹1.75L; Amrita tuition ₹1,41,000 vs ₹165K; CU ₹1,86,000 / ₹1,39,500 early bird (3 certificates ₹1,99,998 /
+  ₹1,49,999) vs ₹1,77,000; GLA prints parts only (tuition ₹88,500, exam ₹9,000, one-time ₹500 and ₹1,800) vs our sum
+  ₹99,800; Graphic Era ₹32,500 a year vs ₹45K-₹108K; JAIN ₹1,20,000 / ₹1,50,000 vs ₹135K; KL ₹91,500 (₹52,500 at 50%
+  concession) vs ₹79K; LPU lump sum ₹1,11,360 not rendered; Manav Rachna lump sum ₹1,51,400 vs ₹150K; Parul ₹80,000
+  lump sum vs ₹1,10,000; Shoolini ₹1,35,000 regular / ₹96,000 offer vs ₹90K-₹110K; SRMIST ₹1,29,000 tuition (exam
+  extra) vs ₹1.50L; UPES handbook ₹1,69,999 vs ₹1,50,000; Vignan ₹36,000 a year (brochure) and Data Science page
+  ₹1,10,000 vs ₹1,21,000; Yenepoya ₹66,000 total (₹22,000 a year) vs ₹105K-₹120K; Sharda programFees.bca 120000 vs
+  printed ₹1,35,000, registration ₹500 and exam ₹3,500 a year extra; Bharati Vidyapeeth Honours ₹1,72,000 not shown;
+  Uttaranchal's other payment plans not shown.
+- **B. Specialisations (R4), lib/data.ts programDetails.BCA.specs:** removed "General Management" from DSU (:955),
+  Galgotias (:1946, 'Elective-based' kept), Symbiosis (:2169), Sharda (:2460), CU (:3065), Integral (:3201), DBAOU
+  (:3757), Mysore (:4085), CHARUSAT (:4331), MMU (:4515), Shobhit (:5771) and SRM Sikkim (:6743); LPU all three
+  (:818); Shoolini Web Development and Cloud Technology & Information Security (:1602); Vignan Data Science (:2550);
+  GGV 'Computer Science and IT' (:3663); GLS all three (:4414); VGU UX Design and Data Science (:4702, current CDOE
+  card "AI, Cloud, Blockchain"); ADBU 'Computer Science and Information Technology' (:5973); SRMIST Data Analytics
+  (:7587); GLA the '– Data Science' and '– Financial Technology & AI' tracks (:7966); the cloned 6-item template on
+  Jamia (:8272), Graphic Era (:8661), CSJMU (:9510), Mody (:10072) and SAGE (:10165); IGNOU 'Computing & Information
+  Technology Foundation' (:10323). No spec added (content freeze), no slug renamed.
+  - Kept and noted: MUJ (Rishi's chart), UPES (sources conflict), Yenepoya 'Animation and Graphic Design' (portal says
+    Multimedia and Animation, wording only), JAIN and Amity wording differences, Amity 'Computer Applications' (JSON
+    general:false), Galgotias 'Elective-based', KSOU and Srinivas (unreadable). MATS keeps its six specs as the brief
+    says (site unreadable), although they are the same clone as Mody and SAGE; flagged for Rishi.
+  - Retirement, as C01: every removed slug is in lib/data/spec-slug-consolidation.json "retired" (27 pairs), so
+    manifest rows and aliases no longer resolve. lib/data/redirects.json (the C00 mechanism, loaded by next.config.js): 187 permanent
+    redirects (permanent: true, so 308, the same status C01 uses) to the BCA hub, one per URL that served a page or a 308 before (old vs new lib/data/spec-allowlist.json).
+    Shoolini /bca/web-development would otherwise 308 to full-stack-development through a rescue rule; the redirect
+    sends it to the hub. valid-urls.json, the programme allowlists and the spec allowlist were regenerated by the
+    prebuild chain and scripts/build-spec-allowlist.mts only. programs-manifest.json loses exactly the 52 bca rows of the removed specs
+    (backfill-manifest-from-data); EOL-only rewrites of other generated files were reverted.
+- **C. Online status (R6, R7):**
+  - GLS and Shobhit BCA: MODE_UNVERIFIED_PROGRAMMES in lib/seo/mode-unverified.ts (the C02 Shobhit-MBA mechanism),
+    with a register sentence (GLS last Online BCA row 2025-26; Shobhit none in any year).
+  - Madurai Kamaraj and KSOU BCA: lib/data/mode-unverified-programmes.json (C04), status "The UGC-DEB register lists no
+    online BCA for 2026-27; it lists the BCA under Open and Distance Learning only."
+  - bca/[spec] robots now use shouldIndexProgramme(u.id, 'BCA') (was shouldIndexUniversity), so gated BCAs take their
+    spec pages out with the hub. BCAProgramSchema is emitted only when shouldIndexProgramme is true, as MBA C02 does,
+    and no longer prints "0+ specialisations".
+  - University of Mumbai: 'BCA' out of programs in lib/data.ts (:8863), lib/data-slim.ts and data/fees-hub-data.json;
+    next.config.js permanently redirects (308) /universities/university-of-mumbai-online/bca and /bca/:spec* to the profile.
+- **Heads unchanged:** lib/seo/bca-factfix-head-pins.ts pins the 840bb450 title and description of 71 paths (BCA hubs,
+  BCA spec pages, and profiles whose spec count or programme list moved), applied through applyHeadPin, which the BCA
+  hub and spec routes now call. headView (lib/seo/c05-head-freeze.ts) drops the new feeBreakdown.bca for the 15
+  new-fee universities, so the BCA fee token and the /fees head count read the record as before. Robots read the real
+  record.
+- **Intended head changes:** noindex on the GLS, Shobhit and KSOU BCA hubs and KSOU's spec page; the Hindustan BCA hub
+  now renders (noindex, it was a not-found shell) because the brief adds its programme block. Its derived description said "4+ specialisations"
+  (a template fallback, false), so the pin file gives it a description with sourced facts only; title unchanged.
+- **Checked on a local build (next start):** Mumbai /bca and /bca/general, jamia/bca/data-science, LPU
+  full-stack-web-development, Shoolini web-development, CU general-management and VGU ux-design return 308 to the
+  hub or profile; GLS, Shobhit and KSOU BCA hubs carry noindex with the register sentence; MKU BCA stays 404 as before;
+  fee rows read as published on Mangalayatan, DBRAU, SRHU, Mysore, Gujarat, Jamia and SPPU, with no lender or study
+  material line; MATS prints no fee row.
+- **Gate:** check-sitemap-lastmod blocked the first commit attempt because the GLS BCA hub left the sitemap. Rebuilt
+  data/sitemap-lastmod.json with scripts/build-sitemap-lastmod.mjs (one row removed); no gate changed.
+  check-spec-rescue then blocked the second attempt: 8 retired spec URLs were still in valid-urls.json because the
+  Excel Programs sheet carries them and build-valid-urls.js drops only redirect sources listed in
+  lib/data/redirects.json. The 186 redirects moved there from a next.config.js block (same rules, same 308); the
+  prebuild chain then dropped the 8 URLs, 2 /programs/bca spec URLs no university offers any more, and their
+  Excel manifest rows. No gate changed.
+- **LPU /bca/ai:** found on the local build as an indexable spec page from an Excel manifest row, although LPU's
+  programme data lists no BCA specialisation. Retired and redirected to the hub like the other three LPU slugs (187
+  redirects in all).
+- **data/fee-mismatch-baseline.json:** the hook lowered it (totalSuppressed 197 to 196, rule4b 38 to 36) because the
+  fixes removed suppressed placeholder rows. It only went down.
+- **Gate:** check-url-canonical-map blocked the third attempt (map stale). Rebuilt lib/data/url-canonical-map.json
+  with scripts/build-url-canonical-map.mts: 77 BCA entries for the retired slugs removed, nothing added or changed.
+
 ## 2026-12-02 · BCA P0 cleanup: unsourced hirers, MBA roles and copy, exam mode and eligibility on BCA pages (branch claude/bca-enrichment-8ae5aa, local only, not pushed)
 
 - **Why:** audits/bca-inventory-2026-12-02.md (sections 2-4, P0 list) found every BCA hub and spec page printing

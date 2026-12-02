@@ -285,6 +285,18 @@ const nextConfig = {
       { source: '/universities/vivekananda-global-university-online/mba/retail-management', destination: '/universities/vivekananda-global-university-online/mba', permanent: true },
       { source: '/universities/vivekananda-global-university-online/mba/retail-ops', destination: '/universities/vivekananda-global-university-online/mba', permanent: true },
 
+      // ── BCA fact-fix retirements (2026-12-02) ────────────────────────────
+      // The 2 Dec BCA verify sheets found the retired BCA specialisations are not
+      // offered (decisions R4; slugs retired in lib/data/spec-slug-consolidation.json).
+      // Their 187 permanent redirects to the BCA hub live in lib/data/redirects.json
+      // (loaded above as _phase3Redirects), so scripts/build-valid-urls.js also drops
+      // the Excel rows for them from the sitemap. Mumbai stays here because it is a
+      // programme-level redirect with a wildcard.
+      // University of Mumbai (decisions R7): no online BCA. BCA is out of its
+      // programmes, so the hub and anything under it go to the profile.
+      { source: '/universities/university-of-mumbai-online/bca', destination: '/universities/university-of-mumbai-online', permanent: true },
+      { source: '/universities/university-of-mumbai-online/bca/:spec*', destination: '/universities/university-of-mumbai-online', permanent: true },
+
       // ── Split-parenthetical spec cleanup (2026-09-13) ────────────────────────
       // lib/data.ts held 13 specs arrays where a parenthesised list had been
       // comma-split at import, so "General (C, C++, Java, ... Software Testing)"

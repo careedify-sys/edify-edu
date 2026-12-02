@@ -769,12 +769,6 @@
   },
   {
     "university_slug": "assam-don-bosco-university-online",
-    "program": "bca",
-    "spec_slug": "computer-science-and-information-technology",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "assam-don-bosco-university-online",
     "program": "ma",
     "spec_slug": "governance",
     "spec_name": ""
@@ -2480,12 +2474,6 @@
   {
     "university_slug": "gls-university-online",
     "program": "bca",
-    "spec_slug": "artificial-intelligence-machine-learning",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "gls-university-online",
-    "program": "bca",
     "spec_slug": "web-development",
     "spec_name": ""
   },
@@ -2589,12 +2577,6 @@
     "university_slug": "gujarat-university-online",
     "program": "msc",
     "spec_slug": "mathematics",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "guru-ghasidas-vishwavidyalaya-online",
-    "program": "bca",
-    "spec_slug": "computer-science-and-it",
     "spec_name": ""
   },
   {
@@ -3711,30 +3693,6 @@
     "university_slug": "lovely-professional-university-online",
     "program": "bba",
     "spec_slug": "travel-tourism-management",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "lovely-professional-university-online",
-    "program": "bca",
-    "spec_slug": "ai",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "lovely-professional-university-online",
-    "program": "bca",
-    "spec_slug": "cyber-security",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "lovely-professional-university-online",
-    "program": "bca",
-    "spec_slug": "data-science",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "lovely-professional-university-online",
-    "program": "bca",
-    "spec_slug": "full-stack-web-development",
     "spec_name": ""
   },
   {
@@ -6259,12 +6217,6 @@
   },
   {
     "university_slug": "vignan-university-online",
-    "program": "bca",
-    "spec_slug": "data-science",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vignan-university-online",
     "program": "mba",
     "spec_slug": "business-analytics",
     "spec_name": "Business Analytics"
@@ -6513,12 +6465,6 @@
     "university_slug": "vtu-online",
     "program": "bba",
     "spec_slug": "digital-marketing",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "ignou-online",
-    "program": "bca",
-    "spec_slug": "computing-information-technology-foundation",
     "spec_name": ""
   },
   {
@@ -6978,8 +6924,38 @@
     "spec_name": "Digital Finance"
   },
   {
+    "university_slug": "assam-don-bosco-university-online",
+    "program": "bca",
+    "spec_slug": "",
+    "spec_name": ""
+  },
+  {
     "university_slug": "bharathidasan-university-online",
     "program": "mba",
+    "spec_slug": "",
+    "spec_name": ""
+  },
+  {
+    "university_slug": "guru-ghasidas-vishwavidyalaya-online",
+    "program": "bca",
+    "spec_slug": "",
+    "spec_name": ""
+  },
+  {
+    "university_slug": "lovely-professional-university-online",
+    "program": "bca",
+    "spec_slug": "",
+    "spec_name": ""
+  },
+  {
+    "university_slug": "vignan-university-online",
+    "program": "bca",
+    "spec_slug": "",
+    "spec_name": ""
+  },
+  {
+    "university_slug": "ignou-online",
+    "program": "bca",
     "spec_slug": "",
     "spec_name": ""
   },
@@ -7240,12 +7216,6 @@
     "program": "bba",
     "spec_slug": "logistics-supply-chain-management",
     "spec_name": "Logistics & Supply Chain Management"
-  },
-  {
-    "university_slug": "dayananda-sagar-university-online",
-    "program": "bca",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
   },
   {
     "university_slug": "dayananda-sagar-university-online",
@@ -7712,20 +7682,8 @@
   {
     "university_slug": "shoolini-university-online",
     "program": "bca",
-    "spec_slug": "web-development",
-    "spec_name": "Web Development"
-  },
-  {
-    "university_slug": "shoolini-university-online",
-    "program": "bca",
     "spec_slug": "data-science",
     "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "shoolini-university-online",
-    "program": "bca",
-    "spec_slug": "cloud-technology-information-security",
-    "spec_name": "Cloud Technology & Information Security"
   },
   {
     "university_slug": "shoolini-university-online",
@@ -7904,12 +7862,6 @@
   {
     "university_slug": "galgotias-university-online",
     "program": "bca",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
-  },
-  {
-    "university_slug": "galgotias-university-online",
-    "program": "bca",
     "spec_slug": "elective-based",
     "spec_name": "Elective-based"
   },
@@ -7946,12 +7898,6 @@
   {
     "university_slug": "symbiosis-university-online",
     "program": "bba",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
-  },
-  {
-    "university_slug": "symbiosis-university-online",
-    "program": "bca",
     "spec_slug": "general-management",
     "spec_name": "General Management"
   },
@@ -8066,12 +8012,6 @@
   {
     "university_slug": "sharda-university-online",
     "program": "bba",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
-  },
-  {
-    "university_slug": "sharda-university-online",
-    "program": "bca",
     "spec_slug": "general-management",
     "spec_name": "General Management"
   },
@@ -8280,12 +8220,6 @@
     "spec_name": "Artificial Intelligence and Machine Learning"
   },
   {
-    "university_slug": "chandigarh-university-online",
-    "program": "bca",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
-  },
-  {
     "university_slug": "vtu-online",
     "program": "mba",
     "spec_slug": "human-resource-management",
@@ -8320,12 +8254,6 @@
     "program": "mba",
     "spec_slug": "human-resource-management",
     "spec_name": "Human Resource Management"
-  },
-  {
-    "university_slug": "integral-university-online",
-    "program": "bca",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
   },
   {
     "university_slug": "integral-university-online",
@@ -8431,12 +8359,6 @@
   },
   {
     "university_slug": "dr-babasaheb-ambedkar-open-university-online",
-    "program": "bca",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
-  },
-  {
-    "university_slug": "dr-babasaheb-ambedkar-open-university-online",
     "program": "bcom",
     "spec_slug": "general-management",
     "spec_name": "General Management"
@@ -8503,12 +8425,6 @@
   },
   {
     "university_slug": "university-of-mysore-online",
-    "program": "bca",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
-  },
-  {
-    "university_slug": "university-of-mysore-online",
     "program": "bcom",
     "spec_slug": "general-management",
     "spec_name": "General Management"
@@ -8562,12 +8478,6 @@
     "spec_name": "General"
   },
   {
-    "university_slug": "charusat-university-online",
-    "program": "bca",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
-  },
-  {
     "university_slug": "gls-university-online",
     "program": "mca",
     "spec_slug": "general",
@@ -8605,24 +8515,6 @@
   },
   {
     "university_slug": "gls-university-online",
-    "program": "bca",
-    "spec_slug": "ai-machine-learning",
-    "spec_name": "AI & Machine Learning"
-  },
-  {
-    "university_slug": "gls-university-online",
-    "program": "bca",
-    "spec_slug": "cyber-security",
-    "spec_name": "Cyber Security"
-  },
-  {
-    "university_slug": "gls-university-online",
-    "program": "bca",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "gls-university-online",
     "program": "bcom",
     "spec_slug": "applied-finance",
     "spec_name": "Applied Finance"
@@ -8644,12 +8536,6 @@
     "program": "bba",
     "spec_slug": "banking-and-finance",
     "spec_name": "Banking and Finance"
-  },
-  {
-    "university_slug": "maharishi-markandeshwar-university-online",
-    "program": "bca",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
   },
   {
     "university_slug": "maharishi-markandeshwar-university-online",
@@ -8716,18 +8602,6 @@
     "program": "bca",
     "spec_slug": "general",
     "spec_name": "General"
-  },
-  {
-    "university_slug": "vivekananda-global-university-online",
-    "program": "bca",
-    "spec_slug": "ux-design",
-    "spec_name": "UX Design"
-  },
-  {
-    "university_slug": "vivekananda-global-university-online",
-    "program": "bca",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
   },
   {
     "university_slug": "vivekananda-global-university-online",
@@ -9174,12 +9048,6 @@
     "spec_name": "General Management"
   },
   {
-    "university_slug": "shobhit-university-online",
-    "program": "bca",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
-  },
-  {
     "university_slug": "bharati-vidyapeeth-university-online",
     "program": "mba",
     "spec_slug": "human-resource-management",
@@ -9424,12 +9292,6 @@
     "program": "bba",
     "spec_slug": "business-analytics-with-ai",
     "spec_name": "Business Analytics with AI"
-  },
-  {
-    "university_slug": "srm-university-sikkim-online",
-    "program": "bca",
-    "spec_slug": "general-management",
-    "spec_name": "General Management"
   },
   {
     "university_slug": "srm-university-sikkim-online",
@@ -9732,12 +9594,6 @@
     "spec_name": "Data Science"
   },
   {
-    "university_slug": "srm-institute-science-technology-online",
-    "program": "bca",
-    "spec_slug": "data-analytics",
-    "spec_name": "Data Analytics"
-  },
-  {
     "university_slug": "university-of-madras-online",
     "program": "mba",
     "spec_slug": "human-resource-management",
@@ -9886,18 +9742,6 @@
     "program": "bca",
     "spec_slug": "computer-applications",
     "spec_name": "Computer Applications"
-  },
-  {
-    "university_slug": "gla-university-online",
-    "program": "bca",
-    "spec_slug": "computer-applications-data-science",
-    "spec_name": "Computer Applications – Data Science"
-  },
-  {
-    "university_slug": "gla-university-online",
-    "program": "bca",
-    "spec_slug": "computer-applications-financial-technology-ai",
-    "spec_name": "Computer Applications – Financial Technology & AI"
   },
   {
     "university_slug": "gla-university-online",
@@ -10066,42 +9910,6 @@
     "program": "bba",
     "spec_slug": "retail-management",
     "spec_name": "Retail Management"
-  },
-  {
-    "university_slug": "jamia-hamdard-online",
-    "program": "bca",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "jamia-hamdard-online",
-    "program": "bca",
-    "spec_slug": "web-development",
-    "spec_name": "Web Development"
-  },
-  {
-    "university_slug": "jamia-hamdard-online",
-    "program": "bca",
-    "spec_slug": "cloud-computing",
-    "spec_name": "Cloud Computing"
-  },
-  {
-    "university_slug": "jamia-hamdard-online",
-    "program": "bca",
-    "spec_slug": "cybersecurity",
-    "spec_name": "Cybersecurity"
-  },
-  {
-    "university_slug": "jamia-hamdard-online",
-    "program": "bca",
-    "spec_slug": "ai-ml",
-    "spec_name": "AI & ML"
-  },
-  {
-    "university_slug": "jamia-hamdard-online",
-    "program": "bca",
-    "spec_slug": "mobile-development",
-    "spec_name": "Mobile Development"
   },
   {
     "university_slug": "jamia-hamdard-online",
@@ -10546,42 +10354,6 @@
     "program": "bba",
     "spec_slug": "retail-management",
     "spec_name": "Retail Management"
-  },
-  {
-    "university_slug": "graphic-era-university-online",
-    "program": "bca",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "graphic-era-university-online",
-    "program": "bca",
-    "spec_slug": "web-development",
-    "spec_name": "Web Development"
-  },
-  {
-    "university_slug": "graphic-era-university-online",
-    "program": "bca",
-    "spec_slug": "cloud-computing",
-    "spec_name": "Cloud Computing"
-  },
-  {
-    "university_slug": "graphic-era-university-online",
-    "program": "bca",
-    "spec_slug": "cybersecurity",
-    "spec_name": "Cybersecurity"
-  },
-  {
-    "university_slug": "graphic-era-university-online",
-    "program": "bca",
-    "spec_slug": "ai-ml",
-    "spec_name": "AI & ML"
-  },
-  {
-    "university_slug": "graphic-era-university-online",
-    "program": "bca",
-    "spec_slug": "mobile-development",
-    "spec_name": "Mobile Development"
   },
   {
     "university_slug": "graphic-era-university-online",
@@ -11815,42 +11587,6 @@
   },
   {
     "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
-    "program": "bca",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
-    "program": "bca",
-    "spec_slug": "web-development",
-    "spec_name": "Web Development"
-  },
-  {
-    "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
-    "program": "bca",
-    "spec_slug": "cloud-computing",
-    "spec_name": "Cloud Computing"
-  },
-  {
-    "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
-    "program": "bca",
-    "spec_slug": "cybersecurity",
-    "spec_name": "Cybersecurity"
-  },
-  {
-    "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
-    "program": "bca",
-    "spec_slug": "ai-ml",
-    "spec_name": "AI & ML"
-  },
-  {
-    "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
-    "program": "bca",
-    "spec_slug": "mobile-development",
-    "spec_name": "Mobile Development"
-  },
-  {
-    "university_slug": "chhatrapati-shahu-ji-maharaj-university-online",
     "program": "mcom",
     "spec_slug": "finance",
     "spec_name": "Finance"
@@ -12769,42 +12505,6 @@
   },
   {
     "university_slug": "mody-university-online",
-    "program": "bca",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "mody-university-online",
-    "program": "bca",
-    "spec_slug": "web-development",
-    "spec_name": "Web Development"
-  },
-  {
-    "university_slug": "mody-university-online",
-    "program": "bca",
-    "spec_slug": "cloud-computing",
-    "spec_name": "Cloud Computing"
-  },
-  {
-    "university_slug": "mody-university-online",
-    "program": "bca",
-    "spec_slug": "cybersecurity",
-    "spec_name": "Cybersecurity"
-  },
-  {
-    "university_slug": "mody-university-online",
-    "program": "bca",
-    "spec_slug": "ai-ml",
-    "spec_name": "AI & ML"
-  },
-  {
-    "university_slug": "mody-university-online",
-    "program": "bca",
-    "spec_slug": "mobile-development",
-    "spec_name": "Mobile Development"
-  },
-  {
-    "university_slug": "mody-university-online",
     "program": "ma",
     "spec_slug": "english",
     "spec_name": "English"
@@ -12958,42 +12658,6 @@
     "program": "bba",
     "spec_slug": "retail-management",
     "spec_name": "Retail Management"
-  },
-  {
-    "university_slug": "sage-university-online",
-    "program": "bca",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "sage-university-online",
-    "program": "bca",
-    "spec_slug": "web-development",
-    "spec_name": "Web Development"
-  },
-  {
-    "university_slug": "sage-university-online",
-    "program": "bca",
-    "spec_slug": "cloud-computing",
-    "spec_name": "Cloud Computing"
-  },
-  {
-    "university_slug": "sage-university-online",
-    "program": "bca",
-    "spec_slug": "cybersecurity",
-    "spec_name": "Cybersecurity"
-  },
-  {
-    "university_slug": "sage-university-online",
-    "program": "bca",
-    "spec_slug": "ai-ml",
-    "spec_name": "AI & ML"
-  },
-  {
-    "university_slug": "sage-university-online",
-    "program": "bca",
-    "spec_slug": "mobile-development",
-    "spec_name": "Mobile Development"
   },
   {
     "university_slug": "sage-university-online",

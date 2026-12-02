@@ -114,7 +114,7 @@ export interface University {
    * verify sheet. Printed as their own rows and never added into a total
    * (B3 batch 2, 2026-11-18).
    */
-  feeExtras?: { mba?: { label: string; amount: number; per?: string }[]; bba?: { label: string; amount: number; per?: string }[]; source: string; checkedOn: string }
+  feeExtras?: { mba?: { label: string; amount: number; per?: string }[]; bba?: { label: string; amount: number; per?: string }[]; bca?: { label: string; amount: number; per?: string }[]; source: string; checkedOn: string }
   nirfCategory?: string    // e.g. "Management"
   /**
    * Internal and end-semester weighting as the university publishes it, or
@@ -815,7 +815,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved BBA from Lovely Professional University (LPU), recognised for corporate hiring.',
       },
       'BCA': {
-        specs: ['Cyber Security', 'Data Science', 'Full Stack Web Development'],
+        specs: [],
         fees: '₹1,11,360–₹1,22,400',
         duration: '3 Years (6 Semesters)',
         roles: ['Software Developer', 'Web Developer', 'System Administrator', 'Data Analyst', 'IT Support Engineer', 'Database Administrator'],
@@ -952,7 +952,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved BBA from Dayananda Sagar University, recognised for corporate hiring.',
       },
       'BCA': {
-        specs: ['General Management'],
+        specs: [],
         fees: '₹1.3L',
         duration: '3 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
@@ -1422,6 +1422,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { bca: { list: 70000, listLabel: 'total fee, all inclusive', source: 'https://www.muonline.ac.in/courses/bca, read 2026-12-02' } },
     feeMin: 67000,
     feeMax: 67000,
     emiFrom: 0,
@@ -1598,7 +1599,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved BBA from Shoolini University, recognised for corporate hiring.',
       },
       'BCA': {
-        specs: ['Web Development', 'Data Science', 'Cloud Technology & Information Security', 'Artificial Intelligence', 'Full Stack Development'],
+        specs: ['Data Science', 'Artificial Intelligence', 'Full Stack Development'],
         fees: '₹90K – ₹110K',
         duration: '3 Years',
         roles: ['Software Developer', 'Python Developer', 'Web Developer', 'Data Analyst', 'AI/ML Engineer (junior)', 'Full Stack Developer'],
@@ -1942,7 +1943,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved BBA from Galgotias University, recognised for corporate hiring.',
       },
       'BCA': {
-        specs: ['General Management', 'Elective-based'],
+        specs: ['Elective-based'],
         fees: '₹83,200',
         duration: '3 Yrs',
         roles: ['Web Developer Trainee', 'Java Developer', 'Software Tester', 'ML Trainee'],
@@ -2165,7 +2166,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved BBA from Symbiosis School for Online and Digital Learning (SSODL), Pune, recognised for corporate hiring.',
       },
       'BCA': {
-        specs: ['General Management'],
+        specs: [],
         fees: '₹1,57,500',
         duration: '3 Years (6 Semesters)',
         roles: ['Software Developer', 'Web Developer', 'System Administrator', 'Data Analyst', 'IT Support Engineer', 'Database Administrator'],
@@ -2456,7 +2457,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved BBA from Sharda University (Sharda Online), recognised for corporate hiring.',
       },
       'BCA': {
-        specs: ['General Management'],
+        specs: [],
         // Verified 2026-10-06 on shardaonline.ai/programs/sharda/bca/: total
         // program fee 1,35,000, per semester 22,500, per year 45,000, for
         // Indian nationals. Registration 500 one-time and exam 3,500 a year
@@ -2546,7 +2547,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       
       
       'BCA': {
-        specs: ['Data Science'],
+        specs: [],
         fees: '₹1,21,000',
         duration: '3 Years',
         roles: ['Data Analyst Trainee', 'Python Developer Trainee', 'ML Analyst Trainee', 'Cloud Support Trainee'],
@@ -3061,7 +3062,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved BBA from Chandigarh University (CU Online), recognised for corporate hiring.',
       },
       'BCA': {
-        specs: ['General Management'],
+        specs: [],
         fees: '₹1,77,000',
         duration: '3 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
@@ -3197,7 +3198,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
 
       'BCA': {
-        specs: ['General Management'],
+        specs: [],
         fees: '₹75,300',
         duration: '3 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
@@ -3556,6 +3557,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { bca: { list: 39000, modes: [{ amount: 39000, label: 'per year' }, { amount: 19500, label: 'per semester' }], source: 'https://code.hindustanuniv.ac.in/bca/, read 2026-12-02' } },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -3588,6 +3590,19 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         internshipType: 'Industry project and virtual internship',
         careerOutcome: 'UGC DEB approved MCA from Hindustan Institute of Technology and Science (HITS), recognised for corporate hiring.',
       },
+      'BCA': {
+        // BCA fact fixes 2026-12-02: block added from code.hindustanuniv.ac.in/bca/.
+        // No specs on purpose (no spec URLs). The page lists Database Management
+        // Systems, Data Analytics and Multimedia and Animation; the guide shows them
+        // as text. Fee is in feeBreakdown.bca; the exam fee is self-contradictory
+        // on the page and is not printed.
+        specs: [],
+        fees: 'Not published',
+        duration: '3 Years',
+        roles: [],
+        internshipType: 'Not published',
+        careerOutcome: '',
+      },
       
       
     },
@@ -3609,6 +3624,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { bca: { list: 147200, listLabel: 'total fees', source: 'https://www.ggu.ac.in/cdoe-programs and July 2025 admission brochure, read 2026-12-02' } },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -3644,7 +3660,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       
 
       'BCA': {
-        specs: ['Computer Science and IT'],
+        specs: [],
         fees: '₹147K – ₹147K',
         duration: '3 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
@@ -3698,6 +3714,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { bca: { list: 7500, modes: [{ amount: 7500, label: 'per semester' }], source: 'https://baouonline.edu.in/index.php/fees-structure, read 2026-12-02' } },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -3737,7 +3754,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       
 
       'BCA': {
-        specs: ['General Management'],
+        specs: [],
         fees: '₹45K – ₹45K',
         duration: '3 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
@@ -4011,6 +4028,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { bca: { list: 52875, listLabel: 'programme fee, whole programme', source: 'https://www.uni-mysore.in/online-bca-degree-program and BCA prospectus, read 2026-12-02' } },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -4064,7 +4082,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved BBA from University of Mysore (Online), recognised for corporate hiring.',
       },
       'BCA': {
-        specs: ['General Management'],
+        specs: [],
         fees: '₹120K – ₹120K',
         duration: '3 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
@@ -4184,6 +4202,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { bca: { list: 13125, modes: [{ amount: 13125, label: 'first year' }, { amount: 12000, label: 'a year from the second year' }], source: 'https://online.gujaratuniversity.ac.in/pdf/National_Fees%20Structure_GU.pdf, read 2026-12-02' } },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -4198,7 +4217,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       'BCA': {
         specs: ['Computer Applications'],
         fees: '₹12K – ₹36K',
-        duration: '3 Years',
+        duration: '4 Years',
         roles: ['Software Tester', 'Web Developer', 'IT Support Executive.'],
         avgSalary: '',
         topCompanies: ['TCS', 'Infosys', 'Wipro', 'HDFC Bank'],
@@ -4263,6 +4282,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { bca: { list: 50000, modes: [{ amount: 50000, label: 'per year' }], source: 'https://charusat.online/programs/bca.html, read 2026-12-02' } },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -4308,7 +4328,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved BBA from CHARUSAT (Charotar University of Science & Technology), recognised for corporate hiring.',
       },
       'BCA': {
-        specs: ['General Management'],
+        specs: [],
         fees: '₹50K – ₹150K',
         duration: '3 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
@@ -4391,7 +4411,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved BBA from GLS University, recognised for corporate hiring.',
       },
       'BCA': {
-        specs: ['AI & Machine Learning', 'Cyber Security', 'Data Science'],
+        specs: [],
         fees: '₹60K – ₹200K',
         duration: '3 Yrs',
         roles: ['ML Analyst', 'Junior Data Scientist', 'AI Developer Trainee', 'NLP Engineer Trainee'],
@@ -4492,7 +4512,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved BBA from Maharishi Markandeshwar (Deemed to be University), recognised for corporate hiring.',
       },
       'BCA': {
-        specs: ['General Management'],
+        specs: [],
         fees: '₹108K – ₹108K',
         duration: '3 Years (Honours: 4 Years)',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
@@ -4625,6 +4645,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { bca: { list: 44000, modes: [{ amount: 44000, label: 'per year' }], source: 'https://vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education, read 2026-12-02' } },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -4678,7 +4699,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved BBA from Vivekananda Global University, recognised for corporate hiring.',
       },
       'BCA': {
-        specs: ['General', 'UX Design', 'Data Science', 'Cloud Technology and Information Security'],
+        specs: ['General', 'Cloud Technology and Information Security'],
         fees: '₹132K – ₹132K',
         duration: '3 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
@@ -5693,6 +5714,15 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { bca: { list: 75000, modes: [{ amount: 75000, label: 'total for 3 years' }], source: 'https://shobhit.online/bca/, read 2026-12-02 (host disallows ClaudeBot since)' } },
+    feeExtras: {
+      bca: [
+        { label: 'Examination fee', amount: 3000, per: 'per year' },
+        { label: 'Admission fee', amount: 500, per: 'one-time' },
+      ],
+      source: 'https://shobhit.online/bca/, read 2026-12-02',
+      checkedOn: '2026-12-02',
+    },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -5738,7 +5768,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved BBA from Shobhit Institute of Engineering & Technology, recognised for corporate hiring.',
       },
       'BCA': {
-        specs: ['General Management'],
+        specs: [],
         fees: '₹90K – ₹90K',
         duration: '3 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
@@ -5868,7 +5898,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     officialUrl: 'https://dbuniversity.ac.in/dbucdoe',
     feeVerifiedOn: '2026-11-28',
     // QA F3: a single total mode, so /fees counts the stated total as a published total.
-    feeBreakdown: { mba: { list: 96000, listLabel: 'total programme fee, full payment', modes: [{ amount: 96000, label: 'total programme fee, full payment' }], source: 'dbuniversity.ac.in/dbucdoe/online-mba, read 2026-11-28' } },
+    feeBreakdown: { bca: { list: 25000, modes: [{ amount: 25000, label: 'per semester' }], source: 'https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/BCA.pdf (Programme Project Report 2025-26, s.6.3), read 2026-12-02' }, mba: { list: 96000, listLabel: 'total programme fee, full payment', modes: [{ amount: 96000, label: 'total programme fee, full payment' }], source: 'dbuniversity.ac.in/dbucdoe/online-mba, read 2026-11-28' } },
     feePlans: {
       mba: [{
         id: 'standard', label: 'Online MBA',
@@ -5940,9 +5970,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved BBA from Assam Don Bosco University, recognised for corporate hiring.',
       },
       'BCA': {
-        specs: ['Computer Science and Information Technology'],
+        specs: [],
         fees: '₹60K – ₹200K',
-        duration: '3 Yrs (max 5)',
+        duration: '3 Yrs',
         roles: ['Software Developer', 'Web Designer', 'IT Support', 'Database Assistant'],
         avgSalary: '',
         topCompanies: ['Not mentioned'],
@@ -6564,6 +6594,15 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { bca: { list: 43720, modes: [{ amount: 43720, label: 'tuition per year' }], source: 'https://www.cdoe.sppuef.in/BCA-Online, read 2026-12-02' } },
+    feeExtras: {
+      bca: [
+        { label: 'Examination fee', amount: 3940, per: 'per year' },
+        { label: 'Registration fee', amount: 1000, per: 'one-time' },
+      ],
+      source: 'https://www.cdoe.sppuef.in/BCA-Online, read 2026-12-02',
+      checkedOn: '2026-12-02',
+    },
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
@@ -6636,6 +6675,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { bca: { list: 117000, listLabel: 'total fee', perSemester: { list: 19500, listLabel: 'per semester' }, source: 'https://degree.onlinesrm.in/srmus-online-bca, read 2026-12-02' } },
     feeMin: 110000,
     feeMax: 117000,
     emiFrom: 0,
@@ -6700,7 +6740,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         edifyInternships: ['Digital Marketing Intern', 'Content Manager Intern', 'Business Analytics Intern', 'Marketing Trainee Intern'],
       },
       'BCA': {
-        specs: ['General Management', 'Artificial Intelligence & Machine Learning', 'Data Science'],
+        specs: ['Artificial Intelligence & Machine Learning', 'Data Science'],
         fees: '₹1.17L total (₹19,500/sem)',
         duration: '3 Years (6 Semesters)',
         roles: ['Software Developer Trainee', 'Web Designer', 'IT Support Engineer', 'Data Analyst'],
@@ -7544,7 +7584,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         edifyInternships: ['Marketing Trainee Intern', 'HR Executive Intern', 'Operations Intern'],
       },
       'BCA': {
-        specs: ['Data Science', 'Data Analytics'],
+        specs: ['Data Science'],
         fees: '₹1.50L total (₹25,000/sem)',
         duration: '3 Years (6 Semesters)',
         roles: ['Software Developer Trainee', 'Web Designer', 'IT Support Engineer', 'Data Analyst'],
@@ -7923,7 +7963,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved BBA from GLA University (GLA Online), recognised for corporate hiring.',
       },
       'BCA': {
-        specs: ['Computer Applications', 'Computer Applications – Data Science', 'Computer Applications – Financial Technology & AI'],
+        specs: ['Computer Applications'],
         fees: '₹99,800',
         duration: '3 Years',
         roles: ['Junior Developer', 'Software Trainee', 'IT Support'],
@@ -8197,6 +8237,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { bca: { list: 16500, modes: [{ amount: 16500, label: 'per semester, admission and examination fees included' }], source: 'https://www.jamiahamdardonline.ac.in/programme/bachelor-of-computer-applications-bca-online-and-odl-modes and Prospectus 2026 p.21, read 2026-12-02' } },
     feeMin: 75000,
     feeMax: 180000,
     emiFrom: 0,
@@ -8228,7 +8269,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'BBA from Jamia Hamdard provides a recognised management degree for entry-level corporate roles.',
       },
       'BCA': {
-        specs: ['Data Science','Web Development','Cloud Computing','Cybersecurity','AI & ML','Mobile Development'],
+        specs: [],
         fees: '\u20b945K \u2013 \u20b9108K',
         duration: '3 Years',
         roles: ['Junior Developer','Web Developer','Database Administrator','IT Support','QA Tester'],
@@ -8617,7 +8658,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'BBA from Graphic Era University provides a recognised management degree for entry-level corporate roles.',
       },
       'BCA': {
-        specs: ['Data Science','Web Development','Cloud Computing','Cybersecurity','AI & ML','Mobile Development'],
+        specs: [],
         fees: '\u20b945K \u2013 \u20b9108K',
         duration: '3 Years',
         roles: ['Junior Developer','Web Developer','Database Administrator','IT Support','QA Tester'],
@@ -8819,7 +8860,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     description: 'University of Mumbai offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A++ accredited.',
     forWho: ['Working professionals wanting a recognised degree', 'Students in Mumbai and nearby cities', 'Those targeting government jobs needing a UGC DEB approved degree'],
     notFor: ['Students needing premium B-school brand', 'Those needing IIM-level placement support'],
-    programs: ['MA', 'BBA', 'BCA', 'MBA', 'MCA'],
+    programs: ['MA', 'BBA', 'MBA', 'MCA'],
     programDetails: {
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
@@ -9466,7 +9507,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'BBA from Chhatrapati Shahu Ji Maharaj University provides a recognised management degree for entry-level corporate roles.',
       },
       'BCA': {
-        specs: ['Data Science','Web Development','Cloud Computing','Cybersecurity','AI & ML','Mobile Development'],
+        specs: [],
         fees: '\u20b930K \u2013 \u20b972K',
         duration: '3 Years',
         roles: ['Junior Developer','Web Developer','Database Administrator','IT Support','QA Tester'],
@@ -9837,7 +9878,6 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeBreakdown: {
       mba: { list: 150000, listLabel: 'course fee, ₹75,000 × 2 years (2025-26 fee structure)', source: 'matsuniversityonline.com Online Fee Structure 2025-26 PDF, read 2026-10-30' },
       bba: { list: 120000, listLabel: 'course fee, ₹40,000 × 3 years (2025-26 fee structure)', source: 'matsuniversityonline.com Online Fee Structure 2025-26 PDF, read 2026-10-30' },
-      bca: { list: 90000, listLabel: 'course fee, ₹30,000 × 3 years (2025-26 fee structure)', source: 'matsuniversityonline.com Online Fee Structure 2025-26 PDF, read 2026-10-30' },
       bcom: { list: 75000, listLabel: 'course fee, ₹25,000 × 3 years (2025-26 fee structure)', source: 'matsuniversityonline.com Online Fee Structure 2025-26 PDF, read 2026-10-30' },
     },
     logo: '/logos/university_logos/mats-university-online.webp',
@@ -10029,7 +10069,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'B.Com from Mody University of Science and Technology is valid for banking, finance and government roles.',
       },
       'BCA': {
-        specs: ['Data Science','Web Development','Cloud Computing','Cybersecurity','AI & ML','Mobile Development'],
+        specs: [],
         fees: '\u20b945K \u2013 \u20b9108K',
         duration: '3 Years',
         roles: ['Junior Developer','Web Developer','Database Administrator','IT Support','QA Tester'],
@@ -10122,7 +10162,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'BBA from SAGE University provides a recognised management degree for entry-level corporate roles.',
       },
       'BCA': {
-        specs: ['Data Science','Web Development','Cloud Computing','Cybersecurity','AI & ML','Mobile Development'],
+        specs: [],
         fees: '\u20b936K \u2013 \u20b990K',
         duration: '3 Years',
         roles: ['Junior Developer','Web Developer','Database Administrator','IT Support','QA Tester'],
@@ -10280,7 +10320,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'IGNOU B.Com is valid for all commerce-related jobs and higher education including CA, MBA, M.Com.',
       },
       'BCA': {
-        specs: ["Computing & Information Technology Foundation"],
+        specs: [],
         fees: '₹49,800',
         duration: '3 Yrs',
         roles: ['Junior Developer', 'Web Designer', 'IT Support', 'Software Tester', 'Data Entry Specialist'],
@@ -10586,6 +10626,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programFees: { mba: { fee: 48500 } },
     feeBreakdown: {
       mba: { list: 48500, listLabel: 'total programme fee, tuition, examination and registration included', source: 'https://www.dbrauagracdoe.com/online-mba.html, read 2026-11-28' },
+      bca: { list: 63500, listLabel: 'total fee, tuition, examination and registration included', source: 'https://www.dbrauagracdoe.com/online-bca.html, read 2026-12-02' },
     },
     logo: '/logos/university_logos/dr-br-ambedkar-university-online.webp',
     name: 'Dr. B.R. Ambedkar University Online',
@@ -10861,6 +10902,16 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
           { amount: 69000, label: 'paid in one go' },
         ],
         source: 'https://srhuonline.com/fee-structure.html and /mba-ol.html, read 2026-11-28',
+      },
+      bca: {
+        list: 97000,
+        listLabel: 'total regular fee, 4 years',
+        modes: [
+          { amount: 97000, label: 'total regular fee, 4 years' },
+          { amount: 89000, label: 'yearly payment' },
+          { amount: 85000, label: 'one-time payment' },
+        ],
+        source: 'https://srhuonline.com/fee-structure.html and /online-bca-hons.html, read 2026-12-02',
       },
     },
     feeExtras: {

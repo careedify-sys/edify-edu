@@ -314,6 +314,18 @@ const DRIFT_PAIRS: ReadonlySet<string> = new Set([
   'galgotias-university-online|mca',
   'ignou-online|bca',
   'ignou-online|mca',
+  // BCA fact fixes (2026-12-02): no official online BCA fee is published, so
+  // the figure we held (a placeholder range, our own sum, an ODL prospectus
+  // fee or a 2023 notification) must not print on BCA pages. Sheets:
+  // audits/verify/{id}-online-bca-2026-12*.md. Remove an entry once a
+  // portal figure is in feeBreakdown.bca.
+  'gls-university-online|bca',
+  'mody-university-online|bca',
+  'sage-university-online|bca',
+  'mats-university-online|bca',
+  'chhatrapati-shahu-ji-maharaj-university-online|bca',
+  'vtu-online|bca',
+  'karnataka-state-open-university-online|bca',
 ])
 
 type BreakdownKey = 'mba' | 'bba' | 'mca' | 'bca' | 'mcom' | 'bcom' | 'ba' | 'ma' | 'msc' | 'bsc'
@@ -443,6 +455,7 @@ export function formatExactFeeDetail(e: ExactFee): string | null {
 export function getFeeExtras(u: University, program: Program): { label: string; amount: number; per?: string }[] {
   if (program === 'MBA') return u.feeExtras?.mba ?? []
   if (program === 'BBA') return u.feeExtras?.bba ?? []
+  if (program === 'BCA') return u.feeExtras?.bca ?? []
   return []
 }
 

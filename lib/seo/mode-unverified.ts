@@ -60,6 +60,17 @@ export const MODE_UNVERIFIED_PROGRAMMES: ReadonlyMap<string, ProgrammeModeDoubt>
   ['shobhit-university-online|MBA', {
     register: 'The UGC DEB programme register shows no Online MBA entry for this university for 2025-26 or 2026-27. The last Online MBA entry is for 2024-25.',
   }],
+  // BCA fact fixes (2026-12-02, decisions R6): deb.ugc.ac.in/Home/HEI_Prog_List
+  // read 2026-12-02. GLS: last Online BCA row is 2025-26 (sheet
+  // audits/verify/gls-university-online-online-bca-2026-12-02.md, row 2).
+  // Shobhit: no BCA row in any mode or year; the 2026-27 DEB application is only
+  // submitted (audits/verify/shobhit-university-online-online-bca-2026-12.md, rows 12-13).
+  ['gls-university-online|BCA', {
+    register: 'The UGC DEB programme register lists no Online BCA entry for this university for 2026-27. The last Online BCA entry is for 2025-26.',
+  }],
+  ['shobhit-university-online|BCA', {
+    register: 'The UGC DEB programme register lists no Online BCA entry for this university for 2026-27, or for any earlier year.',
+  }],
 ])
 
 /** The programme-level doubt for this university and programme, if any. */
