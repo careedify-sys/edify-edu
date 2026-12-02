@@ -2,6 +2,7 @@
 // ✅ Server Component — enables SSG, per-page metadata, and optimal Lighthouse scores
 import { headView, descView } from '@/lib/seo/c05-head-freeze'
 import { naacDatedShort } from '@/lib/seo/naac-dated'
+import { profileMetaDebSentence, mbaModeUnconfirmed } from '@/lib/seo/meta-deb-sentence'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { UNIVERSITIES, getUniversityById } from '@/lib/data'
@@ -18,7 +19,7 @@ import { shouldIndexUniversity, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { mbaHeadFeeToken } from '@/lib/seo/mba-fee-title-freeze'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { feePlanTableHtml, nmimsNoDistanceHtml, symbiosisDistanceAnswerHtml } from '@/lib/fee-plans'
-import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
+import { debBasis } from '@/lib/seo/deb-basis'
 import { mbaDebBasis } from '@/lib/seo/mba-deb-gate'
 import { META_MBA_SPEC_COUNT, META_CITY_FROZEN } from '@/lib/seo/meta-freeze'
 import { frozenProfileSpecCount } from '@/lib/seo/spec-count-head-freeze'
@@ -110,12 +111,16 @@ export async function generateMetadata(
   const specStr = specCount > 3 ? ` ${specCount}+ specialisations.` : ''
   const cityStr = u.city && u.city !== 'Online' && !META_CITY_FROZEN.has(u.id) ? ` Based in ${u.city}.` : ''
   // CTR-tuned description: numeric facts first, no "Compare/Explore" lead, micro-CTA at end.
-  let description = `${cleanName} online courses: ${progStr}.${hasFee ? ` ${feeStr} fees.` : ''}${nirfHook} ${naacSegDesc}. ${debApprovedSentence(u.id)}${specStr}${cityStr} Check ${year} eligibility, syllabus & placement data free.`
+  // Q-IG2 (2026-12-02): an MBA whose online delivery is not confirmed (DBAOU, Devi Ahilya)
+  // leaves the description's "online courses" list and is named as unconfirmed instead.
+  const descProgs = mbaModeUnconfirmed(u.id) ? liveProgs.filter(p => p !== 'MBA') : liveProgs
+  const descProgStr = `${descProgs.slice(0, 3).join(', ')}${descProgs.length < liveProgs.length ? '. Its MBA is not confirmed as online' : ''}`
+  let description = `${cleanName} online courses: ${descProgStr}.${hasFee ? ` ${feeStr} fees.` : ''}${nirfHook} ${naacSegDesc}. ${profileMetaDebSentence(u.id)}${specStr}${cityStr} Check ${year} eligibility, syllabus & placement data free.`
   if (description.length < 150) {
     // Same guards as the primary description. A record with few programmes and
     // no city produces a short primary string and falls through to here, which
     // is how "fees 0K, NAAC  accredited" reached the meta tags.
-    description = `${cleanName} online courses ${year}: ${progStr}.${hasFee ? ` ${feeStr} fees.` : ''} ${dNaac ? `NAAC ${naacDatedShort(u.id, dNaac) ?? `${dNaac} accredited`}` : 'UGC-DEB entitled'}${nirfStr}.${specStr}${cityStr} See verified fees, syllabus & honest placement data. Check eligibility free.`
+    description = `${cleanName} online courses ${year}: ${descProgStr}.${hasFee ? ` ${feeStr} fees.` : ''} ${dNaac ? `NAAC ${naacDatedShort(u.id, dNaac) ?? `${dNaac} accredited`}` : 'UGC-DEB entitled'}${nirfStr}.${specStr}${cityStr} See verified fees, syllabus & honest placement data. Check eligibility free.`
   }
 
   const keywords = [

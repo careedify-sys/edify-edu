@@ -296,6 +296,10 @@ export function generateStaticParams() {
 // Head-count floors from title freezes. See the note in generateMetadata.
 const SPEC_TITLE_COUNT_FLOOR: Readonly<Record<string, number>> = {
   'business-analytics': 31,
+  // Hub facts 2026-12-02: CU's "Fintech" left data-slim (onlinecu.in lists 25 MBA tracks, no
+  // Fintech), which took this count from 7 to 6 and would rewrite the title. Held at 7 by the
+  // title freeze; reported to Rishi with the other held heads.
+  'fintech': 7,
 }
 
 // ── Metadata ─────────────────────────────────────────────────────────────────

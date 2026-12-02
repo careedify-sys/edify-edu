@@ -11,6 +11,7 @@
 // real HTTP 404s; this file just makes the app-side branching consistent.
 import { headView, descView } from '@/lib/seo/c05-head-freeze'
 import { naacSegmentForDescription, naacAccreditedFor } from '@/lib/seo/naac-dated'
+import { mbaMetaDebSentence, mbaModeUnconfirmed } from '@/lib/seo/meta-deb-sentence'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { UNIVERSITIES, getUniversityById } from '@/lib/data'
@@ -31,7 +32,7 @@ import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 import { headProgrammeSpecCount, specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import { mbaHeadFeeToken } from '@/lib/seo/mba-fee-title-freeze'
 import { getProgramLinks } from '@/lib/internal-links'
-import { debApprovedSentence, bodyDebBasis } from '@/lib/seo/deb-basis'
+import { bodyDebBasis } from '@/lib/seo/deb-basis'
 import { durationYears as parseDurationYears } from '@/lib/seo/duration'
 import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
 import { isMbaDebGated } from '@/lib/seo/mba-deb-gate'
@@ -164,8 +165,8 @@ export async function generateMetadata(
   // of its meta) and date a grade whose computed cycle passed (lib/seo/naac-dated.ts). Titles unchanged.
   const descNaac = naacSegmentForDescription(u.id, descView(uReal)?.naac)
   const baseDescription = feeTok
-    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees${specSeg ? `, ${specSeg}` : ''}${descNaac}${nirfStr}. ${debApprovedSentence(u.id)} See honest review, syllabus and placement data.`)
-    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}${specSeg ? `: ${specSeg}` : ''}${descNaac}${nirfStr}. Fee structure verified by our counsellor. ${debApprovedSentence(u.id)}`)
+    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}: ${feeTok} fees${specSeg ? `, ${specSeg}` : ''}${descNaac}${nirfStr}. ${mbaMetaDebSentence(u.id)} See honest review, syllabus and placement data.`)
+    : clampDescription(`${titleName} ${onlinePrefix(u.id)}MBA ${year}${specSeg ? `: ${specSeg}` : ''}${descNaac}${nirfStr}. ${mbaModeUnconfirmed(u.id) ? '' : 'Fee structure verified by our counsellor. '}${mbaMetaDebSentence(u.id)}`)
 
   const keywords = [
     `${u.name} online MBA fees`,

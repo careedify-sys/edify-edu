@@ -36,7 +36,8 @@ export const C04_HEAD_PINS: Readonly<Record<string, HeadPin>> = {
     description: "CSJMU Online MBA 2026: ₹50,000–₹1,20,000 fees, 7+ specialisations, NAAC A++. UGC-DEB approved. See honest review, syllabus and placement data.",
   },
   "/universities/devi-ahilya-vishwavidyalaya-online": {
-    description: "Devi Ahilya Vishwavidyalaya online courses: MA, MBA. NAAC A+. UGC-DEB approved. 14+ specialisations. Based in Indore. Check 2026 eligibility, syllabus & placement data free.",
+    // Q-IG2 and hub facts (2026-12-02): MBA not confirmed online; NAAC grade dated (lib/seo/naac-dated.ts).
+    description: "Devi Ahilya Vishwavidyalaya online courses: MA. Its MBA is not confirmed as online. NAAC A+ (2019 cycle). 14+ specialisations. Based in Indore. Check 2026 eligibility free.",
   },
   "/universities/graphic-era-university-online": {
     description: "Graphic Era University online courses: B.Com, BBA, BCA. NIRF #48 University, NAAC A+. UGC-DEB approved. 25+ specialisations. Based in Dehradun.",

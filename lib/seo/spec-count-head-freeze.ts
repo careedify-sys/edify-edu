@@ -18,7 +18,9 @@ export interface SpecCountHeadFreeze {
 }
 
 export const SPEC_COUNT_HEAD_FREEZE: Record<string, SpecCountHeadFreeze> = {
-  'sharda-university-online': { mba: 6, profile: 15 },
+  // Q-IG5 (2026-12-02): shardaonline.ai/programs/sharda/mba/ prints "7 Specialisations"
+  // (the "8" tile counts virtual labs). The MBA hub count follows it; the profile total stays 15.
+  'sharda-university-online': { mba: 7, profile: 15 },
 }
 
 export function frozenMbaSpecCount(id: string): number | undefined {

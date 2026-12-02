@@ -353,8 +353,9 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
   if (!om.has('specCount') && k > 0 && !partial) {
     if (k >= 10) pros.push(`For: ${k} specialisations, a wide choice.`)
     // k === 0: no specialisation list (Bharathidasan names none, C00). Say nothing rather than "0 specialisations".
-    // Hub facts 2026-12-02: no "narrow choice" con from an official list (case 1, CUTN).
-    else if (k >= 1 && k <= 6 && !officialSpecNames(u.id, 'MBA')) cons.push(`Against: ${k} specialisation${k === 1 ? "" : "s"}, a narrow choice.`)
+    // Hub facts 2026-12-02: no "narrow choice" con from an official list (case 1, CUTN) or a
+    // frozen official count (Sharda, Q-IG5): the judgement has no source.
+    else if (k >= 1 && k <= 6 && !officialSpecNames(u.id, 'MBA') && frozenMbaSpecCount(u.id) === undefined) cons.push(`Against: ${k} specialisation${k === 1 ? "" : "s"}, a narrow choice.`)
   }
   // C01 QA F3: a hub with a feePlan prints that fee in its own table (the same
   // getFeePlans source FeePlanTable renders), so the con would contradict it.

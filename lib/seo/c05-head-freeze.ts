@@ -23,8 +23,11 @@ type Before = {
   feeMax?: number
   mbaFees?: string
   mbaSpecs?: string[]
-  /** Hold these fields in titles only; descriptions follow the record (see descView). */
-  titleOnly?: true
+  /**
+   * NAAC grade for TITLES only (2026-12-02). headView prints it in every head;
+   * descView puts the record's grade back for descriptions.
+   */
+  titleNaac?: string
 }
 
 const BEFORE_C05: Record<string, Before> = {
@@ -35,7 +38,8 @@ const BEFORE_C05: Record<string, Before> = {
   'sri-venkateswara-university-online': { naac: '', city: '' },
   'swami-rama-himalayan-university-online': { naac: '', city: '', mbaFeeless: true },
   'central-university-tamil-nadu-online': { naac: '', city: '', mbaFeeless: true },
-  'bennett-university-online': { city: '' },
+  // Q-PE1 (2026-12-02): Bennett gained NAAC A+ in lib/data.ts; its titles keep the grade-less form.
+  'bennett-university-online': { city: '', titleNaac: '' },
   'atlas-skilltech-university-online': { naac: '', city: '', mbaFeeless: true },
   'bml-munjal-university-online': { naac: '', city: '' },
   // Hub facts 2026-12-02 (audits/verify/hub-contradictions-2026-12-02.md, case 9):
@@ -43,8 +47,10 @@ const BEFORE_C05: Record<string, Before> = {
   // A row is O.P. Jindal University, Raigarh) and Supabase has none, so lib/data.ts
   // drops the grade. The profile title carried "NAAC A" and titles are frozen, so
   // the title keeps it until Rishi signs off a title change; every description,
-  // body and schema reads the record (descView).
-  'op-jindal-global-university-online': { naac: 'A', titleOnly: true },
+  // body and schema reads the record (descView, titleNaac).
+  'op-jindal-global-university-online': { titleNaac: 'A' },
+  // Q-PE1 (2026-12-02): Silver Oak gained NAAC A in lib/data.ts; its titles keep the grade-less form.
+  'silver-oak-university-online': { titleNaac: '' },
   'sage-university-online': {
     feeMin: 60000,
     feeMax: 150000,
@@ -64,6 +70,7 @@ export function headView<T extends University | undefined | null>(u: T): T {
   if (!b) return u
   const v: University = { ...u }
   if (b.naac !== undefined) v.naac = b.naac
+  if (b.titleNaac !== undefined) v.naac = b.titleNaac
   if (b.city !== undefined) v.city = b.city
   if (b.feeMin !== undefined) v.feeMin = b.feeMin
   if (b.feeMax !== undefined) v.feeMax = b.feeMax
@@ -93,12 +100,14 @@ export function headView<T extends University | undefined | null>(u: T): T {
 }
 
 /**
- * The record as head DESCRIPTIONS see it: headView, except for titleOnly entries,
- * whose descriptions follow the real record (O.P. Jindal, 2026-12-02).
+ * The record as head DESCRIPTIONS see it: headView, except that a titleNaac entry's
+ * description carries the record's NAAC grade (O.P. Jindal, Bennett, Silver Oak, 2026-12-02).
  */
 export function descView<T extends University | undefined | null>(u: T): T {
   if (!u) return u
-  return BEFORE_C05[u.id]?.titleOnly ? u : headView(u)
+  const b = BEFORE_C05[u.id]
+  if (b?.titleNaac === undefined) return headView(u)
+  return { ...headView(u), naac: u.naac } as T
 }
 
 /** For slim-record counts in heads (programme spec pages, /fees title). */

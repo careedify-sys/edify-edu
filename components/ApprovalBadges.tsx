@@ -6,7 +6,7 @@
  * Used across University detail page sidebar, Specialization page header, and University cards.
  */
 
-import { bodyDebBasis, profileDebBasis } from '@/lib/seo/deb-basis'
+import { bodyDebBasis } from '@/lib/seo/deb-basis'
 
 interface ApprovalBadgesProps {
   approvals?: string[]
@@ -243,7 +243,9 @@ export default function ApprovalBadges({
   // Hub and specialisation pages pass their programme and follow the
   // programme-level mode gate. The profile passes none and keeps the MBA-led
   // profile basis it printed before (integ QA 2026-12-02, Q-IG2).
-  const basis = program ? bodyDebBasis(universityId, program) : profileDebBasis(universityId, 'MBA')
+  // Q-IG2 (2026-12-02): the profile also shows "online MBA not confirmed" where the programme
+  // mode gate holds (DBAOU, Devi Ahilya), so it reads bodyDebBasis for the MBA too.
+  const basis = program ? bodyDebBasis(universityId, program) : bodyDebBasis(universityId, 'MBA')
   const aicteDef = BADGE_DEFS.find(d => d.key === 'AICTE')!
   const naacDef = BADGE_DEFS.find(d => d.key === 'NAAC')!
   const nirfDef = BADGE_DEFS.find(d => d.key === 'NIRF')!
@@ -260,6 +262,9 @@ export default function ApprovalBadges({
         ? <ApprovalPill def={{ ...ugcDef, key: 'UGC basis', logo: '', name: basis.badge, sub: basis.badgeSub, accentColor: '#ef4444' }} column={isColumn} mark="!" />
         : debUnconfirmed
         ? <ApprovalPill def={{ ...ugcDef, sub: 'Entitlement unconfirmed' }} column={isColumn} />
+        // Q-IF2 (2026-12-02): an MBA DEB gap (lib/seo/mba-deb-gate.ts) is a warning, not a tick.
+        : basis && (basis as { debGap?: boolean }).debGap
+        ? <ApprovalPill def={{ ...ugcDef, key: 'UGC basis', logo: '', name: basis.badge, sub: basis.badgeSub, accentColor: '#ef4444' }} column={isColumn} mark="!" />
         : basis
         ? <ApprovalPill def={{ ...ugcDef, key: 'UGC basis', logo: '', name: basis.badge, sub: basis.badgeSub }} column={isColumn} />
         : <ApprovalPill def={ugcDef} column={isColumn} />}

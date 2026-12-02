@@ -38,13 +38,10 @@ export const MBA_NOT_DEB_ENTITLED: Readonly<Record<string, MbaDebGap>> = {
     checkedOn: '2026-11-28',
     sheet: 'audits/verify/university-of-madras-online-mba-2026-11-28.md',
   },
-  'gujarat-technological-university-online': {
-    warning:
-      'The UGC-DEB register has no GTU MBA entry for 2025-26 or 2026-27. Its only online MBA row is for 2024-25. Confirm the current entitlement with GTU before you apply.',
-    schemaSentence: 'The UGC-DEB register has no GTU online MBA entry for 2026-27.',
-    checkedOn: '2026-11-28',
-    sheet: 'audits/verify/gujarat-technological-university-online-mba-2026-11-28.md',
-  },
+  // GTU removed 2026-12-02: the register spells it "Gujarat Technlogical University";
+  // row 12324 is a 2026-27 July Online(OL) MBA (International Business), so the
+  // 28 Nov "no row" finding was a name-spelling miss
+  // (audits/verify/question-resolutions-2026-12-02.md, Q-C03-5).
   'alvas-college-online': {
     warning:
       "Alva's College does not appear on the UGC-DEB register in any year from 2020-21 to 2026-27. Confirm which university awards this MBA, and its entitlement, before you apply.",
@@ -85,5 +82,7 @@ export function mbaDebBasis(uniId: string | undefined, program: string = 'MBA') 
     sentence: g.warning,
     metaSentence: g.schemaSentence,
     checkedOn: g.checkedOn,
+    /** Q-IF2 (2026-12-02): ApprovalBadges draws this basis as a warning; IoE bases (debBasis) keep the tick. */
+    debGap: true as const,
   }
 }
