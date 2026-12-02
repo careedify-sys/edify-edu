@@ -154,7 +154,8 @@ function textProblem(t: string): string | null {
 function naacProblem(t: string): string | null {
   if (!/\bNAAC\b/i.test(t)) return null
   if (!recordNaac) return 'mentions NAAC but lib/data.ts has no NAAC grade for this university'
-  const grades = [...t.matchAll(NAAC_GRADE_AFTER), ...t.matchAll(NAAC_GRADE_BEFORE)].map(m => m[1])
+  // Array.from, not spread: the app tsconfig target does not iterate matchAll.
+  const grades = Array.from(t.matchAll(NAAC_GRADE_AFTER)).concat(Array.from(t.matchAll(NAAC_GRADE_BEFORE))).map(m => m[1])
   const wrong = grades.find(g => g !== recordNaac)
   return wrong ? `states NAAC ${wrong} but lib/data.ts has ${recordNaac}` : null
 }
