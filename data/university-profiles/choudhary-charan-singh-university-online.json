@@ -151,10 +151,45 @@
     },
     "MCA": {
       "pageUrl": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html",
-      "highlights": [],
-      "curriculum": [],
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "The syllabus combines programming, databases, cloud computing and cybersecurity.",
+          "excerpt": "combining programming, databases, cloud computing, and cybersecurity",
+          "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+        },
+        {
+          "claim": "The page describes the programme as suited to tech-focused learners and working IT professionals.",
+          "excerpt": "ideal for tech-focused learners and working IT professionals",
+          "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+        },
+        {
+          "claim": "The syllabus includes lab courses such as OOPS Lab (C++).",
+          "excerpt": "OOPS Lab (C++)",
+          "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester I: Computer Concepts and C Programming, Computer Organization & Architecture, Management Information Systems, Communication and Presentation Skills, Mathematics I, Lab of PC Package Tools, Lab of Structured Language (C).",
+          "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+        },
+        {
+          "claim": "Semester II: Data Structures and File Organization, Operating System, Computer Graphics and Multimedia, Organizational Behavior & HR, Mathematics II, Graphics Lab, Data Structure Lab.",
+          "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+        },
+        {
+          "claim": "Semester III: Mathematics III, Computer Networks, Database Management Systems, Theory of Computation, Object Oriented Programming Systems, DBMS Lab, OOPS Lab (C++).",
+          "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html",
+          "reviewNote": "Corrected in review: the page prints MCA-304 Theory of Computation."
+        },
+        {
+          "claim": "Semester IV: Software Engineering, Compiler Design, Design and Analysis of Algorithm, two electives from List A, Software Engineering Lab, Design and Analysis of Algorithm Lab.",
+          "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+        }
+      ],
       "eligibility": {
-        "value": "Graduate in any stream",
+        "value": "Graduate in any stream with Mathematics at 10+2 or UG level, OR BCA/B.Sc. (Computer Science/IT/Computer Applications) or equivalent with 50% marks; 5% relaxation for SC/ST",
         "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
       },
       "duration": {
@@ -162,28 +197,93 @@
         "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
       },
       "examMode": {
-        "value": "FAQ: exams are typically conducted online through proctored assessments",
-        "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+        "value": null,
+        "source": null
       },
-      "careerSupport": []
+      "careerSupport": [
+        {
+          "claim": "Career roles named include software developer, system analyst, web and app developer, database administrator and IT support specialist (a list of roles, not a placement service).",
+          "excerpt": "Software Developer System Analyst Web & App Developer Database Administrator IT Support Specialist",
+          "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+        }
+      ],
+      "copy": "CCSU describes its two-year online MCA as suited to tech-focused learners and working IT professionals. The syllabus covers programming, databases, cloud computing and cybersecurity. Lab courses such as OOPS Lab (C++) and DBMS Lab run with the theory papers."
     },
     "BBA": {
       "pageUrl": "https://www.ccsuniversitycdoe.com/bba-ol.html",
-      "highlights": [],
-      "curriculum": [],
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "The curriculum covers marketing, finance, HRM, entrepreneurship, analytics and leadership.",
+          "excerpt": "The curriculum covers marketing, finance, HRM, entrepreneurship, analytics, and leadership skills",
+          "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
+        },
+        {
+          "claim": "The page states the programme is offered in a fully online mode.",
+          "excerpt": "the program is offered in a fully online mode",
+          "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
+        },
+        {
+          "claim": "The module list includes a summer training project report with viva-voce.",
+          "excerpt": "Summer Training Project Report based Viva-Voce",
+          "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
+        },
+        {
+          "claim": "The module list includes a dissertation for a research track.",
+          "excerpt": "Dissertation (For Research Track)*",
+          "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester I: Fundamentals of Management, Organizational Behavior, Managerial Economics, Accounting and Financial Analysis, Business Law, Business Organization and Ethics, Environmental Studies (qualifying paper).",
+          "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
+        },
+        {
+          "claim": "Semester II: Quantitative Techniques for Business, Business Communication, Human Resource Management, Marketing Management, Business Environment, Fundamentals of Computer, soft-skill assessment (presentations / G.D / personality traits).",
+          "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
+        },
+        {
+          "claim": "Semester III: Advertising Management, Team Building & Leadership, Indian Economy, Customer Relationship Management, Management Information System, Income Tax Law & Practice.",
+          "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
+        },
+        {
+          "claim": "Semester IV: Consumer Behavior, Financial Management, Production & Operation Management, Sales & Distribution Management, Research Methodology, Entrepreneurship & Small Business Management, Computer Oriented Practical & Viva-Voce.",
+          "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
+        },
+        {
+          "claim": "Semester V: Arithmetic Aptitude, Aptitude Reasoning, General Business Awareness, General English, two elective papers (M-1/F-1, M-2/F-2), Summer Training Project Report based Viva-Voce.",
+          "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
+        },
+        {
+          "claim": "Semester VI: Strategic Management & Business Policy, Operation Research, Fundamentals of E Commerce, Economic and Industrial Law, two elective papers (M-3/F-3, M-4/F-4), Viva-Voce.",
+          "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
+        },
+        {
+          "claim": "Semester VII: Advanced Data Analysis Tools, Advanced Research Methodology, Research Internship Report and Viva-Voce, two discipline-specific electives. Semester VIII: Dissertation (research track).",
+          "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
+        }
+      ],
       "eligibility": {
-        "value": "10+2 with at least 45% aggregate or equivalent",
+        "value": "10+2 with at least 45% marks in aggregate or equivalent examination; 5% relaxation for SC/ST",
         "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
       },
       "duration": {
-        "value": "3 years",
+        "value": "3 years (the module list also prints semesters VII-VIII for a research track)",
         "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
       },
       "examMode": {
-        "value": "NOT FOUND",
+        "value": null,
         "source": null
       },
-      "careerSupport": []
+      "careerSupport": [
+        {
+          "claim": "Career roles named include business development officer, marketing and sales executive, HR coordinator and financial consultant (a list of roles, not a placement service).",
+          "excerpt": "Career Opportunities After BBA: Business Development Officer Marketing & Sales Executive HR Coordinator Financial Consultant",
+          "source": "https://www.ccsuniversitycdoe.com/bba-ol.html"
+        }
+      ],
+      "copy": "Choudhary Charan Singh University offers its BBA fully online. The curriculum covers marketing, finance, HRM, entrepreneurship, analytics and leadership. Semester V has a summer training project report with a viva-voce, and students on the research track also write a dissertation."
     },
     "BA": {
       "pageUrl": "https://www.ccsuniversitycdoe.com/bachelor-of-arts-ol.html",

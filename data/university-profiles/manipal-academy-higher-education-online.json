@@ -333,21 +333,110 @@
     },
     "B.Com": {
       "pageUrl": "https://www.onlinemanipal.com/online-bcom-professional-mahe",
-      "highlights": [],
-      "curriculum": [],
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "The online programme is the BCom (Professional).",
+          "excerpt": "ACCA-accredited online BCom (Professional) Degree from MAHE",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        },
+        {
+          "claim": "Learners are eligible for up to 9 paper exemptions under the ACCA qualification.",
+          "excerpt": "learners are eligible for up to 9 paper exemptions under the ACCA qualification",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        },
+        {
+          "claim": "Exemptions listed include Business and Technology and Management Accounting.",
+          "excerpt": "Learners will receive exemptions in these papers - Business and Technology, Management Accounting",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        },
+        {
+          "claim": "The page lists training for 4 ACCA Strategic Professional papers.",
+          "excerpt": "Training for 4 Strategic Professional papers",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        },
+        {
+          "claim": "Study materials (videos, quizzes, PDFs, recorded lectures) are on the Online Manipal LMS.",
+          "excerpt": "accessed at any time through the Online Manipal Learning Management System (LMS)",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        },
+        {
+          "claim": "Course mentors and round-the-clock student support are provided.",
+          "excerpt": "Get assistance from dedicated course mentors and 24×7 student support",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        },
+        {
+          "claim": "The programme is 120 credits, with a stated study load of 15-20 hours per week.",
+          "excerpt": "36 months 15-20 hours per week 6 Sem 120 Credits",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Business And Technology, Financial Accounting, Management Accounting, Business Communication, Managerial Economics.",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        },
+        {
+          "claim": "Semester 2: Business Statistics and Mathematics, Financial Reporting, Taxation, Analytics using Computer Applications, Environmental Studies.",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        },
+        {
+          "claim": "Semester 3: Audit and Assurance, Financial Management, Corporate and Business Law, Strategic Business Reporting, Cybersecurity in Finance.",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        },
+        {
+          "claim": "Semester 4: Performance Management, Strategic Business Leader, Marketing Management, plus one elective from Project Management, Indian Taxation, Operations Management.",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        },
+        {
+          "claim": "Semester 5: Research Methodology, Sustainable Business Models and Circular Economy, Advanced Performance Management, Advanced Audit and Assurance, Project - I.",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        },
+        {
+          "claim": "Semester 6: International Business Management, Corporate Governance and Business Ethics, Security Analysis & Portfolio Management, Project - II, plus one elective from Advanced Financial Management, Entrepreneurship and Startup Ecosystem.",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        }
+      ],
       "eligibility": {
-        "value": "50% marks in 10+2 / 10+3",
+        "value": "10+2 / intermediate / senior secondary from a recognised board, or 10+3 diploma from a recognised national or state institute, or AIU-recognised equivalent; at least 50% aggregate in 10+2/10+3",
         "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
       },
       "duration": {
-        "value": "36 months (6 semesters)",
+        "value": "36 months, 6 semesters (three-year programme; the maximum-duration figure is blank in the page FAQ)",
         "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
       },
       "examMode": {
-        "value": null,
-        "source": null
+        "value": "End Term Proctored Online Examination each semester; Internal Assessment to End Term Examination ratio 30:70",
+        "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
       },
-      "careerSupport": []
+      "careerSupport": [
+        {
+          "claim": "Placement drives and job fairs are listed.",
+          "excerpt": "Placement Drives and Job Fairs",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        },
+        {
+          "claim": "An AI-powered placement portal lets learners prepare for interviews and apply for job opportunities.",
+          "excerpt": "AI-powered placement portal allows learners to prepare for interviews and apply for job opportunities",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        },
+        {
+          "claim": "Live industry interaction sessions with experts are offered.",
+          "excerpt": "Live industry interaction sessions to connect learners to experts",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        },
+        {
+          "claim": "An employability skill assessment identifies strengths and weaknesses.",
+          "excerpt": "Identify your strengths and weaknesses through skill assessment",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        },
+        {
+          "claim": "Recorded modules cover verbal and communication skills, resume writing and professional etiquette.",
+          "excerpt": "recorded modules focused on improving verbal & communication skills, resume writing & professional etiquette development",
+          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
+        }
+      ],
+      "copy": "MAHE's online programme is the BCom (Professional). The page says learners are eligible for up to 9 paper exemptions under the ACCA qualification, and it lists training for 4 ACCA Strategic Professional papers. Course mentors and 24x7 student support are part of the programme. An AI-powered placement portal lets learners prepare for interviews and apply for jobs."
     },
     "MSc": {
       "pageUrl": "https://www.onlinemanipal.com/online-msc-data-science",

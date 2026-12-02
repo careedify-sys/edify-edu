@@ -86,31 +86,164 @@
   ],
   "programmes": {
     "MBA": {
-      "pageUrl": null,
-      "highlights": [],
-      "curriculum": [],
-      "eligibility": null,
-      "duration": null,
-      "examMode": null,
-      "careerSupport": []
+      "pageUrl": "https://geuonline.com/mba/",
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "The MBA offers a major and a minor specialisation; the choice is made at the start and cannot be changed later.",
+          "excerpt": "This program offers Major & Minor specializations.",
+          "source": "https://geuonline.com/mba/"
+        },
+        {
+          "claim": "July 2024 scheme: major and minor elective tracks are Marketing, Finance, Human Resource, Artificial Intelligence and Logistics & Supply Chain Management.",
+          "excerpt": "Major Elective – I [M/F/H/AI/L]",
+          "source": "https://geuonline.com/wp-content/uploads/2025/09/MBA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        },
+        {
+          "claim": "Delivery: learning support on the online portal plus personal counselling sessions; login credentials give access to study material, video sessions, e-books, announcements and quizzes.",
+          "excerpt": "learning support on online portal in addition to Personal Counselling sessions",
+          "source": "https://geuonline.com/mba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester I (July 2024 scheme): Management Concepts and Organizational Behaviour, Managerial Economics, Financial Reporting and Analysis, Quantitative Techniques for Management, Marketing Management, Managerial Communication, Career and Life Skills I.",
+          "excerpt": "Management Concepts and Organizational Behaviour",
+          "source": "https://geuonline.com/wp-content/uploads/2025/09/MBA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        },
+        {
+          "claim": "Semester II: Supply Chain Management, Human Resource Management, Financial Management, Business Research Method, Business Analytics, Mini Project, Career Skills-II.",
+          "excerpt": "Business Analytics",
+          "source": "https://geuonline.com/wp-content/uploads/2025/09/MBA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        },
+        {
+          "claim": "Semester III: Strategic Management, Innovation and Venture Development, Operations Management, two major electives, a minor project and a minor elective.",
+          "excerpt": "Innovation and Venture Development",
+          "source": "https://geuonline.com/wp-content/uploads/2025/09/MBA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        },
+        {
+          "claim": "Semester IV: Project Management, Sustainable Business Practices, Capstone Project (Dissertation), two major electives and a minor elective.",
+          "excerpt": "Capstone Project (Dissertation)",
+          "source": "https://geuonline.com/wp-content/uploads/2025/09/MBA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2+3 or equivalent in any stream from a recognised board/university/council. No percentage printed.",
+        "excerpt": "A person with 10+2+3 or its equivalent examination in any stream",
+        "source": "https://geuonline.com/mba/"
+      },
+      "duration": {
+        "value": "2 years minimum, 5 years maximum",
+        "excerpt": "2 Years Minimum duration 5 Years Maximum duration",
+        "source": "https://geuonline.com/mba/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Graphic Era's online MBA has a major and a minor specialisation, and students choose both at the start. Under the July 2024 scheme the tracks are Marketing, Finance, Human Resource, Artificial Intelligence and Logistics & Supply Chain Management. The fourth semester ends with a capstone dissertation. Study material, video sessions and e-books are on the online portal, with personal counselling sessions as well."
     },
     "MCA": {
-      "pageUrl": null,
-      "highlights": [],
-      "curriculum": [],
-      "eligibility": null,
-      "duration": null,
-      "examMode": null,
-      "careerSupport": []
+      "pageUrl": "https://geuonline.com/mca",
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "Learners get support on an online portal plus personal counselling sessions.",
+          "excerpt": "learning support on online portal in addition to Personal Counselling sessions",
+          "source": "https://geuonline.com/mca"
+        },
+        {
+          "claim": "After admission, learners log in to study material, video sessions, e-books, announcements and quizzes.",
+          "excerpt": "access to study material video session/e-books/ announcements/ quiz etc.",
+          "source": "https://geuonline.com/mca"
+        },
+        {
+          "claim": "First-semester bridge courses include Introduction to Operating Systems and Mathematical Foundation of Computer Science.",
+          "excerpt": "BMC101 Bridge Introduction to Operating Systems BMC102 Bridge Mathematical Foundation of Computer Science",
+          "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        },
+        {
+          "claim": "Block chain and its applications is among the listed electives.",
+          "excerpt": "Block chain and its applications",
+          "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        },
+        {
+          "claim": "The programme culminates with an internship, dissertation or capstone project.",
+          "excerpt": "The program culminates with an Internship/Dissertation/Capstone Project",
+          "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        },
+        {
+          "claim": "The scheme includes Career Skills courses, starting with Career Skills - I.",
+          "excerpt": "Career Skills - I",
+          "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        },
+        {
+          "claim": "The scheme says the programme is rooted in Outcome-Based Education (OBE).",
+          "excerpt": "Rooted in Outcome-Based Education (OBE)",
+          "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Full Stack Development, Computer Networks, Programming and Problem-Solving, Advanced Operating Systems, one Discipline-Specific Elective I (Probability and Statistics, Green Computing, Cloud Computing, Cyber Security, Internet of Things, Artificial Intelligence, AI and Data Science, Python Programming), Career Skills - I, and three labs.",
+          "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        },
+        {
+          "claim": "Semester 2: Advanced Database Management Systems, Advanced Java Programming, Data Structures, one Discipline-Specific Elective II (Machine Learning - 1, Computer-Aided Simulation and Modelling, Cloud based application development and management, Information security, Human-Computer Interaction), one General Elective I (Research Methodology, Entrepreneurship), Career Skills - II, Mini Project - I / Research Publication, labs, General Proficiency.",
+          "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        },
+        {
+          "claim": "Semester 3: Design and Analysis of Algorithms, Mobile Application Development, Software Engineering, one Discipline-Specific Elective III (Machine Learning-2, DevOps on cloud, Computer system security, Data Visualization, Data Warehousing and Mining), Career Skills - III, Mini Project - II / Research Seminar, labs.",
+          "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        },
+        {
+          "claim": "Semester 4: Data Science using R, one Discipline-Specific Elective IV (Visual Computing, Advanced Algorithms, Block chain and its applications, Software Project Management, Soft Computing, Cryptography, Natural Language Processing, Generative AI), one General Elective II (Personal Finance, Digital Marketing), Internship/Dissertation/Capstone Project (8 credits), lab, General Proficiency.",
+          "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        }
+      ],
+      "eligibility": {
+        "value": "10+2+3 with Mathematics, or an equivalent examination in any stream from a recognised Board/University/Council",
+        "source": "https://geuonline.com/mca"
+      },
+      "duration": {
+        "value": "Minimum 2 years, maximum 5 years",
+        "source": "https://geuonline.com/mca"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Graphic Era's online MCA follows a scheme based on Outcome-Based Education. The first semester has bridge courses such as Introduction to Operating Systems. Electives include Generative AI, Cyber Security and Block chain and its applications, and the fourth semester carries an internship, dissertation or capstone project. Study material, video sessions and e-books are on an online portal, and learners also get personal counselling sessions."
     },
     "BBA": {
-      "pageUrl": null,
-      "highlights": [],
+      "pageUrl": "https://geuonline.com/bba/",
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "Delivery: learning support on the online portal plus personal counselling sessions; login credentials give access to study material, video sessions, e-books, announcements and quizzes.",
+          "excerpt": "learning support on online portal in addition to Personal Counselling sessions",
+          "source": "https://geuonline.com/bba/"
+        }
+      ],
       "curriculum": [],
-      "eligibility": null,
-      "duration": null,
-      "examMode": null,
-      "careerSupport": []
+      "eligibility": {
+        "value": "10+2 or equivalent in any stream from a recognised board/university/council.",
+        "excerpt": "A person with 10+2 or its equivalent examination in any stream",
+        "source": "https://geuonline.com/bba/"
+      },
+      "duration": {
+        "value": "3 years minimum, 6 years maximum",
+        "excerpt": "3 Years Minimum Duration 6 Years Maximum Duration",
+        "source": "https://geuonline.com/bba/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Anyone who has passed 10+2 or an equivalent exam in any stream can apply to Graphic Era's online BBA. The degree takes at least three years, and the university allows up to six. Teaching runs through the online portal, and students also get personal counselling sessions."
     },
     "BCA": {
       "pageUrl": null,
@@ -122,13 +255,32 @@
       "careerSupport": []
     },
     "B.Com": {
-      "pageUrl": null,
-      "highlights": [],
+      "pageUrl": "https://geuonline.com/bcom/",
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "Delivery: learning support on the online portal plus personal counselling sessions; login credentials give access to study material, video sessions, e-books, announcements and quizzes.",
+          "excerpt": "learning support on online portal in addition to Personal Counselling sessions",
+          "source": "https://geuonline.com/bcom/"
+        }
+      ],
       "curriculum": [],
-      "eligibility": null,
-      "duration": null,
-      "examMode": null,
-      "careerSupport": []
+      "eligibility": {
+        "value": "10+2 or equivalent in science or commerce stream from a recognised board/university/council.",
+        "excerpt": "A person with 10+2 or its equivalent examination in science or commerce stream",
+        "source": "https://geuonline.com/bcom/"
+      },
+      "duration": {
+        "value": "3 years minimum, 6 years maximum",
+        "excerpt": "3 Years Minimum duration 6 Years Maximum duration",
+        "source": "https://geuonline.com/bcom/"
+      },
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [],
+      "copy": "Graphic Era's online B.Com is open to students who passed 10+2 or an equivalent exam in science or commerce. It takes three years at minimum and six at most. After admission, students log in for study material, video sessions, e-books and quizzes, and they also get personal counselling sessions."
     }
   },
   "blocked": [

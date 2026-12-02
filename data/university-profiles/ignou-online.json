@@ -227,22 +227,78 @@
       "copy": "IGNOU aims its online MCA at graduates heading for software industry and academic careers. Year one covers core computer science theory and practical skills, and year two moves to advanced courses and project work."
     },
     "B.Com": {
-      "pageUrl": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=f232808ab02670d01eea06d6065b33db5dec636feec29e3bc13bbf7c8c0efdf91865",
-      "highlights": [],
-      "curriculum": [],
+      "pageUrl": "https://www.ignou.ac.in/schools/programme/BCOMFOL",
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "The online B.Com is programme BCOMFOL, offered by IGNOU's School of Management Studies.",
+          "excerpt": "BCOMFOL: Bachelor of Commerce(Online)",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMFOL"
+        },
+        {
+          "claim": "The admission portal lists the programme mode as Online Mode.",
+          "excerpt": "Online Mode",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=f232808ab02670d01eea06d6065b33db5dec636feec29e3bc13bbf7c8c0efdf91865"
+        },
+        {
+          "claim": "The programme coordinators are Prof. Subodh Kesharwani and Prof. Rashmi Bansal.",
+          "excerpt": "Prof. Subodh Kesharwani and Prof. Rashmi Bansal",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=f232808ab02670d01eea06d6065b33db5dec636feec29e3bc13bbf7c8c0efdf91865"
+        },
+        {
+          "claim": "The programme is not offered to international students.",
+          "excerpt": "This Programme not offered for International Students.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMFOL"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: BCOC-132 Business Organization & Management, BRL-101 Overview of Retailing, BEVAE-181 Environmental Studies.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMFOL"
+        },
+        {
+          "claim": "Semester 2: BCOC-131 Financial Accounting, BCOS-186 Personal Selling and Salesmanship, BEDSV-101 Value Education.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMFOL"
+        },
+        {
+          "claim": "Semester 3: BEGAE-182 English Communication Skills, BPAS-184 Logistics Management, BCOC-133 Business Law, BCOC-134 Business Mathematics and Statistics.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMFOL"
+        },
+        {
+          "claim": "Semester 4: BCOS-183 Computer Application in Business, BCOS-184 E-Commerce, BCOS-185 Entrepreneurship, BCOE-141 Principles of Marketing, BCOC-136 Income Tax Law and Practice.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMFOL"
+        },
+        {
+          "claim": "Semester 5: BCOC-135 Company Law, BCOC-137 Corporate Accounting.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMFOL"
+        },
+        {
+          "claim": "Semester 6: BMS-001 Introduction to NGO Management, BCOE-142 Management Accounting, BCOC-138 Cost Accounting.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMFOL"
+        },
+        {
+          "claim": "Semester 7: MCO-023 Strategic Management, MCO-021 Managerial Economics, MCO-01 Organization Theory and Behaviour, MCO-04 Business Environment.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMFOL"
+        },
+        {
+          "claim": "Semester 8: MMPF-006 Management of Financial Services, MCO-024 Business Ethics and CSR, DSC-013 Business Research, MMPM-001 Consumer Behaviour.",
+          "source": "https://www.ignou.ac.in/schools/programme/BCOMFOL"
+        }
+      ],
       "eligibility": {
-        "value": "10+2 or equivalent from a recognised institution",
-        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=f232808ab02670d01eea06d6065b33db5dec636feec29e3bc13bbf7c8c0efdf91865"
+        "value": "10+2 in any discipline",
+        "source": "https://www.ignou.ac.in/schools/programme/BCOMFOL"
       },
       "duration": {
-        "value": "3 years (BCOMFOL)",
-        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=f232808ab02670d01eea06d6065b33db5dec636feec29e3bc13bbf7c8c0efdf91865"
+        "value": "Minimum 48 months, maximum 96 months",
+        "source": "https://www.ignou.ac.in/schools/programme/BCOMFOL"
       },
       "examMode": {
-        "value": "Assignments plus term-end examination (university-wide FAQ)",
-        "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+        "value": null,
+        "source": null
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "IGNOU's School of Management Studies offers the online B.Com under programme code BCOMFOL. The course list includes Business Organization & Management, Financial Accounting, Company Law and Cost Accounting. The programme is not open to international students."
     },
     "BCA": {
       "pageUrl": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=98be1f5bacea9d84bc4214c6db5ce884a20839db0abc9e96c52cba7bb67a12871838",

@@ -101,39 +101,85 @@
     },
     "BBA": {
       "pageUrl": "https://www.ametuniv.ac.in/odl-programs",
-      "highlights": [],
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "AMET lists a learning management system with e-content and video lectures for its online programmes (portal-wide, not programme-specific).",
+          "excerpt": "Robust Learning Management System (LMS) with e-contents & video lectures for flexible learning.",
+          "source": "https://www.ametuniv.ac.in/odl-programs"
+        },
+        {
+          "claim": "Synchronous learning is listed among the features of AMET's online programmes (portal-wide).",
+          "excerpt": "Synchronous Learning",
+          "source": "https://www.ametuniv.ac.in/odl-programs"
+        },
+        {
+          "claim": "The page states students can pursue another degree simultaneously.",
+          "excerpt": "Students can pursue another degree simultaneously (post-graduation or under-graduation).",
+          "source": "https://www.ametuniv.ac.in/odl-programs"
+        },
+        {
+          "claim": "The page states the online-mode degree is valid on par with regular-mode degrees.",
+          "excerpt": "The degree offered through online mode is fully valid on par with regular mode degrees.",
+          "source": "https://www.ametuniv.ac.in/odl-programs"
+        }
+      ],
       "curriculum": [],
       "eligibility": {
-        "value": "10th + 12th Standard, or 10th + Diploma, or equivalent to 10+2 (listed for 'BBA or B.Com')",
+        "value": "10th + 12th Standard, or 10th + Diploma, or equivalent to 10+2 (one list printed for 'BBA or B.Com')",
         "source": "https://www.ametuniv.ac.in/odl-programs"
       },
       "duration": {
-        "value": "NOT FOUND",
+        "value": null,
         "source": null
       },
       "examMode": {
-        "value": "Online Examination (feature list; no detail)",
+        "value": "Online Examination (a feature tile for AMET's online programmes; no further detail)",
         "source": "https://www.ametuniv.ac.in/odl-programs"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "AMET does not publish a BBA syllabus on its online programmes page, so what it describes applies to all its online programmes. Learners use a learning management system with e-content and video lectures, and synchronous learning is listed as a feature. The page also says students can study for another degree at the same time."
     },
     "B.Com": {
       "pageUrl": "https://www.ametuniv.ac.in/odl-programs",
-      "highlights": [],
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "AMET lists a learning management system with e-content and video lectures for its online programmes (portal-wide, not programme-specific).",
+          "excerpt": "Robust Learning Management System (LMS) with e-contents & video lectures for flexible learning.",
+          "source": "https://www.ametuniv.ac.in/odl-programs"
+        },
+        {
+          "claim": "Synchronous learning is listed among the features of AMET's online programmes (portal-wide).",
+          "excerpt": "Synchronous Learning",
+          "source": "https://www.ametuniv.ac.in/odl-programs"
+        },
+        {
+          "claim": "The page states students can pursue another degree simultaneously.",
+          "excerpt": "Students can pursue another degree simultaneously (post-graduation or under-graduation).",
+          "source": "https://www.ametuniv.ac.in/odl-programs"
+        },
+        {
+          "claim": "The page states the online-mode degree is valid on par with regular-mode degrees.",
+          "excerpt": "The degree offered through online mode is fully valid on par with regular mode degrees.",
+          "source": "https://www.ametuniv.ac.in/odl-programs"
+        }
+      ],
       "curriculum": [],
       "eligibility": {
-        "value": "10th + 12th Standard, or 10th + Diploma, or equivalent to 10+2 (listed for 'BBA or B.Com')",
+        "value": "10th + 12th Standard, or 10th + Diploma, or equivalent to 10+2 (one list printed for 'BBA or B.Com')",
         "source": "https://www.ametuniv.ac.in/odl-programs"
       },
       "duration": {
-        "value": "NOT FOUND",
+        "value": null,
         "source": null
       },
       "examMode": {
-        "value": "Online Examination (feature list; no detail)",
+        "value": "Online Examination (a feature tile for AMET's online programmes; no further detail)",
         "source": "https://www.ametuniv.ac.in/odl-programs"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "AMET's page for the online B.Com has no subject list. It does say that an online-mode degree is valid on par with a regular one. Every AMET online programme uses an LMS with e-content and video lectures, and the page lists synchronous learning too."
     }
   },
   "blocked": [

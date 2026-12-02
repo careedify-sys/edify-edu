@@ -4208,7 +4208,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       'B.Com': {
         specs: ['General Management'],
         fees: '₹12K – ₹12K',
-        duration: '3 Years',
+        // 4 years, 132 credits per the official course page (programme review 2026-12-02, rev-p1.md #7).
+        duration: '4 Years',
         roles: ['Junior Accountant', 'Sales Assistant', 'Banking'],
         avgSalary: '',
         topCompanies: ['TCS', 'Infosys', 'Wipro', 'HDFC Bank'],
@@ -8200,7 +8201,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 75000,
     feeMax: 180000,
     emiFrom: 0,
-    eligibility: "Bachelor's Degree in any Discipline",
+    // MBA rule from jamiahamdardonline.ac.in/eligibility-criteria (programme review 2026-12-02, rev-p1.md #8).
+    eligibility: "Bachelor's degree in any discipline with at least 50% aggregate (45% for reserved categories); work experience preferred",
     eligibilityPct: 0,
     tagline: 'Delhi university with online programs',
     description: 'Jamia Hamdard offers UGC DEB approved online programs recognised for government jobs and corporate hiring across India. NAAC A+ accredited.',
@@ -8261,6 +8263,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         specs: ['General'],
         fees: '₹87.5K',
         duration: '2 Yrs',
+        // jamiahamdardonline.ac.in/eligibility-criteria (programme review 2026-12-02, rev-p1.md #9).
+        eligibility: "Bachelor's degree (B.Tech, BCA or B.Sc) with Mathematics at 10+2 or graduation level and at least 50% marks; bridge courses for non-IT backgrounds",
         roles: ['Software Developer', 'Web Developer', 'Data Analyst', 'System Analyst', 'Software Engineer'],
         avgSalary: '',
         topCompanies: ['TCS', 'Infosys', 'Wipro', 'HCL', 'Tech Mahindra', 'Cognizant', 'Capgemini', 'Accenture'],
@@ -10272,7 +10276,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       'B.Com': {
         specs: ["General Commerce"],
         fees: '\u20b914,400',
-        duration: '3 Yrs',
+        // BCOMFOL: minimum 48 months, maximum 96 months (ignou.ac.in/schools/programme/BCOMFOL; programme review 2026-12-02, rev-p1.md #6).
+        duration: '4 Years (48 to 96 months)',
         roles: ['Accounts Executive', 'Tax Assistant', 'Finance Trainee', 'Audit Associate', 'Bank PO Aspirant'],
         avgSalary: '',
         topCompanies: ['Banks', 'CA Firms', 'Insurance Companies', 'Government Departments', 'NBFCs'],
@@ -10368,6 +10373,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         specs: ['General'],
         fees: '₹62,200',
         duration: '2 Years',
+        // ccsuniversitycdoe.com/masters-computer-applications-ol.html (programme review 2026-12-02, rev-p1.md #3).
+        eligibility: 'Graduate in any stream with Mathematics at 10+2 or UG level, or BCA/B.Sc. (Computer Science/IT/Computer Applications) or equivalent, with 50% marks (5% relaxation for SC/ST candidates)',
         roles: ['Software Developer', 'Systems Analyst', 'Application Developer', 'IT Support Engineer'],
         avgSalary: '',
         topCompanies: [],

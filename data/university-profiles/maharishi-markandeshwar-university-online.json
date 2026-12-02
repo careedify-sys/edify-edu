@@ -1,0 +1,64 @@
+{
+  "id": "maharishi-markandeshwar-university-online",
+  "checkedOn": "2026-12-02",
+  "officialSite": "https://www.mmumullana.org/",
+  "onlinePortal": "https://online.mmumullana.org/",
+  "portalOfficialEvidence": "Accepted by the review coordinator on 2 Dec 2026: www.mmumullana.org links \"Centre for Distance & Online Education\" to https://online.mmumullana.org/. Only that link fact is taken from mmumullana.org (its robots.txt carries Content-Signal ai-input=no). See audits/verify/programmes-review-2026-12-02/rev-m.md.",
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://online.mmumullana.org/view-program/online-master-of-business-administration",
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "Programme objective: help students develop managerial skills.",
+          "excerpt": "To help the students develop their managerial skills.",
+          "source": "https://online.mmumullana.org/view-program/online-master-of-business-administration"
+        },
+        {
+          "claim": "Programme objective: practical knowledge to solve managerial problems at corporate and social levels.",
+          "excerpt": "solving managerial problems at both corporate and social levels",
+          "source": "https://online.mmumullana.org/view-program/online-master-of-business-administration"
+        },
+        {
+          "claim": "Programme outcome: decision-making abilities for data-based decisions.",
+          "excerpt": "Developing decision-making abilities for data-based decision making.",
+          "source": "https://online.mmumullana.org/view-program/online-master-of-business-administration"
+        },
+        {
+          "claim": "Portal-wide: faculty take live classes, and students can ask questions, attend webinars and engage in an e-classroom.",
+          "excerpt": "Highly acclaimed faculty takes the LIVE classes",
+          "source": "https://online.mmumullana.org/"
+        },
+        {
+          "claim": "Portal-wide: mentorship from industry experts through webinars and expert talks.",
+          "excerpt": "professional mentorship from industry experts through webinar, expert talk",
+          "source": "https://online.mmumullana.org/"
+        }
+      ],
+      "curriculum": [],
+      "eligibility": {
+        "value": "Bachelor's degree (any discipline, minimum three years) from a recognised university; AIU equivalence certificate mandatory for international students. No percentage printed.",
+        "excerpt": "The candidates should have passed Bachelor’s degree (any discipline) from any recognized University.",
+        "source": "https://online.mmumullana.org/view-program/online-master-of-business-administration"
+      },
+      "duration": {
+        "value": null,
+        "source": null
+      },
+      "examMode": {
+        "value": "AI-enabled online proctored end-semester examinations on the LMS, with mock tests 10-15 days before.",
+        "excerpt": "AI enabled Online Proctored Examination process to conduct the End Semester examination",
+        "source": "https://onlinelms.mmumullana.org/view-page/ict-for-examination"
+      },
+      "careerSupport": [
+        {
+          "claim": "Portal-wide: career assistance and virtual job fairs.",
+          "excerpt": "CAREER ASSISTANCE & EXCLUSIVE VIRTUAL JOB FAIRS",
+          "source": "https://online.mmumullana.org/"
+        }
+      ],
+      "copy": "Maharishi Markandeshwar's online MBA is open to graduates of any discipline with a bachelor's degree of at least three years. International applicants need an AIU equivalence certificate. Faculty teach live classes, and industry experts mentor students through webinars and talks. End-semester exams are online with AI-enabled proctoring, and mock tests run 10 to 15 days before them."
+    }
+  },
+  "notes": "Programme-only profile created 2026-12-02 from audits/verify/programmes-approved-2026-12-02/maharishi-markandeshwar-university-online.json. No university-level sections: the university profile page renders nothing from this file."
+}
