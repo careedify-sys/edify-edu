@@ -133,9 +133,15 @@ const RANK_RE = /\b(QS|THE|AACSB|WASC|AMBA|EQUIS|NIRF|ICARE|ACBSP|IACBE|WES|Outl
 // numbering, not a claim (QA rerun 4); everywhere else it still fails.
 // QA rerun 5 added assignment, lab and case study to the numbering nouns.
 const RANK_CI_RE = /india[\s-]*today|institutions?[\s-]+of[\s-]+eminence|\bI[\s.-]?o[\s.-]?E\b|\beminence\b|(?:#|\bnumber)[\s-]*1(?:st)?\b|(?<!\b(?:paper|module|unit|course|semester|sem|term|part|section|block|volume|assignment|lab|case[\s-]+study)\s+)\bno\.?[\s-]*1(?:st)?\b/i
-// The numbering exemption never covers "No. 1" followed by an institution or
-// choice noun: "Term No 1 online university" is still a claim (QA rerun 5).
-const NO1_CLAIM_RE = /\bno\.?[\s-]*1(?:st)?\s+(?:(?:online|private|state|deemed|central)\s+)*(?:universit(?:y|ies)|institutes?|institutions?|colleges?|schools?|b-schools?|choice|providers?|destination|brand)\b/i
+// QA rerun 6: the rerun-5 override that failed "No. 1" + an institution noun
+// even after a numbering noun is dropped, because it blocked syllabus titles
+// ("Unit No. 1 Online University Systems", "Paper No 1 School Management").
+// A possessive or article before "No. 1" always fails ("India's No. 1",
+// "the No 1", "a No. 1"). The override survives only in lower-case running
+// prose, which a Title Case syllabus title never is: "Term No 1 online
+// university in the state" still fails.
+const NO1_POSSESSIVE_RE = /(?:'s|\bthe|\ban?)\s+no\.?[\s-]*1(?:st)?\b/i
+const NO1_CLAIM_RE = /\b[Nn]o\.?[\s-]*1(?:st)?\s+(?:(?:online|private|state|deemed|central)\s+)*(?:universit(?:y|ies)|institutes?|institutions?|colleges?|schools?|b-schools?|choice|providers?|destination|brand)\b/
 // Placement and rating claims with no "rank" word (QA rerun 4): "Placed 12th",
 // "positioned 3rd", "ranked 5th", "Rated 4.5 stars", "secured 5th position".
 const PLACED_RATED_RE = /\b(?:placed|positioned|ranked)\s+\d+(?:st|nd|rd|th)\b|\brated\s+\d(?:\.\d)?\s*(?:stars?|out\s+of|\/)|\b(?:secured|bagged|achieved|got)\s+(?:the\s+)?\d+(?:st|nd|rd|th)\s+(?:position|place|spot|rank)\b/i
@@ -144,9 +150,32 @@ const PLACED_RATED_RE = /\b(?:placed|positioned|ranked)\s+\d+(?:st|nd|rd|th)\b|\
 // grade fails only with a plus ("rated a+"), which no English word forms.
 const RATED_GRADE_RE = /\b(?:rated|Rated|RATED)\s+[A-D]{1,3}\+*(?![a-z])/
 const RATED_GRADE_PLUS_RE = /\brated\s+[a-d]{1,3}\++/i
-// A score out of 5 or 10 is a rating claim whoever gives it: "rates the MBA
-// 4.5 out of 5", "4.2/5".
-const SCORE_RE = /\b\d\.\d\s*(?:out\s+of|\/)\s*(?:5|10)\b|\b[1-5]\s*(?:out\s+of|\/)\s*5\b/i
+// A score out of 5 or 10 is a rating claim only near rating or review wording,
+// in either order, within 30 characters and no sentence break (QA rerun 6):
+// "Learners rate the MBA 4.5/5", "a 4.2 out of 5 rating". Grading and syllabus
+// counts ("CGPA 5.0/10", "3 out of 5 electives") pass: a score with an exempt
+// noun within two words either side is not a rating.
+const SCORE_NUM = String.raw`\b\d(?:\.\d)?\s*(?:out\s+of|\/)\s*(?:5|10)\b`
+const SCORE_WORD = String.raw`\b(?:rat(?:e|es|ed|ing|ings)|review(?:s|ed)?|stars?|scored\s+by)\b`
+const SCORE_WORD_FIRST_RE = new RegExp(SCORE_WORD + String.raw`[^.;!?]{0,30}?` + '(' + SCORE_NUM + ')', 'gi')
+const SCORE_NUM_FIRST_RE = new RegExp('(' + SCORE_NUM + ')' + String.raw`[^.;!?]{0,30}?` + SCORE_WORD, 'gi')
+const SCORE_EXEMPT_BEFORE_RE = /\b(?:c?gpa|grade[\s-]+points?|marks?|credits?|electives?|modules?|courses?|papers?|attempts?|weeks?)\b\W*(?:\w+\W+){0,2}$/i
+const SCORE_EXEMPT_AFTER_RE = /^\W*(?:\w+\W+){0,2}?(?:c?gpa|grade[\s-]+points?|marks?|credits?|electives?|modules?|courses?|papers?|attempts?|weeks?)\b/i
+function scoreClaim(t: string): boolean {
+  for (const re of [SCORE_WORD_FIRST_RE, SCORE_NUM_FIRST_RE]) {
+    re.lastIndex = 0
+    let m: RegExpExecArray | null
+    while ((m = re.exec(t))) {
+      const num = m[1]
+      const at = m.index + m[0].indexOf(num)
+      const before = t.slice(0, at)
+      const after = t.slice(at + num.length)
+      if (!SCORE_EXEMPT_BEFORE_RE.test(before) && !SCORE_EXEMPT_AFTER_RE.test(after)) return true
+      re.lastIndex = m.index + 1
+    }
+  }
+  return false
+}
 // CLAUDE.md competitor blacklist: never cited, never named, in rendered text.
 // Matched on a squashed copy (lower case, no spaces, hyphens or dots), so
 // "College Dekho", "college-dekho" and "CollegeDekho" all fail. "Shiksha" is
@@ -218,11 +247,12 @@ const SUPERLATIVE_RE = /\b(?:leading(?!\s+to\b)|renowned|eminent|prestigious|rep
 // so only the claim forms above fail (QA rerun 5).
 // Record claims are superlatives even when attributed (QA round 7, Hindustan
 // "International Book of Records entry for most online lessons completed").
-// "recorded lectures" and "records for exams" stay legal, so "record" fails
-// only as "record for" or a named record form. "Most learners completed the
+// "recorded lectures", "records for exams" and "a record for each learner" stay
+// legal, so "record" fails only as "record for the most" or a named record
+// form (QA rerun 6). "Most learners completed the
 // MBA" is a plain statement; "(for) the most ... completed" and "most ...
 // completed in a day" are record claims (QA rerun 5).
-const RECORD_CLAIM_RE = /\bbook[\s-]+of[\s-]+records?\b|\b(?:limca|guinness)\b|\brecord[\s-]+for\b|\bworld[\s-]+records?\b|\brecord[\s-]+(?:breaking|breaker|holders?|holding|setting|setter)\b|\b(?:the|for)\s+most\s+(?:[a-z]+[\s-]+){1,4}completed\b|\bmost\s+(?:[a-z]+[\s-]+){1,4}completed\s+(?:in\s+(?:a|an|one|a\s+single)\s+(?:day|week|month|year|hour|session|semester)|ever)\b/i
+const RECORD_CLAIM_RE = /\bbook[\s-]+of[\s-]+records?\b|\b(?:limca|guinness)\b|\brecords?\s+for\s+(?:the\s+)?most\b|\bworld[\s-]+records?\b|\brecord[\s-]+(?:breaking|breaker|holders?|holding|setting|setter)\b|\b(?:the|for)\s+most\s+(?:[a-z]+[\s-]+){1,4}completed\b|\bmost\s+(?:[a-z]+[\s-]+){1,4}completed\s+(?:in\s+(?:a|an|one|a\s+single)\s+(?:day|week|month|year|hour|session|semester)|ever)\b/i
 // A NAAC sentence may credit NAAC only. Captured tokens count as a second
 // accreditor only when they look like a body: an all-caps acronym, or a phrase
 // with a body noun. "Karnataka", "JAIN runs" and "the University Grants
@@ -300,7 +330,7 @@ function textProblem(raw: string, confirmedRow = false): string | null {
   if (EM_DASH_RE.test(t)) return 'contains an em dash'
   if (FILLER_RE.test(t)) return 'contains a house-style filler word'
   const unmasked = maskLegalName(t)
-  if (RANK_RE.test(unmasked) || RANK_CI_RE.test(unmasked) || NO1_CLAIM_RE.test(unmasked) || PLACED_RATED_RE.test(unmasked) || RATED_GRADE_RE.test(unmasked) || RATED_GRADE_PLUS_RE.test(unmasked) || SCORE_RE.test(unmasked)) return 'mentions a ranking or an accreditor (QS, THE, AACSB, NIRF, IoE, WES, India Today, rank, No. 1, placed 12th, rated A+ ...)'
+  if (RANK_RE.test(unmasked) || RANK_CI_RE.test(unmasked) || NO1_POSSESSIVE_RE.test(unmasked) || NO1_CLAIM_RE.test(unmasked) || PLACED_RATED_RE.test(unmasked) || RATED_GRADE_RE.test(unmasked) || RATED_GRADE_PLUS_RE.test(unmasked) || scoreClaim(unmasked)) return 'mentions a ranking or an accreditor (QS, THE, AACSB, NIRF, IoE, WES, India Today, rank, No. 1, placed 12th, rated A+ ...)'
   const competitor = competitorNamed(t)
   if (competitor) return `names a blacklisted competitor (${competitor})`
   for (const r of ACCREDITOR_RULES) {
@@ -318,7 +348,7 @@ function textProblem(raw: string, confirmedRow = false): string | null {
   }
   if (TOP_BEST_RE.test(t)) return 'uses top/best wording'
   if (SUPERLATIVE_RE.test(t)) return 'uses a superlative (leading, renowned, reputed, largest, pioneer, number one ...)'
-  if (RECORD_CLAIM_RE.test(t)) return 'claims a record (Book of Records, Limca, Guinness, record for, most ... completed)'
+  if (RECORD_CLAIM_RE.test(t)) return 'claims a record (Book of Records, Limca, Guinness, world record, record for the most, most ... completed)'
   if (SALARY_RE.test(t)) return 'mentions salary or a hike'
   if (REVIEWER_NOTE_RE.test(t)) return 'contains an internal reviewer note'
   return naacProblem(t)

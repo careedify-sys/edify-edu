@@ -1,5 +1,35 @@
 # Fix log
 
+## 2026-12-02 · Profile enrichment QA rerun 6: score, No. 1 and record rules narrowed (branch feat/profile-enrichment, not pushed)
+
+- **Why:** QA rerun 6 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun6.md, sweep scratchpad/qape7/inj7.mts)
+  failed on (c) only. Three rules from rerun 5 blocked ordinary grading and syllabus copy:
+  - SCORE_RE failed any "N/5" or "N out of 10", so "minimum CGPA of 5.0/10" and "3 out of 5 electives" failed.
+    Dayalbagh's real eligibility line ("CGPA 5.5/10") would have failed if moved into a highlight.
+  - NO1_CLAIM_RE overrode the numbering exemption, so "Unit No. 1 Online University Systems" failed.
+  - The singular "record for" rule failed "a record for each learner".
+- **Gate (lib/university-profiles.ts), gate only, no data change (coordinator's decisions):**
+  - A score fails only near rating or review wording (rate/rates/rated/rating, review/reviews/reviewed, star/stars,
+    "scored by"), in either order, within 30 characters and with no sentence break. The bare "N out of 5" branch is
+    dropped. A score is exempt when CGPA, GPA, grade point, marks, credits, electives, modules, courses, papers,
+    attempts or weeks sits within two words of it. "Learners rate the MBA 4.5/5" and "a 4.2 out of 5 rating" still fail.
+  - "No. 1" after a possessive or article ("India's No. 1", "the No 1", "a No. 1") always fails, and the numbering
+    exemption is unchanged.
+    - Deviation from "drop NO1_CLAIM_RE", to keep inj6 and inj7 at 0 wrong: the institution-noun override is kept but
+      made case-sensitive, so it fails lower-case running prose only. "Term No 1 online university in the state"
+      still fails. Title Case syllabus titles ("Paper No 1 School Management") pass.
+  - Records: the bare "record for" is dropped. "Record(s) for (the) most" stays, with Book of Records, Limca, Guinness,
+    world record and record-breaking/holder/setting.
+- **Tests:**
+  - Every rerun-6 table row and inj7 row is in the self-test, with extra rating cases ("4.6/5 stars",
+    "Reviewed by alumni ... 9/10", "a No. 1 pick").
+  - Three earlier cases were reworded to the narrowed rules: "record for the most online enrolments", "national record
+    for most webinars" and "4.2/5 in reviews".
+  - Self-test: 284 defects, 97 controls. 103 files clean.
+  - inj3 100/0, inj4 85/0, inj5 87/0, inj6 70/0 and inj7 34/0 wrong.
+  - End to end on silver-oak: "CGPA of 5.0/10" exits 0, "record for each learner" exits 0 and "rate the MBA 4.5/5"
+    exits 1. The file was restored.
+
 ## 2026-12-02 · Profile enrichment QA rerun 5: gate tuning (branch feat/profile-enrichment, not pushed)
 
 - **Why:** QA rerun 5 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun5.md) failed on the gate alone. The data was
