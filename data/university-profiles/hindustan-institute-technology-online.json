@@ -137,7 +137,7 @@
       "source": "https://code.hindustanuniv.ac.in/"
     },
     {
-      "claim": "MBA page offers placement assistance in reputed companies.",
+      "claim": "MBA page offers placement assistance.",
       "excerpt": "placement assistance in reputed companies",
       "kind": "service",
       "source": "https://code.hindustanuniv.ac.in/mba/"
@@ -156,11 +156,6 @@
     }
   ],
   "usps": [
-    {
-      "claim": "Portal says MBA and MCA are entitled by AICTE and UG programmes by UGC, delivered online.",
-      "excerpt": "The PG programs like MBA and MCA are entitled by AICTE.",
-      "source": "https://code.hindustanuniv.ac.in/uniqueness-of-code/"
-    },
     {
       "claim": "The portal lists multiple market-oriented MBA specialisations.",
       "excerpt": "Market-oriented multiple specializations in MBA",
@@ -224,7 +219,7 @@
           "source": "https://code.hindustanuniv.ac.in/mba/"
         },
         {
-          "claim": "Entitled by AICTE and offered in online (OL) mode.",
+          "claim": "Offered through online (OL) mode.",
           "excerpt": "Entitled by AICTE and offered through OL mode",
           "source": "https://code.hindustanuniv.ac.in/mba/"
         }
@@ -257,7 +252,7 @@
       },
       "careerSupport": [
         {
-          "claim": "Placement assistance in reputed companies.",
+          "claim": "Placement assistance is offered on the MBA page.",
           "excerpt": "placement assistance in reputed companies",
           "source": "https://code.hindustanuniv.ac.in/mba/"
         }

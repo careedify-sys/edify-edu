@@ -137,6 +137,12 @@
   ],
   "careerSupport": [
     {
+      "claim": "The university states that placement assurance support is limited to 100 learners selected on performance.",
+      "excerpt": "Placement assurance support for top 100 learners",
+      "kind": "university-claim",
+      "source": "https://www.jiitonline.com/"
+    },
+    {
       "claim": "Career counselling, interview preparation, industry networking and placement support initiatives; the page states no institution can guarantee employment.",
       "excerpt": "While no institution can guarantee employment",
       "kind": "service",

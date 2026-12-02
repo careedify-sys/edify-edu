@@ -16,7 +16,11 @@
 // INR or lakh amount and no fee/EMI/instalment/payment-plan wording; no URL or
 // domain in rendered text; no em dash; no house-style filler word; checkedOn is
 // YYYY-MM-DD; id matches the file name; at most 8 usps/learning/career items and
-// 10 people.
+// 10 people. Since the 2026-12-02 QA rerun also: AICTE, NBA, SAQS and ACCA (as an
+// accreditor) fail unless a recognition named for that body has regulatorCheck
+// MATCH; "accredited" fails outside a NAAC sentence; India Today is a ranking and
+// never passes; "leading", "renowned", "reputed", "prestigious" style superlatives
+// fail. "Shiv Nadar Institution of Eminence" is masked only as that exact name.
 //
 // Run:        npx tsx scripts/check-university-profiles.mjs
 // Self-test:  npx tsx scripts/check-university-profiles.mjs --self-test (self-test only;
@@ -99,6 +103,29 @@ function selfTest() {
     ['NAAC grade differs from lib/data.ts', p => { p.usps[0].claim = 'Holds a NAAC A++ grade.' }, 'usps[0]'],
     ['NAAC grade before NAAC differs', p => { p.copy.intro = 'An A++ grade from NAAC.' }, 'copy.intro'],
     ['unattributed count in copy', p => { p.copy.career = 'Learners reach 450+ hiring partners.' }, 'copy.career'],
+    // QA rerun 2026-12-02: AICTE, NBA, SAQS, ACCA (as accreditor), India Today and
+    // "leading"-style superlatives all passed the gate before.
+    ['AICTE claim', p => { p.usps[0].claim = 'The online MBA is AICTE approved.' }, 'usps[0]'],
+    ['AICTE full name in copy', p => { p.copy.intro = 'Approved by the All India Council for Technical Education.' }, 'copy.intro'],
+    ['AICTE with only a NOT CHECKED AICTE row', p => { p.recognitions.push({ name: 'AICTE', value: 'Approved', source: 'https://fixture.example.edu.in/approvals', regulatorCheck: 'NOT CHECKED' }); p.learning[0].claim = 'MBA and MCA are AICTE-approved.' }, 'learning[0]'],
+    ['AICTE named only in a MATCH UGC-DEB value', p => { p.recognitions.push({ name: 'UGC-DEB', value: 'UGC and AICTE approved programs', source: 'https://fixture.example.edu.in/approvals', regulatorCheck: 'MATCH' }); p.usps[1].claim = 'Programmes are AICTE approved.' }, 'usps[1]'],
+    ['AICTE in programme highlight', p => { p.programmes.MBA.highlights[0].claim = 'Entitled by AICTE and offered in online mode.' }, 'programmes.MBA.highlights[0]'],
+    ['NBA claim', p => { p.usps[0].claim = 'The university reports 7 NBA-accredited programmes.' }, 'usps[0]'],
+    ['NBA full name', p => { p.learning[0].claim = 'Programmes hold National Board of Accreditation status.' }, 'learning[0]'],
+    ['SAQS claim', p => { p.usps[1].claim = 'The school is SAQS accredited.' }, 'usps[1]'],
+    ['ACCA-accredited', p => { p.usps[0].claim = 'BCom (Professional) is ACCA-accredited.' }, 'usps[0]'],
+    ['accredited by ACCA in copy', p => { p.copy.usps = 'The International Finance elective is accredited by ACCA, UK.' }, 'copy.usps'],
+    ['India Today claim', p => { p.careerSupport[0].claim = 'Listed in the India Today survey for 2025.' }, 'careerSupport[0]'],
+    ['MATCH India Today recognition still a ranking', p => { p.recognitions.push({ name: 'India Today', value: '2025 list', source: 'https://fixture.example.edu.in/approvals', regulatorCheck: 'MATCH' }) }, 'recognitions[2]'],
+    ['accredited outside NAAC', p => { p.usps[1].claim = 'The CDOE is accredited by AMDISA.' }, 'usps[1]'],
+    ['IoE status beside the legal name', p => { p.usps[0].claim = 'Shiv Nadar Institution of Eminence status was granted in 2022.' }, 'usps[0]'],
+    ['leading', p => { p.usps[0].claim = 'Faculty are professors from leading institutes.' }, 'usps[0]'],
+    ['renowned', p => { p.copy.faculty = 'Renowned faculty teach every course.' }, 'copy.faculty'],
+    ['reputed', p => { p.careerSupport[0].claim = 'Placement assistance in reputed companies.' }, 'careerSupport[0]'],
+    ['prestigious', p => { p.programmes.MBA.copy = 'Faculty come from prestigious universities.' }, 'programmes.MBA.copy'],
+    ['eminent in faculty area', p => { p.faculty[0].area = 'Eminent scholar of finance' }, 'faculty[0]'],
+    ['world-class', p => { p.learning[1].claim = 'World-class faculty for every learner.' }, 'learning[1]'],
+    ['premier in partner', p => { p.partners[0].what = 'premier hiring partner' }, 'partners[0]'],
     ['unknown copy field', p => { p.copy.fees = 'x' }, 'copy.fees'],
     ['too many usps', p => { p.usps = Array.from({ length: 9 }, (_, i) => ({ ...base.usps[0], claim: `FIXTURE usp ${i}` })) }, 'usps'],
   ]
@@ -138,6 +165,20 @@ function selfTest() {
   ok.copy.learning = 'Learners use the app on a desktop and a laptop.'
   const okProbs = checkProfile(ok, base.id, fakeUnis)
   if (okProbs.length) { console.error('  FALSE POSITIVE on reader-safe text:', okProbs); failed++ }
+  // Not accreditor claims, superlatives or rankings: ACCA as a qualification, a
+  // degree route, NAAC re-accreditation, and one university's legal name.
+  const ok2 = clone()
+  ok2.usps[0].claim = 'FIXTURE: the B.Com prepares students for ACCA papers, leading to an MCA route.'
+  ok2.usps[1].claim = 'Re-accredited by NAAC with an A+ grade.'
+  ok2.careerSupport[0].claim = 'Graduates gain alumni status of Shiv Nadar Institution of Eminence.'
+  const ok2Probs = checkProfile(ok2, base.id, fakeUnis)
+  if (ok2Probs.length) { console.error('  FALSE POSITIVE on qualification, route, NAAC or legal-name text:', ok2Probs); failed++ }
+  // A recognition NAMED for the body with regulatorCheck MATCH does back the claim.
+  const backed = clone()
+  backed.recognitions.push({ name: 'NBA', value: 'Accredited programmes', source: 'https://fixture.example.edu.in/approvals', regulatorCheck: 'MATCH' })
+  backed.usps[0].claim = 'FIXTURE: two NBA-accredited programmes.'
+  const backedProbs = checkProfile(backed, base.id, fakeUnis)
+  if (backedProbs.length) { console.error('  FALSE POSITIVE: a MATCH NBA recognition did not back the NBA claim:', backedProbs); failed++ }
   // B.Com and M.Com are programme names, not domains.
   const bcom = clone()
   bcom.usps[0].claim = 'FIXTURE: the B.Com and M.Com share one learning app.'

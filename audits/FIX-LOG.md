@@ -1,5 +1,61 @@
 # Fix log
 
+## 2026-12-02 · Profile enrichment QA round 3: accreditor claims, superlatives, MGU backing, false-positive restores (branch feat/profile-enrichment, not pushed)
+
+- **Why:** the QA rerun (audits/qa/2026-12-02-profile-enrichment-premerge-rerun.md) failed 05753b7 narrowly. 16 AICTE
+  approval claims at 13 universities still rendered with regulatorCheck NOT CHECKED, and NBA (Graphic Era), SAQS (ICFAI)
+  and ACCA-as-accreditor (JAIN, MAHE x3) claims had no check at all. The profile-copy brief removes these even when
+  attributed. An injected AICTE, NBA, India Today or "leading" claim passed the gate, so nothing stopped them coming back.
+- **Gate (stricter only, lib/university-profiles.ts + scripts/check-university-profiles.mjs):**
+  - AICTE (and its full name), NBA (and its full name), SAQS, and ACCA as an accreditor ("ACCA-accredited", "accredited
+    by ACCA") fail in any rendered text unless a recognition NAMED for that body has regulatorCheck MATCH. A MATCH UGC-DEB
+    row whose value mentions AICTE does not count. None of the 37 AICTE rows is MATCH, so today nothing is backed.
+  - "accredited" / "accreditation" fails in any sentence that does not name NAAC (or a MATCH-backed body). Confirmed
+    recognition rows are exempt so a body name like "National Board of Accreditation" can still render once MATCH.
+  - India Today went into the ranking rule, not the backed list: it is a magazine ranking, so no recognition can back it
+    (same treatment as a MATCH QS row).
+  - Superlatives fail: leading (not "leading to"), renowned, eminent, prestigious, reputed, premier, world-class, finest,
+    foremost, acclaimed, esteemed, elite, unparalleled, unmatched, coveted.
+  - One narrow mask: the exact proper noun "Shiv Nadar Institution of Eminence" (the name ace.snu.edu.in uses, checked
+    2026-12-02). "...of Eminence status", "an Institution of Eminence" and "IoE" still fail; self-test proves it.
+  - ACCA as a qualification or partner ("prepares for ACCA papers", "International Finance (ACCA)") is not an accreditor
+    claim and still passes, as do "leading to an MCA" and "Re-accredited by NAAC".
+  - Self-test: 44 to 65 injected defects, plus two new false-positive checks (qualification/route/NAAC/legal-name text,
+    and a MATCH NBA recognition backing an NBA claim). Real-data injections into silver-oak (AICTE, NBA, India Today x2,
+    "leading", ACCA-accredited, SAQS, "renowned") each exit 1; the file was restored byte for byte.
+- **Data (the 20 QA items plus 6 superlatives the new rule found):**
+  - Dropped, because nothing true and sourced remains without the accreditor: Christ MCA highlight (then re-added, see
+    below), Hindustan usps[0], JAIN usps[1] and usps[4], LPU, Mangalayatan, Marwadi, Shivaji learning[3], Graphic Era
+    (the 37,000 students figure was not in the excerpt), ICFAI (AMDISA/ACU/AIU membership stays out with the other
+    membership rows), MAHE usps[2] and B.Com highlight (its "ACCA trainers" clause had no excerpt), AMET "world class".
+  - Reworded to the part the excerpt still supports: BSAR (UGC entitled), Chitkara (UGC approved), Dr MGR (industry
+    relevant curriculum), Hindustan MBA highlight (OL mode) and both "reputed companies" items, IGNOU x2 (pan-India and
+    abroad; fresh graduates and working people), Jamia Hamdard (approved by the UGC Distance Education Bureau, per the
+    prospectus), Shivaji usps[0] (run by a state university), SRM IST (UGC-entitled degree), MAHE copy.usps (ACCA clause
+    cut), Parul (qualified management professors, "leading" cut), Bangalore (industry experts with 10+ years, "eminent"
+    cut), Shiv Nadar usps (40 faculty, "prestigious" cut).
+  - The scan for those words used a node dump of every rendered field (3,918 strings), not a grep of the raw JSON, so
+    claims, copy, people, partners and programme blocks were all covered.
+- **Backing items re-added (official pages fetched 2026-12-02, excerpts 15 words or fewer, no em dash):**
+  - MGU MBA curriculum: "Semester 4 includes problem-centred project work and a viva voce." Excerpt "Problem-Centred
+    Project Work and Comprehensive viva voce", cdoe.mgu.ac.in/programmes/master-of-business-administration/. This backs
+    the intro's "project work in the final semester".
+  - Christ MCA highlight, without AICTE: "Two-year, four-semester MCA with hands-on projects in software development
+    and system design." Excerpt "projects that emphasize software development, system design, and problem-solving".
+    Dropping the AICTE item had left the MCA copy's hands-on-projects clause unbacked.
+- **QA false positives restored** (each has an official excerpt, is not a ranking, and passes the stricter gate):
+  - Shiv Nadar careerSupport: alumni status of Shiv Nadar Institution of Eminence, as the name only.
+  - Jaypee careerSupport: "The university states that placement assurance support is limited to 100 learners selected
+    on performance." An attributed eligibility condition, no "top", no guarantee.
+  - NMIMS learning: "The portal lists an on-campus immersion programme and bootcamp." The asterisk note stays out.
+  - JSS usps and copy.usps: "Admission does not consider entrance exam results", without the word "ranking".
+- **Not restored:** CUTN "NAAC A+" and SRHU "NAAC A+". Both equal integ 27693c02 (A+), but this branch's lib/data.ts has
+  no grade for either, so the NAAC rule fails them here. Re-add them on the integ merge, from the 5b7d44c text (CUTN
+  usps[0] and intro clause; SRHU usps[0] and copy.usps clause). Silver Oak stays out until lib/data.ts holds its grade.
+  Membership and legal-status rows (AIU, ACU, UP Act, NCMEI, SIRO, NBA) stay dropped.
+- **Advisory, not changed:** UGC Category-I and graded-autonomy statements (QA list) and the Mangalayatan copy intro's
+  "UP Act No. 32 of 2006" are UGC/legal facts outside this round's rule.
+
 ## 2026-12-02 · Profile enrichment QA round 2: rankings, style, NAAC and grounding (branch feat/profile-enrichment, not pushed)
 
 - **Why:** QA failed 5b7d44c (audits/qa/2026-12-02-profile-enrichment-premerge.md). Profiles rendered QS, THE, AACSB, WES,

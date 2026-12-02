@@ -181,11 +181,6 @@
       "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
     },
     {
-      "claim": "BCom (Professional) is ACCA-accredited.",
-      "excerpt": "ACCA-accredited Online BCom (Professional) Degree from MAHE",
-      "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
-    },
-    {
       "claim": "Manipal alumni status and network access.",
       "excerpt": "Prestigious MAHE alumni status",
       "source": "https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe"
@@ -338,13 +333,7 @@
     },
     "B.Com": {
       "pageUrl": "https://www.onlinemanipal.com/online-bcom-professional-mahe",
-      "highlights": [
-        {
-          "claim": "BCom (Professional) is ACCA-accredited; ACCA trainers listed among faculty.",
-          "excerpt": "ACCA-accredited Online BCom (Professional) Degree from MAHE",
-          "source": "https://www.onlinemanipal.com/online-bcom-professional-mahe"
-        }
-      ],
+      "highlights": [],
       "curriculum": [],
       "eligibility": {
         "value": "50% marks in 10+2 / 10+3",
@@ -405,7 +394,7 @@
   "approvedItemCount": 52,
   "copy": {
     "intro": "MAHE, in Manipal, Karnataka, runs its online programmes through the Directorate of Online Education. Learners get recorded video lectures, interactive forums and weekend live classes on the LMS.",
-    "usps": "MAHE holds a NAAC A++ grade. The portal says over 80% of its online MBA learners are working professionals, and it describes the online BCom (Professional) as ACCA-accredited.",
+    "usps": "MAHE holds a NAAC A++ grade. The portal says over 80% of its online MBA learners are working professionals.",
     "learning": "Programmes follow Learning Experience Design principles, according to the Director of Online Education, and come with Coursera access. The MBA asks for 15 to 20 hours a week across 92 credits.",
     "career": "MAHE lists placement assistance, an AI-powered placement portal with mock interviews, and placement drives and job fairs. The university states learners also get over 1,700 self-paced skill modules.",
     "faculty": "Dr. Sharath Kumar Rao K is Vice-chancellor of MAHE, and Dr. Manojkumar Nagasampige directs its Directorate of Online Education. The faculty below come from the Manipal Institute of Management, the Manipal School of Commerce and Economics, TAPMI and other MAHE schools."

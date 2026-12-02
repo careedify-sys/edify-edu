@@ -112,9 +112,30 @@ const REGULATOR_NAME_RE = /\b(AICTE|NAAC|NIRF|UGC|DEB)\b/i
 // rendering QS, THE, AACSB, WASC, IoE, NIRF, Outlook-ICARE, I-Gauge, WES and
 // IACBE claims that no regulator check confirmed. Acronyms are case-sensitive so
 // "the", "outlook" and "Ambala" do not match; checked against all 103 files.
-const RANK_RE = /\b(QS|THE|AACSB|WASC|AMBA|EQUIS|NIRF|IoE|ICARE|ACBSP|IACBE|WES|Outlook|OUTLOOK)\b|Times Higher|Institution of Eminence|I-?Gauge|\b[Rr]ank(?:s|ed|ings?)?\b|\bNo\.?\s?1\b/
+const RANK_RE = /\b(QS|THE|AACSB|WASC|AMBA|EQUIS|NIRF|IoE|ICARE|ACBSP|IACBE|WES|Outlook|OUTLOOK)\b|Times Higher|India\s*Today|Institution of Eminence|I-?Gauge|\b[Rr]ank(?:s|ed|ings?)?\b|\bNo\.?\s?1\b/
+// One university's legal name contains "Institution of Eminence". The portal
+// uses it as a name (ace.snu.edu.in, checked 2026-12-02), so the exact proper
+// noun is masked before RANK_RE runs. "...of Eminence status", "an Institution
+// of Eminence" and "IoE" still fail.
+const LEGAL_NAME_RE = /\bShiv Nadar Institution of Eminence\b(?!\s+(?:status|tag|recognition|title))/g
+// Accreditor and approval-body claims (QA rerun 2026-12-02): AICTE, NBA, SAQS
+// and ACCA as an accreditor. Each fails in rendered text unless a
+// recognition naming that body carries regulatorCheck MATCH (see backedBodies).
+// ACCA as a qualification or partner ("prepares for ACCA papers") is not a claim.
+const ACCREDITOR_RULES: { body: string; text: RegExp; name: RegExp }[] = [
+  { body: 'AICTE', text: /\bAICTE\b|All India Council (?:for|of) Technical Education/i, name: /\bAICTE\b|All India Council (?:for|of) Technical Education/i },
+  { body: 'NBA', text: /\bNBA\b|National Board of Accreditation/i, name: /\bNBA\b|National Board of Accreditation/i },
+  { body: 'SAQS', text: /\bSAQS\b/i, name: /\bSAQS\b/i },
+  { body: 'ACCA', text: /\bACCA[\s-]*(?:accredited|accreditation|approved)\b|\b(?:accredited|approved|recogni[sz]ed)\s+by\s+(?:the\s+)?ACCA\b/i, name: /\bACCA\b/i },
+]
+// India Today is a magazine ranking, not an accreditor, so it sits in RANK_RE
+// above and no recognition can back it (same as a MATCH QS row).
+// "Accredited" in a sentence that does not name NAAC is an accreditor claim too.
+const ACCREDITED_RE = /\baccredit(?:ed|ation|s)?\b/i
 // Superlatives (house style), salary claims and internal reviewer notes.
 const TOP_BEST_RE = /\b(top|best)\b/i
+// "Leading", "renowned" style superlatives. "leading to" (a degree) is a route, not praise.
+const SUPERLATIVE_RE = /\b(?:leading(?!\s+to\b)|renowned|eminent|prestigious|reputed|premier|world[\s-]?class|finest|foremost|acclaimed|esteemed|elite|unparalleled|unmatched|coveted)\b/i
 const SALARY_RE = /\b(salar(?:y|ies)|hikes?)\b/i
 const REVIEWER_NOTE_RE = /verify sheet|\bnot opened\b|\bnot read\b|\btitle only\b|\bsee top-level\b|\basterisk(?:ed)?\b|\bnot repeated\b|\bnot verified\b|\bper the (?:prior|earlier)\b|\bnot World\b|\bNOC linked\b|\bdegree not stated\b/i
 // A NAAC grade token next to "NAAC" (either order).
@@ -132,6 +153,9 @@ const ATTRIBUTION_RE = /\b(?:states?|stated|says?|said|reports?|claims?|advertis
 // it equals this; with none on record, profile text may not mention NAAC at all,
 // because the approvals block on the same page shows no grade (QA section 5).
 let recordNaac: string | null = null
+// Accreditor bodies backed by a recognition with regulatorCheck MATCH, set per
+// validateUniversityProfile call like recordNaac.
+let backedBodies: Set<string> = new Set()
 
 export type ProfileProblem = { path: string; reason: string }
 
@@ -139,13 +163,24 @@ function isSource(s: unknown): s is string {
   return typeof s === 'string' && /^https?:\/\/[^\s/]+\.[^\s/]+/i.test(s.trim())
 }
 
-function textProblem(t: string): string | null {
+// confirmedRow: a recognition row that already passed regulatorCheck MATCH. Its
+// own name may be an accreditation body ("National Board of Accreditation").
+function textProblem(t: string, confirmedRow = false): string | null {
   if (FEE_RE.test(t)) return 'looks like a fee (₹/Rs/INR/lakh amount or fee/EMI/instalment wording)'
   if (URL_RE.test(t)) return 'contains a URL or domain'
   if (EM_DASH_RE.test(t)) return 'contains an em dash'
   if (FILLER_RE.test(t)) return 'contains a house-style filler word'
-  if (RANK_RE.test(t)) return 'mentions a ranking or an accreditor (QS, THE, AACSB, NIRF, IoE, WES, rank, No. 1 ...)'
+  if (RANK_RE.test(t.replace(LEGAL_NAME_RE, 'the university'))) return 'mentions a ranking or an accreditor (QS, THE, AACSB, NIRF, IoE, WES, rank, No. 1 ...)'
+  for (const r of ACCREDITOR_RULES) {
+    if (r.text.test(t) && !backedBodies.has(r.body)) return `names ${r.body} as an accreditor or approver, and no recognition with regulatorCheck MATCH backs it`
+  }
+  if (!confirmedRow) for (const sentence of t.split(/(?<=[.!?;])\s+/)) {
+    if (!ACCREDITED_RE.test(sentence) || /\bNAAC\b/i.test(sentence)) continue
+    if (ACCREDITOR_RULES.some(r => backedBodies.has(r.body) && r.name.test(sentence))) continue
+    return 'says "accredited" outside a NAAC statement or a MATCH-backed accreditor'
+  }
   if (TOP_BEST_RE.test(t)) return 'uses top/best wording'
+  if (SUPERLATIVE_RE.test(t)) return 'uses a superlative (leading, renowned, reputed, prestigious ...)'
   if (SALARY_RE.test(t)) return 'mentions salary or a hike'
   if (REVIEWER_NOTE_RE.test(t)) return 'contains an internal reviewer note'
   return naacProblem(t)
@@ -240,9 +275,18 @@ function people(list: unknown, at: string, problems: ProfileProblem[]): Resolved
  */
 export function validateUniversityProfile(raw: unknown, expectedId?: string, ctx: { naac?: string | null } = {}): { profile: ResolvedUniversityProfile | null; problems: ProfileProblem[] } {
   recordNaac = ctx.naac || null
+  backedBodies = new Set()
   const problems: ProfileProblem[] = []
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return { profile: null, problems: [{ path: '$', reason: 'not an object' }] }
   const r = raw as RawUniversityProfile
+  // Only a recognition NAMED for the body, with a confirmed regulator check,
+  // backs a claim about it. A MATCH on another row (say UGC-DEB) whose value
+  // happens to mention AICTE does not.
+  for (const it of Array.isArray(r.recognitions) ? r.recognitions : []) {
+    if (it?.regulatorCheck !== 'MATCH' || !isSource(it?.source)) continue
+    const name = clean(it?.name) ?? ''
+    for (const rule of ACCREDITOR_RULES) if (rule.name.test(name)) backedBodies.add(rule.body)
+  }
   if (typeof r.id !== 'string' || !r.id) problems.push({ path: 'id', reason: 'missing' })
   else if (expectedId && r.id !== expectedId) problems.push({ path: 'id', reason: `"${r.id}" does not match file name "${expectedId}"` })
   const checkedOnText = typeof r.checkedOn === 'string' ? dateText(r.checkedOn) : null
@@ -276,7 +320,7 @@ export function validateUniversityProfile(raw: unknown, expectedId?: string, ctx
     // all 114 rendered rows were NOT CHECKED, so the list was unconfirmed.
     if (it?.regulatorCheck !== 'MATCH') { problems.push({ path: p, reason: `regulatorCheck is ${it?.regulatorCheck ?? 'missing'}, not MATCH` }); return }
     const value = clean(it?.value)
-    const bad = [name, value].map(v => (v ? textProblem(v) : null)).find(Boolean)
+    const bad = [name, value].map(v => (v ? textProblem(v, true) : null)).find(Boolean)
     if (bad) { problems.push({ path: p, reason: bad }); return }
     recognitions.push({ name, value, source: it.source!.trim() })
   })
