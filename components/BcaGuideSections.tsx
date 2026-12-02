@@ -174,6 +174,10 @@ export default function BcaGuideSections({ guide: g, parts, cleanName, specLinks
             return g.careers ? (
               <section key={part} className={`${HUB_SECTION} mt-6`} id="bca-guide-careers">
                 <h2 className={HUB_H2} style={H2_STYLE}>Careers after the {cleanName} BCA</h2>
+                {/* QA 2026-12-02 F2: text and roles are general BCA roles, not outcomes the university claims or promises. */}
+                {(g.careers.text || g.careers.roles.length > 0) && (
+                  <p className="text-xs text-slate-500 mb-2">Roles BCA graduates commonly apply for. They are not placement results or promises.</p>
+                )}
                 {g.careers.text ? <p className={P}>{g.careers.text}</p> : null}
                 {g.careers.roles.length > 0 && (
                   <div className="flex flex-wrap gap-2 mb-4">

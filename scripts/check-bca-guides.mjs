@@ -51,7 +51,7 @@ function selfTest() {
     duration: '3 Yrs',
     eligibility: null,
     allowedDomains: ['onlinejain.com', 'jainuniversity.ac.in'],
-    verifySheetText: 'FIXTURE sheet: official BCA page https://onlinejain.com/online-bca and https://learn.jainx.example.org/bca',
+    verifySheetText: 'FIXTURE sheet: official BCA page https://onlinejain.com/online-bca and https://learn.jainx.example.org/bca, brochure https://jainx-cdn.a02.azurefd.net/bca.pdf',
   }
   const clone = () => JSON.parse(JSON.stringify(base))
   const run = (p, c = ctx, id = base.id) => validateBcaGuide(p, id, c)
@@ -151,6 +151,21 @@ function selfTest() {
     ['duplicate semester', p => { p[S].syllabus[1].semester = 1 }, 'sections.syllabus[1]'],
     ['duplicate FAQ question', p => { p[S].faqs[1].q = p[S].faqs[0].q }, 'sections.faqs[1]'],
     ['bad subject', p => { p[S].syllabus[0].subjects[0] = 'Ranked subject list' }, 'sections.syllabus[0].subjects[0]'],
+    // QA 2026-12-02 F2: unattributed marketing counts and employer names
+    ['unattributed count', p => { p[S].careers.text = 'More than 300 recruiters hire from the programme.' }, 'sections.careers.text'],
+    ['unattributed N+ count', p => { p[S].overview.text = 'The BCA has 300+ recruiters.' }, 'sections.overview.text'],
+    ['employer names in careers text', p => { p[S].careers.text = 'Hiring partners include TCS, Infosys and Wipro.' }, 'sections.careers.text'],
+    ['employer name in a role', p => { p[S].careers.roles[0] = 'Developer at Infosys' }, 'sections.careers.roles[0]'],
+    ['companies such as', p => { p[S].careers.text = 'Companies such as large IT firms hire BCA graduates.' }, 'sections.careers.text'],
+    // QA F3: bare fees and spelled-out placement percentages
+    ['bare fee per semester', p => { p[S].structure.items[2].value = '20,400 per semester' }, 'sections.structure.items[2]'],
+    ['bare fee one-time', p => { p[S].overview.text = 'Learners pay 75000 one-time at admission.' }, 'sections.overview.text'],
+    ['bare fee total', p => { p[S].faqs[0].a = 'It comes to 1,35,000 total.' }, 'sections.faqs[0].a'],
+    ['bare fee per annum', p => { p[S].learning.text = 'Study costs 45,000 per year.' }, 'sections.learning.text'],
+    ['spelled placement percent', p => { p[S].careers.support[0].text = 'Ninety percent of learners were placed.' }, 'sections.careers.support[0]'],
+    ['spelled percent after placement', p => { p[S].careers.text = 'Placement reached ninety five percent last year.' }, 'sections.careers.text'],
+    // QA F5: a shared host is official only by its exact name
+    ['other host on the same CDN root', p => { p.officialDomains = ['jainx-cdn.a02.azurefd.net']; p[S].overview.sources = ['https://evil.azurefd.net/bca'] }, 'sections.overview.sources[0]'],
   ]
   for (const [name, mutate, expectPath] of cases) {
     const p = clone()
@@ -166,6 +181,20 @@ function selfTest() {
     ['university without BCA', { ...ctx, offersBca: false }, 'id'],
     ['verify sheet missing', { ...ctx, verifySheetText: null }, 'verifySheet'],
   ]
+  // QA F5: a shared host in the profile domains (not in the guide's sheet-backed officialDomains) is not official.
+  {
+    const p = clone(); p[S].overview.sources = ['https://ignouiop.samarth.edu.in/bca']
+    if (!run(p, { ...ctx, allowedDomains: [...ctx.allowedDomains, 'ignouiop.samarth.edu.in'] }).problems.some(x => x.path === 'sections.overview.sources[0]')) { console.error('  MISSED shared host from the profile domains'); failed++ }
+  }
+  if (isAllowedSourceHost('evil.azurefd.net', ['upeswebsitecdn-prod-x.a02.azurefd.net'])) { console.error('  MISSED evil.azurefd.net'); failed++ }
+  if (isAllowedSourceHost('other.samarth.edu.in', ['ignouiop.samarth.edu.in'])) { console.error('  MISSED other.samarth.edu.in'); failed++ }
+  if (isAllowedSourceHost('x.blob.core.windows.net', ['y.blob.core.windows.net'])) { console.error('  MISSED blob.core.windows.net'); failed++ }
+  // QA F8: a trailing claim phrase is dropped with a warning.
+  {
+    const p = clone(); p[S].careers.support[0].text = 'Career fairs for online learners, as stated by the university.'
+    const r = run(p)
+    if (!r.warnings.some(x => x.path === 'sections.careers.support[0]') || r.guide?.careers?.support.some(t => /as stated by the university/i.test(t))) { console.error('  MISSED trailing "as stated by the university"'); failed++ }
+  }
   for (const [name, c, expectPath] of ctxCases) {
     if (!run(clone(), c).problems.some(x => x.path === expectPath)) { console.error(`  MISSED ${name}`); failed++ }
   }
@@ -186,6 +215,12 @@ function selfTest() {
     ['all sections null', p => { for (const k of Object.keys(p[S])) p[S][k] = null }],
     ['words that look like rules', p => { p[S].careers.text = 'Roles include developer and tester. The programme lists no placement figures.' }],
     ['spec matched by slugified name', p => { p[S].specialisations[1].specSlug = 'cloud-computing' }],
+    ['count in a claim-tagged learning item', p => { p[S].learning.items[0].text = '30+ live sessions a term.' }],
+    ['duration with a plus', p => { p[S].eligibility.text = '10th and a diploma of 2+ years from a recognised board.' }],
+    ['credits per semester', p => { p[S].structure.items[2].value = '20 per semester' }],
+    ['attributed count', p => { p[S].careers.support[0].text = 'The university states it runs 30+ live sessions a term.' }],
+    ['cloud product in a role', p => { p[S].careers.roles[0] = 'Microsoft Azure administrator' }],
+    ['shared host listed exactly in officialDomains', p => { p.officialDomains = ['learn.jainx.example.org', 'jainx-cdn.a02.azurefd.net']; p[S].overview.sources = ['https://jainx-cdn.a02.azurefd.net/bca.pdf'] }],
   ]
   for (const [name, mutate] of controls) {
     const p = clone()

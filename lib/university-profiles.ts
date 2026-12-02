@@ -410,6 +410,26 @@ export function sharedProfileTextProblem(t: string): string | null {
   }
 }
 
+/**
+ * BCA guides: copyProblem (the text rules plus the attributed-count rule) with
+ * the same context reset as sharedProfileTextProblem. QA 2026-12-02 F2: a guide
+ * line "300+ recruiters hire from the programme" passed because the guide gate
+ * ran textProblem only.
+ */
+export function sharedProfileCopyProblem(t: string): string | null {
+  const saved = { recordNaac, backedBodies, currentId }
+  recordNaac = null
+  backedBodies = new Set()
+  currentId = null
+  try {
+    return copyProblem(t)
+  } finally {
+    recordNaac = saved.recordNaac
+    backedBodies = saved.backedBodies
+    currentId = saved.currentId
+  }
+}
+
 /** Copy prose: the text rules, plus every marketing count must be attributed. */
 function copyProblem(t: string): string | null {
   const bad = textProblem(t)

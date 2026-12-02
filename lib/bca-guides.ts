@@ -31,7 +31,7 @@ import fs from 'fs'
 import path from 'path'
 import { getUniversityById, specName, specSlug as libSpecSlug } from './data'
 import type { SpecValue } from './data'
-import { sharedProfileTextProblem, sourceDomain } from './university-profiles'
+import { sharedProfileCopyProblem, sharedProfileTextProblem, sourceDomain } from './university-profiles'
 import type { ResolvedProgramme } from './university-profiles'
 import { examUnknownLine } from './exam-mode'
 
@@ -107,7 +107,22 @@ const REGULATOR_DOMAINS = ['deb.ugc.ac.in', 'ugc.gov.in', 'naac.gov.in']
 // Second-level suffixes, so the registrable root of www.xyz.ac.in is xyz.ac.in.
 const MULTI_SUFFIX = new Set(['ac.in', 'edu.in', 'co.in', 'gov.in', 'nic.in', 'org.in', 'res.in', 'net.in', 'ernet.in', 'co.uk', 'ac.uk', 'edu.au', 'com.au'])
 // Hosting platforms: an official site on one of these allows its exact host only.
-const SHARED_HOST_ROOTS = new Set(['google.com', 'blogspot.com', 'wordpress.com', 'github.io', 'vercel.app', 'netlify.app', 'amazonaws.com', 'cloudfront.net', 'wixsite.com', 'medium.com', 'linkedin.com', 'youtube.com', 'facebook.com', 'instagram.com', 'twitter.com', 'x.com'])
+// QA 2026-12-02 F5 added the CDN, object-storage and shared ERP roots: with
+// upeswebsitecdn-....azurefd.net official for UPES, evil.azurefd.net passed.
+const SHARED_HOST_ROOTS = new Set([
+  'google.com', 'googleusercontent.com', 'googleapis.com', 'appspot.com', 'web.app', 'firebaseapp.com',
+  'blogspot.com', 'wordpress.com', 'wixsite.com', 'wixstatic.com', 'squarespace.com', 'weebly.com', 'webflow.io', 'medium.com',
+  'github.io', 'gitlab.io', 'vercel.app', 'netlify.app', 'pages.dev', 'workers.dev', 'r2.dev', 'herokuapp.com', 'onrender.com', 'fly.dev',
+  'amazonaws.com', 'cloudfront.net', 'azurefd.net', 'azureedge.net', 'azurewebsites.net', 'windows.net', 'akamaized.net', 'digitaloceanspaces.com',
+  'sharepoint.com', 'dropbox.com', 'box.com',
+  'samarth.edu.in', 'samarth.ac.in',
+  'linkedin.com', 'youtube.com', 'facebook.com', 'instagram.com', 'twitter.com', 'x.com',
+])
+
+/** True when the host sits on a shared hosting root (only an exact host can be official). */
+export function isSharedHost(host: string): boolean {
+  return SHARED_HOST_ROOTS.has(registrableRoot(host))
+}
 
 export function registrableRoot(host: string): string {
   const parts = host.toLowerCase().replace(/^www\./, '').split('.')
@@ -131,12 +146,30 @@ export function isAllowedSourceHost(host: string, allowed: string[]): boolean {
 const SALARY_FIGURE_RE = /\bCTC\b|\bLPA\b|\bper\s+annum\b|\bp\.\s?a\.(?=\s|$)|\bpackages?\s+(?:of\s+|up\s*to\s+|worth\s+|around\s+)?(?:rs\.?\s*|inr\s*|₹\s*)?\d|\d[\d.,]*\s*(?:lakhs?|lacs?|LPA|k|L)?\s+(?:average\s+|median\s+|highest\s+)?packages?\b/i
 // A percentage next to placement wording, either order, same clause.
 const PLACEMENT_PCT_RE = /\d+(?:\.\d+)?\s*(?:%|per\s?cent)[^.;]{0,40}\b(?:placement|placements|placed|hired|recruited|jobs?)\b|\b(?:placement|placements|placed|hired|recruited)\b[^.;]{0,40}\d+(?:\.\d+)?\s*(?:%|per\s?cent)/i
+// A money-sized number with no currency marker next to a fee period (QA F3):
+// "20,400 per semester", "75000 one-time", "1,35,000 total". Indian or western
+// grouping, or 4+ plain digits; small counts ("20 per semester" credits) pass.
+const BARE_FEE_RE = /(?<![\d.,])(?:\d{1,3}(?:,\d{2})*,\d{3}|\d{1,3}(?:,\d{3})+|\d{4,})(?:\.\d+)?\s*(?:\/-\s*)?(?:(?:per|a|an|each|every)\s+(?:semester|sem|year|yr|annum|month|term)\b|p\.?\s?a\.?(?=\s|$|[,;])|one[\s-]?time\b|total\b|in\s+total\b|yearly\b|annually\b|semester[\s-]?wise\b)/i
+// A spelled-out placement percentage (QA F3): "Ninety percent of learners were placed".
+const NUM_WORD = '(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred)'
+const SPELLED_PCT = `\\b${NUM_WORD}(?:[\\s-]+${NUM_WORD})*\\s+(?:per\\s?cent|percent)\\b`
+const PLACEMENT_WORD = '\\b(?:placement|placements|placed|hired|recruited|jobs?|employed)\\b'
+const SPELLED_PLACEMENT_PCT_RE = new RegExp(`${SPELLED_PCT}[^.;]{0,40}${PLACEMENT_WORD}|${PLACEMENT_WORD}[^.;]{0,40}${SPELLED_PCT}`, 'i')
+// Employer names in careers text and roles (QA F2). Profiles name employers only
+// as sourced partner rows, never in prose; a guide has no partner section, so a
+// company name or a hiring-partner list in careers is refused.
+const EMPLOYER_RE = /\b(?:TCS|Tata Consultancy|Infosys|Wipro|HCL(?:Tech)?|Tech Mahindra|Accenture|Cognizant|Capgemini|Deloitte|KPMG|Ernst & Young|PwC|Genpact|Mphasis|LTIMindtree|Larsen & Toubro|Mindtree|Hexaware|Zoho|Flipkart|Paytm|Byju'?s|HDFC Bank|ICICI Bank|Axis Bank|Kotak|Reliance|Persistent Systems|Cyient|Mu Sigma|Concentrix|Teleperformance|Sutherland|Amazon|Google|Microsoft|IBM)(?!\s*(?:Azure|Cloud|Web Services|Workspace|Office|Excel|Power|SQL|Dynamics|Ads|Analytics|Firebase|Watson|Db2|certified|certification))\b|\b(?:[Hh]iring|[Rr]ecruit(?:ing|ment)|[Pp]lacement|[Cc]orporate)\s+partners?\b|\b(?:[Rr]ecruiters|[Ee]mployers|[Cc]ompanies|[Ff]irms|[Oo]rganisations|[Oo]rganizations)\s+(?:such\s+as|like|include|including)\b|\b(?:[Pp]laced|[Hh]ired)\s+(?:at|with|by)\s+[A-Z][A-Za-z&]+/
 const GUARANTEE_RE = /\bguarantee(?:d|s)?\b|\b100\s*(?:%|per\s?cent)\s*(?:placement|job)|\bassured\s+(?:jobs?|placements?|employment)\b|\bjob\s+assurance\b/i
 // The brand is "edifyedu.in" (28 Nov 2026), and a domain never renders here.
 const BRAND_RE = /\bedify(?:\s?edu)?\b/i
 const STARTER_RE = /(?:^|[.!?]\s+)(?:Furthermore|Moreover|Additionally),/
 // Programme names that look like domains to URL_RE (ASP.NET, VB.NET).
 const DOTNET_RE = /\b(ASP|VB|ADO)\.NET\b/gi
+// "over 3 years" in a guide is a duration, kept out of the count rule.
+const DURATION_YEARS_RE = /\b(over|more than)\s+(\d+(?:\.\d+)?\s*(?:years?|yrs?)\b)/gi
+const DURATION_PLUS_RE = /\b(\d+)\s?\+\s*(years?|yrs?)\b/gi
+// A trailing claim phrase that duplicates the ClaimTag label (QA F8).
+const CLAIM_SUFFIX_RE = /[,;]?\s*(?:as\s+stated\s+by\s+the\s+university|as\s+the\s+university\s+states)\s*[.!]?\s*$/i
 
 function sentenceCount(t: string): number {
   // Abbreviations and degree names (e.g., B.Sc, No.) are not sentence ends,
@@ -147,11 +180,21 @@ function sentenceCount(t: string): number {
   return masked.split(/(?<=[.!?])\s+(?=[A-Z0-9"'(“])/).filter(s => s.trim()).length
 }
 
-/** Text rules for every rendered BCA guide string. */
-export function bcaTextProblem(raw: string, maxSentences?: number): string | null {
-  const shared = sharedProfileTextProblem(raw.replace(DOTNET_RE, '$1 NET'))
+/**
+ * Text rules for every rendered BCA guide string. claimTagged: the string renders
+ * under the "As stated by the university" label (learning, careers.support), which
+ * is its attribution, so the count-attribution rule (QA F2) does not apply to it;
+ * every other rule does.
+ */
+export function bcaTextProblem(raw: string, maxSentences?: number, claimTagged = false): string | null {
+  // A duration ("over 3 years") is not a marketing count; the profile count rule
+  // already skips months, weeks, days and semesters.
+  const masked = raw.replace(DOTNET_RE, '$1 NET').replace(DURATION_YEARS_RE, '$1 a span of $2').replace(DURATION_PLUS_RE, 'a span of $1 or more $2')
+  const shared = claimTagged ? sharedProfileTextProblem(masked) : sharedProfileCopyProblem(masked)
   if (shared) return shared
   const t = raw.normalize('NFKC')
+  if (BARE_FEE_RE.test(t)) return 'looks like a fee (a money-sized number next to per semester, per year, one-time or total)'
+  if (SPELLED_PLACEMENT_PCT_RE.test(t)) return 'states a placement percentage'
   if (SALARY_FIGURE_RE.test(t)) return 'mentions a salary package, CTC, LPA or per annum figure'
   if (PLACEMENT_PCT_RE.test(t)) return 'states a placement percentage'
   if (GUARANTEE_RE.test(t)) return 'promises a job or placement (guaranteed, assured job, 100% placement)'
@@ -229,7 +272,9 @@ export function validateBcaGuide(raw: unknown, expectedId: string, ctx: BcaGuide
   if (problems.length) return { guide: null, problems, warnings, notOnSite }
 
   // Official domains: the university's own, plus officialDomains backed by the verify sheet.
-  const allowed = [...ctx.allowedDomains]
+  // A shared-host entry (azurefd.net, samarth.edu.in ...) counts only when the
+  // guide lists that exact host in officialDomains (QA 2026-12-02 F5).
+  const allowed = ctx.allowedDomains.filter(d => !isSharedHost(d))
   if (r.officialDomains != null && !Array.isArray(r.officialDomains)) problems.push({ path: 'officialDomains', reason: 'not an array' })
   ;(Array.isArray(r.officialDomains) ? r.officialDomains : []).forEach((d, i) => {
     const dom = typeof d === 'string' ? d.trim().toLowerCase().replace(/^https?:\/\//, '').replace(/\/.*$/, '').replace(/^www\./, '') : ''
@@ -260,12 +305,24 @@ export function validateBcaGuide(raw: unknown, expectedId: string, ctx: BcaGuide
     })
     return out
   }
+  /**
+   * Claim-tagged text (learning, careers.support): the component prints "As
+   * stated by the university" above it, so a trailing copy of the phrase is
+   * dropped here and the gate warns (QA 2026-12-02 F8).
+   */
+  const untag = (t: string | null, at: string): string | null => {
+    if (!t) return t
+    const out = t.replace(CLAIM_SUFFIX_RE, '').trim()
+    if (out === t) return t
+    warnings.push({ path: at, reason: 'ends with "as stated by the university"; the page already prints that label, so the phrase is dropped' })
+    return /[.!?]$/.test(out) ? out : out + '.'
+  }
   /** One text field; null when empty or invalid (invalid is a problem). */
-  const text = (v: unknown, at: string, max = 4): string | null => {
+  const text = (v: unknown, at: string, max = 4, claimTagged = false): string | null => {
     if (v != null && typeof v !== 'string') { problems.push({ path: at, reason: 'not a string' }); return null }
     const t = clean(v)
     if (!t) return null
-    const bad = bcaTextProblem(t, max)
+    const bad = bcaTextProblem(t, max, claimTagged)
     if (bad) { problems.push({ path: at, reason: bad }); return null }
     return t
   }
@@ -374,7 +431,7 @@ export function validateBcaGuide(raw: unknown, expectedId: string, ctx: BcaGuide
   if (sec.learning != null) {
     const l = sec.learning
     const srcs = sourceList(l.sources, 'sections.learning.sources')
-    const t = text(l.text, 'sections.learning.text')
+    const t = untag(text(l.text, 'sections.learning.text', 4, true), 'sections.learning.text')
     const items: string[] = []
     const itemSrcs: string[] = []
     if (l.items != null && !Array.isArray(l.items)) problems.push({ path: 'sections.learning.items', reason: 'not an array' })
@@ -382,7 +439,7 @@ export function validateBcaGuide(raw: unknown, expectedId: string, ctx: BcaGuide
       const p = `sections.learning.items[${i}]`
       const sp = sourceProblem(it?.source)
       if (sp) { problems.push({ path: p, reason: sp }); return }
-      const v = text(it?.text, p, 2)
+      const v = untag(text(it?.text, p, 2, true), p)
       if (!v) { if (!clean(it?.text)) problems.push({ path: p, reason: 'empty text' }); return }
       items.push(v)
       itemSrcs.push(it!.source!.trim())
@@ -458,12 +515,13 @@ export function validateBcaGuide(raw: unknown, expectedId: string, ctx: BcaGuide
   if (sec.careers != null) {
     const c = sec.careers
     const srcs = sourceList(c.sources, 'sections.careers.sources')
-    const t = text(c.text, 'sections.careers.text')
+    let t = text(c.text, 'sections.careers.text')
+    if (t && EMPLOYER_RE.test(t)) { problems.push({ path: 'sections.careers.text', reason: 'names an employer or a hiring-partner list (careers text states roles, not companies)' }); t = null }
     const roles: string[] = []
     if (c.roles != null && !Array.isArray(c.roles)) problems.push({ path: 'sections.careers.roles', reason: 'not an array' })
     ;(Array.isArray(c.roles) ? c.roles : []).forEach((ro, i) => {
       const v = clean(ro)
-      const bad = v ? bcaTextProblem(v, 1) : 'empty role'
+      const bad = v ? (bcaTextProblem(v, 1) ?? (EMPLOYER_RE.test(v) ? 'names an employer or a hiring-partner list (careers text states roles, not companies)' : null)) : 'empty role'
       if (bad) problems.push({ path: `sections.careers.roles[${i}]`, reason: bad })
       else roles.push(v!)
     })
@@ -474,7 +532,7 @@ export function validateBcaGuide(raw: unknown, expectedId: string, ctx: BcaGuide
       const p = `sections.careers.support[${i}]`
       const sp = sourceProblem(it?.source)
       if (sp) { problems.push({ path: p, reason: sp }); return }
-      const v = text(it?.text, p, 2)
+      const v = untag(text(it?.text, p, 2, true), p)
       if (!v) { if (!clean(it?.text)) problems.push({ path: p, reason: 'empty text' }); return }
       support.push(v)
       supSrcs.push(it!.source!.trim())

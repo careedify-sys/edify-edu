@@ -1,5 +1,50 @@
 # Fix log
 
+## 2026-12-02 · BCA guide gate: QA F2, F3, F5, F8 (branch claude/bca-enrichment-8ae5aa, local only, not pushed)
+
+- **Why:** audits/qa/2026-12-02-bca-pipeline-premerge.md found four gaps in the guide gate (lib/bca-guides.ts,
+  scripts/check-bca-guides.mjs). Each change below only tightens it; no rule was relaxed and no baseline moved.
+- **F2, marketing counts and employers:**
+  - lib/university-profiles.ts exports sharedProfileCopyProblem (copyProblem with the same context reset as
+    sharedProfileTextProblem). bcaTextProblem now runs it, so "300+ recruiters" or "more than 300 recruiters" fails
+    unless the sentence attributes it.
+  - Exception, by design: text that renders under the "As stated by the university" label (learning text and items,
+    careers.support) is already attributed by that label, so it runs the text rules without the count rule. Without
+    this, three finished guides (Chandigarh, Mohan Babu and Uttaranchal learning items: "30+ live sessions", "More than
+    400 hours") would fail for counts the page already labels as the university's claims.
+  - Durations are not counts: "over 3 years" and "2+ years" are masked before the count rule (the profile rule
+    already skips months, weeks, days and semesters). Without this the clean fixture and DBAOU's profile eligibility
+    ("10th + ITI (2+ years)") failed.
+  - EMPLOYER_RE refuses company names (TCS, Infosys, Wipro, HCL and other recruiters) and hiring-partner lists
+    ("hiring partners", "companies such as", "placed at X") in careers.text and careers.roles. Product names in a role
+    ("Microsoft Azure administrator") pass.
+  - components/BcaGuideSections.tsx: the careers section now says, above the text and roles, "Roles BCA graduates
+    commonly apply for. They are not placement results or promises."
+- **F3, fees and placement figures without a marker:** BARE_FEE_RE refuses a money-sized number (Indian or western
+  grouping, or 4+ digits) next to per semester, per year, per annum, one-time or total ("20,400 per semester",
+  "75000 one-time"); "20 per semester" credits pass. SPELLED_PLACEMENT_PCT_RE refuses "Ninety percent of learners were
+  placed" and the reverse order.
+- **F5, shared hosts:** SHARED_HOST_ROOTS adds azurefd.net, azureedge.net, azurewebsites.net, windows.net (blob.core),
+  amazonaws.com and cloudfront.net (already there), akamaized.net, digitaloceanspaces.com, googleusercontent.com,
+  googleapis.com, appspot.com, web.app, firebaseapp.com, pages.dev, workers.dev, r2.dev, gitlab.io, herokuapp.com,
+  onrender.com, fly.dev, sharepoint.com, dropbox.com, box.com, samarth.edu.in, samarth.ac.in, wixstatic.com,
+  squarespace.com, weebly.com and webflow.io. On these only the exact host is official. In validateBcaGuide, a
+  shared-host domain from the profile or officialUrl no longer authorises guide sources; only an exact host listed in
+  the guide's officialDomains, which the gate checks against the verify sheet, does. Profile eligibility keeps exact
+  hosts from the profile (IGNOU ignouiop.samarth.edu.in still prints; other.samarth.edu.in would not).
+- **F8, the double label:** the resolver drops a trailing "as stated by the university" or "as the university states"
+  from claim-tagged text (learning, careers.support) and the gate warns. No finished guide carries it there today. Only
+  amity-university-online.json has the phrase, in structure.items "Internship", where no label prints, so it is the
+  only attribution and is left alone.
+- **MBA, BBA, MCA unchanged:** on the local build with all three commits, scratchpad diffpages compared 8 MBA, BBA
+  and MCA pages (Amity, JAIN, LPU, MUJ; html and rsc) with the pre-P0 baseline: identical apart from the site-wide
+  programme fee map gaining one BCA entry and LPU's serialised record carrying BCA specs []. Both come from A+B+C data.
+- **Self-test:** 83 injected defects (12 new: unattributed counts, employer names, "companies such as", four bare fee
+  forms, two spelled placement percentages, evil.azurefd.net beside a listed CDN host), plus the profile shared-host
+  case, evil.azurefd.net, other.samarth.edu.in and blob.core.windows.net through isAllowedSourceHost, and the F8
+  warning; 16 controls (new: credits per semester, an attributed count, a count in a labelled learning item, "2+
+  years", a cloud product in a role, an exact CDN host listed in officialDomains). The 45 guide files pass.
+
 ## 2026-12-02 · BCA fact fixes D+E: hub content JSON corrections, unsourced template lines off BCA pages (branch claude/bca-enrichment-8ae5aa, local only, not pushed)
 
 - **Why:** decisions R10 (hub content JSON) and R5 plus brief section E (template lines with no source), and QA
