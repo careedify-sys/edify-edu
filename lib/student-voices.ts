@@ -65,12 +65,30 @@ export function getStudentVoices(universityId: string): StudentVoice[] | null {
 }
 
 /**
- * Quotes for one view. With no programme (the university profile) every quote
- * is returned. With a programme (a hub) only quotes tagged with that programme.
+ * The only fields the section renders. The profile hands these to a client
+ * component, so whatever is in here is serialised into the page's RSC payload.
+ * Sentiment, programme and addedOn are data for the gate, never for the page
+ * (QA round 1, 2026-12-02): our own positive/negative labels stay private.
  */
-export function getStudentVoicesFor(universityId: string, programme?: string): StudentVoice[] | null {
+export interface StudentVoiceView {
+  text: string
+  platform: string
+  community: string
+  url: string
+  /** "March 2026". */
+  posted: string
+}
+
+/**
+ * Quotes for one view, reduced to the rendered fields. With no programme (the
+ * university profile) every quote is returned. With a programme (a hub) only
+ * quotes tagged with that programme.
+ */
+export function getStudentVoicesFor(universityId: string, programme?: string): StudentVoiceView[] | null {
   const all = getStudentVoices(universityId)
   if (!all) return null
   const list = programme ? all.filter(q => q.programme === programme) : all
-  return list.length ? list : null
+  return list.length
+    ? list.map(q => ({ text: q.text, platform: q.platform, community: q.community, url: q.url, posted: q.monthYear }))
+    : null
 }

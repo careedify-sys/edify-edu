@@ -28,7 +28,7 @@ import type { ResolvedFirstHand } from '@/lib/first-hand'
 import { stripLinks } from '@/lib/link-markup'
 import FirstHandUniversitySections from '@/components/FirstHandUniversitySections'
 import StudentVoices from '@/components/StudentVoices'
-import type { StudentVoice } from '@/lib/student-voices'
+import type { StudentVoiceView } from '@/lib/student-voices'
 import { FirstHandText } from '@/components/FirstHandShared'
 import OwnerMbaSentence from '@/components/OwnerMbaSentence'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeConfirmed, isExamModeUnknown, examUnknownLine, isExamFromHome, EXAM_ONLINE_LINE } from '@/lib/exam-mode'
@@ -88,8 +88,8 @@ interface Props {
   peerFees?: Partial<Record<Program, Record<string, string | null>>>
   /** Campus photo for the hero (lib/university-covers.ts), or null when none. */
   cover?: UniversityCoverData | null
-  /** Hand-pasted forum quotes, every programme plus general (lib/student-voices.ts), or null. */
-  studentVoices?: StudentVoice[] | null
+  /** Hand-pasted forum quotes, every programme plus general, rendered fields only (lib/student-voices.ts), or null. */
+  studentVoices?: StudentVoiceView[] | null
 }
 
 export default function UniversityPageClient({ university: u, linkableProgrammes, verifyHref, programSchema, specHrefs, answerHtml, feePlanHtml, firstHand: fh, peerFees, cover, studentVoices }: Props) {

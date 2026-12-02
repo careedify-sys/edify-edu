@@ -11,12 +11,20 @@
 //
 // Every data/student-voices/<universityId>.json is checked:
 //
-//  text       15 words or fewer; no "u/" or "@" handles, emails, phone numbers
-//             or URLs; no fee figure (rupee sign, Rs, INR, lakh/lac, or a
-//             number with k/L beside a fee word); no em or en dash.
+//  text       15 words or fewer; no "u/" or "@" handles, spaced or not; no
+//             emails, phone numbers, URLs or domains (any host with a path,
+//             common and shortener TLDs such as bit.ly); no fee figure (rupee
+//             sign, Rs, INR, lakh/lac, any k/L figure, any grouped amount, any
+//             amount of 4+ digits except a bare year with no fee word); no
+//             CLAUDE.md-blacklisted competitor named, ignoring case and spaces;
+//             no em or en dash.
 //             Fix by picking a different quote, never by editing the text.
 //  url        https, host on the allowlist (reddit, quora, youtube), not a
-//             CLAUDE.md-blacklisted competitor, not a user-profile path.
+//             CLAUDE.md-blacklisted competitor, not a profile path (Reddit
+//             /user/ and /u/, Quora /profile/, YouTube /channel/, /c/, /user/,
+//             /@name). Quora must be the question URL quora.com/<slug>: an
+//             /answer/<name> permalink puts the author's name in the href.
+//  community  not a user, not a blacklisted competitor.
 //  fields     every field present; monthYear "Month YYYY" and not in the
 //             future; addedOn YYYY-MM-DD and not in the future; sentiment one
 //             of positive/negative/mixed; platform agrees with the host;
@@ -29,7 +37,9 @@
 //  duplicates the same url + text twice anywhere.
 //  fixture    a file carrying the self-test fixture marker cannot sit in data/.
 //  markup     the component and loader carry no Review, AggregateRating or
-//             ratingValue: these are opinions, never a rating.
+//             ratingValue: these are opinions, never a rating. The component
+//             never references sentiment: on the profile its props are
+//             serialised into the RSC payload, and our labels stay private.
 //
 // --self-test runs the clean fixture (must pass) and one injected defect per
 // rule (each must fail on that rule). The fixture lives in
@@ -67,15 +77,51 @@ const BLACKLIST = [
 export const FIXTURE_MARKER = '_selfTestFixture'
 
 // ── text rules ────────────────────────────────────────────────────────────
-const HANDLE_RE = /(^|[^a-z0-9])\/?u\/[a-z0-9_-]+/i
-const AT_RE = /@[a-z0-9_.]+/i
-const EMAIL_RE = /[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}/i
+// QA round 1 (audits/qa/2026-12-02-student-voices-premerge.md) got a handle
+// past with a space ("u /name", "u/ name", "/u /name", "@ name"), a link past
+// with a TLD the list did not know (bit.ly), plain-digit fees past ("1,50,000",
+// "150000", "1.5lac") and competitor names past in the text. Each pattern below
+// tolerates whitespace and casing for that reason.
+const HANDLE_RE = /(^|[^a-z0-9])\/?\s*u\s*\/\s*[a-z0-9_-]+/i
+const AT_RE = /@\s*[a-z0-9_.]/i
+const EMAIL_RE = /[a-z0-9._%+-]+\s*@\s*[a-z0-9.-]+\.[a-z]{2,}/i
 const PHONE_RE = /(\+?\d[\d\s().-]{7,}\d)/
-const URL_RE = /(https?:\/\/|www\.)|\b[a-z0-9-]+\.(com|in|org|net|edu|co|io|ac\.in|edu\.in)\b/i
-const FEE_SIGN_RE = /₹|\bRs\.?(?=\s|\d|$)|\bINR\b|\blakhs?\b|\blacs?\b/i
-const FEE_WORD_RE = /\b(fees?|cost|costs|costing|price|priced|paid|pay|paying|emi|charges?|tuition|rupees?)\b/i
-const FEE_NUM_RE = /\b\d+(\.\d+)?\s?(k|l)\b/i
+// Any scheme or www; any host.tld followed by a path; any host with a common
+// or shortener TLD (bit.ly, t.co, goo.gl, rb.gy, wa.me, redd.it, youtu.be).
+const URL_RE = new RegExp([
+  '(https?:\\/\\/|www\\.)',
+  '\\b[a-z0-9-]+(\\.[a-z0-9-]+)*\\.[a-z]{2,}\\/',
+  '\\b[a-z0-9-]+\\.(com|in|org|net|edu|co|io|ly|me|gl|gy|it|be|ai|app|info|biz|xyz|tv|us|uk|online|site|link|to|ac\\.in|edu\\.in|co\\.in)\\b',
+  '\\b(tinyurl|bitly|shorturl)\\b',
+].join('|'), 'i')
+const FEE_SIGN_RE = /₹|\bRs\.?(?=\s|\d|$)|\bINR\b|(?:\b|(?<=\d))(lakhs?|lacs?|lkh)\b/i
+// Any k / L / lakh figure, fee word or not ("80k", "1.2L", "2 lac").
+const FEE_UNIT_RE = /\d(\.\d+)?\s*(k|l|lakhs?|lacs?|lkh)\b/i
+// Grouped amounts, Indian or western ("1,50,000", "150,000").
+const FEE_GROUPED_RE = /\d{1,3}(,\d{2,3})+\b/
+const FEE_WORD_RE = /\b(fees?|cost|costs|costing|price|priced|paid|pay|paying|emi|charges?|tuition|rupees?|total|per\s+(sem|semester|year|month))\b/i
 const DASH_RE = /[–—]/
+
+/**
+ * A rupee-like amount of 4 or more digits. A bare 4-digit year (1990 to 2039)
+ * is allowed unless the text also carries a fee word, so "joined in 2024"
+ * passes and "paid 2024 per month" does not.
+ */
+function hasAmount(text) {
+  for (const m of text.matchAll(/\d[\d,]*/g)) {
+    const digits = m[0].replace(/,/g, '')
+    if (digits.length < 4) continue
+    if (digits.length === 4 && !m[0].includes(',') && Number(digits) >= 1990 && Number(digits) <= 2039 && !FEE_WORD_RE.test(text)) continue
+    return true
+  }
+  return false
+}
+
+/** Competitor stems found in a string, matched with case, spaces and punctuation removed. */
+export function competitorIn(s) {
+  const flat = String(s).toLowerCase().replace(/[^a-z0-9]/g, '')
+  return BLACKLIST.filter(b => flat.includes(b))
+}
 
 export function textProblems(text) {
   const out = []
@@ -86,9 +132,12 @@ export function textProblems(text) {
   if (EMAIL_RE.test(text)) out.push('text contains an email address')
   else if (AT_RE.test(text)) out.push('text contains an @ handle')
   if (PHONE_RE.test(text) && PHONE_RE.exec(text)[1].replace(/\D/g, '').length >= 8) out.push('text contains a phone number')
-  if (URL_RE.test(text)) out.push('text contains a URL')
-  if (FEE_SIGN_RE.test(text)) out.push('text contains a fee figure (rupee sign, Rs, INR or lakh)')
-  else if (FEE_NUM_RE.test(text) && FEE_WORD_RE.test(text)) out.push('text contains a fee figure (number with k/L beside a fee word)')
+  if (URL_RE.test(text)) out.push('text contains a URL or domain')
+  if (FEE_SIGN_RE.test(text)) out.push('text contains a fee figure (rupee sign, Rs, INR, lakh or lac)')
+  else if (FEE_UNIT_RE.test(text)) out.push('text contains a fee figure (number with k, L, lakh or lac)')
+  else if (FEE_GROUPED_RE.test(text) || hasAmount(text)) out.push('text contains a fee figure (amount of 4 or more digits)')
+  const comp = competitorIn(text)
+  if (comp.length) out.push(`text names a blacklisted competitor (${comp.join(', ')})`)
   if (DASH_RE.test(text)) out.push('text contains an em or en dash')
   return out
 }
@@ -105,9 +154,19 @@ export function urlProblems(url, platform) {
   if (hit) out.push(`url host ${host} is a blacklisted competitor (${hit})`)
   if (!HOSTS[host]) out.push(`url host ${host} is not on the allowlist`)
   else if (platform && HOSTS[host] !== platform) out.push(`platform "${platform}" does not match host ${host} (${HOSTS[host]})`)
-  if (/^\/(u|user)\//i.test(u.pathname) || /\/(u|user)\/[^/]+/i.test(u.pathname) && /reddit/.test(host)) out.push('url points at a user profile')
-  if (/^\/@/.test(u.pathname)) out.push('url points at a user channel')
-  if (u.pathname === '/' || u.pathname === '') out.push('url is a home page, not a thread')
+  const p = u.pathname
+  // Profile paths on any allowed host: Reddit /user/ and /u/, Quora /profile/,
+  // YouTube /channel/, /c/, /user/ and /@name.
+  if (/(^|\/)(u|user|profile|channel|c)\//i.test(p)) out.push('url points at a user profile')
+  if (/(^|\/)@/.test(p)) out.push('url points at a user channel')
+  // A Quora answer permalink carries the author's name in its path
+  // (/Question/answer/Rahul-Sharma-12), which would put a username in the
+  // href. Only the question URL itself is accepted: quora.com/<question-slug>.
+  if (HOSTS[host] === 'Quora') {
+    if (/\/answers?\//i.test(p + '/')) out.push('Quora answer link carries the author name; use the question URL (quora.com/<question-slug>)')
+    else if (!/^\/[^/]+\/?$/.test(p)) out.push('Quora url is not a question URL (quora.com/<question-slug>)')
+  }
+  if (p === '/' || p === '') out.push('url is a home page, not a thread')
   return out
 }
 
@@ -130,6 +189,7 @@ export function fieldProblems(q, uni, now) {
   }
   if (typeof q.sentiment === 'string' && q.sentiment && !SENTIMENTS.has(q.sentiment)) out.push(`sentiment "${q.sentiment}" is not positive, negative or mixed`)
   if (typeof q.community === 'string' && (HANDLE_RE.test(q.community) || AT_RE.test(q.community))) out.push('community names a user, not a forum')
+  if (typeof q.community === 'string' && competitorIn(q.community).length) out.push(`community names a blacklisted competitor (${competitorIn(q.community).join(', ')})`)
   if (uni && typeof q.programme === 'string' && q.programme && q.programme !== 'general' && !uni.programs.includes(q.programme)) {
     out.push(`programme "${q.programme}" is not one of ${uni.id}'s programmes (${uni.programs.join(', ')}) or "general"`)
   }
@@ -149,11 +209,17 @@ export function balanceProblems(quotes, label) {
 
 // ── markup rule ───────────────────────────────────────────────────────────
 const MARKUP_RE = /\bReview\b|\bAggregateRating\b|\bratingValue\b/
-export function markupProblems(src, file) {
+// The component is rendered inside a client component on the profile, so every
+// field it receives is serialised into the page's RSC payload. Our own
+// positive/negative labels must never reach it (QA round 1, item 3).
+const COMPONENT_FIELD_RE = /\bsentiment\b/
+export function markupProblems(src, file, { component = true } = {}) {
   const out = []
   src.split(/\r?\n/).forEach((line, i) => {
     const m = MARKUP_RE.exec(line)
     if (m) out.push(`${file}:${i + 1} contains "${m[0]}"`)
+    const f = component ? COMPONENT_FIELD_RE.exec(line) : null
+    if (f) out.push(`${file}:${i + 1} references "${f[0]}"; pass only the rendered fields to the component`)
   })
   return out
 }
@@ -245,6 +311,39 @@ if (process.argv.includes('--self-test')) {
     ['text: L near fee word', 'fee figure', one(d => { d.quotes[0].text = 'Total cost 1.2L which felt fair' })],
     ['text: em dash', 'em or en dash', one(d => { d.quotes[0].text = 'Good classes — slow support' })],
     ['text: en dash', 'em or en dash', one(d => { d.quotes[0].text = 'Good classes – slow support' })],
+    // QA round 1 misses, one case each.
+    ['text: "u /name" handle', 'u/ handle', one(d => { d.quotes[0].text = 'Ask u /rahul_mba about the exams.' })],
+    ['text: "u/ name" handle', 'u/ handle', one(d => { d.quotes[0].text = 'Ask u/ rahul_mba about the exams.' })],
+    ['text: "/u /name" handle', 'u/ handle', one(d => { d.quotes[0].text = 'Thanks /u /rahul_mba for the tip.' })],
+    ['text: "@ name" handle', '@ handle', one(d => { d.quotes[0].text = 'Ask @ rahul_mba about the exams.' })],
+    ['text: bit.ly link', 'URL or domain', one(d => { d.quotes[0].text = 'Notes here bit.ly/3abcXYZ for everyone.' })],
+    ['text: bare bit.ly domain', 'URL or domain', one(d => { d.quotes[0].text = 'Shared it on Bit.ly earlier.' })],
+    ['text: t.co link', 'URL or domain', one(d => { d.quotes[0].text = 'See t.co/abc for the notes.' })],
+    ['text: any host with a path', 'URL or domain', one(d => { d.quotes[0].text = 'Check notes.example.xyz/abc today.' })],
+    ['text: website name with domain', 'URL or domain', one(d => { d.quotes[0].text = 'I read about it on someblog.in first.' })],
+    ['text: fee "1,50,000"', 'fee figure', one(d => { d.quotes[0].text = 'Fees were 1,50,000 for two years.' })],
+    ['text: fee "150,000" without fee word', 'fee figure', one(d => { d.quotes[0].text = 'It came to 150,000 for me.' })],
+    ['text: fee "150000"', 'fee figure', one(d => { d.quotes[0].text = 'I paid 150000 fees in total.' })],
+    ['text: amount "45000" without fee word', 'fee figure', one(d => { d.quotes[0].text = 'Spent 45000 overall on this.' })],
+    ['text: 4-digit amount "9000"', 'fee figure', one(d => { d.quotes[0].text = 'It was 9000 per semester.' })],
+    ['text: year-like amount with fee word', 'fee figure', one(d => { d.quotes[0].text = 'I pay 2025 every month.' })],
+    ['text: "1.5lac"', 'fee figure', one(d => { d.quotes[0].text = 'Paid 1.5lac overall.' })],
+    ['text: "2 lacs"', 'fee figure', one(d => { d.quotes[0].text = 'Around 2 lacs in all.' })],
+    ['text: "1.5 Lakhs"', 'fee figure', one(d => { d.quotes[0].text = 'It was 1.5 Lakhs overall, worth it.' })],
+    ['text: "80k" without fee word', 'fee figure', one(d => { d.quotes[0].text = 'It came to 80k for me.' })],
+    ['text: "1.2L" without fee word', 'fee figure', one(d => { d.quotes[0].text = 'Roughly 1.2L in the end.' })],
+    ...BLACKLIST.map(b => [`text: competitor "${b}"`, 'blacklisted competitor', one(d => { d.quotes[0].text = `Heard about it on ${b.toUpperCase()} first.` })]),
+    ['text: competitor with spaces "College Vidya"', 'blacklisted competitor', one(d => { d.quotes[0].text = 'Got my counsellor through College Vidya, regret it.' })],
+    ['text: competitor with spaces "Careers 360"', 'blacklisted competitor', one(d => { d.quotes[0].text = 'Careers 360 said it was fine.' })],
+    ['community: competitor', 'community names a blacklisted competitor', one(d => { d.quotes[0].community = 'Shiksha Q&A' })],
+    ['url: Reddit /u/ profile', 'user profile', one(d => { d.quotes[0].url = 'https://www.reddit.com/u/someone/' })],
+    ['url: Quora /profile/', 'user profile', one(d => { d.quotes[0].platform = 'Quora'; d.quotes[0].url = 'https://www.quora.com/profile/Rahul-Sharma-12' })],
+    ['url: YouTube /channel/', 'user profile', one(d => { d.quotes[0].platform = 'YouTube'; d.quotes[0].url = 'https://www.youtube.com/channel/UCabcdef123' })],
+    ['url: YouTube /c/', 'user profile', one(d => { d.quotes[0].platform = 'YouTube'; d.quotes[0].url = 'https://www.youtube.com/c/rahulmba' })],
+    ['url: YouTube /user/', 'user profile', one(d => { d.quotes[0].platform = 'YouTube'; d.quotes[0].url = 'https://www.youtube.com/user/rahulmba' })],
+    ['url: YouTube /@name', 'user channel', one(d => { d.quotes[0].platform = 'YouTube'; d.quotes[0].url = 'https://www.youtube.com/@rahulmba' })],
+    ['url: Quora answer permalink', 'Quora answer link', one(d => { d.quotes[0].platform = 'Quora'; d.quotes[0].url = 'https://www.quora.com/Is-an-online-MBA-worth-it/answer/Rahul-Sharma-12' })],
+    ['url: Quora nested path', 'not a question URL', one(d => { d.quotes[0].platform = 'Quora'; d.quotes[0].url = 'https://www.quora.com/topic/Online-MBA/abc' })],
     ['url: host not allowlisted', 'not on the allowlist', one(d => { d.quotes[0].url = 'https://www.facebook.com/groups/x/posts/1' })],
     ['url: blacklisted competitor', 'blacklisted competitor', one(d => { d.quotes[0].url = 'https://www.collegevidya.com/question/x/' })],
     ['url: user profile', 'user profile', one(d => { d.quotes[0].url = 'https://www.reddit.com/user/someone/comments/abc/' })],
@@ -271,6 +370,7 @@ if (process.argv.includes('--self-test')) {
     ['markup: Review', '<script type="application/ld+json">{"@type":"Review"}</script>'],
     ['markup: AggregateRating', "const s = { '@type': 'AggregateRating' }"],
     ['markup: ratingValue', 'const r = { ratingValue: 4 }'],
+    ['markup: sentiment reaching the component', 'quotes.map(q => q.sentiment)'],
   ]
   for (const [rule, src] of markupCases) {
     if (markupProblems(src, 'injected.tsx').length) console.log(`  pass  ${rule}`)
@@ -286,7 +386,7 @@ const files = loadDir(DATA_DIR)
 const problems = [...parseErrors(files), ...validate(files.filter(f => !f.data.__parseError), UNIVERSITIES, NOW)]
 for (const rel of MARKUP_FILES) {
   const p = join(ROOT, rel)
-  if (existsSync(p)) problems.push(...markupProblems(readFileSync(p, 'utf8'), rel))
+  if (existsSync(p)) problems.push(...markupProblems(readFileSync(p, 'utf8'), rel, { component: rel.startsWith('components/') }))
 }
 if (problems.length) {
   console.error(`check-student-voices: FAIL. ${problems.length} problem(s):`)

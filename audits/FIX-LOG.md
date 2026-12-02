@@ -1,5 +1,36 @@
 # Fix log
 
+## 2026-12-02 · Student voices round 2: gate tightened after QA (branch feat/student-voices, local only, not pushed)
+
+- **Why:** QA (audits/qa/2026-12-02-student-voices-premerge.md) failed round 1 on gate strength. The gate let through
+  12 defects that the rules Rishi approved forbid: a username with a space in it ("u /name", "u/ name",
+  "/u /name", "@ name"), bit.ly inside the quote, fees in plain digits ("1,50,000", "150000", "1.5lac"), a competitor
+  named in the text, and Quora /profile/ and YouTube /channel/ and /c/ URLs. Nothing had rendered (there was no data),
+  but the first real quote would have gone through a gate that looked strict and was not.
+- **Gate (scripts/check-student-voices.mjs), stricter only, nothing loosened:**
+  - handles and emails tolerate whitespace around u, the slash and @;
+  - text rejects any scheme, www, any host.tld followed by a path, any common or shortener TLD (bit.ly, t.co, goo.gl,
+    rb.gy, wa.me, redd.it, youtu.be) and shortener names;
+  - fees: any k, L, lakh or lac figure (fee word or not, "1.5lac" included), any grouped amount, any amount of 4+
+    digits. A bare year from 1990 to 2039 passes only when the text has no fee word;
+  - every CLAUDE.md blacklist name is checked in the text and the community, ignoring case, spaces and punctuation
+    ("College Vidya", "Careers 360"). Plain phrases such as "online universities" therefore fail too. Accepted:
+    the cost is choosing another quote;
+  - profile paths on any allowed host: Reddit /user/ and /u/, Quora /profile/, YouTube /channel/, /c/, /user/, /@.
+- **Decision (coordinator): Quora is the question URL only.** An /answer/<name> permalink puts the writer's name in the
+  rendered href, so "no usernames" was true on screen and false in the HTML. Any Quora path other than one
+  /<question-slug> segment fails.
+- **Sentiment stays private:** the profile passes quotes to a client component, so round 1 serialised sentiment,
+  programme and addedOn into every profile's RSC payload, making our own positive/negative labels public in the page
+  source. getStudentVoicesFor now returns only text, platform, community, url and posted. The gate fails if the
+  component file references sentiment.
+- **INBOX.md:** a required "Tone: positive / negative / mixed" field, since the balance rule depends on it. New skip
+  rules cover dashes, money in any form, websites, links and brands (with the 14 blacklisted names listed), plus
+  which link to use per platform.
+- **Proof:** self-test 79 of 79 injected defects caught (33 before) and the clean fixture passes. QA's two defect
+  scripts (scratchpad/qa-sv/defects.mjs, defects2.mjs) now report every defect caught, and QA's clean base still
+  passes. A fixture build's Amity profile RSC payload holds the quotes with no sentiment, programme or addedOn.
+
 ## 2026-12-02 · "What students say online" pipeline, renders nothing yet (branch feat/student-voices, local only, not pushed)
 
 - **Why:** Rishi approved showing what students say about a university on Reddit and similar platforms. Reddit and

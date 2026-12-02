@@ -10,13 +10,13 @@
 // Deliberately absent: usernames, avatars, star icons, scores and any
 // structured-data markup. These are opinions, not ratings, and the page must
 // not present them as facts or as an aggregate score.
-import type { StudentVoice } from '@/lib/student-voices'
+import type { StudentVoiceView } from '@/lib/student-voices'
 
 export const STUDENT_VOICES_NOTE =
   'Student comments are personal opinions from public forums, shown as posted. edifyedu.in has not verified them. Confirm facts such as fees and approvals with the university.'
 
 interface Props {
-  quotes: StudentVoice[] | null | undefined
+  quotes: StudentVoiceView[] | null | undefined
   /** University short name, used only in the lead sentence. */
   name: string
 }
@@ -55,7 +55,7 @@ export default function StudentVoices({ quotes, name }: Props) {
                 className="underline"
                 style={{ color: 'var(--amber-text)' }}
               >
-                {q.platform}, {q.community}, {q.monthYear}
+                {q.platform}, {q.community}, {q.posted}
               </a>
             </p>
           </li>
