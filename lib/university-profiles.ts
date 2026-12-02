@@ -40,6 +40,8 @@ export interface ProfileProgramme {
   careerSupport?: ProfileClaim[] | null
   /** Writer prose: a 2-3 sentence programme intro, the lead of "Programme highlights". */
   copy?: string | null
+  /** Date this programme block was checked, when later than the file-level checkedOn. */
+  checkedOn?: string | null
 }
 export interface ProfileCopy { intro?: string | null; usps?: string | null; learning?: string | null; career?: string | null; faculty?: string | null }
 
@@ -72,7 +74,7 @@ export interface ResolvedClaim { text: string; universityClaim: boolean; source:
 export interface ResolvedPerson { name: string; designation: string | null; qualification: string | null; area: string | null; source: string }
 export interface ResolvedRecognition { name: string; value: string | null; source: string }
 export interface ResolvedPartner { name: string; what: string | null; source: string }
-export interface ResolvedProgramme { copy: string | null; highlights: ResolvedClaim[]; curriculum: ResolvedClaim[]; careerSupport: ResolvedClaim[]; sourceDomains: string[] }
+export interface ResolvedProgramme { copy: string | null; highlights: ResolvedClaim[]; curriculum: ResolvedClaim[]; careerSupport: ResolvedClaim[]; sourceDomains: string[]; checkedOnText: string }
 export interface ResolvedCopy { intro: string | null; usps: string | null; learning: string | null; career: string | null; faculty: string | null }
 
 export interface ResolvedUniversityProfile {
@@ -594,6 +596,15 @@ export function validateUniversityProfile(raw: unknown, expectedId?: string, ctx
       if (bad) problems.push({ path: `${at}.copy`, reason: bad })
       else progCopy = t
     }
+    // A programme block loaded after the file date carries its own checkedOn,
+    // so its "Sources checked on" note does not claim the older file date.
+    let progDate: string | null = null
+    if (pr?.checkedOn != null) {
+      const d = typeof pr.checkedOn === 'string' ? dateText(pr.checkedOn) : null
+      if (!d) problems.push({ path: `${at}.checkedOn`, reason: 'not YYYY-MM-DD' })
+      else if (pr.checkedOn > new Date().toISOString().slice(0, 10)) problems.push({ path: `${at}.checkedOn`, reason: 'in the future' })
+      else progDate = d
+    }
     // eligibility, duration and examMode are not resolved here. MBA hubs print
     // eligibility, duration and exam mode from lib/data.ts, and two sources on
     // one page can disagree. That is not true for every programme: no BCA
@@ -605,6 +616,7 @@ export function validateUniversityProfile(raw: unknown, expectedId?: string, ctx
       programmes[normaliseProgrammeKey(key)] = {
         copy: progCopy, highlights, curriculum, careerSupport: career,
         sourceDomains: domainsOf([...highlights, ...curriculum, ...career].map(c => c.source)),
+        checkedOnText: progDate ?? checkedOnText!,
       }
     }
   }

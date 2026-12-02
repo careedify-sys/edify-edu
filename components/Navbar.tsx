@@ -131,7 +131,7 @@ export default function Navbar({ feeShort = {} }: { feeShort?: Record<string, Pa
 
       {/* ── Trust bar ─────────────────────────────────────────── */}
       <div className="bg-navy border-b border-white/[0.07] py-1.5 px-4 text-center text-xs">
-        <span style={{ color: 'rgba(255,255,255,0.4)' }}>India&apos;s independent education guide: </span>
+        <span style={{ color: 'rgba(255,255,255,0.7)' }}>India&apos;s independent education guide: </span>
         <span className="text-amber font-bold">
           125+ UGC DEB verified universities · NIRF ranked
         </span>
@@ -341,6 +341,8 @@ export default function Navbar({ feeShort = {} }: { feeShort?: Record<string, Pa
               </Link>
               <button
                 className="lg:hidden p-2.5 rounded-xl transition-colors"
+                aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
+                aria-expanded={mobileOpen}
                 style={{ color: 'var(--ink-2)', background: mobileOpen ? 'var(--surface-2)' : 'transparent', border: 'none', cursor: 'pointer' }}
                 onClick={() => setMobileOpen(!mobileOpen)}>
                 {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}

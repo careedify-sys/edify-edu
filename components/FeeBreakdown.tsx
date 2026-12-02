@@ -123,7 +123,9 @@ export default function FeeBreakdown({ u, pd, program, cleanName, headingOverrid
         </div>
         <div className="rounded-lg border border-amber-200 bg-amber-50 p-4 mt-3">
           <p className="text-sm text-amber-900 font-semibold mb-1">
-            Fee structure verified by our counsellor.
+            {/* Hub template audit 2026-12-02: was "Fee structure verified by our
+                counsellor.", a verification no record backs. */}
+            Fee on request from our counsellor.
           </p>
           <p className="text-xs text-amber-800 mb-3">
             Our published data for this programme is being cross-checked. Talk to our counsellor for the current confirmed fee and EMI options.

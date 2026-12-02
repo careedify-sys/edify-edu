@@ -12,7 +12,7 @@ import { getShortUniversityName } from '@/lib/format'
 import { COUPONS } from '@/lib/coupons'
 import type { Program } from '@/lib/data'
 import { getPageContent } from '@/lib/data/page-content'
-import { getUniversityProfile, getProgrammeProfile } from '@/lib/university-profiles'
+import { getProgrammeProfile } from '@/lib/university-profiles'
 import { ProgrammeProfileSections } from './UniversityProfileSections'
 import { getExactFee, formatExactFee, formatExactFeeListLabelled, feeAnswerSentences, isLabelledFee, FEE_COUNSELLOR_LINE } from '@/lib/fees'
 import { nirfForProgramme } from '@/lib/data-slim'
@@ -50,6 +50,7 @@ import QuickFactsCard    from './QuickFactsCard'
 import AssuredMarquee   from './AssuredMarquee'
 import QuickAnswers      from './QuickAnswers'
 import { getHubAnswers } from '@/lib/answers/hub-answers'
+import { faqTopic, isCounsellorOnlyAnswer, isFirstPersonAnswer } from '@/lib/answers/faq-filters'
 import RequestSyllabusCard from './RequestSyllabusCard'
 import { getManifestCoreSyllabus } from '@/lib/syllabus'
 import { bodyDebBasis, isOnDebRegisterBody } from '@/lib/seo/deb-basis'
@@ -177,7 +178,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   // With a guide, the profile's curriculum notes and career list give way to the
   // guide's learning and careers.support (one fact never shows twice).
   const profProg = foldProfileForBcaGuide(getProgrammeProfile(u.id, program), bcaGuide)
-  const profDate = profProg ? getUniversityProfile(u.id)!.checkedOnText : ''
+  const profDate = profProg?.checkedOnText ?? ''
   // Each profile block rides in the JSX slot of the section it follows, so a
   // hub with no profile renders the exact same element tree (and RSC payload)
   // as before: no extra null children.
@@ -333,11 +334,26 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   // Some content-JSON FAQ items have no question; FAQBlock filters them, so
   // guard here too (f.q can be undefined at runtime despite the type).
   const askedQ = new Set(baseFaqs.map(f => (f.q ?? '').trim().toLowerCase()))
+  // Hub template audit (2026-12-02, P1-1): a question QuickAnswers renders as
+  // an H2 is not asked again in the FAQ below it, in any wording (CUTN and
+  // D.Y. Patil carried 6 to 7 such repeats). lib/answers/faq-filters.ts.
+  const answeredTopics = new Set<string>(hubAnswers?.sections.map(x => x.q).filter(q => q !== 'X') ?? [])
+  const notRepeated = (f: { q?: string }) => { const t = faqTopic(f.q); return !t || !answeredTopics.has(t) }
+  // P1-5: an item whose whole answer is "our counsellor can confirm" states
+  // no fact, so it leaves both the visible FAQ and FAQPage. Answers that carry
+  // any fact are kept as they are.
+  // Hub template QA A5 (2026-12-02): ten MBA content JSONs store their FAQs
+  // as {q, a}, not the schema's {question, answer}, so both fields arrived
+  // undefined and the hub rendered 10 empty buttons. Those answers are not
+  // fact-checked, so they are not surfaced here; an item with no question or
+  // no answer is dropped, and a hub left with none renders no FAQ block.
   // [BCA guide slot] guide FAQs go last, deduped on question text; FAQBlock
   // emits them in the page's single FAQPage. Same list back without a guide.
-  const shownFaqs = appendBcaGuideFaqs(hubAnswers
-    ? [...baseFaqs, ...hubAnswers.faqs.filter(f => !askedQ.has(f.q.trim().toLowerCase()))]
-    : baseFaqs, bcaGuide?.faqs?.items)
+  const shownFaqs = appendBcaGuideFaqs((hubAnswers
+    ? [...baseFaqs.filter(notRepeated), ...hubAnswers.faqs.filter(f => !askedQ.has(f.q.trim().toLowerCase()))]
+    : baseFaqs
+  ).filter(f => !isCounsellorOnlyAnswer(f.a))
+    .filter(f => !!f.q?.trim() && !!f.a?.trim()), bcaGuide?.faqs?.items)
 
   return (
     <>
@@ -358,7 +374,8 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               <ChevronRight size={11} />
               <Link href={`/universities/${u.id}`} className="hover:text-amber-600 no-underline">{cleanName}</Link>
               <ChevronRight size={11} />
-              <span className="font-semibold" style={{ color: '#F4A024' }}>Online {program}</span>
+              {/* Navy, not #F4A024: 2.12 contrast on white (Lighthouse 2026-12-02). */}
+              <span className="font-semibold" style={{ color: '#0f172a' }}>Online {program}</span>
             </div>
           </div>
         </nav>
@@ -375,7 +392,8 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
           { id: 'admission', label: 'Admission' },
           { id: 'placement', label: 'Placement' },
           { id: 'reviews', label: 'Reviews' },
-          { id: 'faqs', label: 'FAQs' },
+          // No link when the FAQ block is not rendered (hub template QA A5).
+          ...(shownFaqs.length > 0 ? [{ id: 'faqs', label: 'FAQs' }] : []),
         ]} />
 
         {/* NAAC below B++ warning (CLAUDE.md), driven by u.naac */}
@@ -453,8 +471,11 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                 {program === 'MBA' && u.id === 'symbiosis-university-online' && <SymbiosisDistanceAnswer />}
               </div>, ['overview', 'fit'])}
 
-              {/* §4A Our video review (lib/videos.ts) */}
-              <UniversityVideo ids={[u.id]} pageUrl={`https://edifyedu.in/universities/${u.id}/${programSlug}`} />
+              {/* §4A Our video review (lib/videos.ts). Every mapped video is an
+                  MBA review, keyed by university only, so it printed "Watch: Our
+                  Amity Online MBA Video Review" and its VideoObject on the BBA,
+                  BCA and MCA hubs too (hub audit 2026-12-02, P0-2). */}
+              {program === 'MBA' && <UniversityVideo ids={[u.id]} pageUrl={`https://edifyedu.in/universities/${u.id}/${programSlug}`} />}
 
               {/* §4B Fees first for fee-intent search pages */}
               {feeProminent && (
@@ -644,10 +665,12 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               {hubAnswers && <QuickAnswers answers={hubAnswers} />}
 
               {/* §20 FAQs */}
-              <div id="faqs">
-                {/* [BCA guide slot] sources note for the guide FAQs. */}
-                {withBca(<FAQBlock faqs={shownFaqs} linkMarkup={!!fh} title={`${cleanName} ${shouldIndexUniversity(u.id) ? 'Online ' : ''}${program} FAQs`} />, ['faqSources'])}
-              </div>
+              {shownFaqs.length > 0 && (
+                <div id="faqs">
+                  {/* [BCA guide slot] sources note for the guide FAQs. */}
+                  {withBca(<FAQBlock faqs={shownFaqs} linkMarkup={!!fh} schemaOmit={shownFaqs.filter(f => isFirstPersonAnswer(f.a)).map(f => f.q)} title={`${cleanName} ${shouldIndexUniversity(u.id) ? 'Online ' : ''}${program} FAQs`} />, ['faqSources'])}
+                </div>
+              )}
 
               {/* §21 Last Updated */}
               <LastUpdatedStamp program={program} universityId={u.id} />

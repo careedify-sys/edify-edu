@@ -168,21 +168,56 @@
     },
     "M.Com": {
       "pageUrl": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
-      "highlights": [],
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "Master of Commerce (General) is listed among PPSU's UGC-entitled postgraduate programmes in online (OL) mode.",
+          "excerpt": "Master of Commerce (General)",
+          "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+        },
+        {
+          "claim": "All CDOE programmes are delivered through a Learning Management System.",
+          "excerpt": "All CDOE programmes are delivered through a robust Learning Management System (LMS)",
+          "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+        },
+        {
+          "claim": "The LMS includes video lectures and multimedia content.",
+          "excerpt": "Video lectures and multimedia content.",
+          "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+        },
+        {
+          "claim": "The LMS includes e-books, quizzes and practice exercises.",
+          "excerpt": "E-books, quizzes, and practice exercises.",
+          "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+        },
+        {
+          "claim": "Online-mode learners get live classes and expert webinars.",
+          "excerpt": "Live classes and expert webinars (for online mode)",
+          "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+        },
+        {
+          "claim": "The LMS works on desktop and mobile devices.",
+          "excerpt": "The LMS is accessible via desktop and mobile devices",
+          "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+        }
+      ],
       "curriculum": [],
       "eligibility": {
-        "value": "Graduation in a relevant discipline from a recognised university (detail in brochure)",
+        "value": "For PG programmes: graduation in a relevant discipline from a recognised university (programme-specific conditions are said to be in the brochure)",
+        "excerpt": "Graduation in a relevant discipline from a recognised university",
         "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
       },
       "duration": {
         "value": "2 years",
+        "excerpt": "Master of Commerce (General) 2",
         "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
       },
       "examMode": {
         "value": null,
         "source": null
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "P P Savani University lists a two-year Master of Commerce (General) among its UGC-entitled online postgraduate programmes. Every programme at its Centre for Distance and Online Education runs on an LMS with video lectures, e-books and quizzes. Online learners also get live classes and expert webinars, and the LMS works on desktop and mobile."
     },
     "BCA": {
       "pageUrl": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",

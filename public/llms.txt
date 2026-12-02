@@ -8,74 +8,74 @@
 - NAAC grades below are printed only where an accreditation record confirms them and the cycle has not lapsed
 - NIRF ranks always state their category; a Management rank and a University rank are different tables and are not interchangeable
 - Independent platform, no paid rankings, no referral commissions
-- Platform URL: https://edifyedu.in
+- [Platform URL](https://edifyedu.in)
 - Fees change between intakes. Verify any figure against the university's own portal before acting on it.
 
 ## Programmes
-- Online MBA: https://edifyedu.in/programs/mba
-- Online MCA: https://edifyedu.in/programs/mca
-- Online BBA: https://edifyedu.in/programs/bba
-- Online BCA: https://edifyedu.in/programs/bca
-- Online BA: https://edifyedu.in/programs/ba
-- Online B.Com: https://edifyedu.in/programs/bcom
-- Online M.Com: https://edifyedu.in/programs/mcom
-- Online MA: https://edifyedu.in/programs/ma
-- Online MSc: https://edifyedu.in/programs/msc
+- [Online MBA](https://edifyedu.in/programs/mba)
+- [Online MCA](https://edifyedu.in/programs/mca)
+- [Online BBA](https://edifyedu.in/programs/bba)
+- [Online BCA](https://edifyedu.in/programs/bca)
+- [Online BA](https://edifyedu.in/programs/ba)
+- [Online B.Com](https://edifyedu.in/programs/bcom)
+- [Online M.Com](https://edifyedu.in/programs/mcom)
+- [Online MA](https://edifyedu.in/programs/ma)
+- [Online MSc](https://edifyedu.in/programs/msc)
 
 ## MBA Specialisations
-- MBA Finance: https://edifyedu.in/programs/mba/finance
-- MBA Marketing: https://edifyedu.in/programs/mba/marketing
-- MBA Human Resource Management: https://edifyedu.in/programs/mba/human-resource-management
-- MBA Data Science & Analytics: https://edifyedu.in/programs/mba/data-science-analytics
-- MBA Business Analytics: https://edifyedu.in/programs/mba/business-analytics
-- MBA Digital Marketing: https://edifyedu.in/programs/mba/digital-marketing
-- MBA Operations Management: https://edifyedu.in/programs/mba/operations-management
-- MBA International Business: https://edifyedu.in/programs/mba/international-business
+- [MBA Finance](https://edifyedu.in/programs/mba/finance)
+- [MBA Marketing](https://edifyedu.in/programs/mba/marketing)
+- [MBA Human Resource Management](https://edifyedu.in/programs/mba/human-resource-management)
+- [MBA Data Science & Analytics](https://edifyedu.in/programs/mba/data-science-analytics)
+- [MBA Business Analytics](https://edifyedu.in/programs/mba/business-analytics)
+- [MBA Digital Marketing](https://edifyedu.in/programs/mba/digital-marketing)
+- [MBA Operations Management](https://edifyedu.in/programs/mba/operations-management)
+- [MBA International Business](https://edifyedu.in/programs/mba/international-business)
 
 ## Universities with a current verified NAAC grade
 > Ordered by NIRF Management rank where one is on record. A university absent from this list is still covered on the site; it simply has no current verified grade to quote.
-- NMIMS (Narsee Monjee Institute of Management Studies) Online (NAAC A++, NIRF Management #24): https://edifyedu.in/universities/nmims-online
-- Amrita Vishwa Vidyapeetham Online (NAAC A++, NIRF Management #26): https://edifyedu.in/universities/amrita-vishwa-vidyapeetham-online
-- Jamia Millia Islamia (JMI) Online (NAAC A++, NIRF Management #28): https://edifyedu.in/universities/jamia-millia-islamia-online
-- University of Petroleum & Energy Studies (UPES) Online (NAAC A, NIRF Management #36): https://edifyedu.in/universities/upes-online
-- Lovely Professional University Online (NAAC A++, NIRF Management #44): https://edifyedu.in/universities/lovely-professional-university-online
-- ICFAI Foundation for Higher Education Online (NAAC A++, NIRF Management #46): https://edifyedu.in/universities/icfai-university-online
-- Amity University Online (NAAC A+, NIRF Management #49): https://edifyedu.in/universities/amity-university-online
-- Graphic Era University Online (NAAC A+, NIRF Management #52): https://edifyedu.in/universities/graphic-era-university-online
-- SRM Institute of Science and Technology Online (NAAC A++, NIRF Management #56): https://edifyedu.in/universities/srm-institute-science-technology-online
-- Christ (Deemed to be University) Online (NAAC A+, NIRF Management #57): https://edifyedu.in/universities/christ-university-online
-- Aligarh Muslim University Online (NAAC A+, NIRF Management #69): https://edifyedu.in/universities/aligarh-muslim-university-online
-- Alliance University Online (NAAC A+, NIRF Management #71): https://edifyedu.in/universities/alliance-university-online
-- JAIN (Deemed-to-be University) Online (NAAC A++, NIRF Management #73): https://edifyedu.in/universities/jain-university-online
-- Chitkara University Online (NAAC A+, NIRF Management #78): https://edifyedu.in/universities/chitkara-university-online
-- Manipal University Jaipur (MUJ) Online (NAAC A+, NIRF Management #81): https://edifyedu.in/universities/manipal-university-jaipur-online
-- Jamia Hamdard Online (NAAC A+, NIRF Management #87): https://edifyedu.in/universities/jamia-hamdard-online
-- Anna University Online (NAAC A++, NIRF Management #88): https://edifyedu.in/universities/anna-university-online
-- Birla Institute of Technology (BIT) Mesra Online (NAAC A, NIRF Management #97): https://edifyedu.in/universities/bit-mesra-online
-- University of Lucknow Online (NAAC A++, NIRF Management #100): https://edifyedu.in/universities/university-of-lucknow-online
-- Adichunchanagiri University Online (NAAC A+): https://edifyedu.in/universities/adichunchanagiri-university-online
-- Alagappa University Online (NAAC A++): https://edifyedu.in/universities/alagappa-university-online
-- Andhra University Online (NAAC A++): https://edifyedu.in/universities/andhra-university-online
-- ARKA JAIN University – JGI Online (arkajain.edu.in) Online (NAAC A): https://edifyedu.in/universities/arka-jain-university-online
-- Assam Don Bosco University Online (NAAC A): https://edifyedu.in/universities/assam-don-bosco-university-online
-- Assam Down Town University Online (NAAC A+): https://edifyedu.in/universities/assam-down-town-university-online
+- [NMIMS (Narsee Monjee Institute of Management Studies) Online](https://edifyedu.in/universities/nmims-online): NAAC A++, NIRF Management #24
+- [Amrita Vishwa Vidyapeetham Online](https://edifyedu.in/universities/amrita-vishwa-vidyapeetham-online): NAAC A++, NIRF Management #26
+- [Jamia Millia Islamia (JMI) Online](https://edifyedu.in/universities/jamia-millia-islamia-online): NAAC A++, NIRF Management #28
+- [University of Petroleum & Energy Studies (UPES) Online](https://edifyedu.in/universities/upes-online): NAAC A, NIRF Management #36
+- [Lovely Professional University Online](https://edifyedu.in/universities/lovely-professional-university-online): NAAC A++, NIRF Management #44
+- [ICFAI Foundation for Higher Education Online](https://edifyedu.in/universities/icfai-university-online): NAAC A++, NIRF Management #46
+- [Amity University Online](https://edifyedu.in/universities/amity-university-online): NAAC A+, NIRF Management #49
+- [Graphic Era University Online](https://edifyedu.in/universities/graphic-era-university-online): NAAC A+, NIRF Management #52
+- [SRM Institute of Science and Technology Online](https://edifyedu.in/universities/srm-institute-science-technology-online): NAAC A++, NIRF Management #56
+- [Christ (Deemed to be University) Online](https://edifyedu.in/universities/christ-university-online): NAAC A+, NIRF Management #57
+- [Aligarh Muslim University Online](https://edifyedu.in/universities/aligarh-muslim-university-online): NAAC A+, NIRF Management #69
+- [Alliance University Online](https://edifyedu.in/universities/alliance-university-online): NAAC A+, NIRF Management #71
+- [JAIN (Deemed-to-be University) Online](https://edifyedu.in/universities/jain-university-online): NAAC A++, NIRF Management #73
+- [Chitkara University Online](https://edifyedu.in/universities/chitkara-university-online): NAAC A+, NIRF Management #78
+- [Manipal University Jaipur (MUJ) Online](https://edifyedu.in/universities/manipal-university-jaipur-online): NAAC A+, NIRF Management #81
+- [Jamia Hamdard Online](https://edifyedu.in/universities/jamia-hamdard-online): NAAC A+, NIRF Management #87
+- [Anna University Online](https://edifyedu.in/universities/anna-university-online): NAAC A++, NIRF Management #88
+- [Birla Institute of Technology (BIT) Mesra Online](https://edifyedu.in/universities/bit-mesra-online): NAAC A, NIRF Management #97
+- [University of Lucknow Online](https://edifyedu.in/universities/university-of-lucknow-online): NAAC A++, NIRF Management #100
+- [Adichunchanagiri University Online](https://edifyedu.in/universities/adichunchanagiri-university-online): NAAC A+
+- [Alagappa University Online](https://edifyedu.in/universities/alagappa-university-online): NAAC A++
+- [Andhra University Online](https://edifyedu.in/universities/andhra-university-online): NAAC A++
+- [ARKA JAIN University – JGI Online (arkajain.edu.in) Online](https://edifyedu.in/universities/arka-jain-university-online): NAAC A
+- [Assam Don Bosco University Online](https://edifyedu.in/universities/assam-don-bosco-university-online): NAAC A
+- [Assam Down Town University Online](https://edifyedu.in/universities/assam-down-town-university-online): NAAC A+
 
 ## Verification and methodology
-- How to check UGC-DEB approval yourself: https://edifyedu.in/guides/how-to-check-ugc-deb-approval
-- What NAAC and NIRF actually mean: https://edifyedu.in/guides/naac-nirf-rankings-explained
-- Is an online degree valid in India: https://edifyedu.in/guides/is-online-degree-valid-india
-- UGC Distance Education Bureau programme register: https://deb.ugc.ac.in
-- NAAC accreditation database: https://naac.gov.in
-- NIRF India Rankings: https://nirfindia.org
+- [How to check UGC-DEB approval yourself](https://edifyedu.in/guides/how-to-check-ugc-deb-approval)
+- [What NAAC and NIRF actually mean](https://edifyedu.in/guides/naac-nirf-rankings-explained)
+- [Is an online degree valid in India](https://edifyedu.in/guides/is-online-degree-valid-india)
+- [UGC Distance Education Bureau programme register](https://deb.ugc.ac.in)
+- [NAAC accreditation database](https://naac.gov.in)
+- [NIRF India Rankings](https://nirfindia.org)
 
 ## Tools
-- Compare universities side by side: https://edifyedu.in/compare
-- All universities: https://edifyedu.in/universities
-- Guides: https://edifyedu.in/guides
-- Blog, university reviews and career guides: https://edifyedu.in/blog
-- CGPA to percentage calculator: https://edifyedu.in/tools/cgpa-calculator
-- Percentage to GPA calculator: https://edifyedu.in/tools/percentage-to-gpa
-- Fee EMI calculator: https://edifyedu.in/tools/emi-calculator
+- [Compare universities side by side](https://edifyedu.in/compare)
+- [All universities](https://edifyedu.in/universities)
+- [Guides](https://edifyedu.in/guides)
+- [Blog, university reviews and career guides](https://edifyedu.in/blog)
+- [CGPA to percentage calculator](https://edifyedu.in/tools/cgpa-calculator)
+- [Percentage to GPA calculator](https://edifyedu.in/tools/percentage-to-gpa)
+- [Fee EMI calculator](https://edifyedu.in/tools/emi-calculator)
 
 ## About
 edifyedu.in is an independent research portal for UGC-DEB approved online degrees in India.
@@ -84,8 +84,8 @@ Rankings cite NIRF with the category named; accreditation cites NAAC with its va
 Contact: hello@edifyedu.in
 
 ## Press coverage
-- ANI, 27 Oct 2026: https://aninews.in/news/business/same-degree-different-answers-how-edifyeduin-is-bringing-transparency-to-indias-online-degree-choices20261027123148
-- The Tribune, 27 Oct 2026: https://www.tribuneindia.com/news/business/same-degree-different-answers-how-edifyedu-in-is-bringing-transparency-to-indias-online-degree-choices/
-- LatestLY, 27 Oct 2026: https://www.latestly.com/agency-news/business-news-same-degree-different-answers-how-edifyedu-in-is-bringing-transparency-to-indias-online-degree-choices-7658196.html
-- Punjab Kesari English, 27 Oct 2026: https://english.punjabkesari.com/business/same-degree-different-answers-how-edifyedu-in-is-bringing-transparency-to-indias-online-degree-choices/
-- All coverage: https://edifyedu.in/about
+- [ANI, 27 Oct 2026](https://aninews.in/news/business/same-degree-different-answers-how-edifyeduin-is-bringing-transparency-to-indias-online-degree-choices20261027123148)
+- [The Tribune, 27 Oct 2026](https://www.tribuneindia.com/news/business/same-degree-different-answers-how-edifyedu-in-is-bringing-transparency-to-indias-online-degree-choices/)
+- [LatestLY, 27 Oct 2026](https://www.latestly.com/agency-news/business-news-same-degree-different-answers-how-edifyedu-in-is-bringing-transparency-to-indias-online-degree-choices-7658196.html)
+- [Punjab Kesari English, 27 Oct 2026](https://english.punjabkesari.com/business/same-degree-different-answers-how-edifyedu-in-is-bringing-transparency-to-indias-online-degree-choices/)
+- [All coverage](https://edifyedu.in/about)

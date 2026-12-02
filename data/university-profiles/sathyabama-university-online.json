@@ -157,21 +157,78 @@
     },
     "BBA": {
       "pageUrl": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html",
-      "highlights": [],
-      "curriculum": [],
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "The BBA is a three-year online degree programme.",
+          "excerpt": "Three Years Online Degree Programme",
+          "source": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html"
+        },
+        {
+          "claim": "The final year includes a professional training module and an industry project.",
+          "excerpt": "professional training module and industry project in the final year",
+          "source": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html"
+        },
+        {
+          "claim": "Synchronous classes run on weekends on the Zoom platform.",
+          "excerpt": "synchronous learning classes will be conducted on weekends through the Zoom platform",
+          "source": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html"
+        },
+        {
+          "claim": "Every student gets an LMS login for course content.",
+          "excerpt": "Every student will be given an LMS login to access all course content.",
+          "source": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html"
+        },
+        {
+          "claim": "The university says the curriculum is the same for online and regular degrees.",
+          "excerpt": "the curriculum and courses are the same for both online degrees and regular courses",
+          "source": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html"
+        },
+        {
+          "claim": "Two specialisations are listed: Human Resource and Marketing.",
+          "excerpt": "Specialization 1 - HUMAN RESOURCE",
+          "source": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Core courses: Business Communication, Financial Accounting, Business Economics, Principles of Management, Organizational Behaviour, Human Resource Management, Business Taxation, Production Management, E Business, Financial Management, Business Strategy, Innovation and Entrepreneurship.",
+          "excerpt": "BUSINESS COMMUNICATION | FINANCIAL ACCOUNTING | BUSINESS ECONOMICS | PRINCIPLES OF MANAGEMENT | ORGANIZATIONAL BEHAVIOUR | HUMAN RESOURCE MANAGEMENT | BUSINESS TAXATION | PRODUCTION MANAGEMENT | E BUSINESS | FINANCIAL MANAGEMENT | BUSINESS STRATEGY | INNOVATION AND ENTREPRENEURSHIP",
+          "source": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html"
+        },
+        {
+          "claim": "The programme includes an Internship.",
+          "excerpt": "Internship",
+          "source": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html"
+        },
+        {
+          "claim": "Human Resource specialisation course: HR Analytics.",
+          "excerpt": "HR Analytics",
+          "source": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html"
+        },
+        {
+          "claim": "Marketing specialisation courses: Digital Marketing, Marketing Analytics.",
+          "excerpt": "Digital Marketing | Marketing Analytics",
+          "source": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html"
+        }
+      ],
       "eligibility": {
-        "value": "Passed 12th standard or any equivalent exam; no maximum age",
+        "value": "Passed 12th standard or any equivalent exam; no maximum age limit",
+        "excerpt": "should have passed 12th standard or any equivalent exam",
         "source": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html"
       },
       "duration": {
         "value": "Three years",
+        "excerpt": "Three Years Online Degree Programme",
         "source": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html"
       },
       "examMode": {
-        "value": null,
-        "source": null
+        "value": "Proctored online examinations; a PC or laptop is mandatory for them. Orientation, a demo video and trial sessions are held before exams.",
+        "excerpt": "for proctored online examinations, a PC or a laptop is mandatory",
+        "source": "https://sist.sathyabama.ac.in/odl/coursepage-bba.html"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Sathyabama's BBA is a three-year online degree with Human Resource and Marketing specialisations. Synchronous classes run on weekends over Zoom, and every student gets an LMS login. The final year adds a professional training module and an industry project. Exams are proctored online tests, and students need a PC or laptop to take them."
     }
   },
   "blocked": [

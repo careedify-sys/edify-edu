@@ -531,10 +531,15 @@ export function clampDescription(desc: string, max = 160): string {
   if (desc.length <= max + HARD_CEILING_TOLERANCE) return desc
 
   const slice = desc.substring(0, max)
-  const lastDot  = slice.lastIndexOf('.')
-  const lastExcl = slice.lastIndexOf('!')
-  const lastQ    = slice.lastIndexOf('?')
-  const boundary = Math.max(lastDot, lastExcl, lastQ)
+  // A sentence ends at . ! or ? followed by a space or the end of the text. A
+  // bare lastIndexOf('.') also matched the dot inside "edifyedu.in" and cut
+  // gated MBA spec metas to "... NAAC A+. edifyedu." (hub template audit,
+  // 2026-12-02). Read against desc, not slice, so a dot at the cut is judged
+  // by the character after it.
+  let boundary = -1
+  for (let i = slice.length - 1; i >= 0; i--) {
+    if ('.!?'.includes(slice[i]) && (i + 1 >= desc.length || /\s/.test(desc[i + 1]))) { boundary = i; break }
+  }
   if (boundary >= Math.floor(max * 0.6)) {
     return slice.substring(0, boundary + 1).trim()
   }

@@ -89,6 +89,10 @@ function selfTest() {
     ['em dash', p => { p.usps[0].claim = 'Live classes \u2014 every weekend.' }, 'usps[0]'],
     ['filler word', p => { p.copy.learning = 'A seamless learning experience.' }, 'copy.learning'],
     ['bad date', p => { p.checkedOn = '28 Nov 2026' }, 'checkedOn'],
+    // QA 2026-12-02 programme-content F1: a programme block carries its own checkedOn.
+    ['bad programme date', p => { p.programmes.MBA.checkedOn = '2 Dec 2026' }, 'programmes.MBA.checkedOn'],
+    ['programme date not a string', p => { p.programmes.MBA.checkedOn = 20261202 }, 'programmes.MBA.checkedOn'],
+    ['future programme date', p => { p.programmes.MBA.checkedOn = '2999-01-01' }, 'programmes.MBA.checkedOn'],
     ['id mismatch', p => { p.id = 'another-university-online' }, 'id'],
     ['regulator DIFFERS', p => { p.recognitions[1].regulatorCheck = 'DIFFERS' }, 'recognitions[1]'],
     ['programme not offered', p => { p.programmes.MCA = p.programmes.MBA }, 'programmes.MCA'],
@@ -197,6 +201,12 @@ function selfTest() {
   const pc = clone()
   pc.programmes.MBA.copy = 'FIXTURE programme intro.'
   if (validateUniversityProfile(pc, base.id).profile?.programmes.mba?.copy !== 'FIXTURE programme intro.') { console.error('  LOST: programme copy not carried to the rendered profile'); failed++ }
+  // A programme checkedOn overrides the file date for that block only; without one, the file date applies.
+  const pd = clone()
+  pd.programmes.MBA.checkedOn = '2020-01-15'
+  const pdOut = validateUniversityProfile(pd, base.id)
+  if (pdOut.problems.length || pdOut.profile?.programmes.mba?.checkedOnText !== '15 Jan 2020') { console.error('  LOST: programme checkedOn not carried to the rendered programme', pdOut.problems); failed++ }
+  if (validateUniversityProfile(clone(), base.id).profile?.programmes.mba?.checkedOnText !== validateUniversityProfile(clone(), base.id).profile?.checkedOnText) { console.error('  LOST: programme without checkedOn does not fall back to the file date'); failed++ }
   // No NAAC on record: any NAAC mention blocks.
   const noNaac = clone()
   noNaac.usps[0].claim = 'Accredited by NAAC.'

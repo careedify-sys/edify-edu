@@ -97,22 +97,70 @@
   "partners": [],
   "programmes": {
     "B.Com": {
-      "pageUrl": null,
-      "highlights": [],
-      "curriculum": [],
+      "pageUrl": "https://op.alagappauniversity.ac.in/dop/courses/bcom.php",
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "The programme combines theory with professional and research skills.",
+          "excerpt": "focuses both in-depth study of theory along with acquisition of professional and research skills",
+          "source": "https://op.alagappauniversity.ac.in/dop/courses/bcom.php"
+        },
+        {
+          "claim": "The page says the programme builds entrepreneurship, business communication and critical-thinking skills.",
+          "excerpt": "develop skill-oriented entrepreneurship knowledge,business communication at critical thinking",
+          "source": "https://op.alagappauniversity.ac.in/dop/courses/bcom.php"
+        },
+        {
+          "claim": "The page positions the B.Com as a base for further study such as M.Com and MBA.",
+          "excerpt": "B.Com is a base for the purpose of higher research studies like M.Com and MBA.",
+          "source": "https://op.alagappauniversity.ac.in/dop/courses/bcom.php"
+        },
+        {
+          "claim": "A stated objective is to help students access job opportunities in the public and private sectors.",
+          "excerpt": "fetch an assortment of job opportunities in the Public and Private Sectors",
+          "source": "https://op.alagappauniversity.ac.in/dop/courses/bcom.php"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Principles of Management, Business Communication, Business Environment, Financial Accounting.",
+          "source": "https://op.alagappauniversity.ac.in/dop/courses/bcom.php"
+        },
+        {
+          "claim": "Semester 2: Financial Management, Human Resource Management, Marketing Management, Mercantile Law.",
+          "source": "https://op.alagappauniversity.ac.in/dop/courses/bcom.php"
+        },
+        {
+          "claim": "Semester 3: E-Commerce, Auditing, Merchant Banking and Financial Services, Managerial Economics.",
+          "source": "https://op.alagappauniversity.ac.in/dop/courses/bcom.php"
+        },
+        {
+          "claim": "Semester 4: Insurance Management, Business Statistics, Office Management, Management Accounting.",
+          "source": "https://op.alagappauniversity.ac.in/dop/courses/bcom.php"
+        },
+        {
+          "claim": "Semester 5: International Marketing, Retail Marketing Management, Cost Accounting, Project Management.",
+          "source": "https://op.alagappauniversity.ac.in/dop/courses/bcom.php"
+        },
+        {
+          "claim": "Semester 6: Marketing Research, Corporate Accounting, Entrepreneurship Development, Management Information System.",
+          "source": "https://op.alagappauniversity.ac.in/dop/courses/bcom.php"
+        }
+      ],
       "eligibility": {
-        "value": "NOT FOUND (Programme Offered and Eligibility pages did not render content in http or Obscura reads)",
-        "source": "http://ws.alagappauniversity.ac.in/CDOE/OL"
+        "value": "10+2 or its equivalent",
+        "source": "https://op.alagappauniversity.ac.in/dop/courses/bcom.php"
       },
       "duration": {
-        "value": "NOT FOUND",
-        "source": null
+        "value": "Minimum 3 years, maximum 6 years",
+        "source": "https://op.alagappauniversity.ac.in/dop/courses/bcom.php"
       },
       "examMode": {
-        "value": "Online examinations (portal-wide December 2026 notification; no B.Com-specific detail)",
+        "value": "Online examinations: the Controller of Examinations' notification for the online programmes gives a commencement date for online examinations (27.12.2026). It is portal-wide, with no B.Com-specific detail.",
         "source": "https://www.alagappauniversity.ac.in/docs/Admission_notification/online_noti_dec_2026.pdf"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Alagappa University's online B.Com combines theory with professional and research skills. The course page presents it as a base for an M.Com or MBA later on. Six semesters of papers start with Principles of Management and Financial Accounting, and the later ones add E-Commerce, Cost Accounting and Project Management."
     }
   },
   "blocked": [],

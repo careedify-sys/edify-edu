@@ -241,22 +241,63 @@
       "careerSupport": []
     },
     "M.Com": {
-      "pageUrl": "https://www.msuonline.in/mcom-listing.php",
-      "highlights": [],
-      "curriculum": [],
+      "pageUrl": "https://www.msuonline.in/mcom-af.php",
+      "checkedOn": "2026-12-02",
+      "highlights": [
+        {
+          "claim": "The objectives include building accounting, finance, tax and management experts.",
+          "excerpt": "To craft Accounting, Finance, Tax and Management experts",
+          "source": "https://www.msuonline.in/mcom-af.php"
+        },
+        {
+          "claim": "The programme studies accountancy, commerce and economics, plus entrepreneurial development.",
+          "excerpt": "accountancy, commerce, economics apart from entrepreneurial development",
+          "source": "https://www.msuonline.in/mcom-af.php"
+        },
+        {
+          "claim": "The university presents the M.Com as a base for higher research studies.",
+          "excerpt": "M.Com is a base for the purpose of higher research studies.",
+          "source": "https://www.msuonline.in/mcom-af.php"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: core Business Finance, Digital Marketing, Banking and Insurance; electives Security Analysis and Portfolio Management, Export Import Procedures and Documentation.",
+          "excerpt": "Business Finance | Digital Marketing | Banking and Insurance | Security Analysis and Portfolio Management | Export Import Procedures and Documentation",
+          "source": "https://www.msuonline.in/mcom-af.php"
+        },
+        {
+          "claim": "Semester 2: core Strategic Cost Management, Corporate Accounting, Setting up of Business Entities; electives Digital Banking, Logistics and Supply Chain Management; skill course Advanced Excel (Practical).",
+          "excerpt": "Strategic Cost Management | Corporate Accounting | Setting up of Business Entities | Digital Banking | Logistics and Supply Chain Management | Advanced Excel (Practical)",
+          "source": "https://www.msuonline.in/mcom-af.php"
+        },
+        {
+          "claim": "Semester 3: core Taxation, Research Methodology, Computer Applications in Business, International Business; elective Strategic Management; skill course Skills for Managerial Excellence.",
+          "excerpt": "Taxation | Research Methodology | Computer Applications in Business | International Business | Strategic Management | Skills for Managerial Excellence",
+          "source": "https://www.msuonline.in/mcom-af.php"
+        },
+        {
+          "claim": "Semester 4: core Corporate and Economic Laws, Human Resource Analytics, Applied Costing; elective Organizational Behavior; skill course E-Filling of Tax Returns (spelling as printed).",
+          "excerpt": "Corporate and Economic Laws | Human Resource Analytics | Applied Costing | Organizational Behavior | E-Filling of Tax Returns",
+          "source": "https://www.msuonline.in/mcom-af.php"
+        }
+      ],
       "eligibility": {
-        "value": null,
-        "source": null
+        "value": "Bachelor's Degree in Commerce, B.Com.(CA), BCS, B.Com.(CS), BBM, BBA, B.Com.(CS&CA) from a Recognized University",
+        "excerpt": "Bachelor's Degree in Commerce, B.Com.(CA), BCS, B.Com.(CS), BBM, BBA",
+        "source": "https://www.msuonline.in/mcom-af.php"
       },
       "duration": {
         "value": null,
         "source": null
       },
       "examMode": {
-        "value": null,
-        "source": null
+        "value": "Online programme semester exams in two types: Type 1 online proctored on the student's own premises (laptop/desktop with camera; not tablets or phones); Type 2 at the university premises on computer or OMR sheet with prior permission from the Controller of Examinations. Question paper: Part A MCQ, Part B descriptive.",
+        "excerpt": "subjective answers (Part – B) must be thru Online Proctored mode.",
+        "source": "https://www.msuonline.in/Examination-Guidelines.php"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "The online M.Com from Manonmaniam Sundaranar University covers accountancy, commerce and economics, plus entrepreneurial development. Core courses include Business Finance, Corporate Accounting, Taxation and Research Methodology, and the skill courses include Advanced Excel. Students can sit semester exams online under proctoring from their own premises, or at the university with prior permission."
     }
   },
   "blocked": [],
