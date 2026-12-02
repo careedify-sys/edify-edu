@@ -101,7 +101,7 @@ export const MBA_SEO_OVERRIDES: Record<string, MBASeoOverride> = {
     title: 'Chandigarh MBA Fees 2026: ₹1,75,125-₹2,38,000 | edifyedu.in',
     description: 'Chandigarh University online MBA fees: ₹2,33,500 to ₹2,38,000 list; ₹1,75,125 to ₹1,90,400 after Early Bird. NAAC A+, NIRF #32 Management.',
     h1: 'Chandigarh University Online MBA 2026: Fees, Scholarships, and Review',
-    intro: 'The Chandigarh University online MBA comes in two fee plans for two years (four semesters). The MBA plan lists at ₹2,33,500 and costs ₹1,75,125 after the 25% Early Bird Scholarship (₹87,562 a year or ₹43,781 a semester). The Triple Industry Certified MBA plan lists at ₹2,38,000 and costs ₹1,90,400 after the 20% Early Bird Scholarship (₹95,200 a year or ₹47,600 a semester). You can pay by year or by semester, and financing options exist. You need a bachelor\x27s degree with 50% marks to apply. Chandigarh University holds NAAC A+ accreditation, UGC-DEB approval and a NIRF Management rank of #32 (its NIRF University rank is #19), and lists 26 specialisations, from Finance and Marketing to FinTech and Data Science and AI. edifyedu.in compares public UGC/NAAC/NIRF data, with no paid rankings. Fees and scholarships change by batch, so talk to our counsellor about both before you pay.',
+    intro: 'The Chandigarh University online MBA comes in two fee plans for two years (four semesters). The MBA plan lists at ₹2,33,500 and costs ₹1,75,125 after the 25% Early Bird Scholarship (₹87,562 a year or ₹43,781 a semester). The Triple Industry Certified MBA plan lists at ₹2,38,000 and costs ₹1,90,400 after the 20% Early Bird Scholarship (₹95,200 a year or ₹47,600 a semester). You can pay by year or by semester, and financing options exist. You need a bachelor\x27s degree in any discipline to apply; the university prints no minimum percentage. Chandigarh University holds NAAC A+ accreditation, UGC-DEB approval and a NIRF Management rank of #32 (its NIRF University rank is #19), and lists 25 specialisations, from Finance and Marketing to Data Science and AI. edifyedu.in compares public UGC/NAAC/NIRF data, with no paid rankings. Fees and scholarships change by batch, so talk to our counsellor about both before you pay.',
   },
 
   'dy-patil-university-online': {
@@ -122,7 +122,7 @@ export const MBA_SEO_OVERRIDES: Record<string, MBASeoOverride> = {
   // MAHE: no fee-strip issue on this override, kept intact.
   'manipal-academy-higher-education-online': {
     title: 'MAHE Online MBA Fees 2026: ₹2,92,000 | edifyedu.in',
-    description: 'MAHE Manipal online MBA fees ₹2,92,000 total. NAAC A++, NIRF #39 Management, UGC-DEB approved. Compare MAHE vs Amity, Symbiosis, NMIMS. Zero-commission data.',
+    description: 'MAHE Manipal online MBA fees ₹2,92,000 total. NAAC A++, UGC-DEB approved. Compare MAHE vs Amity, Symbiosis, NMIMS. Zero-commission data.',
     h1: 'MAHE Manipal Online MBA 2026: Fees, Specializations, and Review',
     intro: 'MAHE Manipal online MBA from Manipal Academy of Higher Education carries NAAC A++ accreditation and strong recognition across India\'s IT and consulting sectors. Manipal online MBA fees cover a two-year program with specializations in Finance, Marketing, HR, Business Analytics, and Digital Business. The UGC-DEB approved degree is delivered via the Online Manipal platform, with weekend sessions and on-demand recordings. edifyedu.in compares MAHE online MBA fees against Amity, Symbiosis, and NMIMS using public accreditation and NIRF data.',
   },

@@ -19,6 +19,7 @@ import { feePlanTableHtml, nmimsNoDistanceHtml, symbiosisDistanceAnswerHtml } fr
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
 import { mbaDebBasis } from '@/lib/seo/mba-deb-gate'
 import { META_MBA_SPEC_COUNT, META_CITY_FROZEN } from '@/lib/seo/meta-freeze'
+import { frozenProfileSpecCount } from '@/lib/seo/spec-count-head-freeze'
 import { getUniversityCover } from '@/lib/university-covers'
 import { MBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
 import { applyHeadPin } from '@/lib/seo/c04-head-pins'
@@ -79,7 +80,8 @@ export async function generateMetadata(
     : shouldIndexUniversity(u.id) ? 'UGC-DEB Entitled' : 'Delivery Mode Unconfirmed'
   const mainProg = u.programs[0] || 'MBA'
   // C01 QA F2: the MBA share uses META_MBA_SPEC_COUNT where set (lib/seo/meta-freeze.ts).
-  const specCount = Object.entries(u.programDetails || {}).reduce((sum, [prog, pd]) => sum + (prog === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined ? META_MBA_SPEC_COUNT[u.id] : (pd?.specs?.length || 0)), 0)
+  // C00: Sharda keeps its pre-C00 head count, see lib/seo/spec-count-head-freeze.ts.
+  const specCount = frozenProfileSpecCount(u.id) ?? Object.entries(u.programDetails || {}).reduce((sum, [prog, pd]) => sum + (prog === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined ? META_MBA_SPEC_COUNT[u.id] : (pd?.specs?.length || 0)), 0)
   const nirfLabel = nirfForProgramme(u)
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
   const nirfHook = nirfLabel ? ` ${nirfLabel},` : ''

@@ -1624,6 +1624,211 @@
       "source": "/universities/manipal-academy-higher-education-online/msc/general-management",
       "destination": "/universities/manipal-academy-higher-education-online/msc",
       "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/analytics",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/business-analytics",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/business-analytics-and-ai",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/data-analytics",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/digital-marketing",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/digital-marketing-management",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/digital-mktg",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/international-business",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/international-business-management",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/intl-business",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/logistics-and-supply-chain-management",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/logistics-scm",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/logistics-supply-chain",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/logistics-supply-chain-management",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/operations-and-supply-chain-management",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/operations-supply-chain-management",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/supply-chain-logistics",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/mangalayatan-university-online/mba/supply-chain-management",
+      "destination": "/universities/mangalayatan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/sharda-university-online/mba/strategic-human-resource-management",
+      "destination": "/universities/sharda-university-online/mba/hr-management",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/finance",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/finance-and-accounting",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/finance-management",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/financial-management",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/hr-management",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/hrm",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/human-resource",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/human-resource-management",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/human-resources",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/human-resources-management",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/marketing",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/marketing-management",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/operations",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/operations-management",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/production-and-operations-management",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/production-management",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/production-operations",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/production-operations-management",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/sales-and-marketing",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/bharathidasan-university-online/mba/systems",
+      "destination": "/universities/bharathidasan-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chandigarh-university-online/mba/fintech",
+      "destination": "/universities/chandigarh-university-online/mba",
+      "permanent": true
+    },
+    {
+      "source": "/universities/chandigarh-university-online/mba/fintech-management",
+      "destination": "/universities/chandigarh-university-online/mba",
+      "permanent": true
     }
   ]
 }

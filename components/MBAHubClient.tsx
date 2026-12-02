@@ -291,7 +291,7 @@ export default function MBAHubClient({ fees }: { fees: MbaHubFees }) {
               <li><strong>Career switch?</strong> Pick brand recognition: <Link href="/universities/nmims-online/mba" className="text-blue-600 underline">NMIMS</Link>, <Link href="/universities/symbiosis-university-online/mba" className="text-blue-600 underline">Symbiosis</Link>, or <Link href="/universities/manipal-academy-higher-education-online/mba" className="text-blue-600 underline">MAHE</Link></li>
               <li><strong>Promotion at current job?</strong> Pick affordability + UGC validity: <Link href="/universities/ignou-online/mba" className="text-blue-600 underline">IGNOU</Link> or <Link href="/universities/galgotias-university-online/mba" className="text-blue-600 underline">Galgotias</Link></li>
               <li><strong>International career?</strong> Pick global accreditation: <Link href="/universities/amity-university-online/mba" className="text-blue-600 underline">Amity</Link> (WASC+QAA) or <Link href="/universities/jain-university-online/mba" className="text-blue-600 underline">JAIN</Link> (ACCA)</li>
-              <li><strong>Specialisation depth?</strong> Pick 15+ specs: Amity (19), JAIN (19), Chandigarh (26+)</li>
+              <li><strong>Specialisation depth?</strong> Pick 15+ specs: Amity (19), JAIN (19), Chandigarh (25+)</li>
             </ul>
           </div>
 

@@ -195,6 +195,10 @@ export function getAllSpecsForProgram(slug: string, program: string): ProgramRow
   return loadManifest().filter(
     r => r.university_slug === slug && r.program === prog && r.spec_slug !== ''
       && !(`${slug}|${prog}|${r.spec_slug}` in WITHDRAWN_SPEC_NAMES)
+      // MBA sweep C00 (2026-11-28): a retired slug resolves to nothing (resolveSpec
+      // step 0) and its URL 404s or redirects, so it must not render as a hub tile
+      // or a related-spec link either.
+      && !SPEC_CONSOLIDATION.retired[`${slug}|${prog}`]?.includes(r.spec_slug)
   )
 }
 

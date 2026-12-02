@@ -34,6 +34,7 @@ import SectionPlacements from './SectionPlacements'
 import BeyondAdmissionSection from './BeyondAdmissionSection'
 import TopHirers         from './TopHirers'
 import RedFlagsBlock     from './RedFlagsBlock'
+import NaacGradeWarning  from './NaacGradeWarning'
 import UniHighlights    from './UniHighlights'
 import ComparisonTable   from './ComparisonTable'
 import HonestVerdict     from './HonestVerdict'
@@ -305,13 +306,17 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
         {/* Sticky section navigation */}
         <StickySectionNav items={[
           { id: 'about', label: 'About' },
-          { id: 'specialisations', label: 'Specialisations' },
+          // No link when the section is not rendered (empty specs, e.g. Bharathidasan, C00).
+          ...(specLinks.length > 0 ? [{ id: 'specialisations', label: 'Specialisations' }] : []),
           { id: 'fees', label: 'Fees' },
           { id: 'admission', label: 'Admission' },
           { id: 'placement', label: 'Placement' },
           { id: 'reviews', label: 'Reviews' },
           { id: 'faqs', label: 'FAQs' },
         ]} />
+
+        {/* NAAC below B++ warning (CLAUDE.md), driven by u.naac */}
+        <NaacGradeWarning u={u} cleanName={cleanName} />
 
         {/* TL;DR block (generated content only) */}
         {s?.tldr && (

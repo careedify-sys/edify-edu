@@ -32,6 +32,7 @@ import { META_MBA_SPEC_COUNT } from '../seo/meta-freeze'
 // C01 QA round 3: our MBA spec list for this university is shorter than its
 // official one (SGT 8, VGU 12; lib/seo/meta-freeze.ts), so no count is printed.
 const isPartialSpecList = (u: University): boolean => META_MBA_SPEC_COUNT[u.id] !== undefined
+import { frozenMbaSpecCount } from '@/lib/seo/spec-count-head-freeze'
 
 export type QId = 'Q1' | 'Q2' | 'Q3' | 'Q4' | 'Q5' | 'Q6' | 'Q7' | 'Q8' | 'Q9' | 'Q10' | 'X'
 
@@ -302,7 +303,8 @@ function q1(u: University, n: string): AnswerSection {
 
 function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
   const specs = specList(u)
-  const k = specs.length
+  // Sharda follows its head freeze (6, portal prints 7), C00 re-QA N2.
+  const k = frozenMbaSpecCount(u.id) ?? specs.length
   const fee = mbaFee(u)
   const om = new Set(opts.omit ?? [])
   const feeShortBare = !om.has('fee') && fee.kind !== 'none' ? formatExactFeeShort(fee) : null
@@ -337,7 +339,8 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
   const partial = isPartialSpecList(u)
   if (!om.has('specCount') && k > 0 && !partial) {
     if (k >= 10) pros.push(`For: ${k} specialisations, a wide choice.`)
-    else if (k <= 6) cons.push(`Against: ${k} specialisations, a narrow choice.`)
+    // k === 0: no specialisation list (Bharathidasan names none, C00). Say nothing rather than "0 specialisations".
+    else if (k >= 1 && k <= 6) cons.push(`Against: ${k} specialisations, a narrow choice.`)
   }
   // C01 QA F3: a hub with a feePlan prints that fee in its own table (the same
   // getFeePlans source FeePlanTable renders), so the con would contradict it.
@@ -349,7 +352,9 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
     ? (feeShort ? `Its published fee is ${feeShort}.` : '')
     : om.has('specCount')
     ? (feeShort ? `Its published fee is ${feeShort}.` : `Its specialisations are listed on its programme page.`)
-    : `It offers ${k} specialisations${feeShort ? ` for ${feeShort}` : ''}.`
+    : k === 0
+      ? `edifyedu.in holds no named specialisation for it${feeShort ? `, and its published fee is ${feeShort}` : ''}.`
+      : `It offers ${k} specialisations${feeShort ? ` for ${feeShort}` : ''}.`
   const placementBit = pf ? 'Its placement offer is support, not a published outcome for online graduates' : 'edifyedu.in has verified no placement outcome for online graduates'
   const lead = fitLead([debGap ? `The UGC-DEB register shows no 2026-27 online MBA entitlement for ${n}, so confirm the entitlement in writing before you weigh it.` : `The ${n} online MBA is worth it if you need a UGC-DEB entitled degree${naacBit}${mgt ? ` from a parent institution ranked ${mgt}` : ''}.`, offer, `${placementBit}, so judge it on cost, approvals and fit.`].filter(Boolean), ['The points below come from data edifyedu.in holds.', 'None of them comes from a student review.'])
   return {
