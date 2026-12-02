@@ -49,6 +49,16 @@ export const CONFIRMED_EXAM_MODE: Readonly<Record<string, University['examMode']
   // MATCH) reads "Online Examination" on https://dsuonline.com/online-mba/ and a
   // "Remote Proctored Online Examination" document on its mandatory disclosures.
   'dayananda-sagar-university-online': 'Online',
+  // MBA sweep C00 (2026-11-28). Yenepoya: the MBA FAQ "Can I take the
+  // examination from anywhere?" answers "Yes, online proctored examinations will
+  // be conducted" (audits/verify/yenepoya-university-online-mba-2026-11-28.md
+  // row 9, https://onlineyenepoya.com/programs/online-mba-finance). Integral:
+  // the FAQ says learners "give semestrial exams" online and an online programme
+  // is one where a learner gives exams virtually; no location or proctoring is
+  // stated, so Online only (audits/verify/integral-university-online-mba-2026-11-28.md
+  // row 7, https://iulonline.in/faqs).
+  'yenepoya-university-online': 'Online',
+  'integral-university-online': 'Online',
 }
 
 /**
@@ -98,6 +108,8 @@ export const CONFIRMED_FROM_HOME: ReadonlySet<string> = new Set([
   'sikkim-manipal-university-online',
   'parul-university-online',
   'uttaranchal-university-online',
+  // MBA sweep C00 (2026-11-28): "from anywhere", online proctored (sheet row 9).
+  'yenepoya-university-online',
 ])
 
 /**

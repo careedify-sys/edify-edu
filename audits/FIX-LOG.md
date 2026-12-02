@@ -1,5 +1,77 @@
 # Fix log
 
+## 2026-11-28 · C00: MBA facts from the 28 Nov verify sheets, 20 universities (branch fix/mba-facts-c00, not pushed)
+
+- **Why:** the 28 Nov MBA verify sheets (audits/verify/<id>-mba-2026-11-28.md) found eligibility rules, specialisations,
+  a ranking badge and two non-major fees that the official portals do not print. Only DIFFERS or MISSING rows backed by
+  a FOUND reading were applied. Nothing was derived, summed or multiplied.
+- **Rishi's major-university rule (28 Nov) applies:** for LPU, UPES, Parul, Amrita, MUJ, SMU, Chitkara, Sharda, NMIMS,
+  MAHE, KL, CU, Yenepoya and Manav Rachna no fee, EMI, feePlans, feeBreakdown, programFees, feeMin/feeMax or fee label
+  changed. Each difference is listed below under "Major-university fee differences (not applied)". Manav Rachna is not
+  noindexed for its missing DEB row; the doubt is Q-C00-1.
+- **Eligibility, as printed (lib/data.ts, eligibilityPct 0 where no percentage is published):** LPU (any discipline or
+  CS from ICSI), Mangalayatan, Chitkara (AIU equivalence for foreign degrees), Sharda, KL, CU (CA/ICWA graduates also
+  eligible), Integral, Manav Rachna (3-year degree). MAHE keeps 50% and now states that work experience is required and
+  that fresh graduates submit an SOP video. The page-content JSONs for Sharda, Chitkara, CU and MAHE and the LPU and
+  MAHE blog FAQ answers were brought into line, because they repeated the old 50% rule, and CU and Sharda carried a
+  "below 50%, ask about relaxation" sentence that the new rule makes meaningless.
+- **MAHE ranking badge removed:** rankingBadge 'NIRF #39 (Management)' is TAPMI's rank, not MAHE Online's. No NIRF
+  value was changed anywhere else. Q-C00-2.
+- **Specialisations removed (portal does not offer them), each retired URL 308s to the MBA hub:**
+  - Mangalayatan: the portal lists Marketing, Finance, HRM and Operations only. Analytics, Digital Marketing,
+    International Business and Supply Chain went (18 retired slugs incl. aliases).
+  - Sharda: Strategic Human Resource Management is not on the portal (1 slug). Blog lines that called Sharda "the
+    only one with Strategic HRM" were removed.
+  - Bharathidasan: the online MBA names no specialisation; Finance, HRM, Marketing, Operations and Systems are electives
+    in one MBA. specs is now [] (20 retired slugs). The blog line now says so and prints the portal total.
+  - CU: FinTech is a separate programme, not an MBA specialisation (2 slugs). CU's count went 26 to 25 in body copy
+    (blog.ts 5 places, pairs.ts 2 FAQ answers, mba-seo-overrides intro, Sharda JSON comparison line).
+  - Mechanism: lib/data/spec-slug-consolidation.json gains a "retired" map; getAllSpecsForProgram skips retired
+    manifest rows; lib/data/redirects.json gains 41 permanent redirects; spec-allowlist and valid-urls regenerated
+    (-7 sitemap URLs). Plain renames (MAHE, UPES, Sharda, Mangalayatan names) were NOT applied because they change spec
+    titles.
+- **Non-major fees applied (portal figures, verbatim, with feeVerifiedOn 2026-11-28):**
+  - Mangalayatan: Rs 67,000 total (all inclusive), annual instalment Rs 33,000, course fee Rs 15,000 and exam fee
+    Rs 1,500 per semester, Rs 1,000 registration. Source https://muonline.ac.in/courses/mba (Fee Structure tab).
+    Replaces the 60,000-2,00,000 placeholder. The hub title does not carry a fee (checked in the head diff).
+  - Bharathidasan: Rs 91,000 lump sum, Year 1 Rs 46,000, Year 2 Rs 45,000, semester rows, plus admission processing,
+    exam, mark statement and project fees as printed. Source https://www.bduedu.in/online-mba. Replaces the placeholder.
+  - Mirrors updated: lib/data-slim.ts and data/fees-hub-data.json.
+- **Non-major fees NOT applied:** Integral (portal Rs 67,500 total, Rs 17,000 per semester, https://iulonline.in/mba)
+  because the indexed hub and profile titles print Rs 1,10,000 and would change; MSU (portal Rs 42,500 year 1 and
+  Rs 40,000 year 2, no total, https://www.msuonline.in/mba-listing) because removing the Rs 80K raises the fee-baseline
+  gate and a per-year label would make the title fee-led. Q-C00-4.
+- **Exam mode:** Yenepoya added to CONFIRMED_EXAM_MODE ('Online') and CONFIRMED_FROM_HOME; Integral added to
+  CONFIRMED_EXAM_MODE ('Online'), both from their sheet's exam row.
+- **NAAC:** no grade changed. Sharda: the NAAC list prints A (CGPA 3.27), the site says A+; this is Q45, unchanged.
+  VTU holds B+: components/NaacGradeWarning.tsx now renders a callout-warning on MBA hub and spec pages for any
+  grade below B++ (only VTU today).
+- **Blocked:** VTU and KSOU portals are blocked by robots, so nothing else changed for them.
+- **Zero-specialisation copy:** with Bharathidasan at specs [] the hub said "It offers 0 specialisations", "Against: 0 specialisations, a narrow choice" and "0+ specialisations" in two JSON-LD descriptions, and the sticky nav linked a section that is not rendered. lib/answers/university-answers.ts now says edifyedu.in holds no named specialisation and skips the Against line at 0; components/SchemaBlock.tsx and app/universities/[id]/mba/page.tsx print "No named specialisations" at 0; components/UniProgramBody.tsx drops the nav item when no spec link renders. This touches any programme page with an empty specs list.
+- **Regenerated by the gates' own fix commands:** data/sitemap-lastmod.json (-2 retired URLs), lib/data/url-canonical-map.json (16 retired-slug entries), lib/data/valid-urls.json (-8 URLs incl. /programs/mba/strategic-human-resource-management, which now 308s to /programs/mba because no university lists it; it was noindex and not in the sitemap). updatedAt set to 2026-12-02 (commit date; check-blog-updated-at) on the 7 posts whose body changed: online-mba-hr-executives-india-2026, mahe-online-mba-review-2026, online-mba-lpu-review-2026, chandigarh-university-online-mba-review, mba-hr-management-online-india-2026, online-mba-tamil-nadu-2026, lpu-vs-chandigarh-university-online-mba-2026.
+- **Head diff (tip vs origin/main, 2,335 prerendered pages and 710 fetched URLs):** 0 title changes, 0 robots changes on pages that still return 200. Meta description changes (og and twitter follow), all spec counts: CU MBA hub 26+ to 25+, CU profile 33+ to 32+, Sharda MBA hub 6+ to 5+, Sharda profile 15+ to 14+, Mangalayatan MBA hub 8+ to 4+, Mangalayatan profile 18+ to 14+, Bharathidasan profile "7+ specialisations." to "Based in Tiruchirappalli.". Indexed pages now 308 to their MBA hub: CU fintech, Sharda strategic-human-resource-management, Mangalayatan business-analytics, digital-marketing, international-business and supply-chain-management, Bharathidasan hr-management; the other retired slugs were noindex or already redirects. Sitemap: 2,294 URLs, none retired. Hidden hubs: no robots change on any hub.
+
+### Major-university fee differences (not applied)
+
+All read 2026-11-28. Left as they are under Rishi's 28 Nov rule.
+
+| University | Our record | Portal prints | URL |
+|---|---|---|---|
+| LPU | emiFrom 6,708; 1,61,600 as semester-plan total | No-cost EMI from Rs 6,733; Rs 50,000 per sem, Rs 40,400 with grant, no Rs 1,61,600 printed; Rs 2,000 exam per sem included, Rs 1,000 registration excluded | https://www.lpuonline.com/online-mba-course |
+| UPES | emiFrom 7,292 | EMI from Rs 8,864 (most specs), Rs 9,773 (LSCM), Rs 10,909 (Oil and Gas, Power); no public total | https://upesonline.ac.in/online-mba-finance-management |
+| Parul | programFees 1,50,000; feeMin 40,000; emiFrom 1,667 | Lump sum Rs 1,25,000; EMI available, no figure | https://paruluniversity.online/postgraduate/online-mba-program/ |
+| Amrita | emiFrom 7,333 | Zero-cost EMI Rs 7,792; Rs 700 registration and Rs 2,750 exam per sem outside tuition; spec tiers Rs 1,96,000 to Rs 2,60,000 | https://onlineamrita.com/program/online-mba/ |
+| MUJ | feePlans EMI row 7,667 | EMI from Rs 6,517 only; Rs 7,667 not printed; annual Rs 92,000 or Rs 78,200 after 15% | https://www.onlinemanipal.com/online-mba-manipal-university-jaipur |
+| SMU | emiFrom 5,000; tagline "LOWEST FEES ... Rs 1.1L" | EMI from Rs 4,500; full Rs 1,20,000 or Rs 1,08,000 after 10%; annual Rs 60,000/54,000; semester Rs 30,000/27,000; Rs 500 application | https://www.onlinemanipal.com/online-mba-degree-dual-specialization-smu |
+| Chitkara | feeMax 2,00,000; emiFrom 8,333 | ACCA major Rs 3,00,000 (Rs 75,000 per sem); others Rs 2,00,000 (Rs 50,000 per sem); EMI from Rs 6,999 | https://www.chitkara.edu.in/online/online-mba-in-international-finance-accounting-with-acca/ |
+| Yenepoya | pd.fees 120K; feeMin/feeMax placeholder; emiFrom 2,500 | Total Rs 50,000 (Rs 25,000 a year); ACCA "Rs 50,000 + Rs 54000*"; Rs 1,500 registration; Rs 3,000 exam a year; EMI from Rs 3,210 | https://onlineyenepoya.com/programs/online-mba-finance |
+| NMIMS | feePlans totals 2,10,000 and 2,20,000; emiFrom 8,167 | Rs 1,05,000 a year or Rs 55,000 a semester, no totals printed; no EMI figure | https://online.nmims.edu/programs/hub/mba-online |
+| MAHE | full payment 2,92,000 only | Full Rs 2,92,000 or Rs 2,77,400 after 5%; annual Rs 1,46,000; semester Rs 73,000; Rs 1,500 application | https://www.onlinemanipal.com/online-mba-degree-working-professionals-mahe |
+| KL | 73,500 for every spec; emiFrom 3,063 | Data Science Rs 93,500; LSCM Rs 65,500; no EMI printed | https://kluonline.edu.in/online-mba-data-science ; https://kluonline.edu.in/online-mba-logistics-supply-chain-management |
+| CU | emiFrom 7,297 | No-cost EMI from Rs 8,167; Rs 1,000 registration; Rs 10,000 seat booking | https://www.cuonlineedu.in/mba ; https://www.onlinecu.in/online-mba.php |
+| Manav Rachna | pd.fees 160K; feeMin/feeMax placeholder; emiFrom 2,500 | Lump sum Rs 1,35,000; Rs 40,000 per sem; Rs 75,000 per year; EMI from Rs 7,500 | https://manavrachnaonline.com/online-mba/ |
+| Sharda | no foreign-national fee shown | Foreign nationals: total USD 2,400, USD 600 per sem, USD 1,200 per year | https://shardaonline.ai/programs/sharda/mba/ |
+
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
 
 - **Why:** OPERATING-PLAN B4 asks for total fee, eligibility and exam mode, each with its date, above the fold on the top 10

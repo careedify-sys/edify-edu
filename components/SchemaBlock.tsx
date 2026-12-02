@@ -56,7 +56,7 @@ export default function SchemaBlock({ u, pd, program, programSlug, spec, specSlu
     name: spec ? `${brand} Online ${program}: ${spec} Specialisation` : `${brand} Online ${program}`,
     description: spec
       ? `Online ${program} with ${spec} specialisation from ${brand}.${u.naac ? ` NAAC ${u.naac} accredited,` : ''} ${debApprovedSentence(u.id, 'UGC DEB approved.')} Admissions open for ${year}.`
-      : `${isOnDebRegister(u.id) ? 'UGC DEB approved ' : ''}Online ${program} from ${brand}.${isOnDebRegister(u.id) ? '' : ` ${debApprovedSentence(u.id)}`}${u.naac ? ` NAAC ${u.naac} accredited.` : ''} ${pd.specs?.length || 0}+ specialisations${getProgramSchemaFeeFragment(u, program as Program)}.`,
+      : `${isOnDebRegister(u.id) ? 'UGC DEB approved ' : ''}Online ${program} from ${brand}.${isOnDebRegister(u.id) ? '' : ` ${debApprovedSentence(u.id)}`}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}${pd.specs?.length ? ` ${pd.specs.length}+ specialisations` : ' No named specialisations'}${getProgramSchemaFeeFragment(u, program as Program)}.`,
     provider: {
       '@type': 'CollegeOrUniversity',
       name: u.name,
