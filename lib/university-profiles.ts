@@ -138,11 +138,18 @@ const RANK_CI_RE = /india[\s-]*today|institutions?[\s-]+of[\s-]+eminence|\bI[\s.
 // (QA reruns 4, 5 and 7; "form" added in rerun 7 for "Form no. 1 of the kit").
 const NO1_RE = /(?:\bNo\.?|\bno\.)\s?1(?:st)?\b(?![-:/])/g
 const NUMBERING_NOUN_BEFORE_RE = /\b(?:paper|module|unit|course|semester|sem|term|part|section|block|volume|assignment|lab|case[\s-]+study|form)\s+$/i
+// A dotless "no1" / "no 1" in any case is still a claim when an institution or
+// programme noun follows ("no1 university", "no 1 online university", "the
+// no1 choice"; QA rerun 7 follow-up). The numbering exemption applies here too,
+// so "module no 1 online university systems" passes.
+const NO1_NOUN_RE = /\bno\s?1\s+(?:online\s+)?(?:university|universities|institute|college|choice|brand|mba|programme|program|b-school)\b/gi
 function no1Claim(t: string): boolean {
-  NO1_RE.lastIndex = 0
-  let m: RegExpExecArray | null
-  while ((m = NO1_RE.exec(t))) {
-    if (!NUMBERING_NOUN_BEFORE_RE.test(t.slice(0, m.index))) return true
+  for (const re of [NO1_RE, NO1_NOUN_RE]) {
+    re.lastIndex = 0
+    let m: RegExpExecArray | null
+    while ((m = re.exec(t))) {
+      if (!NUMBERING_NOUN_BEFORE_RE.test(t.slice(0, m.index))) return true
+    }
   }
   return false
 }

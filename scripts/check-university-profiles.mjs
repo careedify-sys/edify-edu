@@ -515,6 +515,14 @@ function selfTest() {
     ['r7 4.6/5 Google reviews', 'fx', 'CATCH', '4.6/5 from Google reviews.'],
     ['r7 rated 4.8/5', 'fx', 'CATCH', 'Rated 4.8/5 by learners.'],
     ['r7 score of 9/10', 'fx', 'CATCH', 'Alumni give it a score of 9/10.'],
+    // QA rerun 7 follow-up: dotless "no1" + an institution noun is a claim.
+    ['r7b no1 university', 'fx', 'CATCH', 'Learners call it no1 university in Gujarat.'],
+    ['r7b no 1 online university', 'fx', 'CATCH', 'It is no 1 online university in the state.'],
+    ['r7b the no1 choice', 'fx', 'CATCH', 'It is the no1 choice for learners.'],
+    ['r7b NO1 MBA caps', 'fx', 'CATCH', 'NO1 MBA FOR WORKING PROFESSIONALS.'],
+    ['r7b ctl no 1-year exit', 'fx', 'PASS', 'The MBA has no 1-year exit option.'],
+    ['r7b ctl no 1:1 mentoring', 'fx', 'PASS', 'The programme offers no 1:1 mentoring.'],
+    ['r7b ctl module no 1 online university systems', 'fx', 'PASS', 'In the IT elective, module no 1 online university systems is optional.'],
   )
   for (const [name, kind, want, text] of r5) {
     const p = clone()

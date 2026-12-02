@@ -1,5 +1,18 @@
 # Fix log
 
+## 2026-12-02 · Profile enrichment QA rerun 7 follow-up: dotless "no1" + institution noun (branch feat/profile-enrichment, not pushed)
+
+- **Why:** rerun 7 made a lower-case "no 1" without a dot legal, so "the English word no" stops failing. That also let
+  through realistic claims such as "no1 university" and "no 1 online university". The coordinator accepted decisions
+  1 to 3 and asked for this rule.
+- **Gate:** no1Claim() now also runs the case-insensitive rule
+  `nos?1s+(?:onlines+)?(?:university|universities|institute|college|choice|brand|mba|programme|program|b-school)`.
+  The same numbering-noun exemption applies, so "module no 1 online university systems" passes. "no 1-year exit" and
+  "no 1:1 mentoring" still pass, because no noun follows the 1.
+- **Tests:** must fail: "no1 university", "no 1 online university", "the no1 choice", "NO1 MBA". Must pass: "no 1-year
+  exit", "no 1:1 mentoring", the lower-case module title. Self-test: 300 defects, 124 controls. 103 files clean. inj3 to
+  inj8 all 0 wrong.
+
 ## 2026-12-02 · Profile enrichment QA rerun 7: "no" + number is not "No. 1"; score wording (branch feat/profile-enrichment, not pushed)
 
 - **Why:** QA rerun 7 (audits/qa/2026-12-02-profile-enrichment-premerge-rerun7.md, sweep scratchpad/qape8/inj8.mts) failed
