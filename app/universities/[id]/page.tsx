@@ -122,10 +122,13 @@ export async function generateMetadata(
   const descProgStr = `${descProgs.slice(0, 3).join(', ')}${descProgs.length < liveProgs.length ? '. Its MBA is not confirmed as online' : ''}`
   let description = `${cleanName} online courses: ${descProgStr}.${hasFee ? ` ${feeStr} fees.` : ''}${descLead ? ` ${descLead}.` : ''}${descDeb ? ` ${descDeb}` : ''}${specStr}${cityStr} Check ${year} eligibility, syllabus & placement data free.`
   if (description.length < 150) {
+    // Hub facts QA R1 (2026-12-03): the DEB sentence stands where the old "UGC-DEB entitled"
+    // token stood (or after the grade that replaced it, Bennett), so a DEB-listed university
+    // keeps its one DEB statement.
     // Same guards as the primary description. A record with few programmes and
     // no city produces a short primary string and falls through to here, which
     // is how "fees 0K, NAAC  accredited" reached the meta tags.
-    description = `${cleanName} online courses ${year}: ${descProgStr}.${hasFee ? ` ${feeStr} fees.` : ''}${dNaac ? ` NAAC ${naacDatedShort(u.id, dNaac) ?? `${dNaac} accredited`}${nirfStr}.` : nirfLabel ? ` ${nirfLabel}.` : ''}${specStr}${cityStr} See verified fees, syllabus & honest placement data. Check eligibility free.`
+    description = `${cleanName} online courses ${year}: ${descProgStr}.${hasFee ? ` ${feeStr} fees.` : ''}${dNaac ? ` NAAC ${naacDatedShort(u.id, dNaac) ?? `${dNaac} accredited`}${nirfStr}.` : nirfLabel ? ` ${nirfLabel}.` : ''}${descDeb ? ` ${descDeb}` : ''}${specStr}${cityStr} See verified fees, syllabus & honest placement data. Check eligibility free.`
   }
 
   const keywords = [

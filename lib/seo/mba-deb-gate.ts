@@ -58,13 +58,37 @@ export const MBA_NOT_DEB_ENTITLED: Readonly<Record<string, MbaDebGap>> = {
   },
 }
 
+/**
+ * The same register gap, copy only: body, schema prose and meta descriptions drop
+ * the approval claim and print the gap, but robots and the sitemap are untouched
+ * (isMbaDebGated reads MBA_NOT_DEB_ENTITLED alone). For a major whose pages were
+ * kept indexed (C04-Q1). Hub facts QA, 2026-12-03, under Rishi's 2 Dec rule that
+ * unsourced claims leave descriptions and body: the register
+ * (deb.ugc.ac.in/Home/HEI_Prog_List, read 2026-12-02) lists O.P. Jindal Global's
+ * MBA only in 2021-22 (row 1963, MASTER OF BUSINESS ADMINISTRATION-GENERAL, Online
+ * (Entitled)); its last row of any kind is 2022-23 (rows 53, 1384). Titles unchanged.
+ */
+export const MBA_DEB_GAP_COPY_ONLY: Readonly<Record<string, MbaDebGap>> = {
+  'op-jindal-global-university-online': {
+    warning:
+      'The UGC-DEB register lists an O.P. Jindal Global online MBA only for 2021-22 and has no entry for it from 2022-23 to 2026-27. Confirm the current entitlement before you apply.',
+    // No "O.P." here: clampDescription cuts at the last full stop, and "O.P." left "has no O.P.".
+    schemaSentence: 'The UGC-DEB register has no Jindal Global online MBA entry after 2021-22.',
+    checkedOn: '2026-12-02',
+    sheet: 'audits/verify/op-jindal-global-university-online-mba-2026-11-28.md',
+  },
+}
+
 /** The gap for this university's MBA, or null. Other programmes are never gated here. */
 export function mbaDebGap(uniId: string | undefined, program: string = 'MBA'): MbaDebGap | null {
   if (!uniId || program.toUpperCase() !== 'MBA') return null
-  return Object.prototype.hasOwnProperty.call(MBA_NOT_DEB_ENTITLED, uniId) ? MBA_NOT_DEB_ENTITLED[uniId] : null
+  if (Object.prototype.hasOwnProperty.call(MBA_NOT_DEB_ENTITLED, uniId)) return MBA_NOT_DEB_ENTITLED[uniId]
+  return Object.prototype.hasOwnProperty.call(MBA_DEB_GAP_COPY_ONLY, uniId) ? MBA_DEB_GAP_COPY_ONLY[uniId] : null
 }
 
-export const isMbaDebGated = (uniId: string | undefined, program: string = 'MBA') => mbaDebGap(uniId, program) !== null
+/** Noindex gate: MBA_NOT_DEB_ENTITLED only (copy-only gaps stay indexable). */
+export const isMbaDebGated = (uniId: string | undefined, program: string = 'MBA') =>
+  !!uniId && program.toUpperCase() === 'MBA' && Object.prototype.hasOwnProperty.call(MBA_NOT_DEB_ENTITLED, uniId)
 
 /**
  * The gap in the shape of lib/seo/deb-basis.ts DebBasis, so body templates

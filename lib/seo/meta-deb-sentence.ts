@@ -33,20 +33,8 @@ export function mbaSpecMetaDebSentence(uniId: string): string {
   return mbaModeUnconfirmed(uniId) ? 'Online delivery not confirmed.' : mbaMetaDebSentence(uniId)
 }
 
-/**
- * Universities with no UGC-DEB register row for the current sessions, kept out of the
- * MBA DEB gate on purpose (a major: C04-Q1 left its pages indexed). Hub facts QA F2,
- * 2026-12-02: the register (deb.ugc.ac.in/Home/HEI_Prog_List, read 2026-12-02) lists
- * O.P. Jindal Global only for 2021-22 (row 1963, MBA) and 2022-23 (row 53, BBA), so its
- * profile meta makes no approval claim. Body copy and hub heads are unchanged (FIX-LOG).
- */
-const PROFILE_META_NO_CURRENT_DEB_ROW: ReadonlySet<string> = new Set([
-  'op-jindal-global-university-online',
-])
-
 /** Closing approval sentence for a university profile meta (MBA gaps only; other programmes unchanged). Empty when no claim can be made. */
 export function profileMetaDebSentence(uniId: string): string {
-  if (PROFILE_META_NO_CURRENT_DEB_ROW.has(uniId)) return ''
   const gap = mbaDebGap(uniId, 'MBA')
   return gap ? gap.schemaSentence : debApprovedSentence(uniId)
 }

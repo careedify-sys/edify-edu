@@ -77,6 +77,12 @@ Why: none of these 17 universities publishes a programme total. Clearing our fig
 - **F5, badges:** the profile badge now reads bodyDebBasis(id, 'MBA'), so Madurai Kamaraj and University of Mumbai profiles also show the red "online MBA not confirmed" badge, as DBAOU and Devi Ahilya do. Why: both are in lib/data/mode-unverified-programmes.json (MKU's MBA is ODL only, register 2026-27 row 12006; Mumbai has no MBA in any mode) and their /mba hubs already say so.
 - **Fintech floor basis:** the 7 rests on CU's separate online MBA FinTech (https://www.onlinecu.in/online-mba-fintech.php, read 2026-12-02), now cited in the code comment.
 
+### QA re-run fixes (audits/qa/2026-12-02-hub-facts-premerge-rerun.md, 2026-12-03) and merge of integ (FAQ-filter fix cffebb90)
+
+- **R1, 10 profile metas lost their only DEB statement:** Atlas, Bennett, BML Munjal, Mohan Babu, Sandip, Saveetha, Sri Siddhartha, Srinivas, St Aloysius and Calicut. Why: once F2 removed the "UGC-DEB Entitled" token, their primary meta fell under 150 characters and switched to the short fallback, which printed no DEB sentence. All 10 are DEB-listed. What: the fallback in app/universities/[id]/page.tsx prints the DEB sentence (profileMetaDebSentence) after the grade or rank, where the old token stood. Side effect, intended: every profile meta that reaches the fallback now carries its DEB sentence, so Alagappa, Assam Down Town, GTU and Guru Kashi gain "UGC-DEB approved." too (none is in a DEB or mode gate; GTU's online MBA is register row 12324). O.P. Jindal's spec metas end at "admission 2026.": the gap sentence does not fit the 160-character clamp, so the claim leaves with no caveat in its place (the hub and profile metas carry it).
+- **O.P. Jindal "UGC-DEB approved", hub, spec, profile and body:** Why: the register (https://deb.ugc.ac.in/Home/HEI_Prog_List, read 2026-12-02) lists its MBA only in 2021-22 (row 1963, MASTER OF BUSINESS ADMINISTRATION-GENERAL); its last row of any kind is 2022-23 (rows 53 BBA, 1384 MA Public Policy). Under Rishi's 2 Dec rule the claim leaves descriptions and body. What: new MBA_DEB_GAP_COPY_ONLY in lib/seo/mba-deb-gate.ts. mbaDebGap reads it, so every body, schema-prose and meta path that already handles the Madras, Alva's and Shiv Nadar gap prints the O.P. Jindal gap ("The UGC-DEB register has no Jindal Global online MBA entry after 2021-22."; no "O.P." because the clamp cuts at its full stop). isMbaDebGated reads MBA_NOT_DEB_ENTITLED only, so robots and the sitemap are unchanged and the pages stay indexed. No title, no fee, no IoE basis. The round-1 PROFILE_META_NO_CURRENT_DEB_ROW set is retired: the profile meta now carries the gap sentence.
+- **Devi Ahilya profile meta:** the pin dropped "UGC-DEB approved" with the MBA, but its MA is on the register online for 2026-27 (rows 12476 MA Economics, 12477 MA Sociology). The c04 pin now says "UGC-DEB lists its online MA for 2026-27; its MBA is not confirmed as online." Title unchanged; "14+ specialisations" and the closing CTA left the pin to make room.
+
 #### Held titles: known stale, title freeze
 
 Rishi's 2 Dec rule: no new questions. These indexed titles print a figure or claim this branch proved wrong; the freeze holds them and the bodies, metas and schema carry the sourced value. Nothing here is decided; it waits for a title-freeze review.
@@ -90,6 +96,26 @@ Rishi's 2 Dec rule: no new questions. These indexed titles print a figure or cla
 | /universities/op-jindal-global-university-online (profile) | NAAC A | no NAAC grade on record | OP Jindal sheet (no NAAC row); https://jgu.edu.in/rankings-and-recognitions, 2026-12-02 |
 
 Also open: Supabase needs Bennett University NAAC A+ (cycle 1, CGPA 3.48, declared 23-01-2025) and Silver Oak University NAAC A (cycle 1, CGPA 3.18, declared 06-06-2025), from NAAC's list as on 14-08-2025 (audits/naac-audit-2026-11-19.md rows 135, 138). lib/data.ts has both; this session had no Supabase write access.
+
+## 2026-12-02 · FAQ filter B1: a declined split could drop a fact (branch fix/faq-filter-b1 from integ 9042c4d7, local only, not pushed)
+
+- **Why:** QA of the hub template follow-up (audits/qa/2026-12-02-hub-template-followup-premerge.md, advisory B1)
+  showed that the A2 entry below was wrong to say "Not splitting can only keep an item, never drop one." The
+  deferral patterns are anchored at the start only. When the abbreviation-safe splitter declines a split after
+  "Pvt. Ltd.", "Category A." or "etc.", the next sentence is glued onto the deferral, the merged sentence still
+  matches, and the whole item is dropped, fact included. Example: "Our counsellor can confirm placement support with
+  partner XYZ Pvt. Ltd. The programme runs for 2 years." No rendered hub hit this, but the self-test had no control
+  for that direction, so a future fee or DEB sentence could have vanished silently.
+- **Fix (lib/answers/faq-filters.ts):** a sentence now counts as a deferral only when it is a PURE deferral. Every
+  sentence the safe split kept whole is re-read with a plain split at each ". ", and the item is kept when any later
+  piece carries a fact: a digit, Rs or ₹, UGC/DEB/NAAC/NIRF/AICTE, or a finite verb (a clause of its own). A name tail
+  such as "Abdur Rahman for this programme." has none of these, so the 8 A2 drops still drop. The code comment that
+  repeated the false claim is corrected.
+- **Test:** scripts/check-faq-filters.mts gains 3 MUST_KEEP controls, the QA B1 probe cases. Against the 9042c4d7
+  filter it fails 3 of 3 ("answer with a fact dropped"); with the fix it passes, 8 dropped and 6 kept. The QA probe
+  (qf/split-probe.mts) now reports 0 misses of 8.
+- **Scope:** no content, fee, title or data file touched. Expected and checked: 0 head changes and 0 FAQ count
+  changes per hub against the 9042c4d7 build.
 
 ## 2026-12-02 · Hub template follow-up: QA advisories A1-A5 (branch fix/hub-template-followup from integ 5864faed, local only, not pushed)
 
