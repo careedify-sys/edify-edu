@@ -14,12 +14,16 @@ interface Props {
   // Render "[text](/path)" as links and strip it from the schema. Opt-in: some
   // page-content JSON already carries that markup and prints it as-is.
   linkMarkup?: boolean
+  // Questions shown on the page but left out of FAQPage (an author's first-hand
+  // anecdote is not a published answer about the university).
+  schemaOmit?: string[]
 }
 
-export default function FAQBlock({ faqs, title = 'Frequently Asked Questions', linkMarkup = false }: Props) {
+export default function FAQBlock({ faqs, title = 'Frequently Asked Questions', linkMarkup = false, schemaOmit }: Props) {
   const [open, setOpen] = useState<number | null>(0)
 
-  const validFaqs = faqs.filter(f => f.q?.trim() && f.a?.trim())
+  const omit = new Set(schemaOmit ?? [])
+  const validFaqs = faqs.filter(f => f.q?.trim() && f.a?.trim() && !omit.has(f.q))
   const faqSchema = validFaqs.length > 0 ? {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',

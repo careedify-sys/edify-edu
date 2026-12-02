@@ -167,6 +167,7 @@ export default function StickyLeadCard({ universityName, universityId, defaultPr
           <select
             id={`${uid}-state`}
             name="state"
+            aria-label="Your state"
             autoComplete="address-level1"
             value={state}
             onChange={e => setState(e.target.value)}
@@ -183,6 +184,7 @@ export default function StickyLeadCard({ universityName, universityId, defaultPr
         <select
           id={`${uid}-program`}
           name="program"
+          aria-label="Programme of interest"
           value={program}
           onChange={e => setProgram(e.target.value)}
           className="w-full px-3 py-2.5 text-sm border border-slate-200 rounded-lg focus:outline-none focus:border-amber-400 bg-white text-slate-700"
@@ -233,7 +235,7 @@ export default function StickyLeadCard({ universityName, universityId, defaultPr
         </button>
       </form>
 
-      <p className="text-[10px] text-slate-400 mt-3 text-center leading-relaxed">
+      <p className="text-[10px] text-slate-500 mt-3 text-center leading-relaxed">
         By submitting, you agree to receive a counsellor call within 24 hours. edifyedu.in never sells your data.
       </p>
     </div>

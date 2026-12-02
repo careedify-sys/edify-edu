@@ -24,6 +24,7 @@ import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/li
 import { formatUniversityDisplayName } from '@/lib/format'
 import { BBA_HEAD_FROZEN_FEELESS } from '@/lib/seo/bba-fee-title-freeze'
 import { durationYears as parseDurationYears } from '@/lib/seo/duration'
+import { bodyDebBasis } from '@/lib/seo/deb-basis'
 
 export async function generateStaticParams() {
   return UNIVERSITIES.filter(u => u.programs.includes('BBA')).map(u => ({ id: u.id }))
@@ -54,7 +55,7 @@ export async function generateMetadata(
   // abbreviated pd.fees ("₹1.61L" for a ₹1,61,600 fee).
   // Head freeze for two corrected fees: see lib/seo/bba-fee-title-freeze.ts.
   const feeTok = BBA_HEAD_FROZEN_FEELESS.has(u.id) ? null : formatExactFeeShort(getExactFee(u, 'BBA'))
-  const specCount = pd?.specs?.length || 4
+  const specCount = pd?.specs?.length || 0
   const nirfLabel = nirfForProgramme(u, 'BBA')
   const nirfStr = nirfLabel ? `, ${nirfLabel}` : ''
   const title = feeTok
@@ -64,9 +65,18 @@ export async function generateMetadata(
         feeTok,
       )
     : clampTitle(`${titleName} ${onlinePrefix(u.id)}BBA ${year}: ${naacPhrase(u.naac, "UGC-DEB Entitled")} [Review] | edifyedu.in`)
+  // Hub template audit (2026-12-02). No invented count: a hub with no
+  // specialisation list prints none (was a hardcoded fallback). The DEB
+  // sentence follows the body's gate (bodyDebBasis). "Fee structure verified by
+  // our counsellor" claimed a verification no record backs: it goes where the
+  // body prints a fee and reads "Fee on request from our counsellor." where it
+  // prints none. Titles are untouched (Rishi, 2 Dec 2026: a false claim may
+  // leave a description; titles stay frozen).
+  const debTail = bodyDebBasis(u.id, 'BBA')?.metaSentence ?? 'UGC-DEB approved 3-year degree.'
+  const bodyPrintsFee = !!formatExactFeeShort(getExactFee(uReal, 'BBA'))
   const baseDescription = feeTok
-    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}BBA ${year}: ${feeTok} fees, ${specCount}+ specialisations${naacSegment(u.naac)}${nirfStr}. UGC-DEB approved 3-year degree.`)
-    : clampDescription(`${titleName} ${onlinePrefix(u.id)}BBA ${year}: ${specCount}+ specialisations${naacSegment(u.naac)}${nirfStr}. Fee structure verified by our counsellor. UGC-DEB approved 3-year degree.`)
+    ? clampDescription(`${titleName} ${onlinePrefix(u.id)}BBA ${year}: ${feeTok} fees${specCount > 0 ? `, ${specCount}+ specialisations` : ''}${naacSegment(u.naac)}${nirfStr}. ${debTail}`)
+    : clampDescription(`${titleName} ${onlinePrefix(u.id)}BBA ${year}${specCount > 0 ? `: ${specCount}+ specialisations` : ''}${naacSegment(u.naac)}${nirfStr}.${bodyPrintsFee ? '' : ' Fee on request from our counsellor.'} ${debTail}`)
 
   const keywords = [
     `${u.name} online BBA fees`,
@@ -127,26 +137,16 @@ function BBAProgramSchema({
 
   if (kw) programSchema.keywords = kw
 
-  const breadcrumbSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: baseUrl },
-      { '@type': 'ListItem', position: 2, name: 'Universities', item: `${baseUrl}/universities` },
-      { '@type': 'ListItem', position: 3, name: u.name, item: `${baseUrl}/universities/${u.id}` },
-      { '@type': 'ListItem', position: 4, name: 'Online BBA', item: pageUrl },
-    ],
-  }
+  // BreadcrumbList comes from components/SchemaBlock.tsx (rendered by
+  // UniProgramBody). A second copy here gave every hub two identical
+  // BreadcrumbList blocks (hub template audit 2026-12-02, P1-2).
+
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(programSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
     </>
   )

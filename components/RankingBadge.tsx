@@ -22,7 +22,7 @@ export default function RankingBadge({ u }: Props) {
   // NAAC
   if (u.naac) {
     const naacColor = u.naac === 'A++' ? 'bg-green-50 text-green-700 border-green-200'
-      : u.naac === 'A+' ? 'bg-green-50 text-green-600 border-green-200'
+      : u.naac === 'A+' ? 'bg-green-50 text-green-700 border-green-200'
       : 'bg-slate-50 text-slate-600 border-slate-200'
     badges.push({ label: `NAAC ${u.naac}`, color: naacColor })
   }

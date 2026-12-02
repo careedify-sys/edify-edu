@@ -436,7 +436,7 @@ export default function CouponCard({ coupon, universityId, program, universityNa
           View Coupon →
         </button>
 
-        <p style={{ fontSize: 11, color: '#94a3b8', textAlign: 'center', marginTop: 8 }}>
+        <p style={{ fontSize: 11, color: '#64748b', textAlign: 'center', marginTop: 8 }}>
           Fill a short form to reveal your coupon
         </p>
       </div>

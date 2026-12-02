@@ -22,6 +22,7 @@ import { resolveProgramme } from '@/lib/seo/resolve-programme'
 import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/display-guards'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { durationYears as parseDurationYears } from '@/lib/seo/duration'
+import { bodyDebBasis } from '@/lib/seo/deb-basis'
 
 // Static Params (SSG). Pre-render top university+program combinations only.
 // Others are served via ISR (dynamicParams = true) on first request, then cached.
@@ -88,11 +89,21 @@ export async function generateMetadata(
         feeTok,
       )
     : clampTitle(`${titleName} Online ${program} ${year}: ${naacPhrase(u.naac, "UGC-DEB Entitled")} [Review] | edifyedu.in`)
+  // Hub template audit (2026-12-02). No invented count: a hub with no
+  // specialisation list prints none (was a hardcoded fallback). The DEB
+  // sentence follows the body's gate (bodyDebBasis). "Fee structure verified by
+  // our counsellor" claimed a verification no record backs: it goes where the
+  // body prints a fee and reads "Fee on request from our counsellor." where it
+  // prints none. Titles are untouched (Rishi, 2 Dec 2026: a false claim may
+  // leave a description; titles stay frozen).
+  const debTail = bodyDebBasis(u.id, program)?.metaSentence ?? 'UGC-DEB approved.'
+  const bodyPrintsFee = !!formatExactFeeShort(getExactFee(uReal, program))
+  const specSeg = specCount > 0 ? `, ${specCount}+ specialisations` : ''
   let description = feeTok
-    ? `${titleName} Online ${program} ${year}: ${feeTok} fees, ${specCount}+ specialisations${naacSegment(u.naac)}${nirfStr}. UGC-DEB approved. See honest review and syllabus.`
-    : `${titleName} Online ${program} ${year}: ${specCount}+ specialisations${naacSegment(u.naac)}${nirfStr}. Fee structure verified by our counsellor. UGC-DEB approved.`
+    ? `${titleName} Online ${program} ${year}: ${feeTok} fees${specSeg}${naacSegment(u.naac)}${nirfStr}. ${debTail} See honest review and syllabus.`
+    : `${titleName} Online ${program} ${year}${specCount > 0 ? `: ${specCount}+ specialisations` : ''}${naacSegment(u.naac)}${nirfStr}.${bodyPrintsFee ? '' : ' Fee on request from our counsellor.'} ${debTail}`
   if (feeTok && description.length < 150) {
-    description = `${titleName} Online ${program} ${year}: ${feeTok} fees, ${specCount}+ specs${naacSegment(u.naac)}${nirfStr}. UGC-DEB approved. Check verified syllabus, placement data and honest review free at edifyedu.in.`
+    description = `${titleName} Online ${program} ${year}: ${feeTok} fees${specCount > 0 ? `, ${specCount}+ specs` : ''}${naacSegment(u.naac)}${nirfStr}. ${debTail} Check verified syllabus, placement data and honest review free at edifyedu.in.`
   }
   description = clampDescription(description)
 
@@ -171,26 +182,16 @@ function ProgramSchema({
 
   if (kw) programSchema.keywords = kw
 
-  const breadcrumbSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: baseUrl },
-      { '@type': 'ListItem', position: 2, name: 'Universities', item: `${baseUrl}/universities` },
-      { '@type': 'ListItem', position: 3, name: u.name, item: `${baseUrl}/universities/${u.id}` },
-      { '@type': 'ListItem', position: 4, name: `Online ${program}`, item: pageUrl },
-    ],
-  }
+  // BreadcrumbList comes from components/SchemaBlock.tsx (rendered by
+  // UniProgramBody). A second copy here gave every hub two identical
+  // BreadcrumbList blocks (hub template audit 2026-12-02, P1-2).
+
 
   return (
     <>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(programSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
     </>
   )

@@ -1,5 +1,67 @@
 # Fix log
 
+## 2026-12-02 · Hub template fixes from the SEO, GEO and Lighthouse hub audits (branch fix/hub-template-audit, local only, not pushed)
+
+- **Why:** three audits of the integ hub build (audits/seo-hub-technical-2026-12-02.md, audits/geo-hub-citability-2026-12-02.md,
+  audits/lighthouse-hub-2026-12-02.md) found template defects that put wrong or duplicated claims into structured data
+  and meta descriptions. No fee, title, specialisation count or NIRF value changed. Head diff against log17
+  (qafinal/heads-plural.json): 2,265 pages, 0 title changes, 0 robots changes, 170 description changes (listed below).
+- **DECISION (Rishi, 2 Dec 2026):** removing a false claim from a meta description is allowed; only titles are frozen.
+  This answers Q-IF4 (DBAOU, Devi Ahilya) and covers Shiv Nadar. Marked answered in QUESTIONS-FOR-RISHI.md.
+- **What, and why each:**
+  - Video (P0-2): every mapped video is an MBA review keyed by university id, so "Watch: Our Amity Online MBA Video
+    Review" and its VideoObject printed on 12 BBA/BCA/MCA hubs. UniProgramBody renders it only when program is MBA.
+  - BreadcrumbList (P1-2): the MBA, BBA, BCA, MCA and generic programme routes each emitted their own breadcrumb as
+    well as SchemaBlock's, so 316 hubs carried two. The route copies are gone; SchemaBlock's (which handles the
+    "Online" naming) stays. Every rendered hub now has exactly one.
+  - /universities JSON-LD (P1-3): the 142-item ItemList and the /universities WebPage (speakable h1,h2) lived in
+    app/universities/layout.tsx and wrapped every hub and profile. Moved into app/universities/page.tsx.
+  - Invented count (P1 GEO 1c): the MBA `|| 5` was already gone at 049ab928. BBA/BCA kept `|| 4` and MCA `|| 3`; now
+    0, and the clause is omitted with no list. No hub currently has an empty list, so no description moved.
+  - Counsellor-only FAQ (P1-5): lib/answers/faq-filters.ts isCounsellorOnlyAnswer drops an item only when every
+    sentence is a counsellor deferral or a "no verified EMI figure" line. Gone from 229 hubs' visible FAQ and FAQPage
+    (working full-time, placement support, EMI with no figure, exam mode with no record). The fee answer that says
+    the fee is not published stays: it is a status, not a deferral.
+  - FAQ repeating QuickAnswers (P1-1): hub-answers.ts no longer appends each section's faq (the section already
+    renders the question as an H2 with the same lead, so CUTN's "worth it" paragraph printed twice), and
+    UniProgramBody drops a FAQ item whose question topic (faqTopic) a QuickAnswers H2 already answers. 0 hubs now
+    repeat a question H2 in their FAQ. CUTN's FAQ is now one item; the rest live in the H2 sections.
+  - First-person anecdote: Amity's "I have not seen a single student I enrolled ..." answers were in FAQPage. They
+    stay visible word for word; FAQBlock's new schemaOmit keeps any first-person answer out of FAQPage.
+  - Meta descriptions (GEO 2, P0-3): debApprovedSentence takes a programme and then follows bodyDebBasis, the gate
+    the hero and body use. "Fee structure verified by our counsellor" claimed a verification nothing records: dropped
+    where the body prints a fee (9 hubs, incl. CUTN), "Fee on request from our counsellor." elsewhere. The same line in
+    FeeBreakdown's no-fee box now reads the same. On the MBA hub the DEB sentence comes before the fee line, so a
+    long meta loses the fee line, not the gate.
+  - clampDescription cut at the dot inside "edifyedu.in" ("... NAAC A+. edifyedu."). It now cuts only at . ! ? followed
+    by a space or the end. No other description in the build changed because of this.
+  - Course/EOP on gated hubs (P0-3): an Offer with no price no longer carries priceCurrency and InStock (184 hubs had
+    it). Course (SchemaBlock) and EOP (MBA route) are off on MBA DEB-gated hubs (Shiv Nadar, GTU, Madras, Alva's),
+    as the body and robots already were.
+  - Accessibility (Lighthouse): mobile menu button aria-label and aria-expanded; aria-label on the lead card's state
+    and programme selects; SpecializationGrid and lead-card small text slate-400 to slate-500; hub breadcrumb label
+    #F4A024 to navy #0f172a; top bar rgba(255,255,255,0.4) to 0.7; NAAC A+ badge green-600 to green-700; CouponCard
+    footnote #94a3b8 to #64748b.
+  - llms.txt: the H1 was already there. Lighthouse's real failure was "no links": entries were "label: url" lines.
+    The generator now writes "[label](url)"; same URLs, none added, no hub URLs.
+  - Em dash: ComparisonTable printed '\u2014' for a peer with no NAAC grade (MUJ MCA and 80 more hubs). Now "Not
+    listed". 0 em dashes left in rendered hub bodies. No DY Patil page was edited by hand.
+- **Description changes (170):** 143 "Fee structure verified by our counsellor." to "Fee on request from our counsellor."
+  (51 MBA hubs also reorder it after the DEB sentence); 9 drop it because the body prints a fee (Amrita BBA, Assam Don
+  Bosco, Atlas, CUTN, DBRAU, Mahatma Gandhi, MAHE BBA, Shivaji, SRHU MBA); 18 lose "UGC-DEB approved." on gated MBA
+  pages: hubs Shiv Nadar, Madras, GTU, Alva's (now the register sentence), DBAOU and Devi Ahilya ("edifyedu.in cannot
+  confirm that this MBA is offered online."), and 12 of their specialisation pages (sentence dropped by the length
+  clamp, nothing added).
+- **Not done:** Course and EOP duplicate offer (P1-2 optional), Amity premium-track card fees (P1-4, Rishi's fees),
+  CUTN 1 vs 4 specialisations (P0-1, fact-checker), LastUpdatedStamp (Rishi), repeated in-body links (P2-1), footer
+  headings (P2-6), other contrast nodes (amber CTA button, red-500 flag labels, footer white/25). Gated MBA
+  specialisation TITLES that fall back to "UGC-DEB Approved" when no fee is shown are frozen and untouched.
+
+## 2026-12-02 · Hub answer "1 specialisation" plural (049ab928, integ/2026-11-28, local only, not pushed)
+
+- **Why:** the worth-it lead and the narrow-choice con printed "1 specialisations" on 21 integ MBA hubs. **What:**
+  lib/answers/university-answers.ts pluralises on k. QA PASS: audits/qa/2026-12-02-spec-plural.md.
+
 ## 2026-12-02 · Integ final QA fixes: unsourced fee template lines, Hindustan internal notes (branch fix/integ-final-qa, local only, not pushed)
 
 - **Why:** the final integ QA (audits/qa/2026-12-02-integ-final.md) failed F1. C05 gave CUTN, Dr BR Ambedkar,

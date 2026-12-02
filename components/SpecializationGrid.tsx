@@ -40,7 +40,7 @@ export default function SpecializationGrid({ specs, universityId, programSlug, p
                 <div className="text-sm font-bold text-slate-800 group-hover:text-amber-600 transition-colors leading-snug">
                   {name}
                 </div>
-                <div className="text-xs text-slate-400 mt-0.5">
+                <div className="text-xs text-slate-500 mt-0.5">
                   {program} · {duration || '2 Yrs'} · {fees || 'See fees'}
                 </div>
               </div>
