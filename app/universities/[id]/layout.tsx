@@ -1,3 +1,4 @@
+import { headView } from '@/lib/seo/c05-head-freeze'
 import type { Metadata } from 'next'
 import { getUniversityById, type Program } from '@/lib/data'
 import { getExactFee, formatExactFeeShort } from '@/lib/fees'
@@ -193,7 +194,9 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: { params: { id: string } }): Promise<Metadata> {
-  const u = getUniversityById(params.id)
+  const uReal = getUniversityById(params.id)
+  // Head reads the pre-c05 NAAC, city and MBA fee (lib/seo/c05-head-freeze.ts); robots read the real record.
+  const u = headView(uReal)
   if (!u) return { title: 'University Not Found' }
 
   const seoName = getSeoName(u.id, u.name)

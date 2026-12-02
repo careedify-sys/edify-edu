@@ -1,9 +1,9 @@
 {
   "note": "Fee ranges claimed identically by two or more universities. A range is two numbers; identical independent authorship is not plausible, so these are treated as bulk-authored placeholders and suppressed by lib/fees.ts rule 4d. Regenerate with scripts/build-placeholder-fee-ranges.mjs. Single values are deliberately excluded, see that script for why.",
-  "generatedAt": "2026-11-27",
+  "generatedAt": "2026-12-02",
   "minUniversities": 2,
   "rangeCount": 20,
-  "affectedRows": 77,
+  "affectedRows": 76,
   "ranges": [
     {
       "min": 48000,
@@ -183,18 +183,6 @@
       ]
     },
     {
-      "min": 60000,
-      "max": 150000,
-      "universities": [
-        "guru-jambheshwar-university-online",
-        "iiit-bangalore-online",
-        "sage-university-online"
-      ],
-      "programmes": [
-        "MBA"
-      ]
-    },
-    {
       "min": 33000,
       "max": 82000,
       "universities": [
@@ -214,6 +202,17 @@
       ],
       "programmes": [
         "BA"
+      ]
+    },
+    {
+      "min": 60000,
+      "max": 150000,
+      "universities": [
+        "guru-jambheshwar-university-online",
+        "iiit-bangalore-online"
+      ],
+      "programmes": [
+        "MBA"
       ]
     },
     {

@@ -18,6 +18,7 @@
 //
 // Diagnosis: audits/gsc-diagnosis-2026-09-13.md
 import type { Metadata } from 'next'
+import { headMbaSpecs } from '@/lib/seo/c05-head-freeze'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ChevronRight } from 'lucide-react'
@@ -301,7 +302,8 @@ export async function generateMetadata(
   if (!def) return { title: 'Not Found' }
 
   const uniCount = UNIS_SLIM.filter(u =>
-    u.programs.includes('MBA') && (u as any).mbaSpecs?.some((s: string) => def.specVariantMatch(s))
+    // c05 head freeze: count Sage's pre-c05 spec list in the head (lib/seo/c05-head-freeze.ts).
+    u.programs.includes('MBA') && headMbaSpecs(u.id, (u as any).mbaSpecs)?.some((s: string) => def.specVariantMatch(s))
   ).length
 
   // Longest form that fits 60 chars; long spec names ran to 81 with the brand suffix.

@@ -1,5 +1,6 @@
 // app/universities/[id]/mba/[spec]/page.tsx
 // University MBA Specialization Page - e.g., /universities/amity-university-online/mba/marketing
+import { headView } from '@/lib/seo/c05-head-freeze'
 import { notFound, redirect } from 'next/navigation'
 import type { Metadata } from 'next'
 import { getUniversityById } from '@/lib/data'
@@ -25,7 +26,9 @@ export async function generateMetadata(
   { params }: { params: Promise<{ id: string; spec: string }> }
 ): Promise<Metadata> {
   const { id, spec: specSlug } = await params
-  const u = getUniversityById(id)
+  const uReal = getUniversityById(id)
+  // Head reads the pre-c05 NAAC, city and MBA fee (lib/seo/c05-head-freeze.ts); robots read the real record.
+  const u = headView(uReal)
   // Soft-404 fix (2026-08-29): notFound() here, not a noindex title. This route
   // sits under app/universities/[id]/loading.tsx, so by the time the page
   // component runs Next has already flushed the streaming shell with a 200 and

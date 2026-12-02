@@ -162,6 +162,12 @@ const nextConfig = {
       { source: '/universities/university-of-kerala-online/mba/data-science-and-business-analytics',    destination: '/universities/university-of-kerala-online/mba', permanent: true },  // 1 click, 15 impr, pos 4.53
       { source: '/universities/uttaranchal-university-online/mba/healthcare-management',            destination: '/universities/uttaranchal-university-online/mba', permanent: true },  // 1 clicks, 71 impr, pos 4.96
 
+      // c05 (2026-11-28): SAGE University's seven MBA specialisation names were on
+      // no SAGE page and on no DEB register row (audits/verify/sage-university-online-mba-2026-11-28.md,
+      // row 8), so lib/data.ts carries none. Every spec URL and alias under the hub
+      // lands on the hub, in one hop, instead of on a page about a track SAGE may not run.
+      { source: '/universities/sage-university-online/mba/:spec',                                   destination: '/universities/sage-university-online/mba', permanent: true },
+
       // ── Split-parenthetical spec cleanup (2026-09-13) ────────────────────────
       // lib/data.ts held 13 specs arrays where a parenthesised list had been
       // comma-split at import, so "General (C, C++, Java, ... Software Testing)"

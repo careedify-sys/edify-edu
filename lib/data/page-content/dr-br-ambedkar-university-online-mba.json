@@ -2,10 +2,10 @@
   "uniSlug": "dr-br-ambedkar-university-online",
   "program": "mba",
   "sections": {
-    "tldr": "TL;DR: Dr. B.R. Ambedkar University Online MBA at a glance. Newly recognised, listed in the UGC Distance Education Bureau recognition list of August 2026. State university in Uttar Pradesh. The grant names one specialisation: Travel and Tourism Management. Duration 2 Years. The fee for the current intake is not published here yet, so request it before you apply.",
+    "tldr": "TL;DR: Dr. B.R. Ambedkar University Online MBA at a glance. Newly recognised, listed in the UGC Distance Education Bureau recognition list of August 2026. State university in Uttar Pradesh. The grant names one specialisation: Travel and Tourism Management. Duration 2 Years. The fee table on this page shows the fee as the university publishes it, with the date it was checked.",
     "ugcDeb": "Dr. B.R. Ambedkar University is listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it 8 programmes for online delivery. Master of Business Administration is one of them. Under UGC rules, an online degree from an entitled university counts the same as a regular one for jobs, government recruitment and further study. Entitlement is granted intake by intake and programme by programme, so confirm the current position for your admission year at deb.ugc.ac.in rather than relying on any page, including this one.",
     "redFlags": [
-      "No fee is published on this page. Any figure quoted to you by a third party should be confirmed in writing with the university before you pay.",
+      "Fees change between intakes. Confirm the current figure in writing with the university before you pay, and treat any figure from a third party with caution.",
       "This is a recent entitlement. Check that it covers your intake, because UGC-DEB approves each intake separately.",
       "Check the specific recruitment notification if you are applying for a government role, as some services set their own conditions."
     ],
@@ -16,7 +16,7 @@
       },
       {
         "question": "What does the Dr. B.R. Ambedkar University online MBA cost?",
-        "answer": "The fee for the current intake is not published on this page yet. The approval is recent, and the university has not published a fee we can verify. Request the current fee structure in writing before you apply, and treat any figure from a third party with caution."
+        "answer": "The fee table on this page shows the online MBA fee exactly as the university publishes it, with the date it was checked and any charges made on top of it. Fees change between intakes, so confirm the current figure in writing before you pay."
       },
       {
         "question": "What specialisations are available?",
@@ -35,6 +35,7 @@
   "metadata": {
     "generatedAt": "2026-08-29",
     "source": "audits/ugc-deb-2026-08, UGC-DEB August 2026 recognition list and addendum",
-    "note": "No fee on record. Fee sections are deliberately absent and the page routes to the counsellor form."
+    "note": "MBA fee renders from lib/data.ts feeBreakdown, read from the university portal 2026-11-28 (c05).",
+    "c05": "audits/verify/dr-br-ambedkar-university-online-mba-2026-11-28.md"
   }
 }

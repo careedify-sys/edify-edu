@@ -51,6 +51,16 @@ export const CONFIRMED_EXAM_MODE: Readonly<Record<string, University['examMode']
   // 2026-11-28: re-read, still "Online Examination"; dsuonline.com is now
   // confirmed as DSU's portal (Q80, audits/verify/dsu-official-2026-11-28.md).
   'dayananda-sagar-university-online': 'Online',
+  // c05 (2026-11-28): each from its audits/verify/<id>-mba-2026-11-28.md exam row.
+  // PSSOU: "online proctored examinations" (/mba_program). Calicut: Scheme B
+  // end-semester exams are online (MBA prospectus, section 4). MBU: online exams
+  // with "AI-powered live monitoring" (mbuonline.asia). ATLAS: "online, remotely
+  // proctored term-end examinations". BMU: online through the LMS, from home or office.
+  'pt-sundarlal-sharma-open-university-online': 'Online',
+  'university-of-calicut-online': 'Online',
+  'mohan-babu-university-online': 'Online',
+  'atlas-skilltech-university-online': 'Online',
+  'bml-munjal-university-online': 'Online',
 }
 
 /**
@@ -100,6 +110,9 @@ export const CONFIRMED_FROM_HOME: ReadonlySet<string> = new Set([
   'sikkim-manipal-university-online',
   'parul-university-online',
   'uttaranchal-university-online',
+  // c05 (2026-11-28): BMU's MBA FAQ says exams are taken from home or office
+  // (audits/verify/bml-munjal-university-online-mba-2026-11-28.md, row 6).
+  'bml-munjal-university-online',
 ])
 
 /**

@@ -311,6 +311,72 @@ Branch fix/b3-batch-27 from origin/main 2ed4d8e. No title, seoTitle, h1Title or 
 - best-online-bba-colleges-india-2026: the Amrita "EMI ₹4,375 per month" still has no verify row.
 - amity-online-bba-review-2026: the comparison table gives NMIMS NAAC "A+", while other posts give A++. Not checked here.
 
+## 2026-11-28 · c05: MBA facts for 17 universities from the 28 Nov fact-checker sheets (branch fix/mba-facts-c05, not pushed)
+
+- **Why:** the 28 Nov sheets (audits/verify/<id>-mba-2026-11-28.md, committed here) read each university's own MBA page and the UGC-DEB and NAAC lists. Where the page and the sheet disagreed, the site was printing either nothing (fee, officialUrl, NAAC, city, eligibility were blank on most of the August 2026 DEB records) or something no official source supports (Sage's fee range, specs and hirers; "granted as a general programme, with no named specialisation" on universities whose own MBA page names specialisations). Only FOUND rows were applied; MATCH rows were left; BLOCKED and UNCLEAR rows changed nothing.
+- **Rules applied:** a fee is set only when the portal prints one programme total, with its exact label and the source URL in feeBreakdown and UNIVERSITY_PROVENANCE; per-semester or per-year parts are never summed (those go to C05-Q3 / Q85). officialUrl only where the university's main domain links the portal or the portal is on its own domain (check-official-urls green). NAAC only where the grade is on naac.gov.in's list, stored as the verified grades are (lib/data.ts naac plus the 'NAAC X' badge, data/naac-verified.json with validTill null, the data-slim and fees-hub mirrors); no end dates computed (Q46). Exam-mode tiers moved only where the sheet confirms. Eligibility wording as printed. No NIRF change. No title change.
+- **Major-university rule (Rishi, 28 Nov):** Bennett is the only major in c05. Its fee, feeBreakdown, programFees, feeExtras, provenance entry and fee wording in the hub JSON were reverted to origin/main. Its NAAC A+ is on the NAAC list (r469) but Supabase has no Bennett record, so the NAAC list, lib/data and Supabase do not all agree, and it was held. The DEB/mode noindex gate was not touched for it.
+
+### Per university
+
+- **Sage (sage-university-online):** removed our MBA fee range (Rs 60K to Rs 150K; feeMin/feeMax 0, fees "Not published"), all 7 MBA specialisations, the hirer list and the internship type. No official source supports any of them, and the 60,000 to 150,000 range was shared with other universities (placeholder fingerprint). The 7 spec URLs now 301 to /universities/sage-university-online/mba (next.config.js, one wildcard rule), and the names are in WITHDRAWN_SPEC_NAMES so the hub shows no spec tiles. data/placeholder-fee-ranges.json regenerated (77 rows), spec-allowlist regenerated, /mba/data-science removed from valid-urls.json. NAAC A+ belongs to SAGE University Indore, our record is Bhopal: not added (C05-Q1). Hub was hidden and stays hidden.
+- **IGNOU:** eligibility as printed ("Bachelor's degree of minimum 3 years with at least 50% marks (45% for reserved category)"), hirer list removed. Rs 66,000 is our own sum (Q70): left as it is. Spec names question C05-Q2.
+- **CCSU (choudhary-charan-singh):** officialUrl www.ccsuniversitycdoe.com, NAAC A++, eligibility as printed. Fee MATCH, unchanged. Spec and spelling questions C05-Q7.
+- **PSSOU:** officialUrl www.pssou.ac.in, city Bilaspur, NAAC A+, eligibility, exam mode Online. Per-semester fees only: no total set (C05-Q3).
+- **Calicut:** officialUrl cdoe.uoc.ac.in, NAAC A+, eligibility as printed (with the CAT/CMAT/KMAT rank-list sentence), exam mode Online. Per-semester fees only (C05-Q3). City left blank (C05-Q11).
+- **DBRAU (dr-br-ambedkar):** officialUrl www.dbrauagracdoe.com, MBA fee Rs 48,500 labelled "total programme fee, tuition, examination and registration included", city Agra, NAAC A+, eligibility. Spec and name questions C05-Q8.
+- **MBU (mohan-babu):** officialUrl mbuonline.asia, exam mode Online, spec FAQ names the 3 electives, the "no named specialisation" notFor removed. NAAC blank (brochure claim not on the NAAC list, C05-Q9).
+- **SVU (sri-venkateswara):** officialUrl www.svuonline.in, city Tirupati, NAAC A+, spec FAQ. Fee held: the portal says both "for the entire program" and "per year" (C05-Q4).
+- **SRHU (swami-rama-himalayan):** officialUrl srhuonline.com, fee Rs 75,000 "total regular fee, Indian students" with the published yearly (Rs 71,000) and one-go (Rs 69,000) routes and the Rs 1,000 supplementary exam fee as a separate charge, city Dehradun, NAAC A+, eligibility, spec FAQ. Yearly figures conflict (C05-Q6).
+- **CUTN (central-university-tamil-nadu):** officialUrl www.cutnonline.in, fee Rs 81,454 "total programme fee, Indian students; the exam fee is announced at registration", city Tiruvarur, NAAC A+, eligibility, spec FAQ.
+- **Bennett (major):** officialUrl www.bennettonline.com, city Greater Noida, eligibility "Graduate with minimum 50%" as printed (QA A2, re-fetched 28 Nov: the page prints no "marks"), spec FAQ and description now say the university names specialisations, the "named MBA specialisation" notFor removed. Fee and NAAC not applied (see below and C05-Q12).
+- **Atlas (atlas-skilltech):** officialUrl atlasonline.edu.in, fee Rs 2,50,000 "total tuition fee, first-attempt exams included" with Rs 62,500 per semester as printed, Rs 1,000 registration and Rs 400 per paper re-attempt as separate charges, city Mumbai, NAAC A, eligibility, exam mode Online, spec FAQ (C05-Q13).
+- **BMU (bml-munjal):** officialUrl bmuonline.org, city Gurugram, NAAC A, exam mode Online and from home. No fee or eligibility printed on the portal.
+- **St Aloysius:** nothing changed. The portal is not linked from staloysius.edu.in and its fees do not reconcile (C05-Q5).
+- **Silver Oak, Srinivas, Sandip:** BLOCKED (no readable portal). Nothing changed, including their NAAC and DEB rows (C05-Q10).
+
+### Specialisation differences (listed, not built: content freeze to 9 Jan 2027)
+
+- CUTN: Marketing, Finance, Operations Management, Human Resource Management.
+- SRHU: 9 specialisations with single, dual and capstone options.
+- SVU: Marketing, Finance, Human Resource Management.
+- Bennett: Sales and Marketing, Finance, Logistics and Supply Chain Management, Human Resource Management, Media Management, Business Analytics.
+- Atlas: Business Analytics, Finance, Marketing as singles, plus 9 duals.
+- MBU: Finance, Marketing, HR electives (choose two); also mentions Entrepreneurship and Business Analytics.
+- CCSU: no general track; International Business elective group. DBRAU: Marketing, Finance, Human Resources, Operations not on our record. IGNOU: our 5 spec pages use ODL names, MBAOL names none. Sage: all 7 removed (see above).
+
+### Major-university fee differences (not applied)
+
+| University | lib/data.ts (unchanged) | Portal | Source |
+|---|---|---|---|
+| Bennett University Online, MBA | "Not published" (no programFees, no feeBreakdown) | Programme fee Rs 2,10,000; Rs 52,500 a semester; Rs 1,05,000 a year; Rs 1,500 application fee; Rs 800 exam fee per attempt per course; "EMI Starting Rs 8,334" | https://www.bennettonline.com/program/mba/ (read 2026-11-28) |
+
+### Redirects added
+
+- `/universities/sage-university-online/mba/:spec` -> `/universities/sage-university-online/mba` (301, next.config.js).
+
+### Baselines (ratchets went down only)
+
+- data/fee-mismatch-baseline.json totalSuppressed 205 -> 201 (DBRAU, SRHU, CUTN and Atlas MBA now publish a total; auto-lowered by the hook).
+- data/city-state-baseline.json noCity 42 -> 34.
+
+### Head freeze (lib/seo/c05-head-freeze.ts)
+
+- **Why:** the head templates print the NAAC grade, the MBA fee, the city (keywords, profile description) and the MBA spec count. With the real record, 58 titles and about 114 descriptions changed across the profiles, every programme hub and spec page of the ten universities, /fees ("125 Universities Compared" would become 124) and /programs/mba/specializations/hr-management ("65+" would become "64+", Sage's HR spec went). Titles may not change and indexed metas stay as they are.
+- **What:** `headView(u)` returns the record with the pre-c05 naac, city, MBA fee fields and Sage's fee range and spec list; every `generateMetadata` under app/universities/[id] reads it. Hub robots read the real record (`shouldIndexProgrammeHub(uReal, ...)`); spec and profile robots read only the id. /fees counts its title, H1 and head descriptions with `headFeeMin` and `headView`; its lede and schema keep the live counts. The programme spec page counts with `headMbaSpecs`. Remove an id from BEFORE_C05 once Rishi allows the head change (C05-Q15).
+- **QA F2 (28 Nov): frozen heads that still print a figure c05 removed as unsourced.** Listed in C05-Q15 so Rishi answers them in one row; heads not changed. Sage MBA hub meta/og/twitter "7+ specialisations" (live 0); Sage profile meta "31+ specialisations" (live 24+); /fees title, og title and H1 "125 Universities Compared" (live 124, through headFeeMin); /programs/mba/specializations/hr-management title/meta/og/twitter "65+" (live 64+, through headMbaSpecs). Why: the freeze keeps titles still, but it means these heads carry counts we no longer stand behind, and only Rishi can trade the title freeze against that.
+- **QA F1, merge into integ/2026-11-28 (28 Nov):** C4 made `published` skip list-only labelled fees (notTotal). `publishedHead` now uses the same rule (one shared `isListOnlyLabelled` in app/fees/page.tsx), applied to `headView(u)`, so the /fees meta, og and twitter keep "59" on integ. Why: without it the head counted the 3 labelled rows already on integ and said 62 while the lede and schema said 60. lib/data.ts: no record was changed by both sides (Shivaji fee and provenance from C4 kept as-is, c05 records as-is); placeholder-fee-ranges.json, spec-allowlist and url-canonical-map regenerated with their builders; fee-mismatch baseline left to the hook; QUESTIONS union (Q86 kept with integ's 28 Nov answer, no id collisions).
+- **Sage values in the module** are the old head inputs only, held so the head does not move; they are not shown anywhere and are not facts.
+- data/placeholder-fee-ranges.json regenerated: affectedRows 78 -> 77 (Sage MBA left the 60,000 to 150,000 range).
+- lib/data/spec-allowlist.json and lib/data/url-canonical-map.json regenerated for Sage (builders, no hand edits).
+
+### Checks
+
+- Full .husky/pre-commit: pass (run on the commit). check-gsc-404s needed a local copy of audit-data/Pages.csv (gitignored, not committed).
+- `npm run build`: exit 0, 2,363 static pages.
+- Head tags (every title, meta, canonical and alternate in .next/server/app) against origin/main 5ccbe37: 0 changed on 2,328 pages; 7 pages gone, the Sage MBA spec pages, which now 301 to the hub.
+- Hidden-hub set (shouldIndexProgrammeHub over 537 hubs): 118 hidden before and after, no change. feeOk flips false -> true for the DBRAU, SRHU, CUTN and Atlas MBA hubs, which were already indexed through their content JSON.
+
 ## 2026-11-28 · B4: answer-first block on 8 of the 10 queue MBA hubs (branch fix/b4-answer-first, not pushed)
 
 - **Why:** OPERATING-PLAN B4 asks for total fee, eligibility and exam mode, each with its date, above the fold on the top 10

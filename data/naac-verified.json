@@ -389,6 +389,42 @@
     "assam-down-town-university-online": {
       "grade": "A+",
       "validTill": "2032-05-09"
+    },
+    "choudhary-charan-singh-university-online": {
+      "grade": "A++",
+      "validTill": null
+    },
+    "pt-sundarlal-sharma-open-university-online": {
+      "grade": "A+",
+      "validTill": null
+    },
+    "university-of-calicut-online": {
+      "grade": "A+",
+      "validTill": null
+    },
+    "dr-br-ambedkar-university-online": {
+      "grade": "A+",
+      "validTill": null
+    },
+    "sri-venkateswara-university-online": {
+      "grade": "A+",
+      "validTill": null
+    },
+    "swami-rama-himalayan-university-online": {
+      "grade": "A+",
+      "validTill": null
+    },
+    "central-university-tamil-nadu-online": {
+      "grade": "A+",
+      "validTill": null
+    },
+    "atlas-skilltech-university-online": {
+      "grade": "A",
+      "validTill": null
+    },
+    "bml-munjal-university-online": {
+      "grade": "A",
+      "validTill": null
     }
   }
 }

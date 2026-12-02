@@ -6,6 +6,7 @@ import feesData from '@/data/fees-hub-data.json'
 import { naacPhrase, programmeEmiFrom } from '@/lib/seo/display-guards'
 import { getUniversityById, type Program } from '@/lib/data'
 import { getExactFee, formatExactFeeShort, formatExactFeeDetail, isLabelledFee, type ExactFee } from '@/lib/fees'
+import { headView, headFeeMin } from '@/lib/seo/c05-head-freeze'
 
 const BASE = 'https://edifyedu.in'
 const year = new Date().getFullYear()
@@ -25,7 +26,6 @@ const year = new Date().getFullYear()
 //
 // Counts below are safe to derive: they count rows and programme memberships,
 // not money.
-const priced = feesData.filter(u => typeof u.feeMin === 'number' && u.feeMin > 0)
 const naacAPlusPlus = feesData.filter(u => u.naac === 'A++').length
 const naacAPlus = feesData.filter(u => u.naac === 'A+').length
 
@@ -44,6 +44,12 @@ function sortBounds(e: ExactFee): [number | null, number | null] {
     return m?.length ? [Math.min(...m), Math.max(...m)] : [e.breakdown.list, e.breakdown.list]
   }
   return [null, null]
+}
+
+// A list-only labelled fee: one figure whose label says what it covers (e.g. exam fees
+// extra). Shared by feeCells and the c05 head count so both use one rule.
+function isListOnlyLabelled(e: ExactFee): boolean {
+  return e.kind === 'labelled' && !e.breakdown.modes?.length && !e.breakdown.net && !!e.breakdown.listLabel
 }
 
 const feeCells: Record<string, FeeCell> = (() => {
@@ -66,7 +72,7 @@ const feeCells: Record<string, FeeCell> = (() => {
         if (note) cell.note = note
         // A list-only labelled fee (one figure whose label says what it covers,
         // e.g. exam fees extra) is not counted as a "published total fee".
-        if (e.kind === 'labelled' && !e.breakdown.modes?.length && !e.breakdown.net && e.breakdown.listLabel) cell.notTotal = true
+        if (isListOnlyLabelled(e)) cell.notTotal = true
         ;[cell.sortMin, cell.sortMax] = sortBounds(e)
         break
       }
@@ -84,6 +90,24 @@ const feeCells: Record<string, FeeCell> = (() => {
 const published = feesData.filter(u => feeCells[u.id].fee !== 'On request' && !feeCells[u.id].notTotal).length
 const labelledOnly = feesData.filter(u => feeCells[u.id].notTotal).length
 
+// c05 head freeze (2026-11-28, lib/seo/c05-head-freeze.ts): the title, H1 and head
+// descriptions count rows as they stood before c05, until Rishi allows a head change.
+// The lede and schema below keep the live count.
+const pricedHead = feesData.filter(u => typeof u.feeMin === 'number' && headFeeMin(u.id, u.feeMin) > 0)
+const publishedHead = feesData.filter(row => {
+  const u = headView(getUniversityById(row.id))
+  if (!u) return false
+  const progs = (row.programs as string[]).includes('MBA') ? ['MBA'] : (row.programs as string[])
+  // QA F1 (c05 merge): the same rule as `published`: the first programme with a fee
+  // decides the row, and a list-only labelled fee (notTotal) is not a published total.
+  for (const p of progs) {
+    const e = getExactFee(u, p as Program)
+    if (formatExactFeeShort(e) == null) continue
+    return !isListOnlyLabelled(e)
+  }
+  return false
+}).length
+
 const programCounts = (() => {
   const counts: Record<string, number> = {}
   for (const u of feesData) for (const p of (u.programs || [])) counts[p] = (counts[p] || 0) + 1
@@ -95,8 +119,8 @@ const programCounts = (() => {
 // position 7 under a 79-character "Online University Fees" title that never
 // said MBA. The table is MBA-led but lists every university, hence "& Degree".
 export const metadata: Metadata = {
-  title: { absolute: `Online MBA & Degree Fees ${year}: ${priced.length} Universities Compared` },
-  description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities in one table, with a published total fee for ${published}. Filter by programme and region. Fees are indicative.`,
+  title: { absolute: `Online MBA & Degree Fees ${year}: ${pricedHead.length} Universities Compared` },
+  description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities in one table, with a published total fee for ${publishedHead}. Filter by programme and region. Fees are indicative.`,
   keywords: [
     'online mba fees india 2026',
     'online degree fees comparison',
@@ -111,8 +135,8 @@ export const metadata: Metadata = {
   ].join(', '),
   alternates: { canonical: `${BASE}/fees` },
   openGraph: {
-    title: `Online MBA & Degree Fees ${year}: ${priced.length} Universities Compared`,
-    description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities, with a published total fee for ${published}. Fees are indicative.`,
+    title: `Online MBA & Degree Fees ${year}: ${pricedHead.length} Universities Compared`,
+    description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities, with a published total fee for ${publishedHead}. Fees are indicative.`,
     url: `${BASE}/fees`,
     type: 'website',
     siteName: 'edifyedu.in',
@@ -121,7 +145,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: `Online MBA & Degree Fees ${year} | edifyedu.in`,
-    description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities, with a published total fee for ${published}. Fees are indicative.`,
+    description: `Online MBA and degree fees across ${feesData.length} UGC-DEB universities, with a published total fee for ${publishedHead}. Fees are indicative.`,
   },
   robots: { index: true, follow: true },
 }
@@ -233,7 +257,7 @@ export default function FeesPage() {
         <div className="bg-white border-b border-border">
           <div className="max-w-7xl mx-auto px-4 py-8 md:py-10">
             <h1 className="font-display text-2xl md:text-3xl font-bold text-navy mb-2">
-              Online MBA &amp; Degree Fees {year}: {priced.length} Universities Compared
+              Online MBA &amp; Degree Fees {year}: {pricedHead.length} Universities Compared
             </h1>
             <p className="text-ink-2 text-sm md:text-base max-w-2xl">
               Published total fee for <strong>{published}</strong> of {feesData.length} UGC-DEB approved universities{labelledOnly > 0 ? `, and a labelled fee (not a total) for ${labelledOnly} more` : ''}; the rest show "On request".
