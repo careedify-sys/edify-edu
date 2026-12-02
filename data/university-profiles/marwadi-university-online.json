@@ -229,39 +229,132 @@
     },
     "B.Com": {
       "pageUrl": "https://marwadiuniversity.online/bachelor-of-commerce/",
-      "highlights": [],
-      "curriculum": [],
+      "highlights": [
+        {
+          "claim": "The online B.Com is UGC-entitled.",
+          "excerpt": "Earn a UGC-Entitled Online B.Com Degree from Marwadi University.",
+          "source": "https://marwadiuniversity.online/bachelor-of-commerce/"
+        },
+        {
+          "claim": "The programme is delivered fully online.",
+          "excerpt": "100% Online",
+          "source": "https://marwadiuniversity.online/bachelor-of-commerce/"
+        },
+        {
+          "claim": "The university says the programme is aligned with CA, CS, CMA and ACCA standards.",
+          "excerpt": "aligned with leading professional standards such as CA, CS, CMA, and ACCA",
+          "source": "https://marwadiuniversity.online/bachelor-of-commerce/"
+        },
+        {
+          "claim": "The curriculum is described as aligned with NEP 2020 principles.",
+          "excerpt": "a broad-based curriculum aligned with NEP 2020 principles",
+          "source": "https://marwadiuniversity.online/bachelor-of-commerce/"
+        },
+        {
+          "claim": "The university says the online B.Com is the same degree as the on-campus one.",
+          "excerpt": "the same degree as an on-campus offline student",
+          "source": "https://marwadiuniversity.online/bachelor-of-commerce/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Major (core) courses: Financial Accounting-I, Business Organisation & Management, Financial Accounting-II, Business Economics, Cost & Management Accounting - I, Legal Aspects of Business, Business Environment, Financial Management, Income Tax Law and Practice - 1, Financial Reporting Analysis & Valuation, Company Law, Goods and Services Tax (GST) & Customs Duty, Auditing, Corporate Governance, Ethics and Social Responsibility.",
+          "excerpt": "Financial Accounting-I | Business Organisation & Management | Financial Accounting-II | Business Economics | Cost & Management Accounting - I | Legal Aspects of Business | Business Environment | Financial Management | Income Tax Law and Practice - 1 | Financial Reporting Analysis & Valuation | Company Law | Goods and Services Tax (GST) & Customs Duty | Auditing | Corporate Governance, Ethics and Social Responsibility",
+          "source": "https://marwadiuniversity.online/bachelor-of-commerce/"
+        },
+        {
+          "claim": "The programme includes a Research Project.",
+          "excerpt": "Research Project",
+          "source": "https://marwadiuniversity.online/bachelor-of-commerce/"
+        },
+        {
+          "claim": "An internship carries additional credit for those who undertake it.",
+          "excerpt": "Internship (Additional credit for those who undertake internship)",
+          "source": "https://marwadiuniversity.online/bachelor-of-commerce/"
+        }
+      ],
       "eligibility": {
-        "value": "40%+ in 12th, or 50%+ in a 3-year polytechnic diploma.",
+        "value": "Indian students: either 40%+ in 12th from a recognized board, or overall 50%+ in a 3-year Polytechnic Diploma from a recognized board",
+        "excerpt": "Either 40%+ in 12th from a recognized board OR",
         "source": "https://marwadiuniversity.online/bachelor-of-commerce/"
       },
       "duration": {
-        "value": "3 years (6 semesters)",
+        "value": "3 Years (6 Semesters)",
+        "excerpt": "3 Years (6 Semesters)",
         "source": "https://marwadiuniversity.online/bachelor-of-commerce/"
       },
       "examMode": {
-        "value": null,
-        "source": null
+        "value": "Assessments: Internal Assignments + Online Exams",
+        "excerpt": "Internal Assignments + Online Exams",
+        "source": "https://marwadiuniversity.online/bachelor-of-commerce/"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Marwadi University's online B.Com runs for three years, with core courses such as Financial Accounting, Income Tax Law and Practice, and Auditing. The university says the curriculum is aligned with CA, CS, CMA and ACCA standards and with NEP 2020 principles. Assessment is through internal assignments and online exams, and the programme includes a research project."
     },
     "BBA": {
       "pageUrl": "https://marwadiuniversity.online/bachelor-of-business-administration-degree-online-bba-fees/",
-      "highlights": [],
-      "curriculum": [],
+      "highlights": [
+        {
+          "claim": "The online BBA is delivered fully online.",
+          "excerpt": "100% Online",
+          "source": "https://marwadiuniversity.online/bachelor-of-business-administration-degree-online-bba-fees/"
+        },
+        {
+          "claim": "The degree awarded is a BBA (Online) recognised by UGC.",
+          "excerpt": "BBA (Online), recognised by UGC",
+          "source": "https://marwadiuniversity.online/bachelor-of-business-administration-degree-online-bba-fees/"
+        },
+        {
+          "claim": "The programme covers marketing, finance, entrepreneurship and digital strategy.",
+          "excerpt": "marketing and finance to entrepreneurship and digital strategy",
+          "source": "https://marwadiuniversity.online/bachelor-of-business-administration-degree-online-bba-fees/"
+        },
+        {
+          "claim": "Students learn at their own pace, from anywhere.",
+          "excerpt": "all while letting you learn at your own pace, from anywhere",
+          "source": "https://marwadiuniversity.online/bachelor-of-business-administration-degree-online-bba-fees/"
+        },
+        {
+          "claim": "Course material is accessed through the LMS after admission.",
+          "excerpt": "access course material via LMS",
+          "source": "https://marwadiuniversity.online/bachelor-of-business-administration-degree-online-bba-fees/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Course outline includes Principles of Management, Micro Economics, Fundamentals of Accounting, Organizational Behavior, Marketing Management, Financial Management, Research Methodology, Fundamentals of Digital Marketing, Entrepreneurship, International Business, Strategic Management, an Internship, a Research Project and Business Ethics & Corporate Governance.",
+          "excerpt": "Principles of Management | Micro Economics | Fundamentals of Accounting | Organizational Behavior | Marketing Management | Financial Management | Research Methodology | Fundamentals of Digital Marketing | Entrepreneurship | International Business | Strategic Management | Internship | Research Project | Business Ethics & Corporate Governance",
+          "source": "https://marwadiuniversity.online/bachelor-of-business-administration-degree-online-bba-fees/"
+        }
+      ],
       "eligibility": {
-        "value": "40%+ in 12th, or 50%+ in a 3-year polytechnic diploma.",
+        "value": "Indian students: either 40%+ in 12th from a recognized board, or overall 50%+ in a 3-year Polytechnic Diploma from a recognized board",
+        "excerpt": "Either 40%+ in 12th from a recognized board OR",
         "source": "https://marwadiuniversity.online/bachelor-of-business-administration-degree-online-bba-fees/"
       },
       "duration": {
-        "value": "3 years (6 semesters)",
+        "value": "3 Years (6 Semesters)",
+        "excerpt": "3 Years (6 Semesters)",
         "source": "https://marwadiuniversity.online/bachelor-of-business-administration-degree-online-bba-fees/"
       },
       "examMode": {
-        "value": null,
-        "source": null
+        "value": "Assessment: Assignments + Online Exams",
+        "excerpt": "Assignments + Online Exams",
+        "source": "https://marwadiuniversity.online/bachelor-of-business-administration-degree-online-bba-fees/"
       },
-      "careerSupport": []
+      "careerSupport": [
+        {
+          "claim": "The page says the BBA offers career guidance and an industry-aligned curriculum.",
+          "excerpt": "with career guidance and industry-aligned curriculum",
+          "source": "https://marwadiuniversity.online/bachelor-of-business-administration-degree-online-bba-fees/"
+        },
+        {
+          "claim": "The course outline includes a Career Readiness Program.",
+          "excerpt": "Career Readiness Program",
+          "source": "https://marwadiuniversity.online/bachelor-of-business-administration-degree-online-bba-fees/"
+        }
+      ],
+      "copy": "Marwadi University runs its BBA fully online over three years and six semesters. Assessment is through assignments and online exams. The course outline includes Principles of Management, Micro Economics and Strategic Management, plus an internship, a research project and a Career Readiness Program. Students study at their own pace and get course material through the LMS."
     },
     "BCA": {
       "pageUrl": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/",

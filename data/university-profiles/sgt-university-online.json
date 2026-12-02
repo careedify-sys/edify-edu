@@ -278,22 +278,97 @@
       "copy": "SGT University's online MBA is a fully online, 108-credit programme for working professionals. Semester one includes AI for Business alongside Marketing Management and Accounting for Managers, and in semester three learners take up two of eight specialisations, such as Artificial Intelligence or Hospital Administration. An internship project in semester three and a capstone project in semester four complete the two years."
     },
     "B.Com": {
-      "pageUrl": "https://sgtonline.in/bcom.html",
-      "highlights": [],
-      "curriculum": [],
+      "pageUrl": "https://sgtonline.in/bcom",
+      "highlights": [
+        {
+          "claim": "The B.Com is delivered fully online.",
+          "excerpt": "Fully Online",
+          "source": "https://sgtonline.in/bcom"
+        },
+        {
+          "claim": "The curriculum includes modules on GST, auditing and cost accounting.",
+          "excerpt": "including modules on GST, auditing, and cost accounting",
+          "source": "https://sgtonline.in/bcom"
+        },
+        {
+          "claim": "Students get hands-on training in Excel, Tally and GST platforms.",
+          "excerpt": "Get hands-on training in Excel, Tally, GST platforms, and more",
+          "source": "https://sgtonline.in/bcom"
+        },
+        {
+          "claim": "Each student is assigned a mentor, and faculty are available for one-on-one support.",
+          "excerpt": "Each student is assigned a mentor, and faculty are available for 1-on-1 support",
+          "source": "https://sgtonline.in/bcom"
+        },
+        {
+          "claim": "The programme includes two internships.",
+          "excerpt": "Internship - II",
+          "source": "https://sgtonline.in/bcom"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester I: Financial Accounting, Business Environment, Artificial Intelligence For Everyone.",
+          "excerpt": "Financial Accounting | Business Environment | Artificial Intelligence For Everyone",
+          "source": "https://sgtonline.in/bcom"
+        },
+        {
+          "claim": "Semester II: Principles of Marketing, Business Statistics, Business Laws.",
+          "excerpt": "Principles of Marketing | Business Statistics | Business Laws",
+          "source": "https://sgtonline.in/bcom"
+        },
+        {
+          "claim": "Semester III: Cost and Management Accounting, Company Laws.",
+          "excerpt": "Cost and Management Accounting | Company Laws",
+          "source": "https://sgtonline.in/bcom"
+        },
+        {
+          "claim": "Semester IV: Taxation Laws, Data Analysis Using Excel.",
+          "excerpt": "Taxation Laws | Data Analysis Using Excel",
+          "source": "https://sgtonline.in/bcom"
+        },
+        {
+          "claim": "Semester V: Financial Management, Goods and Service Tax (GST) & Customs Law.",
+          "excerpt": "Financial Management | Goods and Service Tax (GST) & Customs Law",
+          "source": "https://sgtonline.in/bcom"
+        },
+        {
+          "claim": "Semester VI: Financial Analysis and Reporting, Auditing.",
+          "excerpt": "Financial Analysis and Reporting | Auditing",
+          "source": "https://sgtonline.in/bcom"
+        }
+      ],
       "eligibility": {
-        "value": "12th Pass",
-        "source": "https://sgtonline.in/bcom.html"
+        "value": null,
+        "source": null
       },
       "duration": {
-        "value": "3 years (6 semesters)",
-        "source": "https://sgtonline.in/bcom.html"
+        "value": "3 years (6 Semesters)",
+        "excerpt": "3 years (6 Semesters)",
+        "source": "https://sgtonline.in/bcom"
       },
       "examMode": {
         "value": null,
         "source": null
       },
-      "careerSupport": []
+      "careerSupport": [
+        {
+          "claim": "The page says SGT offers placement support through its Centre for Career Advancement.",
+          "excerpt": "offers support through CCA (Centre for career advancement) placement center",
+          "source": "https://sgtonline.in/bcom"
+        },
+        {
+          "claim": "The page's Training and Placement Cell block lists career guidance from the first year.",
+          "excerpt": "Career guidance from the first year",
+          "source": "https://sgtonline.in/bcom"
+        },
+        {
+          "claim": "The page's Training and Placement Cell block lists workshops on communication, group discussions and mock interviews.",
+          "excerpt": "Workshops on communication, group discussions, and mock interviews",
+          "source": "https://sgtonline.in/bcom"
+        }
+      ],
+      "copy": "SGT University's online B.Com runs for three years and six semesters. It covers GST, auditing and cost accounting, with hands-on training in Excel, Tally and GST platforms. Every student gets a mentor, and the course includes two internships. The page also lists career guidance from the first year, plus workshops on communication skills, group discussions and mock interviews."
     },
     "BBA": {
       "pageUrl": "https://sgtonline.in/bba.html",
@@ -338,22 +413,94 @@
       "careerSupport": []
     },
     "MCA": {
-      "pageUrl": "https://sgtonline.in/mca.html",
-      "highlights": [],
-      "curriculum": [],
+      "pageUrl": "https://sgtonline.in/mca",
+      "highlights": [
+        {
+          "claim": "The MCA is delivered fully online.",
+          "excerpt": "Fully Online",
+          "source": "https://sgtonline.in/mca"
+        },
+        {
+          "claim": "Students attend weekend live classes and access labs virtually.",
+          "excerpt": "Attend weekend live classes, access labs virtually, and complete proctored exams from anywhere",
+          "source": "https://sgtonline.in/mca"
+        },
+        {
+          "claim": "The programme blends live sessions with recorded content.",
+          "excerpt": "a blend of live sessions and recorded content",
+          "source": "https://sgtonline.in/mca"
+        },
+        {
+          "claim": "Students code in Python, Java, SQL and C++ and work on live projects.",
+          "excerpt": "Code extensively in Python, Java, SQL, and C++, and work on live projects",
+          "source": "https://sgtonline.in/mca"
+        },
+        {
+          "claim": "Online students receive a downloadable e-ID card.",
+          "excerpt": "You'll receive a downloadable e-ID card in PDF format from the university.",
+          "source": "https://sgtonline.in/mca"
+        },
+        {
+          "claim": "Online graduates are invited to an optional on-campus convocation.",
+          "excerpt": "you'll be invited to attend an on-campus",
+          "source": "https://sgtonline.in/mca"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester I: Operating System, Python Programming, Advanced Database Management System, Fundamentals of Artificial Intelligence and Machine Learning, Bridge Course (only for non-computer background).",
+          "excerpt": "Operating System | Python Programming | Advanced Database Management System | Fundamentals of Artificial Intelligence and Machine Learning | Bridge Course (Only for Non-Computer",
+          "source": "https://sgtonline.in/mca"
+        },
+        {
+          "claim": "Semester II: Cloud Computing, Advanced Data Structures, Object-Oriented Programming with Java, Software Engineering and Project Management.",
+          "excerpt": "Cloud Computing | Advanced Data Structures | Object-Oriented Programming with Java | Software Engineering and Project Management",
+          "source": "https://sgtonline.in/mca"
+        },
+        {
+          "claim": "Semester III: Full Stack Development, Design and Analysis of Algorithms, Generative AI, Internship.",
+          "excerpt": "Full Stack Development | Design and Analysis of Algorithms | Generative AI | Internship",
+          "source": "https://sgtonline.in/mca"
+        },
+        {
+          "claim": "Semester IV: Mobile Application Development, Research Methodology and Academic Writing, Project.",
+          "excerpt": "Mobile Application Development | Research Methodology and Academic Writing | Project",
+          "source": "https://sgtonline.in/mca"
+        }
+      ],
       "eligibility": {
         "value": "Any Graduation",
-        "source": "https://sgtonline.in/mca.html"
+        "excerpt": "Any Graduation",
+        "source": "https://sgtonline.in/mca"
       },
       "duration": {
-        "value": "2 years (4 semesters)",
-        "source": "https://sgtonline.in/mca.html"
+        "value": "2 years (4 Semesters)",
+        "excerpt": "2 years (4 Semesters)",
+        "source": "https://sgtonline.in/mca"
       },
       "examMode": {
-        "value": null,
-        "source": null
+        "value": "Proctored exams taken online from anywhere",
+        "excerpt": "complete proctored exams from anywhere",
+        "source": "https://sgtonline.in/mca"
       },
-      "careerSupport": []
+      "careerSupport": [
+        {
+          "claim": "The page's Training and Placement Cell block lists career guidance from the first year.",
+          "excerpt": "Career guidance from the first year",
+          "source": "https://sgtonline.in/mca"
+        },
+        {
+          "claim": "The page's Training and Placement Cell block lists workshops on communication, group discussions and mock interviews.",
+          "excerpt": "Workshops on communication, group discussions, and mock interviews",
+          "source": "https://sgtonline.in/mca"
+        },
+        {
+          "claim": "The page's Training and Placement Cell block lists industry-led training sessions.",
+          "excerpt": "Industry-led training sessions",
+          "source": "https://sgtonline.in/mca"
+        }
+      ],
+      "copy": "SGT University's online MCA runs for two years over four semesters and is open to graduates from any discipline. Students attend weekend live classes, use labs virtually, take proctored exams from anywhere, and code in Python, Java, SQL and C++. Operating System and Python Programming come in the first semester; Generative AI and Full Stack Development come in the third, and the course ends with a project."
     }
   },
   "blocked": [

@@ -267,21 +267,76 @@
     },
     "BBA": {
       "pageUrl": "https://paruluniversity.online/undergraduate/online-bba-program/",
-      "highlights": [],
+      "highlights": [
+        {
+          "claim": "The BBA curriculum covers marketing, finance, human resource management, business communication and entrepreneurship.",
+          "excerpt": "marketing, finance, human resource management, business communication, and entrepreneurship",
+          "source": "https://paruluniversity.online/undergraduate/online-bba-program/"
+        },
+        {
+          "claim": "Classes are delivered as live and recorded sessions.",
+          "excerpt": "Live & recorded sessions",
+          "source": "https://paruluniversity.online/undergraduate/online-bba-program/"
+        },
+        {
+          "claim": "The course includes case studies and live projects.",
+          "excerpt": "The course includes case studies, live projects, and real-world business applications.",
+          "source": "https://paruluniversity.online/undergraduate/online-bba-program/"
+        },
+        {
+          "claim": "Students learn at their own pace on a Learning Management System.",
+          "excerpt": "Learn at your own pace with cutting-edge Learning Management Systems",
+          "source": "https://paruluniversity.online/undergraduate/online-bba-program/"
+        },
+        {
+          "claim": "The page lists add-on certifications for the BBA, including ChatGPT, Excel for Beginners and Goods & Service Tax.",
+          "excerpt": "add-on certifications",
+          "source": "https://paruluniversity.online/undergraduate/online-bba-program/"
+        },
+        {
+          "claim": "The page names a programme coordinator for the online BBA.",
+          "excerpt": "Program Coordinator (BBA – Online)",
+          "source": "https://paruluniversity.online/undergraduate/online-bba-program/"
+        }
+      ],
       "curriculum": [],
       "eligibility": {
-        "value": "12th (Higher Secondary/Intermediate) in any stream from a recognized board",
+        "value": "12th examination (Higher Secondary/Intermediate) in any stream (Arts, Science or Commerce) from a recognized board; no age restriction",
+        "excerpt": "completed their 12th examination (Higher Secondary/Intermediate) in any stream",
         "source": "https://paruluniversity.online/undergraduate/online-bba-program/"
       },
       "duration": {
         "value": "3 years",
+        "excerpt": "Duration 3 years",
         "source": "https://paruluniversity.online/undergraduate/online-bba-program/"
       },
       "examMode": {
         "value": null,
         "source": null
       },
-      "careerSupport": []
+      "careerSupport": [
+        {
+          "claim": "The page offers dedicated placement assistance.",
+          "excerpt": "dedicated placement assistance",
+          "source": "https://paruluniversity.online/undergraduate/online-bba-program/"
+        },
+        {
+          "claim": "The university says it prepares students through a Training and Placement Cell, internships and industry collaborations.",
+          "excerpt": "through a Training and Placement Cell, industry collaborations",
+          "source": "https://paruluniversity.online/undergraduate/online-bba-program/"
+        },
+        {
+          "claim": "Career preparation covers resume building and interview preparation.",
+          "excerpt": "resume building, interview preparation, skill development",
+          "source": "https://paruluniversity.online/undergraduate/online-bba-program/"
+        },
+        {
+          "claim": "Students connect with peers, alumni and industry leaders through webinars and networking events.",
+          "excerpt": "online discussions, webinars, and professional networking events",
+          "source": "https://paruluniversity.online/undergraduate/online-bba-program/"
+        }
+      ],
+      "copy": "Parul University's online BBA takes three years and is open to students who finished Class 12 in any stream. Live and recorded sessions cover marketing, finance, human resource management, business communication and entrepreneurship, with case studies and live projects. The page also lists add-on certifications and placement assistance that includes resume building and interview preparation."
     },
     "BCA": {
       "pageUrl": "https://paruluniversity.online/undergraduate/online-bca-program/",
@@ -345,21 +400,61 @@
     },
     "M.Com": {
       "pageUrl": "https://paruluniversity.online/postgraduate/online-m-com-program/",
-      "highlights": [],
+      "highlights": [
+        {
+          "claim": "The M.Com is aimed at roles in financial analysis, corporate accounting, taxation and business consultancy.",
+          "excerpt": "financial analysis, corporate accounting, taxation, and business consultancy",
+          "source": "https://paruluniversity.online/postgraduate/online-m-com-program/"
+        },
+        {
+          "claim": "Classes are delivered as live and recorded sessions.",
+          "excerpt": "Live & recorded sessions",
+          "source": "https://paruluniversity.online/postgraduate/online-m-com-program/"
+        },
+        {
+          "claim": "The programme offers recorded lectures, interactive modules and self-paced study.",
+          "excerpt": "recorded lectures, interactive modules, and self-paced study options",
+          "source": "https://paruluniversity.online/postgraduate/online-m-com-program/"
+        },
+        {
+          "claim": "Learning includes case studies, financial modelling and practical projects.",
+          "excerpt": "case studies, financial modeling, and practical projects",
+          "source": "https://paruluniversity.online/postgraduate/online-m-com-program/"
+        },
+        {
+          "claim": "The page lists add-on certifications for the M.Com, including Goods & Service Tax, Project Management and Microfinance.",
+          "excerpt": "Microfinance",
+          "source": "https://paruluniversity.online/postgraduate/online-m-com-program/"
+        }
+      ],
       "curriculum": [],
       "eligibility": {
-        "value": "Any bachelor degree with minimum 50% (General) and 45% (Reserve) from a recognised university",
+        "value": "Any bachelor degree with minimum 50% marks (General) and 45% (Reserve category) from a recognised university; no age restriction",
+        "excerpt": "any bachelor degree with minimum 50% marks for General category",
         "source": "https://paruluniversity.online/postgraduate/online-m-com-program/"
       },
       "duration": {
         "value": "2 years",
+        "excerpt": "Duration 2 years",
         "source": "https://paruluniversity.online/postgraduate/online-m-com-program/"
       },
       "examMode": {
-        "value": "AI-proctored online exams, taken from anywhere in a chosen time slot",
-        "source": "https://paruluniversity.online/postgraduate/online-m-com-program/"
+        "value": null,
+        "source": null
       },
-      "careerSupport": []
+      "careerSupport": [
+        {
+          "claim": "The page offers dedicated placement assistance.",
+          "excerpt": "dedicated placement assistance",
+          "source": "https://paruluniversity.online/postgraduate/online-m-com-program/"
+        },
+        {
+          "claim": "The page lists career development and competence building.",
+          "excerpt": "Career Development & Competence Building",
+          "source": "https://paruluniversity.online/postgraduate/online-m-com-program/"
+        }
+      ],
+      "copy": "Parul University aims its two-year online M.Com at roles in financial analysis, corporate accounting, taxation and business consultancy. Teaching uses live and recorded sessions, with case studies, financial modelling and practical projects. Applicants need a bachelor's degree with at least 50% marks, or 45% for reserved categories."
     },
     "MA": {
       "pageUrl": "https://paruluniversity.online/postgraduate/online-ma-program/",

@@ -156,39 +156,168 @@
     },
     "MCA": {
       "pageUrl": "https://niuonline.edu.in/programme-detail/mca/",
-      "highlights": [],
-      "curriculum": [],
+      "highlights": [
+        {
+          "claim": "The MCA syllabus is offered in three tracks: AI & Data Science, Cyber Security, and AI & ML.",
+          "excerpt": "Online MCA Program Syllabus AI & Data Science Cyber Security AI & ML",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        },
+        {
+          "claim": "The programme covers programming, software development, database management and cybersecurity.",
+          "excerpt": "programming, software development, database management, and cybersecurity",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        },
+        {
+          "claim": "Students attend interactive live lectures.",
+          "excerpt": "Interactive Live Lectures:",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        },
+        {
+          "claim": "The university says the online degree carries the same recognition as on-campus programmes.",
+          "excerpt": "the same recognition and value as traditional, on-campus programs",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        },
+        {
+          "claim": "Learning starts with access to the Learning Management System (LMS).",
+          "excerpt": "instant access to the Learning Management System (LMS)",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1 (all tracks): Problem Solving using C, Discrete Mathematics, Computer Organization & Architecture.",
+          "excerpt": "Problem Solving using C | Discrete Mathematics | Computer Organization & Architecture",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        },
+        {
+          "claim": "Semester 2 (all tracks): Web Technologies, Object Oriented Programming Using Java, Data Structures and Algorithms, Data Base Management System.",
+          "excerpt": "Web Technologies | Object Oriented Programming Using Java | Data Structures and Algorithms | Data Base Management System",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        },
+        {
+          "claim": "Semester 3 (all tracks): Unix & Shell Programming, Computer Network & Protocols, Software Engineering & Project Management.",
+          "excerpt": "Unix & Shell Programming | Computer Network & Protocols | Software Engineering & Project Management",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        },
+        {
+          "claim": "Semester 4 (all tracks): Project Work.",
+          "excerpt": "Project Work",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        },
+        {
+          "claim": "Cyber Security track papers include Ethical Hacking, and Cryptography and Network Security.",
+          "excerpt": "Paper 3 – Ethical Hacking | Paper 4 – Cryptography and Network Security",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        },
+        {
+          "claim": "AI & ML track papers include Introduction to Machine Learning.",
+          "excerpt": "Paper 2 – Introduction to Machine Learning",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        },
+        {
+          "claim": "AI & Data Science track papers include Deep Learning and Text Mining.",
+          "excerpt": "Paper 3 – Deep Learning and Text Mining",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        }
+      ],
       "eligibility": {
-        "value": "BCA / B.Sc. (CS or IT) / any graduation with CS for three years, or with Mathematics/Statistics/Business Maths at graduation or 10+2; page also prints 'Bachelor's degree (any discipline) or equivalent'.",
-        "source": "https://niuonline.edu.in/programme-detail/mca/"
+        "value": null,
+        "source": null
       },
       "duration": {
         "value": null,
         "source": null
       },
       "examMode": {
-        "value": "Term-end online exams, slot-booked",
+        "value": "Term-end online examinations, booked by the student through an online slot-booking exam form; each paper mixes objective and subjective questions. Two objective (MCQ) assignments per subject form the internal evaluation.",
+        "excerpt": "Term End Online Examinations",
         "source": "https://niuonline.edu.in/assessments/"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Noida International University offers its online MCA in three tracks: AI & Data Science, Cyber Security, and AI & ML. Every track shares core papers such as Problem Solving using C, Data Structures and Algorithms, and Software Engineering & Project Management. The fourth semester is project work. Teaching uses live lectures and the LMS, and term-end exams are online."
     },
     "BBA": {
       "pageUrl": "https://niuonline.edu.in/programme-detail/bba/",
-      "highlights": [],
-      "curriculum": [],
+      "highlights": [
+        {
+          "claim": "The BBA covers management, finance, marketing, human resources and operations.",
+          "excerpt": "management, finance, marketing, human resources, and operations,",
+          "source": "https://niuonline.edu.in/programme-detail/bba/"
+        },
+        {
+          "claim": "Students attend interactive live lectures.",
+          "excerpt": "Interactive Live Lectures:",
+          "source": "https://niuonline.edu.in/programme-detail/bba/"
+        },
+        {
+          "claim": "The programme uses real-world case studies and hands-on projects.",
+          "excerpt": "real-world case studies,",
+          "source": "https://niuonline.edu.in/programme-detail/bba/"
+        },
+        {
+          "claim": "The university says the online degree carries the same recognition as on-campus programmes.",
+          "excerpt": "the same recognition and value as traditional, on-campus programs",
+          "source": "https://niuonline.edu.in/programme-detail/bba/"
+        },
+        {
+          "claim": "Semester 5 and 6 electives are offered in Human Resources Management, Marketing and Finances.",
+          "excerpt": "Electives- Human Resources Management",
+          "source": "https://niuonline.edu.in/programme-detail/bba/"
+        },
+        {
+          "claim": "Learning starts with access to the Learning Management System (LMS).",
+          "excerpt": "instant access to the Learning Management System (LMS)",
+          "source": "https://niuonline.edu.in/programme-detail/bba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Principles of Management, Basic Accounting, Business Statistics.",
+          "excerpt": "Principles of Management | Basic Accounting | Business Statistics",
+          "source": "https://niuonline.edu.in/programme-detail/bba/"
+        },
+        {
+          "claim": "Semester 2: Organizational Behavior, Marketing Theory & Practices, Fintech & Cryptocurrency.",
+          "excerpt": "Organizational Behavior | Marketing Theory & Practices | Fintech & Cryptocurrency",
+          "source": "https://niuonline.edu.in/programme-detail/bba/"
+        },
+        {
+          "claim": "Semester 3: Business Law, Production & Operations Management.",
+          "excerpt": "Business Law | Production & Operations Management",
+          "source": "https://niuonline.edu.in/programme-detail/bba/"
+        },
+        {
+          "claim": "Semester 4: Supply Chain Management, Research Methodology.",
+          "excerpt": "Supply Chain Management | Research Methodology",
+          "source": "https://niuonline.edu.in/programme-detail/bba/"
+        },
+        {
+          "claim": "Semester 5: Strategic Management, Summer Internship Project.",
+          "excerpt": "Strategic Management | Summer Internship Project",
+          "source": "https://niuonline.edu.in/programme-detail/bba/"
+        },
+        {
+          "claim": "Semester 6: Entrepreneurship & Small Business Management, Research Project & Viva Voce.",
+          "excerpt": "Entrepreneurship & Small Business Management | Research Project & Viva Voce",
+          "source": "https://niuonline.edu.in/programme-detail/bba/"
+        }
+      ],
       "eligibility": {
-        "value": "Completed 10+2 examination (homepage tile: 10+2 in any stream from a recognised board).",
+        "value": "Candidate must have completed 10+2 examination",
+        "excerpt": "Candidate must have completed 10+2 examination",
         "source": "https://niuonline.edu.in/programme-detail/bba/"
       },
       "duration": {
-        "value": "3 years",
-        "source": "https://niuonline.edu.in/"
+        "value": null,
+        "source": null
       },
       "examMode": {
-        "value": "Term-end online exams, slot-booked",
+        "value": "Term-end online examinations, booked by the student through an online slot-booking exam form; each paper mixes objective and subjective questions. Two objective (MCQ) assignments per subject form the internal evaluation.",
+        "excerpt": "Term End Online Examinations",
         "source": "https://niuonline.edu.in/assessments/"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Noida International University's online BBA covers management, finance, marketing, human resources and operations, taught through live lectures, case studies and projects. In Semesters 5 and 6, students choose electives in Human Resources Management, Marketing or Finances. The final semester ends with a research project and viva voce. Term-end exams are online, and students book their own slot through an exam form."
     }
   },
   "blocked": [],

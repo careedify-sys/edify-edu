@@ -1,5 +1,55 @@
 # Fix log
 
+## 2026-12-02 · Official-site programme content on hubs, plus 5 small-university data corrections (branch feat/programme-content-2026-12-02, local only, not pushed)
+
+- **Why:** most BBA, MCA, B.Com and M.Com hubs had no official-site programme content, and three MBA hubs
+  (Chandigarh, TMU, MMU) had no profile file at all, so `withProfile()` in UniProgramBody rendered nothing extra
+  there. Reviewers R1, R2 and R3 checked the 2 Dec scrape item by item (excerpt verbatim in raw, 15 words or
+  fewer, live re-fetch sample, UGC-DEB Online(OL) row for every programme). Their approved blocks are in
+  audits/verify/programmes-approved-2026-12-02/, the logs in audits/verify/programmes-review-2026-12-02/rev-p1.md,
+  rev-p2.md and rev-m.md, and the raw scrape in audits/verify/programmes-2026-12-02/raw/.
+- **What (profiles):** 42 programme blocks across 27 universities merged into data/university-profiles/ for MBA, BBA, MCA, B.Com and
+  M.Com only, and only where the live key was empty (every live key was empty, so nothing was kept back). No BCA
+  key written (another session owns BCA). Graphic Era: MCA from graphic-era-university-online.json, MBA, BBA and
+  B.Com from the .r3.json, as the coordinator ruled. Eight thin programmes skipped: BRAOU M.Com, Manav Rachna
+  B.Com, Parul B.Com, St Aloysius MBA/MCA/M.Com, Calicut M.Com, VGU MCA. Banasthali and Sandip files are empty.
+- **What (new files):** chandigarh-university-online, teerthanker-mahaveer-university-online and
+  maharishi-markandeshwar-university-online are programme-only profiles (id, checkedOn, officialSite,
+  onlinePortal, portalOfficialEvidence from the approved file notes, programmes, notes). No university-level
+  arrays, so profileHasUniversitySections() is false and /universities/{id} renders as before.
+- **What (gate fixes, no new facts):** the validator caps each list at 8 items. Curriculum lists of one course per
+  item (Marwadi, NIU, Sathyabama, SGT, SRHU, Symbiosis, Uttaranchal, MSU, PSSOU) were grouped into one line per
+  semester or label from the same source, keeping every course. Chandigarh MBA highlights went 12 to 8: dropped the
+  FAQ specialisation list, case-based learning, the Harvard ManageMentor course list and the UGC-entitled line
+  (approvals already render it). En dashes in printed course names became hyphens. "Comprehensive Viva" (CSJMU B.Com,
+  CCSU BBA, TMU MBA) became "Viva", because "comprehensive" is a house-style banned word. Jamia MBA/MCA claims and
+  copy now say "UGC-DEB approved programmes" (the page heading also names AICTE; no MATCH recognition backs AICTE
+  for Jamia). MAHE B.Com highlight[0] no longer says "ACCA-accredited" (no MATCH recognition backs ACCA); the ACCA
+  exemption and training items stay.
+- **What (copy):** every new `copy` was rewritten with the humanizer:humanizer guidance (the reviewers had no Skill
+  tool): false "from X to Y" ranges removed, flatter sentence openings, "over 80 credits" made a plain "80 credits"
+  (an unattributed count), "never need to visit a campus" cut back to the item's "no campus visit is required".
+  Each copy was re-checked against that programme's approved items: no fees, no em or en dashes, no CLAUDE.md
+  banned words, no brand name.
+- **What (lib/data.ts, "small, apply" rows of rev-p1.md):**
+  - CCSU MCA eligibility (#3): programDetails.MCA.eligibility from ccsuniversitycdoe.com/masters-computer-applications-ol.html.
+  - IGNOU B.Com duration (#6): '3 Yrs' to '4 Years (48 to 96 months)', from ignou.ac.in/schools/programme/BCOMFOL.
+  - Gujarat University B.Com duration (#7): '3 Years' to '4 Years' (132 credits), from
+    online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.Com.
+  - Jamia Hamdard MBA eligibility (#8): University.eligibility (the MBA rule) now carries 50% (45% reserved) and
+    "work experience preferred", from jamiahamdardonline.ac.in/eligibility-criteria. eligibilityPct left at 0.
+  - Jamia Hamdard MCA eligibility (#9): programDetails.MCA.eligibility from the same page.
+  - #4 CCSU BBA duration and #5 IGNOU medium are "apply (no value change)": nothing to write. #12 BRAOU: no action.
+  - No duration feeds a hub title (generateMetadata does not read pd.duration), so none was skipped for that reason.
+- **Notes only ("MAJOR university: list only", not applied):** #1 MUJ B.Com eligibility also accepts a 10+3
+  diploma; #2 MUJ M.Com eligibility is a 10+2+3 bachelor's degree; #10 Manav Rachna B.Com is not offered online per
+  the portal (menu lists BBA, BCA, BA; /online-bcom/ 301s to a blog; last DEB row 2024-25); #11 MAHE's programme is
+  "BCom (Professional)". These are Rishi's.
+- **Scraper note:** the scraping-env toolkit's `common.py` Robots class now merges RFC 9309 groups for the same
+  user agent. It used to read only the first `User-agent: *` group, which is how Sandip's split groups looked
+  "allowed" (rev-m.md, Resolved 2). Per the coordinator, a robots re-audit of the 118 scraped hosts after the fix
+  found 0 that the old parser had wrongly cleared.
+
 ## 2026-12-02 · Integ final QA fixes: unsourced fee template lines, Hindustan internal notes (branch fix/integ-final-qa, local only, not pushed)
 
 - **Why:** the final integ QA (audits/qa/2026-12-02-integ-final.md) failed F1. C05 gave CUTN, Dr BR Ambedkar,

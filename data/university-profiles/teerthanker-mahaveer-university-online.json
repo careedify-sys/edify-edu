@@ -1,0 +1,110 @@
+{
+  "id": "teerthanker-mahaveer-university-online",
+  "checkedOn": "2026-12-02",
+  "officialSite": "https://www.tmu.ac.in/",
+  "onlinePortal": "https://www.tmuonline.ac.in/",
+  "portalOfficialEvidence": "Accepted by the review coordinator on 2 Dec 2026: tmu.ac.in links tmuonline.ac.in as its \"online website\" (https://www.tmu.ac.in/blog/what-is-an-online-mba-benefits-scope-and-career-opportunities). See audits/verify/programmes-review-2026-12-02/rev-m.md.",
+  "programmes": {
+    "MBA": {
+      "pageUrl": "https://www.tmuonline.ac.in/online-mba-finance",
+      "highlights": [
+        {
+          "claim": "The Finance MBA page lists 102 total credits and 22 contemporary courses.",
+          "excerpt": "102 Total Credits of Program 22 Contemporary Courses",
+          "source": "https://www.tmuonline.ac.in/online-mba-finance"
+        },
+        {
+          "claim": "The portal menu lists 11 MBA specialisations: Finance, Human Resource Management, Marketing, Digital Marketing, International Business, Logistics & Supply Chain, Data Analytics, Agri Business, Hospital & Healthcare Management, Operations Strategy & Project Management, and Banking, Fintech & AI.",
+          "excerpt": "MBA Specialisations Finance Human Resource Management Marketing Digital Marketing",
+          "source": "https://www.tmuonline.ac.in/"
+        },
+        {
+          "claim": "Semester 4 includes a dissertation based on on-the-job training, start-up engagement or family business exposure.",
+          "excerpt": "Dissertation Report Evaluation (Based on OJT /Start-up Engagements/ Family Business Exposure)",
+          "source": "https://www.tmuonline.ac.in/online-mba-finance"
+        },
+        {
+          "claim": "Portal-wide: classes include live sessions and recorded lectures on the LMS.",
+          "excerpt": "Classes include live sessions and recorded lectures accessible via the Learning Management System (LMS)",
+          "source": "https://www.tmuonline.ac.in/"
+        },
+        {
+          "claim": "Portal-wide: all live sessions are recorded for later viewing.",
+          "excerpt": "All live sessions are recorded for later viewing.",
+          "source": "https://www.tmuonline.ac.in/"
+        },
+        {
+          "claim": "Portal-wide: lecture notes, e-books, videos, case studies and quizzes are on the LMS for self-paced access.",
+          "excerpt": "available on the LMS for self-paced access",
+          "source": "https://www.tmuonline.ac.in/"
+        },
+        {
+          "claim": "Portal-wide: students can reach faculty in live Q&A sessions, discussion boards and scheduled one-on-one mentoring.",
+          "excerpt": "live Q&A sessions, discussion boards, and scheduled one-on-one mentoring",
+          "source": "https://www.tmuonline.ac.in/"
+        },
+        {
+          "claim": "Portal-wide: 24/7 access to a digital library of e-books, journals and research material.",
+          "excerpt": "24/7 Access to Digital Library",
+          "source": "https://www.tmuonline.ac.in/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1 (Finance page): Management Concepts & Practices, Accounting for Managers, Business Environment, Organizational Behavior, Business Communication, Human Values & Professional Ethics, Computer Fundamental & Information Systems, Self-Development for Managers; generic electives Managerial Economics and Quantitative Techniques for Managers.",
+          "excerpt": "Semester 1 MBACC101 Management Concepts & Practices MBACC102 Accounting for Managers",
+          "source": "https://www.tmuonline.ac.in/online-mba-finance"
+        },
+        {
+          "claim": "Semester 2: Marketing Management, Financial Management, Human Resource Management, Production and Operations Management, Managerial Communication, Business Research Methods; generic electives Legal Aspects of Business and Innovation & Entrepreneurship Development; viva-voce.",
+          "excerpt": "Semester 2 MBACC201 Marketing Management MBACC202 Financial Management",
+          "source": "https://www.tmuonline.ac.in/online-mba-finance"
+        },
+        {
+          "claim": "Semester 3 core: Strategic Management, International Business Management and Project Management, plus Finance courses such as Security Analysis and Portfolio Management, and a MOOC.",
+          "excerpt": "Semester 3 MBACC301 Strategic Management MBACC302 International Business Management",
+          "source": "https://www.tmuonline.ac.in/online-mba-finance"
+        },
+        {
+          "claim": "Semester 4 (Finance page): dissertation, Mergers and Acquisitions, Goods and Services Tax, Behavioral Finance, Business Analysis and Valuation, and a MOOC.",
+          "excerpt": "MBAF401 Mergers and Acquisitions MBAF402 Goods and Services Tax",
+          "source": "https://www.tmuonline.ac.in/online-mba-finance"
+        }
+      ],
+      "eligibility": {
+        "value": "Pass in a bachelor's programme of at least three years in any stream from a UGC-recognised university, minimum aggregate 50% or equivalent grade; 5% relaxation for SC/ST; final-semester candidates may apply.",
+        "excerpt": "Pass in an Undergraduate (Bachelor) Program of a minimum duration of three (3) years",
+        "source": "https://www.tmuonline.ac.in/online-mba-finance"
+      },
+      "duration": {
+        "value": "2 years, four semesters (stated in the page FAQ, worded as \"typical\")",
+        "excerpt": "The typical duration of an Online MBA in Finance is 2 years",
+        "source": "https://www.tmuonline.ac.in/online-mba-finance"
+      },
+      "examMode": {
+        "value": "Online proctored exams taken from home using a secure browser, with mock exams beforehand (portal FAQ).",
+        "excerpt": "Online proctored exams taken from home using a secure browser",
+        "source": "https://www.tmuonline.ac.in/"
+      },
+      "careerSupport": [
+        {
+          "claim": "Virtual career support covers resume-building workshops, industry-led webinars, career counselling and placement opportunities through the T&D department.",
+          "excerpt": "TMU will provides virtual career support including resume-building workshops",
+          "source": "https://www.tmuonline.ac.in/"
+        },
+        {
+          "claim": "Career services include resume reviews, interview preparation and access to job opportunities through recruitment drives and career platforms.",
+          "excerpt": "career services including resume reviews, interview preparation, and access to job opportunities",
+          "source": "https://www.tmuonline.ac.in/"
+        },
+        {
+          "claim": "The Finance page lists career roles such as Financial Analyst, Portfolio Manager, Risk Manager and Credit Analyst.",
+          "excerpt": "Here are several prominent career paths you can pursue",
+          "source": "https://www.tmuonline.ac.in/online-mba-finance"
+        }
+      ],
+      "copy": "Teerthanker Mahaveer University's online MBA typically takes two years over four semesters. The portal lists 11 specialisations, including Finance, Digital Marketing, Data Analytics and Agri Business. Classes mix live sessions with recorded lectures on the LMS, and students take proctored exams from home through a secure browser. The final semester has a dissertation based on on-the-job training, start-up work or family business exposure."
+    }
+  },
+  "notes": "Programme-only profile created 2026-12-02 from audits/verify/programmes-approved-2026-12-02/teerthanker-mahaveer-university-online.json. No university-level sections: the university profile page renders nothing from this file."
+}

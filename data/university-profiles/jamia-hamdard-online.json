@@ -169,40 +169,74 @@
   ],
   "programmes": {
     "MBA": {
-      "pageUrl": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
-      "highlights": [],
+      "pageUrl": "https://www.jamiahamdardonline.ac.in/programs",
+      "highlights": [
+        {
+          "claim": "The CDOE programmes page lists the MBA in online mode among its UGC-DEB approved programmes.",
+          "excerpt": "Master in Business Administration (MBA) Online mode",
+          "source": "https://www.jamiahamdardonline.ac.in/programs"
+        },
+        {
+          "claim": "The portal's eligibility page says work experience is preferred for the MBA.",
+          "excerpt": "Work experience is preferred.",
+          "source": "https://www.jamiahamdardonline.ac.in/eligibility-criteria"
+        },
+        {
+          "claim": "The CDOE exam portal page directs learners to Chrome on Android or the Qurio application on Windows or Mac; it does not say which programmes this covers.",
+          "excerpt": "Download and install the Qurio application for your Windows desktop or laptop computer.",
+          "source": "https://www.jamiahamdardonline.ac.in/exam-portal"
+        }
+      ],
       "curriculum": [],
       "eligibility": {
-        "value": "Bachelor's degree in any discipline (no percentage printed)",
-        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+        "value": "Bachelor's degree in any discipline from a recognised university with a minimum of 50% aggregate marks (45% for reserved categories); work experience preferred",
+        "source": "https://www.jamiahamdardonline.ac.in/eligibility-criteria"
       },
       "duration": {
         "value": "Four semesters (programme code 666)",
         "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
       },
       "examMode": {
-        "value": "Proctored online exam through LMS (Qurio), 8.30 a.m.-8.30 p.m. window, 3 hours",
-        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+        "value": "The CDOE Exam Portal page directs learners to Chrome on Android or the Qurio application on Windows/Mac. It does not say which programmes this covers.",
+        "source": "https://www.jamiahamdardonline.ac.in/exam-portal"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Jamia Hamdard's CDOE lists the MBA in online mode among its UGC-DEB approved programmes. The portal's eligibility page says work experience is preferred. For exams, the portal points learners to Chrome on Android or the Qurio application on Windows and Mac."
     },
     "MCA": {
-      "pageUrl": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
-      "highlights": [],
+      "pageUrl": "https://www.jamiahamdardonline.ac.in/programs",
+      "highlights": [
+        {
+          "claim": "The CDOE programmes page lists the MCA in online mode among its UGC-DEB approved programmes.",
+          "excerpt": "Master in Computer Application (MCA) - Online mode",
+          "source": "https://www.jamiahamdardonline.ac.in/programs"
+        },
+        {
+          "claim": "The portal's eligibility page says bridge courses apply for learners from non-IT backgrounds.",
+          "excerpt": "Bridge courses applicable for non-IT backgrounds.",
+          "source": "https://www.jamiahamdardonline.ac.in/eligibility-criteria"
+        },
+        {
+          "claim": "The CDOE exam portal page directs learners to Chrome on Android or the Qurio application on Windows or Mac; it does not say which programmes this covers.",
+          "excerpt": "Download and install the Qurio application for your Windows desktop or laptop computer.",
+          "source": "https://www.jamiahamdardonline.ac.in/exam-portal"
+        }
+      ],
       "curriculum": [],
       "eligibility": {
-        "value": "Bachelor's degree in any discipline",
-        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+        "value": "Bachelor's degree (B.Tech, BCA, B.Sc) with Mathematics at 10+2 or graduation level, at least 50% marks; bridge courses for non-IT backgrounds",
+        "source": "https://www.jamiahamdardonline.ac.in/eligibility-criteria"
       },
       "duration": {
-        "value": "Four semesters (code 667)",
+        "value": "Four semesters (programme code 667)",
         "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
       },
       "examMode": {
-        "value": "Proctored online exam through LMS (Qurio)",
-        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+        "value": "The CDOE Exam Portal page directs learners to Chrome on Android or the Qurio application on Windows/Mac. It does not say which programmes this covers.",
+        "source": "https://www.jamiahamdardonline.ac.in/exam-portal"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Jamia Hamdard's CDOE programmes page lists an online-mode MCA among its UGC-DEB approved programmes. Its eligibility page says learners from non-IT backgrounds take bridge courses. For exams, the portal points learners to Chrome on Android or the Qurio application on Windows or Mac."
     },
     "BBA": {
       "pageUrl": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",

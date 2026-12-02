@@ -269,41 +269,180 @@
     },
     "MCA": {
       "pageUrl": "https://www.onlineuu.in/mca.php",
-      "highlights": [],
-      "curriculum": [],
+      "highlights": [
+        {
+          "claim": "Learning combines live and recorded sessions.",
+          "excerpt": "Live + Recorded",
+          "source": "https://www.onlineuu.in/mca.php"
+        },
+        {
+          "claim": "The recommended study commitment is 8-10 hours a week.",
+          "excerpt": "8-10 hours/week",
+          "source": "https://www.onlineuu.in/mca.php"
+        },
+        {
+          "claim": "A dedicated mentor is assigned to each student.",
+          "excerpt": "a dedicated mentor is assigned to each student",
+          "source": "https://www.onlineuu.in/mca.php"
+        },
+        {
+          "claim": "Students get an integrated LMS and e-library.",
+          "excerpt": "Integrated LMS & e-library",
+          "source": "https://www.onlineuu.in/mca.php"
+        },
+        {
+          "claim": "Semester 4 is a Capstone Project.",
+          "excerpt": "Capstone Project",
+          "source": "https://www.onlineuu.in/mca.php"
+        },
+        {
+          "claim": "Students without a mathematics background take a compulsory bridge course.",
+          "excerpt": "for students having no Mathematics background compulsory bridge course",
+          "source": "https://www.onlineuu.in/mca.php"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: OOPS using C++, Operating System, Computer Organization and Architecture, Discrete Mathematics.",
+          "excerpt": "OOPS using C++ | Operating System | Computer Organization and Architecture | Discrete Mathematics",
+          "source": "https://www.onlineuu.in/mca.php"
+        },
+        {
+          "claim": "Semester 2: Python Programming, Data Structure, Software Engineering, Theory of Computation.",
+          "excerpt": "Python Programming | Data Structure | Software Engineering | Theory of Computation",
+          "source": "https://www.onlineuu.in/mca.php"
+        },
+        {
+          "claim": "Semester 3: Database Management System, Web Technology, Information Security, Artificial Intelligence, Soft Computing.",
+          "excerpt": "Database Management System | Web Technology | Information Security | Artificial Intelligence | Soft Computing",
+          "source": "https://www.onlineuu.in/mca.php"
+        },
+        {
+          "claim": "Semester 4: Capstone Project.",
+          "excerpt": "Capstone Project",
+          "source": "https://www.onlineuu.in/mca.php"
+        }
+      ],
       "eligibility": {
-        "value": "Passed BCA, B.Sc (CS), B.Sc (IT), B.E./B.Tech (CSE or IT) or equivalent degree",
+        "value": "B.C.A / B.Sc. (Computer Science) / B.Sc. (IT) / B.E. or B.Tech. (CSE or IT) or equivalent, OR any graduation degree preferably with Mathematics at 10+2 or graduation level; at least 50% marks (45% for reserved category) in the qualifying examination. Working professionals with 2 years of experience are asked to contact admissions.",
+        "excerpt": "Obtained at least 50% marks (45% marks in case of candidates belonging to",
         "source": "https://www.onlineuu.in/mca.php"
       },
       "duration": {
-        "value": "2 years, 4 semesters",
+        "value": "2 Years (total of 4 semesters)",
+        "excerpt": "Total of 4 semesters",
         "source": "https://www.onlineuu.in/mca.php"
       },
       "examMode": {
-        "value": "Online proctored",
-        "source": "https://www.onlineuu.in/faqs.php"
+        "value": null,
+        "source": null
       },
-      "careerSupport": [],
-      "copy": null
+      "careerSupport": [
+        {
+          "claim": "The university says it provides complete placement assistance.",
+          "excerpt": "We provide complete placement assistance for your selection in a reputed organization.",
+          "source": "https://www.onlineuu.in/mca.php"
+        },
+        {
+          "claim": "Students get career assistance and virtual job fairs.",
+          "excerpt": "Career Assistance & Exclusive Virtual Job Fairs",
+          "source": "https://www.onlineuu.in/mca.php"
+        }
+      ],
+      "copy": "Uttaranchal University's online MCA runs for two years and four semesters, and the university suggests 8-10 hours of study a week. Subjects include OOPS using C++, Python Programming, Information Security and Artificial Intelligence, and the course ends with a Capstone Project. Applicants without a mathematics background take a compulsory bridge course."
     },
     "BBA": {
       "pageUrl": "https://www.onlineuu.in/bba.php",
-      "highlights": [],
-      "curriculum": [],
+      "highlights": [
+        {
+          "claim": "Learning combines live and recorded sessions.",
+          "excerpt": "Live + Recorded",
+          "source": "https://www.onlineuu.in/bba.php"
+        },
+        {
+          "claim": "The recommended study commitment is 8-10 hours a week.",
+          "excerpt": "8-10 hours/week",
+          "source": "https://www.onlineuu.in/bba.php"
+        },
+        {
+          "claim": "A dedicated mentor is assigned to each student.",
+          "excerpt": "a dedicated mentor is assigned to each student",
+          "source": "https://www.onlineuu.in/bba.php"
+        },
+        {
+          "claim": "Students get an integrated LMS and e-library.",
+          "excerpt": "Integrated LMS & e-library",
+          "source": "https://www.onlineuu.in/bba.php"
+        },
+        {
+          "claim": "Specialisations: Marketing, Finance and Human Resource, each with four papers in Semesters V and VI.",
+          "excerpt": "Personal Selling and Sales force Management",
+          "source": "https://www.onlineuu.in/bba.php"
+        },
+        {
+          "claim": "Semesters V and VI each include a project report and presentation.",
+          "excerpt": "Project Report-II and Presentation",
+          "source": "https://www.onlineuu.in/bba.php"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Managerial Economics, Business Law, Fundamentals of Accounting.",
+          "excerpt": "Managerial Economics | Business Law | Fundamentals of Accounting",
+          "source": "https://www.onlineuu.in/bba.php"
+        },
+        {
+          "claim": "Semester 2: Financial Management, Strategic Management, Principles of Management.",
+          "excerpt": "Financial Management | Strategic Management | Principles of Management",
+          "source": "https://www.onlineuu.in/bba.php"
+        },
+        {
+          "claim": "Semester 3: Marketing of Services, Business Statistics, E-Commerce.",
+          "excerpt": "Marketing of Services | Business Statistics | E-Commerce",
+          "source": "https://www.onlineuu.in/bba.php"
+        },
+        {
+          "claim": "Semester 4: Human Resource Management, International Business, Research Methods in Business Management.",
+          "excerpt": "Human Resource Management | International Business | Research Methods in Business Management",
+          "source": "https://www.onlineuu.in/bba.php"
+        },
+        {
+          "claim": "Semester 5: Management Accounting.",
+          "excerpt": "Management Accounting",
+          "source": "https://www.onlineuu.in/bba.php"
+        },
+        {
+          "claim": "Semester 6: Management Information System.",
+          "excerpt": "Management Information System",
+          "source": "https://www.onlineuu.in/bba.php"
+        }
+      ],
       "eligibility": {
-        "value": "10+2 pass from a recognised board (the BBA page text says 'eligible to enroll in the BCA program', a copy error on the official page)",
-        "source": "https://www.onlineuu.in/bba.php"
+        "value": null,
+        "source": null
       },
       "duration": {
-        "value": "3 years, 6 semesters",
+        "value": "3 Years (total of 6 semesters)",
+        "excerpt": "Total of 6 semesters",
         "source": "https://www.onlineuu.in/bba.php"
       },
       "examMode": {
-        "value": "Online proctored",
-        "source": "https://www.onlineuu.in/faqs.php"
+        "value": null,
+        "source": null
       },
-      "careerSupport": [],
-      "copy": null
+      "careerSupport": [
+        {
+          "claim": "The university says it provides complete placement assistance.",
+          "excerpt": "We provide complete placement assistance for your selection in a reputed organization.",
+          "source": "https://www.onlineuu.in/bba.php"
+        },
+        {
+          "claim": "Students get career assistance and virtual job fairs.",
+          "excerpt": "Career Assistance & Exclusive Virtual Job Fairs",
+          "source": "https://www.onlineuu.in/bba.php"
+        }
+      ],
+      "copy": "Uttaranchal University's online BBA runs for three years across six semesters, with live and recorded classes. Students specialise in Marketing, Finance or Human Resource in the last two semesters, and each of those semesters ends with a project report and presentation. Each student gets a dedicated mentor, an integrated LMS and e-library, and career assistance that includes virtual job fairs."
     },
     "BCA": {
       "pageUrl": "https://www.onlineuu.in/bca.php",

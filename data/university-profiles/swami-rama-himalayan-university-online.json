@@ -125,22 +125,66 @@
     },
     "MCA": {
       "pageUrl": "https://srhuonline.com/mca-ol.html",
-      "highlights": [],
-      "curriculum": [],
+      "highlights": [
+        {
+          "claim": "The MCA covers software development, cloud computing and data analytics.",
+          "excerpt": "software development, cloud computing, data analytics, and more",
+          "source": "https://srhuonline.com/mca-ol.html"
+        },
+        {
+          "claim": "Semester 4 is either Project Work or Research Work.",
+          "excerpt": "OLMRD241 Research Work",
+          "source": "https://srhuonline.com/mca-ol.html"
+        },
+        {
+          "claim": "Discipline-specific electives include Cryptocurrency and Blockchain Technologies.",
+          "excerpt": "OLMCE121 Cryptocurrency and Blockchain Technologies",
+          "source": "https://srhuonline.com/mca-ol.html"
+        },
+        {
+          "claim": "A separate eligibility route exists for candidates with at least two years of work experience.",
+          "excerpt": "The Candidate possessing a minimum of 02(two) years of work experience",
+          "source": "https://srhuonline.com/mca-ol.html"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Advanced Data Structures, Discrete Mathematics, Advanced Computer Architecture, Data Communication and Computer Networks, Software Engineering & Project Management.",
+          "excerpt": "Advanced Data Structures | Discrete Mathematics | Advanced Computer Architecture | Data Communication and Computer Networks | Software Engineering & Project Management",
+          "source": "https://srhuonline.com/mca-ol.html"
+        },
+        {
+          "claim": "Semester 2: Advanced Data Base Management Systems, Advanced Java Programming, Advanced Operating Systems, Theory of Automata.",
+          "excerpt": "Advanced Data Base Management Systems | Advanced Java Programming | Advanced Operating Systems | Theory of Automata",
+          "source": "https://srhuonline.com/mca-ol.html"
+        },
+        {
+          "claim": "Semester 3: Design and Analysis of Algorithms, Compiler Design, Advanced Python, Full Stack Development.",
+          "excerpt": "Design and Analysis of Algorithms | Compiler Design | Advanced Python | Full Stack Development",
+          "source": "https://srhuonline.com/mca-ol.html"
+        },
+        {
+          "claim": "Semester 4: Project Work (or Research Work).",
+          "excerpt": "OLMPW241 Project Work",
+          "source": "https://srhuonline.com/mca-ol.html"
+        }
+      ],
       "eligibility": {
-        "value": "BCA / B.Sc (CS or IT) / B.E. or B.Tech (CSE or IT) or equivalent, preferably with Mathematics at 10+2 or graduation, at least 50% (45% reserved)",
+        "value": "BCA / B.Sc. (Computer Science) / B.Sc. (IT) / B.E. or B.Tech. (CSE or IT) or equivalent, OR any graduation degree preferably with Mathematics at 10+2 or graduation level; at least 50% marks (45% for reserved category) in the qualifying examination. Separate route: a bachelor's degree in any discipline plus at least two years of work experience.",
+        "excerpt": "obtained at least 50% marks (45% marks in case of candidates belonging to",
         "source": "https://srhuonline.com/mca-ol.html"
       },
       "duration": {
-        "value": "2 years, four semesters",
+        "value": "2 Years",
+        "excerpt": "This two-year program blends theory and tools",
         "source": "https://srhuonline.com/mca-ol.html"
       },
       "examMode": {
-        "value": "AI-assisted remote proctoring (university-wide regulation for online UG and PG)",
-        "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+        "value": null,
+        "source": null
       },
       "careerSupport": [],
-      "copy": null
+      "copy": "Swami Rama Himalayan University's online MCA takes two years and covers software development, cloud computing and data analytics. Core subjects include Advanced Data Structures, Compiler Design, Advanced Python and Full Stack Development. The fourth semester is either Project Work or Research Work. Graduates with at least 50% marks (45% for reserved categories) can apply, and a separate route admits candidates with two years of work experience."
     },
     "BBA": {
       "pageUrl": "https://srhuonline.com/online-bba-hons.html",

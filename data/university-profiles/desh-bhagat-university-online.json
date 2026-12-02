@@ -159,18 +159,73 @@
     },
     "BBA": {
       "pageUrl": "https://dbuonline.in/program/bba/",
-      "highlights": [],
-      "curriculum": [],
+      "highlights": [
+        {
+          "claim": "Specialisations listed include Banking & Financial Markets and Business Intelligence and Analytics.",
+          "excerpt": "Online BBA in Banking & Financial Markets Online BBA in Business Intelligence and Analytics",
+          "source": "https://dbuonline.in/program/bba/"
+        },
+        {
+          "claim": "The course aims to build an understanding of national and international markets in industries such as banking, logistics, finance and accounting.",
+          "excerpt": "understand the National and International Markets of various different industries like Banking, Logistics, Finance, Accounting",
+          "source": "https://dbuonline.in/program/bba/"
+        },
+        {
+          "claim": "Semester 5 includes Foundation of Digital Marketing.",
+          "excerpt": "Foundation of Digital Marketing",
+          "source": "https://dbuonline.in/program/bba/"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Marketing Principles and Management, Principles and Practices of Management, Commercial Law, Micro Economics, General English, Environmental Science.",
+          "source": "https://dbuonline.in/program/bba/"
+        },
+        {
+          "claim": "Semester 2: Basic Accounting, Macro Economics, Issues in Indian Commerce, Business Statistics, Human Resource Management, Communication Skills.",
+          "source": "https://dbuonline.in/program/bba/"
+        },
+        {
+          "claim": "Semester 3: Financial Management, Production and Operation Management, Banking and Insurance, Company Regulation, Business Environment, Office Automation.",
+          "source": "https://dbuonline.in/program/bba/"
+        },
+        {
+          "claim": "Semester 4: Strategic Management and Business Policy, Operation Research, Rural Marketing, Marketing of Services, Indian Financial System, E-Commerce.",
+          "source": "https://dbuonline.in/program/bba/"
+        },
+        {
+          "claim": "Semester 5: Corporate Strategy, Event Management, Foundation of Digital Marketing, Stock Market Operations, Artificial Intelligence, Entrepreneurship & Startup Management.",
+          "source": "https://dbuonline.in/program/bba/"
+        },
+        {
+          "claim": "Semester 6: Stress Management, Consumer Behavior, Social Media Marketing, Security Analysis and Portfolio Management, Understanding India, Advertising Management.",
+          "source": "https://dbuonline.in/program/bba/"
+        },
+        {
+          "claim": "Specialisations listed: General, Banking & Financial Markets, Business Intelligence and Analytics, Digital Marketing (one six-semester curriculum is printed; per-specialisation subjects are not stated).",
+          "source": "https://dbuonline.in/program/bba/"
+        }
+      ],
       "eligibility": {
-        "value": "10+2 pass or equivalent in any stream from a recognised board",
+        "value": "10+2 pass or its equivalent in any stream from a recognised board",
         "source": "https://dbuonline.in/program/bba/"
       },
       "duration": {
         "value": "3 years / 6 semesters",
         "source": "https://dbuonline.in/program/bba/"
       },
-      "examMode": null,
-      "careerSupport": []
+      "examMode": {
+        "value": null,
+        "source": null
+      },
+      "careerSupport": [
+        {
+          "claim": "Job opportunities named on the page include business entrepreneur, marketing executive, financial analyst, sales and operations in-charge, business development manager and retail manager (a list of roles, not a placement service).",
+          "excerpt": "Business Entrepreneur, Marketing Executive, Financial Analyst, Sales and Operations In-charge, Business Development Manager, Retail Manager",
+          "source": "https://dbuonline.in/program/bba/"
+        }
+      ],
+      "copy": "Desh Bhagat University lists four specialisations for its online BBA: General, Banking & Financial Markets, Business Intelligence and Analytics, and Digital Marketing. The page prints one six-semester plan. It opens with Marketing Principles and Basic Accounting, and the fifth and sixth semesters include Stock Market Operations, Artificial Intelligence and Social Media Marketing."
     },
     "B.Com": {
       "pageUrl": "https://dbuonline.in/program/bcom/",

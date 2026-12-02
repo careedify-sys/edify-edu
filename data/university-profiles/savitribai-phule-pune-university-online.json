@@ -123,21 +123,34 @@
     },
     "MCA": {
       "pageUrl": "https://www.cdoe.sppuef.in/course-libary",
-      "highlights": [],
+      "highlights": [
+        {
+          "claim": "SPPU's CDOE lists an MCA online programme in its course library.",
+          "excerpt": "MCA ONLINE PROGRAMME",
+          "source": "https://www.cdoe.sppuef.in/course-libary"
+        },
+        {
+          "claim": "SPPU's CDOE admissions page links online-programme admission for the M.C.A.",
+          "excerpt": "M.B.A., M.C.A., B.B.A., B.C.A.",
+          "source": "https://unipune.ac.in/cdoe/admissionjuly2026.html"
+        }
+      ],
       "curriculum": [],
       "eligibility": {
         "value": null,
         "source": null
       },
       "duration": {
-        "value": null,
-        "source": null
+        "value": "2 Years",
+        "excerpt": "Duration | 2 Years",
+        "source": "https://www.cdoe.sppuef.in/course-libary"
       },
       "examMode": {
         "value": null,
         "source": null
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Savitribai Phule Pune University's distance and online education centre lists a two-year MCA online programme in its course library. Its admissions page links to online admission for the M.C.A., as well as the M.B.A., B.B.A. and B.C.A."
     },
     "BBA": {
       "pageUrl": "https://www.cdoe.sppuef.in/course-libary",

@@ -322,39 +322,180 @@
     },
     "B.Com": {
       "pageUrl": "https://www.onlinemanipal.com/online-bcom-degree-muj",
-      "highlights": [],
-      "curriculum": [],
+      "highlights": [
+        {
+          "claim": "The page says learners study subjects like direct taxes, business statistics, investment options and mutual funds.",
+          "excerpt": "subjects like direct taxes, business statistics, investment options & mutual funds",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        },
+        {
+          "claim": "The programme is 120 credits, with a stated study load of 15-20 hours per week.",
+          "excerpt": "36 months 15-20 Hours Per Week 6 Sem 120 Credits",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        },
+        {
+          "claim": "Course mentors and round-the-clock student support are provided.",
+          "excerpt": "Get assistance from dedicated course mentors and 24×7 student support",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        },
+        {
+          "claim": "The page offers access to 110+ hours of professional education courses.",
+          "excerpt": "Access 110+ hours of professional education courses",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        },
+        {
+          "claim": "Learners get access to Manipal University Jaipur's alumni network.",
+          "excerpt": "Get access to Manipal University Jaipur’s prestigious alumni network.",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: General English, Economic Theory, Fundamentals of Accounting - I, Business Organization, Principles of Business Management.",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        },
+        {
+          "claim": "Semester 2: Computer Awareness and Internet, Marketing Management, Fundamentals of Accounting - II, Business Law, Fundamentals of Entrepreneurship and Innovation.",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        },
+        {
+          "claim": "Semester 3: Business Communication, Financial Management, Cost Accounting, Financial Services, E-Commerce, Simulation.",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        },
+        {
+          "claim": "Semester 4: Direct Taxes, Business Statistics, Business Environment, Environmental Science, Human Resource Management.",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        },
+        {
+          "claim": "Semester 5: core Management Accounting and Indirect Taxes, plus 3 subjects from the chosen elective.",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        },
+        {
+          "claim": "Semester 6: core Principles and Practice of Auditing and a Project, plus 3 subjects from the chosen elective.",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        },
+        {
+          "claim": "Electives/specialisations offered: Banking & FinTech, Business Accounting & Taxation, Accounting with AI, Economics, Business Analytics, Financial Analytics, E-Commerce, Digital Marketing with AI.",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        }
+      ],
       "eligibility": {
-        "value": "10+2",
+        "value": "10+2 from a recognised national or state board, or 10+3 diploma from a recognised national or state institute",
         "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
       },
       "duration": {
-        "value": "36 months (6 semesters)",
+        "value": "36 months, 6 semesters; may be completed in a maximum of 6 years",
         "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
       },
       "examMode": {
-        "value": null,
-        "source": null
+        "value": "Term-end examination held digitally: computer-based and online proctored",
+        "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
       },
-      "careerSupport": []
+      "careerSupport": [
+        {
+          "claim": "Placement drives and job fairs are listed.",
+          "excerpt": "Placement Drives and Job Fairs",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        },
+        {
+          "claim": "An AI-powered placement portal lets learners prepare for interviews and apply for job opportunities.",
+          "excerpt": "AI-powered placement portal allows learners to prepare for interviews and apply for job opportunities",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        },
+        {
+          "claim": "Live industry interaction sessions with experts are offered.",
+          "excerpt": "Live industry interaction sessions to connect learners to experts",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        },
+        {
+          "claim": "An employability skill assessment identifies strengths and weaknesses.",
+          "excerpt": "Identify your strengths and weaknesses through skill assessment",
+          "source": "https://www.onlinemanipal.com/online-bcom-degree-muj"
+        }
+      ],
+      "copy": "Manipal University Jaipur's online BCom has eight electives, including Banking & FinTech, Accounting with AI, E-Commerce and Digital Marketing with AI. It carries 120 credits over six semesters, and the stated study load is 15-20 hours a week. Learners get course mentors, 24x7 student support and access to the university's alumni network."
     },
     "M.Com": {
       "pageUrl": "https://www.onlinemanipal.com/online-mcom-degree-muj",
-      "highlights": [],
-      "curriculum": [],
+      "highlights": [
+        {
+          "claim": "Subjects named include risk management, audit and assurance, and business and economic laws.",
+          "excerpt": "learning subjects like risk management, audit & assurance, business & economic laws",
+          "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
+        },
+        {
+          "claim": "The programme is 80 credits, with a stated study load of 15-20 hours per week.",
+          "excerpt": "24 months 15-20 Hours Per Week 4 Sem 80 Credits",
+          "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
+        },
+        {
+          "claim": "Course mentors and round-the-clock student support are provided.",
+          "excerpt": "Get assistance from dedicated course mentors and 24×7 student support",
+          "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
+        },
+        {
+          "claim": "The M.Com programme coordinator is Dr. Asha Mamraj Sharma, Associate Professor, Centre for Distance and Online Education, MUJ.",
+          "excerpt": "Dr. Asha Mamraj Sharma is currently serving as Programme Coordinator of M.Com",
+          "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Management Concepts and Organizational Behaviour, Managerial Economics, Financial Management, Cost Analysis and Control, Business and Economic Laws.",
+          "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
+        },
+        {
+          "claim": "Semester 2: Business Research Methods, Strategic Management, Advance Accounting, Fundamentals of Direct Taxes, Project Planning, Appraisal and Control.",
+          "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
+        },
+        {
+          "claim": "Semester 3: core Audit and Ethics, Security Analysis and Portfolio Management, plus subjects from the chosen elective.",
+          "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
+        },
+        {
+          "claim": "Semester 4: core Financial Statement Analysis and Valuation and a Project, plus subjects from the chosen elective.",
+          "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
+        },
+        {
+          "claim": "Electives/specialisations offered: Accounting, Taxation, and Global Financial Reporting; Financial Analytics, AI and Decision Science; Banking, Fintech and Digital Financial Services.",
+          "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
+        }
+      ],
       "eligibility": {
-        "value": "Bachelor's degree",
+        "value": "10+2+3-year bachelor's degree from a recognised university/institution, or AIU-recognised equivalent",
         "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
       },
       "duration": {
-        "value": "24 months (4 semesters)",
+        "value": "24 months, 4 semesters; may be completed in a maximum of 4 years",
         "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
       },
       "examMode": {
-        "value": null,
-        "source": null
+        "value": "Term-end examination held digitally: computer-based and online proctored",
+        "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
       },
-      "careerSupport": []
+      "careerSupport": [
+        {
+          "claim": "Placement drives and job fairs are listed.",
+          "excerpt": "Placement Drives and Job Fairs",
+          "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
+        },
+        {
+          "claim": "An AI-powered placement portal lets learners prepare for interviews and apply for job opportunities.",
+          "excerpt": "AI-powered placement portal allows learners to prepare for interviews and apply for job opportunities",
+          "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
+        },
+        {
+          "claim": "Live industry interaction sessions with experts are offered.",
+          "excerpt": "Live industry interaction sessions to connect learners to experts",
+          "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
+        },
+        {
+          "claim": "An employability skill assessment identifies strengths and weaknesses.",
+          "excerpt": "Identify your strengths and weaknesses through skill assessment",
+          "source": "https://www.onlinemanipal.com/online-mcom-degree-muj"
+        }
+      ],
+      "copy": "The online MCom at Manipal University Jaipur has three electives: accounting and taxation, financial analytics with AI, and banking and fintech. The programme carries 80 credits and includes subjects such as risk management, audit and assurance, and business and economic laws. Dr. Asha Mamraj Sharma is the programme coordinator."
     },
     "MSc": {
       "pageUrl": "https://www.onlinemanipal.com/online-msc-mathematics-muj",

@@ -233,22 +233,97 @@
     },
     "BBA": {
       "pageUrl": "https://ssodl.edu.in/bachelor-of-business-administration",
-      "highlights": [],
-      "curriculum": [],
+      "highlights": [
+        {
+          "claim": "The BBA can be taken as a General BBA or with a single specialisation.",
+          "excerpt": "General B.B.A., B.B.A. with single specialization within the programme",
+          "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+        },
+        {
+          "claim": "Specialisations offered (choose any one): Human Resource Management, Marketing Management, International Business, Accounting and Finance, Environment Management, Entrepreneurship.",
+          "excerpt": "List of Specialisations Offered (Choose any one)",
+          "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+        },
+        {
+          "claim": "No campus visit is required.",
+          "excerpt": "100% Online Programmes- No campus visit required",
+          "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+        },
+        {
+          "claim": "Students have round-the-clock access to the Learning Management System.",
+          "excerpt": "24*7 Access to Learning Management System",
+          "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+        },
+        {
+          "claim": "Recorded sessions let students learn at their own pace.",
+          "excerpt": "Access to recorded sessions- learn at your own pace",
+          "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+        },
+        {
+          "claim": "Live teacher-student lectures and interactions are part of the programme.",
+          "excerpt": "Live Teacher - student lectures & interactions",
+          "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+        },
+        {
+          "claim": "Peer-to-peer doubt-solving sessions are offered.",
+          "excerpt": "Peer-to-peer doubt sharing & solving sessions",
+          "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+        },
+        {
+          "claim": "The curriculum was developed by experts from Symbiosis institutes.",
+          "excerpt": "Curriculum developed by experts from top 10 Symbiosis Institutes in India",
+          "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "Semester 1 generic core: Business Accounting, Organizational Behaviour, Principles of Microeconomics, Management Essentials.",
+          "excerpt": "Business Accounting | Organizational Behaviour | Principles of Microeconomics | Management Essentials",
+          "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+        },
+        {
+          "claim": "Semester 2 generic core: Business Statistics, Fundamentals of Marketing, Management Accounting, Human Resource Management.",
+          "excerpt": "Business Statistics | Fundamentals of Marketing | Management Accounting | Human Resource Management",
+          "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+        },
+        {
+          "claim": "Semester 3 generic core: Business Laws, Research Project.",
+          "excerpt": "Business Laws | Research Project",
+          "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+        },
+        {
+          "claim": "Semester 4 generic core: Operations Research, Service Learning.",
+          "excerpt": "Operations Research | Service Learning",
+          "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+        },
+        {
+          "claim": "Semester 5 generic core: Career Management, Data Analytics using MS-Excel, Dissertation.",
+          "excerpt": "Career Management | Data Analytics using MS-Excel | Dissertation",
+          "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+        },
+        {
+          "claim": "Semester 6 generic core: Business Analytics, a SWAYAM MOOC.",
+          "excerpt": "Business Analytics | SWAYAM MOOC",
+          "source": "https://ssodl.edu.in/bachelor-of-business-administration"
+        }
+      ],
       "eligibility": {
-        "value": "10+2 or equivalent with minimum 50% (45% SC/ST)",
+        "value": "Passed Standard XII (10+2) or equivalent examination from any recognised Board with a minimum of 50% marks (45% for SC/ST) or equivalent grade",
+        "excerpt": "Passed Standard XII (10+2) or equivalent examination from any recognised Board",
         "source": "https://ssodl.edu.in/bachelor-of-business-administration"
       },
       "duration": {
-        "value": "36 months (Online)",
+        "value": "36 Months (Online)",
+        "excerpt": "36 Months (Online).",
         "source": "https://ssodl.edu.in/bachelor-of-business-administration"
       },
       "examMode": {
-        "value": "30% internal / 70% external, with some courses 100% continuous assessment (Annexure A)",
+        "value": "Online assessments as per UGC guidelines",
+        "excerpt": "Online assessments as per UGC Guidelines",
         "source": "https://ssodl.edu.in/bachelor-of-business-administration"
       },
       "careerSupport": [],
-      "copy": null
+      "copy": "The online BBA from Symbiosis runs for 36 months. Students take it as a General BBA or pick one specialisation, such as Human Resource Management, Marketing Management, International Business or Entrepreneurship. Teaching uses recorded sessions, live lectures and an LMS that is open round the clock, and no campus visit is required. Assessments are online, as per UGC guidelines."
     },
     "BCA": {
       "pageUrl": "https://ssodl.edu.in/bachelor-of-computer-application",

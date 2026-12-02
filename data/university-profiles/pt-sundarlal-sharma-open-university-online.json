@@ -178,8 +178,35 @@
     },
     "M.Com": {
       "pageUrl": "https://www.pssou.ac.in/program/OL_MCOM",
-      "highlights": [],
-      "curriculum": [],
+      "highlights": [
+        {
+          "claim": "The portal lists the Master of Commerce as a postgraduate programme in Online Learning mode.",
+          "excerpt": "Post Graduate Program Online Learning",
+          "source": "https://www.pssou.ac.in/program/OL_MCOM"
+        },
+        {
+          "claim": "The programme is offered under the Department of Commerce, School of Commerce and Management.",
+          "excerpt": "offered under the Department of Commerce (SCHOOL OF COMMERCE AND MANAGEMENT)",
+          "source": "https://www.pssou.ac.in/program/OL_MCOM"
+        },
+        {
+          "claim": "The page names Dr. Mordhawaj Tripathi, Assistant Professor, among the department faculty guiding the programme.",
+          "excerpt": "Dr. Mordhawaj Tripathi",
+          "source": "https://www.pssou.ac.in/program/OL_MCOM"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "M.Com (Previous) papers: Managerial Economics, Advanced Accounting, Accounting for Managerial Decisions, Principles and Practices of Banking and Insurance, Corporate Legal Framework.",
+          "excerpt": "MANAGERIAL ECONOMICS | ADVANCED ACCOUNTING | ACCOUNTING FOR MANAGERIAL DECISIONS | PRINCIPLES AND PRACTICES OF BANKING AND INSURANCE | CORPORATE LEGAL FRAMEWORK",
+          "source": "https://www.pssou.ac.in/program/OL_MCOM"
+        },
+        {
+          "claim": "M.Com (Final) papers: Research Methodology, International Business, Cost and Management Accounting, Cost and Management Audit.",
+          "excerpt": "RESEARCH METHODOLOGY | INTERNATIONAL BUSINESS | COST AND MANAGEMENT ACCOUNTING | COST AND MANAGEMENT AUDIT",
+          "source": "https://www.pssou.ac.in/program/OL_MCOM"
+        }
+      ],
       "eligibility": {
         "value": null,
         "source": null
@@ -192,7 +219,8 @@
         "value": null,
         "source": null
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Pt. Sundarlal Sharma (Open) University offers its Master of Commerce in Online Learning mode, through the Department of Commerce in its School of Commerce and Management. Previous-year papers include Managerial Economics, Advanced Accounting and Corporate Legal Framework. The final year covers Research Methodology, International Business and Cost and Management Accounting. The page names Dr. Mordhawaj Tripathi, Assistant Professor, among the faculty who guide the programme."
     },
     "MSc": {
       "pageUrl": "https://www.pssou.ac.in/program/OL_MSCMAT",
