@@ -1,6 +1,40 @@
 # Fix log
 
-## 2026-11-28 · MBA C02: online MBA facts for 19 universities (branch fix/mba-facts-c02, not pushed)
+## 2026-12-02 · MBA C02 QA R1 and merge onto integ 2efbd3fa (branch fix/mba-facts-c02, not pushed)
+
+- **R1 (audits/qa/2026-12-02-mba-facts-c02-premerge-rerun.md):** the DBU MBA hub QuickAnswers said "It offers 1
+  specialisations" (q2 lead, also in the FAQPage JSON-LD) and "Against: 1 specialisations, a narrow choice". dbuonline.in
+  lists 7. DBU now sits in C01's META_MBA_SPEC_COUNT (lib/seo/meta-freeze.ts) at 2, the count main printed, so
+  isPartialSpecList drops the count and the con from q2 and switches q5 to the partial-list wording. Built HTML: 0 hits
+  for "1 specialisation" or "narrow choice" in text or JSON-LD. The hub head ("2+") and profile head ("6+") match integ.
+- **Why the floor file stays:** step 3 allowed retiring lib/seo/spec-count-floor.ts only if C01's helpers gave identical
+  output apart from R1. They do not. C01 drops the count from the Program/Course JSON-LD, where main prints "2+", and
+  prints "Partial list" labels where C02 prints "n/a" or no count. So every line two chunks share checks in this order:
+  the C02 floor (DBU), then the C01 partial list (SGT, VGU), then the C00 head freeze (Sharda), then the live list. The
+  shared lines are the hub Program JSON-LD, SchemaBlock, UniHero, the UniProgramBody FAQ, CompareClient,
+  ProgramPageClient and ProgrammeComparisonTable. The built pages show DBU's /programs/mba row as "n/a" and VGU's as
+  "Partial list". Heads match integ on all 20 SGT, VGU, Sharda and DBU profile, hub and spec pages. Sharda's text and
+  JSON-LD counts also match integ.
+- **Merges:** integ 7058a96 (C01, C03), 27693c02 (city-state ratchet, nothing new) and 2efbd3fa (C00). They follow the
+  QA notes:
+  - One programme gate. shouldIndexUniversity(id, program) carries the C02 Shobhit doubt. shouldIndexProgramme adds the
+    C04 JSON. The hub decision and robots lines add C03's isMbaDebGated.
+  - app/sitemap.ts keeps the Shobhit exclusion beside C04's and C03's.
+  - The Shobhit hub keeps its breadcrumb JSON-LD and drops only the programme schema.
+  - /fees uses C05's pricedHead/publishedHead with TITLE_COUNT = max(pricedHead, 125).
+  - Fee tokens apply MBA_HEAD_FROZEN_FEELESS first, then mbaHeadFeeToken.
+  - redirects.json keeps both sides, with no duplicate sources.
+- **Bharathidasan MBA dropped out of the sitemap in the merge, and that is fixed.** C00 redirects every Bharathidasan
+  MBA spec URL. C02's redirect-source skip in scripts/build-valid-urls.js then left the pair with no manifest row.
+  backfill-manifest-from-data.js rebuilds valid-urls.json from the manifest, so the indexable hub vanished. The skip now
+  keeps one hub-only row (spec_slug '', the same shape the multi-name-cell repair writes) for a pair it would otherwise
+  empty. valid-urls.json now equals integ's. The sitemap differs from integ only by Shobhit MBA (2,258 vs 2,259).
+- **/fees:** the title is "125 Universities Compared". The meta says "published total fee for 61". That is integ's
+  frozen 59 plus MGU (Rs 1,00,000) and ADBU (Rs 96,000), which C02 gives printed totals; both read "On request" on integ.
+  The body says 62: C05's head view freezes one row, the same gap QA saw.
+- **21 posts dated 2026-12-02:** check-blog-updated-at compares with HEAD only. Integ had edited these posts on 28 Nov,
+  when they were already dated 2026-11-28. Accepted by the coordinator; the gate is unchanged.
+- **Gates:** fee-baseline 197, blog-fees 1672, em-dash 224, city-state 26. None rose. `npm run build` exits 0.
 
 - **QA fixes (2026-12-02, audits/qa/2026-11-28-mba-facts-c02-premerge.md):**
   - F1, DBU spec counts. dbuonline.in lists 7 MBA specialisations; removing General Management left 1 in our data, and the

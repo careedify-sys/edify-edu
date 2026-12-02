@@ -223,6 +223,7 @@ let fragmentRowsSkipped = 0
 // ── Build URL sets ────────────────────────────────────────────────────────────
 const uniSlugs      = new Set()
 const uniProgPairs  = new Set()
+const redirectSkippedPairs = new Set() // MBA C02: pairs that lost a row to the redirect-source skip
 const uniSpecTriples = new Set()
 const programs      = new Set()
 const programSpecs  = new Set()
@@ -298,6 +299,7 @@ for (const row of rows) {
     // them to the manifest and the resolver accepted a spec the hub no longer lists.
     if (finalSpecSlug && SPEC_REDIRECT_SOURCES.has(`/universities/${uniSlug}/${program}/${finalSpecSlug}`)) {
       skipped++
+      redirectSkippedPairs.add(`${uniSlug}|${program}`)
       continue
     }
 
@@ -312,6 +314,19 @@ for (const row of rows) {
       uniSpecTriples.add(`${uniSlug}/${program}/${finalSpecSlug}`)
       programSpecs.add(`${program}/${finalSpecSlug}`)
     }
+  }
+}
+
+// MBA C02 merge (2026-12-02): when every spec row of a (university, programme)
+// pair is a redirect source, the skip above left the pair with no manifest row,
+// and scripts/backfill-manifest-from-data.js rebuilds valid-urls.json from the
+// manifest, so the indexable hub dropped out of the sitemap. Bharathidasan MBA
+// hit this once C00 redirected all its MBA spec URLs. Keep one hub-only row
+// (spec_slug ''), the same shape the multi-name-cell repair above writes.
+for (const pair of redirectSkippedPairs) {
+  const [uniSlug, program] = pair.split('|')
+  if (!manifest.some(r => r.university_slug === uniSlug && r.program === program)) {
+    manifest.push({ university_slug: uniSlug, program, spec_slug: '', spec_name: '' })
   }
 }
 

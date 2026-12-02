@@ -173,7 +173,7 @@ export default function ProgrammeComparisonTable({
                     <span className="text-xs text-ink-3">Not ranked</span>
                   )}
                 </td>
-                <td className="px-3 py-3 text-center text-ink-2">{isPartialMbaSpecList(u.id, program) ? 'Partial list' : (specCount || <span className="text-xs text-ink-3">n/a</span>)}</td>
+                <td className="px-3 py-3 text-center text-ink-2">{/* C02 floor (DBU) first: specCount is 0, so "n/a". Then C01's partial list (SGT, VGU). */}{!specCountBelowOfficial(u.id, program) && isPartialMbaSpecList(u.id, program) ? 'Partial list' : (specCount || <span className="text-xs text-ink-3">n/a</span>)}</td>
                 <td className="px-3 py-3 text-right">
                   {fee
                     ? <span className="font-semibold text-navy">{fee}</span>
