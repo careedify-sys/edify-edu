@@ -37,6 +37,7 @@ import SectionPlacements  from './SectionPlacements'
 import BeyondAdmissionSection from './BeyondAdmissionSection'
 import TopHirers          from './TopHirers'
 import RedFlagsBlock      from './RedFlagsBlock'
+import NaacGradeWarning   from './NaacGradeWarning'
 import ComparisonTable    from './ComparisonTable'
 import HonestVerdict      from './HonestVerdict'
 import FAQBlock           from './FAQBlock'
@@ -475,6 +476,9 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
           { id: 'reviews', label: 'Reviews' },
           { id: 'faqs', label: 'FAQs' },
         ]} />
+
+        {/* NAAC below B++ warning (CLAUDE.md), driven by u.naac */}
+        <NaacGradeWarning u={u} cleanName={cleanName} />
 
         {/* 2-column body */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8">

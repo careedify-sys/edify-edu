@@ -758,8 +758,10 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 161600,
     feeMax: 200000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    // MBA sweep C00 (2026-11-28): eligibility as printed on lpuonline.com/online-mba-course (audits/verify/lovely-professional-university-online-mba-2026-11-28.md row 8). No 50% floor is published.
+    // C00 QA N2 (2026-12-02): the same page also prints "Completed Chartered Accountancy (CA) from Institute of Chartered Accountants of India (ICAI) or Completed Cost & Management Accountancy (CMA) from Institute of Cost Accountants of India (ICAI)" (Eligibility tab and FAQ, read 2026-12-02).
+    eligibility: 'Bachelor\'s degree in any discipline or equivalent, or Company Secretary (CS) from ICSI, or Chartered Accountancy (CA) from ICAI or Cost & Management Accountancy (CMA) from the Institute of Cost Accountants of India (no minimum percentage published)',
+    eligibilityPct: 0,
     tagline: 'DUAL specialization option (e.g., Marketing + Digital Marketing) at ₹40,400/sem; UGC-DEB entitled; WES recognized',
     description: 'UGC DEB approved online programs from Lovely Professional University (LPU Online). NAAC A++ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Graduates seeking marketing leadership', 'working marketing professionals', 'digital marketers seeking career upgrade'],
@@ -1385,6 +1387,28 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'mangalayatan-university-online',
+    // MBA sweep C00 (2026-11-28): audits/verify/mangalayatan-university-online-mba-2026-11-28.md.
+    // mangalayatan.in links "Online Learning" to muonline.ac.in (row 1). The MBA Fee
+    // Structure tab prints "Total Program Fee: ₹67,000 (all inclusive)" and its parts
+    // (rows 2-3). feeMin/feeMax were the shared 60000/200000 placeholder; they now
+    // carry the printed total. No EMI is published (row 4), so emiFrom stays 0.
+    officialUrl: 'https://www.muonline.ac.in',
+    feeVerifiedOn: '2026-11-28',
+    programFees: { mba: { fee: 67000 } },
+    feePlans: {
+      mba: [{
+        id: 'standard', label: 'Online MBA',
+        rows: [
+          { mode: 'Total programme fee (all inclusive)', total: 67000 },
+          { mode: 'Annual fee', instalment: 33000 },
+          { mode: 'Course fee per semester', instalment: 15000 },
+          { mode: 'Exam fee per semester', instalment: 1500 },
+          { mode: 'One-time registration fee', instalment: 1000 },
+        ],
+        notes: ['Each line is as printed on the university fee tab. The university describes the total as all inclusive.'],
+        source: 'https://muonline.ac.in/courses/mba (Fee Structure tab), read 2026-11-28', checkedOn: '2026-11-28',
+      }],
+    },
     logo: '/logos/university_logos/mangalayatan-logo.svg',
     name: 'Mangalayatan University Online',
     abbr: 'MUO',
@@ -1398,11 +1422,12 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 60000,
-    feeMax: 200000,
+    feeMin: 67000,
+    feeMax: 67000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    // MBA sweep C00 (2026-11-28): eligibility as printed on muonline.ac.in/courses/mba (audits/verify/mangalayatan-university-online-mba-2026-11-28.md row 6). No 50% floor is published.
+    eligibility: '10+2 from a recognised board and a graduation degree from a recognised university (no minimum percentage published)',
+    eligibilityPct: 0,
     tagline: 'Negotiation & Counseling + Industrial Relations & Labour Enactments + Global HRM + Organization Development + Group and',
     description: 'UGC DEB approved online programs from Mangalayatan University. NAAC A+ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['HR professionals targeting industrial relations, global HRM, OD and negotiation roles'],
@@ -1410,7 +1435,11 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programs: ['MBA', 'MCA', 'BBA', 'BCA', 'M.Com', 'MSc', 'BA'],
     programDetails: {
       'MBA': {
-        specs: ['Marketing Management', 'Finance', 'Human Resource Management', 'Business Analytics', 'Operations Management', 'Logistics & Supply Chain Management', 'International Business', 'Digital Marketing'],
+        // MBA sweep C00 (2026-11-28): the portal lists four MBA specialisations (HR, Marketing,
+        // Operations, Finance; audits/verify/mangalayatan-university-online-mba-2026-11-28.md row 8).
+        // Business Analytics, Logistics & SCM, International Business and Digital Marketing are not
+        // offered; their spec URLs 308 to the MBA hub (lib/data/redirects.json).
+        specs: ['Marketing Management', 'Finance', 'Human Resource Management', 'Operations Management'],
         fees: '₹67,000',
         duration: '2 Yrs',
         roles: ['HR Executive', 'IR Executive', 'L&D Coordinator', 'Talent Acquisition Trainee'],
@@ -2211,8 +2240,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 200000,
     feeMax: 200000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    // MBA sweep C00 (2026-11-28): eligibility as printed on chitkara.edu.in/online MBA major pages (audits/verify/chitkara-university-online-mba-2026-11-28.md row 7). No 50% floor is published.
+    eligibility: 'Graduation or equivalent from a recognised university or institution; a foreign degree needs an AIU equivalence certificate (no minimum percentage published)',
+    eligibilityPct: 0,
     tagline: 'Pharmaceutical Management + Cyber Security + International Finance specs at NAAC A+ Punjab uni; 500+ recruiters',
     description: 'UGC DEB approved online programs from Chitkara University. NAAC A+ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Finance professionals targeting senior roles', 'BFSI aspirants', 'CFA/CFP study'],
@@ -2380,8 +2410,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 150000,
     feeMax: 150000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    // MBA sweep C00 (2026-11-28): the MBA page prints "ELIGIBILITY Graduation" with no percentage (audits/verify/sharda-university-online-mba-2026-11-28.md row 9).
+    eligibility: 'Graduation (no minimum percentage published)',
+    eligibilityPct: 0,
     tagline: 'NAAC A+ accredited · UGC DEB approved online programs',
     description: 'UGC DEB approved online programs from Sharda University (Sharda Online). NAAC A+ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
@@ -2389,7 +2420,11 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programs: ['MBA', 'MCA', 'BCA', 'M.Com', 'BA', 'BBA'],
     programDetails: {
       'MBA': {
-        specs: ['Marketing', 'Finance', 'Human Resource Management', 'Data Science and Analytics', 'Healthcare and Hospital Administration', 'Strategic Human Resource Management'],
+        // MBA sweep C00 (2026-11-28): "Strategic Human Resource Management" is not among the seven
+        // specialisations on shardaonline.ai (audits/verify/sharda-university-online-mba-2026-11-28.md
+        // row 12); its spec URL 308s to the MBA hub. The other names differ from the portal's compound
+        // names but renaming them would change spec titles, so they wait for Rishi.
+        specs: ['Marketing', 'Finance', 'Human Resource Management', 'Data Science and Analytics', 'Healthcare and Hospital Administration'],
         fees: '\u20b91,50,000',
         duration: '2 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],
@@ -2764,7 +2799,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 292000,
     feeMax: 292000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
+    // MBA sweep C00 (2026-11-28): the MAHE MBA is for working professionals: the portal requires work experience and an SOP video from fresh graduates (audits/verify/manipal-academy-higher-education-online-mba-2026-11-28.md row 8).
+    eligibility: '10+2+3 bachelor\'s degree with at least 50% aggregate marks (work experience in reputed organisations is required; fresh graduates submit a Statement of Purpose video)',
     eligibilityPct: 50,
     tagline: 'NAAC A++ | Institution of Eminence | NIRF #3 University 2025 — MAHE Online MBA from one of India\'s top-ranked universities',
     description: 'UGC DEB approved online programs from Manipal Academy of Higher Education (MAHE). NAAC A++ accredited. Valid for corporate hiring and higher education across India.',
@@ -2835,7 +2871,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       }
     },
     color: '#1B4FBE',
-  rankingBadge: 'NIRF #39 (Management)',
+  // MBA sweep C00 (2026-11-28): rankingBadge 'NIRF #39 (Management)' removed. #39 is
+  // TAPMI's rank (nirfConstituent above), not MAHE Online's. nirfindia.org was
+  // blocked on 2026-11-28, so no replacement badge (sheet row 14).
   enrollments: 500,
   },
   {
@@ -2859,8 +2897,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 73500,
     feeMax: 73500,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    // MBA sweep C00 (2026-11-28): kluonline.edu.in/mba says graduates in any discipline are eligible, no percentage (audits/verify/kl-university-online-mba-2026-11-28.md row 7).
+    eligibility: 'Graduation in any discipline (no minimum percentage published)',
+    eligibilityPct: 0,
     tagline: 'UGC Category-1 institution: one of highest autonomy status',
     description: 'UGC DEB approved online programs from Koneru Lakshmaiah Education Foundation (KL University). NAAC A++ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Finance professionals targeting investment analysis and financial services', 'NAAC A++ degree seekers'],
@@ -2950,8 +2989,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 175125,
     feeMax: 238000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    // MBA sweep C00 (2026-11-28): eligibility as printed on onlinecu.in/online-mba.php (audits/verify/chandigarh-university-online-mba-2026-11-28.md row 8). No 50% floor is published.
+    eligibility: 'Bachelor\'s degree in any discipline from a recognised university or institution; graduates of professional programmes such as CA or ICWA are also eligible (no minimum percentage published)',
+    eligibilityPct: 0,
     tagline: 'Triple Industry Certified MBA plan: two subjects taught by PwC India experts, plus PMI and Harvard certificates',
     description: 'UGC DEB approved online programs from Chandigarh University (CU Online). NAAC A+ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Graduates seeking management careers', 'working professionals wanting MBA without career break', 'CA/CS/CMA seeking MBA upgrade'],
@@ -2978,7 +3018,10 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
           { slug: 'retail-management', name: 'Retail Management' },
           { slug: 'disaster-management', name: 'Disaster Management' },
           { slug: 'entertainment-and-media', name: 'Entertainment and Media' },
-          { slug: 'fintech', name: 'FinTech' },
+          // MBA sweep C00 (2026-11-28): FinTech removed. onlinecu.in lists it as a separate
+          // programme, "MBA FinTech (Grant Thornton Bharat)", not as an elective of this MBA
+          // (audits/verify/chandigarh-university-online-mba-2026-11-28.md row 10). Its spec URL
+          // 308s to the MBA hub.
           { slug: 'data-science-and-artificial-intelligence', name: 'Data Science and Artificial Intelligence' },
           { slug: 'general-management', name: 'General Management' },
           { slug: 'international-relations', name: 'International Relations' },
@@ -3133,8 +3176,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 110000,
     feeMax: 110000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    // MBA sweep C00 (2026-11-28): eligibility as printed on iulonline.in/mba (audits/verify/integral-university-online-mba-2026-11-28.md row 6). No 50% floor is published.
+    eligibility: 'Bachelor\'s degree from a recognised university, or equivalent (no minimum percentage published)',
+    eligibilityPct: 0,
     tagline: 'Comprehensive curriculum with mandatory \\\"Summer',
     description: 'UGC DEB approved online programs from Integral University (Integral Online). NAAC A+ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
@@ -3223,8 +3267,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
-    eligibility: 'Graduation with 50% marks from recognized university',
-    eligibilityPct: 50,
+    // MBA sweep C00 (2026-11-28): eligibility for Indian students as printed on manavrachnaonline.com/online-mba/ (audits/verify/manav-rachna-online-mba-2026-11-28.md row 8). No 50% floor is published.
+    eligibility: 'Bachelor\'s degree of at least 3 years (no minimum percentage published)',
+    eligibilityPct: 0,
     tagline: 'NAAC A++ accredited · UGC DEB approved online programs',
     description: 'UGC DEB approved online programs from Manav Rachna Centre for Distance and Online E. NAAC A++ accredited. Valid for corporate hiring and higher education across India.',
     forWho: ['Working professionals seeking management qualification', 'Graduates targeting corporate careers'],
@@ -3401,6 +3446,34 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
   },
   {
     id: 'bharathidasan-university-online',
+    // MBA sweep C00 (2026-11-28): audits/verify/bharathidasan-university-online-mba-2026-11-28.md.
+    // The BDU CDOE page links "Online Programs" to bduedu.in (row 1). The online MBA
+    // page prints "Total fees Rs. 91,000" on every tab, plus semester and year lines
+    // (rows 2-5) and charges outside the total (row 6). feeMin/feeMax were the shared
+    // 60000/200000 placeholder; they now carry the printed total. No EMI (row 7).
+    officialUrl: 'https://www.bduedu.in',
+    feeVerifiedOn: '2026-11-28',
+    programFees: { mba: { fee: 91000 } },
+    feePlans: {
+      mba: [{
+        id: 'standard', label: 'Online MBA',
+        rows: [
+          { mode: 'Total fees (lump sum)', total: 91000 },
+          { mode: 'Year 1', instalment: 46000 },
+          { mode: 'Year 2', instalment: 45000 },
+          { mode: 'Semester 1', instalment: 23500 },
+          { mode: 'Semesters 2, 3 and 4 (each)', instalment: 22500 },
+        ],
+        extras: [
+          { label: 'Admission processing fee', amount: 500 },
+          { label: 'Examination fee', amount: 1000, per: 'per subject' },
+          { label: 'Mark statement', amount: 300, per: 'per semester exam' },
+          { label: 'Project or dissertation', amount: 2000 },
+        ],
+        notes: ['Fees for Indian students, as printed on the university fee tabs. The extra charges are not in the total.'],
+        source: 'https://www.bduedu.in/online-mba, read 2026-11-28', checkedOn: '2026-11-28',
+      }],
+    },
     logo: '/logos/university_logos/bharathidasan-university-online.webp',
     name: 'Bharathidasan University Online',
     abbr: 'BUO',
@@ -3414,8 +3487,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeMin: 60000,
-    feeMax: 200000,
+    feeMin: 91000,
+    feeMax: 91000,
     emiFrom: 0,
     eligibility: 'Graduation with 50% marks from recognized university',
     eligibilityPct: 50,
@@ -3426,7 +3499,11 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programs: ['MBA', 'BBA', 'BA', 'MA'],
     programDetails: {
       'MBA': {
-        specs: ['Finance', 'Human Resource Management', 'Marketing', 'Operations Management', 'Systems'],
+        // MBA sweep C00 (2026-11-28): the online MBA "offers no specialization"; Marketing, Finance,
+        // Human Resource, Systems and Operations are electives inside one MBA
+        // (audits/verify/bharathidasan-university-online-mba-2026-11-28.md row 11). The five spec
+        // pages implied a named specialisation on the degree, so they 308 to the MBA hub.
+        specs: [],
         fees: '₹91,000',
         duration: '2 Years',
         roles: ['Management Trainee', 'Business Analyst', 'Operations Executive'],

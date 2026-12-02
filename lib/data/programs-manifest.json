@@ -876,36 +876,6 @@
     "spec_name": ""
   },
   {
-    "university_slug": "bharathidasan-university-online",
-    "program": "mba",
-    "spec_slug": "finance",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "bharathidasan-university-online",
-    "program": "mba",
-    "spec_slug": "hr-management",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "bharathidasan-university-online",
-    "program": "mba",
-    "spec_slug": "marketing",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "bharathidasan-university-online",
-    "program": "mba",
-    "spec_slug": "operations",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "bharathidasan-university-online",
-    "program": "mba",
-    "spec_slug": "systems",
-    "spec_name": ""
-  },
-  {
     "university_slug": "bharati-vidyapeeth-university-online",
     "program": "bba",
     "spec_slug": "agribusiness",
@@ -1401,12 +1371,6 @@
     "university_slug": "chandigarh-university-online",
     "program": "mba",
     "spec_slug": "finance",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "chandigarh-university-online",
-    "program": "mba",
-    "spec_slug": "fintech",
     "spec_name": ""
   },
   {
@@ -5383,12 +5347,6 @@
   },
   {
     "university_slug": "sharda-university-online",
-    "program": "mba",
-    "spec_slug": "strategic-human-resource-management",
-    "spec_name": "Strategic Human Resource Management"
-  },
-  {
-    "university_slug": "sharda-university-online",
     "program": "mca",
     "spec_slug": "ar",
     "spec_name": ""
@@ -7616,32 +7574,8 @@
   {
     "university_slug": "mangalayatan-university-online",
     "program": "mba",
-    "spec_slug": "business-analytics",
-    "spec_name": "Business Analytics"
-  },
-  {
-    "university_slug": "mangalayatan-university-online",
-    "program": "mba",
     "spec_slug": "operations-management",
     "spec_name": "Operations Management"
-  },
-  {
-    "university_slug": "mangalayatan-university-online",
-    "program": "mba",
-    "spec_slug": "logistics-supply-chain-management",
-    "spec_name": "Logistics & Supply Chain Management"
-  },
-  {
-    "university_slug": "mangalayatan-university-online",
-    "program": "mba",
-    "spec_slug": "international-business",
-    "spec_name": "International Business"
-  },
-  {
-    "university_slug": "mangalayatan-university-online",
-    "program": "mba",
-    "spec_slug": "digital-marketing",
-    "spec_name": "Digital Marketing"
   },
   {
     "university_slug": "mangalayatan-university-online",
@@ -8464,18 +8398,6 @@
     "program": "mcom",
     "spec_slug": "human-resource-management",
     "spec_name": "Human Resource Management"
-  },
-  {
-    "university_slug": "bharathidasan-university-online",
-    "program": "mba",
-    "spec_slug": "human-resource-management",
-    "spec_name": "Human Resource Management"
-  },
-  {
-    "university_slug": "bharathidasan-university-online",
-    "program": "mba",
-    "spec_slug": "operations-management",
-    "spec_name": "Operations Management"
   },
   {
     "university_slug": "bharathidasan-university-online",

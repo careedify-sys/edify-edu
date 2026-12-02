@@ -13,6 +13,7 @@ import { SAMPLE_DEGREES, getSampleDegree } from '@/lib/sample-degrees'
 import type { Program, University } from '@/lib/data'
 import UniHighlights from './UniHighlights'
 import { formatSpecList } from '@/lib/data'
+import { frozenMbaSpecCount } from '@/lib/seo/spec-count-head-freeze'
 import { COUPONS, TIER_AMOUNTS } from '@/lib/coupons'
 import { COUPON_PAGES } from '@/lib/coupon-pages'
 import EnquiryModal from '@/components/EnquiryModal'
@@ -153,7 +154,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
     },
     {
       q:`What programs does ${u.name} offer online?`,
-      a:`${u.name} offers ${u.programs.length} online programs: ${u.programs.join(', ')}. ${displayProgram} is among the most popular. Each program has multiple specialisations.${feeText(displayProgram) ? ` The ${displayProgram} fee is ${feeText(displayProgram)}.` : ' Fees for the current intake are not published here yet, so request them before you apply.'}`
+      a:`${u.name} offers ${u.programs.length} online programs: ${u.programs.join(', ')}. ${displayProgram} is among the most popular.${u.programs.every(p => (u.programDetails?.[p]?.specs?.length || 0) > 1) ? ' Each program has multiple specialisations.' : ''}${feeText(displayProgram) ? ` The ${displayProgram} fee is ${feeText(displayProgram)}.` : ' Fees for the current intake are not published here yet, so request them before you apply.'}`
     },
     {
       q: mbaDebGap(u.id, displayProgram) ? `Is ${u.name} ${displayProgram} valid, and what does the UGC-DEB register show?` : `Is ${u.name} ${displayProgram} valid and UGC approved?`,
@@ -175,9 +176,14 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
     },
     {
       q:`What specialisations are available in ${u.name} ${displayProgram}?`,
-      // C01 (2026-11-28): an empty specs array means no published list (Marwadi,
-      // MMU MBA). Say so rather than fall back to a stock list.
-      a: pd?.specs && pd.specs.length === 0 ? `${u.name} does not publish ${/^[AEFHILMNORSX]/.test(displayProgram) ? 'an' : 'a'} ${displayProgram} specialisation list that edifyedu.in could verify. Ask the university which specialisations are open for the current session before you apply.` : `${u.name} ${displayProgram} offers specialisations including ${formatSpecList(pd?.specs, 5) || 'General, Finance, Marketing, HR'}. ${pd?.specs && pd.specs.length > 5 ? `A total of ${pd.specs.length} specialisations are available.` : ''} Specialisation choice typically happens at the time of application.`
+      // No invented list when the record holds none. C01: an empty specs array
+      // means no published list (Marwadi, MMU MBA). C00 QA F3: the old fallback
+      // said "General, Finance, Marketing, HR" for Bharathidasan.
+      a: pd?.specs?.length
+        ? `${u.name} ${displayProgram} offers specialisations including ${formatSpecList(pd.specs, 5)}. ${pd.specs.length > 5 ? `A total of ${pd.specs.length} specialisations are available.` : ''} Specialisation choice typically happens at the time of application.`
+        : pd?.specs
+        ? `${u.name} does not publish ${/^[AEFHILMNORSX]/.test(displayProgram) ? 'an' : 'a'} ${displayProgram} specialisation list that edifyedu.in could verify. Ask the university which specialisations are open for the current session before you apply.`
+        : `edifyedu.in holds no named specialisation for the ${u.name} ${displayProgram}. Ask our counsellor which electives your intake offers.`
     },
     {
       q:`What jobs can I get after ${u.name} ${displayProgram}?`,
@@ -526,7 +532,8 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                       { label: 'Duration', value: pd.duration, icon: '⏱️' },
                       ...(pd.avgSalary ? [{ label: 'Avg Salary', value: pd.avgSalary, icon: '📈' }] : []),
                       // C01 QA round 3: a partial MBA list (lib/seo/meta-freeze.ts) gets no count tile.
-                      ...(displayProgram === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined ? [] : [{ label: 'Specialisations', value: pd.specs.length ? `${pd.specs.length}+` : 'Not published', icon: '🎯' }]),
+                      // Sharda's MBA tile follows its head freeze (6+, portal prints 7) so the page agrees with itself (C00 re-QA N2).
+                      ...(displayProgram === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined ? [] : [{ label: 'Specialisations', value: pd.specs.length ? `${(displayProgram === 'MBA' ? frozenMbaSpecCount(u.id) : undefined) ?? pd.specs.length}+` : 'Not published', icon: '🎯' }]),
                     ].map(item => (
                       <div key={item.label} className="bg-surface-2 rounded-lg p-4 text-center">
                         <div className="text-2xl mb-1">{item.icon}</div>

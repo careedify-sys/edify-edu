@@ -79,10 +79,14 @@
     }
   },
   "retired": {
+    "bharathidasan-university-online|mba": ["finance", "finance-and-accounting", "finance-management", "financial-management", "hr-management", "hrm", "human-resource", "human-resource-management", "human-resources", "human-resources-management", "marketing", "marketing-management", "operations", "operations-management", "production-and-operations-management", "production-management", "production-operations", "production-operations-management", "sales-and-marketing", "systems"],
+    "chandigarh-university-online|mba": ["fintech", "fintech-management"],
     "dy-patil-university-online|bca": ["bca"],
     "gla-university-online|mba": ["advertising-brand-management", "aviation-management", "banking-insurance", "entrepreneurship", "healthcare-management", "media-management", "oil-gas-management", "project-management", "retail", "retail-management"],
     "gls-university-online|bba": ["public"],
     "karnataka-state-open-university-online|mcom": ["marketing-management-and-human"],
+    "mangalayatan-university-online|mba": ["analytics", "business-analytics", "business-analytics-and-ai", "data-analytics", "digital-marketing", "digital-marketing-management", "digital-mktg", "international-business", "international-business-management", "intl-business", "logistics-and-supply-chain-management", "logistics-scm", "logistics-supply-chain", "logistics-supply-chain-management", "operations-and-supply-chain-management", "operations-supply-chain-management", "supply-chain-logistics", "supply-chain-management"],
+    "sharda-university-online|mba": ["strategic-human-resource-management"],
     "sharda-university-online|mca": ["ar", "vr-and-information-security"],
     "shoolini-university-online|bba": ["bba"],
     "shoolini-university-online|bca": ["bca"],
