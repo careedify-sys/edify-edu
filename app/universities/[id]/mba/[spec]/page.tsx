@@ -1,6 +1,6 @@
 // app/universities/[id]/mba/[spec]/page.tsx
 // University MBA Specialization Page - e.g., /universities/amity-university-online/mba/marketing
-import { headView } from '@/lib/seo/c05-head-freeze'
+import { headView, descView } from '@/lib/seo/c05-head-freeze'
 import { notFound, redirect } from 'next/navigation'
 import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 import type { Metadata } from 'next'
@@ -72,7 +72,7 @@ export async function generateMetadata(
       `${shortName} MBA ${shortSpec} ${year}: ${fee}${naacSegment(u.naac)} | edifyedu.in`,
       shortSpec,
     )
-  const baseDescription = clampDescription(`Online MBA in ${spec} from ${titleName}: ${metaFee ? `${metaFee} fees` : 'fees on request'}, eligibility, syllabus and admission ${year}.${naacSuffix(u.naac)}${nirfStr}. ${debApprovedSentence(u.id)} Compare before you enrol.`)
+  const baseDescription = clampDescription(`Online MBA in ${spec} from ${titleName}: ${metaFee ? `${metaFee} fees` : 'fees on request'}, eligibility, syllabus and admission ${year}.${naacSuffix(descView(uReal)?.naac)}${nirfStr}. ${debApprovedSentence(u.id)} Compare before you enrol.`)
 
   // Mode-unverified universities: see lib/seo/mode-unverified.ts.
   // MBA C02: passing 'MBA' also applies the programme-level doubt (Shobhit).

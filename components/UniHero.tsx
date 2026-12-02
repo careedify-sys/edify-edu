@@ -1,6 +1,7 @@
 'use client'
 
 import { specCountBelowOfficial, officialSpecNames } from '@/lib/seo/spec-count-floor'
+import { naacDatedNote, naacAccreditedFor } from '@/lib/seo/naac-dated'
 import Image from 'next/image'
 import { isPartialMbaSpecList } from '@/lib/seo/meta-freeze'
 import type { University, ProgramDetail, Program } from '@/lib/data'
@@ -95,7 +96,7 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
     : doubt
     ? `edifyedu.in cannot confirm that ${cleanName} holds UGC-DEB entitlement for this ${program} this session. ${doubt.register} Check deb.ugc.ac.in and contact the university directly.`
     : spec
-    ? `${program} with ${spec} specialisation from ${cleanName}. ${basis ? basis.metaSentence : 'UGC DEB approved.'}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}`
+    ? `${program} with ${spec} specialisation from ${cleanName}. ${basis ? basis.metaSentence : 'UGC DEB approved.'}${naacAccreditedFor(u.id, u.naac)}`
     : (cleanCareerOutcome(pd.careerOutcome || '') || `Advance your career with an Online ${program} from ${cleanName}. ${showSpecCount ? `Choose from ${official?.length ?? specs.length}+ industry-relevant specialisations. ` : ''}Study while working.`)
 
   // MBA reads u.eligibility, the string the body and FAQ print, so the tile
@@ -167,7 +168,8 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
     { label: !specOneTime && isLabelledFee(exactFee) ? 'Programme fee' : 'Total Fees', value: feeValue, highlight: true, sub: feeDetail, checked: feeChecked },
     { label: 'Duration',   value: pd.duration || '2 Years',       highlight: false },
     ...(eligibilityLabel ? [{ label: 'Eligibility', value: eligibilityLabel, highlight: false, sub: eligibilityNote }] : []),
-    { label: 'NAAC',       value: u.naac,                         highlight: false },
+    // Hub facts 2026-12-02: a dated grade carries its cycle and declaration date (lib/seo/naac-dated.ts).
+    { label: 'NAAC',       value: u.naac,                         highlight: false, ...(naacDatedNote(u.id, u.naac) ? { sub: naacDatedNote(u.id, u.naac)! } : {}) },
     ...((u as any).nirfMgt && (u as any).nirfMgt < 200
       ? [{ label: 'NIRF Mgmt', value: `#${(u as any).nirfMgt}${u.nirfYear ? ` (${u.nirfYear})` : ''}`, highlight: false }]
       : u.nirf > 0 && u.nirf < 500

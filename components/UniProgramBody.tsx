@@ -1,6 +1,7 @@
 // UniProgramBody.tsx — full 21-section template for uni×program pages (MBA, BBA, BCA, MCA)
 // Server component; embeds client sub-components where needed.
 import { specCountBelowOfficial, officialSpecNames } from '@/lib/seo/spec-count-floor'
+import { naacDatedGrade } from '@/lib/seo/naac-dated'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
 import { ChevronRight } from 'lucide-react'
@@ -244,7 +245,8 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
         ? `At least ${frozenMbaSpecCount(u.id)}. edifyedu.in holds these: ${formatSpecList(specs)}. Confirm the full list with our counsellor.`
         : `${specs.length} specialisation${specs.length === 1 ? '' : 's'}: ${formatSpecList(specs)}.` }] : []),
     { q: `Is ${cleanName} NAAC accredited?`,
-      a: u.naac ? `Yes. ${cleanName} holds NAAC ${u.naac} accreditation${nirfSuffix}.` : `${cleanName} is UGC-DEB entitled for online delivery. No NAAC grade is published on this page yet, so confirm the current grade at naac.gov.in.` },
+      // Hub facts 2026-12-02: dated wording where our computed cycle date has passed (lib/seo/naac-dated.ts).
+      a: u.naac && naacDatedGrade(u.id, u.naac) ? `${cleanName} was graded NAAC ${naacDatedGrade(u.id, u.naac)}.${nirfLabel ? ` It holds a ${nirfLabel} rank.` : ''}` : u.naac ? `Yes. ${cleanName} holds NAAC ${u.naac} accreditation${nirfSuffix}.` : `${cleanName} is UGC-DEB entitled for online delivery. No NAAC grade is published on this page yet, so confirm the current grade at naac.gov.in.` },
     // B3 batch 2: non-MBA pages printed the MBA rule (u.eligibility). They now
     // print a programme-level rule or drop the question.
     ...(program === 'MBA'

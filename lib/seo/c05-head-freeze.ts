@@ -23,6 +23,8 @@ type Before = {
   feeMax?: number
   mbaFees?: string
   mbaSpecs?: string[]
+  /** Hold these fields in titles only; descriptions follow the record (see descView). */
+  titleOnly?: true
 }
 
 const BEFORE_C05: Record<string, Before> = {
@@ -36,6 +38,13 @@ const BEFORE_C05: Record<string, Before> = {
   'bennett-university-online': { city: '' },
   'atlas-skilltech-university-online': { naac: '', city: '', mbaFeeless: true },
   'bml-munjal-university-online': { naac: '', city: '' },
+  // Hub facts 2026-12-02 (audits/verify/hub-contradictions-2026-12-02.md, case 9):
+  // NAAC's list as on 14-08-2025 has no row for O.P. Jindal Global University (the
+  // A row is O.P. Jindal University, Raigarh) and Supabase has none, so lib/data.ts
+  // drops the grade. The profile title carried "NAAC A" and titles are frozen, so
+  // the title keeps it until Rishi signs off a title change; every description,
+  // body and schema reads the record (descView).
+  'op-jindal-global-university-online': { naac: 'A', titleOnly: true },
   'sage-university-online': {
     feeMin: 60000,
     feeMax: 150000,
@@ -81,6 +90,15 @@ export function headView<T extends University | undefined | null>(u: T): T {
     }
   }
   return v as T
+}
+
+/**
+ * The record as head DESCRIPTIONS see it: headView, except for titleOnly entries,
+ * whose descriptions follow the real record (O.P. Jindal, 2026-12-02).
+ */
+export function descView<T extends University | undefined | null>(u: T): T {
+  if (!u) return u
+  return BEFORE_C05[u.id]?.titleOnly ? u : headView(u)
 }
 
 /** For slim-record counts in heads (programme spec pages, /fees title). */

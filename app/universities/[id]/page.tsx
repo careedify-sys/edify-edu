@@ -1,6 +1,7 @@
 // app/universities/[id]/page.tsx
 // ✅ Server Component — enables SSG, per-page metadata, and optimal Lighthouse scores
-import { headView } from '@/lib/seo/c05-head-freeze'
+import { headView, descView } from '@/lib/seo/c05-head-freeze'
+import { naacDatedShort } from '@/lib/seo/naac-dated'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { UNIVERSITIES, getUniversityById } from '@/lib/data'
@@ -82,6 +83,12 @@ export async function generateMetadata(
   const naacSeg = u.naac
     ? `NAAC ${u.naac}`
     : shouldIndexUniversity(u.id) ? 'UGC-DEB Entitled' : 'Delivery Mode Unconfirmed'
+  // Hub facts 2026-12-02: the description reads descView (O.P. Jindal: title keeps its
+  // frozen grade, the meta follows the record) and dates a lapsed-cycle grade (lib/seo/naac-dated.ts).
+  const dNaac = descView(uReal)?.naac
+  const naacSegDesc = dNaac
+    ? `NAAC ${naacDatedShort(u.id, dNaac) ?? dNaac}`
+    : shouldIndexUniversity(u.id) ? 'UGC-DEB Entitled' : 'Delivery Mode Unconfirmed'
   const mainProg = u.programs[0] || 'MBA'
   // C01 QA F2: the MBA share uses META_MBA_SPEC_COUNT where set (lib/seo/meta-freeze.ts).
   // C00: Sharda keeps its pre-C00 head count, see lib/seo/spec-count-head-freeze.ts.
@@ -103,12 +110,12 @@ export async function generateMetadata(
   const specStr = specCount > 3 ? ` ${specCount}+ specialisations.` : ''
   const cityStr = u.city && u.city !== 'Online' && !META_CITY_FROZEN.has(u.id) ? ` Based in ${u.city}.` : ''
   // CTR-tuned description: numeric facts first, no "Compare/Explore" lead, micro-CTA at end.
-  let description = `${cleanName} online courses: ${progStr}.${hasFee ? ` ${feeStr} fees.` : ''}${nirfHook} ${naacSeg}. ${debApprovedSentence(u.id)}${specStr}${cityStr} Check ${year} eligibility, syllabus & placement data free.`
+  let description = `${cleanName} online courses: ${progStr}.${hasFee ? ` ${feeStr} fees.` : ''}${nirfHook} ${naacSegDesc}. ${debApprovedSentence(u.id)}${specStr}${cityStr} Check ${year} eligibility, syllabus & placement data free.`
   if (description.length < 150) {
     // Same guards as the primary description. A record with few programmes and
     // no city produces a short primary string and falls through to here, which
     // is how "fees 0K, NAAC  accredited" reached the meta tags.
-    description = `${cleanName} online courses ${year}: ${progStr}.${hasFee ? ` ${feeStr} fees.` : ''} ${u.naac ? `NAAC ${u.naac} accredited` : 'UGC-DEB entitled'}${nirfStr}.${specStr}${cityStr} See verified fees, syllabus & honest placement data. Check eligibility free.`
+    description = `${cleanName} online courses ${year}: ${progStr}.${hasFee ? ` ${feeStr} fees.` : ''} ${dNaac ? `NAAC ${naacDatedShort(u.id, dNaac) ?? `${dNaac} accredited`}` : 'UGC-DEB entitled'}${nirfStr}.${specStr}${cityStr} See verified fees, syllabus & honest placement data. Check eligibility free.`
   }
 
   const keywords = [
