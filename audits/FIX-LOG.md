@@ -1,5 +1,31 @@
 # Fix log
 
+## 2026-12-02 · Mode gate round 2: red flags, placements, ABC block, badge mark, Sharda FAQ count; C00 verify sheets (branch fix/integ-mode-gate-copy, not pushed)
+
+- **Why:** QA on e24154e0 (audits/qa/2026-12-02-integ-mode-gate-copy.md) failed item 1. The 8 gated MBA pages (DBAOU and
+  Devi Ahilya hubs and their 3 spec pages each) had lost the approval and "Classes Online" claims, but three components
+  the first round did not reach still described an online programme: RedFlagsBlock ("An online MBA from ...", "career
+  services it offers online learners", "LMS forums", "an online UGC-DEB approved MBA is valid"), SectionPlacements
+  ("Placement support for online learners", "on the online MBA") and Devi Ahilya's content JSON ABC block ("mandatory
+  for online programme enrolment").
+- **What:** all three read the same flag, `bodyDebBasis(...)?.deliveryUnconfirmed`. RedFlagsBlock swaps in three
+  mode-neutral flags: the mode is not confirmed so do not plan around live sessions, placement is not a guarantee, and the
+  brand-equity caveat without "online". SectionPlacements drops "online" from its two sentences, keeping the old JSX for
+  every other page so their text does not move. UniProgramBody skips the ABC block, as it already skips the TL;DR,
+  UGC-DEB section and JSON FAQs. ApprovalBadges prints a red "!" instead of the green tick for that status only.
+- **Sharda (QA item 2):** the template FAQ "What specialisations ... in MBA?" (and its FAQPage JSON-LD) still said "5
+  specialisations" beside the 6+ head freeze. It now reads frozenMbaSpecCount like q5: "At least 6. edifyedu.in holds
+  these: ...". No number was typed.
+- **Provenance (QA P1):** the 20 C00 MBA verify sheets of 2026-11-28 that lib/data.ts and this log cite were never
+  committed (they sat untracked in the mba-c00 worktree). They are now in audits/verify/, copied byte-for-byte and not
+  edited (commit 5c9c67bf).
+- **Proof:** a fresh base worktree at 2efbd3fa (the old one was gone) and this tip, both built, both under next start.
+  The whole-site prerender diff and a 2,996-URL live diff give 0 status changes and 0 head changes. Only these changed:
+  the 8 gated pages, the SGT and VGU hub JSON-LD (full stop), the lpu-vs-chandigarh post text, and the Sharda hub (text,
+  plus JSON-LD for the count only). On the 8 pages the approval, "Classes Online", LMS, "online learners", "on the online
+  MBA", "An online MBA from", ABC-enrolment and green-tick strings are all 0. The only "live sessions" hit is the new flag
+  that tells readers not to assume them. /fees still reads 125 and 59.
+
 ## 2026-12-02 · C00 post-merge R3/N1/N2: CU specialisation counts in lpu-vs-chandigarh, Sharda Q5 count (branch fix/integ-mode-gate-copy, not pushed)
 
 - **Why:** audits/qa/2026-12-02-mba-facts-c00-postmerge.md R3 found lib/blog.ts lpu-vs-chandigarh-university-online-mba-2026

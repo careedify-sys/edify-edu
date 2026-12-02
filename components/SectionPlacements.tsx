@@ -5,9 +5,12 @@ interface Props {
   pd: ProgramDetail
   cleanName: string
   program: string
+  // integ QA 2026-12-02: the programme's online mode is not confirmed
+  // (lib/data/mode-unverified-programmes.json), so no "online" wording here.
+  deliveryUnconfirmed?: boolean
 }
 
-export default function SectionPlacements({ pd, cleanName, program }: Props) {
+export default function SectionPlacements({ pd, cleanName, program, deliveryUnconfirmed }: Props) {
   const hasRoles = pd.roles && pd.roles.length > 0
 
   return (
@@ -22,7 +25,9 @@ export default function SectionPlacements({ pd, cleanName, program }: Props) {
             assistance through career workshops ... job portal". BITS WILP says
             it offers no campus placements. No record carries a sourced
             placement-service field, so the line asks instead of claiming. */}
-        Placement support for online learners differs by university. Ask {cleanName} in writing which career services it offers on the online {program}.
+        {deliveryUnconfirmed
+          ? <>Placement support differs by university. Ask {cleanName} in writing which career services it offers on this {program}.</>
+          : <>Placement support for online learners differs by university. Ask {cleanName} in writing which career services it offers on the online {program}.</>}
         {pd.avgSalary ? ` Alumni report salaries in the range of ${pd.avgSalary}.` : ''}
       </p>
 

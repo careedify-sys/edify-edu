@@ -49,6 +49,7 @@ import { getHubAnswers } from '@/lib/answers/hub-answers'
 import RequestSyllabusCard from './RequestSyllabusCard'
 import { getManifestCoreSyllabus } from '@/lib/syllabus'
 import { bodyDebBasis, isOnDebRegisterBody } from '@/lib/seo/deb-basis'
+import { frozenMbaSpecCount } from '@/lib/seo/spec-count-head-freeze'
 import { getProgramLinks } from '@/lib/internal-links'
 import ProgramBlogLinks from './ProgramBlogLinks'
 import { UniversityVideo } from './YouTubeVideo'
@@ -211,6 +212,10 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
       // C01 QA round 3: a partial MBA list (lib/seo/meta-freeze.ts) prints no count.
       a: program === 'MBA' && META_MBA_SPEC_COUNT[u.id] !== undefined
         ? `${formatSpecList(specs)}, among others. edifyedu.in does not list every track, so confirm the full list with our counsellor.`
+        // C00 QA N1 follow-up (integ 2026-12-02): a frozen head count above the
+        // held list (Sharda 6, portal 7, held 5) is stated as a floor, as in q5.
+        : program === 'MBA' && (frozenMbaSpecCount(u.id) ?? 0) > specs.length
+        ? `At least ${frozenMbaSpecCount(u.id)}. edifyedu.in holds these: ${formatSpecList(specs)}. Confirm the full list with our counsellor.`
         : `${specs.length} specialisations: ${formatSpecList(specs)}.` }] : []),
     { q: `Is ${cleanName} NAAC accredited?`,
       a: u.naac ? `Yes. ${cleanName} holds NAAC ${u.naac} accreditation${nirfSuffix}.` : `${cleanName} is UGC-DEB entitled for online delivery. No NAAC grade is published on this page yet, so confirm the current grade at naac.gov.in.` },
@@ -483,7 +488,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               </div>
 
               {/* §13B ABC ID (generated content only) */}
-              {s?.abcId?.body && (
+              {s?.abcId?.body && !modeUnconfirmed && (
                 <section className="rounded-xl border border-slate-200 bg-white p-6">
                   <h2 className="text-lg font-bold mb-3" style={{ color: '#0B1533' }}>
                     {s.abcId.heading || 'Academic Bank of Credits (ABC ID)'}
@@ -500,7 +505,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               <div id="placement">
                 {fh
                   ? <FirstHandMbaSections fh={fh} part="placements" />
-                  : <SectionPlacements pd={pd} cleanName={cleanName} program={program} />}
+                  : <SectionPlacements pd={pd} cleanName={cleanName} program={program} deliveryUnconfirmed={modeUnconfirmed} />}
               </div>
 
               {/* §14b Beyond Admission and §15 Top Hirers. Hidden on first-hand

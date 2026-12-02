@@ -100,10 +100,14 @@ function ApprovalPill({
   def,
   extraText,
   column,
+  mark = '✓',
 }: {
   def: BadgeDef
   extraText?: string
   column?: boolean
+  // integ QA 2026-12-02: '!' for a status that is not an approval
+  // ("online MBA not confirmed"), so it does not carry a green tick.
+  mark?: string
 }) {
   if (column) {
     return (
@@ -132,7 +136,7 @@ function ApprovalPill({
               style={{ maxWidth: 32, maxHeight: 32, objectFit: 'contain' }}
               onError={(e) => { (e.target as HTMLImageElement).style.display = 'none' }}
             />
-          ) : <span style={{ fontSize: 18, color: def.accentColor }}>✓</span>}
+          ) : <span style={{ fontSize: 18, color: def.accentColor }}>{mark}</span>}
         </div>
         {/* Text */}
         <div style={{ minWidth: 0 }}>
@@ -180,7 +184,7 @@ function ApprovalPill({
             style={{ maxWidth: 22, maxHeight: 22, objectFit: 'contain' }}
             onError={(e) => { (e.target as HTMLImageElement).style.display = 'none' }}
           />
-        ) : <span style={{ fontSize: 14, color: def.accentColor }}>✓</span>}
+        ) : <span style={{ fontSize: 14, color: def.accentColor }}>{mark}</span>}
       </div>
       <div style={{ minWidth: 0 }}>
         <div style={{ fontSize: 11, fontWeight: 800, color: '#0B1D35', lineHeight: 1.1 }}>
@@ -248,7 +252,7 @@ export default function ApprovalBadges({
       {/* UGC DEB, unless the university is recorded as not on the DEB register
           (lib/seo/deb-basis.ts), in which case its stated UGC basis shows. */}
       {basis
-        ? <ApprovalPill def={{ ...ugcDef, key: 'UGC basis', logo: '', name: basis.badge, sub: basis.badgeSub }} column={isColumn} />
+        ? <ApprovalPill def={{ ...ugcDef, key: 'UGC basis', logo: '', name: basis.badge, sub: basis.badgeSub, ...(basis.deliveryUnconfirmed ? { accentColor: '#ef4444' } : {}) }} column={isColumn} {...(basis.deliveryUnconfirmed ? { mark: '!' } : {})} />
         : <ApprovalPill def={ugcDef} column={isColumn} />}
 
       {/* AICTE — only if explicitly approved (deemed-to-be unis with AICTE oversight) */}

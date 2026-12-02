@@ -708,7 +708,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                   <EMIPlans u={u} pd={pd} program={program} />
                   <SampleCertificate universityId={u.id} program={program} universityName={cleanName} />
                   <AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} deliveryUnconfirmed={!!bodyDebBasis(u.id, program)?.deliveryUnconfirmed} />
-                  <SectionPlacements pd={pd} cleanName={cleanName} program={program} />
+                  <SectionPlacements pd={pd} cleanName={cleanName} program={program} deliveryUnconfirmed={!!bodyDebBasis(u.id, program)?.deliveryUnconfirmed} />
                   <BeyondAdmissionSection cleanName={cleanName} />
                   <TopHirers pd={pd} program={program} cleanName={cleanName} />
                   <section className="rounded-xl border border-slate-200 bg-white p-6">

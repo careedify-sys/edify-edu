@@ -1,6 +1,6 @@
 import type { University } from '@/lib/data'
 import { AlertCircle } from 'lucide-react'
-import { isOnDebRegister } from '@/lib/seo/deb-basis'
+import { isOnDebRegister, bodyDebBasis } from '@/lib/seo/deb-basis'
 import { mbaDebGap } from '@/lib/seo/mba-deb-gate'
 
 interface Props {
@@ -45,6 +45,18 @@ function getBCAFlags(cleanName: string): string[] {
   ]
 }
 
+// integ QA 2026-12-02 (mode gate round 2): a programme in
+// lib/data/mode-unverified-programmes.json gets flags that assume no online
+// delivery, no LMS and no UGC-DEB approval, because the page's note says none
+// of that is confirmed.
+function getModeUnconfirmedFlags(cleanName: string, program: string): string[] {
+  return [
+    `edifyedu.in cannot confirm that this ${program} runs online. Do not plan around live sessions, recorded lectures or online exams until ${cleanName} confirms the study mode in writing.`,
+    `Placement assistance is not a placement guarantee. Ask ${cleanName} in writing which career services it offers on this ${program}. Final offers depend on your profile, interview performance, and market conditions.`,
+    `An ${program} from ${cleanName} does not replace offline IIM, XLRI, or ISB brand equity for roles in investment banking or top-tier strategy consulting. For those specific recruiters and roles, a residential MBA from a top-10 institution is the better fit.`,
+  ]
+}
+
 const FLAG_GENERATORS: Record<string, (name: string) => string[]> = {
   MBA: getMBAFlags,
   MCA: getMCAFlags,
@@ -62,7 +74,9 @@ export default function RedFlagsBlock({ u, program, cleanName }: Props) {
   // A8: a university not on the UGC-DEB register (lib/seo/deb-basis.ts) must
   // not read "UGC-DEB approved" on its own page, even in a generic flag.
   // C03 QA F2: an MBA DEB-gated page states no approval for this MBA either.
-  const flags = mbaDebGap(u.id, program)
+  const flags = bodyDebBasis(u.id, program)?.deliveryUnconfirmed
+    ? getModeUnconfirmedFlags(cleanName, program)
+    : mbaDebGap(u.id, program)
     ? rawFlags.map(f => f.replace('an online UGC-DEB approved MBA', 'an online MBA listed on the UGC-DEB register').replace('UGC-DEB approval covers', 'UGC-DEB entitlement covers'))
     : isOnDebRegister(u.id)
     ? rawFlags
