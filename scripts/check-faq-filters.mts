@@ -41,6 +41,12 @@ const MUST_KEEP: [string, string][] = [
   // A fact first, then the deferral.
   ['control: fact before deferral', `Yes. The degree is UGC-DEB approved. ${placement('op-jindal-global-university-online')}`],
   ['control: plain fact', '2 years.'],
+  // A deferral that ends on an abbreviation, then a fact. The abbreviation-safe
+  // splitter does not split after Ltd., a single capital or etc., so the fact
+  // was glued onto the deferral and the whole item was dropped (QA B1, 2026-12-02).
+  ['control: fact after Pvt. Ltd.', 'Our counsellor can confirm placement support with partner XYZ Pvt. Ltd. The programme runs for 2 years.'],
+  ['control: fact after a single capital', 'Our counsellor can confirm eligibility for Category A. The degree is UGC-DEB approved.'],
+  ['control: fee after etc.', 'Check with our counsellor for EMI, scholarships etc. The total fee is Rs 90,000.'],
 ]
 
 let fail = 0
