@@ -1,7 +1,7 @@
 {
  "note": "Specialisation pages noindexed and removed from the sitemap on 2026-11-14 (ranking plan, middle path). Each: no page-content JSON, 60%+ of its 8-word shingles shared with a sibling spec page, zero clicks in Search Console 11 Aug to 10 Nov 2026, and its university is not on the keep list (every universityId in lib/coupons.ts plus mody-university-online and sathyabama-university-online). Read by the spec page robots meta and by scripts/prune-noindex-hub-urls.js. To bring a page back: give it real page-content JSON, then delete its line here. Source: audits/spec-page-inventory-2026-11-14.csv.",
  "generatedAt": "2026-11-14",
- "count": 686,
+ "count": 685,
  "urls": [
   "/universities/adichunchanagiri-university-online/mba/digital-marketing",
   "/universities/adichunchanagiri-university-online/mba/international-business",
@@ -664,7 +664,6 @@
   "/universities/university-of-mysore-online/mba/finance",
   "/universities/university-of-mysore-online/mba/marketing",
   "/universities/university-of-mysore-online/mba/operations",
-  "/universities/vels-university-online/mba/human-re",
   "/universities/vels-university-online/mba/marketing",
   "/universities/vels-university-online/mba/production-management",
   "/universities/vels-university-online/mba/systems-management",

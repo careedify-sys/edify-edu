@@ -47,7 +47,7 @@ import QuickAnswers      from './QuickAnswers'
 import { getHubAnswers } from '@/lib/answers/hub-answers'
 import RequestSyllabusCard from './RequestSyllabusCard'
 import { getManifestCoreSyllabus } from '@/lib/syllabus'
-import { debBasis, isOnDebRegister } from '@/lib/seo/deb-basis'
+import { bodyDebBasis, isOnDebRegisterBody } from '@/lib/seo/deb-basis'
 import { getProgramLinks } from '@/lib/internal-links'
 import ProgramBlogLinks from './ProgramBlogLinks'
 import { UniversityVideo } from './YouTubeVideo'
@@ -201,8 +201,8 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
       a: `${feeAnswer ?? feeSentence(null, '', false)} ${emiSentence(programmeEmiFrom(u, program), program === 'MBA' ? undefined : NO_PROGRAMME_EMI)}` },
     { q: `Is the ${program} degree from ${cleanName} valid?`,
       // A8: a university not on the UGC-DEB register states its recorded basis.
-      a: debBasis(u.id)
-        ? `${debBasis(u.id)!.sentence} Confirm in writing that the ${program} meets the recognition your employer or recruiter asks for.`
+      a: bodyDebBasis(u.id, program)
+        ? `${bodyDebBasis(u.id, program)!.sentence} Confirm in writing that the ${program} meets the recognition your employer or recruiter asks for.`
         : `Yes. ${cleanName} is UGC-DEB approved. UGC-DEB approved online degrees are recognised as equivalent to on-campus degrees for higher education and government recruitment.` },
     ...(specs.length ? [{ q: `What specialisations does ${cleanName} offer in ${program}?`,
       a: `${specs.length} specialisations: ${formatSpecList(specs)}.` }] : []),
@@ -328,7 +328,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               {/* §3 Approvals */}
               <div className="rounded-xl border border-slate-200 bg-white p-5">
                 <ApprovalBadges
-                  approvals={u.approvals} universityId={u.id}
+                  approvals={u.approvals} universityId={u.id} program={program}
                   naac={u.naac}
                   nirf={u.nirf}
                   nirfMgt={u.nirfMgt}
@@ -345,7 +345,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                       className="text-sm font-semibold no-underline hover:underline"
                       style={{ color: '#3B5068' }}
                     >
-                      {isOnDebRegister(u.id) ? `Verify ${cleanName} UGC-DEB approval and NAAC grade` : `Verify ${cleanName} approvals and NAAC grade`}
+                      {isOnDebRegisterBody(u.id, program) ? `Verify ${cleanName} UGC-DEB approval and NAAC grade` : `Verify ${cleanName} approvals and NAAC grade`}
                     </Link>
                   </div>
                 )}
@@ -359,7 +359,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                   </h2>
                   <div className="text-sm text-slate-600 leading-relaxed whitespace-pre-line">{s.ugcDeb.body}</div>
                   {/* B3 batch 2 (PAGE-STANDARDS M4): the register itself, a regulator link. */}
-                  {isOnDebRegister(u.id) && (
+                  {isOnDebRegisterBody(u.id, program) && (
                     <a href="https://deb.ugc.ac.in/Home/HEI_Prog_List" target="_blank" rel="noopener noreferrer" className="inline-block mt-3 text-sm font-semibold underline" style={{ color: '#0f172a' }}>
                       Check the UGC-DEB programme register
                     </a>
@@ -476,7 +476,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
 
               {/* §13C UGC-DEB ID, every hub on the DEB register (A8: not for a
                   university whose basis is recorded in lib/seo/deb-basis.ts) */}
-              {isOnDebRegister(u.id) && <DebIdBlock />}
+              {isOnDebRegisterBody(u.id, program) && <DebIdBlock />}
 
               {/* §14 Placements */}
               <div id="placement">

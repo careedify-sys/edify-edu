@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react'
 import { FileText, CheckCircle } from 'lucide-react'
 import RequestSampleModal from './RequestSampleModal'
 import { shouldIndexUniversity } from '@/lib/seo/mode-unverified'
-import { isOnDebRegister } from '@/lib/seo/deb-basis'
+import { isOnDebRegisterBody } from '@/lib/seo/deb-basis'
 
 interface Props {
   universityName: string
@@ -58,7 +58,7 @@ export default function RequestSampleCertCard({ universityName, universityId, pr
         </div>
 
         <p style={{ fontSize: 13, color: '#475569', lineHeight: 1.65, marginBottom: 18 }}>
-          {shouldIndexUniversity(universityId) && !isOnDebRegister(universityId)
+          {shouldIndexUniversity(universityId) && !isOnDebRegisterBody(universityId, program)
             ? 'Request a sample and our counsellor will share what we can verify within 24 hours.'
             : shouldIndexUniversity(universityId)
             ? 'Every UGC DEB approved online degree is legally identical to an on-campus degree. Request a sample and our counsellor will share a verified image within 24 hours.'

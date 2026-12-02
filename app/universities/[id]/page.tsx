@@ -16,6 +16,7 @@ import { shouldIndexUniversity, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { feePlanTableHtml, nmimsNoDistanceHtml, symbiosisDistanceAnswerHtml } from '@/lib/fee-plans'
 import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
+import { mbaDebBasis } from '@/lib/seo/mba-deb-gate'
 import { getUniversityCover } from '@/lib/university-covers'
 
 // The phrase people type for a university's online arm, where it differs from
@@ -177,7 +178,7 @@ function UniversitySchema({ u }: { u: NonNullable<ReturnType<typeof getUniversit
         // 2026-11-16). sameAs points at the official portal where we hold one
         // that belongs to this university alone (see schemaSameAs).
         ...(schemaSameAs(u.officialUrl) ? { sameAs: schemaSameAs(u.officialUrl) } : {}),
-        description: `${u.name} ${debBasis(u.id) ? `offers work-integrated online programmes. ${debBasis(u.id)!.metaSentence}` : 'is a UGC DEB approved university offering online degrees.'}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}${u.nirf < 200 ? ` NIRF #${u.nirf} University.` : ''}`,
+        description: `${u.name} ${debBasis(u.id) ? `offers work-integrated online programmes. ${debBasis(u.id)!.metaSentence}` : u.programs.includes('MBA') && mbaDebBasis(u.id) ? `offers an MBA. ${mbaDebBasis(u.id)!.metaSentence}` : 'is a UGC DEB approved university offering online degrees.'}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}${u.nirf < 200 ? ` NIRF #${u.nirf} University.` : ''}`,
         ...(kw ? { keywords: kw } : {}),
         // Omit a field we do not have rather than inventing one. This used to
         // read `u.city !== 'Online' ? u.city : u.name.split(' ')[0]`, which

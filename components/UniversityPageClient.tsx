@@ -31,7 +31,7 @@ import FirstHandUniversitySections from '@/components/FirstHandUniversitySection
 import { FirstHandText } from '@/components/FirstHandShared'
 import OwnerMbaSentence from '@/components/OwnerMbaSentence'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeConfirmed, isExamModeUnknown, examUnknownLine, isExamFromHome, EXAM_ONLINE_LINE } from '@/lib/exam-mode'
-import { debBasis } from '@/lib/seo/deb-basis'
+import { bodyDebBasis } from '@/lib/seo/deb-basis'
 import { programmeEligibility } from '@/lib/seo/display-guards'
 import { feeCheckedLine, debSessionLine } from '@/lib/provenance'
 import UniversityCover from '@/components/UniversityCover'
@@ -112,7 +112,8 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
   const cleanName = getShortUniversityName(u.name)
   // Not on the UGC-DEB register (lib/seo/deb-basis.ts): every "UGC DEB
   // approved" line below prints the recorded basis instead. A8, 2026-11-18.
-  const basis = debBasis(u.id)
+  // C03 QA F2: the MBA DEB gate counts too, so a gated MBA never reads "UGC DEB approved".
+  const basis = bodyDebBasis(u.id, displayProgram)
   // A9 (2026-11-18): the scholarship card said "Save up to ₹20,000 - ₹40,000"
   // on every university. Only u.mbaScholarships (published, with a source)
   // may name a figure; otherwise the card asks rather than claims.
@@ -154,7 +155,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
       a:`${u.name} offers ${u.programs.length} online programs: ${u.programs.join(', ')}. ${displayProgram} is among the most popular. Each program has multiple specialisations.${feeText(displayProgram) ? ` The ${displayProgram} fee is ${feeText(displayProgram)}.` : ' Fees for the current intake are not published here yet, so request them before you apply.'}`
     },
     {
-      q:`Is ${u.name} ${displayProgram} valid and UGC approved?`,
+      q: mbaDebGap(u.id, displayProgram) ? `Is ${u.name} ${displayProgram} valid, and what does the UGC-DEB register show?` : `Is ${u.name} ${displayProgram} valid and UGC approved?`,
       a: basis ? `${basis.sentence}${u.naac ? ` It is NAAC ${u.naac} accredited.` : ''} Confirm in writing that the ${displayProgram} meets the recognition your employer or recruiter asks for before you enrol.` : `Yes. ${u.name} is UGC DEB approved${u.naac ? ` and NAAC ${u.naac} accredited` : ''}. The ${displayProgram} degree is fully valid for private sector employment, higher education, and banking sector jobs. ${u.govtRecognised ? 'It is also recognised for government recruitment as per UGC 2020 guidelines.' : 'Check specific government job notifications. Some central PSU roles may have restrictions on online degrees.'}`
     },
     // B3 batch 2: only the programme's own rule (MBA: u.eligibility).
@@ -393,7 +394,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                   <div style={{marginTop:16,paddingTop:14,borderTop:'1px solid rgba(255,255,255,0.08)'}}>
                     <div style={{fontSize:11,color:'#94A3B8',marginBottom:4}}>Govt Job Valid?</div>
                     <div style={{fontSize:13,fontWeight:700,color: u.govtRecognised && !basis ? '#4ADE80' : '#FBBF24'}}>
-                      {basis ? '⚠️ Not on the UGC-DEB register: check the specific notification' : u.govtRecognised ? '✓ Yes: UGC DEB Approved' : '⚠️ Check specific notification'}
+                      {basis ? (mbaDebGap(u.id, displayProgram) ? '⚠️ Online MBA not listed on the UGC-DEB register for 2026-27: check the specific notification' : '⚠️ Not on the UGC-DEB register: check the specific notification') : u.govtRecognised ? '✓ Yes: UGC DEB Approved' : '⚠️ Check specific notification'}
                     </div>
                   </div>
                 </div>

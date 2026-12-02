@@ -313,6 +313,27 @@ for (const u of universities) {
 // Invariant (c): the noindexed spec pages join the same never-both set.
 for (const u of SPEC_NOINDEX) noindexHubUrls.add(u)
 
+// Invariant (d), 2026-12-02 (C03 QA F1): the MBA DEB gate in
+// lib/seo/mba-deb-gate.ts noindexes the MBA hub and every MBA specialisation
+// page of each listed university, and app/sitemap.ts drops them. Until this
+// block existed valid-urls.json still carried those 10 URLs and the --check
+// below printed OK, so the gate was invisible to this script. Read the ids as
+// text (same no-tsx rule as lib/data.ts above) and fail loudly if the block
+// cannot be found, so a rename never turns this back into a silent pass.
+const MBA_DEB_GATE_TS = path.join(ROOT, 'lib', 'seo', 'mba-deb-gate.ts')
+const debGateSrc = fs.readFileSync(MBA_DEB_GATE_TS, 'utf8')
+const debGateStart = debGateSrc.indexOf('export const MBA_NOT_DEB_ENTITLED')
+if (debGateStart < 0) {
+  console.error('FAIL: MBA_NOT_DEB_ENTITLED not found in lib/seo/mba-deb-gate.ts; update scripts/prune-noindex-hub-urls.js')
+  process.exit(1)
+}
+const debGateBlock = debGateSrc.slice(debGateStart, debGateSrc.indexOf('\n}\n', debGateStart))
+const MBA_DEB_GATED = new Set([...debGateBlock.matchAll(/^  '([a-z0-9-]+)':\s*\{/gm)].map(x => x[1]))
+function isMbaDebGatedUrl(url) {
+  const m = url.match(/^\/universities\/([^/]+)\/mba(?:\/[^/]+)?\/?$/)
+  return !!m && MBA_DEB_GATED.has(m[1])
+}
+
 // Load programme allowlists, the middleware-404 truth. (Invariant b) Empty
 // map if any allowlist is missing; the prebuild chain (package.json) runs
 // build-programme-allowlist.js before this script, so missing files here mean
@@ -353,8 +374,8 @@ function is404OrRedirectByAllowlist(url) {
 
 const urls = JSON.parse(fs.readFileSync(VALID_URLS, 'utf8'))
 const before = urls.length
-const removedNoindex = urls.filter(u => noindexHubUrls.has(u))
-const removed404 = urls.filter(u => !noindexHubUrls.has(u) && is404OrRedirectByAllowlist(u))
+const removedNoindex = urls.filter(u => noindexHubUrls.has(u) || isMbaDebGatedUrl(u))
+const removed404 = urls.filter(u => !noindexHubUrls.has(u) && !isMbaDebGatedUrl(u) && is404OrRedirectByAllowlist(u))
 const removed = [...removedNoindex, ...removed404]
 const removedSet = new Set(removed)
 const kept = urls.filter(u => !removedSet.has(u))

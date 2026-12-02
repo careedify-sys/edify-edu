@@ -26,7 +26,7 @@ import { formatUniversityDisplayName } from '@/lib/format'
 import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/display-guards'
 import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { getProgramLinks } from '@/lib/internal-links'
-import { debApprovedSentence, debBasis } from '@/lib/seo/deb-basis'
+import { debApprovedSentence, bodyDebBasis } from '@/lib/seo/deb-basis'
 import { isMbaDebGated } from '@/lib/seo/mba-deb-gate'
 
 // The review blog owns "{uni} online mba" and "{uni} online mba fees"
@@ -209,7 +209,7 @@ function MBAProgramSchema({
     '@context': 'https://schema.org',
     '@type': 'EducationalOccupationalProgram',
     name: `${brand} ${onlinePrefix(u.id)}MBA`,
-    description: `${debBasis(u.id) ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${debBasis(u.id) ? ` ${debBasis(u.id)!.metaSentence}` : ''}${naacAccredited(u.naac)} ${pd.specs?.length || 0}+ specialisations${getProgramSchemaFeeFragment(u, 'MBA')}.`,
+    description: `${bodyDebBasis(u.id, 'MBA') ? '' : 'UGC-DEB approved '}${onlinePrefix(u.id)}MBA from ${brand}.${bodyDebBasis(u.id, 'MBA') ? ` ${bodyDebBasis(u.id, 'MBA')!.metaSentence}` : ''}${naacAccredited(u.naac)} ${pd.specs?.length || 0}+ specialisations${getProgramSchemaFeeFragment(u, 'MBA')}.`,
     url: pageUrl,
     provider: {
       '@type': 'CollegeOrUniversity',

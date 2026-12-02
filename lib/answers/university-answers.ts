@@ -25,6 +25,7 @@ import syllabusManifest from '../data/syllabus-manifest.json'
 import { formatNirfBadge } from '../data-slim'
 import naacVerified from '../../data/naac-verified.json'
 import { provenance } from './provenance'
+import { mbaDebGap } from '../seo/mba-deb-gate'
 
 export type QId = 'Q1' | 'Q2' | 'Q3' | 'Q4' | 'Q5' | 'Q6' | 'Q7' | 'Q8' | 'Q9' | 'Q10' | 'X'
 
@@ -285,7 +286,10 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
   const mgt = om.has('nirf') ? null : nirfMgtPhrase(u), univ = om.has('nirf') ? null : nirfUnivPhrase(u)
   const pros: string[] = [], cons: string[] = []
   const pf = PLACEMENT_FACTS[u.id]
-  if (u.ugc) pros.push('For: UGC-DEB entitled for online delivery, so the degree carries the same standing as a campus MBA under UGC Regulation 22.')
+  // C03 QA F2: a university under the MBA DEB gate gets no entitlement claim.
+  const debGap = mbaDebGap(u.id)
+  if (debGap) cons.push('Against: the UGC-DEB register shows no online MBA entitlement for 2026-27.')
+  else if (u.ugc) pros.push('For: UGC-DEB entitled for online delivery, so the degree carries the same standing as a campus MBA under UGC Regulation 22.')
   const cyc = naacCycleNote(u)
   if (!om.has('naac')) {
     if (u.naac === 'A++') pros.push('For: NAAC A++, the highest grade NAAC awards.')
@@ -310,7 +314,7 @@ function q2(u: University, n: string, opts: BuildOpts): AnswerSection {
     ? (feeShort ? `Its published fee is ${feeShort}.` : `Its specialisations are listed on its programme page.`)
     : `It offers ${k} specialisations${feeShort ? ` for ${feeShort}` : ''}.`
   const placementBit = pf ? 'Its placement offer is support, not a published outcome for online graduates' : 'edifyedu.in has verified no placement outcome for online graduates'
-  const lead = fitLead([`The ${n} online MBA is worth it if you need a UGC-DEB entitled degree${naacBit}${mgt ? ` from a parent institution ranked ${mgt}` : ''}.`, offer, `${placementBit}, so judge it on cost, approvals and fit.`], ['The points below come from data edifyedu.in holds.', 'None of them comes from a student review.'])
+  const lead = fitLead([debGap ? `The UGC-DEB register shows no 2026-27 online MBA entitlement for ${n}, so confirm the entitlement in writing before you weigh it.` : `The ${n} online MBA is worth it if you need a UGC-DEB entitled degree${naacBit}${mgt ? ` from a parent institution ranked ${mgt}` : ''}.`, offer, `${placementBit}, so judge it on cost, approvals and fit.`], ['The points below come from data edifyedu.in holds.', 'None of them comes from a student review.'])
   return {
     key: 'worth-it', q: 'Q2', heading: `Is ${n} online MBA worth it?`,
     lead, bullets: [...pros, ...cons],
@@ -333,7 +337,7 @@ function q3(u: University, n: string): AnswerSection | null {
 }
 
 function q4(u: University, n: string): AnswerSection | null {
-  if (!u.ugc) return null
+  if (!u.ugc || mbaDebGap(u.id)) return null
   provenance('ugc-reg22-equivalence')
   const lead = `Yes. The ${n} online MBA is a valid degree in India when you join a session for which UGC-DEB has entitled the university, and edifyedu.in records it as entitled. Regulation 22 of the UGC ODL and Online Programmes Regulations, 2020 says such degrees "shall be treated as equivalent" to campus degrees.`
   return {
@@ -448,19 +452,20 @@ function q8(u: University, n: string): AnswerSection | null {
 function q9(u: University, n: string, extra?: { wes?: boolean }): AnswerSection {
   const mgt = nirfMgtPhrase(u), univ = nirfUnivPhrase(u)
   const nirfS = mgt ? `The parent institution is ranked ${mgt}.` : univ ? `The parent institution is ranked ${univ} and holds no Management rank.` : 'It holds no NIRF ranking.'
-  const lead = `Yes. edifyedu.in records ${n} as UGC-DEB entitled to offer online programmes${u.naac ? `, and the university holds NAAC ${u.naac} accreditation` : ''}. ${nirfS} Check each claim yourself on the official registers linked below before you pay, because entitlement is granted per programme and per session.`
+  const debGap = mbaDebGap(u.id)
+  const lead = debGap ? `${debGap.warning}${u.naac ? ` The university holds NAAC ${u.naac} accreditation.` : ''} ${nirfS}` : `Yes. edifyedu.in records ${n} as UGC-DEB entitled to offer online programmes${u.naac ? `, and the university holds NAAC ${u.naac} accreditation` : ''}. ${nirfS} Check each claim yourself on the official registers linked below before you pay, because entitlement is granted per programme and per session.`
   const cyc = naacCycleNote(u)
   return {
-    key: 'approvals', q: 'Q9', heading: `Is ${n} online MBA UGC approved?`,
+    key: 'approvals', q: 'Q9', heading: debGap ? `What does the UGC-DEB register show for the ${n} MBA?` : `Is ${n} online MBA UGC approved?`,
     lead,
     bullets: [
-      `UGC-DEB: entitled, on record with edifyedu.in (check at [deb.ugc.ac.in](https://deb.ugc.ac.in))`,
+      debGap ? `UGC-DEB: no 2026-27 online MBA entitlement found on the register (check at [deb.ugc.ac.in](https://deb.ugc.ac.in))` : `UGC-DEB: entitled, on record with edifyedu.in (check at [deb.ugc.ac.in](https://deb.ugc.ac.in))`,
       `NAAC: ${naacCell(u)} (check at [naac.gov.in](https://naac.gov.in))`,
       `NIRF 2025: ${nirfCell(u)} (check at [nirfindia.org](https://www.nirfindia.org))`,
       extra?.wes ? 'WES: the university states its degrees are recognised by WES Canada and USA' : 'AICTE and WES: edifyedu.in has not verified this; talk to our counsellor',
     ],
     notPublished: cyc ?? undefined,
-    faq: { q: `Is ${n} online MBA UGC approved?`, a: lead },
+    faq: { q: debGap ? `What does the UGC-DEB register show for the ${n} MBA?` : `Is ${n} online MBA UGC approved?`, a: lead },
     sources: ['lib/data.ts ugc, naac, nirf, nirfMgt', 'data/naac-verified.json validTill', ...(extra?.wes ? ['provenance amity-wes'] : [])],
     backed: true,
   }

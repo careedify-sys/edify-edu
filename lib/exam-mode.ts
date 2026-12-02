@@ -51,7 +51,8 @@ export const CONFIRMED_EXAM_MODE: Readonly<Record<string, University['examMode']
   'dayananda-sagar-university-online': 'Online',
   // MBA sweep (2026-11-28). University of Madras: the MBA 2026-27 prospectus says exams are held at centres in
   // Tamil Nadu (audits/verify/university-of-madras-online-mba-2026-11-28.md, row 7). TMU: "Online proctored exams
-  // taken from home using a secure browser" (audits/verify/teerthanker-mahaveer-university-online-mba-2026-11-28.md, row 7).
+  // taken from home using a secure browser", on the home page https://www.tmuonline.ac.in/ (re-read by QA
+  // 2026-11-28; audits/verify/teerthanker-mahaveer-university-online-mba-2026-11-28.md, row 7).
   'university-of-madras-online': 'Exam Centre',
   'teerthanker-mahaveer-university-online': 'Online',
 }

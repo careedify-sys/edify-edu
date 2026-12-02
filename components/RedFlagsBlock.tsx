@@ -1,6 +1,7 @@
 import type { University } from '@/lib/data'
 import { AlertCircle } from 'lucide-react'
 import { isOnDebRegister } from '@/lib/seo/deb-basis'
+import { mbaDebGap } from '@/lib/seo/mba-deb-gate'
 
 interface Props {
   u: University
@@ -60,7 +61,10 @@ export default function RedFlagsBlock({ u, program, cleanName }: Props) {
   ]
   // A8: a university not on the UGC-DEB register (lib/seo/deb-basis.ts) must
   // not read "UGC-DEB approved" on its own page, even in a generic flag.
-  const flags = isOnDebRegister(u.id)
+  // C03 QA F2: an MBA DEB-gated page states no approval for this MBA either.
+  const flags = mbaDebGap(u.id, program)
+    ? rawFlags.map(f => f.replace('an online UGC-DEB approved MBA', 'an online MBA listed on the UGC-DEB register').replace('UGC-DEB approval covers', 'UGC-DEB entitlement covers'))
+    : isOnDebRegister(u.id)
     ? rawFlags
     : rawFlags.map(f => f.replace('an online UGC-DEB approved MBA', 'a recognised online MBA').replace('UGC-DEB approval covers', 'UGC recognition covers'))
 

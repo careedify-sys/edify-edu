@@ -175,10 +175,14 @@ const nextConfig = {
         'entrepreneurship-and-leadership-management', 'hospital-healthcare-management', 'hospital-management',
         'hospital-administration', 'hospital-and-healthcare-management', 'healthcare', 'hospital-and-health-care-management',
         'hospital-health-care-management', 'entrepreneur', 'entrepreneurship-management', 'retail-ops', 'oil-and-gas-management',
-        'project-management-and-leadership', 'banking-and-insurance', 'banking-finance', 'banking-and-financial-services',
-        'bfsi-banking-financial-services-and-insurance', 'aviation', 'entrepreneurship-innovation-management',
+        'project-management-and-leadership', 'banking-and-insurance', 'aviation', 'entrepreneurship-innovation-management',
         'healthcare-management', 'media-management', 'oil-gas-management', 'project-management', 'retail',
         'retail-management'].map(s => ({ source: `/universities/gla-university-online/mba/${s}`, destination: '/universities/gla-university-online/mba', permanent: true })),
+      // C03 QA advisory (2 Dec): these three alias slugs mean banking and
+      // financial services, which GLA does offer, so they 308 to that live spec
+      // page in one hop rather than to the hub.
+      ...['banking-finance', 'banking-and-financial-services', 'bfsi-banking-financial-services-and-insurance']
+        .map(s => ({ source: `/universities/gla-university-online/mba/${s}`, destination: '/universities/gla-university-online/mba/banking-financial-services', permanent: true })),
       // Vels MBA "Human Re" was a truncated spec name with its own page at
       // /mba/human-re. lib/data.ts now reads "Human Resource Management", served
       // at /mba/hr-management (audits/verify/vels-university-online-mba-2026-11-28.md).

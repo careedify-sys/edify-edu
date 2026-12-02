@@ -10,7 +10,7 @@ import { getUniversitiesByProgram, getPeerUniversities } from '@/lib/data'
 import { getShortUniversityName } from '@/lib/format'
 import { getSpecContent, getSpecFallback } from '@/lib/content'
 import { getSyllabus } from '@/lib/syllabus'
-import { debBasis } from '@/lib/seo/deb-basis'
+import { bodyDebBasis, isOnDebRegisterBody } from '@/lib/seo/deb-basis'
 import { COUPONS } from '@/lib/coupons'
 import type { Program } from '@/lib/data'
 import { formatRank, preferForProgram } from '@/lib/highlight'
@@ -348,7 +348,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
     ? `Total fee is ${specFeeText}.`
     : feeAnswerSentences(getExactFee(u, program as Program), { u, program: program as Program })
   const templateFaqs: { q: string; a: string }[] = [
-    { q: `Is ${cleanName} Online ${program} in ${spec} valid for jobs?`, a: debBasis(u.id) ? `${debBasis(u.id)!.sentence}${u.naac ? ` It is NAAC ${u.naac} accredited.` : ''} Confirm in writing that the degree meets the recognition your employer asks for.` : `Yes. ${cleanName} is UGC DEB approved${u.naac ? ` and NAAC ${u.naac} accredited` : ''}. The degree is identical to an on-campus degree.` },
+    { q: `Is ${cleanName} Online ${program} in ${spec} valid for jobs?`, a: bodyDebBasis(u.id, program) ? `${bodyDebBasis(u.id, program)!.sentence}${u.naac ? ` It is NAAC ${u.naac} accredited.` : ''} Confirm in writing that the degree meets the recognition your employer asks for.` : `Yes. ${cleanName} is UGC DEB approved${u.naac ? ` and NAAC ${u.naac} accredited` : ''}. The degree is identical to an on-campus degree.` },
     { q: `What is the fee for ${program} ${spec} at ${cleanName}?`, a: `${specFeeAnswer ?? 'The fee for the current intake is not published on this page yet.'} ${emiSentence(ownPlan?.rows.find(r => /emi/i.test(r.mode))?.instalment ?? programmeEmiFrom(u, program), program === 'MBA' ? undefined : NO_PROGRAMME_EMI)}` },
     { q: `Can I work while doing ${program} in ${spec} from ${cleanName}?`, a: `Yes. Live sessions on weekends, recordings available 24/7. ${isExamModeUnknown(u) ? examUnknownLine(u) : isExamCentre(u) ? EXAM_CENTRE_LINE : isExamFromHome(u) ? `${u.examMode} assessments. No campus visits required.` : `${u.examMode} assessments.`}` },
     { q: `What career opportunities does ${spec} specialisation offer?`, a: specContent?.careerBeginner?.length ? `${specContent.careerBeginner[0]?.title} and other roles.` : pd.avgSalary ? `Graduates typically enter ${spec}-related roles with salary ranges of ${pd.avgSalary} depending on experience.` : `Graduates typically enter ${spec}-related roles.` },
@@ -401,7 +401,8 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
           <>
             <h3 className="text-sm font-bold text-slate-700 mb-2">Why {spec}?</h3>
             <ul className="space-y-1.5 mb-4">
-              {specContent.whyChoose.slice(0, 4).map((w, i) => (
+              {/* C03 QA F2: the generic "UGC DEB-approved degree" bullet is dropped on a gated page. */}
+              {specContent.whyChoose.filter(w => isOnDebRegisterBody(u.id, program) || !/UGC[- ]?DEB/i.test(w)).slice(0, 4).map((w, i) => (
                 <li key={i} className="flex items-start gap-2 text-sm text-slate-600">
                   <CheckCircle size={12} className="text-green-500 mt-0.5 shrink-0" />
                   {w}
@@ -491,7 +492,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                   {/* Approvals */}
                   <div className="rounded-xl border border-slate-200 bg-white p-5">
                     <ApprovalBadges
-                      approvals={u.approvals} universityId={u.id}
+                      approvals={u.approvals} universityId={u.id} program={program}
                       naac={u.naac}
                       nirf={u.nirf}
                       nirfMgt={u.nirfMgt}
@@ -655,7 +656,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                 <>
                   <div className="rounded-xl border border-slate-200 bg-white p-5">
                     <ApprovalBadges
-                      approvals={u.approvals} universityId={u.id}
+                      approvals={u.approvals} universityId={u.id} program={program}
                       naac={u.naac}
                       nirf={u.nirf}
                       nirfMgt={u.nirfMgt}
