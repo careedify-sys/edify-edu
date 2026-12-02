@@ -1,5 +1,204 @@
 # Fix log
 
+## 2026-12-02 · Student voices round 6: comma after a year, batch year ranges (branch feat/student-voices, local only, not pushed)
+
+- **Why:** QA rerun 4 (audits/qa/2026-12-02-student-voices-premerge-rerun4.md) failed ordinary writing.
+  - "Joined in 2024, exams were fair." failed as a fee. hasAmount read numbers with `\d[\d,]*`, so the comma after
+    the year was captured, "2024," stopped looking like a year, and it counted as an amount. INBOX.md promises
+    that a year is fine, so people will paste exactly this.
+  - "Paid for the 2023-2025 batch" and "2024-26 batch" also failed, because the batch exemption only knew single
+    years.
+- **What (scripts/check-student-voices.mjs):**
+  - hasAmount reads `\d+(?:,\d+)*`, so a comma counts only between digits. "1,50,000" and "150,000" still fail,
+    including with a trailing comma.
+  - A year range written as one unit (2023-2025, 2024-26, 2023/25) beside "batch" is a cohort, and both years are
+    skipped. The same rule as single years applies: a currency or amount word directly beside the range still
+    fails it ("paid 2024-26 per month", "Rs 2024-26", "2024-26 rupees").
+  - The first year of a range is never exempted on its own, so "batch of 2023-25 per month" cannot pass on the
+    2023 alone.
+- **INBOX.md:** the year line now says that in a comment about paying or fees, only a batch year passes.
+- **Not changed (outside the ruling):** "Paid fees in 2024, joined the batch late" still fails. The year is not
+  beside "batch" and the quote has fee words. Passing it would need a new exemption for "in <year>", which nobody
+  has decided.
+- **Proof:** self-test 167 of 167 injected defects caught, and 39 of 39 must-pass quotes pass. The QA probe results
+  are in the hand-off.
+
+## 2026-12-02 · Student voices round 5: Quora subdomains, mobile hosts, batch years (branch feat/student-voices, local only, not pushed)
+
+- **Why:** QA rerun 3 (audits/qa/2026-12-02-student-voices-premerge-rerun3.md) found nothing harmful getting through,
+  but legitimate quotes were lost:
+  - a Quora Space post or a hi.quora.com question has no www.quora.com address, so no trimming could ever make it
+    pass;
+  - "Paid for the 2024 batch and I regret it" failed as a fee, because a year next to a fee word counted as an amount.
+
+  The coordinator decided all three items.
+- **What (scripts/check-student-voices.mjs):**
+  - `<space>.quora.com` and `hi.quora.com` (any single-label subdomain of quora.com) are Quora, under the same path and
+    query rules: a single slug, no /profile/, no /answer/, and only share=1;
+  - qr.ae stays off the list, and a lookalike such as hi.quora.com.example.net still fails;
+  - m.reddit.com and m.youtube.com get the same rules as www;
+  - a bare year from 1990 to 2039 next to "batch" ("2024 batch", "batch of 2024", "for the 2024 batch", "Jan 2025
+    batch") is not an amount, even with a fee word in the quote;
+  - a currency or amount word directly beside the year still fails it: "paid 2024", "Rs 2024", "2024 rupees", "2024
+    per month". A 5-digit number beside "batch" still fails.
+- **INBOX.md:** a year is fine; m. mobile links and Quora Space and Hindi links are fine. Two short additions only.
+- **Proof:** self-test 160 of 160 injected defects caught, and 32 of 32 must-pass quotes pass. Each new allowance has
+  must-pass and must-fail cases at its edge. The QA probe results are in the hand-off.
+
+## 2026-12-02 · Student voices round 4: structural normalisation, fees in words, share links (branch feat/student-voices, local only, not pushed)
+
+- **Why:** QA rerun 2 (audits/qa/2026-12-02-student-voices-premerge-rerun2.md) found 30 misses and 2 over-blocks.
+  Three are what ordinary pasting produces, not tricks:
+  - "Paid 50 thousand per semester";
+  - Reddit app Share links (`/r/<sub>/s/<code>`, a redirect tied to the sharer);
+  - YouTube Share links with `?si=`, a token tied to the sharer.
+
+  The rest showed that growing lookalike lists one character at a time would never end. The coordinator asked for
+  this last round to be structural.
+- **Structural rules (scripts/check-student-voices.mjs):**
+  - any digit outside 0-9 after normalising fails (Bengali, Gujarati, Tamil, Arabic-Indic and every other p{Nd}
+    block);
+  - any word mixing Latin letters with another script fails, in the text and the community;
+  - the competitor match applies NFKD and strips combining marks before folding, and the map now also covers
+    dotless i and Armenian o;
+  - one slash class covers / \ | ／ ∕ ⁄.
+- **Realistic cases:**
+  - fees in words: a digit or number word (English or romanised Hindi) before thousand or k, and any
+    hazar/hazaar/hajar;
+  - crore/karod beside lakh;
+  - rupees/rupaye/rupaiye/rs anywhere with a number or number word;
+  - "user: x" and "username x" fail;
+  - "redditor" needs a name token (with _ or a digit) after it, so "One redditor said..." passes.
+- **URLs:**
+  - any # fragment fails, and path rules read the percent-decoded path (/%40name, /user%2Fname);
+  - Reddit /s/ share paths fail;
+  - query values are checked as well as keys: YouTube v and lc are ids, t must be 42, 42s or 1m30s form, and
+    Quora share must be 1;
+  - YouTube si is removed from the allowlist and lc is added (a comment permalink is the most exact source).
+  - Text links: [.], (.) and the ideographic and halfwidth stops count as dots. A degree name is stripped only when
+    no letter or slash follows its final dot, so "B.A.com" fails.
+- **INBOX.md:**
+  - shorter, with one skip list that matches what the gate catches, and one numbered link list;
+  - copy links from the browser address bar, not the app Share button;
+  - si removed, and only t and lc may stay on a YouTube link.
+- **Kept failing on purpose:** the coordinator's 7 accepted over-blocks (fine.it, 1000 students, 4K, doorasth
+  shiksha, online universities, @ home, u/s). Encodings beyond this round are advisory.
+- **Proof:** self-test 148 of 148 injected defects caught, and 23 of 23 must-pass quotes pass. The QA probe results
+  are in the hand-off.
+
+## 2026-12-02 · Student voices round 3: normalised text, query allowlist, two over-blocks fixed (branch feat/student-voices, local only, not pushed)
+
+- **Why:** QA round 2 (audits/qa/2026-12-02-student-voices-premerge-rerun.md) got 14 defects past the gate:
+  - usernames written `u
+ame`, with a fullwidth slash, or as "reddit user name";
+  - a link hidden by a zero-width space, and "bit dot ly";
+  - fees in Devanagari or fullwidth digits, or with लाख;
+  - competitor names with a Cyrillic letter or a zero for o;
+  - `&ab_channel=<name>` on a YouTube link, which browsers add on copy, so it will happen;
+  - a Reddit query with a name, a Quora `?target_type=answer&oid=` query, and userinfo.
+
+  The gate also blocked "B.Com" and "M.Com" as domains, and "2024-2026" as a phone number. Quotes about two
+  programmes we list could never have passed.
+- **Gate (scripts/check-student-voices.mjs):**
+  - Every text rule now runs on normalised text: NFKC (fullwidth digits and slash), p{Cf} and soft hyphen
+    stripped (zero-width space, joiners, word joiner, BOM), and Devanagari digits mapped to 0-9. Community is
+    normalised too.
+  - The competitor match also folds Cyrillic and Greek lookalikes to Latin, and 0 to o and 1 to l or i. Both
+    sides are folded, so careers360 still matches itself.
+  - Handles accept `\` and the fullwidth slash. "reddit user <token>" and "redditor <token>" always fail;
+    "user <token>" fails when the token holds _ or a digit, so "as a user it was fine" passes.
+  - "word dot tld" counts as a link.
+  - Hindi fee words count: लाख, करोड़, हज़ार/हजार and रुपये.
+  - URLs: userinfo is rejected. Query keys come from an allowlist per platform (YouTube v, t, si; Reddit none;
+    Quora share), and every other key fails. Path rules are unchanged.
+- **Over-blocks fixed narrowly:**
+  - Degree abbreviations (B.Com, M.Com, B.Sc, M.Sc, B.Tech, M.Tech, B.Ed, M.Ed, B.A, M.A, B.Des, B.Arch, B.Pharm,
+    Ph.D, M.Phil, LL.B, LL.M) are removed for the URL test only, and never when a slash follows ("b.com/abc" still
+    fails).
+  - A phone-shaped match that is exactly a year range (2024-2026, 2024 - 26) is not a phone number. Every other
+    phone pattern still fails, including "2024-202-6123".
+- **Kept failing on purpose (7 of QA's 55 defects3 expectations):**
+  - "fine.it" fails the domain rule (redd.it);
+  - "1000 students" fails the 4+ digit amount rule;
+  - "4K" fails the k-figure rule;
+  - "doorasth shiksha" and "online universities" fail the competitor rule;
+  - "@ home" fails the handle rule;
+  - "u/s" fails the handle rule.
+
+  QA's report itself rated these tolerable or accepted. Round 2's brief requires every k figure, every 4+ digit
+  amount and every spaced competitor name to fail, so passing them would loosen a rule. The cost is choosing
+  another quote, and INBOX.md says so.
+- **INBOX.md:** trim YouTube links to the video id (`&ab_channel=` named), and cut Reddit and Quora links at the
+  `?` (Quora `?share=1` only). No `name@` before the host. New skip rules: user mentions in any form, spelled-out
+  links, Hindi money words and digits.
+- **Proof:**
+  - self-test: 109 of 109 injected defects caught, and 13 of 13 must-pass quotes pass;
+  - defects3.mjs: 7 of 55 outcomes differ from its expectations, all of them the intentional cases above. 0 misses;
+  - defects.mjs: 0 problems;
+  - defects2.mjs: 11 of 11 caught.
+
+## 2026-12-02 · Student voices round 2: gate tightened after QA (branch feat/student-voices, local only, not pushed)
+
+- **Why:** QA (audits/qa/2026-12-02-student-voices-premerge.md) failed round 1 on gate strength. The gate let through
+  12 defects that the rules Rishi approved forbid: a username with a space in it ("u /name", "u/ name",
+  "/u /name", "@ name"), bit.ly inside the quote, fees in plain digits ("1,50,000", "150000", "1.5lac"), a competitor
+  named in the text, and Quora /profile/ and YouTube /channel/ and /c/ URLs. Nothing had rendered (there was no data),
+  but the first real quote would have gone through a gate that looked strict and was not.
+- **Gate (scripts/check-student-voices.mjs), stricter only, nothing loosened:**
+  - handles and emails tolerate whitespace around u, the slash and @;
+  - text rejects any scheme, www, any host.tld followed by a path, any common or shortener TLD (bit.ly, t.co, goo.gl,
+    rb.gy, wa.me, redd.it, youtu.be) and shortener names;
+  - fees: any k, L, lakh or lac figure (fee word or not, "1.5lac" included), any grouped amount, any amount of 4+
+    digits. A bare year from 1990 to 2039 passes only when the text has no fee word;
+  - every CLAUDE.md blacklist name is checked in the text and the community, ignoring case, spaces and punctuation
+    ("College Vidya", "Careers 360"). Plain phrases such as "online universities" therefore fail too. Accepted:
+    the cost is choosing another quote;
+  - profile paths on any allowed host: Reddit /user/ and /u/, Quora /profile/, YouTube /channel/, /c/, /user/, /@.
+- **Decision (coordinator): Quora is the question URL only.** An /answer/<name> permalink puts the writer's name in the
+  rendered href, so "no usernames" was true on screen and false in the HTML. Any Quora path other than one
+  /<question-slug> segment fails.
+- **Sentiment stays private:** the profile passes quotes to a client component, so round 1 serialised sentiment,
+  programme and addedOn into every profile's RSC payload, making our own positive/negative labels public in the page
+  source. getStudentVoicesFor now returns only text, platform, community, url and posted. The gate fails if the
+  component file references sentiment.
+- **INBOX.md:** a required "Tone: positive / negative / mixed" field, since the balance rule depends on it. New skip
+  rules cover dashes, money in any form, websites, links and brands (with the 14 blacklisted names listed), plus
+  which link to use per platform.
+- **Proof:** self-test 79 of 79 injected defects caught (33 before) and the clean fixture passes. QA's two defect
+  scripts (scratchpad/qa-sv/defects.mjs, defects2.mjs) now report every defect caught, and QA's clean base still
+  passes. A fixture build's Amity profile RSC payload holds the quotes with no sentiment, programme or addedOn.
+
+## 2026-12-02 · "What students say online" pipeline, renders nothing yet (branch feat/student-voices, local only, not pushed)
+
+- **Why:** Rishi approved showing what students say about a university on Reddit and similar platforms. Reddit and
+  Quora disallow bots in robots.txt, so nothing is scraped: Rishi or his team paste threads by hand into
+  audits/reviews/INBOX.md. Forum comments are opinions, can name people, can quote fees we have not verified, and
+  can come from agencies. Each of those is a reputational or legal problem the moment it is live, and a reviewer
+  reading JSON will not count words or spot a handle, so every rule Rishi approved is enforced in a gate rather than
+  left to care.
+- **What:** data/student-voices/<universityId>.json (none yet), lib/student-voices.ts (fs loader at build time,
+  returns null with no file, throws on a file that does not parse so a broken file never looks like "no data"),
+  components/StudentVoices.tsx (quote in quotation marks, then "Platform, community, Month Year" linking the thread
+  with rel="nofollow ugc noopener noreferrer" target="_blank", then the fixed not-verified note; no usernames,
+  avatars, stars, scores or structured data). The profile shows every quote; a programme hub shows only the quotes
+  tagged with that programme.
+- **Gate:** scripts/check-student-voices.mjs in .husky/pre-commit, with --self-test (clean fixture passes, 33
+  injected defects each caught). Rules: 15 words max; no u/ or @ handles, emails, phones, URLs, fee figures or em/en
+  dashes in the text; https thread URL on the reddit/quora/youtube allowlist, never a competitor from the CLAUDE.md
+  blacklist, never a user profile, platform matching the host; monthYear and addedOn present and not in the future;
+  university id exists and programme is one it offers or "general"; balance per rendered view (profile and each
+  hub): 3+ quotes need a negative or mixed one, 4+ allow at most 70% positive; no duplicate url+text; the fixture
+  marker never in data/; no Review, AggregateRating or ratingValue in the component or loader.
+- **Decision:** balance is checked per hub view as well as per university. The rule as written is per university,
+  but a hub shows only the quotes for its programme, so a university could pass with its criticism tagged "general"
+  while its MBA hub showed praise only. Stricter than the brief, never looser.
+- **Fixture:** scripts/fixtures/student-voices/amity-university-online.json, invented text and thread ids, marked
+  _selfTestFixture. scripts/ is excluded from tsconfig and the loader only reads data/, so it never ships.
+- **Proof:** with no data files, origin/main and the branch build to identical visible text, head and JSON-LD on every
+  /universities page. With the fixture copied in as Amity, the section rendered and the HTML held no Review or
+  AggregateRating; the fixture was then removed.
+- **Unchanged:** titles, meta, schema, lib/data.ts. Nothing pushed.
+
 ## 2026-12-02 · Profile enrichment QA rerun 7 follow-up: dotless "no1" + institution noun (branch feat/profile-enrichment, not pushed)
 
 - **Why:** rerun 7 made a lower-case "no 1" without a dot legal, so "the English word no" stops failing. That also let

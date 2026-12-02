@@ -125,6 +125,7 @@ when it has neither a page-content JSON nor a resolvable fee. Helper:
 | `HonestVerdict` | `UniSpecBody` | "Should you enrol?" honest editorial |
 | `RedFlagsBlock` | `UniSpecBody` | Warnings/red flags |
 | `FAQBlock` | `UniSpecBody` | FAQ accordion with schema |
+| `StudentVoices` | `UniProgramBody` (that programme), `UniversityPageClient` via `app/universities/[id]/page.tsx` (all) | "What students say online": hand-pasted forum quotes from `data/student-voices/<id>.json`, loaded by `lib/student-voices.ts`. Renders nothing without data. Intake: `audits/reviews/INBOX.md`. Gate: `scripts/check-student-voices.mjs` |
 
 ### Program hub pages
 | Component | Used by | What it does |

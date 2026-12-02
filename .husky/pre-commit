@@ -138,6 +138,17 @@ npx tsx scripts/check-naac-consistency.mts || exit 1
 echo "pre-commit: check-schema-claims"
 node scripts/check-schema-claims.mjs || exit 1
 
+# Student voices (feat/student-voices, 2026-12-02). Short forum quotes pasted by
+# hand into data/student-voices/<id>.json. Blocks a quote over 15 words, a
+# username, contact detail, URL or fee figure in the text, a dash, a host off the
+# reddit/quora/youtube allowlist or on the competitor blacklist, a future or
+# missing date, an unknown university or programme, an all-praise view, a
+# duplicate, the self-test fixture in data/, and rating markup in the component.
+# Fix by choosing another quote, never by editing one. See audits/reviews/INBOX.md.
+echo "pre-commit: check-student-voices"
+npx tsx scripts/check-student-voices.mjs --self-test || exit 1
+npx tsx scripts/check-student-voices.mjs || exit 1
+
 # Warn-only: fee copy that says "indicative", points to an "official portal"
 # or names a university domain. Round 1 (2026-11-13) cleared it from the five
 # universities' pages; the rest of the site still carries it. Never blocks.

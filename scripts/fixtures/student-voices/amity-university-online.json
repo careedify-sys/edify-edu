@@ -1,0 +1,56 @@
+{
+  "_selfTestFixture": true,
+  "_note": "Self-test fixture for scripts/check-student-voices.mjs. Invented text and thread URLs. Never copy into data/student-voices/: the gate rejects any file carrying _selfTestFixture.",
+  "quotes": [
+    {
+      "text": "Fixture: live sessions on weekends fitted around my office hours well.",
+      "platform": "Reddit",
+      "community": "r/Indian_Academia",
+      "url": "https://www.reddit.com/r/Indian_Academia/comments/selftest01/fixture_thread/",
+      "monthYear": "March 2026",
+      "sentiment": "positive",
+      "programme": "MBA",
+      "addedOn": "2026-12-02"
+    },
+    {
+      "text": "Fixture: support tickets took about two weeks to get any reply.",
+      "platform": "Reddit",
+      "community": "r/Indian_Academia",
+      "url": "https://www.reddit.com/r/Indian_Academia/comments/selftest01/fixture_thread/",
+      "monthYear": "March 2026",
+      "sentiment": "negative",
+      "programme": "MBA",
+      "addedOn": "2026-12-02"
+    },
+    {
+      "text": "Fixture: content is decent but recorded lectures feel dated in places.",
+      "platform": "Quora",
+      "community": "Online MBA India",
+      "url": "https://www.quora.com/Fixture-question-about-online-MBA-selftest02",
+      "monthYear": "January 2026",
+      "sentiment": "mixed",
+      "programme": "MBA",
+      "addedOn": "2026-12-02"
+    },
+    {
+      "text": "Fixture: exam portal worked smoothly for me both semesters.",
+      "platform": "Reddit",
+      "community": "r/OnlineDegreeIndia",
+      "url": "https://www.reddit.com/r/OnlineDegreeIndia/comments/selftest03/fixture_thread/",
+      "monthYear": "October 2025",
+      "sentiment": "positive",
+      "programme": "general",
+      "addedOn": "2026-12-02"
+    },
+    {
+      "text": "Fixture: networking is limited, do not expect a campus experience.",
+      "platform": "YouTube",
+      "community": "comments on a student vlog",
+      "url": "https://www.youtube.com/watch?v=selftest04",
+      "monthYear": "August 2025",
+      "sentiment": "mixed",
+      "programme": "general",
+      "addedOn": "2026-12-02"
+    }
+  ]
+}
