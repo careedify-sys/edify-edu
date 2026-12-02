@@ -2,6 +2,7 @@ import type { University } from '@/lib/data'
 import { AlertCircle } from 'lucide-react'
 import { isOnDebRegister, bodyDebBasis } from '@/lib/seo/deb-basis'
 import { mbaDebGap } from '@/lib/seo/mba-deb-gate'
+import { programmeModeDoubt } from '@/lib/seo/mode-unverified'
 
 interface Props {
   u: University
@@ -74,9 +75,12 @@ export default function RedFlagsBlock({ u, program, cleanName }: Props) {
   // A8: a university not on the UGC-DEB register (lib/seo/deb-basis.ts) must
   // not read "UGC-DEB approved" on its own page, even in a generic flag.
   // C03 QA F2: an MBA DEB-gated page states no approval for this MBA either.
+  // integ follow-up F2 (2026-12-02): a C02 entitlement doubt (programmeModeDoubt,
+  // Shobhit MBA) takes the same rewrite, so its page does not call an online
+  // MBA "UGC-DEB approved" while its hero says entitlement is unconfirmed.
   const flags = bodyDebBasis(u.id, program)?.deliveryUnconfirmed
     ? getModeUnconfirmedFlags(cleanName, program)
-    : mbaDebGap(u.id, program)
+    : mbaDebGap(u.id, program) || programmeModeDoubt(u.id, program)
     ? rawFlags.map(f => f.replace('an online UGC-DEB approved MBA', 'an online MBA listed on the UGC-DEB register').replace('UGC-DEB approval covers', 'UGC-DEB entitlement covers'))
     : isOnDebRegister(u.id)
     ? rawFlags

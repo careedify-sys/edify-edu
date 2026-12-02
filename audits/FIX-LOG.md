@@ -1,5 +1,24 @@
 # Fix log
 
+## 2026-12-02 · Integ follow-ups: Kurukshetra MBA sitemap date restored; Shobhit MBA red flag (branch fix/integ-followups, not pushed)
+
+- **Why (F1):** the merge commit d10cf781 staged lib/data/page-content/kurukshetra-university-online-mba.json because
+  the file differed between the two merge parents (C02 had changed it). check-sitemap-lastmod dates every staged
+  page-content JSON to today, so /universities/kurukshetra-university-online/mba moved from 2026-11-28 to 2026-12-02
+  although the page did not change in the merge. An inaccurate lastmod is what the check exists to prevent.
+- **What (F1):** data/sitemap-lastmod.json entry set back to 2026-11-28 (the value at 09a07cc9). This commit does not
+  stage the Kurukshetra JSON, so the hook leaves the date alone. The check is unchanged. The same merge also moved
+  the DBU and Mahatma Gandhi MBA dates and dropped the Shobhit MBA entry, but those changes came in from C02 and
+  match 09a07cc9, so they stay.
+- **Why (F2):** the Shobhit MBA hub and 3 spec pages carry C02's entitlement doubt ("UGC DEB entitlement
+  unconfirmed" in the hero), yet RedFlagsBlock still said "an online UGC-DEB approved MBA is valid".
+- **What (F2):** RedFlagsBlock applies its existing mbaDebGap rewrite when `programmeModeDoubt(u.id, program)` is set,
+  so the line reads "an online MBA listed on the UGC-DEB register is valid". Delivery doubt (DBAOU, Devi Ahilya) still
+  takes precedence with its own flags.
+- **Proof:** fresh `npm run build` of the branch and of d10cf781 (scratchpad integ-d10-base), both exit 0. Prerender
+  diff 2265/2265 pages: only the 4 Shobhit MBA pages change, text only, 0 head changes, 0 pages added or removed.
+  sitemap.xml differs in one line: Kurukshetra MBA lastmod 2026-12-02 back to 2026-11-28.
+
 ## 2026-12-02 · Merge integ 09a07cc9 (C02) into fix/integ-mode-gate-copy (branch not pushed)
 
 - **Why:** QA passed items 1 to 5 on 21f4164f and failed item 6: the branch did not merge cleanly with integ/2026-11-28
