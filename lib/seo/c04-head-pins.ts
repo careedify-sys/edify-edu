@@ -68,3 +68,16 @@ export function applyHeadPin<T extends Record<string, any>>(path: string, meta: 
   }
   return out as T
 }
+
+// /fees counts universities with feeMin > 0 in its title and H1. C04 set the
+// placeholder feeMin of these three to 0, which would move that frozen count
+// (125 to 122 on integ). Their pre-C04 feeMin is used for the head count only;
+// the table and body use the corrected data. Remove an entry with C04-Q5.
+export const C04_HEAD_FEEMIN: Readonly<Record<string, number>> = {
+  'devi-ahilya-vishwavidyalaya-online': 75000,
+  'banasthali-vidyapith-online': 90000,
+  'guru-jambheshwar-university-online': 60000,
+}
+export function c04HeadFeeMin(id: string, feeMin: number): number {
+  return C04_HEAD_FEEMIN[id] ?? feeMin
+}

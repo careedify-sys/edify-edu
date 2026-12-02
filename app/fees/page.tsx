@@ -6,6 +6,7 @@ import feesData from '@/data/fees-hub-data.json'
 import { naacPhrase, programmeEmiFrom } from '@/lib/seo/display-guards'
 import { getUniversityById, type Program } from '@/lib/data'
 import { getExactFee, formatExactFeeShort, type ExactFee } from '@/lib/fees'
+import { c04HeadFeeMin } from '@/lib/seo/c04-head-pins'
 
 const BASE = 'https://edifyedu.in'
 const year = new Date().getFullYear()
@@ -25,7 +26,7 @@ const year = new Date().getFullYear()
 //
 // Counts below are safe to derive: they count rows and programme memberships,
 // not money.
-const priced = feesData.filter(u => typeof u.feeMin === 'number' && u.feeMin > 0)
+const priced = feesData.filter(u => typeof u.feeMin === 'number' && c04HeadFeeMin(u.id, u.feeMin) > 0)
 const naacAPlusPlus = feesData.filter(u => u.naac === 'A++').length
 const naacAPlus = feesData.filter(u => u.naac === 'A+').length
 
