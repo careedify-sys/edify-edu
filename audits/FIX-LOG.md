@@ -1,5 +1,56 @@
 # Fix log
 
+## 2026-12-02 · Student voices round 3: normalised text, query allowlist, two over-blocks fixed (branch feat/student-voices, local only, not pushed)
+
+- **Why:** QA round 2 (audits/qa/2026-12-02-student-voices-premerge-rerun.md) got 14 defects past the gate:
+  - usernames written `u
+ame`, with a fullwidth slash, or as "reddit user name";
+  - a link hidden by a zero-width space, and "bit dot ly";
+  - fees in Devanagari or fullwidth digits, or with लाख;
+  - competitor names with a Cyrillic letter or a zero for o;
+  - `&ab_channel=<name>` on a YouTube link, which browsers add on copy, so it will happen;
+  - a Reddit query with a name, a Quora `?target_type=answer&oid=` query, and userinfo.
+
+  The gate also blocked "B.Com" and "M.Com" as domains, and "2024-2026" as a phone number. Quotes about two
+  programmes we list could never have passed.
+- **Gate (scripts/check-student-voices.mjs):**
+  - Every text rule now runs on normalised text: NFKC (fullwidth digits and slash), p{Cf} and soft hyphen
+    stripped (zero-width space, joiners, word joiner, BOM), and Devanagari digits mapped to 0-9. Community is
+    normalised too.
+  - The competitor match also folds Cyrillic and Greek lookalikes to Latin, and 0 to o and 1 to l or i. Both
+    sides are folded, so careers360 still matches itself.
+  - Handles accept `\` and the fullwidth slash. "reddit user <token>" and "redditor <token>" always fail;
+    "user <token>" fails when the token holds _ or a digit, so "as a user it was fine" passes.
+  - "word dot tld" counts as a link.
+  - Hindi fee words count: लाख, करोड़, हज़ार/हजार and रुपये.
+  - URLs: userinfo is rejected. Query keys come from an allowlist per platform (YouTube v, t, si; Reddit none;
+    Quora share), and every other key fails. Path rules are unchanged.
+- **Over-blocks fixed narrowly:**
+  - Degree abbreviations (B.Com, M.Com, B.Sc, M.Sc, B.Tech, M.Tech, B.Ed, M.Ed, B.A, M.A, B.Des, B.Arch, B.Pharm,
+    Ph.D, M.Phil, LL.B, LL.M) are removed for the URL test only, and never when a slash follows ("b.com/abc" still
+    fails).
+  - A phone-shaped match that is exactly a year range (2024-2026, 2024 - 26) is not a phone number. Every other
+    phone pattern still fails, including "2024-202-6123".
+- **Kept failing on purpose (7 of QA's 55 defects3 expectations):**
+  - "fine.it" fails the domain rule (redd.it);
+  - "1000 students" fails the 4+ digit amount rule;
+  - "4K" fails the k-figure rule;
+  - "doorasth shiksha" and "online universities" fail the competitor rule;
+  - "@ home" fails the handle rule;
+  - "u/s" fails the handle rule.
+
+  QA's report itself rated these tolerable or accepted. Round 2's brief requires every k figure, every 4+ digit
+  amount and every spaced competitor name to fail, so passing them would loosen a rule. The cost is choosing
+  another quote, and INBOX.md says so.
+- **INBOX.md:** trim YouTube links to the video id (`&ab_channel=` named), and cut Reddit and Quora links at the
+  `?` (Quora `?share=1` only). No `name@` before the host. New skip rules: user mentions in any form, spelled-out
+  links, Hindi money words and digits.
+- **Proof:**
+  - self-test: 109 of 109 injected defects caught, and 13 of 13 must-pass quotes pass;
+  - defects3.mjs: 7 of 55 outcomes differ from its expectations, all of them the intentional cases above. 0 misses;
+  - defects.mjs: 0 problems;
+  - defects2.mjs: 11 of 11 caught.
+
 ## 2026-12-02 · Student voices round 2: gate tightened after QA (branch feat/student-voices, local only, not pushed)
 
 - **Why:** QA (audits/qa/2026-12-02-student-voices-premerge.md) failed round 1 on gate strength. The gate let through

@@ -25,6 +25,9 @@ comes from a person reading the thread.
   - contains a dash (the long dashes, which our pages never print);
   - names a website or a coaching or admission brand, or contains a link or
     domain of any kind (including short links such as bit.ly);
+  - names a user in any way ("u/name", "u\name", "@name", "user rahul_mba",
+    "reddit user ..."), or spells out a link ("bit dot ly");
+  - mentions money in Hindi (lakh, crore, hazaar, rupaye) or in Hindi digits;
   - names any of these sites, in any spelling or spacing: CollegeVidya,
     Shiksha, Careers360, Jaro Education, Padhaao, AdmissionDiy, SamarthEdu,
     KollegeApply, PWMedharthi, DistanceEducationSchool, DistanceEducation360,
@@ -41,6 +44,13 @@ comes from a person reading the thread.
     (`.../answer/<name>`): it has the writer's name in it. Never a `/profile/` link.
   - YouTube: the video link (`youtube.com/watch?v=...` or `youtu.be/...`), never a channel
     link (`/channel/`, `/c/`, `/user/` or `/@name`).
+- Trim every link before you paste it:
+  - YouTube: delete everything after the video id. A link copied from the address bar
+    often ends in `&ab_channel=<channel name>`, which names a person; it gets rejected.
+    Keep only `youtube.com/watch?v=<id>` (a `&t=` timestamp is fine) or `youtu.be/<id>`.
+  - Reddit: delete everything from the `?` onwards (for example `?utm_source=share`).
+  - Quora: delete everything from the `?` onwards; only `?share=1` is accepted.
+  - Never paste a link with a name before the site (`name@reddit.com`).
 
 ## How to fill in an entry
 
