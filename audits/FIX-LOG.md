@@ -1,5 +1,14 @@
 # Fix log
 
+## 2026-12-03 · prune-noindex-hub-urls: CRLF made the MBA DEB gate swallow the copy-only set (integ, local only, not pushed)
+
+- **Why:** the first full integ build after the hub-facts merge rewrote lib/data/valid-urls.json without the O.P. Jindal MBA hub and its 7 spec pages (8 URLs), although those pages render `index, follow`. The prune script reads the gated ids out of lib/seo/mba-deb-gate.ts as text and ends the `MBA_NOT_DEB_ENTITLED` block at the first `\n}\n`. On this Windows checkout (core.autocrlf=true) the file has CRLF endings, so the marker never matched, `indexOf` returned -1, and the slice ran to the end of the file. That pulled in the new `MBA_DEB_GAP_COPY_ONLY` set, whose only member is O.P. Jindal, and the script treated it as gated and pruned it.
+- **Scope:** Vercel builds on Linux from the LF blob, so production would have been correct. Only local builds pruned, but local builds are what QA and the head diffs trust.
+- **Fix:** scripts/prune-noindex-hub-urls.js normalises CRLF before slicing, and now fails if the block's end marker is missing instead of silently widening the block.
+- **Proof:**
+  - Before the fix, `npm run prebuild` removed 9 lines (8 O.P. Jindal URLs) from valid-urls.json.
+  - After the fix, valid-urls.json equals the committed file apart from EOL: O.P. Jindal keeps 8 MBA URLs, and Madras (gated) stays at 0.
+
 ## 2026-12-02 · Hub facts and question resolutions (branch fix/hub-facts-2026-12-02 from integ 049ab928, local only, not pushed)
 
 Sources: audits/verify/hub-contradictions-2026-12-02.md (hub facts) and audits/verify/question-resolutions-2026-12-02.md (Rishi's 2 Dec instruction: resolve from the official sites). Every value below is copied from one of those two sheets; nothing was derived or summed.
