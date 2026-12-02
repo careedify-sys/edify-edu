@@ -1,0 +1,256 @@
+{
+  "id": "srm-university-sikkim-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://degree.onlinesrm.in/srmus-online-bca",
+  "brochureUrl": null,
+  "blocked": [
+    {
+      "url": "https://degree.onlinesrm.in/srmus-online-bca",
+      "why": "WebFetch returned 403; robots.txt allows the path; read through Agent Reach (reader proxy) instead. No CAPTCHA or challenge was bypassed"
+    }
+  ],
+  "fee": {
+    "printed": "The total fee for SRM University, Sikkim's online BCA degree is ₹1,17,000; ₹19,500 per semester",
+    "variants": [
+      "Scholarships printed as percentages only (Defence 20%, SRM alumni 20%, Sikkim/North-East residents 30%); upfront full or annual payment unlocks an extra waiver of up to 10%. No rupee figures for these"
+    ],
+    "source": "https://degree.onlinesrm.in/srmus-online-bca",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:6704 BCA.fees '₹1.17L total (₹19,500/sem)'; top-level feeMin 110000 / feeMax 117000 at :6639-6640",
+    "verdict": "MATCH"
+  },
+  "duration": {
+    "value": "3 years, 6 semesters, 120 credits",
+    "max": null,
+    "source": "https://degree.onlinesrm.in/srmus-online-bca",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "10+2 or equivalent in the science stream; bridge course mandatory for non-science stream",
+    "mathsRequired": null,
+    "minPercent": null,
+    "source": "https://degree.onlinesrm.in/srmus-online-bca",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [
+      "Artificial Intelligence & Machine Learning",
+      "Data Science & Analytics"
+    ],
+    "general": false,
+    "note": "Track electives printed as bullets: AI & ML: Advanced Machine Learning, Natural Language Processing, Introduction to Generative AI, Cloud Platforms for AI & Big Data. Data Science & Analytics: Data Engineering, Natural Language Processing, Big Data Analytics, Cloud Platforms for AI & Big Data. DEB row is 'BCA (GENERAL)'.",
+    "source": "https://degree.onlinesrm.in/srmus-online-bca",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 120,
+    "project": "Final semester project (6 credits)",
+    "internship": null,
+    "source": "https://degree.onlinesrm.in/srmus-online-bca"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Professional Communication",
+        "Introduction to Data Science",
+        "Programming for Problem Solving",
+        "Computer Fundamentals",
+        "Discrete Mathematical Structures",
+        "Environmental Science"
+      ],
+      "source": "https://degree.onlinesrm.in/srmus-online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Programming in Java",
+        "Data Structures and Algorithms",
+        "Database Systems",
+        "Operating System Concepts",
+        "Introduction to Cloud Computing",
+        "Data Structures and DBMS - Online Practical",
+        "Programming in Java - Online Practical"
+      ],
+      "source": "https://degree.onlinesrm.in/srmus-online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Python Programming",
+        "Exploratory Data Analysis",
+        "Introduction to Artificial Intelligence",
+        "Statistics with R",
+        "Exploratory Data Analysis - Online Practical",
+        "Python Programming - Online Practical"
+      ],
+      "source": "https://degree.onlinesrm.in/srmus-online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Programming for Analysis",
+        "Data Visualization",
+        "Machine Learning",
+        "Data Pre-processing Techniques",
+        "Data Mining & Warehousing",
+        "Programming for Analysis - Online Practical",
+        "Data Visualization - Online Practical"
+      ],
+      "source": "https://degree.onlinesrm.in/srmus-online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Web Technologies",
+        "Data Communication and Networks",
+        "Information Storage and Management OR Course from Selected Specialisation",
+        "Internet of Things (IoT) OR Course from Selected Specialisation",
+        "Web Technologies - Online Practical",
+        "Data Communication and Networks - Online Practical"
+      ],
+      "source": "https://degree.onlinesrm.in/srmus-online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Innovation and Entrepreneurship",
+        "Software Engineering",
+        "Big Data Analytics OR Course from Selected Specialisation",
+        "Blockchain Technologies OR Course from Selected Specialisation",
+        "Project Work"
+      ],
+      "source": "https://degree.onlinesrm.in/srmus-online-bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "curriculumNote": "Page: curriculum is indicative and subject to updates",
+  "learning": [
+    {
+      "claim": "Delivered online with live and recorded classes; online practical labs, industry-led projects, case studies; 15-20 hours a week expected",
+      "source": "https://degree.onlinesrm.in/srmus-online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Taught by academicians and industry experts, with masterclasses by IT professionals and mentorship",
+      "source": "https://degree.onlinesrm.in/srmus-online-bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": null,
+    "note": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://degree.onlinesrm.in/srmus-online-bca",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [
+    {
+      "claim": "Placement drives and hiring camps, career guidance, exclusive job boards, career labs, resume and interview workshops, one-on-one mentorship",
+      "source": "https://degree.onlinesrm.in/srmus-online-bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "otherClaims": [
+    {
+      "claim": "Page displays NAAC A+, AICTE approved, ISO 9001:2015 and 'UGC Recognized'",
+      "source": "https://degree.onlinesrm.in/srmus-online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Admission steps: advance programme fee, documents and application fee, verification and semester fee, then provisional admission letter and LMS access. Application closes 5 Dec 2026",
+      "source": "https://degree.onlinesrm.in/srmus-online-bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11467",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS (GENERAL) (Shri Ramasamy Memorial University, Sikkim)"
+      },
+      {
+        "sr": "3822",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS (GENERAL) (Shri Ramasamy Memorial University)"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Register name is Shri Ramasamy Memorial University (SRM University Sikkim). Entitlement is for BCA (GENERAL); the page markets two specialisation tracks"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "specs",
+      "siteNow": "lib/data.ts:6703 ['General Management', 'Artificial Intelligence & Machine Learning', 'Data Science']",
+      "official": "AI & ML; Data Science & Analytics. 'General Management' is not offered",
+      "source": "https://degree.onlinesrm.in/srmus-online-bca"
+    },
+    {
+      "field": "eligibility (top-level)",
+      "siteNow": "lib/data.ts:6642 'Graduation with minimum 50% marks (45% for SC/ST)'",
+      "official": "10+2 science stream; bridge course for non-science",
+      "source": "https://degree.onlinesrm.in/srmus-online-bca"
+    },
+    {
+      "field": "examMode",
+      "siteNow": "lib/data.ts:6636 'Online'",
+      "official": "not stated on the BCA page",
+      "source": "https://degree.onlinesrm.in/srmus-online-bca"
+    },
+    {
+      "field": "syllabus",
+      "siteNow": "lib/data.ts:6711-6718 semester subject lists",
+      "official": "Course titles did not come through the reader; the module descriptions, in order, fit the site lists for Sem 2-6 (Java, DSA, databases, OS, cloud; Python, EDA, AI, R; analytics programming, visualisation, ML, pre-processing, data mining; web apps, networking, storage, IoT; innovation, software engineering, big data, blockchain, project). Sem 1 has a computer-systems module where the site lists Data Analysis using Excel. Sem 1-4 of the site list also match the SRMIST curriculum, so titles need a visual check",
+      "source": "https://degree.onlinesrm.in/srmus-online-bca"
+    },
+    {
+      "field": "internshipType",
+      "siteNow": "lib/data.ts:6709 'Mini Project (Sem 5) + Project Work (Sem 6)'",
+      "official": "final semester project (6 credits); no mini project or internship stated",
+      "source": "https://degree.onlinesrm.in/srmus-online-bca"
+    }
+  ],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Curriculum",
+        "value": "Sem 1-6 course titles (see curriculum)",
+        "status": "FOUND",
+        "source": "https://degree.onlinesrm.in/srmus-online-bca",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Exam mode",
+        "value": "Not stated",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://degree.onlinesrm.in/srmus-online-bca",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "feeMin ₹1,10,000",
+        "value": "No BCA source",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://degree.onlinesrm.in/srmus-online-bca",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "SRM Sikkim BCA: course titles did not come through the reader; module descriptions fit our syllabus except Sem 1 (computer systems vs our Data Analysis using Excel). Can you read the curriculum tab in a browser? https://degree.onlinesrm.in/srmus-online-bca",
+      "SRM Sikkim BCA: exam mode not stated on the BCA page; our site says Online. Confirm? https://degree.onlinesrm.in/srmus-online-bca",
+      "SRM Sikkim BCA: feeMin ₹1,10,000 has no BCA source; the BCA total is ₹1,17,000. Where does ₹1,10,000 come from? https://degree.onlinesrm.in/srmus-online-bca"
+    ]
+  }
+}

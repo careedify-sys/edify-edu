@@ -1,0 +1,76 @@
+{
+  "id": "sgt-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://sgtonline.in/bca.html",
+  "brochureUrl": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf",
+  "blocked": [],
+  "fee": {
+    "printed": "India & SAARC, INR: BCA, Total Sem 6, Reg Fee (one time) 1000, Course Fee (sem-wise) 23,000, Program Fees 1,39,000",
+    "variants": [
+      "Web page: ₹ 23,000 per semester (no total on the page)",
+      "International students, USD: Reg Fee 20, Course Fee sem-wise 350, Program Fees 2,120"
+    ],
+    "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:5074 BCA.fees '₹1,39,000'; no programFees/feePlans for BCA (feePlans at :4998 is MBA only)",
+    "verdict": "MATCH"
+  },
+  "duration": { "value": "3 years (6 semesters)", "max": null, "source": "https://sgtonline.in/bca.html", "accessed": "2026-12-02" },
+  "eligibility": { "value": "12th pass; page says no science background required and offers bridge courses for non-tech learners", "mathsRequired": false, "minPercent": null, "source": "https://sgtonline.in/bca.html", "accessed": "2026-12-02" },
+  "specialisations": {
+    "list": ["Artificial Intelligence and Machine Learning", "Data Science", "Full Stack Web Development", "Cyber Security", "Cloud Computing"],
+    "general": false,
+    "note": "Brochure: 'SPECIALIZATION ON OFFER: 05'; semesters 1-3 common, specialisation chosen in semester 4; five specialisation courses (Specialization Course I-V) in sem 4-6. Courses per track (read from brochure layout text): AI & ML: Supervised ML, Unsupervised ML, Deep Learning & Neural Network, Advanced Computer Vision, Natural Language Processing. Data Science: Data Analysis using MS-Excel, Data Science Tools, Data Analysis & Visualization using R, Predictive Analysis using Python, Big Data Technologies. Full Stack Web Dev: PHP & MySQL, React/MongoDB, Mobile Web Dev (Responsive Design, PWA), MVC Programming, Advanced Web Dev (APIs, AJAX). Cyber Security: Principles of Cyber Security, Cryptography & Network Security, DB Security & Access Control, Cyber Threats & Attacks, Ethical Hacking & Penetration Testing. Cloud Computing: Virtualization Concepts, Cloud Security Essentials, Private Cloud Management, Cloud Computing Architecture and Deployment Models, Cloud & Fog Computing.",
+    "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 128,
+    "project": null,
+    "internship": "Internship I (Semester 3); Internship II (Semester 5)",
+    "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Introduction to Programming Methodology using C (with lab)", "Web Programming (with lab)", "Artificial Intelligence For Everyone", "Management Concepts", "Foundational Course: Communicative English", "Design Thinking & Innovation", "Environmental Science"], "source": "https://sgtonline.in/bca.html", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Python Programming (with lab)", "Computer Networks (with lab)", "Mathematics", "Essentials of Marketing", "Advanced Course: Communicative English", "Basics of Entrepreneurship Skills", "Human Values & Ethics"], "note": "Brochure also lists Business Statistics in Sem II", "source": "https://sgtonline.in/bca.html", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Object Oriented Programming using C++ (with lab)", "Storage Technology Foundation (with lab)", "Probability and Statistics", "Digital & Social Media Marketing", "Creative English: Exploring Stories, Poems, Personal Narratives", "Competitive Programming Lab", "Internship I"], "source": "https://sgtonline.in/bca.html", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Data Structures & Algorithms using C (with lab)", "Operating System (with lab)", "Specialization Course I", "Sustainable Engineering", "Campus to Corporate: Professional Communication & Workplace Skills", "Corporate Governance & CSR"], "source": "https://sgtonline.in/bca.html", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Database Management Systems (with lab)", "Computer Organization & Architecture", "Specialization Course II", "Specialization Course III", "Internet of Things (with lab)", "Internship II"], "source": "https://sgtonline.in/bca.html", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Software Engineering", "Java Programming (with lab)", "Specialization Course IV", "Specialization Course V", "Human Resource Management"], "source": "https://sgtonline.in/bca.html", "accessed": "2026-12-02" }
+  ],
+  "learning": [
+    { "claim": "Delivered through an LMS (login at lms.sgtuonline.com); mobile-friendly LMS and app access", "source": "https://sgtonline.in/bca.html", "accessed": "2026-12-02" },
+    { "claim": "Live lectures on weekends (about 4 hours Saturday, about 6 hours Sunday), with recordings available", "source": "https://sgtonline.in/bca.html", "accessed": "2026-12-02" },
+    { "claim": "Self-learning material, discussion forums, expert talks, progress dashboard, 24x7 helpdesk, Student Relationship Manager and faculty mentorship", "source": "https://sgtonline.in/bca.html", "accessed": "2026-12-02" },
+    { "claim": "Assessment: each course 100 marks, 30 formative + 70 summative", "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf", "accessed": "2026-12-02" }
+  ],
+  "examMode": { "value": "Online; brochure says 'Online Exams - Secure exams from home'", "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf", "accessed": "2026-12-02" },
+  "careerSupport": [
+    { "claim": "Center for Career Advancement connects students with recruiters; campus recruitment drives; career guidance from first year; workshops on communication, group discussion and mock interviews; virtual interviews possible", "source": "https://sgtonline.in/bca.html", "accessed": "2026-12-02" },
+    { "claim": "Brochure: dedicated placement cell; '100% Placement Assistance' with job leads and interview preparation (an assistance claim, not a placement rate)", "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf", "accessed": "2026-12-02" }
+  ],
+  "otherClaims": [
+    { "claim": "Page calls the programme UGC-entitled and lists NAAC A+", "source": "https://sgtonline.in/bca.html", "accessed": "2026-12-02" },
+    { "claim": "Positioned as a launchpad for MCA/M.Sc. IT and for global certifications (Google Cloud, CompTIA, AWS named); no statement that certifications are included", "source": "https://sgtonline.in/bca.html", "accessed": "2026-12-02" },
+    { "claim": "Semester breaks allowed with prior notice; rejoining permitted within the maximum duration (maximum not stated)", "source": "https://sgtonline.in/bca.html", "accessed": "2026-12-02" }
+  ],
+  "deb": {
+    "rows": [
+      { "sr": "10851", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS (Shree Guru Gobind Singh Tricentenary University)" },
+      { "sr": "811", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS (Shree Guru Gobind Singh Tricentenary University)" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Register name is Shree Guru Gobind Singh Tricentenary University; no specialisation in the row"
+  },
+  "conflictsWithOurSite": [
+    { "field": "specs", "siteNow": "lib/data.ts:5073 ['AI & Machine Learning', 'Cyber Security', 'Data Science']", "official": "5 specialisations: AI & ML, Data Science, Full Stack Web Development, Cyber Security, Cloud Computing", "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf" },
+    { "field": "eligibility (top-level, applies to all programmes)", "siteNow": "lib/data.ts:5025 \"Bachelor's degree in any discipline...\"", "official": "BCA: 12th pass, no science background required", "source": "https://sgtonline.in/bca.html" },
+    { "field": "topCompanies", "siteNow": "lib/data.ts:5078 includes Kohler, Electrolux, PolicyBazaar, Adobe, Microsoft, '500+ recruiters'", "official": "BCA page shows recruiter logos only (no text list); brochure says 275+ recruiters and names alumni employers (Amazon, Flipkart, KPMG, Wipro, Google, EY, Genpact, Zomato, IBM, Accenture, Cognizant, TCS) next to success stories, not BCA-specific", "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf" },
+    { "field": "internshipType", "siteNow": "lib/data.ts:5079 'Industry project and virtual internship'", "official": "Internship I (Sem 3) and Internship II (Sem 5); no capstone project named", "source": "https://sgtonline.in/bca.html" }
+  ],
+  "questions": [
+    "SGT BCA: our site's topCompanies (Kohler, Electrolux, '500+ recruiters') are not named in SGT's BCA text; brochure says 275+ recruiters. Remove or keep? https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf"
+  ]
+}

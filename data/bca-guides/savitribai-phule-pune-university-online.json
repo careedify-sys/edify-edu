@@ -1,0 +1,226 @@
+{
+  "id": "savitribai-phule-pune-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/savitribai-phule-pune-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "SPPU's online BCA is a general programme with no named specialisation, 3 years (36 months) long over six semesters. Year one opens with C, computer architecture, discrete maths and an Introduction to Data Science. Python, AI and databases come in year two, and the final year brings cloud computing, cyber security, UI-UX design, generative AI and mobile app development, ending with on-job training or an internship in semester 6.",
+      "sources": [
+        "https://www.cdoe.sppuef.in/BCA-Online"
+      ]
+    },
+    "structure": {
+      "text": "Below is the semester-wise course table from the university's BCA page, as printed. A University Basket entry means you pick that course from a list the university sets across programmes. Field Projects fall in semesters 3 and 5, with a Community Project in semester 4.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years (36 months)",
+          "source": "https://www.cdoe.sppuef.in/BCA-Online"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://www.cdoe.sppuef.in/BCA-Online"
+        },
+        {
+          "label": "Projects",
+          "value": "Field Project in semesters 3 and 5, Community Project in semester 4",
+          "source": "https://www.cdoe.sppuef.in/BCA-Online"
+        },
+        {
+          "label": "Internship",
+          "value": "On-Job Training or Internship in semester 6",
+          "source": "https://www.cdoe.sppuef.in/BCA-Online"
+        }
+      ],
+      "sources": [
+        "https://www.cdoe.sppuef.in/BCA-Online"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Problem Solving and Programming in C",
+          "Lab course on CA101 - T",
+          "Computer Organization & Architecture",
+          "Lab course on CA103 - T",
+          "Discrete Mathematics and Statistics",
+          "Laboratory course on CA-105 - T",
+          "Introduction to Data Science",
+          "HTML and Web Page Designing",
+          "Course from Basket of courses prepared by the University",
+          "Course from University Basket",
+          "University Basket"
+        ],
+        "source": "https://www.cdoe.sppuef.in/BCA-Online"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Advanced C Programming",
+          "Lab course on CA 151 - T",
+          "Introduction to Microcontrollers",
+          "Lab course on CA 153 - T",
+          "Linear Algebra",
+          "Laboratory course on CA-155 - T",
+          "Data Science Using Spreadsheet Software",
+          "Software Tools for Business Communications",
+          "Course from University Basket (AEC 151 ENG)",
+          "Course from University Basket (VEC 151 EN)",
+          "Course from University Basket (CC 151 PE)"
+        ],
+        "source": "https://www.cdoe.sppuef.in/BCA-Online"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Data Structures",
+          "Lab course on CA 201 - PCC",
+          "C++ Programming",
+          "Field Project",
+          "Programming with Python",
+          "Lab Course on CA 241 - MN",
+          "Introduction to Artificial Intelligence",
+          "Indian Knowledge for Computing Systems",
+          "Banking, Finance and Insurance",
+          "Course from University Basket"
+        ],
+        "source": "https://www.cdoe.sppuef.in/BCA-Online"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Database Management Systems",
+          "Lab course on CA 251 - PCC",
+          "Python Programming",
+          "Community Project",
+          "Introduction to Artificial Intelligence and Machine Learning",
+          "Lab course on CA 291 - MN",
+          "Software Tools for Office Administration",
+          "Startup and Entrepreneurship",
+          "Course from University Basket",
+          "Course from University Basket"
+        ],
+        "source": "https://www.cdoe.sppuef.in/BCA-Online"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Software Engineering and Testing",
+          "Fundamentals of Artificial Intelligence",
+          "Lab course on CA-302-PCC",
+          "Fundamentals of Data Science",
+          "Lab course on CA-304-PCC",
+          "User Interface and User Experience (UI-UX) Design",
+          "Lab course on CA-310-PEC",
+          "Cloud Computing",
+          "Lab course on CA-312-PEC",
+          "Cyber Security",
+          "Lab course on CA-314-PEC",
+          "Core JAVA Programming",
+          "Field Project",
+          "Introduction to AR-VR"
+        ],
+        "source": "https://www.cdoe.sppuef.in/BCA-Online"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Software Project Management",
+          "Web Programming",
+          "Lab course on CA-352-PCC",
+          "Operating System Design",
+          "Lab course on CA-354-PCC",
+          "Prompt & Generative AI",
+          "Lab course on CA-360 - PEC",
+          "Big Data and Analytics",
+          "Lab course on CA-362 - PEC",
+          "Mobile Application Development",
+          "Lab course on CA-364 - PEC",
+          "Advanced JAVA Programming",
+          "On-Job Training/ Internship"
+        ],
+        "source": "https://www.cdoe.sppuef.in/BCA-Online"
+      }
+    ],
+    "learning": {
+      "text": "Teaching mixes online classes and recorded lectures with notes and quizzes.",
+      "items": [
+        {
+          "text": "Online classes, recorded lectures, a discussion forum and web resources.",
+          "source": "https://www.cdoe.sppuef.in/BCA-Online"
+        },
+        {
+          "text": "Audio and PDF notes, with assessments or quizzes.",
+          "source": "https://www.cdoe.sppuef.in/BCA-Online"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A pass in Class 12 (XII) in the Science stream from the Maharashtra State Board or an equivalent board, or a three-year diploma approved by DTE Maharashtra or an equivalent body. The programme is taught in English.",
+      "source": "https://www.cdoe.sppuef.in/BCA-Online"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You took Science in Class 12, or you have a three-year diploma.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You are curious about AI, cloud, cyber security, UI-UX and mobile apps and would like a taste of each.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want field projects and on-job training counted inside the degree.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "Your Class 12 was in Commerce or Arts and you have no diploma. SPPU asks for Science or a diploma.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want one named specialisation. The course table is fixed for everyone.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The mix of programming, UI-UX and mobile subjects fits junior developer, design and testing jobs. An MCA is the obvious route for further study.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Mobile app developer",
+        "UI-UX designer (junior)",
+        "Software tester"
+      ],
+      "sources": [
+        "https://www.cdoe.sppuef.in/BCA-Online"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the SPPU online BCA after Commerce or Arts?",
+        "a": "Only with a three-year diploma approved by DTE Maharashtra or an equivalent body. Otherwise SPPU asks for Class 12 in the Science stream and prints no Commerce or Arts route.",
+        "source": "https://www.cdoe.sppuef.in/BCA-Online"
+      },
+      {
+        "q": "Does the SPPU online BCA have specialisations?",
+        "a": "No. Everyone follows one semester-wise course table, and the final year includes Cloud Computing, Cyber Security and Prompt & Generative AI.",
+        "source": "https://www.cdoe.sppuef.in/BCA-Online"
+      },
+      {
+        "q": "Is there an internship in the SPPU online BCA?",
+        "a": "Yes, On-Job Training or an Internship in semester 6. Before that come Field Projects in semesters 3 and 5 and a Community Project in semester 4.",
+        "source": "https://www.cdoe.sppuef.in/BCA-Online"
+      },
+      {
+        "q": "How long is the SPPU online BCA?",
+        "a": "36 months, which is 3 years split into six semesters.",
+        "source": "https://www.cdoe.sppuef.in/BCA-Online"
+      }
+    ]
+  }
+}

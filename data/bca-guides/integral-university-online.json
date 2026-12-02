@@ -1,0 +1,211 @@
+{
+  "id": "integral-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/integral-university-online-online-bca-2026-12.md",
+  "officialDomains": [
+    "iulonline.in"
+  ],
+  "sections": {
+    "overview": {
+      "text": "Integral University's online BCA has one fixed course list over 3 years and six semesters, and no named specialisations. It starts with C programming and data structures, goes on to Java, full stack web development and mobile apps, and ends with machine learning and AI in semester 6. Each semester has lab courses alongside the theory.",
+      "sources": [
+        "https://iulonline.in/bachelor-of-computer-applications"
+      ]
+    },
+    "structure": {
+      "text": "All learners study the same subjects. Labs run next to the theory papers in every semester.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years (36 months), 6 semesters",
+          "source": "https://iulonline.in/bachelor-of-computer-applications"
+        },
+        {
+          "label": "Project",
+          "value": "Project Lab (BCA 605) in semester 6",
+          "source": "https://iulonline.in/bachelor-of-computer-applications"
+        }
+      ],
+      "sources": [
+        "https://iulonline.in/bachelor-of-computer-applications"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Essential Professional Communication",
+          "Computer Fundamentals and C Programming",
+          "Introduction to IT Industry",
+          "Fundamentals of Environmental Science",
+          "Computational Mathematics",
+          "Computer Fundamentals and C Programming Lab"
+        ],
+        "source": "https://iulonline.in/bachelor-of-computer-applications"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Data Structure using C",
+          "Cyber Crime and Cyber Law",
+          "Computer Organization & Architecture",
+          "Effective Communication and Media Studies in English",
+          "Numerical and Statistical Methods",
+          "Data Structure using C Lab",
+          "Computer Organization & Architecture Lab"
+        ],
+        "source": "https://iulonline.in/bachelor-of-computer-applications"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Object Oriented Programming Concepts Using C++",
+          "Fundamentals of Database Management System",
+          "Web Development",
+          "Discrete Mathematical Structure",
+          "Graph Theory & Applications",
+          "C++ Lab",
+          "DBMS Lab",
+          "Web Development Lab"
+        ],
+        "source": "https://iulonline.in/bachelor-of-computer-applications"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Software Engineering and Project Management",
+          "Principles of Operating System",
+          "Java Programming",
+          "Full Stack Web Development-I",
+          "Data Communication and Computer Networks",
+          "Java Programming Lab",
+          "Operating System Lab"
+        ],
+        "source": "https://iulonline.in/bachelor-of-computer-applications"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Computer Graphics and Multimedia Application",
+          "Algorithm Analysis and Design",
+          "Full Stack Web Development-II",
+          "Introduction to Mobile Application Development",
+          "Image Processing",
+          "Computer Graphics and Multimedia Application Lab",
+          "Full Stack Web Development-II Lab",
+          "Mobile Application Development Lab"
+        ],
+        "source": "https://iulonline.in/bachelor-of-computer-applications"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Introduction to Open-Source Environment",
+          "Fundamentals of Machine Learning with Python",
+          "Fundamentals of Artificial Intelligence",
+          "Management Information System",
+          "Project Lab",
+          "Open Source Lab",
+          "Fundamentals of Machine Learning with Python Lab"
+        ],
+        "source": "https://iulonline.in/bachelor-of-computer-applications"
+      }
+    ],
+    "learning": {
+      "text": "You study on an LMS that carries both live and recorded sessions.",
+      "items": [
+        {
+          "text": "E-books, assignments, web resources and recorded video.",
+          "source": "https://iulonline.in/bachelor-of-computer-applications"
+        },
+        {
+          "text": "Live interactive sessions and online classes.",
+          "source": "https://iulonline.in/bachelor-of-computer-applications"
+        },
+        {
+          "text": "A digital library and practice tests.",
+          "source": "https://iulonline.in/bachelor-of-computer-applications"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "You need a Class 12 pass from a recognised board, or an equivalent. No minimum percentage or subject is printed.",
+      "source": "https://iulonline.in/bachelor-of-computer-applications"
+    },
+    "examMode": {
+      "value": "Online examination",
+      "source": "https://iulonline.in/bachelor-of-computer-applications"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You would rather not choose a track. The syllabus is the same for everyone.",
+          "basis": "structure"
+        },
+        {
+          "text": "Web work appeals to you: there are two full stack papers plus mobile app development.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want to take your semester exams online.",
+          "basis": "examMode"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You are set on data science or cyber security appearing on the degree as a specialisation.",
+          "basis": "structure"
+        },
+        {
+          "text": "You would rather take exams in a hall at a centre.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Typical first jobs after a BCA are in software, web or IT support, and the MCA is there for anyone who wants another degree.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Software tester",
+        "Technical support engineer",
+        "QA executive"
+      ],
+      "support": [
+        {
+          "text": "Career counselling and placement guidance.",
+          "source": "https://iulonline.in/bachelor-of-computer-applications"
+        },
+        {
+          "text": "An industry readiness programme from the start of the final semester, with webinars and counselling.",
+          "source": "https://iulonline.in/bachelor-of-computer-applications"
+        }
+      ],
+      "sources": [
+        "https://iulonline.in/bachelor-of-computer-applications"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Are Integral University online BCA exams held online?",
+        "a": "Yes. Online examination is one of the programme highlights, and the FAQ confirms that semester exams are taken online.",
+        "source": "https://iulonline.in/bachelor-of-computer-applications"
+      },
+      {
+        "q": "Does the Integral online BCA have specialisations?",
+        "a": "No. There is one fixed course list for all six semesters.",
+        "source": "https://iulonline.in/bachelor-of-computer-applications"
+      },
+      {
+        "q": "Is there a project in the Integral online BCA?",
+        "a": "Yes, Project Lab (BCA 605) in semester 6.",
+        "source": "https://iulonline.in/bachelor-of-computer-applications"
+      },
+      {
+        "q": "Which programming languages does the course cover?",
+        "a": "C in semesters 1 and 2, C++ in semester 3 and Java in semester 4. Python comes in semester 6, for machine learning.",
+        "source": "https://iulonline.in/bachelor-of-computer-applications"
+      }
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "id": "gla-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/gla-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "GLA University keeps its online BCA simple: one standard programme, no specialisation, 3 years and six semesters. The topics it names are C, Java, Python, operating systems, DBMS, web technologies and networking. Mobile app development, cyber security, cloud computing and basic data science are on the list too.",
+      "sources": [
+        "https://glaonline.com/program/online-bca"
+      ]
+    },
+    "structure": {
+      "text": "GLA has not published a semester-wise subject list for this BCA, so there is none on this page.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years, 6 semesters",
+          "source": "https://glaonline.com/program/online-bca"
+        },
+        {
+          "label": "Practical work",
+          "value": "Projects, coding tasks and digital labs",
+          "source": "https://glaonline.com/program/online-bca"
+        },
+        {
+          "label": "Exam mode",
+          "value": "End-semester exams held online on an AI-proctored platform",
+          "source": "https://glaonline.com/faq"
+        }
+      ],
+      "sources": [
+        "https://glaonline.com/program/online-bca"
+      ]
+    },
+    "learning": {
+      "text": "Live classes follow a set timetable, and the recordings are posted on the learning management system.",
+      "items": [
+        {
+          "text": "Live sessions on a set schedule, usually at weekends, with recordings posted on the learning management system afterwards.",
+          "source": "https://glaonline.com/faq"
+        },
+        {
+          "text": "Recorded lectures and interactive content that you study at your own pace, with mentorship.",
+          "source": "https://glaonline.com/program/online-bca"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A Class 12 (10+2) pass from a recognised board in any stream. The page says no prior coding experience is required.",
+      "source": "https://glaonline.com/program/online-bca"
+    },
+    "examMode": {
+      "value": "All end-semester exams are held online on an AI-proctored platform",
+      "source": "https://glaonline.com/faq"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You have never written code. GLA says no prior coding experience is needed, and any Class 12 stream is accepted.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "Your weekdays are taken. GLA says live sessions are usually held at weekends.",
+          "basis": "learning"
+        },
+        {
+          "text": "You are comfortable taking end-semester exams online under AI proctoring.",
+          "basis": "examMode"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want to write exams at a test centre. GLA holds all end-semester exams online.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You need to read a full semester-by-semester syllabus before you decide. GLA does not publish one.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Entry-level software, web and IT support jobs are open to BCA graduates, and those who want more study often take an MCA.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Mobile app developer",
+        "IT support executive"
+      ],
+      "support": [
+        {
+          "text": "Resume building, mock interviews and mentorship.",
+          "source": "https://glaonline.com/program/online-bca"
+        },
+        {
+          "text": "Access to placement opportunities with industry partners.",
+          "source": "https://glaonline.com/program/online-bca"
+        }
+      ],
+      "sources": [
+        "https://glaonline.com/program/online-bca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need coding experience for the GLA online BCA?",
+        "a": "No. GLA states that no prior coding experience is required. You need a Class 12 pass in any stream.",
+        "source": "https://glaonline.com/program/online-bca"
+      },
+      {
+        "q": "Does the GLA online BCA have specialisations?",
+        "a": "None are listed. The programme covers topics such as C, Java, Python, DBMS, networking, cyber security and cloud computing.",
+        "source": "https://glaonline.com/program/online-bca"
+      },
+      {
+        "q": "How are GLA online BCA exams held?",
+        "a": "Online. GLA's FAQ says every end-semester exam runs on an AI-proctored platform.",
+        "source": "https://glaonline.com/faq"
+      },
+      {
+        "q": "When are GLA online BCA live classes held?",
+        "a": "To a fixed schedule, usually at weekends, with recordings added to the learning management system later.",
+        "source": "https://glaonline.com/faq"
+      }
+    ]
+  }
+}

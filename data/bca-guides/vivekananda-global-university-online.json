@@ -1,0 +1,215 @@
+{
+  "id": "vivekananda-global-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/vivekananda-global-university-online-online-bca-2026-12-02.md",
+  "sections": {
+    "overview": {
+      "text": "VGU's online BCA is a 3-year degree, and the university's current programme card names three specialisations: AI, Cloud and Blockchain. The 2023 programme guide sets it out over six semesters, with C, C++, data structures, databases, networks, Java and Python in the core and elective slots in every semester. Semester 6 centres on a Major Project.",
+      "sources": [
+        "https://vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education",
+        "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf"
+      ]
+    },
+    "structure": {
+      "text": "The semester plan and syllabus below come from the university's 2023 programme guide, the newest official course list we could read. Electives depend on your track, and the list may have changed since 2023.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education"
+        },
+        {
+          "label": "Semesters",
+          "value": "6 (2023 programme guide)",
+          "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf"
+        },
+        {
+          "label": "Credits",
+          "value": "138 (2023 programme guide)",
+          "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Project Formulation and Appraisal in semester 5, Major Project in semester 6 (2023 programme guide)",
+          "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "6 years (2023 programme guide)",
+          "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf"
+        }
+      ],
+      "sources": [
+        "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Basic Mathematics",
+          "Fundamental of C",
+          "Basic Electronics",
+          "Principle of Programming Languages",
+          "Fundamentals of C Lab",
+          "PC Software and Automation",
+          "Elective 1"
+        ],
+        "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Object Oriented Programming with C++",
+          "Data Structures and Algorithms",
+          "Management Information System",
+          "Object Oriented Programming with C++ Lab",
+          "Data Structures Lab",
+          "Soft Skill and Professional Aptitude",
+          "Elective 2"
+        ],
+        "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Database Management Systems",
+          "Computer Networks",
+          "Operating Systems",
+          "Elective 3",
+          "Elective 4",
+          "Database Management Systems Lab",
+          "Internet & Web Programming Lab"
+        ],
+        "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Programming in Java",
+          "Artificial Intelligence",
+          "Computer Graphics and Visualization",
+          "Elective 5",
+          "Elective 6",
+          "Computer Graphics Lab",
+          "Programming in Java Lab"
+        ],
+        "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Software Engineering",
+          "Software Engineering Lab",
+          "Python Programming",
+          "Python Programming Lab",
+          "Elective 7",
+          "Elective 8",
+          "Project Formulation and Appraisal"
+        ],
+        "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Major Project",
+          "Elective 9",
+          "Elective 10"
+        ],
+        "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf"
+      }
+    ],
+    "learning": {
+      "text": "Study is self-paced on a learning platform, with live sessions alongside.",
+      "items": [
+        {
+          "text": "Self-paced study with live webinars, recorded sessions, e-books, quizzes and assignments on the learning platform.",
+          "source": "https://vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "AI",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education"
+      },
+      {
+        "name": "Cloud",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education"
+      },
+      {
+        "name": "Blockchain",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education"
+      }
+    ],
+    "fit": {
+      "suits": [
+        {
+          "text": "You are after an AI, cloud or blockchain track within a BCA.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You would rather study on your own schedule, using recordings and e-books.",
+          "basis": "learning"
+        },
+        {
+          "text": "You want the degree to finish with a major project in the final year.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want UX design or data science as your track. The current programme card lists only AI, Cloud and Blockchain.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You need a fixed class timetable to stay on track. VGU describes its study mode as self-paced.",
+          "basis": "learning"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Cloud and AI tracks sit alongside a core of programming, databases and networks, which suits developer, cloud support and IT support jobs. An MCA is open to anyone who wants to keep going.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Cloud support associate",
+        "IT support analyst"
+      ],
+      "sources": [
+        "https://vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What specialisations does the VGU online BCA offer?",
+        "a": "Three, according to the current programme card: AI, Cloud and Blockchain. The card does not give a separate subject list for each.",
+        "source": "https://vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education"
+      },
+      {
+        "q": "How long can I take to finish the VGU online BCA?",
+        "a": "Up to 6 years under the 2023 programme guide. The standard length is 3 years.",
+        "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf"
+      },
+      {
+        "q": "Is there a project in the VGU online BCA?",
+        "a": "Yes. The 2023 programme guide puts Project Formulation and Appraisal in semester 5 and a Major Project in semester 6.",
+        "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf"
+      },
+      {
+        "q": "How is the VGU online BCA taught?",
+        "a": "At your own pace, on a learning platform. The university lists live webinars, recorded sessions, e-books, quizzes and assignments.",
+        "source": "https://vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education"
+      }
+    ]
+  }
+}

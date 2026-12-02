@@ -1,0 +1,180 @@
+{
+  "id": "dr-babasaheb-ambedkar-open-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://baouonline.edu.in/index.php/bca",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "₹ 7500/- Per Semester (BCAOL); no total printed",
+    "variants": [
+      "Registration fees (one time application processing) ₹1000/-",
+      "Exam fees ₹100/- per course/subject",
+      "Dissertation/Project fees ₹1500/-",
+      "International: $500 per semester"
+    ],
+    "source": "https://baouonline.edu.in/index.php/fees-structure",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:3741 \"₹45K – ₹45K\"",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "3 years",
+    "max": "8 years",
+    "source": "https://baouonline.edu.in/index.php/bca",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "12th or equivalent; or 10th + ITI (2+ yrs) + NCVT/GCVT + 12th English exam; or 10th + 3-year diploma. Lateral entry to Sem 3 with a 10+3 CE/IT/CS diploma or 10+2 + one-year DCA; to Year 3 with an Advance Diploma in Computer Application",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://baouonline.edu.in/index.php/bca",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://baouonline.edu.in/index.php/bca",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Dissertation/Project fee listed (Rs 1,500); no BCA project described",
+    "internship": null,
+    "source": "https://baouonline.edu.in/index.php/bca"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Fundamental of Programming using C Language",
+        "Fundamental of Computer & Information Technology",
+        "Introduction to Internet Technologies and HTML",
+        "Financial Accounting and Management",
+        "Communication Skills-I",
+        "Practical based on BCAOL-101 & 103",
+        "Environmental Studies-I"
+      ],
+      "source": "https://baouonline.edu.in/index.php/bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Operating System and Software Installation",
+        "Data Structure Using C",
+        "Database Management System (DBMS)",
+        "Digital Electronics and Computer Organization",
+        "Communication Skills-II",
+        "Practical (BCAOL-206)",
+        "Environmental Studies-II"
+      ],
+      "source": "https://baouonline.edu.in/index.php/bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Object Oriented Concepts & Programming - I",
+        "Introduction to Computer Network",
+        "Relational Database Management System (RDBMS)",
+        "Cyber Security",
+        "Digital Marketing and SEO",
+        "Practical (BCAOL-306)",
+        "Personality Development-I"
+      ],
+      "source": "https://baouonline.edu.in/index.php/bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Recorded video lectures on Swadhyay TV for most Sem 1-2 courses; others marked Coming soon",
+      "source": "https://baouonline.edu.in/index.php/bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Self-learning material (SLM) and assignments downloadable per course",
+      "source": "https://baouonline.edu.in/index.php/bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Counselling sessions at the study centre in the year of registration",
+      "source": "https://baouonline.edu.in/index.php/bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": null,
+    "source": null,
+    "accessed": "2026-12-02",
+    "note": "Continuous evaluation 30%, term-end 70%; mode not stated"
+  },
+  "careerSupport": [],
+  "otherClaims": [],
+  "deb": {
+    "rows": [
+      {
+        "sr": "12321",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "12160",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "ODL",
+        "programme": "BCA (HONS) (COMPUTER APPLICATIONS) (4 years duration)"
+      },
+      {
+        "sr": "190",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "3746",
+        "year": "2025-26",
+        "session": "",
+        "mode": "ODL",
+        "programme": "BCA (HONS) (4 years duration)"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Online(OL) row present for 2026-27"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "fees",
+      "siteNow": "lib/data.ts:3741 \"₹45K – ₹45K\"",
+      "official": "₹7,500 per semester; no total printed",
+      "source": "https://baouonline.edu.in/index.php/fees-structure"
+    },
+    {
+      "field": "specs",
+      "siteNow": "lib/data.ts:3740 [\"General Management\"]",
+      "official": "None",
+      "source": "https://baouonline.edu.in/index.php/bca"
+    },
+    {
+      "field": "examMode",
+      "siteNow": "lib/data.ts:3698 \"Online\"",
+      "official": "Not stated",
+      "source": "https://baouonline.edu.in/index.php/bca"
+    },
+    {
+      "field": "topCompanies",
+      "siteNow": "lib/data.ts:3745",
+      "official": "None named",
+      "source": "https://baouonline.edu.in/index.php/bca"
+    }
+  ],
+  "questions": [
+    "BAOU online BCA fee: the official fee page prints only \"₹ 7500/-\" per semester plus Rs 1,000 registration and Rs 100 per course exam fee (https://baouonline.edu.in/index.php/fees-structure). Our hub shows \"₹45K\", a total we worked out. Show the per-semester figure instead?",
+    "BAOU online BCA exam mode: the BCA page gives a 30/70 continuous/term-end split but never says the term-end exam is online (https://baouonline.edu.in/index.php/bca). Our hub prints \"Online examinations.\" Keep it?"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": "mohan-babu-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://mbuonline.asia/online-bca.html",
+  "brochureUrl": "https://mbuonline.asia/img/mbu_online.pdf (linked, not read)",
+  "blocked": [],
+  "fee": {
+    "printed": null,
+    "variants": [],
+    "source": "https://mbuonline.asia/online-bca.html",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:10750 'Not published'",
+    "verdict": "NOT FOUND"
+  },
+  "duration": {
+    "value": "3 years",
+    "max": "6 years",
+    "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": null,
+    "note": "NOT PUBLISHED (decision: drop the line); regulations say criteria are notified yearly on the website, none found on CDOE pages or brochures",
+    "mathsRequired": null,
+    "minPercent": null,
+    "source": "https://mbuonline.asia/online-bca.html",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "One fixed six-semester course list (CDOE BCA Curriculum and Syllabus from AY 2025-26, 120 credits). Page \"specializations in areas such as AI, Cloud Computing, Data Science, Web Development\" and brochure \"Specialized modules on AI, Data Science, and Cyber Security\" describe fixed courses",
+    "source": "https://www.mbu.asia/wp-content/uploads/2025/05/CDOE-BCA-Course-Structure-Syllabi.pdf",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 120,
+    "project": "Capstone Project, Sem 6, 8 credits",
+    "internship": "Internship, Sem 5, 2 credits",
+    "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf",
+    "creditsSource": "https://www.mbu.asia/wp-content/uploads/2025/05/CDOE-BCA-Course-Structure-Syllabi.pdf"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Computer Hardware and System Essentials",
+        "Matrix Theory and Linear Algebra",
+        "Computer Fundamentals and Organization",
+        "Database Management Systems",
+        "Programming for Problem Solving",
+        "Innovation and Design Thinking",
+        "Professional Ethics and Human Values"
+      ],
+      "source": "https://mbuonline.asia/online-bca.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Principles of Accounting",
+        "Numerical Analysis, Probability and Statistics",
+        "Basics of Virtualization and Cloud Technology",
+        "Computer Communication",
+        "Data Structures",
+        "Object Oriented Programming through C++",
+        "General English",
+        "Human Resource Management"
+      ],
+      "source": "https://mbuonline.asia/online-bca.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Problem Solving through Java",
+        "Software Engineering",
+        "Computer Networks",
+        "Cloud Computing",
+        "Artificial Intelligence",
+        "Internet of Things"
+      ],
+      "source": "https://mbuonline.asia/online-bca.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Data Warehousing and Data Mining",
+        "Fundamentals of Data Science",
+        "Artificial Intelligence",
+        "UNIX Shell Programming",
+        "Introduction to Virtual Reality",
+        "Introduction to Augmented Reality",
+        "Introduction to Digital Arts and Technology"
+      ],
+      "source": "https://mbuonline.asia/online-bca.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Internship",
+        "Discrete Mathematics for Computer Science",
+        "Advanced Computer Graphics",
+        "Data Analytics",
+        "User Experience/Interface (UX/UI) Design",
+        "Machine Learning",
+        "Software Testing and Automation",
+        "Personality Development"
+      ],
+      "source": "https://mbuonline.asia/online-bca.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Capstone Project"
+      ],
+      "source": "https://mbuonline.asia/online-bca.html",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Online platform with AI-driven tools, recorded lectures and study materials",
+      "source": "https://mbuonline.asia/online-bca.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Live interactive sessions on weekends",
+      "source": "https://mbuonline.asia/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "More than 400 hours of recorded video content",
+      "source": "https://mbuonline.asia/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "Online CIA (30%) plus one proctored online semester-end exam of 3 hours (70%)",
+    "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [
+    {
+      "claim": "Career counselling listed under student support; Placement Partners section (not BCA-specific)",
+      "source": "https://mbuonline.asia/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "otherClaims": [
+    {
+      "claim": "LMS credentials emailed after enrolment",
+      "source": "https://mbuonline.asia/online-bca.html",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11593",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "151",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Online since at least 2025-26"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "content JSON \"newly recognised\"",
+      "siteNow": "lib/data/page-content/mohan-babu-university-online-bca.json lines 5-6",
+      "official": "BCA Online row 151 in 2025-26",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+    },
+    {
+      "field": "content JSON \"no named specialisation\"",
+      "siteNow": "page-content JSON lines 5, 23",
+      "official": "page names AI, Cloud Computing, Data Science, Web Development specialisations",
+      "source": "https://mbuonline.asia/online-bca.html"
+    }
+  ],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Eligibility",
+        "value": "Not printed on any CDOE source",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://mbuonline.asia/online-bca.html",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Specialisations",
+        "value": "None: one fixed course list, 120 credits",
+        "status": "FOUND",
+        "source": "https://www.mbu.asia/wp-content/uploads/2025/05/CDOE-BCA-Course-Structure-Syllabi.pdf",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "Mohan Babu online BCA eligibility: we show \"10+2 for UG programmes\" but neither the BCA page nor the regulations print the criteria. https://mbuonline.asia/online-bca.html",
+      "Mohan Babu online BCA specialisations: the page claims specialisations in AI, Cloud Computing, Data Science and Web Development, but shows one fixed course list; our hub says \"General\" with no track. Which is right? https://mbuonline.asia/online-bca.html",
+      "Mohan Babu BCA content JSON says \"no named specialisation ... no separate track\"; same conflict as above. https://mbuonline.asia/online-bca.html"
+    ]
+  }
+}

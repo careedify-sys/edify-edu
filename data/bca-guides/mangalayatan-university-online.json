@@ -1,0 +1,215 @@
+{
+  "id": "mangalayatan-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/mangalayatan-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Mangalayatan University has one online BCA: three years, six semesters and no specialisation. Maths appears in every semester, through differential equations, calculus, matrix theory and finally discrete mathematics. On the programming side you move from C and C++ to Java and then machine learning with Python.",
+      "sources": [
+        "https://www.muonline.ac.in/courses/bca"
+      ]
+    },
+    "structure": {
+      "text": "A project closes semester 6, and the university notes that semester 6 subjects may change with the latest curriculum. Leaving after two semesters still earns you a DCA diploma.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://www.muonline.ac.in/courses/bca"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://www.muonline.ac.in/courses/bca"
+        },
+        {
+          "label": "Project",
+          "value": "Project in semester 6",
+          "source": "https://www.muonline.ac.in/courses/bca"
+        },
+        {
+          "label": "Early exit",
+          "value": "DCA diploma after two semesters",
+          "source": "https://www.muonline.ac.in/courses/bca"
+        },
+        {
+          "label": "Exam mode",
+          "value": "Proctored online exams from home",
+          "source": "https://www.muonline.ac.in/Documents/MU%20Online%20Brochure.pdf"
+        }
+      ],
+      "sources": [
+        "https://www.muonline.ac.in/courses/bca"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Management Information System",
+          "Problem Solving Using C",
+          "Mathematics-I",
+          "Financial Accounting",
+          "English Communication",
+          "Fundamentals of Computer System and Office Automation",
+          "Problem Solving Using C Lab"
+        ],
+        "source": "https://www.muonline.ac.in/courses/bca"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "System Analysis & Design",
+          "C++ & Data Structure",
+          "Ordinary Differential Equations",
+          "Fundamentals of Electronics",
+          "Creative Writing",
+          "Logical Reasoning",
+          "C++ & Data Structure Lab"
+        ],
+        "source": "https://www.muonline.ac.in/courses/bca"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Computer Organization",
+          "Operating System",
+          "Integral Calculus",
+          "Personality Development",
+          "Environmental Education",
+          "Computer Based Numerical Methods",
+          "Operating System Lab"
+        ],
+        "source": "https://www.muonline.ac.in/courses/bca"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Analysis and Design of Algorithms",
+          "Object Oriented Programming with Java",
+          "Matrix Theory",
+          "Database Management System",
+          "Basic Knowledge of English Grammar",
+          "Understanding India",
+          "Object Oriented Programming with Java Lab"
+        ],
+        "source": "https://www.muonline.ac.in/courses/bca"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Software Engineering",
+          "Computer Networks",
+          "Theory of Computation",
+          "Perspective of Physics",
+          "Basic Abstract & Linear Algebra",
+          "Software Engineering Lab"
+        ],
+        "source": "https://www.muonline.ac.in/courses/bca"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "IoT & Cloud Computing",
+          "Machine Learning Using Python",
+          "Discrete Mathematics",
+          "Concepts of Physics",
+          "Machine Learning Using Python Lab",
+          "Project"
+        ],
+        "source": "https://www.muonline.ac.in/courses/bca"
+      }
+    ],
+    "learning": {
+      "text": "Lectures are recorded and live, and they run on the university's LMS.",
+      "items": [
+        {
+          "text": "Recorded and live lectures.",
+          "source": "https://www.muonline.ac.in/courses/bca"
+        },
+        {
+          "text": "Virtual lab access for practice in the later semesters.",
+          "source": "https://www.muonline.ac.in/courses/bca"
+        },
+        {
+          "text": "An LMS with a walkthrough guide, and notes curated by faculty.",
+          "source": "https://www.muonline.ac.in/courses/bca"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "Class 12 (10+2) from a recognised board. The university prints no minimum percentage and no maths requirement.",
+      "source": "https://www.muonline.ac.in/courses/bca"
+    },
+    "examMode": {
+      "value": "Proctored online exams that you write from home",
+      "source": "https://www.muonline.ac.in/Documents/MU%20Online%20Brochure.pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You like maths and are happy to keep a maths paper next to programming in all six semesters.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want a fallback: a DCA diploma if you stop after the first year.",
+          "basis": "structure"
+        },
+        {
+          "text": "You want to write proctored exams from home.",
+          "basis": "examMode"
+        }
+      ],
+      "skip": [
+        {
+          "text": "Maths has been hard for you since Class 10. Admission does not ask for it, but every semester has a maths paper.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "Data science or cyber security as a track is what you need. Everyone here studies one syllabus.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "A BCA is a common starting point for junior software, web and IT jobs, and for an MCA if you want to study further.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Database administrator",
+        "Network or IT support"
+      ],
+      "support": [
+        {
+          "text": "Placement assistance, career guidance and interview preparation.",
+          "source": "https://www.muonline.ac.in/courses/bca"
+        }
+      ],
+      "sources": [
+        "https://www.muonline.ac.in/courses/bca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths in Class 12 for the Mangalayatan online BCA?",
+        "a": "No maths requirement is printed. You need Class 12 from a recognised board, though the syllabus has a maths paper in every semester.",
+        "source": "https://www.muonline.ac.in/courses/bca"
+      },
+      {
+        "q": "Can I leave the Mangalayatan online BCA early with a qualification?",
+        "a": "Yes. Complete the first two semesters and you can leave with a DCA diploma.",
+        "source": "https://www.muonline.ac.in/courses/bca"
+      },
+      {
+        "q": "How are Mangalayatan online BCA exams held?",
+        "a": "As proctored online exams that you write from home, according to the university's brochure.",
+        "source": "https://www.muonline.ac.in/Documents/MU%20Online%20Brochure.pdf"
+      },
+      {
+        "q": "Does the Mangalayatan online BCA have specialisations?",
+        "a": "No. All students follow the same syllabus.",
+        "source": "https://www.muonline.ac.in/courses/bca"
+      }
+    ]
+  }
+}

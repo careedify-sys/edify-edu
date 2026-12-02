@@ -1,0 +1,147 @@
+{
+  "id": "gla-university-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://glaonline.com/program/online-bca",
+  "brochureUrl": null,
+  "blocked": [
+    {
+      "url": "https://glaonline.com/program/online-bca (Download Brochure)",
+      "why": "javascript:void link, no PDF URL"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "variants": [
+      "Semester fee table: Registration fee (one-time) ₹500; Alumni fee (one-time) ₹1,800; Tuition fee ₹14,750; Exam fee (per semester) ₹1,500",
+      "Annual fee table: Registration ₹500 (one-time); Alumni ₹1,800 (one-time); Tuition ₹29,500; Exam fee (per year) ₹3,000; footnote: benefit of ₹1000 on annual fee, first year only",
+      "Total program fee table: Registration ₹500 (one-time); Alumni ₹1,800 (one-time); Tuition ₹88,500; Exam fee ₹9,000; footnote: benefit of ₹3000 on total program fee",
+      "NO-COST EMI AVAILABLE (no terms). Banner discounts printed as percentages only; not recorded"
+    ],
+    "source": "https://glaonline.com/program/online-bca",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:7927 BCA.fees '₹99,800'; :7861 programFees.bca.fee 99800 (comment says tuition 88500 + exam 9000 + alumni 1800 + reg 500). MAJOR: DO NOT CHANGE, list difference only",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "3 years (6 semesters)",
+    "max": null,
+    "source": "https://glaonline.com/program/online-bca",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "10+2 from a recognised board in any stream; no prior coding experience required",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://glaonline.com/program/online-bca",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "BCA page lists no specialisation; glaonline.com programme list shows only the standard BCA (specialisation pages exist only for MBA and BBA). DEB row has no specialisation",
+    "source": "https://glaonline.com/",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Projects, coding tasks and digital labs mentioned; no named capstone",
+    "internship": null,
+    "source": "https://glaonline.com/program/online-bca"
+  },
+  "curriculum": [],
+  "curriculumNote": "No semester-wise list on the page. Topics named: C, Java, Python, operating systems, DBMS, web technologies, networking, mobile app development, cybersecurity, cloud computing, basic data science",
+  "learning": [
+    {
+      "claim": "Live sessions on a set schedule, usually weekends; recordings posted on the LMS afterwards",
+      "source": "https://glaonline.com/faq",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Digital Learning Management System at lms.glaonline.com (January 2026 batch onward)",
+      "source": "https://glaonline.com/faq",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Recorded lectures, interactive content, self-paced schedule; mentorship",
+      "source": "https://glaonline.com/program/online-bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "Online: all end-semester exams on a secure, AI-proctored platform (portal-wide FAQ)",
+    "source": "https://glaonline.com/faq",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [
+    {
+      "claim": "360-degree career support: resume building, mock interviews, mentorship and access to placement opportunities with industry partners; career mentorship and structured placement support",
+      "source": "https://glaonline.com/program/online-bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "otherClaims": [
+    {
+      "claim": "Degree described as UGC-entitled and valid for jobs, further study and government exams; sample degree shown",
+      "source": "https://glaonline.com/program/online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "No prior coding experience is required",
+      "source": "https://glaonline.com/program/online-bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11287",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS (G.L.A. University)"
+      },
+      {
+        "sr": "4533",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS (G.L.A. University)"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Register name G.L.A. University (not caught by a plain 'GLA ' search)"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "fee (MAJOR: list only)",
+      "siteNow": "lib/data.ts:7927 '₹99,800'; :7861 programFees.bca 99800",
+      "official": "GLA prints components only (tuition ₹88,500 + exam ₹9,000 + one-time ₹500 and ₹1,800) and no single all-in total; our ₹99,800 is our own sum",
+      "source": "https://glaonline.com/program/online-bca"
+    },
+    {
+      "field": "specs",
+      "siteNow": "lib/data.ts:7926 ['Computer Applications', 'Computer Applications – Data Science', 'Computer Applications – Financial Technology & AI']",
+      "official": "only the standard BCA is listed; no BCA specialisations",
+      "source": "https://glaonline.com/"
+    },
+    {
+      "field": "eligibility (top-level)",
+      "siteNow": "lib/data.ts:7879 'Graduation with 50% marks from recognized university'",
+      "official": "10+2 any stream",
+      "source": "https://glaonline.com/program/online-bca"
+    },
+    {
+      "field": "topCompanies",
+      "siteNow": "lib/data.ts:7931 Google, Apple, PwC, Reliance, EY, Samsung, Qatar Airways, Tech Mahindra, SBI, HDFC",
+      "official": "BCA page shows alumni-employer logos only (e.g. TCS, Infosys, Wipro, Accenture, Capgemini, Dell); none named in text",
+      "source": "https://glaonline.com/program/online-bca"
+    }
+  ],
+  "questions": [
+    "GLA BCA (major, your fee): GLA prints parts only (tuition ₹88,500, exam ₹9,000, one-time ₹500 + ₹1,800, plus a ₹3,000 benefit); our ₹99,800 is a sum we made. Show the parts, or keep ₹99,800? https://glaonline.com/program/online-bca",
+    "GLA BCA: our site lists 3 BCA variants (Data Science, Financial Technology & AI); glaonline.com lists only the standard BCA today. Remove the two variants? https://glaonline.com/",
+    "GLA BCA: our topCompanies (Apple, Qatar Airways, Samsung and others) are not named in GLA BCA text. Remove? https://glaonline.com/program/online-bca"
+  ]
+}

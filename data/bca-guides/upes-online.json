@@ -1,0 +1,154 @@
+{
+  "id": "upes-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/upes-online-online-bca-2026-12.md",
+  "officialDomains": [
+    "upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net"
+  ],
+  "sections": {
+    "overview": {
+      "text": "UPES's online BCA lasts 36 months over six semesters. Semesters 1 and 2 are common to all students and cover C, Python, data structures, web technologies, databases, basic maths and the foundations of AI and machine learning. A synopsis comes in semester 5 and a major project in semester 6.",
+      "sources": [
+        "https://upesonline.ac.in/online-bca-data-science",
+        "https://upesonline.ac.in/online-bca-artificial-intelligence-and-machine-learning"
+      ]
+    },
+    "structure": {
+      "text": "Only the shared core for semesters 1 and 2 is listed below. From semester 3 each specialisation page has its own subjects, but the university's pages currently name two different sets of specialisations, so none are listed here.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "36 months",
+          "source": "https://upesonline.ac.in/online-bca-data-science"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://upesonline.ac.in/online-bca-data-science"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "5 years",
+          "source": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/upesonline/assets/pdf/UPES-Online-Student-Handbook-2026-27.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Synopsis in semester 5, Major Project in semester 6",
+          "source": "https://upesonline.ac.in/online-bca-data-science"
+        },
+        {
+          "label": "Assessment",
+          "value": "Two assignments per course (30%) and an end-semester exam (70%)",
+          "source": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/upesonline/assets/pdf/UPES-Online-Student-Handbook-2026-27.pdf"
+        }
+      ],
+      "sources": [
+        "https://upesonline.ac.in/online-bca-data-science"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Programming in C",
+          "Basic Mathematics",
+          "Web technologies",
+          "Databases",
+          "AI Foundation & Ethical AI",
+          "Problem Solving"
+        ],
+        "source": "https://upesonline.ac.in/online-bca-artificial-intelligence-and-machine-learning"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Data Structures and Algorithms",
+          "Python Programming",
+          "Basic Mathematics-2",
+          "Elements of AI & ML",
+          "Software Engineering"
+        ],
+        "source": "https://upesonline.ac.in/online-bca-data-science"
+      }
+    ],
+    "learning": {
+      "text": "The student handbook says coursework runs through the university's LMS.",
+      "items": [
+        {
+          "text": "Two internal assignments per course, submitted on the LMS: one multiple choice, one case study or descriptive.",
+          "source": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/upesonline/assets/pdf/UPES-Online-Student-Handbook-2026-27.pdf"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "At least 45% in Class 12 from a recognised board with Mathematics, Computer Science or Information Technology, or at least 45% in a 3-year diploma after Class 10. If you did not take Maths, CS or IT in Class 12, you must clear a Basic Mathematics or Basic Computer Information Systems course, and admission is final only after you qualify.",
+      "source": "https://upesonline.ac.in/online-bca-cyber-security-and-digital-forensics"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You had Maths, Computer Science or IT in Class 12 and scored 45% or more.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You completed a 3-year diploma after Class 10 with at least 45%.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want to start on AI and machine learning basics in the first two semesters.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You had no Maths, CS or IT in Class 12 and would rather not clear a bridge course before your admission is confirmed.",
+          "basis": "eligibility"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The common core covers programming, web and databases, which suits junior developer, database and IT support roles. An MCA is an option for those who want to keep studying.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Database administrator",
+        "IT support analyst"
+      ],
+      "support": [
+        {
+          "text": "Career assistance with resume building, email etiquette, interview preparation and networking.",
+          "source": "https://upesonline.ac.in/online-bca-data-science"
+        },
+        {
+          "text": "Career orientation sessions and resume help, listed in the programme FAQ.",
+          "source": "https://upesonline.ac.in/online-bca-data-science"
+        }
+      ],
+      "sources": [
+        "https://upesonline.ac.in/online-bca-data-science"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths in Class 12 for the UPES online BCA?",
+        "a": "Yes, or Computer Science or IT instead, with 45% in Class 12. If you had none of them, you must clear a Basic Mathematics or Basic Computer Information Systems course before admission is final.",
+        "source": "https://upesonline.ac.in/online-bca-cyber-security-and-digital-forensics"
+      },
+      {
+        "q": "Can I join the UPES online BCA after a diploma?",
+        "a": "Yes, if it is a 3-year diploma taken after Class 10 and you scored at least 45%.",
+        "source": "https://upesonline.ac.in/online-bca-cyber-security-and-digital-forensics"
+      },
+      {
+        "q": "How long can I take to finish the UPES online BCA?",
+        "a": "Three years is the planned length, and the student handbook allows up to 5.",
+        "source": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/upesonline/assets/pdf/UPES-Online-Student-Handbook-2026-27.pdf"
+      },
+      {
+        "q": "How is the UPES online BCA graded?",
+        "a": "Each course has two assignments worth 30% together and an end-semester exam worth 70%, per the handbook.",
+        "source": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/upesonline/assets/pdf/UPES-Online-Student-Handbook-2026-27.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "id": "swami-rama-himalayan-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://srhuonline.com/online-bca-hons.html",
+  "brochureUrl": "https://srhuonline.com/pdf/SRHU_Brochure_OL_BCA_compressed.pdf (linked, not read)",
+  "blocked": [],
+  "fee": {
+    "printed": "TOTAL REGULAR FEE ₹ 97,000 (4 years course duration)",
+    "variants": [
+      "YEARLY PAYMENT ₹ 89,000",
+      "ONE-TIME PAYMENT ₹ 85,000",
+      "Semester: ₹ 13,000 (Sem I incl. ₹1,000 enrollment), ₹ 12,000 (Sem II–VIII)",
+      "BCA page: Total Year Fee ₹25,000 / ₹24,000 / ₹24,000 / ₹24,000; yearly-basis ₹24,000 to ₹22,000 a year",
+      "Quick Comparison (per year): Yearly Payment ₹ 22,000; Regular Fee ₹ 24,000",
+      "Supplementary exam ₹ 1,000 per course",
+      "Separate BCA (Hons) with Internship: ₹ 1,25,000 / ₹ 1,17,000 / ₹ 1,13,000"
+    ],
+    "source": "https://srhuonline.com/fee-structure.html",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:10928 'Not published'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "4 years (8 semesters); exit after 3 years (6 semesters) with BCA",
+    "max": null,
+    "source": "https://srhuonline.com/online-bca-hons.html",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "Passed 12th or equivalent from a recognised board",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://srhuonline.com/online-bca-hons.html",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://srhuonline.com/online-bca-hons.html",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 8,
+    "credits": null,
+    "project": "Project Work Sem VI (5 cr); Major Project/Research Sem VII (8 cr); Project Development & Dissertation Sem VIII (12 cr)",
+    "internship": "Internship/Skill Certification Sem V (2 cr)",
+    "source": "https://srhuonline.com/online-bca-hons.html"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Fundamentals of Information Technology",
+        "Programming Concepts using C Language",
+        "Introduction to AI",
+        "Mathematics-I",
+        "English Communication",
+        "Environmental Studies"
+      ],
+      "source": "https://srhuonline.com/online-bca-hons.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Introduction to Data Science",
+        "Data Structures using C",
+        "Fundamentals of Digital Marketing",
+        "Mathematics-II",
+        "Value Added Course (Principles of Management or Financial Accounting)",
+        "Soft Skills"
+      ],
+      "source": "https://srhuonline.com/online-bca-hons.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Object Oriented Programming using JAVA",
+        "Database Management Systems",
+        "Data Communication and Computer Networks",
+        "Computer Organization",
+        "Discrete Mathematics",
+        "Human Values & Professional Ethics"
+      ],
+      "source": "https://srhuonline.com/online-bca-hons.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Web Technology",
+        "Python Programming",
+        "Operating Systems",
+        "Prompt Engineering",
+        "Business Communication",
+        "DSE-I (NoSQL Databases or Introduction to NLP)"
+      ],
+      "source": "https://srhuonline.com/online-bca-hons.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Design and Analysis of Algorithms",
+        ".Net Framework using C#",
+        "Introduction to Cyber Security",
+        "Introduction to Deep Learning",
+        "DSE-II (E-Commerce or Multimedia and Animations)",
+        "Internship/Skill Certification"
+      ],
+      "source": "https://srhuonline.com/online-bca-hons.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Data Visualization Techniques",
+        "Software Engineering",
+        "Introduction to Social Media Technologies",
+        "Cloud Computing",
+        "DSE-III (Digital Image Processing or Cyber Security Ethics and Laws)",
+        "Project Work"
+      ],
+      "source": "https://srhuonline.com/online-bca-hons.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 7,
+      "subjects": [
+        "Design Thinking",
+        "DSE-IV (Applied Data Science using Python or Fundamentals of Ethical Hacking)",
+        "Introduction to DevOps",
+        "Major Project Work / Research Work"
+      ],
+      "source": "https://srhuonline.com/online-bca-hons.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 8,
+      "subjects": [
+        "Fundamentals of Big Data",
+        "Software Testing",
+        "Project Development & Dissertation (Honours with Research: Research Methodology, Research Analysis using SPSS & R, Research & Dissertation)"
+      ],
+      "source": "https://srhuonline.com/online-bca-hons.html",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Online delivery, learning at own pace",
+      "source": "https://srhuonline.com/online-bca-hons.html",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "AI-assisted remote proctoring; human-assisted real-time proctoring may also be used (university regulation)",
+    "source": "https://srhuonline.com/Assesment-&-exam-regulation.html",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [
+    {
+      "claim": "Multiple entry and exit: BCA after 6 semesters, BCA (Hons) after 8",
+      "source": "https://srhuonline.com/online-bca-hons.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Cites UGC Regulation 22 (2020) for online degree validity",
+      "source": "https://srhuonline.com/online-bca-hons.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Admissions open for January 2027 intake",
+      "source": "https://srhuonline.com/online-bca-hons.html",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "12011",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS - 4 Years"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "No 2025-26 BCA row"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "fee",
+      "siteNow": "lib/data.ts:10928 'Not published'",
+      "official": "Total Regular Fee ₹97,000",
+      "source": "https://srhuonline.com/fee-structure.html"
+    },
+    {
+      "field": "eligibility",
+      "siteNow": "lib/data.ts:10888 graduation 50% (PG)",
+      "official": "12th or equivalent",
+      "source": "https://srhuonline.com/online-bca-hons.html"
+    },
+    {
+      "field": "content JSON fee claims",
+      "siteNow": "page-content JSON lines 5, 8, 19",
+      "official": "Total Regular Fee ₹97,000",
+      "source": "https://srhuonline.com/fee-structure.html"
+    },
+    {
+      "field": "content JSON doctoral-route claim",
+      "siteNow": "page-content JSON line 31",
+      "official": "not stated by SRHU",
+      "source": "https://srhuonline.com/online-bca-hons.html"
+    }
+  ],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Fee total",
+        "value": "₹97,000 (Total Regular Fee, as printed)",
+        "status": "FOUND",
+        "source": "https://srhuonline.com/fee-structure.html",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Quick Comparison",
+        "value": "BCA (Hons) ₹22,000 yearly / ₹24,000 regular are per-year figures consistent with the BCA page; not other programmes",
+        "status": "FOUND",
+        "source": "https://srhuonline.com/fee-structure.html",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "₹7,500 / ₹14,000 box",
+        "value": "Not on BCA page on re-render; these figures are B.Com (Hons) rows",
+        "status": "FOUND",
+        "source": "https://srhuonline.com/online-bca-hons.html",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "SRHU BCA fee: the detailed table prints ₹97,000 / ₹89,000 / ₹85,000, but the same site's Quick Comparison shows ₹22,000 yearly / ₹24,000 regular and the BCA page payment box shows ₹7,500 / ₹14,000 / ₹13,500. Use the detailed table? https://srhuonline.com/fee-structure.html"
+    ]
+  }
+}

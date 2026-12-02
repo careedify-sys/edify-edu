@@ -1,0 +1,207 @@
+{
+  "id": "university-of-mysore-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://www.uni-mysore.in/online-bca-degree-program",
+  "brochureUrl": "https://www.uni-mysore.in/assets/PDFS/national/mysore-university-online-bca-brochure.pdf",
+  "blocked": [
+    {
+      "url": "https://uni-mysore.ac.in/",
+      "why": "Connection failed (TLS error, curl exit 35); could not re-check that the main university site links uni-mysore.in"
+    }
+  ],
+  "fee": {
+    "printed": "Programme fee INR 52,875.00 (prospectus: Full Payment 52,875.00)",
+    "variants": [
+      "Annual plan: Yr 1 18,000.00; Yr 2 17,250.00; Yr 3 17,625.00",
+      "Semi-annual plan: H1 9,375.00; H2 to H5 8,625.00 each; H6 9,000.00",
+      "No separate registration fee"
+    ],
+    "source": "https://www.uni-mysore.in/assets/PDFS/national/mysore-university-online-bca-brochure.pdf",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:4068 \"₹120K – ₹120K\"",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "3 years (6 semesters)",
+    "max": "5 years",
+    "source": "https://www.uni-mysore.in/online-bca-degree-program",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "12th pass from a recognised board/NIOS or 10 + diploma equivalent to 12th, with Mathematics, CS & IT, Business Mathematics, Statistics, IT, Computer Maintenance, Quantitative Techniques, Business Statistics or Economics as an elective. FAQ version: Class XII any stream or Class X + 3-year diploma",
+    "mathsRequired": null,
+    "minPercent": null,
+    "source": "https://www.uni-mysore.in/online-bca-degree-program",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://www.uni-mysore.in/online-bca-degree-program",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 120,
+    "project": "Project Work (Sem 6)",
+    "internship": null,
+    "source": "https://www.uni-mysore.in/online-bca-degree-program"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "English-I",
+        "Basics of Digital Electronics",
+        "Mathematics",
+        "Computer Fundamentals & Problem Solving",
+        "C Programming",
+        "C Programming Lab"
+      ],
+      "source": "https://www.uni-mysore.in/online-bca-degree-program",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "English-II",
+        "Data Structures & Applications",
+        "Operating System",
+        "Discrete Mathematics",
+        "Accounting and Financial Management",
+        "Data Structures Lab"
+      ],
+      "source": "https://www.uni-mysore.in/online-bca-degree-program",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "English-III",
+        "Computer Architecture & Microprocessor",
+        "OOPS with C++",
+        "Software Engineering",
+        "DBMS",
+        "OOPS with C++ Lab"
+      ],
+      "source": "https://www.uni-mysore.in/online-bca-degree-program",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "English-IV",
+        "Data Communication & Computer Networks",
+        "Computer Oriented Numerical Analysis & Statistical Methods",
+        "Data Warehousing & Data Mining",
+        "Computer Graphics",
+        "DBMS Lab"
+      ],
+      "source": "https://www.uni-mysore.in/online-bca-degree-program",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Constitution of India",
+        "Environmental Studies",
+        "Java",
+        "Operation Research",
+        "Computer Systems & Network Security",
+        "System Software"
+      ],
+      "source": "https://www.uni-mysore.in/online-bca-degree-program",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Project Work"
+      ],
+      "source": "https://www.uni-mysore.in/online-bca-degree-program",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Learning resources: e-book, self-assessment, study guide, discussion forum, interactive videos, web resources",
+      "source": "https://www.uni-mysore.in/online-bca-degree-program",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Study material: e-content, e-tutorials (recorded lectures), web resources",
+      "source": "https://www.uni-mysore.in/assets/PDFS/national/mysore-university-online-bca-brochure.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": null,
+    "source": null,
+    "accessed": "2026-12-02",
+    "note": "FAQ: self-paced exams within the course duration; January and July exam cycles (prospectus)"
+  },
+  "careerSupport": [],
+  "otherClaims": [
+    {
+      "claim": "Batch start cycles January and July",
+      "source": "https://www.uni-mysore.in/assets/PDFS/national/mysore-university-online-bca-brochure.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Provisional admission allowed if final-year results are awaited; documents within 3 months",
+      "source": "https://www.uni-mysore.in/online-bca-degree-program",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11158",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "962",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": ""
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "fees",
+      "siteNow": "lib/data.ts:4068 \"₹120K – ₹120K\"",
+      "official": "Programme fee INR 52,875.00",
+      "source": "https://www.uni-mysore.in/online-bca-degree-program"
+    },
+    {
+      "field": "specs",
+      "siteNow": "lib/data.ts:4067 [\"General Management\"]",
+      "official": "None",
+      "source": "https://www.uni-mysore.in/online-bca-degree-program"
+    },
+    {
+      "field": "examMode",
+      "siteNow": "lib/data.ts:4011 \"Online\"",
+      "official": "Not stated",
+      "source": "https://www.uni-mysore.in/online-bca-degree-program"
+    },
+    {
+      "field": "topCompanies",
+      "siteNow": "lib/data.ts:4072",
+      "official": "None named",
+      "source": "https://www.uni-mysore.in/online-bca-degree-program"
+    }
+  ],
+  "questions": [
+    "Mysore online BCA eligibility: the main section and prospectus require a maths/CS/stats/economics-type elective at 12th, but the FAQ on the same page says Class XII any stream (https://www.uni-mysore.in/online-bca-degree-program). Which should we print?",
+    "Mysore online BCA exam mode: the page says only that exams are self-paced, not whether they are online or at a centre (https://www.uni-mysore.in/online-bca-degree-program). Our hub prints \"Online examinations.\" Keep it?"
+  ]
+}

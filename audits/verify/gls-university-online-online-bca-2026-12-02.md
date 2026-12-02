@@ -1,0 +1,34 @@
+# Verify: gls-university-online (GLS University Online (onlineglsuniversity.ac.in)), online BCA
+
+**Scope:** online BCA only · **Checked:** 2026-12-02 · **Checker:** fact-checker (BCA chunk b02)
+**Site record:** `lib/data.ts:4325-4416` (BCA block `:4393-4402`). No `programFees`, no profile JSON. The record is a known clone of SGT; every BCA fact below was read fresh from GLS. **Hub:** https://edifyedu.in/universities/gls-university-online/bca (not fetched today; site values read from the files).
+**Official sources read today:** https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/; FAQ https://onlineglsuniversity.ac.in/faq/; mandatory disclosure https://onlineglsuniversity.ac.in/mandatory-disclosure/. The page's "Download Brochure" opens https://onlineglsuniversity.ac.in/wp-content/uploads/2025/08/FCAIT-BROCHURE-2025.pdf, which is the campus FCAIT brochure (hostels, campus labs, morning shift), not an online prospectus.
+**Regulator:** UGC-DEB register, full copy fetched 2026-12-02 (https://deb.ugc.ac.in/Home/HEI_Prog_List). NAAC and NIRF not checked (NAAC comes from Supabase; nirfindia.org blocked).
+**Verdicts:** MATCH / DIFFERS (= FIX) / MISSING ON OUR SITE / UNCLEAR. Every UNCLEAR row is also a line in audits/QUESTIONS-FOR-RISHI.md.
+
+| # | Fact | Official source says (quotes 15 words or fewer) | Source URL | Checked | Status | Site now (file:line) | Verdict |
+|---|---|---|---|---|---|---|---|
+| 1 | Official online BCA page | Online BCA page exists on onlineglsuniversity.ac.in | https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/ | 2026-12-02 | FOUND | `:4330` officialUrl https://onlineglsuniversity.ac.in | MATCH |
+| 2 | UGC-DEB 2026-27 | No GLS BCA row for 2026-27. GLS 2026-27 Online(OL) rows are B.Com, BBA, M.Com, MCA, MBA (rows 10845-10849). 2025-26 had row 4100 Online(OL) BACHELOR OF COMPUTER APPLICATIONS (GENERAL) | https://deb.ugc.ac.in/Home/HEI_Prog_List | 2026-12-02 | NOT FOUND (2026-27) | approvals "UGC DEB"; hub indexed (not in mode-unverified-programmes.json) | DIFFERS (2026-27 online entitlement not listed) |
+| 3 | Mandatory disclosure | Programme details and syllabus listed for MBA and MCA only; no BCA | https://onlineglsuniversity.ac.in/mandatory-disclosure/ | 2026-12-02 | FOUND | n/a | n/a (supports row 2) |
+| 4 | Fee | No fee printed on the BCA page, the FAQ or the disclosure page | https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/ | 2026-12-02 | NOT FOUND | `:4395` fees "₹60K – ₹200K" | UNCLEAR (no official source; looks like a placeholder) |
+| 5 | Duration | "Duration 3 Years" next to "Total of 4 semesters" | https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/ | 2026-12-02 | FOUND (inconsistent) | `:4396` "3 Yrs" | MATCH on years (page is self-contradictory on semesters) |
+| 6 | Eligibility | 10+2 (HSC) passed in the first attempt, Commerce or Science stream; English compulsory plus one of Maths, Physics, Statistics, Business Maths, Accountancy, Book Keeping, Computers; minimum 45% open, 40% reserved (SC/ST/SEBC) | https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/ | 2026-12-02 | FOUND | Hub: none (top-level `:4349` is graduation 50%) | MISSING ON OUR SITE |
+| 7 | Specialisations | Online page: none. Campus FCAIT brochure: BCA dual specialisation in AI & Machine Learning and Web Development (Cyber Security belongs to the BSc(IT)) | https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/ ; https://onlineglsuniversity.ac.in/wp-content/uploads/2025/08/FCAIT-BROCHURE-2025.pdf | 2026-12-02 | FOUND | `:4394` specs ["AI & Machine Learning", "Cyber Security", "Data Science"] | DIFFERS (no online specialisation stated; Cyber Security and Data Science are not BCA tracks even on campus) |
+| 8 | Curriculum | The online BCA page's "Program Overview & Structure" lists B.Com subjects (Fundamentals of Accounting, Corporate Accounting, Taxation, Cost Accounting). Template error; not a BCA curriculum | https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/ | 2026-12-02 | FOUND (wrong programme) | Not shown | UNCLEAR (no usable online BCA curriculum) |
+| 9 | Learning method | BCA page: "300+ Hours of Recorded Lectures"; 8-10 hours/week. FAQ: LMS with live sessions, pre-recorded videos, virtual classrooms; study material 24x7 | https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/ ; https://onlineglsuniversity.ac.in/faq/ | 2026-12-02 | FOUND | Not shown | MISSING ON OUR SITE |
+| 10 | Exam mode | FAQ: exams "conducted through a remote online proctoring system"; disclosure links a Moodle login for proctored exams | https://onlineglsuniversity.ac.in/faq/ ; https://onlineglsuniversity.ac.in/mandatory-disclosure/ | 2026-12-02 | FOUND | `:4343` examMode "Online" | MATCH |
+| 11 | Employers named | BCA page: "Trusted by Top Recruiters" with logos only; no employer named in text | https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/ | 2026-12-02 | NOT FOUND | `:4399` topCompanies Google, Amazon, Deloitte, Adobe, Microsoft, PolicyBazaar, Accenture, Kohler, Electrolux, "500+ recruiters" | DIFFERS (no source; matches the SGT clone pattern) |
+| 12 | Roles | Page lists job roles (e.g. Junior Software Developer, Web Designer, IT Support Executive, QA Tester) | https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/ | 2026-12-02 | FOUND | `:4397` roles ML Analyst, Junior Data Scientist, AI Developer Trainee, NLP Engineer Trainee | DIFFERS |
+
+**Counts:** DIFFERS 4 · MATCH 3 · MISSING 2 · UNCLEAR 2 · n/a 1
+
+## Notes
+- Biggest finding: the DEB register lists no GLS BCA for 2026-27, while 5 other GLS online programmes are listed. The BCA hub is not in lib/data/mode-unverified-programmes.json, so it still renders as entitled and indexed.
+- The GLS FAQ answers one question with "Amity Online" wording (template copy). Not used.
+- The online BCA page mixes in B.Com content and says "3 Years / Total of 4 semesters". Its brochure link points to the campus FCAIT brochure. The online BCA appears unmaintained.
+
+## Questions
+- GLS online BCA: the UGC-DEB register has no 2026-27 BCA row for GLS (only B.Com, BBA, M.Com, MCA, MBA; BCA last listed 2025-26, row 4100), and its disclosure page lists only MBA and MCA (https://onlineglsuniversity.ac.in/mandatory-disclosure/). Should the GLS BCA hub join the mode-unverified gate (noindex plus status note)?
+- GLS online BCA fee: no fee is printed on the BCA page (https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/). Our hub shows "₹60K – ₹200K" with no source. Remove it pending an official figure?
+- GLS online BCA curriculum: the BCA page's structure tab lists B.Com subjects, and its brochure is the campus FCAIT brochure (https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/). There is no usable online BCA curriculum; leave curriculum out of the GLS section?

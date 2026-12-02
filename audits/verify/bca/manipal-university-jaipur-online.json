@@ -1,0 +1,78 @@
+{
+  "id": "manipal-university-jaipur-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://www.onlinemanipal.com/online-bca-degree-muj",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "Course Fee INR 1,44,000",
+    "variants": [
+      "Semester Fee INR 24,000",
+      "No cost EMI option available",
+      "Manipal Scholarship Scheme: up to 20% for various categories (percentage only)",
+      "Resit, revaluation and duplicate certificate charges are extra (FAQ)"
+    ],
+    "source": "https://www.onlinemanipal.com/online-bca-degree-muj",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:1813 BCA.fees '₹1.44L'; :1709 programFees.bca 144000",
+    "verdict": "MATCH"
+  },
+  "duration": { "value": "36 months (6 semesters)", "max": null, "source": "https://www.onlinemanipal.com/online-bca-degree-muj", "accessed": "2026-12-02" },
+  "eligibility": {
+    "value": "10+2 from a recognised national or state board, or 10+3 diploma from a recognised national or state institute",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://www.onlinemanipal.com/online-bca-degree-muj",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": ["Agentic AI & Intelligent Systems", "Cyber Security", "Cloud Computing", "Data Science & Analytics", "Generative AI & Intelligent Systems", "Full Stack Software Development"],
+    "general": false,
+    "source": "https://www.onlinemanipal.com/online-bca-degree-muj",
+    "accessed": "2026-12-02",
+    "note": "Curriculum selector names the Gen AI track 'Generative AI and Intelligent Application'. 'General Management' not printed on page (our record carries it from Rishi's chart)"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 124,
+    "project": "Semester 6 Project",
+    "internship": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Fundamentals of Mathematics", "Technical Communication", "C Programming", "Fundamentals of Computers & Digital Systems", "Introduction to Web Programming", "Environmental Science", "C Programming Lab", "Web Programming Lab"], "source": "https://www.onlinemanipal.com/online-bca-degree-muj", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Basic Statistics and Probability", "Introduction to Operating System concepts", "Database Management System", "Principle of Programming Languages", "Object-Oriented Programming using C++", "Database Management System Lab", "Object-Oriented Programming using C++ Lab"], "source": "https://www.onlinemanipal.com/online-bca-degree-muj", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Computer Organization and Architecture", "Java Programming", "Data Communication & Protocols", "Fundamentals of DSA", "Java Programming Lab", "Fundamentals of DSA Lab", "Elective I (Full Stack: Fundamentals of Front-end Development; Agentic AI / Gen AI: AI & Machine Learning Foundations; Cloud: Fundamentals of Cloud computing; Data Science: Introduction to Data Science & Analytics; Cyber Security: Introduction to Cyber Security)"], "source": "https://www.onlinemanipal.com/online-bca-degree-muj", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Python Programming", "Software Engineering", "Data Mining & Visualization", "Introduction to Network Security", "Python Programming Lab", "Data Mining and Visualization Lab", "Elective II (Full Stack: Introduction to Backend Development; Agentic AI: Agentic AI Fundamentals; Cloud: Distributed Systems; Data Science: Deep Learning and Text Mining; Gen AI: Gen AI Fundamentals; Cyber Security: Ethical Hacking)"], "source": "https://www.onlinemanipal.com/online-bca-degree-muj", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Mobile Application Development", "Machine Learning", "Aptitude and Technical Development", "Mobile Application Development Lab", "Machine Learning Lab", "Elective III (choose one) and Elective IV per specialisation (e.g. Cyber Security: AI and ML for Cyber Security / Cyber Security Essentials / Advanced Cryptography; IV Cloud Security and Identity Management)"], "source": "https://www.onlinemanipal.com/online-bca-degree-muj", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Wireless Communication", "Unix and Shell Programming", "Unix and Shell Programming Lab", "Project", "Elective V (choose one) and Elective VI per specialisation (e.g. Full Stack: Advanced / Modern Full-Stack Development / DevOps & Deployment; VI UI/UX Design Principles & Tools)"], "source": "https://www.onlinemanipal.com/online-bca-degree-muj", "accessed": "2026-12-02" }
+  ],
+  "learning": [
+    { "claim": "100% online: enrolment, orientation, classes, assignments, projects, examinations and placement; dedicated course mentors and 24x7 student support", "source": "https://www.onlinemanipal.com/online-bca-degree-muj", "accessed": "2026-12-02" },
+    { "claim": "Training in tools such as Oracle, MySQL, Eclipse and Visual Studio; workshops on emerging technologies", "source": "https://www.onlinemanipal.com/online-bca-degree-muj", "accessed": "2026-12-02" },
+    { "claim": "Coursera access at INR 3,999 (struck INR 13,999); 110+ hours of professional courses", "source": "https://www.onlinemanipal.com/online-bca-degree-muj", "accessed": "2026-12-02" },
+    { "claim": "Optional campus immersion programmes", "source": "https://www.onlinemanipal.com/online-bca-degree-muj", "accessed": "2026-12-02" }
+  ],
+  "examMode": { "value": "Term-end exams held digitally, computer-based and online proctored, from home; Safe Exam Browser on Windows with Chrome (not iOS); CA:TEE 30:70; 40% to pass each", "source": "https://www.onlinemanipal.com/online-bca-degree-muj", "accessed": "2026-12-02" },
+  "careerSupport": [
+    { "claim": "Placement assistance; AI-powered placement portal with unlimited mock interviews; placement drives and job fairs; live industry interaction sessions", "source": "https://www.onlinemanipal.com/online-bca-degree-muj", "accessed": "2026-12-02" }
+  ],
+  "otherClaims": [
+    { "claim": "MUJ alumni status on completion", "source": "https://www.onlinemanipal.com/online-bca-degree-muj", "accessed": "2026-12-02" }
+  ],
+  "deb": {
+    "rows": [
+      { "sr": "11942", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" },
+      { "sr": "814", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Listed as 'Manipal University', Rajasthan (MUJ). Sikkim Manipal and MAHE are separate entities"
+  },
+  "conflictsWithOurSite": [
+    { "field": "eligibility", "siteNow": "lib/data.ts:1757 'Graduation with 50% marks from recognized university' (top-level)", "official": "10+2 or 10+3 diploma", "source": "https://www.onlinemanipal.com/online-bca-degree-muj" },
+    { "field": "specs", "siteNow": "lib/data.ts:1812 six official specs plus 'General Management'", "official": "Six specs; 'General Management' not printed (owner-supplied, no change proposed)", "source": "https://www.onlinemanipal.com/online-bca-degree-muj" }
+  ],
+  "questions": [],
+  "decisions": ["Internship NOT PUBLISHED: drop line", "General Management: owner-supplied, difference noted only", "FIX proposed: eligibility 10+2 or 10+3 diploma"]
+}

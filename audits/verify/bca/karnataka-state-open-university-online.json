@@ -1,0 +1,140 @@
+{
+  "id": "karnataka-state-open-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": null,
+  "brochureUrl": null,
+  "blocked": [
+    {
+      "url": "https://www.ksoumysuru.ac.in/robots.txt",
+      "why": "robots.txt has 'User-agent: ClaudeBot / Disallow: /' (also ai-train=no). Not fetched"
+    },
+    {
+      "url": "https://onlineprogramme.ksoumysuru.ac.in/robots.txt",
+      "why": "Online-programme portal: same ClaudeBot Disallow. Not fetched"
+    },
+    {
+      "url": "https://app.ksoumysuru.ac.in/robots.txt",
+      "why": "Prospectus host: same ClaudeBot Disallow. BCA prospectus PDFs (e.g. .../2025-26 JULY/UPDATED/BCA-2026-27 July.pdf) seen in search results only, not read"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "variants": [],
+    "source": null,
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:3404 BCA.fees '₹52K – ₹52K'; lib/data.ts:3370-3371 feeMin 60000 / feeMax 200000 (placeholder range)",
+    "verdict": "NOT FOUND"
+  },
+  "duration": {
+    "value": null,
+    "max": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": null,
+    "mathsRequired": null,
+    "minPercent": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": null,
+    "credits": null,
+    "project": null,
+    "internship": null,
+    "source": null
+  },
+  "curriculum": [],
+  "learning": [],
+  "examMode": {
+    "value": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [
+    {
+      "claim": "ksouportal.com (official KSOU Admission and Examination Portal) is headed \"ADMISSION PORTAL (ODL/OFFLINE PROGRAMMES)\"; 2026-27 July cycle fee notification (dated 20.06.2026) is for distance mode; no online BCA",
+      "source": "https://ksouportal.com/views/StudentHome.aspx",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "13214",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Open and Distance Learning (ODL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "1549",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Open and Distance Learning (ODL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": false,
+    "note": "KSOU's BCA appears only in ODL mode in every year of the register copy (2021-22 to 2026-27). KSOU's 2026-27 Online(OL) rows are BA (History, Economics, Political Science), B.Com, MA (Sanskrit, Economics, Hindi, English, Kannada), MSc Mathematics, M.Com and MBA only. An ODL row does not entitle an online BCA"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "programs / BCA block",
+      "siteNow": "lib/data.ts:3379 programs includes 'BCA'; lib/data.ts:3402-3411 BCA block on an '-online' record; :3410 careerOutcome 'UGC DEB approved BCA'",
+      "official": "No Online(OL) BCA entitlement for 2025-26 or 2026-27; BCA is ODL only",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+    },
+    {
+      "field": "BCA.fees",
+      "siteNow": "lib/data.ts:3404 '₹52K – ₹52K'",
+      "official": "Not verifiable: all KSOU hosts disallow ClaudeBot",
+      "source": null
+    },
+    {
+      "field": "BCA.specs",
+      "siteNow": "lib/data.ts:3403 ['Computer Applications']",
+      "official": "Not verifiable (blocked)",
+      "source": null
+    },
+    {
+      "field": "examMode",
+      "siteNow": "lib/data.ts:3367 'Online'",
+      "official": "Not verifiable; ODL programme",
+      "source": null
+    }
+  ],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Other official domains",
+        "value": "ksouportal.com (ODL admissions only); ksou.ac.in and online.ksoumysuru.ac.in do not resolve",
+        "status": "FOUND",
+        "source": "https://ksouportal.com/views/Index.aspx",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Online BCA facts",
+        "value": "Only the DEB register is available: BCA is ODL only (2026-27 Sr 13214)",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "KSOU: the DEB register lists its BCA as ODL only (2026-27 Sr 13214), no Online(OL) row, yet our online record lists BCA at ₹52K; should the BCA come off the KSOU online record? https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "KSOU: every ksoumysuru.ac.in host disallows ClaudeBot in robots.txt, so no BCA fact could be read; can Rishi supply the BCA prospectus figures if we keep the page? https://www.ksoumysuru.ac.in/index.php/bca/"
+    ]
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "id": "manipal-university-jaipur-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/manipal-university-jaipur-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Manipal University Jaipur's online BCA is 36 months long, has six semesters and carries 124 credits. You choose one of six specialisations, whose electives begin in semester 3 beside a core of C, C++, Java, Python, databases, networks and machine learning. A project wraps up semester 6.",
+      "sources": [
+        "https://www.onlinemanipal.com/online-bca-degree-muj"
+      ]
+    },
+    "structure": {
+      "text": "Core subjects are listed below. From semester 3 to semester 6 you also take one or two electives a semester from your specialisation, marked Elective I to VI.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "36 months",
+          "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+        },
+        {
+          "label": "Credits",
+          "value": "124",
+          "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+        },
+        {
+          "label": "Project",
+          "value": "Project in semester 6",
+          "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+        },
+        {
+          "label": "Study time",
+          "value": "15 to 20 hours a week",
+          "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+        },
+        {
+          "label": "Assessment",
+          "value": "Continuous assessment 30, term-end exam 70; 40% to pass each",
+          "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+        }
+      ],
+      "sources": [
+        "https://www.onlinemanipal.com/online-bca-degree-muj"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Fundamentals of Mathematics",
+          "Technical Communication",
+          "C Programming",
+          "Fundamentals of Computers & Digital Systems",
+          "Introduction to Web Programming",
+          "Environmental Science",
+          "C Programming Lab",
+          "Web Programming Lab"
+        ],
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Basic Statistics and Probability",
+          "Introduction to Operating System concepts",
+          "Database Management System",
+          "Principle of Programming Languages",
+          "Object-Oriented Programming using C++",
+          "Database Management System Lab",
+          "Object-Oriented Programming using C++ Lab"
+        ],
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Computer Organization and Architecture",
+          "Java Programming",
+          "Data Communication & Protocols",
+          "Fundamentals of DSA",
+          "Java Programming Lab",
+          "Fundamentals of DSA Lab",
+          "Elective I"
+        ],
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Python Programming",
+          "Software Engineering",
+          "Data Mining & Visualization",
+          "Introduction to Network Security",
+          "Python Programming Lab",
+          "Data Mining and Visualization Lab",
+          "Elective II"
+        ],
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Mobile Application Development",
+          "Machine Learning",
+          "Aptitude and Technical Development",
+          "Mobile Application Development Lab",
+          "Machine Learning Lab",
+          "Elective III",
+          "Elective IV"
+        ],
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Wireless Communication",
+          "Unix and Shell Programming",
+          "Unix and Shell Programming Lab",
+          "Project",
+          "Elective V",
+          "Elective VI"
+        ],
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      }
+    ],
+    "learning": {
+      "text": "Everything happens online: orientation, classes, assignments, projects and exams.",
+      "items": [
+        {
+          "text": "Course mentors and round-the-clock student support.",
+          "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+        },
+        {
+          "text": "Training in tools such as Oracle, MySQL, Eclipse and Visual Studio, plus workshops on newer technologies.",
+          "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+        },
+        {
+          "text": "Optional Coursera access at a discounted price, sold separately.",
+          "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+        },
+        {
+          "text": "Optional campus immersion programmes.",
+          "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Agentic AI & Intelligent Systems",
+        "specSlug": "agentic-ai-intelligent-systems",
+        "text": "AI and Machine Learning Foundations comes first, in semester 3, followed by Agentic AI Fundamentals in semester 4.",
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      },
+      {
+        "name": "Generative AI and Intelligent Application",
+        "specSlug": "generative-ai-and-intelligent-application",
+        "text": "Begins with AI and Machine Learning Foundations in semester 3 and Gen AI Fundamentals in semester 4. Elsewhere on the same page the track is called Generative AI and Intelligent Systems.",
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      },
+      {
+        "name": "Cyber Security",
+        "specSlug": "cyber-security",
+        "text": "An introduction to cyber security leads into ethical hacking. Later options include AI and ML for cyber security, advanced cryptography, and cloud security and identity management.",
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      },
+      {
+        "name": "Cloud Computing",
+        "specSlug": "cloud-computing",
+        "text": "Fundamentals of Cloud Computing in semester 3, then Distributed Systems in semester 4.",
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      },
+      {
+        "name": "Data Science & Analytics",
+        "specSlug": "data-science-and-analytics",
+        "text": "Introduction to Data Science and Analytics in semester 3, followed by Deep Learning and Text Mining in semester 4.",
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      },
+      {
+        "name": "Full Stack Software Development",
+        "specSlug": "full-stack-software-development",
+        "text": "Front-end development in semester 3 and back-end development in semester 4, with DevOps and deployment, and UI/UX design, among the later options.",
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      }
+    ],
+    "eligibility": {
+      "text": "Class 12 (10+2) from a recognised national or state board, or a 10+3 diploma from a recognised national or state institute. The university prints no minimum percentage and no maths requirement.",
+      "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+    },
+    "examMode": {
+      "value": "Computer-based, online proctored term-end exams that you take from home",
+      "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You hold a 10+3 diploma instead of a Class 12 pass.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want to specialise in AI. Both Agentic AI and Generative AI tracks are offered.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You can set aside 15 to 20 hours a week.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "Your only device is an iPad or iPhone. Exams run in Safe Exam Browser on a Windows computer with Chrome.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You would rather sit exams at a centre. Term-end exams are taken from home under online proctoring.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "BCA graduates usually look for entry-level software, web and IT roles, and some continue to an MCA. Your specialisation points you toward one of the roles below.",
+      "roles": [
+        "Software developer",
+        "Full stack developer",
+        "Data analyst",
+        "Cybersecurity analyst",
+        "Cloud support engineer"
+      ],
+      "support": [
+        {
+          "text": "Placement assistance, an AI-powered placement portal with mock interviews, placement drives and job fairs.",
+          "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+        },
+        {
+          "text": "Live industry interaction sessions.",
+          "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+        }
+      ],
+      "sources": [
+        "https://www.onlinemanipal.com/online-bca-degree-muj"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the Manipal University Jaipur online BCA after a diploma?",
+        "a": "Yes. A 10+3 diploma from a recognised institute is accepted, as is Class 12 from a recognised board. No maths requirement is printed.",
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      },
+      {
+        "q": "How are Manipal University Jaipur online BCA exams held?",
+        "a": "From home, as computer-based exams with online proctoring. You need Safe Exam Browser on Windows with Chrome; it does not work on iOS.",
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      },
+      {
+        "q": "How is the Manipal University Jaipur online BCA graded?",
+        "a": "Continuous assessment counts for 30 and the term-end exam for 70, and you must score 40% in each to pass.",
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      },
+      {
+        "q": "When do specialisation subjects start in the Manipal University Jaipur online BCA?",
+        "a": "In semester 3, with the first specialisation elective. Semesters 5 and 6 each carry two.",
+        "source": "https://www.onlinemanipal.com/online-bca-degree-muj"
+      }
+    ]
+  }
+}

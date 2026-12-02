@@ -1,0 +1,197 @@
+{
+  "id": "dr-br-ambedkar-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://www.dbrauagracdoe.com/online-bca.html",
+  "brochureUrl": "https://www.dbrauagracdoe.com/pdf/BCA-DBAU-Brochure-(3).pdf (linked, not read)",
+  "blocked": [],
+  "fee": {
+    "printed": "₹63,500 Total",
+    "variants": [
+      "Year 1 Rs. 21,500 (Registration Rs. 500, Exam Rs. 3,000, Tuition Rs. 18,000)",
+      "Year 2 Rs. 21,000 (Exam Rs. 3,000, Tuition Rs. 18,000)",
+      "Year 3 Rs. 21,000 (Exam Rs. 3,000, Tuition Rs. 18,000)"
+    ],
+    "source": "https://www.dbrauagracdoe.com/online-bca.html",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:10647 'Not published'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "3 years (6 semesters)",
+    "max": null,
+    "source": "https://www.dbrauagracdoe.com/online-bca.html",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "10+2 from any recognised board with minimum 45% aggregate (40% reserved categories)",
+    "mathsRequired": false,
+    "minPercent": "45",
+    "source": "https://www.dbrauagracdoe.com/online-bca.html",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://www.dbrauagracdoe.com/online-bca.html",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Mini Project (Sem IV); Major Project (Sem VI)",
+    "internship": "Internship (Sem V)",
+    "source": "https://www.dbrauagracdoe.com/online-bca.html"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Introduction to Programming Using 'C'",
+        "Database Management System",
+        "Elementary Mathematics",
+        "Business Communication and Ethical Values",
+        "Computer Fundamentals and MS-Office",
+        "Introduction to Programming using C Lab",
+        "Indian Knowledge System"
+      ],
+      "source": "https://www.dbrauagracdoe.com/online-bca.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Java Programming",
+        "Data Structure using 'C'",
+        "Mathematics-I",
+        "Human Values and Environment Studies",
+        "Cyber Security",
+        "Java Programming Lab"
+      ],
+      "source": "https://www.dbrauagracdoe.com/online-bca.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Python Programming",
+        "Digital Electronics",
+        "Numerical Methods",
+        "Principles of Management",
+        "AI for Everyone",
+        "Python Programming Lab"
+      ],
+      "source": "https://www.dbrauagracdoe.com/online-bca.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Web Technology with HTML-CSS-XML, PHP & MySQL",
+        "Operating System",
+        "Optimization Techniques",
+        "Data Science",
+        "Mini Project",
+        "Web Technology Lab"
+      ],
+      "source": "https://www.dbrauagracdoe.com/online-bca.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Visual Basic.NET",
+        "Computer Organization and Architecture",
+        "Computer Network and Security",
+        "Cloud Computing",
+        "Internship"
+      ],
+      "source": "https://www.dbrauagracdoe.com/online-bca.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Design & Analysis of Algorithms",
+        "Software Engineering",
+        "Computer Graphics",
+        "Artificial Intelligence & Machine Learning",
+        "Major Project"
+      ],
+      "source": "https://www.dbrauagracdoe.com/online-bca.html",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "LMS access after paying the academic fee",
+      "source": "https://www.dbrauagracdoe.com/online-bca.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Hands-on projects and coding bootcamps; lab courses in C, Java, Python and Web Technology",
+      "source": "https://www.dbrauagracdoe.com/online-bca.html",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [
+    {
+      "claim": "Names entry-level roles and MCA progression; no placement service stated",
+      "source": "https://www.dbrauagracdoe.com/online-bca.html",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "otherClaims": [
+    {
+      "claim": "Curriculum aligned with NEP 2020",
+      "source": "https://www.dbrauagracdoe.com/online-bca.html",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "FAQ: total fee includes tuition, examination and registration charges",
+      "source": "https://www.dbrauagracdoe.com/online-bca.html",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "13777",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "No 2025-26 BCA row; 8 Online rows in 2026-27"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "fee",
+      "siteNow": "lib/data.ts:10647 'Not published'",
+      "official": "₹63,500 Total",
+      "source": "https://www.dbrauagracdoe.com/online-bca.html"
+    },
+    {
+      "field": "eligibility",
+      "siteNow": "lib/data.ts:10607 graduation 45%",
+      "official": "10+2 with 45% (40% reserved)",
+      "source": "https://www.dbrauagracdoe.com/online-bca.html"
+    },
+    {
+      "field": "content JSON fee claims",
+      "siteNow": "lib/data/page-content/dr-br-ambedkar-university-online-bca.json lines 5, 8, 19",
+      "official": "₹63,500 Total",
+      "source": "https://www.dbrauagracdoe.com/online-bca.html"
+    }
+  ],
+  "questions": [
+    "DBRAU online BCA exam mode: we show \"Online\" but the BCA page does not state how exams are held. https://www.dbrauagracdoe.com/online-bca.html"
+  ]
+}

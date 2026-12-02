@@ -1,0 +1,129 @@
+{
+  "id": "parul-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/parul-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Parul University's online BCA is a 3-year general BCA with no named specialisation. The updated syllabus starts with C and C++, databases and web programming in year one, then moves to Python, Java, networks and AI in year two. Final-year subjects include machine learning, cloud computing, cyber security, deep learning, IoT and blockchain.",
+      "sources": [
+        "https://paruluniversity.online/undergraduate/online-bca-program/",
+        "https://paruluniversity.online/wp-content/uploads/2026/07/Updated_Online_BCA_Syllabus.pdf"
+      ]
+    },
+    "structure": {
+      "text": "The semester-wise syllabus comes as a PDF, not on the programme page. You can also add an optional diploma alongside the BCA as a dual degree.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://paruluniversity.online/undergraduate/online-bca-program/"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://paruluniversity.online/wp-content/uploads/2026/07/Updated_Online_BCA_Syllabus.pdf"
+        },
+        {
+          "label": "Optional diplomas",
+          "value": "Native Mobile Application Development, Neural Networking and Deep Learning, or Blockchain Technology",
+          "source": "https://paruluniversity.online/undergraduate/online-bca-program/"
+        },
+        {
+          "label": "Exam mode",
+          "value": "Online, AI-proctored, taken from anywhere",
+          "source": "https://paruluniversity.online/wp-content/uploads/2025/08/FAQs.pdf"
+        }
+      ],
+      "sources": [
+        "https://paruluniversity.online/undergraduate/online-bca-program/"
+      ]
+    },
+    "learning": {
+      "text": "Teaching mixes live and recorded sessions on the university's LMS.",
+      "items": [
+        {
+          "text": "Live and recorded sessions, with self-paced study on the LMS.",
+          "source": "https://paruluniversity.online/undergraduate/online-bca-program/"
+        },
+        {
+          "text": "Free add-on certifications in Mobile Application Development using Java, Web Development and Hosting, IoT, and Excel for beginners.",
+          "source": "https://paruluniversity.online/undergraduate/online-bca-program/"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "Class 12 (Higher Secondary or Intermediate) in any stream, Arts, Science or Commerce, from a recognised board. The university prints no minimum percentage and no maths requirement.",
+      "source": "https://paruluniversity.online/undergraduate/online-bca-program/"
+    },
+    "examMode": {
+      "value": "Online AI-proctored exams that you can take from anywhere",
+      "source": "https://paruluniversity.online/wp-content/uploads/2025/08/FAQs.pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You took arts or commerce in Class 12. Parul accepts any stream and asks for no maths.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You would like to sit exams from anywhere instead of travelling to a centre.",
+          "basis": "examMode"
+        },
+        {
+          "text": "A broad BCA suits you, with the option of a side diploma in mobile apps, deep learning or blockchain.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "The degree has to carry a named specialisation for you.",
+          "basis": "structure"
+        },
+        {
+          "text": "You need exams at a physical centre. The university runs them in online mode only.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "With programming, web and mobile work in the syllabus, most graduates look at developer or IT support jobs first. Others move on to an MCA.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Mobile app developer",
+        "IT support analyst"
+      ],
+      "support": [
+        {
+          "text": "Career support with internships, resume workshops and job placement assistance.",
+          "source": "https://paruluniversity.online/undergraduate/online-bca-program/"
+        }
+      ],
+      "sources": [
+        "https://paruluniversity.online/undergraduate/online-bca-program/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the Parul University online BCA from commerce or arts?",
+        "a": "Yes. Class 12 in any stream, Arts, Science or Commerce, from a recognised board is enough, and no maths requirement is printed.",
+        "source": "https://paruluniversity.online/undergraduate/online-bca-program/"
+      },
+      {
+        "q": "How are Parul University online BCA exams held?",
+        "a": "Online, with AI proctoring, and you can take them from anywhere. The university's FAQ says exams run in online mode only.",
+        "source": "https://paruluniversity.online/wp-content/uploads/2025/08/FAQs.pdf"
+      },
+      {
+        "q": "Does the Parul University online BCA have specialisations?",
+        "a": "Not a named one. What you can do is add an optional diploma in Native Mobile Application Development, Neural Networking and Deep Learning, or Blockchain Technology as a dual degree.",
+        "source": "https://paruluniversity.online/undergraduate/online-bca-program/"
+      },
+      {
+        "q": "Where is the Parul University online BCA syllabus?",
+        "a": "It sits in a separate PDF, the updated semester-wise syllabus. Subjects run from C and C++ and databases through Python, Java, networks, AI and machine learning.",
+        "source": "https://paruluniversity.online/wp-content/uploads/2026/07/Updated_Online_BCA_Syllabus.pdf"
+      }
+    ]
+  }
+}

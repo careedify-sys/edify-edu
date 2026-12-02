@@ -1,0 +1,204 @@
+{
+  "id": "galgotias-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/galgotias-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Galgotias University's online BCA is 36 months long, six semesters, and has no named specialisation. All the taught subjects sit in semesters 1 to 5: C++, Java, Python, full stack development with React and Node.js, machine learning and cloud computing. Semester 6 is one capstone project.",
+      "sources": [
+        "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+      ]
+    },
+    "structure": {
+      "text": "There is no specialisation to choose. You pick one elective each in semesters 3, 4 and 5, and semester 5 adds a minor project and an internship.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+        },
+        {
+          "label": "Project",
+          "value": "Minor Project in semester 5, Capstone Project in semester 6",
+          "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+        },
+        {
+          "label": "Internship",
+          "value": "In semester 5",
+          "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+        },
+        {
+          "label": "Exam mode",
+          "value": "Online, with proctoring",
+          "source": "https://galgotiasonline.edu.in/faq.php"
+        }
+      ],
+      "sources": [
+        "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Mathematics for Computing",
+          "Computer System Organisation",
+          "Programming for Problem Solving",
+          "Office Automation Tools",
+          "Business Communication & Report Writing"
+        ],
+        "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Discrete Mathematics",
+          "Compiler Design",
+          "Data Structures",
+          "Object Oriented Programming using C++",
+          "Database Management Systems",
+          "Web Design"
+        ],
+        "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Computer Networks",
+          "Operating Systems",
+          "Full Stack Development using React & Node.js",
+          "Entrepreneurship",
+          "Java Programming",
+          "Elective-I (Human Computer Interaction / System Admin / Digital Marketing)"
+        ],
+        "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Python Programming",
+          "Machine Learning",
+          "Mobile Application Development",
+          "Environmental Studies",
+          "Elective-II (Generative AI / Internet of Things / Computer Graphics)"
+        ],
+        "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Design and Analysis of Algorithms",
+          "Software Engineering and Testing",
+          "Elective-III (Virtual Reality / Cryptography & Blockchain)",
+          "Cloud Computing",
+          "Minor Project",
+          "Internship"
+        ],
+        "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Capstone Project"
+        ],
+        "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+      }
+    ],
+    "learning": {
+      "text": "Teaching runs on GULP, the university's digital platform.",
+      "items": [
+        {
+          "text": "Live classes, recorded lectures, assessments and discussion forums on the GULP platform.",
+          "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+        },
+        {
+          "text": "Regular lab work, assignments and small projects.",
+          "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+        },
+        {
+          "text": "Optional offline academic sessions and some campus events.",
+          "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A Class 12 pass. The university prints no minimum percentage and no maths requirement.",
+      "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+    },
+    "examMode": {
+      "value": "Online exams with proctoring, including the final exams",
+      "source": "https://galgotiasonline.edu.in/faq.php"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your Class 12 marks were modest. Galgotias prints no minimum percentage.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want both an internship and a capstone project inside the degree.",
+          "basis": "structure"
+        },
+        {
+          "text": "You want to build full stack web apps with React and Node.js early on, in semester 3.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want the degree to carry a named specialisation such as data science or cyber security.",
+          "basis": "structure"
+        },
+        {
+          "text": "You would rather sit exams at a centre. Galgotias holds them online.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "A BCA is a route into junior developer and IT jobs. If you want to go further, an MCA is the usual follow-on degree.",
+      "roles": [
+        "Software developer",
+        "Full stack developer",
+        "Mobile app developer",
+        "IT support analyst"
+      ],
+      "support": [
+        {
+          "text": "Career guidance, workshops on resumes, interviews and LinkedIn, and faculty mentorship.",
+          "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+        }
+      ],
+      "sources": [
+        "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What is the eligibility for the Galgotias online BCA?",
+        "a": "A Class 12 pass. Galgotias prints neither a minimum percentage nor a maths requirement.",
+        "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+      },
+      {
+        "q": "Does the Galgotias online BCA include an internship?",
+        "a": "Yes. Semester 5 combines an internship with a minor project, and semester 6 is a capstone project.",
+        "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+      },
+      {
+        "q": "What electives can I choose in the Galgotias online BCA?",
+        "a": "One per semester. Semester 3 offers Human Computer Interaction, System Admin or Digital Marketing; semester 4 offers Generative AI, Internet of Things or Computer Graphics; semester 5 offers Virtual Reality or Cryptography and Blockchain.",
+        "source": "https://galgotiasonline.edu.in/online-bca-programs-india.php"
+      },
+      {
+        "q": "How are Galgotias online BCA exams held?",
+        "a": "Online, with proctoring. The FAQ says the final exams are online too.",
+        "source": "https://galgotiasonline.edu.in/faq.php"
+      }
+    ]
+  }
+}

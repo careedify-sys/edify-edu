@@ -1,0 +1,196 @@
+{
+  "id": "uttaranchal-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/uttaranchal-university-online-online-bca-2026-12-02.md",
+  "sections": {
+    "overview": {
+      "text": "Uttaranchal University's online BCA is one general track, with no specialisation to pick. It lasts 3 years over six semesters, at 20 credits a semester. You start with C, Java and C++, move through databases, networking and Python, and finish with .NET, PHP web development, IoT and business intelligence.",
+      "sources": [
+        "https://www.onlineuu.in/bca.php"
+      ]
+    },
+    "structure": {
+      "text": "The credit load is the same each semester, and both of the last two semesters include a project.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years, 6 semesters",
+          "source": "https://www.onlineuu.in/bca.php"
+        },
+        {
+          "label": "Credits",
+          "value": "120 in total, 20 per semester",
+          "source": "https://www.onlineuu.in/bca.php"
+        },
+        {
+          "label": "Projects",
+          "value": "Project-I in semester 5 and Project-II in semester 6, 8 credits each",
+          "source": "https://www.onlineuu.in/bca.php"
+        },
+        {
+          "label": "Exam mode",
+          "value": "Online proctored, with a mock test offered",
+          "source": "https://www.onlineuu.in/faqs.php"
+        }
+      ],
+      "sources": [
+        "https://www.onlineuu.in/bca.php"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Introduction to Informative Technology",
+          "Digital Computer Fundamentals",
+          "Mathematics",
+          "Communicative English",
+          "Programming in C"
+        ],
+        "source": "https://www.onlineuu.in/bca.php"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Discrete Mathematics",
+          "Accounting and Financial Management",
+          "Data Structure Using 'C'",
+          "Core JAVA",
+          "Environmental Studies"
+        ],
+        "source": "https://www.onlineuu.in/bca.php"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Management Information Systems",
+          "Numerical Analysis",
+          "Operating Systems",
+          "Computer Organization and Architecture",
+          "Object-Oriented Programming in C++"
+        ],
+        "source": "https://www.onlineuu.in/bca.php"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "PC Applications and Internet Technology",
+          "Database Management Systems",
+          "Computer Networking",
+          "Software Engineering",
+          "Programming in Python"
+        ],
+        "source": "https://www.onlineuu.in/bca.php"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Analysis and Design of Algorithms",
+          "Computer Graphics",
+          ".NET Technology",
+          "Linux Administration",
+          "Project-I"
+        ],
+        "source": "https://www.onlineuu.in/bca.php"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "IOT Based Application",
+          "Web Development Using PHP",
+          "Business Intelligence",
+          "Project-II"
+        ],
+        "source": "https://www.onlineuu.in/bca.php"
+      }
+    ],
+    "learning": {
+      "text": "The BCA follows a live plus recorded model.",
+      "items": [
+        {
+          "text": "More than 60 live sessions and more than 120 teaching assistant sessions, with over 30 case studies and projects.",
+          "source": "https://www.onlineuu.in/bca.php"
+        },
+        {
+          "text": "An integrated learning management system and e-library, with a dedicated mentor for each student.",
+          "source": "https://www.onlineuu.in/bca.php"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A Class 12 (10+2) pass from a recognised board. The page sets no minimum percentage and names no required subject.",
+      "source": "https://www.onlineuu.in/bca.php"
+    },
+    "examMode": {
+      "value": "Exams are held in online proctored mode",
+      "source": "https://www.onlineuu.in/faqs.php"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You passed Class 12 from a recognised board. No percentage or subject rule is printed.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You would like maths taught within the degree: Mathematics in semester 1, Discrete Mathematics in semester 2.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "Online proctored exams suit you better than a trip to an exam hall.",
+          "basis": "examMode"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You are set on a named track such as data science or cyber security.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You would rather sit exams at a centre near home.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Linux Administration, Computer Networking and Web Development Using PHP in the syllabus open the door to admin, network and web jobs as well as development. Many graduates also take an MCA.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Linux or systems administrator",
+        "Network support engineer",
+        "IT support executive"
+      ],
+      "support": [
+        {
+          "text": "Placement assistance, career assistance and virtual job fairs.",
+          "source": "https://www.onlineuu.in/bca.php"
+        }
+      ],
+      "sources": [
+        "https://www.onlineuu.in/bca.php"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths in Class 12 for the Uttaranchal online BCA?",
+        "a": "No subject is named. The page asks only for a Class 12 pass from a recognised board, and maths is taught inside the degree in semesters 1 and 2.",
+        "source": "https://www.onlineuu.in/bca.php"
+      },
+      {
+        "q": "How many credits is the Uttaranchal online BCA?",
+        "a": "120, at 20 credits in each of the six semesters.",
+        "source": "https://www.onlineuu.in/bca.php"
+      },
+      {
+        "q": "Does the Uttaranchal online BCA have specialisations?",
+        "a": "No, there is one general track. It ends with subjects such as Web Development Using PHP, IOT Based Application and Business Intelligence.",
+        "source": "https://www.onlineuu.in/bca.php"
+      },
+      {
+        "q": "How are Uttaranchal online BCA exams held?",
+        "a": "Online, in proctored mode, according to the university's FAQ. A mock test is offered beforehand.",
+        "source": "https://www.onlineuu.in/faqs.php"
+      }
+    ]
+  }
+}

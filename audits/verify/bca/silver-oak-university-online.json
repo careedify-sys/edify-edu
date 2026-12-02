@@ -1,0 +1,167 @@
+{
+  "id": "silver-oak-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://ol.silveroakuni.ac.in/bca",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": null,
+    "variants": [],
+    "source": "https://ol.silveroakuni.ac.in/bca",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:11213 'Not published'",
+    "verdict": "NOT FOUND"
+  },
+  "duration": {
+    "value": "3 years",
+    "max": null,
+    "source": "https://ol.silveroakuni.ac.in/bca",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "10+2 from a recognised board or equivalent",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://ol.silveroakuni.ac.in/bca",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://ol.silveroakuni.ac.in/bca",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": null,
+    "internship": "OJT1 and Internship Training (Sem 4); OJT-III (Sem 6)",
+    "source": "https://ol.silveroakuni.ac.in/bca/sem4"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Language Proficiency and Communication Skills",
+        "Web Designing using HTML",
+        "Computer Organization Architecture",
+        "Database Management System",
+        "Logic Development Programming-1",
+        "Foundations of Indian Knowledge System",
+        "Mathematical Foundation of Computer Application",
+        "Professional Excellence through Entrepreneurship and Soft Skills"
+      ],
+      "source": "https://ol.silveroakuni.ac.in/bca/sem1",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Professional Development and Soft Skills for IT Success",
+        "Advance Web Designing",
+        "IT Infrastructure",
+        "Relational Database Management System",
+        "Logic Development Programming-II",
+        "Art of Being Happy",
+        "Discrete Structure",
+        "Advance Spreadsheet"
+      ],
+      "source": "https://ol.silveroakuni.ac.in/bca/sem2",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Digital Professionalism and Interpersonal Competence",
+        "Time Management & Productivity",
+        "Core Java",
+        "Python Programming",
+        "Flutter",
+        "Vedic Mathematics and Its Applications in Modern Computing",
+        "UI/UX",
+        "Cyber Security",
+        "Software Testing",
+        "Business Analytics"
+      ],
+      "source": "https://ol.silveroakuni.ac.in/bca/sem3",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Content & Blog Writing",
+        "Business Communication",
+        "Fundamentals of IoT",
+        "OJT1",
+        "Advance Python",
+        "Integrated Web Solutions with Django and Basic of Odoo",
+        "Advanced Database with MongoDB",
+        "Computational Linguistics for Indian Languages",
+        "Multimedia and VFX",
+        "Internship Training"
+      ],
+      "source": "https://ol.silveroakuni.ac.in/bca/sem4",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Digital Marketing & E-Business Strategies",
+        "Startup Ecosystem & Business Development",
+        "Android Application Development",
+        "iOS Application Development",
+        "Data Visualization & Business Intelligence with Power BI",
+        "Machine Learning & Deep Neural Networks",
+        "IoT Applications & Smart Systems",
+        "OJT-III"
+      ],
+      "source": "https://ol.silveroakuni.ac.in/bca/sem6",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Practical learning through projects, assignments and hands-on programming tasks",
+      "source": "https://ol.silveroakuni.ac.in/bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [
+    {
+      "claim": "Prepares for entry-level roles and higher study such as MCA",
+      "source": "https://ol.silveroakuni.ac.in/bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "12015",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS (GENERAL)"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "No 2025-26 BCA row; 12 Online rows for Silver Oak in 2026-27"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "content JSON programme count",
+      "siteNow": "page-content JSON line 6 \"6 programmes\"",
+      "official": "12 Online rows in the 2026-27 register",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+    }
+  ],
+  "questions": [
+    "Silver Oak online BCA exam mode: we show \"Online\" but no portal page states how exams are held. https://ol.silveroakuni.ac.in/bca"
+  ]
+}

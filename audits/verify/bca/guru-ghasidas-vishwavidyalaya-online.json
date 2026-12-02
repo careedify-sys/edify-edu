@@ -1,0 +1,242 @@
+{
+  "id": "guru-ghasidas-vishwavidyalaya-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://www.ggu.ac.in/cdoe-programs",
+  "brochureUrl": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf",
+  "blocked": [
+    {
+      "url": "https://cdoe.ggu.ac.in/online-BCA-GGU/",
+      "why": "JavaScript app; static HTML has only a title; Obscura --obey-robots timed out at 30 s"
+    },
+    {
+      "url": "https://cdoe.ggu.ac.in/online-BCA-GGU/",
+      "why": "robots.txt disallows ClaudeBot (2026-12-02 resolution pass)"
+    },
+    {
+      "url": "https://www.ggu.ac.in/cdoe-programs",
+      "why": "robots.txt disallows ClaudeBot (2026-12-02 resolution pass); read earlier the same day"
+    }
+  ],
+  "fee": {
+    "printed": "Total Tuition Fees: ₹147200.00 (Total Fees: 147200 INR)",
+    "variants": [
+      "Per semester as printed: 27,700 / 23,500 / 24,500 / 23,500 / 24,500 / 23,500",
+      "Brochure July 2025: Sem I 26700+1000 Reg., total 1,47,200"
+    ],
+    "source": "https://www.ggu.ac.in/cdoe-programs",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:3648 \"₹147K – ₹147K\"",
+    "verdict": "MATCH"
+  },
+  "duration": {
+    "value": "3 Years (6 Semesters)",
+    "max": null,
+    "source": "https://www.ggu.ac.in/cdoe-programs",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "Minimum 50% aggregate at 10+2 from a recognised board or equivalent; SC/ST/PwD on a pass (brochure). Age: card says max 22 years, brochure says no upper age limit",
+    "mathsRequired": null,
+    "minPercent": "50%",
+    "source": "https://www.ggu.ac.in/cdoe-programs",
+    "accessed": "2026-12-02",
+    "upperAgeLimit": {
+      "value": "No upper age limit",
+      "decision": "July 2025 admission brochure (dated) chosen over the undated programme card (\"Max. age limit: 22 years\")",
+      "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf",
+      "accessed": "2026-12-02"
+    }
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "Sem 5 either/or options: Data Visualization / MOOC-3; Network Security / Cyber Security and Cyber Law",
+    "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 140,
+    "project": "Project (Industrial Training for 2 weeks) in Sem 3, 4, 5; Sem 6 Industrial Project / Dissertation (25 credits)",
+    "internship": "Industrial Internship (Sem 2)",
+    "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Soft Skills",
+        "Foundation of Mathematics (Discrete, Probability, Statistics)",
+        "Computer Organization",
+        "Programming in C",
+        "Introduction to Operating Systems",
+        "Lab: Programming in C",
+        "Lab: Linux & Shell Programming"
+      ],
+      "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Environmental Studies",
+        "Introduction to Data Science",
+        "Programming in Java",
+        "Data Structures",
+        "MOOC-1 / Theory of Automata",
+        "Lab: Programming in Java",
+        "Industrial Internship"
+      ],
+      "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Introduction to AI",
+        "Relational Database Management Systems",
+        "Computer Networks",
+        "Programming in Python",
+        "Lab: Programming in Python",
+        "Lab: RDBMS (MySQL/Oracle)",
+        "Project (Industrial Training for 2 weeks)"
+      ],
+      "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Web Technology",
+        "Data Mining / MOOC-2",
+        "IoT",
+        "Software Project Management",
+        "Lab: Web Technology",
+        "Lab: IoT",
+        "Project (Industrial Training for 2 weeks)"
+      ],
+      "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Big Data Analytics",
+        "Machine Learning",
+        "Data Visualization / MOOC-3",
+        "Network Security / Cyber Security and Cyber Law",
+        "Lab: Big Data Analytics",
+        "Lab: Machine Learning",
+        "Project (Industrial Training for 2 weeks)"
+      ],
+      "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Industrial Project / Dissertation"
+      ],
+      "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "CDOE programmes are delivered through the SWAYAM platform",
+      "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": null,
+    "note": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://ggvcdoeadm.samarth.edu.in/index.php/site/programme",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [
+    {
+      "claim": "DEB ID and ABC ID are mandatory when applying",
+      "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Seats are unlimited for all programmes",
+      "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "2",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "3723",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "No ODL BCA row"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "specs",
+      "siteNow": "lib/data.ts:3647 [\"Computer Science and IT\"]",
+      "official": "No specialisation; general BCA",
+      "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+    },
+    {
+      "field": "examMode",
+      "siteNow": "lib/data.ts:3609 \"Online\"",
+      "official": "Not stated",
+      "source": "https://www.ggu.ac.in/cdoe-programs"
+    },
+    {
+      "field": "topCompanies",
+      "siteNow": "lib/data.ts:3652 TCS, Infosys, Wipro, HDFC Bank",
+      "official": "No employer named",
+      "source": "https://www.ggu.ac.in/cdoe-programs"
+    }
+  ],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Upper age limit",
+        "value": "No upper age limit (July 2025 brochure; card says 22, undated)",
+        "status": "FOUND",
+        "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Exam mode",
+        "value": "Not stated on any official source",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://ggvcdoeadm.samarth.edu.in/index.php/site/programme",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Admission window",
+        "value": "BCA 01 Sep 2025 to 15 Oct 2025, Closed",
+        "status": "FOUND",
+        "source": "https://ggvcdoeadm.samarth.edu.in/index.php/site/programme",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "GGV online BCA upper age limit: the programme card says \"Max. age limit: 22 years\" (https://www.ggu.ac.in/cdoe-programs) but the July 2025 admission brochure says \"No upper age limit\" for the BCA. Which is current? Our page shows neither.",
+      "GGV online BCA exam mode: no official page states it, but our hub prints \"Online examinations.\" (https://edifyedu.in/universities/guru-ghasidas-vishwavidyalaya-online/bca). Keep, or switch to \"not published\"?"
+    ]
+  }
+}

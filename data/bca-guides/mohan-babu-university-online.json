@@ -1,0 +1,220 @@
+{
+  "id": "mohan-babu-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/mohan-babu-university-online-online-bca-2026-12-02.md",
+  "sections": {
+    "overview": {
+      "text": "Mohan Babu University runs its online BCA as one fixed, 3-year course list with no named specialisation. The AI, cloud and data subjects sit inside that list: Cloud Computing and Artificial Intelligence come in semester 3, and Fundamentals of Data Science, Machine Learning and Data Analytics follow later. Semester 5 carries an internship, and semester 6 is given over to a single Capstone Project.",
+      "sources": [
+        "https://mbuonline.asia/online-bca.html",
+        "https://www.mbu.asia/wp-content/uploads/2025/05/CDOE-BCA-Course-Structure-Syllabi.pdf"
+      ]
+    },
+    "structure": {
+      "text": "The syllabus below is the semester list from the university's BCA page, and everyone follows it. When the page talks about AI, cloud, data science and web development, it means subjects in this list, not separate tracks.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://mbuonline.asia/online-bca.html"
+        },
+        {
+          "label": "Credits",
+          "value": "120",
+          "source": "https://www.mbu.asia/wp-content/uploads/2025/05/CDOE-BCA-Course-Structure-Syllabi.pdf"
+        },
+        {
+          "label": "Internship",
+          "value": "Internship in semester 5 (2 credits)",
+          "source": "https://mbuonline.asia/online-bca.html"
+        },
+        {
+          "label": "Project",
+          "value": "Capstone Project in semester 6 (8 credits)",
+          "source": "https://mbuonline.asia/online-bca.html"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "6 years",
+          "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+        },
+        {
+          "label": "Exam mode",
+          "value": "Online continuous assessment (30%) and one proctored online semester-end exam of 3 hours (70%)",
+          "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+        }
+      ],
+      "sources": [
+        "https://mbuonline.asia/online-bca.html"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Computer Hardware and System Essentials",
+          "Matrix Theory and Linear Algebra",
+          "Computer Fundamentals and Organization",
+          "Database Management Systems",
+          "Programming for Problem Solving",
+          "Innovation and Design Thinking",
+          "Professional Ethics and Human Values"
+        ],
+        "source": "https://mbuonline.asia/online-bca.html"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Principles of Accounting",
+          "Numerical Analysis, Probability and Statistics",
+          "Basics of Virtualization and Cloud Technology",
+          "Computer Communication",
+          "Data Structures",
+          "Object Oriented Programming through C++",
+          "General English",
+          "Human Resource Management"
+        ],
+        "source": "https://mbuonline.asia/online-bca.html"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Problem Solving through Java",
+          "Software Engineering",
+          "Computer Networks",
+          "Cloud Computing",
+          "Artificial Intelligence",
+          "Internet of Things"
+        ],
+        "source": "https://mbuonline.asia/online-bca.html"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Data Warehousing and Data Mining",
+          "Fundamentals of Data Science",
+          "Artificial Intelligence",
+          "UNIX Shell Programming",
+          "Introduction to Virtual Reality",
+          "Introduction to Augmented Reality",
+          "Introduction to Digital Arts and Technology"
+        ],
+        "source": "https://mbuonline.asia/online-bca.html"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Internship",
+          "Discrete Mathematics for Computer Science",
+          "Advanced Computer Graphics",
+          "Data Analytics",
+          "User Experience/Interface (UX/UI) Design",
+          "Machine Learning",
+          "Software Testing and Automation",
+          "Personality Development"
+        ],
+        "source": "https://mbuonline.asia/online-bca.html"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Capstone Project"
+        ],
+        "source": "https://mbuonline.asia/online-bca.html"
+      }
+    ],
+    "learning": {
+      "text": "Teaching happens on the university's online platform, mainly through recorded lectures, with live sessions at weekends.",
+      "items": [
+        {
+          "text": "An online platform with AI-driven tools, recorded lectures and study material.",
+          "source": "https://mbuonline.asia/online-bca.html"
+        },
+        {
+          "text": "Live interactive sessions on weekends.",
+          "source": "https://mbuonline.asia/"
+        },
+        {
+          "text": "More than 400 hours of recorded video content.",
+          "source": "https://mbuonline.asia/"
+        }
+      ]
+    },
+    "examMode": {
+      "value": "Online continuous assessment plus one proctored online semester-end exam of 3 hours",
+      "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You would rather get AI, cloud, data science and AR/VR subjects in one set list than pick a track.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "Your weekdays are taken, but you can make live sessions at the weekend.",
+          "basis": "learning"
+        },
+        {
+          "text": "You like the idea of spending the whole last semester on one capstone project.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want to choose a named specialisation. Every student takes the same courses here.",
+          "basis": "structure"
+        },
+        {
+          "text": "You want pen-and-paper exams at a centre. The semester-end exam is online and proctored.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The course list points toward software development, web work, testing and junior data roles. An MCA is the usual next step for anyone who wants to keep studying.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Data analyst",
+        "UX/UI designer (junior)",
+        "Software tester"
+      ],
+      "support": [
+        {
+          "text": "Career counselling, listed among the student support services.",
+          "source": "https://mbuonline.asia/"
+        }
+      ],
+      "sources": [
+        "https://mbuonline.asia/online-bca.html"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Does the Mohan Babu University online BCA have specialisations?",
+        "a": "No. The current BCA syllabus sets one six-semester course list with no track choice, and AI, cloud and data science appear as subjects inside it.",
+        "source": "https://www.mbu.asia/wp-content/uploads/2025/05/CDOE-BCA-Course-Structure-Syllabi.pdf"
+      },
+      {
+        "q": "How are Mohan Babu University online BCA exams held?",
+        "a": "Online continuous assessment makes up 30% of the marks. The other 70% comes from one proctored online semester-end exam lasting 3 hours.",
+        "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+      },
+      {
+        "q": "How long can I take to finish the Mohan Babu University online BCA?",
+        "a": "The normal length is 3 years. The academic regulations let you take up to 6 years.",
+        "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+      },
+      {
+        "q": "Is there an internship in the Mohan Babu University online BCA?",
+        "a": "Yes. Semester 5 has a 2-credit internship, and semester 6 is an 8-credit Capstone Project.",
+        "source": "https://mbuonline.asia/online-bca.html"
+      }
+    ]
+  }
+}

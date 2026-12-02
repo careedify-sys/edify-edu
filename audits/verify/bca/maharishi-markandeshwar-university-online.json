@@ -1,0 +1,237 @@
+{
+  "id": "maharishi-markandeshwar-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://online.mmumullana.org/view-program/online-bachelor-of-computer-application",
+  "brochureUrl": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+  "blocked": [],
+  "fee": {
+    "printed": "Total Fee Rs. 1,08,000 (Indian Civilian)",
+    "variants": [
+      "Sem I to VI: Rs. 18,000 each",
+      "One time registration fee (non refundable) 500 INR",
+      "Brochure: Annual Fees Rs. 36,000",
+      "Foreign (SAARC) $300/sem, total $1,800; Foreign others $425/sem, total $2,550"
+    ],
+    "source": "https://online.mmumullana.org/view-program/online-bachelor-of-computer-application",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:4496 \"₹108K – ₹108K\"",
+    "verdict": "MATCH"
+  },
+  "duration": {
+    "value": "3 years for the BCA degree (6 semesters); 4 years (8 semesters) for BCA (Hons)",
+    "max": null,
+    "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "10+2 with at least five subjects, English compulsory, Mathematics passed at matriculation (10th) level; or a pass in a diploma in Commercial Practice",
+    "mathsRequired": true,
+    "minPercent": null,
+    "source": "https://online.mmumullana.org/view-program/online-bachelor-of-computer-application",
+    "accessed": "2026-12-02",
+    "note": "Maths is required at Class 10 level, not at 12th"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "Departmental electives: Elective I Software Project Management / E-Commerce / Software Quality & Testing; Elective II Computer Graphics / Data Warehousing & Data Mining / Compiler Construction; Elective III (Sem 6) Internet of Things / Cyber Security / Artificial Intelligence. Column split parsed from the PDF layout",
+    "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 8,
+    "credits": null,
+    "project": "Project I (Sem 4); Project-II (Sem 5); Project III or Industrial Project (Sem 6); research thesis (Sem 8, Hons)",
+    "internship": "6-week summer internship required for the certificate (after Sem 2) and diploma (after Sem 4) exits",
+    "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Programming in C",
+        "Computer Fundamentals & MS Office",
+        "Digital Electronics",
+        "Introduction to Information Technology",
+        "English",
+        "Universal Human Values",
+        "C Lab",
+        "MS Office Lab"
+      ],
+      "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Object Oriented Programming Using C++",
+        "Data Structure",
+        "System Analysis & Design",
+        "Hindi",
+        "Environment Studies",
+        "C++ Lab",
+        "Data Structure Lab",
+        "Seminar-I",
+        "Cultural/Sports/Health & Yoga"
+      ],
+      "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Database Management System",
+        "Web Designing Fundamentals",
+        "Computer System Architecture",
+        "Mathematical Foundation",
+        "Communication & Networking",
+        "DBMS Lab",
+        "Web Designing Lab",
+        "English Communication Lab",
+        "NSS/NCC"
+      ],
+      "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Java Programming",
+        "Open Source Programming",
+        "Operating System",
+        "Software Engineering",
+        "Disaster Management",
+        "Java Lab",
+        "Open Source Programming Lab",
+        "Indian Constitution",
+        "Project I"
+      ],
+      "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Python Programming",
+        "Mobile Application Development",
+        "Statistical Methods",
+        "Elective-I",
+        "Elective-II",
+        "Python Programming Lab",
+        "Mobile Application Development Lab",
+        "Project-II",
+        "Entrepreneurship Development & Management",
+        "Training viva-voce"
+      ],
+      "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "R Programming",
+        "Cloud Computing",
+        "Elective-III",
+        "R Programming Lab",
+        "Cloud Computing Lab",
+        "Project III",
+        "Cultural/Sports/Health & Yoga",
+        "OR Industrial Project"
+      ],
+      "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 7,
+      "subjects": [
+        "Research Methodology",
+        "Research Publication & Ethics",
+        "Departmental Elective (Research Based)",
+        "Synopsis Writing & Presentation",
+        "Seminar (Literature Review and Data Collection)"
+      ],
+      "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 8,
+      "subjects": [
+        "Research & Thesis Writing"
+      ],
+      "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live, interactive instructor-led sessions; regular webinars and live classes",
+      "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Pre-recorded audio-video lectures; e-content; discussion forum; assignments, quizzes and case studies",
+      "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Dedicated course mentor for each student",
+      "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "AI-powered online proctored, computer-based",
+    "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [
+    {
+      "claim": "Career assistance and exclusive virtual job fairs; professional mentorship; hand-holding by student relationship managers",
+      "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "otherClaims": [
+    {
+      "claim": "Multiple exit options: certificate after year 1, diploma after year 2, degree after year 3; Hons in year 4 with 7.53 CGPA up to Sem 6",
+      "source": "https://online.mmumullana.org/assets/pdf/bca.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "12364",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "1157",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": ""
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "specs",
+      "siteNow": "lib/data.ts:4495 [\"General Management\"]",
+      "official": "None (electives only)",
+      "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+    },
+    {
+      "field": "topCompanies",
+      "siteNow": "lib/data.ts:4500",
+      "official": "None named in text",
+      "source": "https://online.mmumullana.org/view-program/online-bachelor-of-computer-application"
+    }
+  ],
+  "questions": []
+}

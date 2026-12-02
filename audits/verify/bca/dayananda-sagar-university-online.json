@@ -1,0 +1,257 @@
+{
+  "id": "dayananda-sagar-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://dsuonline.com/online-bca/",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "INR 1,30,000 total programme fee for the complete 3-year degree",
+    "variants": [
+      "Semester-wise: Sem 1 ₹22,250 (processing ₹500 + exam ₹1,250 + tuition ₹20,500); Sem 2-5 ₹21,750 each (exam ₹1,250 + tuition ₹20,500); Sem 6 ₹20,750 (exam ₹1,250 + tuition ₹19,500)",
+      "Year-wise: Year 1 ₹44,000; Year 2 ₹43,500; Year 3 ₹42,500",
+      "One-time processing fee non-refundable",
+      "Application fee ₹1,000 one-time, non-refundable (admission step 3)",
+      "No Cost EMI calculator: ₹3,667/month on the ₹44,000 yearly fee over 12 months (indicative)"
+    ],
+    "source": "https://dsuonline.com/online-bca/",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:956 BCA.fees '₹1.3L'",
+    "verdict": "MATCH"
+  },
+  "duration": {
+    "value": "3 years, 6 semesters",
+    "max": null,
+    "source": "https://dsuonline.com/online-bca/",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "Pass in 10+2 or equivalent with minimum 45% aggregate (40% for SC/ST and OBC)",
+    "mathsRequired": false,
+    "minPercent": "45",
+    "source": "https://dsuonline.com/online-bca/",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Big Data Analytics",
+      "Blockchain Technologies",
+      "Full Stack Development",
+      "DevOps",
+      "Ethical Hacking",
+      "Mobile Programming",
+      "Database Administration",
+      "Advanced Database (NoSQL)",
+      "Internet of Things (IoT)",
+      "Game Programming"
+    ],
+    "general": false,
+    "source": "https://dsuonline.com/online-bca/",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": "CONFLICTING (decision: do not print): curriculum table 128, FAQ 102",
+    "project": "Sem 2 Mini Project on Web Programming; Sem 3 Term Paper; Sem 4 Mini Project; Sem 5 Project Stage I; Sem 6 Project Stage II",
+    "internship": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://dsuonline.com/online-bca/"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "credits": 24,
+      "subjects": [
+        "Mathematics-I",
+        "Fundamentals of Programming",
+        "Computer Organization",
+        "Web Programming",
+        "Accounting and Financial Management",
+        "English in Practice",
+        "Constitution of India and Professional Ethics",
+        "Programming Lab",
+        "Web Programming Lab"
+      ],
+      "source": "https://dsuonline.com/online-bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "credits": 23,
+      "subjects": [
+        "Mathematics-II",
+        "Object Oriented Programming using Java",
+        "Data Structures",
+        "Computer Architecture",
+        "Technical Communications",
+        "Environment and Public Health",
+        "OOP using Java Lab",
+        "Data Structures Lab",
+        "English Communication Lab",
+        "Mini Project on Web Programming"
+      ],
+      "source": "https://dsuonline.com/online-bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "credits": 26,
+      "subjects": [
+        "Software Engineering and Testing",
+        "Python Programming",
+        "Mathematics-III",
+        "Computer Networks",
+        "Analysis and Design of Algorithms",
+        "Operating Systems",
+        "Python Programming Lab",
+        "Operating Systems Lab",
+        "Analysis and Design of Algorithms Lab",
+        "Term Paper"
+      ],
+      "source": "https://dsuonline.com/online-bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "credits": 24,
+      "subjects": [
+        "Object-Oriented Analysis and Design",
+        "Web Technologies",
+        "Database Systems",
+        "Data Science with Python",
+        "Elective I",
+        "Liberal Studies I",
+        "Data Science with Python Lab",
+        "Database Systems Lab",
+        "Mini Project"
+      ],
+      "source": "https://dsuonline.com/online-bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "credits": 17,
+      "subjects": [
+        "Information and Network Security",
+        "Elective II",
+        "Elective III",
+        "Web Technologies Lab",
+        "Project Stage I",
+        "Liberal Studies II"
+      ],
+      "source": "https://dsuonline.com/online-bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "credits": 14,
+      "subjects": [
+        "Project Stage II",
+        "Elective IV",
+        "Elective V"
+      ],
+      "source": "https://dsuonline.com/online-bca/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live online sessions and recorded content",
+      "source": "https://dsuonline.com/online-bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Programme learning system: e-Tutorials, e-Content, web resources, assessment",
+      "source": "https://dsuonline.com/online-bca/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "Online examination",
+    "source": "https://dsuonline.com/online-bca/",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [
+    {
+      "claim": "Career path section lists 12 roles (e.g. Technical Support Engineer, Software Developer, Web Developer, Data Analyst) with hiring industries; no placement guarantee",
+      "source": "https://dsuonline.com/online-bca/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "otherClaims": [
+    {
+      "claim": "Dual specialisation: choose a Major and a Minor from 12 electives in one BCA",
+      "source": "https://dsuonline.com/online-bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "UGC-entitled; at par with on-campus degrees",
+      "source": "https://dsuonline.com/online-bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Students may pursue up to two ODL/Online programmes simultaneously (FAQ)",
+      "source": "https://dsuonline.com/online-bca/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11609",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "2167",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Register spells it 'Dayanand Sagar University'; the BCA-filtered CSV missed these rows, found in the full register"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "specs",
+      "siteNow": "lib/data.ts:955 'General Management'",
+      "official": "12 electives with dual specialisation",
+      "source": "https://dsuonline.com/online-bca/"
+    },
+    {
+      "field": "eligibility",
+      "siteNow": "lib/data.ts:912 'Graduation with 50% marks from recognized university' (top-level)",
+      "official": "10+2 with 45% (40% SC/ST/OBC)",
+      "source": "https://dsuonline.com/online-bca/"
+    },
+    {
+      "field": "roles",
+      "siteNow": "lib/data.ts:958 'Management Trainee', 'Business Analyst', 'Operations Executive'",
+      "official": "IT roles listed (Technical Support Engineer, IT Analyst, Software Developer, Web Developer, Data Analyst, etc.)",
+      "source": "https://dsuonline.com/online-bca/"
+    },
+    {
+      "field": "topCompanies",
+      "siteNow": "lib/data.ts:960 TCS, Infosys, Wipro, HDFC Bank",
+      "official": "NOT PUBLISHED (decision: drop the line)",
+      "source": "https://dsuonline.com/online-bca/"
+    },
+    {
+      "field": "internshipType",
+      "siteNow": "lib/data.ts:961 Industry project and virtual internship",
+      "official": "Projects printed (mini projects, term paper, Project Stage I-II); internship NOT PUBLISHED",
+      "source": "https://dsuonline.com/online-bca/"
+    }
+  ],
+  "questions": [],
+  "decisions": [
+    "Credits CONFLICTING (128 vs 102): do not print",
+    "Internship and employers NOT PUBLISHED: drop lines",
+    "FIX proposed: specs to 12 electives; roles to IT roles"
+  ]
+}

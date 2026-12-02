@@ -1,0 +1,281 @@
+{
+  "id": "vtu-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php",
+  "brochureUrl": null,
+  "otherPages": [
+    "https://onlinedegree.vtu.ac.in/online-bca-in-data-sciences.php"
+  ],
+  "blocked": [
+    {
+      "url": "https://onlinedegree.vtu.ac.in/robots.txt",
+      "why": "robots.txt returns HTTP 500 (checked twice). The two BCA pages were already fetched by Obscura --obey-robots before this was noticed; after that, no further pages, fee page or syllabus PDF (assets/pdf/Syllabus/BCA-in-Data-Analytics.pdf) were fetched from this host"
+    }
+  ],
+  "fee": {
+    "printed": "Total fee Payable (Indian Students): I Year Rs. 27,250/-; II Year Rs. 25,000/-; III Year Rs. 25,000/- (Undergraduate: BBA / BCA)",
+    "variants": [
+      "Registration 450/- (I Yr); Application 300/- (I Yr); Convocation 1500/- (I Yr); Academic fee 22,500/- each year; Exam Fee 1500/- each year; Marks Card Fee 1000/- each year"
+    ],
+    "source": "https://vtu.ac.in/wp-content/uploads/2023/08/Notification-2692.pdf",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:3149 BCA.fees '₹101K – ₹101K'; lib/data.ts:3103-3104 feeMin 60000 / feeMax 200000 (placeholder range)",
+    "verdict": "DIFFERS",
+    "date": "Notification Ref VTU/MYS/VTU-COE/2023-24/2692, dated 26 Aug 2023"
+  },
+  "duration": {
+    "value": "03 Years",
+    "max": null,
+    "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "Passed 10+2, or a Diploma of any stream, or any certificate equivalent to PUC",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [
+      "Data Analytics",
+      "Data Sciences"
+    ],
+    "general": false,
+    "note": "Two separate degrees: Bachelor of Computer Applications (Data Analytics) and Bachelor of Computer Applications (Data Science)",
+    "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Mini Project (Sem 5); Project Work (Sem 6)",
+    "internship": "Internship and Seminar (Sem 6)",
+    "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Foundation Mathematics - I",
+        "Fundamentals of Computers",
+        "Programming in C",
+        "Introduction to Operating system",
+        "Programming in C Lab",
+        "IT Lab"
+      ],
+      "specialisation": "both",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Data Structures using C++",
+        "Foundation Mathematics - II",
+        "Professional Communication and Ethics",
+        "Database Management System",
+        "Database Management System Lab",
+        "Data Structure Lab"
+      ],
+      "specialisation": "both",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Python Programming",
+        "Object Oriented Programming Using Java",
+        "Analysis & Design of Algorithm",
+        "Computer Networks",
+        "Python Lab",
+        "Java Lab"
+      ],
+      "specialisation": "both",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Web Programming",
+        "Introduction to Numpy and Pandas",
+        "Software Engineering",
+        "Introduction to Artificial Intelligence",
+        "Web Lab",
+        "Programming Lab Using Python - Numpy and Pandas"
+      ],
+      "specialisation": "Data Analytics",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Computer System & Network Security",
+        "Machine Learning",
+        "Introduction to Data Mining",
+        "Big Data Analytics",
+        "ML Lab",
+        "Mini Project"
+      ],
+      "specialisation": "Data Analytics",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Cloud Computing",
+        "Internship and Seminar",
+        "Project Work"
+      ],
+      "specialisation": "Data Analytics",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Web Programming",
+        "Introduction to Numpy and Pandas",
+        "Computer System & Network Security",
+        "Introduction to Artificial Intelligence",
+        "Web Lab",
+        "Programming Lab Using Python Numpy and Pandas"
+      ],
+      "specialisation": "Data Science",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-sciences.php",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Software Engineering",
+        ".Net Programming Using C#",
+        "Introduction to Machine Learning",
+        "Introduction to Data Mining",
+        ".Net Lab",
+        "Mini Project"
+      ],
+      "specialisation": "Data Science",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-sciences.php",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Big Data",
+        "Internship and Seminar",
+        "Project Work"
+      ],
+      "specialisation": "Data Science",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-sciences.php",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [],
+  "examMode": {
+    "value": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [
+    {
+      "claim": "Degree said to hold the same merit as a regular degree",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Footer links a 'How to Create a ABC ID' guide",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "12498",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS (DATA SCIENCES)"
+      },
+      {
+        "sr": "12499",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS (DATA ANALYTICS)"
+      },
+      {
+        "sr": "893",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS (DATA ANALYTICS)"
+      },
+      {
+        "sr": "894",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS (DATA SCIENCES)"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Register spells the name 'Visveswaraiah Technological University'; these rows are missing from the filtered deb-bca-2026-12-02.csv (filter miss), found in deb.csv"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "BCA.fees",
+      "siteNow": "lib/data.ts:3149 '₹101K – ₹101K'",
+      "official": "No fee printed on either BCA page read; source of ₹101K unknown",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+    },
+    {
+      "field": "BCA.roles",
+      "siteNow": "lib/data.ts:3151 Management Trainee, Business Analyst, Operations Executive",
+      "official": "Page describes data analyst roles; no management roles",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+    },
+    {
+      "field": "BCA.topCompanies",
+      "siteNow": "lib/data.ts:3153 TCS, Infosys, Wipro, HDFC Bank",
+      "official": "No employers named",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+    },
+    {
+      "field": "eligibility (record level)",
+      "siteNow": "lib/data.ts:3106 'Graduation with 50% marks'",
+      "official": "BCA: 10+2 / Diploma / PUC equivalent, no %",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+    }
+  ],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Fee",
+        "value": "Per-year totals Rs 27,250 / 25,000 / 25,000 (2023 notification); no course total",
+        "status": "FOUND (dated 2023)",
+        "source": "https://vtu.ac.in/wp-content/uploads/2023/08/Notification-2692.pdf",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Newer notice",
+        "value": "6 Nov 2026 notice 4474 is affiliated-college BBA/BCA registration fees, not online",
+        "status": "FOUND (not used)",
+        "source": "https://vtu.ac.in/en/2026/11/41984/",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "VTU BCA: no fee is printed on either BCA page and robots.txt on onlinedegree.vtu.ac.in returns 500, so the fee page was not fetched; where does our ₹101K come from? https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+    ]
+  }
+}

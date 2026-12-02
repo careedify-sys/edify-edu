@@ -1,0 +1,73 @@
+{
+  "id": "graphic-era-university-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://geuonline.com/bca/",
+  "brochureUrl": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf",
+  "blocked": [
+    { "url": "https://geuonline.com/tuition-fees", "why": "404" }
+  ],
+  "portalEvidence": "http://online.geu.ac.in/ returns 301 to https://geuonline.com/ (checked 2026-12-02); lib/data.ts:8585 notes geu.ac.in/quick-links/ugc links geuonline.com. The BCA page still carries website-template filler (New York address, hello@domain.com, a 'Kempbelle University' testimonial, dummy ESTU course codes in its curriculum tab); those parts were not used.",
+  "fee": {
+    "printed": "Per year (Years I, II, III each): Tuition 29000, Exam 1500, Online Course Material 2000, Total Per Year 32500 (currency not printed)",
+    "variants": [
+      "No programme total printed; no registration fee printed"
+    ],
+    "source": "https://geuonline.com/bca/",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:8621 BCA.fees '₹45K – ₹108K'; top-level feeMin 75000 / feeMax 180000 at :8589-8590. MAJOR: DO NOT CHANGE, list difference only",
+    "verdict": "DIFFERS"
+  },
+  "duration": { "value": "3 years (minimum)", "max": "6 years", "source": "https://geuonline.com/bca/", "accessed": "2026-12-02" },
+  "eligibility": { "value": "10+2 with mathematics, or equivalent examination in any stream, from a recognised board/university/council; no percentage printed", "mathsRequired": true, "minPercent": null, "source": "https://geuonline.com/bca/", "accessed": "2026-12-02" },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "No specialisation. Scheme (July 2024 onwards) has Discipline-Specific Elective choices: DSE-1 (Sem 2) Fundamentals of Python Programming / Discrete Mathematics / Cyber Security Essentials; DSE-2 (Sem 3) Foundations of AI / Fundamentals of IoT / Fundamentals of Cloud Computing / Operating System and Security; DSE-3 (Sem 4) Fundamentals of Data Analytics / Introduction to Soft Computing / Management Information Systems / Programming with 'R' / Virtualization and Cloud Computing; DSE-4 (Sem 5) Cloud based Application Development and Management / Introduction to Machine Learning / Cryptography / Object-Oriented Analysis and Design / Introduction to .NET Programming; DSE-5 (Sem 6) Computer Graphics / Software Testing and Quality Assurance / DevOps on Cloud / Introduction to Cyber Forensics / Ethics of AI",
+    "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Mini Project 1-3 (Sem 3, 4, 5; 1 credit each); Capstone Project (Sem 6, 6 credits)",
+    "internship": null,
+    "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf",
+    "note": "Semester credit totals printed: Sem 1 20, Sem 2 20, Sem 3 21, Sem 4 22, Sem 5 22, Sem 6 20 (no programme total printed; not summed). Scheme also has BCA (Honors) Sem 7-8. The BCA page itself says '40 total credits' beside a dummy curriculum table: ignored"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Computational Thinking and Fundamentals of IT", "Foundations of Computer Programming", "Mathematical Foundation of Computer Science", "Professional English Skills", "Open/General Elective 1 (Principles and Practices of Management / Introduction to Business Accounting / University-approved certification course)", "Computer Programming Laboratory", "Digital Productivity Tools for Modern Workplaces Lab", "Seminar 1", "Environmental Science (MNG)"], "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Introduction to Data Structures", "Introduction to Object-Oriented Programming", "Introduction to Operating Systems", "Probability and Statistics for Data Science", "DSE 1", "Data Structures Laboratory", "Object-Oriented Programming Laboratory", "General Proficiency", "Indian Constitution (audit)", "Indian Knowledge System (MNG)"], "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Web Application Development", "Introductions to Database Management Systems", "Digital Logic Design", "DSE 2", "Skills for Career Success 1", "UHV-II", "Database Management Systems Laboratory", "Web Application Development Laboratory", "Mini Project 1"], "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Algorithm Design and Analysis Essentials", "Introduction to Software Engineering", "Computer Organization", "Data Communications and Computer Networks", "DSE 3", "Skills for Career Success 2", "Algorithm Design and Analysis Essentials Laboratory", "Data Communications and Computer Networks Laboratory", "Mini Project 2", "General Proficiency"], "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Introduction to Java Programming", "Introduction to Data Mining", "Introduction to Microcontrollers", "Open/General Elective 2 (Fostering Social Responsibility and Community Engagement / Healthy living and fitness / University-approved course)", "DSE 4", "Skills for Career Success 3", "Data Mining Laboratory", "Java Programming Laboratory", "Mini Project 3"], "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Introduction to Mobile Application Development", "Operation Research", "Disaster Management", "DSE 5", "Mobile Application Development Laboratory", "Capstone Project", "General Proficiency"], "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf", "accessed": "2026-12-02" }
+  ],
+  "learning": [
+    { "claim": "E-learning platform: login credentials on admission, video sessions, e-books, announcements, quizzes; personal counselling sessions", "source": "https://geuonline.com/bca/", "accessed": "2026-12-02" }
+  ],
+  "examMode": { "value": null, "source": null, "accessed": "2026-12-02" },
+  "careerSupport": [],
+  "otherClaims": [
+    { "claim": "Page says Graphic Era is the first and only university in Uttarakhand approved by UGC for online education (university's claim)", "source": "https://geuonline.com/bca/", "accessed": "2026-12-02" }
+  ],
+  "deb": {
+    "rows": [
+      { "sr": "11318", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS (Graphic Era)" },
+      { "sr": "3683", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS (Graphic Era)" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Register name 'Graphic Era', Deemed University, Uttarakhand"
+  },
+  "conflictsWithOurSite": [
+    { "field": "fee (MAJOR: list only)", "siteNow": "lib/data.ts:8621 '₹45K – ₹108K' (identical to Jamia Hamdard :8232)", "official": "Total Per Year 32500 (tuition 29000 + exam 1500 + course material 2000), Years I-III; no programme total", "source": "https://geuonline.com/bca/" },
+    { "field": "specs", "siteNow": "lib/data.ts:8620 ['Data Science','Web Development','Cloud Computing','Cybersecurity','AI & ML','Mobile Development'] (identical to Jamia Hamdard :8231)", "official": "no specialisation; DSE elective choices each semester", "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf" },
+    { "field": "eligibility (top-level)", "siteNow": "lib/data.ts:8592 'A person with 10+2+3 or its equivalent examination in any stream'", "official": "10+2 with mathematics or equivalent in any stream", "source": "https://geuonline.com/bca/" },
+    { "field": "examMode", "siteNow": "lib/data.ts:8578 'Online'", "official": "not stated on the BCA page", "source": "https://geuonline.com/bca/" },
+    { "field": "internshipType / topCompanies", "siteNow": "lib/data.ts:8626 'Project-based'; :8624 TCS, Wipro, HCL, Infosys, Tech Mahindra", "official": "Mini Projects 1-3 and a 6-credit Capstone Project; no employers named", "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf" }
+  ],
+  "questions": [
+    "Graphic Era BCA (major, your fee): geuonline.com prints Total Per Year 32500 (Years I-III) and no programme total; our '₹45K-₹108K' and 6 specs are the same placeholder as Jamia Hamdard. Replace with the per-year figure and drop the specs? https://geuonline.com/bca/",
+    "Graphic Era BCA: exam mode not stated on the BCA page; our site says Online. Confirm? https://geuonline.com/bca/"
+  ]
+}

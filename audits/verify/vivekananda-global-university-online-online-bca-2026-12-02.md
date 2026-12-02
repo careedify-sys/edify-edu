@@ -1,0 +1,46 @@
+# Verify: vivekananda-global-university-online (Vivekananda Global University (VGU), CDOE), online BCA
+
+**Scope:** online BCA only · **Checked:** 2026-12-02 · **Checker:** fact-checker (BCA chunk b02)
+**Site record:** `lib/data.ts:4611-4713` (BCA block `:4680-4689`); `data/university-profiles/vivekananda-global-university-online.json:274`. **Hub:** https://edifyedu.in/universities/vivekananda-global-university-online/bca (not fetched today; site values read from the files).
+**Official sources read today:** The online portal (https://onlinevgu.com/programs/online-bca and https://onlinevgu.com/bca.php) refused connections all day (curl, WebFetch: connection refused / timeout), so it was not read. Read instead: the CDOE page on vgu.ac.in https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education, and the OL BCA Programme Guide (Programme Project Report) from VGU's CDOE mandatory disclosure https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf, which is dated for the session beginning January 2023.
+**Regulator:** UGC-DEB register, full copy fetched 2026-12-02 (https://deb.ugc.ac.in/Home/HEI_Prog_List). NAAC and NIRF not checked (NAAC comes from Supabase; nirfindia.org blocked).
+**Verdicts:** MATCH / DIFFERS (= FIX) / MISSING ON OUR SITE / UNCLEAR. Every UNCLEAR row is also a line in audits/QUESTIONS-FOR-RISHI.md.
+
+| # | Fact | Official source says (quotes 15 words or fewer) | Source URL | Checked | Status | Site now (file:line) | Verdict |
+|---|---|---|---|---|---|---|---|
+| 1 | Official online BCA page | onlinevgu.com unreachable today. vgu.ac.in CDOE page lists "Online BCA" and links onlinevgu.com/bca.php | https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education | 2026-12-02 | BLOCKED (portal unreachable) | `:4615` officialUrl https://onlinevgu.com; profile pageUrl onlinevgu.com/programs/online-bca | UNCLEAR (portal not readable today) |
+| 2 | Fee | CDOE page card: Online BCA, 3 Years, "₹44,000 /year". No total printed. (2023 Programme Guide: 38,000 a year, superseded) | https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education ; https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf | 2026-12-02 | FOUND | `:4682` fees "₹132K – ₹132K" | DIFFERS (Rs 1,32,000 is not printed; it is 3 x Rs 44,000) |
+| 3 | Other fees | 2023 Programme Guide: registration Rs 1,000 non-refundable; specialisation change 1,000; validity extension (1 year) 10,000; degree application 3,000 | https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf | 2026-12-02 | FOUND (dated 2023) | Not shown | MISSING ON OUR SITE |
+| 4 | Duration | 3 years (CDOE card). Programme Guide: maximum duration 6 years; 138 credits | https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education ; https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf | 2026-12-02 | FOUND | `:4683` "3 Years" | MATCH |
+| 5 | Eligibility | Programme Guide: 12th or equivalent in any stream, or a 3-year polytechnic diploma. No percentage | https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf | 2026-12-02 | FOUND | Hub: none; profile "10+2 pass in any stream" | MISSING ON OUR SITE (hub); MATCH (profile) |
+| 6 | Specialisations | CDOE card today: "AI, Cloud, Blockchain". 2023 Programme Guide: General plus electives tracks UX, Data Science, Cloud Technology and Information Security, Block-chain Technology, Artificial Intelligence | https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education ; https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf | 2026-12-02 | FOUND (current list not readable on the portal) | `:4681` specs ["General", "UX Design", "Data Science", "Cloud Technology and Information Security"] | UNCLEAR (AI and Blockchain missing from ours; UX and Data Science not on today's card) |
+| 7 | Curriculum | 2023 Programme Guide prints a 6-semester structure, 138 credits (see JSON). Not confirmed as current | https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf | 2026-12-02 | FOUND (dated 2023) | Not shown | MISSING ON OUR SITE |
+| 8 | Learning method | CDOE page: self-paced learning with live webinars, recorded sessions, e-books, quizzes and assignments; LMS. Guide: SLM e-content plus synchronous live interactive sessions | https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education ; https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf | 2026-12-02 | FOUND | Not shown | MISSING ON OUR SITE |
+| 9 | Exam mode | Programme Guide: term-end exams held with proctored examination tool technology (online proctored platform) | https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf | 2026-12-02 | FOUND (dated 2023) | `:4625` examMode "Online" | MATCH |
+| 10 | Employers named | CDOE page names no BCA employers (the vgu.ac.in header lists campus recruiters) | https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education | 2026-12-02 | NOT FOUND | `:4686` topCompanies TCS, Infosys, Wipro, HDFC Bank | DIFFERS (no source) |
+| 11 | UGC-DEB 2026-27 | Row 11732: 2026-27, July, Online(OL), Vivekananda Global University, BACHELOR OF COMPUTER APPLICATION. Also ODL row 12752. 2025-26: row 1044 Online(OL), row 1253 ODL | https://deb.ugc.ac.in/Home/HEI_Prog_List | 2026-12-02 | FOUND | approvals | MATCH |
+
+**Counts:** DIFFERS 2 · MATCH 3 · MISSING 4 · UNCLEAR 2
+
+## Notes
+- VGU also runs an ODL BCA (Rs 64,000 total on the same CDOE page); do not mix the two.
+- The onlinevgu.com outage was a network refusal, not a bot check. Re-read the portal before writing VGU fee or specialisation copy.
+
+## Questions
+- VGU online BCA portal: onlinevgu.com (our officialUrl) refused every connection on 2 Dec, so the BCA page (https://onlinevgu.com/programs/online-bca) could not be read; facts here come from vgu.ac.in and a January 2023 programme guide. Can you open the portal in a browser and confirm the current BCA fee and specialisations?
+- VGU online BCA specialisations: today's CDOE card says "AI, Cloud, Blockchain" (https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education) but we list General, UX Design, Data Science, Cloud Technology and Information Security, and onlinevgu.com was unreachable to confirm. Which list is current?
+- VGU online BCA fee: the CDOE card prints "₹44,000 /year" and no total (https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education). Our hub shows "₹132K", a total we worked out. Show the yearly figure instead?
+
+## Resolution (2 Dec)
+
+Method: robots-obeying Playwright render or plain GET. robots.txt was checked for both `*` and ClaudeBot before each host. No bot check, login or lead form was touched.
+
+| # | Fact | Resolved value (as printed; quotes 15 words or fewer) | Source URL | Checked | Status | Site now (file:line) | Verdict |
+|---|---|---|---|---|---|---|---|
+| R1 | Online portal | onlinevgu.com refused the connection again (curl timeout; WebFetch ECONNREFUSED 13.233.17.73:443). Its robots.txt is unreachable, so the host is treated as disallowed | https://onlinevgu.com/programs/online-bca | 2026-12-02 | BLOCKED | officialUrl onlinevgu.com | n/a |
+| R2 | Fee | VGU main-site CDOE card (2026 page): Online BCA, 3 Years, "₹44,000 /year". No total printed | https://vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education | 2026-12-02 | FOUND | `lib/data.ts:4682` "₹132K – ₹132K" | FIX (show ₹44,000 a year as printed; ₹132K is a derived total) |
+| R3 | Specialisations | Same card: "AI, Cloud, Blockchain". Decision: the current card beats the January 2023 programme guide list | https://vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education | 2026-12-02 | FOUND | `:4681` General, UX Design, Data Science, Cloud Technology and Information Security | FIX (use AI, Cloud, Blockchain as printed) |
+| R4 | Eligibility | Only the Jan 2023 OL programme guide prints it: 12th or equivalent in any stream, or a 3-year polytechnic diploma. No newer official page prints eligibility | https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf | 2026-12-02 | FOUND (dated 2023) | profile "10+2 pass in any stream" | MATCH |
+| R5 | Exam mode | Only the Jan 2023 guide states it: term-end exams on an online proctored platform. The 2025-26 OL CIQA report PDF is a scanned image with no text | https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf | 2026-12-02 | FOUND (dated 2023) | `:4625` "Online" | MATCH |
+
+The Questions above are closed by this resolution (Rishi rule, 2 Dec: no rows in QUESTIONS-FOR-RISHI.md).

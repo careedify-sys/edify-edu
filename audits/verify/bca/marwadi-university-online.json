@@ -1,0 +1,196 @@
+{
+  "id": "marwadi-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/",
+  "brochureUrl": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf",
+  "blocked": [],
+  "fee": {
+    "printed": "One Time Program Fees INR 79,000 (Indian students)",
+    "variants": [
+      "Semester Wise INR 15,000",
+      "Brochure exam fee 2,500 (India) / 3,000 (SAARC); one-time fee includes examination fees",
+      "SAARC: 17,000 per semester / 91,000 one time",
+      "International: USD 500 per semester"
+    ],
+    "source": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:3860 \"₹79,000\"",
+    "verdict": "MATCH"
+  },
+  "duration": {
+    "value": "3 Years (6 Semesters)",
+    "max": null,
+    "source": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "Passed 12th Standard (10+2 pattern) from a recognised education board",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "Electives: Sem 5 Data Visualization / ASP .NET; Sem 6 Elective-1 Machine Learning / Computer Graphics; Elective-2 Cloud Computing Fundamentals / Cyber Security Fundamentals",
+    "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "creditsPerSemester": [
+      20,
+      20,
+      21,
+      18,
+      22,
+      20
+    ],
+    "project": "Mini Project-4 (Python) Sem 5; Mini Project-5 (PHP) Sem 6",
+    "internship": "Summer Internship Project-1 (Sem 3); Summer Internship Project-2 (Sem 5)",
+    "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Mathematics - 1",
+        "Architectural Organisation of Computers",
+        "Programming Practices - 1 (Basic of C)",
+        "Basic of Web Development",
+        "Environmental Science",
+        "Entrepreneurship"
+      ],
+      "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Mathematics - 2 (Computer Oriented Numerical Methods)",
+        "Analysis and Design of Systems",
+        "Programming Practices - 2 (Advanced C)",
+        "Introduction to DBMS",
+        "Communication Skills",
+        "Basics of Accounting"
+      ],
+      "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Database Management System - 2",
+        "Data Structure using C",
+        "ERP / Management Information System (MIS)",
+        "Summer Internship Project - 1",
+        "Life Skill - 1 (Universal Human Values)",
+        "Programming in JAVA"
+      ],
+      "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Operating Systems",
+        "Computer Networks",
+        "R Programming & Programming in C# & .Net",
+        "Life Skill - 2 (Professional Skills)",
+        "Python Programming"
+      ],
+      "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Software Engineering",
+        "Information Security",
+        "Web Application Development using PHP",
+        "Mini Project - 4 (Python)",
+        "Summer Internship Project - 2",
+        "Data Mining",
+        "Elective: Data Visualization / ASP .NET"
+      ],
+      "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Software Testing",
+        "Mobile Computing",
+        "Mini Project - 5 (PHP)",
+        "Web Application Development using Laravel",
+        "Elective-1: Machine Learning / Computer Graphics",
+        "Elective-2: Cloud Computing Fundamentals / Cyber Security Fundamentals"
+      ],
+      "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "100% online; lifetime access to content; self-paced",
+      "source": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Course material accessed via LMS after admission",
+      "source": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "Internal assignments + online exams",
+    "source": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [
+    {
+      "claim": "Placement support: upskilling and certification, employability skill assessment, industry interaction, access to the university placement portal, placement drives and job fairs",
+      "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "otherClaims": [
+    {
+      "claim": "English is the medium of instruction and examinations",
+      "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11475",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "2818",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": ""
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "topCompanies",
+      "siteNow": "lib/data.ts:3864",
+      "official": "Logos only; none named in text",
+      "source": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/"
+    }
+  ],
+  "questions": []
+}

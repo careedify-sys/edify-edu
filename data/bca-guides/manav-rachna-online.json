@@ -1,0 +1,227 @@
+{
+  "id": "manav-rachna-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/manav-rachna-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Manav Rachna teaches its online BCA over six semesters. Everyone takes a shared core of programming, maths and systems subjects, and from semester 2 each semester also has elective choices. You do internships in semesters 3 and 5, and semester 6 ends with a major project.",
+      "sources": [
+        "https://manavrachnaonline.com/online-bca/"
+      ]
+    },
+    "structure": {
+      "text": "Core subjects and the elective options for each semester are listed below.",
+      "items": [
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://manavrachnaonline.com/online-bca/"
+        },
+        {
+          "label": "Internships",
+          "value": "Internship in semester 3 and Summer Internship in semester 5",
+          "source": "https://manavrachnaonline.com/online-bca/"
+        },
+        {
+          "label": "Projects",
+          "value": "Minor Project-I in semester 3 and Major Project in semester 6",
+          "source": "https://manavrachnaonline.com/online-bca/"
+        }
+      ],
+      "sources": [
+        "https://manavrachnaonline.com/online-bca/"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Elements of Mathematics",
+          "Introduction to IT & Programming in C",
+          "Web Technologies",
+          "Database Management System",
+          "Indian Knowledge System",
+          "Placement Competency Enhancement - I",
+          "Introduction to Sustainable Development Goals"
+        ],
+        "source": "https://manavrachnaonline.com/online-bca/"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Mathematical Foundation of Computer Science",
+          "Data Structures using C",
+          "Object Oriented Programming using Java",
+          "Environmental Studies",
+          "Digital Editing & Motion Graphics",
+          "Elective: Information Security Fundamentals and Ethical Hacking / Cloud Fundamentals / Statistics for Machine Learning"
+        ],
+        "source": "https://manavrachnaonline.com/online-bca/"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Digital Logic and Computer System Architecture",
+          "Python Programming",
+          "Software Engineering",
+          "Minor Project-I",
+          "Internship",
+          "Universal Human Values",
+          "Foreign Language-I (German)",
+          "Research Innovation Catalyst I",
+          "Placement Competency Enhancement - III",
+          "Elective: Cloud Based AI Solutions / Network Monitoring, Assessment, Troubleshooting and Risk Management / Programming for Data Science"
+        ],
+        "source": "https://manavrachnaonline.com/online-bca/"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Numerical Analysis and Statistical Techniques",
+          "Operating System",
+          "Foreign Language",
+          "Research Innovation Catalyst II",
+          "Placement Competency Enhancement - IV",
+          "Sports & Yoga",
+          "Elective: Introduction to Data Science / Fundamental of AI & ML / Introduction to Cyber Security, Cyber laws & Act",
+          "Elective: Cloud Based ML Solutions / Cyber Security Framework and digital forensics / Data Management Techniques"
+        ],
+        "source": "https://manavrachnaonline.com/online-bca/"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Computer Networks",
+          "Computer Graphics",
+          "Research Innovation Catalyst III",
+          "Summer Internship",
+          "Elective: Data Visualization using Python / Introduction to Block Chain / Full Stack Development",
+          "Elective: Data Warehousing & Data Mining / Fundamentals of Open-Source Software / System Programming",
+          "Elective: Advanced Cloud Based ML Solutions / Security of Cloud-based platforms / Visual Statistics and Model Building"
+        ],
+        "source": "https://manavrachnaonline.com/online-bca/"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Major Project",
+          "Elective: Cloud Computing / Soft Computing",
+          "Elective: Mobile Application Development / Advanced Web Technologies",
+          "Elective: Digital Image Processing / Mobile Computing / Ethical Hacking"
+        ],
+        "source": "https://manavrachnaonline.com/online-bca/"
+      }
+    ],
+    "learning": {
+      "text": "Lectures are both live and recorded.",
+      "items": [
+        {
+          "text": "Live and recorded lectures, with live classes on Friday and Saturday.",
+          "source": "https://manavrachnaonline.com/online-bca/"
+        },
+        {
+          "text": "LMS access at any hour, with digital content on the Swayam platform.",
+          "source": "https://manavrachnaonline.com/online-bca/"
+        },
+        {
+          "text": "Free access to LinkedIn Learning, e-books and an e-library.",
+          "source": "https://manavrachnaonline.com/wp-content/uploads/2026/04/Online-BCA-Brochure_JULY-26-27.pdf"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Cyber Security",
+        "specSlug": "cyber-security",
+        "text": null,
+        "source": "https://manavrachnaonline.com/online-bca/"
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://manavrachnaonline.com/online-bca/"
+      },
+      {
+        "name": "Data Science and Big Data Analytics",
+        "specSlug": "data-science-and-big-data-analytics",
+        "text": null,
+        "source": "https://manavrachnaonline.com/online-bca/"
+      },
+      {
+        "name": "General",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://manavrachnaonline.com/wp-content/uploads/2026/04/Online-BCA-Brochure_JULY-26-27.pdf"
+      }
+    ],
+    "eligibility": {
+      "text": "Indian students need a pass in 10+2 from a recognised board. International applicants need a qualification equivalent to 10+2 and an equivalence certificate from the AIU.",
+      "source": "https://manavrachnaonline.com/online-bca/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Fridays and Saturdays work for you. That is when the live classes run.",
+          "basis": "learning"
+        },
+        {
+          "text": "You want internship experience in semesters 3 and 5 as part of the degree.",
+          "basis": "structure"
+        },
+        {
+          "text": "Cyber security, AI and ML, or data science is the area you want to focus on.",
+          "basis": "specialisations"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a purely taught degree. Two internships and two projects are built in.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Software, web, network and security jobs at entry level are typical targets after a BCA, and an MCA is a further option.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Network administrator",
+        "Cybersecurity analyst",
+        "IT support specialist"
+      ],
+      "support": [
+        {
+          "text": "Resume building, mock interviews and aptitude training.",
+          "source": "https://manavrachnaonline.com/online-bca/"
+        },
+        {
+          "text": "Help with training and internships.",
+          "source": "https://manavrachnaonline.com/online-bca/"
+        }
+      ],
+      "sources": [
+        "https://manavrachnaonline.com/online-bca/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Which specialisations does the Manav Rachna online BCA offer?",
+        "a": "Three on the BCA page: Cyber Security, Artificial Intelligence and Machine Learning, and Data Science and Big Data Analytics. The brochure adds a General option.",
+        "source": "https://manavrachnaonline.com/online-bca/"
+      },
+      {
+        "q": "When are the Manav Rachna online BCA live classes?",
+        "a": "On Friday and Saturday, according to the BCA page. Recorded lectures are there as well.",
+        "source": "https://manavrachnaonline.com/online-bca/"
+      },
+      {
+        "q": "Does the Manav Rachna online BCA include internships?",
+        "a": "Yes, two. Semester 3 has an internship and a minor project, semester 5 a summer internship, and semester 6 the major project.",
+        "source": "https://manavrachnaonline.com/online-bca/"
+      }
+    ]
+  }
+}

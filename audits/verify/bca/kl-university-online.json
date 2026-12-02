@@ -1,0 +1,73 @@
+{
+  "id": "kl-university-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://kluonline.edu.in/online-bachelor-computer-applications",
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://kluonline.edu.in/assets/pdfs/Prospectus_2026_27.pdf", "why": "Downloaded (31 MB) but image-only; no extractable text. Not OCRed" }
+  ],
+  "fee": {
+    "printed": "BBA & BCA, UG, 6 sems: Total Fee 91,500/- (app fee 500, admission 1,000, tuition 78,000, exam 3,000, LMS 9,000 printed as columns)",
+    "variants": [
+      "50% Off row for KL students, staff, alumni, their family members, and SC & ST students: Total Fee 52,500/- (tuition 39,000)"
+    ],
+    "source": "https://kluonline.edu.in/fee-structure",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:2943 BCA.fees '₹79K – ₹79K'; no programFees.bca",
+    "verdict": "DIFFERS"
+  },
+  "duration": { "value": "3 years, 6 semesters", "max": null, "source": "https://kluonline.edu.in/online-bachelor-computer-applications", "accessed": "2026-12-02" },
+  "eligibility": { "value": "Completed +2 or equivalent (no percentage printed)", "mathsRequired": null, "minPercent": null, "source": "https://kluonline.edu.in/online-bachelor-computer-applications", "accessed": "2026-12-02" },
+  "specialisations": {
+    "list": ["Cloud Technology & Information Security", "Data Science", "Artificial Intelligence", "Internet of Things"],
+    "general": false,
+    "note": "Listed as professional elective baskets (5 courses each), taken as Professional Electives 1-5 across Sem 3-6. Open electives: Disaster Management, Robotics, Operations Research, E-Commerce, Organization Management, Paradigms in Management Thought",
+    "source": "https://kluonline.edu.in/online-bachelor-computer-applications",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Term Paper (Sem 4); Major Project (Sem 6)",
+    "internship": "Internship-1 (Sem 3); Internship-2 (Sem 5)",
+    "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Integrated Professional English", "Mathematics for Computer Science", "Problem Solving through Programming", "Computer Organization & Architecture", "Ecology & Environment", "Essentials of Information Technology"], "source": "https://kluonline.edu.in/online-bachelor-computer-applications", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["English Proficiency", "Operating System", "Data Structures", "Object Oriented Programming through Java", "Mobile Application Development", "Web and Social Media Technologies"], "source": "https://kluonline.edu.in/online-bachelor-computer-applications", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Software Engineering", "Database Management Systems", "Computer Networks", "Web Development using Python", "Design Thinking & Innovation", "Internship-1", "Professional Elective 1", "Open Elective 1"], "source": "https://kluonline.edu.in/online-bachelor-computer-applications", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Essential Skills for Employability", "Universal Human Values & Professional Ethics", "Java Full Stack Development", "Object Oriented Analysis & Design", "Professional Elective 2", "Open Elective 2", "Term Paper"], "source": "https://kluonline.edu.in/online-bachelor-computer-applications", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Foreign Language", "Corporate Readiness Skills", "Internship-2", "Professional Elective 3", "Open Elective 3"], "source": "https://kluonline.edu.in/online-bachelor-computer-applications", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Major Project", "Professional Elective 4", "Professional Elective 5", "MOOCS Certification 1", "MOOCS Certification 2"], "source": "https://kluonline.edu.in/online-bachelor-computer-applications", "accessed": "2026-12-02" }
+  ],
+  "learning": [
+    { "claim": "Live classes during weekends; repeated access to course material", "source": "https://kluonline.edu.in/online-bachelor-computer-applications", "accessed": "2026-12-02" },
+    { "claim": "Onboarding session, academic calendar, weekly schedule of learning, LMS (KL-Shiksak), faculty and mentor connect", "source": "https://kluonline.edu.in/online-bachelor-computer-applications", "accessed": "2026-12-02" }
+  ],
+  "examMode": { "value": null, "source": null, "accessed": "2026-12-02", "note": "Mode not stated. Pattern page: 30 marks formative (assignment, quiz, lab) and 70 marks summative end-semester exam (https://kluonline.edu.in/examination-pattern)" },
+  "careerSupport": [
+    { "claim": "Examination review and preparation guidance; faculty and mentor connect (no placement service stated)", "source": "https://kluonline.edu.in/online-bachelor-computer-applications", "accessed": "2026-12-02" }
+  ],
+  "otherClaims": [
+    { "claim": "Key highlight: Dual Degree (no detail printed)", "source": "https://kluonline.edu.in/online-bachelor-computer-applications", "accessed": "2026-12-02" },
+    { "claim": "Two MOOC certifications are part of Sem 6", "source": "https://kluonline.edu.in/online-bachelor-computer-applications", "accessed": "2026-12-02" }
+  ],
+  "deb": {
+    "rows": [
+      { "sr": "12287", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" },
+      { "sr": "3382", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Register name Koneru Lakshmaiah Education Foundation"
+  },
+  "conflictsWithOurSite": [
+    { "field": "BCA.fees", "siteNow": "lib/data.ts:2943 '₹79K – ₹79K'", "official": "Total Fee 91,500/-; 50% concession row 52,500/-. MAJOR: list only", "source": "https://kluonline.edu.in/fee-structure" },
+    { "field": "BCA.topCompanies", "siteNow": "lib/data.ts:2947 Google, Microsoft, Amazon, IBM, Deloitte, TCS, Infosys", "official": "BCA page names no employers and no placement service", "source": "https://kluonline.edu.in/online-bachelor-computer-applications" },
+    { "field": "eligibility (record level)", "siteNow": "lib/data.ts:2901 'Graduation in any discipline'", "official": "BCA: +2 or equivalent", "source": "https://kluonline.edu.in/online-bachelor-computer-applications" },
+    { "field": "examMode", "siteNow": "lib/data.ts:2894 'Online'", "official": "Not stated on BCA or exam-pattern page", "source": "https://kluonline.edu.in/examination-pattern" }
+  ],
+  "questions": [
+    "KL BCA fee: our hub shows ₹79K; the fee-structure page prints Total Fee 91,500/- (52,500/- for the 50% concession group). MAJOR, Rishi's call. https://kluonline.edu.in/fee-structure"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "uttaranchal-university-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://www.onlineuu.in/bca.php",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "Total Program Fee: INR 1,20,000 / INR 1,08,000 (after Early Bird scholarship)",
+    "variants": [
+      "One Time Fee: INR 1,14,000 / INR 1,02,000 (scholarship + 6,000 additional concession)",
+      "Annual Fee: INR 38,000 / INR 34,000 (scholarship + 2,000 additional concession)",
+      "Semester Fee: INR 20,000 / INR 18,000",
+      "No-Cost EMI starting at INR 2,417",
+      "Fees include examination fee Rs. 2500 per semester"
+    ],
+    "source": "https://www.onlineuu.in/bca.php",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:4909 \"₹1,08,000–₹1,20,000\"; :4815 bca {108000, 120000}",
+    "verdict": "MATCH",
+    "note": "DO NOT CHANGE: major university, list differences only"
+  },
+  "duration": {
+    "value": "3 Years (6 semesters)",
+    "max": null,
+    "source": "https://www.onlineuu.in/bca.php",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "10+2 pass from a recognised board",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://www.onlineuu.in/bca.php",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://www.onlineuu.in/bca.php",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 120,
+    "project": "Project-I (Sem 5, 8 credits); Project-II (Sem 6, 8 credits)",
+    "internship": null,
+    "source": "https://www.onlineuu.in/bca.php"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Introduction to Informative Technology",
+        "Digital Computer Fundamentals",
+        "Mathematics",
+        "Communicative English",
+        "Programming in C"
+      ],
+      "source": "https://www.onlineuu.in/bca.php",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Discrete Mathematics",
+        "Accounting and Financial Management",
+        "Data Structure Using 'C'",
+        "Core JAVA",
+        "Environmental Studies"
+      ],
+      "source": "https://www.onlineuu.in/bca.php",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Management Information Systems",
+        "Numerical Analysis",
+        "Operating Systems",
+        "Computer Organization and Architecture",
+        "Object-Oriented Programming in C++"
+      ],
+      "source": "https://www.onlineuu.in/bca.php",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "PC Applications and Internet Technology",
+        "Database Management Systems",
+        "Computer Networking",
+        "Software Engineering",
+        "Programming in Python"
+      ],
+      "source": "https://www.onlineuu.in/bca.php",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Analysis and Design of Algorithms",
+        "Computer Graphics",
+        ".NET Technology",
+        "Linux Administration",
+        "Project-I"
+      ],
+      "source": "https://www.onlineuu.in/bca.php",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "IOT Based Application",
+        "Web Development Using PHP",
+        "Business Intelligence",
+        "Project-II"
+      ],
+      "source": "https://www.onlineuu.in/bca.php",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live + recorded model; 60+ live sessions; 120+ TA sessions; 30+ case studies and projects",
+      "source": "https://www.onlineuu.in/bca.php",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Integrated LMS and e-library; dedicated mentor per student",
+      "source": "https://www.onlineuu.in/bca.php",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "Online proctored",
+    "source": "https://www.onlineuu.in/faqs.php",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [
+    {
+      "claim": "Complete placement assistance; career assistance and exclusive virtual job fairs",
+      "source": "https://www.onlineuu.in/bca.php",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "otherClaims": [
+    {
+      "claim": "Additional free Infosys certification course (FAQ highlights)",
+      "source": "https://www.onlineuu.in/faqs.php",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11368",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "7367",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": ""
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "topCompanies",
+      "siteNow": "lib/data.ts:4913",
+      "official": "Logos only; none named in text",
+      "source": "https://www.onlineuu.in/bca.php"
+    }
+  ],
+  "questions": []
+}

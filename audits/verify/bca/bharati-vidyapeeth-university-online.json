@@ -1,0 +1,267 @@
+{
+  "id": "bharati-vidyapeeth-university-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://bharatividyapeethonline.com/courses/bca/",
+  "brochureUrl": null,
+  "blocked": [
+    {
+      "url": "https://bharatividyapeethonline.com/courses/bca/ (Download Brochure / detailed syllabus links)",
+      "why": "Brochure has no visible URL; syllabus PDFs are SharePoint links, not read"
+    }
+  ],
+  "fee": {
+    "printed": "Program fee (3 years, tuition + exam) ₹129,000; price field ₹129,000.00",
+    "variants": [
+      "Honours (4 years, tuition + exam) ₹172,000",
+      "Registration fee ₹1,000",
+      "Admission fee ₹1,000",
+      "Backlog exam fee ₹400 per subject",
+      "A 'Non-refundable fee' note appears under the table without saying which items"
+    ],
+    "source": "https://bharatividyapeethonline.com/courses/bca/",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:5847 BCA.fees '₹1,29,000' (founder-confirmed 2026-08-23 per :5845); feeMin 129000 at :5789. MAJOR: DO NOT CHANGE, list difference only",
+    "verdict": "MATCH"
+  },
+  "duration": {
+    "value": "36 months (3-year degree); Honours adds 12 months (4 years)",
+    "max": "4-year programme to be completed within 7 years",
+    "source": "https://bharatividyapeethonline.com/courses/bca/",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "10+2 in any stream or equivalent from a recognised board",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://bharatividyapeethonline.com/courses/bca/",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [
+      "Data Analysis",
+      "Information Security",
+      "Data Science",
+      "Information Systems"
+    ],
+    "general": false,
+    "note": "Elective I (Sem 5) and Elective II (Sem 6) listed without named options",
+    "source": "https://bharatividyapeethonline.com/courses/bca/",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Minor Project I inside the Sem 4 lab course; Project (community or software based, 4 credits) in Sem 7 (Honours); page says '2 Projects' in total",
+    "internship": "Internship Project (5 credits) and Research Publication (2 credits) in Sem 8 (Honours)",
+    "source": "https://bharatividyapeethonline.com/courses/bca/",
+    "note": "Credits conflict on the page: overview 165 credits/45 courses; 'Credit Distribution' 120 credits/48 courses; exit table Bachelor's 120, Honours 160. Semester tables show 20 credits each for Sem 1-6, 14 for Sem 7, 16 for Sem 8. Multiple entry/exit: Certificate after Year 1 (40), Diploma after Year 2 (80), Bachelor's after Year 3 (120), Honours after Year 4 (160)."
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Fundamentals of IT",
+        "C Programming",
+        "Organization of IT Business",
+        "Discrete Mathematics",
+        "Lab on MS-Office Suite",
+        "Lab on C Programming",
+        "Universal Human Values",
+        "Language I"
+      ],
+      "source": "https://bharatividyapeethonline.com/courses/bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Web Development Technology",
+        "DBMS I",
+        "Data Structures using C",
+        "Financial Accounting",
+        "Lab on Data Structures using C",
+        "Lab on Web Development Technology",
+        "Environmental Studies",
+        "Community Work (Swachh Bharat Abhiyan)"
+      ],
+      "source": "https://bharatividyapeethonline.com/courses/bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Operating Systems",
+        "Software Engineering",
+        "Java Programming",
+        "Statistics",
+        "Lab on Oracle",
+        "Lab on Java",
+        "Start-up Management",
+        "Yoga & Meditation"
+      ],
+      "source": "https://bharatividyapeethonline.com/courses/bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Computer Networks",
+        "Advanced JAVA",
+        "Advanced HTML with JavaScript and CSS",
+        "Optimization Techniques",
+        "Lab on Advanced JAVA",
+        "Lab on HTML/JS/CSS & Minor Project I",
+        "Cyber Security",
+        "Mathematical Aptitude"
+      ],
+      "source": "https://bharatividyapeethonline.com/courses/bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Basic Python Programming",
+        "Dot Net Programming using C#",
+        "Entrepreneurship Development",
+        "Elective I",
+        "Lab on Python",
+        "Lab on Dot Net and C#",
+        "IT-based Aptitude",
+        "Human Rights"
+      ],
+      "source": "https://bharatividyapeethonline.com/courses/bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Data Warehousing and Data Mining",
+        "Web Programming (PHP)",
+        "Software Project Management",
+        "Elective II",
+        "Lab on Web Programming with Project",
+        "Lab on Data Visualization",
+        "Digital Marketing",
+        "Indian Culture"
+      ],
+      "source": "https://bharatividyapeethonline.com/courses/bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 7,
+      "subjects": [
+        "Introduction to AI and ML",
+        "Object Oriented Analysis and Design",
+        "Project (community or software based)",
+        "Mobile Application Development with Lab"
+      ],
+      "note": "Honours only",
+      "source": "https://bharatividyapeethonline.com/courses/bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 8,
+      "subjects": [
+        "Cloud Computing",
+        "Enterprise Resource Planning",
+        "Block Chain Technology",
+        "Internship Project",
+        "Research Publication"
+      ],
+      "note": "Honours only",
+      "source": "https://bharatividyapeethonline.com/courses/bca/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Synchronous and asynchronous lectures, discussion forums and assignments, through the CDOE LMS; ERP portal linked",
+      "source": "https://bharatividyapeethonline.com/courses/bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Medium of instruction and examination is English; two intakes a year",
+      "source": "https://bharatividyapeethonline.com/courses/bca/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": null,
+    "source": null,
+    "accessed": "2026-12-02",
+    "note": "Page states end-semester exams and 30% internal / 70% final, but not online vs centre"
+  },
+  "careerSupport": [
+    {
+      "claim": "A 'Placement Assistance' page is linked; no BCA-specific detail. Programme aims at roles such as system analyst, system engineer, software engineer, programmer",
+      "source": "https://bharatividyapeethonline.com/courses/bca/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "otherClaims": [
+    {
+      "claim": "ABC ID, DEB ID, MOOCs, NDL and SWAYAM links on the page; multiple entry and exit with certificate/diploma/degree/honours exits",
+      "source": "https://bharatividyapeethonline.com/courses/bca/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "12480",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "11620",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Open and Distance Learning (ODL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "2516",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "1412",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Open and Distance Learning (ODL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Bharati Vidyapeeth (Deemed to be University)"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "eligibility (top-level)",
+      "siteNow": "lib/data.ts:5792 'Graduation with 50% marks from recognized university'",
+      "official": "10+2 in any stream",
+      "source": "https://bharatividyapeethonline.com/courses/bca/"
+    },
+    {
+      "field": "examMode",
+      "siteNow": "lib/data.ts:5786 'Online'",
+      "official": "not stated on the BCA page",
+      "source": "https://bharatividyapeethonline.com/courses/bca/"
+    },
+    {
+      "field": "duration / honours",
+      "siteNow": "lib/data.ts:5848 '3 Yrs'",
+      "official": "3 years, or 4 years Honours at ₹172,000 (MAJOR: list only)",
+      "source": "https://bharatividyapeethonline.com/courses/bca/"
+    }
+  ],
+  "questions": [
+    "BVP BCA: the page gives three credit totals (165, 120, 160 Honours). Which figure may we print? https://bharatividyapeethonline.com/courses/bca/",
+    "BVP BCA: exam mode is not stated on the BCA page; our site says Online. Confirm from a BVP exam notice? https://bharatividyapeethonline.com/courses/bca/"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "marwadi-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/marwadi-university-online-online-bca-2026-12-02.md",
+  "sections": {
+    "overview": {
+      "text": "Marwadi University's online BCA is a single general programme, 3 years over six semesters. The languages run from C and Java to Python, PHP with Laravel, and C# on .Net, and the last two semesters add electives. Summer internship projects sit in semesters 3 and 5.",
+      "sources": [
+        "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/",
+        "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+      ]
+    },
+    "structure": {
+      "text": "No named tracks are offered. The electives in semesters 5 and 6 let you tilt toward data visualization, machine learning, cloud or cyber security.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years (6 semesters)",
+          "source": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/"
+        },
+        {
+          "label": "Credits by semester",
+          "value": "20, 20, 21, 18, 22 and 20 for semesters 1 to 6",
+          "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+        },
+        {
+          "label": "Internships",
+          "value": "Summer Internship Project-1 in semester 3 and Project-2 in semester 5",
+          "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+        },
+        {
+          "label": "Mini projects",
+          "value": "Mini Project-4 (Python) in semester 5 and Mini Project-5 (PHP) in semester 6",
+          "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+        },
+        {
+          "label": "Medium",
+          "value": "English, for teaching and exams",
+          "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+        }
+      ],
+      "sources": [
+        "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Mathematics - 1",
+          "Architectural Organisation of Computers",
+          "Programming Practices - 1 (Basic of C)",
+          "Basic of Web Development",
+          "Environmental Science",
+          "Entrepreneurship"
+        ],
+        "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Mathematics - 2 (Computer Oriented Numerical Methods)",
+          "Analysis and Design of Systems",
+          "Programming Practices - 2 (Advanced C)",
+          "Introduction to DBMS",
+          "Communication Skills",
+          "Basics of Accounting"
+        ],
+        "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Database Management System - 2",
+          "Data Structure using C",
+          "ERP / Management Information System (MIS)",
+          "Summer Internship Project - 1",
+          "Life Skill - 1 (Universal Human Values)",
+          "Programming in JAVA"
+        ],
+        "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Operating Systems",
+          "Computer Networks",
+          "R Programming & Programming in C# & .Net",
+          "Life Skill - 2 (Professional Skills)",
+          "Python Programming"
+        ],
+        "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Software Engineering",
+          "Information Security",
+          "Web Application Development using PHP",
+          "Mini Project - 4 (Python)",
+          "Summer Internship Project - 2",
+          "Data Mining",
+          "Elective: Data Visualization / ASP .NET"
+        ],
+        "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Software Testing",
+          "Mobile Computing",
+          "Mini Project - 5 (PHP)",
+          "Web Application Development using Laravel",
+          "Elective-1: Machine Learning / Computer Graphics",
+          "Elective-2: Cloud Computing Fundamentals / Cyber Security Fundamentals"
+        ],
+        "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+      }
+    ],
+    "learning": {
+      "text": "Study is fully online and self-paced.",
+      "items": [
+        {
+          "text": "100% online study at your own pace, with lifetime access to content.",
+          "source": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/"
+        },
+        {
+          "text": "Course material on the LMS once you are admitted.",
+          "source": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "You need a pass in Class 12 (10+2 pattern) from a recognised board. No percentage or subject rule is printed.",
+      "source": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/"
+    },
+    "examMode": {
+      "value": "Internal assignments plus online exams",
+      "source": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You have a Class 12 pass from a recognised board. Marwadi prints no percentage or subject rule.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want to set your own study pace, with lifetime access to the content.",
+          "basis": "learning"
+        },
+        {
+          "text": "You want practical web development in PHP and Laravel, with a PHP mini project in semester 6.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a named specialisation such as data science from day one. Electives arrive only in semesters 5 and 6.",
+          "basis": "structure"
+        },
+        {
+          "text": "You would prefer exams at a centre. Assessment is internal assignments plus online exams.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "BCA graduates often start in software development, web development or testing, and the MCA is open to anyone who wants to continue.",
+      "roles": [
+        "Software developer",
+        "PHP or Laravel web developer",
+        "Software tester",
+        "Mobile app developer"
+      ],
+      "support": [
+        {
+          "text": "Upskilling and certification, an employability skill assessment and industry interaction.",
+          "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+        },
+        {
+          "text": "Access to the university placement portal, placement drives and job fairs.",
+          "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+        }
+      ],
+      "sources": [
+        "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Does the Marwadi online BCA have specialisations?",
+        "a": "No. It is a general BCA, though semesters 5 and 6 have elective pairs such as Machine Learning or Computer Graphics.",
+        "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+      },
+      {
+        "q": "How are Marwadi online BCA exams held?",
+        "a": "Assessment combines internal assignments with online exams.",
+        "source": "https://marwadiuniversity.online/bachelor-of-computer-application-online-bca-fees/"
+      },
+      {
+        "q": "Does the Marwadi online BCA include internships?",
+        "a": "Yes, two. Summer Internship Project-1 is in semester 3 and Project-2 in semester 5.",
+        "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/BCA-Brochure.pdf"
+      }
+    ]
+  }
+}

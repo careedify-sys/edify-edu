@@ -1,0 +1,144 @@
+{
+  "id": "vtu-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/vtu-online-online-bca-2026-12.md",
+  "officialDomains": [
+    "onlinedegree.vtu.ac.in"
+  ],
+  "sections": {
+    "overview": {
+      "text": "VTU offers its online BCA as two separate degrees, BCA (Data Analytics) and BCA (Data Science). Each takes 3 years, and the first three semesters of programming, maths and database subjects are shared. They part ways in semester 4, and both finish with an internship and a project.",
+      "sources": [
+        "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php",
+        "https://onlinedegree.vtu.ac.in/online-bca-in-data-sciences.php"
+      ]
+    },
+    "structure": {
+      "text": "Below is the shared core for semesters 1 to 3. Semesters 4 to 6 differ by degree, so their subjects appear under each specialisation.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+        },
+        {
+          "label": "Project and internship",
+          "value": "Mini Project in semester 5; Internship and Seminar plus Project Work in semester 6",
+          "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+        }
+      ],
+      "sources": [
+        "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php",
+        "https://onlinedegree.vtu.ac.in/online-bca-in-data-sciences.php"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Foundation Mathematics - I",
+          "Fundamentals of Computers",
+          "Programming in C",
+          "Introduction to Operating system",
+          "Programming in C Lab",
+          "IT Lab"
+        ],
+        "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Data Structures using C++",
+          "Foundation Mathematics - II",
+          "Professional Communication and Ethics",
+          "Database Management System",
+          "Database Management System Lab",
+          "Data Structure Lab"
+        ],
+        "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Python Programming",
+          "Object Oriented Programming Using Java",
+          "Analysis & Design of Algorithm",
+          "Computer Networks",
+          "Python Lab",
+          "Java Lab"
+        ],
+        "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+      }
+    ],
+    "specialisations": [
+      {
+        "name": "Data Analytics",
+        "specSlug": "data-analytics",
+        "text": "From semester 4 you study web programming, NumPy and Pandas, machine learning, data mining and big data analytics, with cloud computing added in semester 6.",
+        "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+      },
+      {
+        "name": "Data Sciences",
+        "specSlug": "data-science",
+        "text": "Semesters 4 to 6 take in NumPy and Pandas, network security, machine learning, data mining and C# programming on the .Net platform, with big data in semester 6.",
+        "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-sciences.php"
+      }
+    ],
+    "eligibility": {
+      "text": "You need a pass in 10+2, a diploma in any stream, or a certificate equivalent to PUC. No minimum percentage is printed.",
+      "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want the data focus written into the degree title.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You have a diploma, not a Class 12 pass. VTU accepts both.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "An internship and a project in the final semester appeal to you.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You would rather do a general BCA with no data focus.",
+          "basis": "specialisations"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Both degrees lean toward data and software work at entry level. Plenty of BCA graduates also continue to an MCA.",
+      "roles": [
+        "Data analyst",
+        "Junior data scientist",
+        "Software developer",
+        "Web developer"
+      ],
+      "sources": [
+        "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php",
+        "https://onlinedegree.vtu.ac.in/online-bca-in-data-sciences.php"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What is the difference between VTU's online BCA in Data Analytics and in Data Science?",
+        "a": "Semesters 1 to 3 are the same. After that, Data Analytics heads toward big data analytics and cloud computing, while Data Science adds C# programming and big data.",
+        "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+      },
+      {
+        "q": "Can I join the VTU online BCA with a diploma?",
+        "a": "Yes. A diploma in any stream works, as does a 10+2 pass or a certificate equivalent to PUC.",
+        "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+      },
+      {
+        "q": "Does the VTU online BCA include an internship?",
+        "a": "Yes. Semester 6 has Internship and Seminar along with Project Work, and there is a mini project in semester 5.",
+        "source": "https://onlinedegree.vtu.ac.in/online-bca-in-data-analytics.php"
+      }
+    ]
+  }
+}

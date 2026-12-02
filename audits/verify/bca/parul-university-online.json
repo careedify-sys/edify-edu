@@ -1,0 +1,76 @@
+{
+  "id": "parul-university-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://paruluniversity.online/undergraduate/online-bca-program/",
+  "brochureUrl": "https://paruluniversity.online/wp-content/uploads/2026/07/Updated_Online_BCA_Syllabus.pdf",
+  "blocked": [
+    { "url": "https://paruluniversity.online/wp-content/uploads/2025/08/Online-Presentation-B.-C.-A.-2025-26.pdf", "why": "404 (file named in programme-details index, not present)" }
+  ],
+  "fee": {
+    "printed": "Fee (Lump Sum) 80,000",
+    "variants": ["EMI options available (no amount)"],
+    "source": "https://paruluniversity.online/undergraduate/online-bca-program/",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:1205 BCA.fees '₹1,10,000' (comment :1202-1204 founder-confirmed, ₹18,500/sem). MAJOR: DO NOT CHANGE, note only",
+    "verdict": "DIFFERS",
+    "note": "MAJOR: note only"
+  },
+  "duration": { "value": "3 years", "max": null, "source": "https://paruluniversity.online/undergraduate/online-bca-program/", "accessed": "2026-12-02" },
+  "eligibility": {
+    "value": "Completed 12th (Higher Secondary/Intermediate) in any stream (Arts, Science or Commerce) from a recognised board",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://paruluniversity.online/undergraduate/online-bca-program/",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://paruluniversity.online/undergraduate/online-bca-program/",
+    "accessed": "2026-12-02",
+    "note": "Optional dual-degree diplomas: Native Mobile Application Development; Neural Networking and Deep Learning; Blockchain Technology"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Practical projects and real-world coding exercises (no named capstone)",
+    "internship": "Career support includes internships and live projects (as stated)",
+    "source": "https://paruluniversity.online/undergraduate/online-bca-program/"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Programming using C & C++", "Computer System & Peripherals", "Mathematics course (title not extractable)", "Communication Skills", "Web Development course (title not extractable)", "Positive Mental Health (VAC-1)", "Climate Change & Sustainable Environment (VAC-2)"], "source": "https://paruluniversity.online/wp-content/uploads/2026/07/Updated_Online_BCA_Syllabus.pdf", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Database Management System", "Software Engineering", "Principles of Management", "Professional Communication Skill", "PHP/MySQL web programming course (title not extractable)", "Indian Knowledge System", "Essentials of Intelligent Systems (VAC-4)"], "source": "https://paruluniversity.online/wp-content/uploads/2026/07/Updated_Online_BCA_Syllabus.pdf", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Operating System", "Computer Network", "Programming in Python", "Digital Electronics", "Personality Development", "Web Application Development Using ASP.NET"], "source": "https://paruluniversity.online/wp-content/uploads/2026/07/Updated_Online_BCA_Syllabus.pdf", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Data Structures and Algorithms", "JAVA Programming", "Human Values and Professional Ethics", "Artificial Intelligence", "Microprocessor and Microcontroller", "Information and Network Security"], "source": "https://paruluniversity.online/wp-content/uploads/2026/07/Updated_Online_BCA_Syllabus.pdf", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Advance JAVA", "Machine Learning", "Cloud Computing", "Cyber Security", "Data Mining & Data Warehousing", "Information and Network Security"], "source": "https://paruluniversity.online/wp-content/uploads/2026/07/Updated_Online_BCA_Syllabus.pdf", "accessed": "2026-12-02", "note": "PDF repeats some courses, which suggests elective pools; pool rules not stated" },
+    { "semester": 6, "subjects": ["Compiler Design", "Mobile Application Development", "Deep Learning", "Internet of Things", "Blockchain Technology", "Data Science", "Automation System"], "source": "https://paruluniversity.online/wp-content/uploads/2026/07/Updated_Online_BCA_Syllabus.pdf", "accessed": "2026-12-02", "note": "elective pool rules not stated" }
+  ],
+  "learning": [
+    { "claim": "Live & recorded sessions; LMS-based self-paced study", "source": "https://paruluniversity.online/undergraduate/online-bca-program/", "accessed": "2026-12-02" },
+    { "claim": "Free add-on certifications: Mobile Application Development Using JAVA, Web Development & Hosting, IoT, Excel for Beginner", "source": "https://paruluniversity.online/undergraduate/online-bca-program/", "accessed": "2026-12-02" }
+  ],
+  "examMode": { "value": "Online AI-proctored examinations, can be taken from anywhere; conducted in online mode only", "source": "https://paruluniversity.online/wp-content/uploads/2025/08/FAQs.pdf", "accessed": "2026-12-02" },
+  "careerSupport": [
+    { "claim": "Dedicated career support: internships, resume-building workshops, job placement assistance; marketed '100% Placement Assistance' and 700+ hiring partners", "source": "https://paruluniversity.online/undergraduate/online-bca-program/", "accessed": "2026-12-02" }
+  ],
+  "otherClaims": [
+    { "claim": "Dual degree option with a diploma, 30% scholarship marketed (percentage only)", "source": "https://paruluniversity.online/undergraduate/online-bca-program/", "accessed": "2026-12-02" }
+  ],
+  "deb": {
+    "rows": [
+      { "sr": "11458", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" },
+      { "sr": "1255", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" },
+      { "sr": "12224", "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "programme": "BCA (HONS) (AI ML, CYBER SECURITY BLOCKCHAIN) (4 years)" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "BCA Hons 4-year is ODL only"
+  },
+  "conflictsWithOurSite": [
+    { "field": "fee", "siteNow": "lib/data.ts:1205 '₹1,10,000'", "official": "Fee (Lump Sum) 80,000", "source": "https://paruluniversity.online/undergraduate/online-bca-program/" },
+    { "field": "eligibility", "siteNow": "lib/data.ts:1153 'Graduation with 50% marks from recognized university' (top-level)", "official": "12th in any stream", "source": "https://paruluniversity.online/undergraduate/online-bca-program/" },
+    { "field": "topCompanies", "siteNow": "lib/data.ts:1209 Reliance Digital, TCS, Amazon, L&T, Capgemini, UltraTech Cement, Deloitte, Apple, Tesla, Google", "official": "NOT PUBLISHED in page text (decision: drop the line)", "source": "https://paruluniversity.online/undergraduate/online-bca-program/" }
+  ],
+  "questions": [],
+  "decisions": ["Fee (MAJOR): note only", "Employer list NOT PUBLISHED: drop line"]
+}

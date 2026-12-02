@@ -1,0 +1,178 @@
+{
+  "id": "shobhit-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://shobhit.online/bca/",
+  "brochureUrl": null,
+  "blocked": [
+    {
+      "url": "https://www.shobhituniversity.ac.in/pdf/UGC_DEB_OL-Application_2026-27.pdf",
+      "why": "Scanned image PDF, no extractable text; not OCRed"
+    },
+    {
+      "url": "https://www.shobhituniversity.ac.in/pdf/SUM_DEB-Application_2026-27-Session.pdf",
+      "why": "404"
+    },
+    {
+      "url": "https://shobhit.online/bca/",
+      "why": "robots.txt disallows ClaudeBot on the 2026-12-02 resolution pass; value taken from the earlier same-day read"
+    }
+  ],
+  "fee": {
+    "printed": "Rs. 25,000/- per year; total for 3 years Rs. 75,000/- (Indian students)",
+    "variants": [
+      "Exam fee Rs. 3,000/- per year (printed separately)",
+      "Admission charges Rs. 500/- one-time",
+      "Back paper / absent exam fee Rs. 1,000 per subject",
+      "International: USD 520/- per year; USD 1560/- for 3 years; admission USD 10/- one-time",
+      "shobhit.online home page BCA card: ₹25000/- (no unit printed)"
+    ],
+    "source": "https://shobhit.online/bca/",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:5742 BCA.fees '₹90K – ₹90K'; top-level feeMin 60000 / feeMax 200000 at :5696-5697",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "3 years, 6 semesters",
+    "max": null,
+    "source": "https://shobhit.online/bca/",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "10+2 / Intermediate / Higher Secondary from an approved board, with Mathematics as a subject in 10th; valid CUET (UG) or SUNET score",
+    "mathsRequired": true,
+    "minPercent": null,
+    "source": "https://shobhit.online/bca/",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [
+      "BCA General",
+      "Internet of Things",
+      "AI & Machine Learning",
+      "Cyber Security",
+      "Data Science & Big Data Analytics"
+    ],
+    "general": true,
+    "note": "Inconsistent across the portal: the home page card lists only AI & Machine Learning and Cyber Security; an 'In-Demand Specializations' block on the BCA page names Web Development, Data Analytics and Cloud Computing. The 2026-27 DEB application lists BCA with Specialization '--'.",
+    "source": "https://shobhit.online/bca/",
+    "accessed": "2026-12-02",
+    "decision": "BCA programme page list is the record; home card and \"In-Demand Specializations\" block not used"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 120,
+    "project": null,
+    "internship": null,
+    "source": "https://shobhit.online/pdf/SUM_DEB_Application_2026-27_Session.pdf (credits 120, entry 10+2, duration 3)"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "English (OLBCA001)",
+        "Applied Mathematics (OLBCA002)",
+        "Introduction to Computer Architecture (OLBCA003)",
+        "Data Structures (OLBCA004)",
+        "Programming in C (OLBCA005)"
+      ],
+      "source": "https://shobhit.online/bca/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live and recorded video lectures; LMS and mobile app; 400+ hours of recorded content; self-assessment after every unit; live chat; live interactive classes on weekends; progress dashboard",
+      "source": "https://shobhit.online/bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Recommended commitment 8-10 hours a week; batches start every 6 months",
+      "source": "https://shobhit.online/bca/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "Online proctored exams, monitored live through AI tools",
+    "source": "https://shobhit.online/bca/",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [
+    {
+      "claim": "Resume reviews, interview preparation and job guidance",
+      "source": "https://shobhit.online/bca/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "otherClaims": [
+    {
+      "claim": "Page claims the degree is UGC-DEB entitled/approved, AICTE approved, NAAC 'A', WES recognised and at par with regular degrees. The DEB register does not list a Shobhit online BCA (see deb).",
+      "source": "https://shobhit.online/bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "University's 2026-27 UGC-DEB application (Final Submission Status: Submitted; Academic Year 2026-27, Session August) proposes BACHELOR OF COMPUTER APPLICATIONS (NA) in OL mode, UG, 3 years, 120 credits, entry 10+2, Centre for Distance and Online Education",
+      "source": "https://shobhit.online/pdf/SUM_DEB_Application_2026-27_Session.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Application deadline shown on the BCA page is 15 Nov 2024 (stale); page also carries MBA/International Business copy-paste text",
+      "source": "https://shobhit.online/bca/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [],
+    "onlineEntitled2026_27": false,
+    "note": "No BCA row for Shobhit in any mode in any year. All Shobhit rows: 2023-24 and 2024-25 ODL (BBA, B.Com, M.Com, MBA) and 2024-25 Online (MBA, MCA) under 'SHOBHIT INSTITUTE OF ENGINEERING'; 2026-27 has one ODL row only (BA Yoga, 'Shobhit University', sr 13856). No 2025-26 rows. The university applied for an OL BCA for 2026-27 (August session); the register fetched 2026-12-02 does not show it."
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "fee",
+      "siteNow": "lib/data.ts:5742 '₹90K – ₹90K'",
+      "official": "Rs. 25,000/- per year; Rs. 75,000/- total for 3 years; exam Rs. 3,000/- per year separate",
+      "source": "https://shobhit.online/bca/"
+    },
+    {
+      "field": "specs",
+      "siteNow": "lib/data.ts:5741 ['General Management']",
+      "official": "BCA General, IoT, AI & ML, Cyber Security, Data Science & Big Data Analytics (list inconsistent across portal)",
+      "source": "https://shobhit.online/bca/"
+    },
+    {
+      "field": "eligibility (top-level)",
+      "siteNow": "lib/data.ts:5699 'Graduation with 50% marks from recognized university'",
+      "official": "10+2 with Mathematics in 10th; CUET (UG) or SUNET score",
+      "source": "https://shobhit.online/bca/"
+    },
+    {
+      "field": "UGC-DEB status",
+      "siteNow": "lib/data.ts:5692 approvals ['UGC DEB', ...]; :5748 careerOutcome 'UGC DEB approved BCA'",
+      "official": "No Shobhit online BCA row in the DEB register (2025-26 or 2026-27)",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+    },
+    {
+      "field": "roles / topCompanies",
+      "siteNow": "lib/data.ts:5744 Management Trainee, Business Analyst, Operations Executive; :5746 TCS, Infosys, Wipro, HDFC Bank",
+      "official": "BCA page names Software Developer, Data Analyst, IT Support Specialist; no employer names in text",
+      "source": "https://shobhit.online/bca/"
+    }
+  ],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Specialisations",
+        "value": "BCA General; Internet of Things; AI & Machine Learning; Cyber Security; Data Science & Big Data Analytics",
+        "status": "FOUND (earlier same-day read)",
+        "source": "https://shobhit.online/bca/",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "Shobhit BCA: the DEB register has no Shobhit online BCA row (only a submitted 2026-27 application), yet shobhit.online sells it as UGC-DEB entitled. Gate the BCA hub as mode-unverified like the MBA (Q-C02-5)? https://shobhit.online/bca/",
+      "Shobhit BCA: specialisation lists disagree across the portal (5 on the BCA page, 2 on the home card, 3 more in a feature block). Which list stands? https://shobhit.online/bca/"
+    ]
+  }
+}

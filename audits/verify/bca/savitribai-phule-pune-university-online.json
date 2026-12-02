@@ -1,0 +1,291 @@
+{
+  "id": "savitribai-phule-pune-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://www.cdoe.sppuef.in/BCA-Online",
+  "brochureUrl": null,
+  "blocked": [
+    {
+      "url": "https://www.cdoe.sppuef.in/Home",
+      "why": "Angular SPA; WebFetch gets title only; Obscura --obey-robots timed out at 30 s; Agent Reach shows 'No Programmes Found.'"
+    },
+    {
+      "url": "https://www.cdoe.sppuef.in/course-libary",
+      "why": "Rendered with Obscura --obey-robots (90 s timeout): 'Total Course(s): 0'. Programme data loads from api.sppuef.in, which was not called"
+    }
+  ],
+  "fee": {
+    "printed": "Registration Fee ₹ 1,000/-; Tuition Fees Per Year ₹ 43,720/-; Exam Fees Per Year ₹ 3940/-",
+    "variants": [],
+    "total": null,
+    "source": "https://www.cdoe.sppuef.in/BCA-Online",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:6613 '₹1,31,160' (= 3 x 43,720, derived)",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "3 years (6 semesters); 36 Months",
+    "max": null,
+    "source": "https://www.cdoe.sppuef.in/BCA-Online",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "Passed XII in Science stream (Maharashtra State Board or equivalent), OR three-year diploma approved by DTE Maharashtra or equivalent",
+    "mathsRequired": null,
+    "minPercent": null,
+    "source": "https://www.cdoe.sppuef.in/BCA-Online",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://www.cdoe.sppuef.in/BCA-Online",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Field Project (Sem 3, Sem 5); Community Project (Sem 4)",
+    "internship": "On-Job Training/ Internship (Sem 6)",
+    "source": "https://www.cdoe.sppuef.in/BCA-Online"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Problem Solving and Programming in C",
+        "Lab course on CA101 – T",
+        "Computer Organization & Architecture",
+        "Lab course on CA103 – T",
+        "Discrete Mathematics and Statistics",
+        "Laboratory course on CA-105 - T",
+        "Introduction to Data Science",
+        "HTML and Web Page Designing",
+        "Course from Basket of courses prepared by the University",
+        "Course from University Basket",
+        "University Basket"
+      ],
+      "source": "https://www.cdoe.sppuef.in/BCA-Online",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Advanced C Programming",
+        "Lab course on CA 151 – T",
+        "Introduction to Microcontrollers",
+        "Lab course on CA 153 – T",
+        "Linear Algebra",
+        "Laboratory course on CA-155 - T",
+        "Data Science Using Spreadsheet Software",
+        "Software Tools for Business Communications",
+        "Course from University Basket (AEC 151 ENG)",
+        "Course from University Basket (VEC – 151 – EN)",
+        "Course from University Basket (CC – 151 – PE)"
+      ],
+      "source": "https://www.cdoe.sppuef.in/BCA-Online",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Data Structures",
+        "Lab course on CA 201 – PCC",
+        "C++ Programming",
+        "Field Project",
+        "Programming with Python",
+        "Lab Course on CA – 241 – MN",
+        "Introduction to Artificial Intelligence",
+        "Indian Knowledge for Computing Systems",
+        "Banking, Finance and Insurance",
+        "Course from University Basket"
+      ],
+      "source": "https://www.cdoe.sppuef.in/BCA-Online",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Database Management Systems",
+        "Lab course on CA – 251 – PCC",
+        "Python Programming",
+        "Community Project",
+        "Introduction to Artificial Intelligence and Machine Learning",
+        "Lab course on CA – 291 – MN",
+        "Software Tools for Office Administration",
+        "Startup and Entrepreneurship",
+        "Course from University Basket",
+        "Course from University Basket"
+      ],
+      "source": "https://www.cdoe.sppuef.in/BCA-Online",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Software Engineering and Testing",
+        "Fundamentals of Artificial Intelligence",
+        "Lab course on CA-302-PCC",
+        "Fundamentals of Data Science",
+        "Lab course on CA-304-PCC",
+        "User Interface and User Experience (UI-UX) Design",
+        "Lab course on CA-310-PEC",
+        "Cloud Computing",
+        "Lab course on CA-312-PEC",
+        "Cyber Security",
+        "Lab course on CA-314-PEC",
+        "Core JAVA Programming",
+        "Field Project",
+        "Introduction to AR-VR"
+      ],
+      "source": "https://www.cdoe.sppuef.in/BCA-Online",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Software Project Management",
+        "Web Programming",
+        "Lab course on CA-352-PCC",
+        "Operating System Design",
+        "Lab course on CA-354-PCC",
+        "Prompt & Generative AI",
+        "Lab course on CA-360 - PEC",
+        "Big Data and Analytics",
+        "Lab course on CA-362 - PEC",
+        "Mobile Application Development",
+        "Lab course on CA-364 - PEC",
+        "Advanced JAVA Programming",
+        "On-Job Training/ Internship"
+      ],
+      "source": "https://www.cdoe.sppuef.in/BCA-Online",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Online classes, recorded lectures, discussion forum, web resources, audio and PDF notes, assessments or quizzes",
+      "source": "https://www.cdoe.sppuef.in/BCA-Online",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": null,
+    "note": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://www.cdoe.sppuef.in/BCA-Online",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [
+    {
+      "claim": "The portal's enquiry form lists 'BCA ONLINE PROGRAMME' among four online programmes (MBA, MCA, BBA, BCA)",
+      "source": "https://www.cdoe.sppuef.in/course-libary",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "12270",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "11615",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Open and Distance Learning (ODL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "2897",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Savitribai Phule Pune University, State University"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "fee",
+      "siteNow": "lib/data.ts:6613 '₹1,31,160'",
+      "official": "no fee visible on cdoe.sppuef.in today",
+      "source": "https://www.cdoe.sppuef.in/course-libary"
+    },
+    {
+      "field": "eligibility (top-level)",
+      "siteNow": "lib/data.ts:6570 'Graduation with 50% marks from recognized university'",
+      "official": "not printed; a graduation requirement cannot apply to a UG BCA",
+      "source": "https://www.cdoe.sppuef.in/course-libary"
+    },
+    {
+      "field": "examMode",
+      "siteNow": "lib/data.ts:6564 'Online'",
+      "official": "not stated",
+      "source": "https://www.cdoe.sppuef.in/Home"
+    },
+    {
+      "field": "topCompanies",
+      "siteNow": "lib/data.ts:6617 TCS, Infosys, Wipro, Capgemini, Cognizant, Tech Mahindra, L&T, Mahindra & Mahindra, Bajaj Auto, Persistent Systems",
+      "official": "no employer named on the portal",
+      "source": "https://www.cdoe.sppuef.in/Home"
+    }
+  ],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Fee",
+        "value": "Registration ₹1,000; Tuition ₹43,720 per year; Exam ₹3,940 per year; no total",
+        "status": "FOUND",
+        "source": "https://www.cdoe.sppuef.in/BCA-Online",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Eligibility",
+        "value": "XII Science stream or 3-year DTE diploma",
+        "status": "FOUND",
+        "source": "https://www.cdoe.sppuef.in/BCA-Online",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Specialisations",
+        "value": "None (general BCA)",
+        "status": "FOUND",
+        "source": "https://www.cdoe.sppuef.in/BCA-Online",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Curriculum",
+        "value": "Sem 1-6 course tables",
+        "status": "FOUND",
+        "source": "https://www.cdoe.sppuef.in/BCA-Online",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Exam mode",
+        "value": "Not stated",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://www.cdoe.sppuef.in/BCA-Online",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Employers",
+        "value": "None named",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://www.cdoe.sppuef.in/BCA-Online",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "SPPU BCA: cdoe.sppuef.in shows 0 courses today, so the ₹1,31,160 BCA fee has no source we can read. Can you read the BCA fee in a browser, or is there an SPPU fee order for the online BCA? https://www.cdoe.sppuef.in/course-libary",
+      "SPPU BCA: our site names ten employers (TCS to Persistent) with no SPPU source. Remove? https://www.cdoe.sppuef.in/Home"
+    ]
+  }
+}

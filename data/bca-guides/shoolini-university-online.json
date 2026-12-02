@@ -1,0 +1,224 @@
+{
+  "id": "shoolini-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/shoolini-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Shoolini's online BCA lasts 3 years over six semesters. Programming runs through C, C++, Python and Java, next to web technology, databases and cloud computing, and the course list also carries business subjects such as entrepreneurship, digital marketing and organisational behaviour. Each semester has an open elective. In semesters 5 and 6 you add three electives from one subject area: AI and machine learning, cyber security, full-stack development or data science.",
+      "sources": [
+        "https://shoolini.online/bca.php"
+      ]
+    },
+    "structure": {
+      "text": "Shoolini calls its tracks subject areas, and you take them as Subject Area Electives I to III in the last two semesters. A minor project sits in semester 5 and a major project in semester 6.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://shoolini.online/bca.php"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://shoolini.online/bca.php"
+        },
+        {
+          "label": "Project",
+          "value": "Minor Project in semester 5, Major Project in semester 6",
+          "source": "https://shoolini.online/bca.php"
+        },
+        {
+          "label": "Electives",
+          "value": "One open elective each semester, plus three subject area electives in semesters 5 and 6",
+          "source": "https://shoolini.online/bca.php"
+        }
+      ],
+      "sources": [
+        "https://shoolini.online/bca.php"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Functional English 1",
+          "Problem Solving with Programming",
+          "Mathematics",
+          "Creativity Decoded",
+          "Open Elective"
+        ],
+        "source": "https://shoolini.online/bca.php"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Entrepreneurship",
+          "Functional English 2",
+          "Data Structure with C",
+          "Web Technology",
+          "Open Elective"
+        ],
+        "source": "https://shoolini.online/bca.php"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Acing Interviews with AI",
+          "Operating System",
+          "Object-Oriented Programming with C++",
+          "Software Engineering",
+          "Open Elective"
+        ],
+        "source": "https://shoolini.online/bca.php"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Database Management System",
+          "Python Programming",
+          "Digital Marketing",
+          "Organizational Behavior",
+          "Open Elective"
+        ],
+        "source": "https://shoolini.online/bca.php"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Java Programming",
+          "Subject Area Elective I",
+          "Introduction to Cloud Computing",
+          "Minor Project",
+          "Open Elective"
+        ],
+        "source": "https://shoolini.online/bca.php"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Major Project",
+          "Project Management",
+          "Subject Area Elective II",
+          "Subject Area Elective III",
+          "Open Elective"
+        ],
+        "source": "https://shoolini.online/bca.php"
+      }
+    ],
+    "learning": {
+      "text": "Teaching runs on the university's LMS, plus masterclasses from industry leaders.",
+      "items": [
+        {
+          "text": "An LMS for interactive learning.",
+          "source": "https://shoolini.online/bca.php"
+        },
+        {
+          "text": "Masterclasses with industry leaders.",
+          "source": "https://shoolini.online/bca.php"
+        },
+        {
+          "text": "One free add-on of your choice: Career Tigers Premium, study abroad pathways, government exam preparation, or upskilling courses such as data science, Python or full stack development.",
+          "source": "https://shoolini.online/bca.php"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://shoolini.online/bca.php"
+      },
+      {
+        "name": "Cyber Security",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://shoolini.online/bca.php"
+      },
+      {
+        "name": "Full-Stack Development",
+        "specSlug": "full-stack-development",
+        "text": null,
+        "source": "https://shoolini.online/bca.php"
+      },
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "text": null,
+        "source": "https://shoolini.online/bca.php"
+      }
+    ],
+    "eligibility": {
+      "text": "Class 12 (10+2) in any discipline with at least 40% marks, or 60% for international students. The university prints no maths requirement.",
+      "source": "https://shoolini.online/bca.php"
+    },
+    "examMode": {
+      "value": "AI-based proctored online exams; the university's exam rules also cover invigilated exams on campus",
+      "source": "https://shoolini.online/uploads/mandatory_disclosure/9.Proctored%20Examination/Online_Proctored_exam_methodology.pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You passed Class 12 in any stream with 40% or more.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You like the idea of studying entrepreneurship and digital marketing next to your programming subjects.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want an open elective in every semester.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want specialist subjects early. Subject area electives only start in semester 5.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The four subject areas map fairly directly onto developer, data and security jobs. Plenty of BCA graduates also go on to an MCA.",
+      "roles": [
+        "Software developer",
+        "Full stack developer",
+        "Data analyst",
+        "Cybersecurity analyst"
+      ],
+      "support": [
+        {
+          "text": "Career Tigers Premium, if you pick it as your free add-on, with AI-based interview preparation, mock interviews, certifications and job matching.",
+          "source": "https://shoolini.online/bca.php"
+        }
+      ],
+      "sources": [
+        "https://shoolini.online/bca.php"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What marks do I need for the Shoolini online BCA?",
+        "a": "40% in Class 12, in any discipline. International students need 60%, and no maths requirement is printed.",
+        "source": "https://shoolini.online/bca.php"
+      },
+      {
+        "q": "What specialisations does the Shoolini online BCA offer?",
+        "a": "Four subject areas: AI and Machine Learning, Cyber Security, Full-Stack Development and Data Science. You take one as Subject Area Electives I to III in semesters 5 and 6.",
+        "source": "https://shoolini.online/bca.php"
+      },
+      {
+        "q": "Does the Shoolini online BCA have a project?",
+        "a": "Two, in fact. A Minor Project comes in semester 5 and a Major Project in semester 6.",
+        "source": "https://shoolini.online/bca.php"
+      },
+      {
+        "q": "How are Shoolini online BCA exams held?",
+        "a": "Shoolini's proctored exam document describes AI-based proctoring with face and ID checks, webcam and screen sharing. The same rules also allow invigilated exams on campus.",
+        "source": "https://shoolini.online/uploads/mandatory_disclosure/9.Proctored%20Examination/Online_Proctored_exam_methodology.pdf"
+      }
+    ]
+  }
+}

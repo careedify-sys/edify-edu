@@ -1,0 +1,76 @@
+{
+  "id": "mangalayatan-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://www.muonline.ac.in/courses/bca",
+  "brochureUrl": "https://www.muonline.ac.in/Documents/MU%20Online%20Brochure.pdf",
+  "blocked": [
+    { "url": "https://www.muonline.ac.in/brochures/BCA%20(2026-27).pdf", "why": "404 (broken brochure link on the BCA page)" }
+  ],
+  "fee": {
+    "printed": "Total Fee: ₹70,000 (all inclusive)",
+    "variants": [
+      "Course Fee: ₹10,000 per semester",
+      "Exam Fee: ₹1,500 per semester",
+      "Full-Year Fee: ₹23,000",
+      "One-Time Registration Fee: ₹1,000"
+    ],
+    "source": "https://www.muonline.ac.in/courses/bca",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:1476 BCA.fees '₹70K – ₹103K'",
+    "verdict": "DIFFERS"
+  },
+  "duration": { "value": "3 years (6 semesters)", "max": null, "source": "https://www.muonline.ac.in/courses/bca", "accessed": "2026-12-02" },
+  "eligibility": {
+    "value": "Completed 10+2 from a recognised board",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://www.muonline.ac.in/courses/bca",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": { "list": [], "general": true, "source": "https://www.muonline.ac.in/courses/bca", "accessed": "2026-12-02" },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Semester 6 Project (CSB-3291)",
+    "internship": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://www.muonline.ac.in/courses/bca"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Management Information System", "Problem Solving Using C", "Mathematics-I", "Financial Accounting", "English Communication", "Fundamentals of Computer System and Office Automation", "Problem Solving Using C Lab"], "source": "https://www.muonline.ac.in/courses/bca", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["System Analysis & Design", "C++ & Data Structure", "Ordinary Differential Equations", "Fundamentals of Electronics", "Creative Writing", "Logical Reasoning", "C++ & Data Structure Lab"], "source": "https://www.muonline.ac.in/courses/bca", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Computer Organization", "Operating System", "Integral Calculus", "Personality Development", "Environmental Education", "Computer Based Numerical Methods", "Operating System Lab"], "source": "https://www.muonline.ac.in/courses/bca", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Analysis and Design of Algorithms", "Object Oriented Programming with Java", "Matrix Theory", "Database Management System", "Basic Knowledge of English Grammar", "Understanding India", "Object Oriented Programming with Java Lab"], "source": "https://www.muonline.ac.in/courses/bca", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Software Engineering", "Computer Networks", "Theory of Computation", "Perspective of Physics", "Basic Abstract & Linear Algebra", "Software Engineering Lab"], "source": "https://www.muonline.ac.in/courses/bca", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["IoT & Cloud Computing", "Machine Learning Using Python", "Discrete Mathematics", "Concepts of Physics", "Machine Learning Using Python Lab", "Project"], "source": "https://www.muonline.ac.in/courses/bca", "accessed": "2026-12-02", "note": "page: Sem-6 subjects subject to change per latest curriculum" }
+  ],
+  "learning": [
+    { "claim": "Recorded and live lectures", "source": "https://www.muonline.ac.in/courses/bca", "accessed": "2026-12-02" },
+    { "claim": "Virtual lab access (Sem 5-6 descriptions; FAQ mentions practising in a virtual lab)", "source": "https://www.muonline.ac.in/courses/bca", "accessed": "2026-12-02" },
+    { "claim": "LMS with walkthrough guide; curated notes by faculty", "source": "https://www.muonline.ac.in/courses/bca", "accessed": "2026-12-02" }
+  ],
+  "examMode": { "value": "Proctored online exams written from home (university-wide brochure); mock and final exams on an online exam portal", "source": "https://www.muonline.ac.in/Documents/MU%20Online%20Brochure.pdf", "accessed": "2026-12-02" },
+  "careerSupport": [
+    { "claim": "Placement assistance and recruitment; career guidance and interview preparation from industry experts", "source": "https://www.muonline.ac.in/courses/bca", "accessed": "2026-12-02" }
+  ],
+  "otherClaims": [
+    { "claim": "Exit option of DCA (diploma) after completing 2 semesters of the first year", "source": "https://www.muonline.ac.in/courses/bca", "accessed": "2026-12-02" },
+    { "claim": "Scholarship options with fee waiver for eligible categories (no amounts on BCA page)", "source": "https://www.muonline.ac.in/courses/bca", "accessed": "2026-12-02" },
+    { "claim": "Re-evaluation fee Rs 500 per subject", "source": "https://www.muonline.ac.in/academic-faq.php", "accessed": "2026-12-02" }
+  ],
+  "deb": {
+    "rows": [
+      { "sr": "11334", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" },
+      { "sr": "5740", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "University appears in a Dec-2024 MoE complaint list (context only)"
+  },
+  "conflictsWithOurSite": [
+    { "field": "fee", "siteNow": "lib/data.ts:1476 '₹70K – ₹103K'", "official": "Total Fee: ₹70,000 (all inclusive)", "source": "https://www.muonline.ac.in/courses/bca" },
+    { "field": "eligibility", "siteNow": "lib/data.ts:1429 '10+2 ... and a graduation degree' (top-level, MBA)", "official": "10+2 from a recognised board", "source": "https://www.muonline.ac.in/courses/bca" },
+    { "field": "topCompanies", "siteNow": "lib/data.ts:1479 Amazon, TCS, Wipro, Infosys, Capgemini, HCL, ICICI Bank, HDFC Bank, Reliance Industries, MNCs", "official": "NOT PUBLISHED in page text (decision: drop the line)", "source": "https://www.muonline.ac.in/courses/bca" }
+  ],
+  "questions": [],
+  "decisions": ["FIX fee to ₹70,000 (all inclusive)", "Internship and employers NOT PUBLISHED: drop lines"]
+}

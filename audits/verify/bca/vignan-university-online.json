@@ -1,0 +1,244 @@
+{
+  "id": "vignan-university-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://vignanonline.com/bachelor-computer-application-online-degree",
+  "brochureUrl": "https://vignanonline.com/media/program/brochures/BCA.pdf",
+  "otherPages": [
+    "https://vignanonline.com/online-bca/data-science"
+  ],
+  "blocked": [],
+  "fee": {
+    "printed": "Brochure (BCA in Computer Science & IT), Indian Nationals: Yearly Fee Plan Rs. 36,000. No total printed",
+    "variants": [
+      "Brochure: one-time University Registration Fee Rs. 1,000; Examination Fee Rs. 4,000 per year (separate lines)",
+      "Brochure: SAARC registration Rs. 2,250, exam Rs. 4,500/yr; foreign $800/yr, registration $30, exam $60/yr",
+      "Web page /online-bca/data-science (MCA template, see notes): Semester ₹27,500; Annual ₹55,000; Total Fee Plan ₹110,000; registration Rs. 1,000; exam Rs. 4,000/yr",
+      "Web page /online-bca/data-science: 'EMI starting ₹2,900/ month*'"
+    ],
+    "source": "https://vignanonline.com/media/program/brochures/BCA.pdf",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:2499 programFees.bca 121000 (comment: tuition 108000 + exam 3x4000 + reg 1000, a sum of parts); lib/data.ts:2550 BCA.fees '₹1,21,000'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "3 years (6 semesters)",
+    "max": null,
+    "source": "https://vignanonline.com/media/program/brochures/BCA.pdf",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "Intermediate (+2) in any discipline (regular, distance or vocational) with minimum 50% or 5.2 CGPA; SC/ST 45% or 4.7 CGPA. BCA page FAQ: 10+2 from a recognised board with at least 50% aggregate",
+    "mathsRequired": false,
+    "minPercent": "50% (45% SC/ST)",
+    "source": "https://vignanonline.com/media/program/brochures/BCA.pdf",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [
+      "Computer Science and Information Technology"
+    ],
+    "general": false,
+    "note": "Brochure names this elective with one six-semester course list. Overview page also names Cyber Security, Cloud Computing and Data Science, but none has a published curriculum; the \"Online BCA in Data Science\" page shows MCA content (heading \"Online MCA in Data Science\", 2 YEARS). Other tracks: NOT PUBLISHED (decision: drop the line)",
+    "source": "https://vignanonline.com/media/program/brochures/BCA.pdf",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Project carried out between Sem 5 and Sem 6, evaluated in Sem 6",
+    "internship": null,
+    "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "English",
+        "Applied Mathematics",
+        "Introduction to Computer Architecture",
+        "Data Structures (lab)",
+        "Programming in C (lab)",
+        "Quantitative Techniques"
+      ],
+      "source": "https://vignanonline.com/media/program/brochures/BCA.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Discrete Mathematics",
+        "Relational Database Management Systems (lab)",
+        "Operating Systems Using Linux (lab)",
+        "Computer Networks",
+        "Technology for Business",
+        "Communicative English"
+      ],
+      "source": "https://vignanonline.com/media/program/brochures/BCA.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Statistics",
+        "Design & Analysis of Algorithms (lab)",
+        "Python Programming (lab)",
+        "Cloud Computing Foundations",
+        "Environmental Science"
+      ],
+      "source": "https://vignanonline.com/media/program/brochures/BCA.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Internet of Things",
+        "Data Mining",
+        "Web Technologies (lab)",
+        "Object Oriented Programming using JAVA (lab)",
+        "Entrepreneurship"
+      ],
+      "source": "https://vignanonline.com/media/program/brochures/BCA.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Software Engineering",
+        "Business Management",
+        "Mobile Application Development",
+        "Research Methodology",
+        "Personal and Managerial Effectiveness"
+      ],
+      "source": "https://vignanonline.com/media/program/brochures/BCA.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "IT Project Management",
+        "IT Laws & Cybersecurity",
+        "Introduction To Business Analytics",
+        "Ethics and Values",
+        "Project"
+      ],
+      "source": "https://vignanonline.com/media/program/brochures/BCA.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "120 study hours per course; interactive audio-video and pre-recorded video lectures; self e-learning material; discussion forum",
+      "source": "https://vignanonline.com/bachelor-computer-application-online-degree",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "8 to 12 hours of live online sessions on weekends; live Q&A with faculty",
+      "source": "https://vignanonline.com/bachelor-computer-application-online-degree",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Hands-on practical and lab exercises for tech courses; lab-based courses marked in the brochure",
+      "source": "https://vignanonline.com/bachelor-computer-application-online-degree",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Study material and assessments on an interactive LMS",
+      "source": "https://vignanonline.com/bachelor-computer-application-online-degree",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "Technology-enabled online proctored examinations, twice a year",
+    "source": "https://vignanonline.com/bachelor-computer-application-online-degree",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [
+    {
+      "claim": "Career advancement services team; resume building and placement training program; career mentorship; counselling on further studies",
+      "source": "https://vignanonline.com/bachelor-computer-application-online-degree",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Online and on-campus guest lectures from corporate leaders; weekend online mentoring",
+      "source": "https://vignanonline.com/bachelor-computer-application-online-degree",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "otherClaims": [
+    {
+      "claim": "FAQ: online BCA is UGC entitled and the same as the on-campus BCA",
+      "source": "https://vignanonline.com/bachelor-computer-application-online-degree",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Fee payable with 'easy EMI with 0% interest'",
+      "source": "https://vignanonline.com/bachelor-computer-application-online-degree",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "9894",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATION"
+      },
+      {
+        "sr": "40",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATION"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Register name Vignan`s Foundation for Science, Technology and Research"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "programFees.bca / BCA.fees",
+      "siteNow": "lib/data.ts:2499 121000; lib/data.ts:2550 '₹1,21,000' (built by adding tuition, three exam fees and registration)",
+      "official": "Brochure: Yearly Fee Plan Rs. 36,000, no total printed; the /online-bca/data-science page prints Total Fee Plan ₹110,000. Neither source prints ₹1,21,000. MAJOR: list only",
+      "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+    },
+    {
+      "field": "BCA.specs",
+      "siteNow": "lib/data.ts:2549 ['Data Science']",
+      "official": "Brochure is for Computer Science & IT; overview names four electives; menu links Data Science only",
+      "source": "https://vignanonline.com/bachelor-computer-application-online-degree"
+    },
+    {
+      "field": "eligibility (record level)",
+      "siteNow": "lib/data.ts:2517 'Graduation with 50% marks'",
+      "official": "BCA: +2 with 50% (45% SC/ST)",
+      "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+    }
+  ],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Electives",
+        "value": "Computer Science and Information Technology (only elective with a published curriculum)",
+        "status": "FOUND",
+        "source": "https://vignanonline.com/media/program/brochures/BCA.pdf",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Cyber Security / Cloud Computing / Data Science tracks",
+        "value": "Named on overview page only; DS page is MCA content",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://vignanonline.com/bachelor-computer-application-online-degree",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "Vignan BCA fee: our ₹1,21,000 is a sum of parts; brochure prints Rs. 36,000 a year (no total) and the Data Science page prints Total ₹1,10,000. MAJOR, which does Rishi want? https://vignanonline.com/media/program/brochures/BCA.pdf",
+      "Vignan /online-bca/data-science is titled 'Online MCA in Data Science', shows 2 years, 4 semesters and graduate eligibility; is a BCA Data Science elective really offered? https://vignanonline.com/online-bca/data-science"
+    ]
+  }
+}

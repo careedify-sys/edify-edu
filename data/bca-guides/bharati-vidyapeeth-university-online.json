@@ -1,0 +1,259 @@
+{
+  "id": "bharati-vidyapeeth-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/bharati-vidyapeeth-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Bharati Vidyapeeth sells this as an online BCA (Honors). You earn the BCA after 36 months and can stay on for a fourth, Honours year. Four specialisations are listed (Data Analysis, Information Security, Data Science and Information Systems), and the programming runs from C to Java, web development, Python, C# and PHP.",
+      "sources": [
+        "https://bharatividyapeethonline.com/courses/bca/"
+      ]
+    },
+    "structure": {
+      "text": "The BCA degree is semesters 1 to 6. Semesters 7 and 8 belong to the Honours year alone.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "36 months for the BCA degree",
+          "source": "https://bharatividyapeethonline.com/courses/bca/"
+        },
+        {
+          "label": "Honours year",
+          "value": "12 more months for Honours; the Honours route must be finished within 7 years",
+          "source": "https://bharatividyapeethonline.com/courses/bca/"
+        },
+        {
+          "label": "Exit points",
+          "value": "Certificate after year 1, diploma after year 2, degree after year 3 and Honours after year 4",
+          "source": "https://bharatividyapeethonline.com/courses/bca/"
+        },
+        {
+          "label": "Projects",
+          "value": "Minor Project I inside the semester 4 lab course; a community or software project in semester 7 (Honours)",
+          "source": "https://bharatividyapeethonline.com/courses/bca/"
+        },
+        {
+          "label": "Internship",
+          "value": "An Internship Project and a Research Publication in semester 8 (Honours only)",
+          "source": "https://bharatividyapeethonline.com/courses/bca/"
+        },
+        {
+          "label": "Marks split",
+          "value": "30% internal and 70% end-semester examination",
+          "source": "https://bharatividyapeethonline.com/courses/bca/"
+        }
+      ],
+      "sources": [
+        "https://bharatividyapeethonline.com/courses/bca/"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Fundamentals of IT",
+          "C Programming",
+          "Organization of IT Business",
+          "Discrete Mathematics",
+          "Lab on MS-Office Suite",
+          "Lab on C Programming",
+          "Universal Human Values",
+          "Language I"
+        ],
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Web Development Technology",
+          "DBMS I",
+          "Data Structures using C",
+          "Financial Accounting",
+          "Lab on Data Structures using C",
+          "Lab on Web Development Technology",
+          "Environmental Studies",
+          "Community Work (Swachh Bharat Abhiyan)"
+        ],
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Operating Systems",
+          "Software Engineering",
+          "Java Programming",
+          "Statistics",
+          "Lab on Oracle",
+          "Lab on Java",
+          "Start-up Management",
+          "Yoga & Meditation"
+        ],
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Computer Networks",
+          "Advanced JAVA",
+          "Advanced HTML with JavaScript and CSS",
+          "Optimization Techniques",
+          "Lab on Advanced JAVA",
+          "Lab on HTML/JS/CSS & Minor Project I",
+          "Cyber Security",
+          "Mathematical Aptitude"
+        ],
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Basic Python Programming",
+          "Dot Net Programming using C#",
+          "Entrepreneurship Development",
+          "Elective I",
+          "Lab on Python",
+          "Lab on Dot Net and C#",
+          "IT-based Aptitude",
+          "Human Rights"
+        ],
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Data Warehousing and Data Mining",
+          "Web Programming (PHP)",
+          "Software Project Management",
+          "Elective II",
+          "Lab on Web Programming with Project",
+          "Lab on Data Visualization",
+          "Digital Marketing",
+          "Indian Culture"
+        ],
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      },
+      {
+        "semester": 7,
+        "subjects": [
+          "Introduction to AI and ML",
+          "Object Oriented Analysis and Design",
+          "Project (community or software based)",
+          "Mobile Application Development with Lab"
+        ],
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      },
+      {
+        "semester": 8,
+        "subjects": [
+          "Cloud Computing",
+          "Enterprise Resource Planning",
+          "Block Chain Technology",
+          "Internship Project",
+          "Research Publication"
+        ],
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      }
+    ],
+    "learning": {
+      "text": "Teaching happens on the university's online learning management system.",
+      "items": [
+        {
+          "text": "Live and self-paced lectures, discussion forums and assignments on the learning management system.",
+          "source": "https://bharatividyapeethonline.com/courses/bca/"
+        },
+        {
+          "text": "English is the medium of instruction and of examination, and there are two intakes a year.",
+          "source": "https://bharatividyapeethonline.com/courses/bca/"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Data Analysis",
+        "specSlug": "data-analysis",
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      },
+      {
+        "name": "Information Security",
+        "specSlug": "information-security",
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      },
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      },
+      {
+        "name": "Information Systems",
+        "specSlug": "information-systems",
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      }
+    ],
+    "eligibility": {
+      "text": "A Class 12 (10+2) pass in any stream, or an equivalent, from a recognised board.",
+      "source": "https://bharatividyapeethonline.com/courses/bca/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You come from commerce, arts or science. Any Class 12 stream is accepted.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You like the idea of an optional fourth year that adds an internship and a research publication.",
+          "basis": "structure"
+        },
+        {
+          "text": "You want to pick up several languages over the degree: C, Java, Python, C# and PHP.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You need an internship within three years. The only one sits in the Honours year.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The university says the programme aims at roles such as system analyst, system engineer, software engineer and programmer. Some BCA graduates go on to an MCA instead.",
+      "roles": [
+        "System analyst",
+        "System engineer",
+        "Software engineer",
+        "Programmer"
+      ],
+      "support": [
+        {
+          "text": "Placement assistance.",
+          "source": "https://bharatividyapeethonline.com/courses/bca/"
+        }
+      ],
+      "sources": [
+        "https://bharatividyapeethonline.com/courses/bca/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the Bharati Vidyapeeth online BCA after commerce or arts?",
+        "a": "Yes. Any stream is accepted, as long as you have a Class 12 (10+2) pass or an equivalent from a recognised board.",
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      },
+      {
+        "q": "Is the Bharati Vidyapeeth online BCA 3 years or 4 years?",
+        "a": "Both are possible. The BCA takes 36 months, and the optional Honours year adds 12 more; the Honours route has to be completed within 7 years.",
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      },
+      {
+        "q": "What specialisations does the Bharati Vidyapeeth online BCA offer?",
+        "a": "Four: Data Analysis, Information Security, Data Science and Information Systems.",
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      },
+      {
+        "q": "Does the Bharati Vidyapeeth online BCA include an internship?",
+        "a": "Only if you take the Honours year. Semester 8 carries an Internship Project and a Research Publication.",
+        "source": "https://bharatividyapeethonline.com/courses/bca/"
+      }
+    ]
+  }
+}

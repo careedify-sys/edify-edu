@@ -1,0 +1,80 @@
+{
+  "id": "sharda-university-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://shardaonline.ai/programs/sharda/bca/",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "Indian Nationals: Total Program Fee ₹1,35,000; Per Semester ₹22,500; Per Year ₹45,000",
+    "variants": [
+      "Registration ₹500 one-time and Exam ₹3,500 per year (domestic), listed separately",
+      "SAARC: registration ₹1,000, exam ₹5,000/yr",
+      "International: total $2,100; $350/semester; $700/year; registration $10, exam $60/yr",
+      "Campus Immersion option (domestic only): ₹55,000/semester, ₹1,10,000/year, Total ₹3,30,000",
+      "'No Cost EMI available on education loans' (no monthly figure)",
+      "Page footer: 'Curriculum and fees last reviewed: 1 December 2026'"
+    ],
+    "source": "https://shardaonline.ai/programs/sharda/bca/",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:2464 BCA.fees '₹1.35L'; lib/data.ts:2382 programFees.bca 120000",
+    "verdict": "DIFFERS"
+  },
+  "duration": { "value": "3 Years, 6 Semesters", "max": null, "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" },
+  "eligibility": { "value": "Class 12 (no percentage or subject requirement printed)", "mathsRequired": null, "minPercent": null, "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" },
+  "specialisations": {
+    "list": ["AI & Generative AI", "MLOps & AI Engineering", "Data Science & Big Data", "Cloud Computing", "Cyber Security", "Full-Stack Development"],
+    "general": false,
+    "note": "Chosen at the start of Semester 5; Sem 1-4 common. Page also shows a 'Specializations 10' counter that conflicts with the six listed. DEB register row is 'BACHELOR OF COMPUTER APPLICATIONS (GENERAL)'",
+    "source": "https://shardaonline.ai/programs/sharda/bca/",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 120,
+    "project": "Specialisation Capstone/Portfolio (6 credits) in Semester 6",
+    "internship": "Industry Internship/Live Project (3 credits) in Semester 5",
+    "source": "https://shardaonline.ai/programs/sharda/bca/ (20 credits per semester printed for each of 6 semesters)"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Computational Thinking & Problem Solving", "Computer Systems, Digital Logic & Architecture", "Web Foundations: HTML, CSS & JavaScript", "Mathematics for Computing I: Logic, Sets & Discrete Structures", "Communication & Professional Skills I", "Environmental Sustainability, Human Values & Green Computing", "AI Literacy, Responsible Technology & Data Privacy"], "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Data Structures", "Object-Oriented Programming with Java", "Database Management Systems & SQL", "Mathematics for Computing II: Statistics, Probability & Linear Algebra Essentials", "Operating Systems (Unix/Linux & Shell Programming)", "Communication & Professional Skills II"], "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Computer Networks & Data Security Fundamentals", "Software Engineering", "Frontend Application Development", "Backend Development & REST API Engineering", "Data Analytics & Visualisation", "UI/UX Design"], "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Design & Analysis of Algorithms (with Lab)", "Applied Machine Learning Foundations", "Cloud Computing & DevOps Foundations", "Cybersecurity Fundamentals", "Advanced Databases & Datawarehousing", "IT Project Management"], "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["DevOps & Project Delivery", "Career Readiness, Aptitude & Workplace Communication", "Industry Internship/Live Project", "+ three specialisation courses (AI&GenAI: Advanced Machine Learning; Deep Learning & Computer Vision; NLP & Transformer Foundations | MLOps: Machine Learning Engineering; Model Deployment & Serving; Data Engineering for ML Systems | Data Science: Statistical Inference & Experimentation; Data Wrangling, EDA & BI; Predictive Analytics with ML | Cloud: Cloud Architecture & Core Services; Cloud Networking, Identity & Security; Containers and Infrastructure as Code | Cyber: Network Security & Cryptography; Cyber Threat Intelligence; Cyber Security: Concept and Practices | Full-Stack: Advanced Frontend Engineering; AI-Integrated API Engineering; Mobile & Cross-Platform Application Development)"], "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Technology Entrepreneurship, Product Management & Leadership", "Specialisation Capstone/Portfolio", "+ three specialisation courses (AI&GenAI: Generative AI Application Engineering; Agentic AI; AI Deployment, Governance & Product Engineering | MLOps: Kubernetes for ML Models; Model Monitoring & Responsible AI Operations; GenAI Ops | Data Science: Data Engineering & Big Data Ecosystems; Time Series Analytics; Cloud Data Platforms & DataOps | Cloud: Cloud-Native Application Development & Microservices; IoT & Edge Computing; Multi-Cloud, Migration, Backup & DR | Cyber: Ethical Hacking & Vulnerability Assessment; Cloud, Identity & Endpoint Security; Digital Forensics & Privacy | Full-Stack: System Design, Microservices & Distributed Applications; AI-Powered Web Applications; Modern Full-Stack Frameworks & Deployment)"], "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" }
+  ],
+  "learning": [
+    { "claim": "Web platform with study material and digitised lectures, on any device", "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" },
+    { "claim": "Six specialisation-aligned virtual labs in the browser (Docker sandbox, ML notebooks, cyber range, cloud playground)", "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" },
+    { "claim": "Mobile app with in-app coding, progress reports, quizzes, class chat and attendance", "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" },
+    { "claim": "AI-generated quizzes and AI-reviewed code submissions", "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" }
+  ],
+  "examMode": { "value": null, "source": null, "accessed": "2026-12-02" },
+  "careerSupport": [
+    { "claim": "AI Interviewer for mock interviews and a Resume Builder in the app", "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" },
+    { "claim": "Career Readiness, Aptitude & Workplace Communication course in Sem 5; 'Talk to a Placement Counsellor' link", "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" }
+  ],
+  "otherClaims": [
+    { "claim": "Online degree described as equivalent to on-campus Sharda degree, same certificate and grade card", "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" },
+    { "claim": "Admissions open for January 2027 session; intake box says July/Aug", "source": "https://shardaonline.ai/programs/sharda/bca/", "accessed": "2026-12-02" }
+  ],
+  "deb": {
+    "rows": [
+      { "sr": "11571", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS (GENERAL)" },
+      { "sr": "3682", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS (GENERAL)" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Register lists only the (GENERAL) BCA; the six tracks are not separate register rows"
+  },
+  "conflictsWithOurSite": [
+    { "field": "programFees.bca", "siteNow": "lib/data.ts:2382 120000", "official": "Total Program Fee ₹1,35,000 (BCA.fees at :2464 already shows ₹1.35L, so the record disagrees with itself). MAJOR: list only", "source": "https://shardaonline.ai/programs/sharda/bca/" },
+    { "field": "BCA.specs", "siteNow": "lib/data.ts:2459 ['General Management']", "official": "Six tracks: AI & Generative AI, MLOps & AI Engineering, Data Science & Big Data, Cloud Computing, Cyber Security, Full-Stack Development", "source": "https://shardaonline.ai/programs/sharda/bca/" },
+    { "field": "BCA.roles", "siteNow": "lib/data.ts:2466 Management Trainee, Business Analyst, Operations Executive", "official": "Page lists tech roles (Full Stack Developer, Mobile App Developer, Data Analyst, ML Engineer, Cloud Engineer, Cyber Security Analyst)", "source": "https://shardaonline.ai/programs/sharda/bca/" },
+    { "field": "eligibility (record level)", "siteNow": "lib/data.ts:2414 'Graduation (no minimum percentage published)'", "official": "BCA: Class 12", "source": "https://shardaonline.ai/programs/sharda/bca/" }
+  ],
+  "questions": [
+    "Sharda BCA: programFees.bca is 120000 (lib/data.ts:2382) while the portal and our BCA.fees show ₹1,35,000 total; MAJOR, Rishi's call. https://shardaonline.ai/programs/sharda/bca/",
+    "Sharda BCA page carries campus-style claims (Mode Full-Time, Campus Gr. Noida, 90% placement, ₹8 LPA average, recruiter logos) on the online page; not recorded, confirm we keep them off our pages. https://shardaonline.ai/programs/sharda/bca/"
+  ]
+}

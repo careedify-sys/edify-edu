@@ -1,0 +1,235 @@
+{
+  "id": "assam-don-bosco-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://dbuniversity.ac.in/dbucdoe/online-bca",
+  "brochureUrl": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/BCA.pdf",
+  "blocked": [
+    {
+      "url": "https://dbuniversity.ac.in/dbucdoe/online-bca (Get Fee Details / Download Brochure / Download Syllabus)",
+      "why": "javascript:void placeholders, no PDF URL; fee details behind a lead form"
+    }
+  ],
+  "fee": {
+    "printed": "INR 25,000/- per semester (six semester rows; \"includes course and examination fee\", one row \"includes course and project fee\"); no total printed",
+    "variants": [],
+    "source": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/BCA.pdf",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:5944 BCA.fees '₹60K – ₹200K' (placeholder range)",
+    "verdict": "DIFFERS",
+    "note": "Online BCA Programme Project Report, session 2025-26, section 6.3; row labels printed 1st, 2nd, 3rd, 4th, 3rd, 4th"
+  },
+  "duration": {
+    "value": "3 years (6 semesters), minimum duration",
+    "max": null,
+    "source": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/BCA.pdf",
+    "accessed": "2026-12-02",
+    "maxNote": "NOT PUBLISHED (decision: drop the line) (no maximum in PPR, BCA page or CDOE regulation PDFs)"
+  },
+  "eligibility": {
+    "value": "A pass in 10+2 or equivalent in any stream from a recognised board; international applicants 12 years of schooling or equivalent. FAQ says subject and minimum-mark rules may vary",
+    "mathsRequired": null,
+    "minPercent": null,
+    "source": "https://dbuniversity.ac.in/dbucdoe/online-bca",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "No specialisation on the page; topic tags only. DEB row names the programme 'BACHELOR OF COMPUTER APPLICATIONS (GENERAL)'",
+    "source": "https://dbuniversity.ac.in/dbucdoe/online-bca",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Minor Project (Semester 6)",
+    "internship": "Internship (Semester 5)",
+    "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Computer Programming in C Language (with lab)",
+        "Cyber Law and Ethics",
+        "Computer Fundamentals",
+        "Fundamentals of Business, Management & Economics",
+        "Environmental Studies",
+        "Service Learning",
+        "Business Communication"
+      ],
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Data Structures Using C (with lab)",
+        "E-Commerce Technologies",
+        "Hardware and Server Maintenance",
+        "Communicative English I",
+        "Indian Economy",
+        "Digital and Technological Solutions",
+        "Understanding India",
+        "Service-Learning Practice"
+      ],
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Introduction to Java Programming (with lab)",
+        "Digital Logic Design (with lab)",
+        "Enterprise Resource Planning",
+        "Multimedia and Graphics",
+        "Service-Learning Practice",
+        "Emotional Intelligence"
+      ],
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Operating System (with lab)",
+        "Computer Organization and Architecture (with lab)",
+        "Relational Database Management Systems (with lab)",
+        "Basics of Web Designing (with lab)",
+        "Communicative English II"
+      ],
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Computer Network Fundamentals (with lab)",
+        "Web Technologies (with lab)",
+        "Software Engineering (with lab)",
+        "Basics of Python (with lab)",
+        "Internship"
+      ],
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Cloud Computing",
+        "Android Application Development Fundamentals",
+        "Network Security",
+        "Business Statistics",
+        "Minor Project"
+      ],
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "100% online through an LMS: live and recorded lectures, digital study material, assignments and quizzes, case studies and projects, faculty guidance, discussion forums; self-paced",
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "Online, scheduled through the LMS, with live video proctoring, facial recognition and AI-based monitoring",
+    "source": "https://dbuniversity.ac.in/dbucdoe/online-bca",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [
+    {
+      "claim": "Student support: academic guidance, faculty support, LMS technical help, exam support, helpdesk. Page lists roles (Software Developer, Web Developer, Data Analyst, IT Support Executive) and says outcomes depend on skills and employer; no placement guarantee",
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "otherClaims": [
+    {
+      "claim": "Online degree described as the same degree as on-campus; page advises checking approval status on the UGC-DEB portal before enrolling",
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "BCA page says 'Admissions Open 2026'; CDOE home says admissions open for 2027",
+      "source": "https://dbuniversity.ac.in/dbucdoe/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "PPR 6.5(e): semester-end exams conducted at designated examination centres; exam-standards PDF describes an online proctored examination centre at ADBU",
+      "source": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/BCA.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11563",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS (GENERAL)"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "No 2025-26 BCA row in any mode (2025-26 Online rows for ADBU cover MCA and one other programme). Older row 5602 is 2020-21 ODL (Recognised)."
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "fee",
+      "siteNow": "lib/data.ts:5944 '₹60K – ₹200K'",
+      "official": "no fee printed",
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+    },
+    {
+      "field": "specs",
+      "siteNow": "lib/data.ts:5943 ['Computer Science and Information Technology']",
+      "official": "no specialisation; DEB 'BCA (GENERAL)'",
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+    },
+    {
+      "field": "duration max",
+      "siteNow": "lib/data.ts:5945 '3 Yrs (max 5)'",
+      "official": "3 years; maximum not stated",
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+    },
+    {
+      "field": "eligibility (top-level)",
+      "siteNow": "lib/data.ts:5901 'A graduate in any stream...'",
+      "official": "10+2 in any stream",
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+    },
+    {
+      "field": "internshipType",
+      "siteNow": "lib/data.ts:5949 'Industry project and virtual internship'",
+      "official": "Internship (Sem 5) and Minor Project (Sem 6)",
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+    }
+  ],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Fee",
+        "value": "INR 25,000 per semester (PPR 2025-26); no total",
+        "status": "FOUND",
+        "source": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/BCA.pdf",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Maximum duration",
+        "value": "Not printed; drop \"max 5\"",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/BCA.pdf",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "ADBU BCA: no fee is printed (fee details sit behind a lead form); our hub shows a ₹60K-₹200K placeholder. Can you get the official BCA fee? https://dbuniversity.ac.in/dbucdoe/online-bca",
+      "ADBU BCA: our '3 Yrs (max 5)' has no source on the BCA page. Keep max 5? https://dbuniversity.ac.in/dbucdoe/online-bca"
+    ]
+  }
+}

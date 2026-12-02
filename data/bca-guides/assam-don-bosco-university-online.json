@@ -1,0 +1,201 @@
+{
+  "id": "assam-don-bosco-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/assam-don-bosco-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Assam Don Bosco University offers one general online BCA, with no named specialisation, over 3 years and six semesters. The computing core covers C, Java, Python, databases, networks and web design. Business and social subjects sit beside it, including Indian Economy, Enterprise Resource Planning and service learning, and the degree ends with an internship in semester 5 and a Minor Project in semester 6.",
+      "sources": [
+        "https://dbuniversity.ac.in/dbucdoe/online-bca"
+      ]
+    },
+    "structure": {
+      "text": "The semester list below comes from the university's BCA page. Subjects marked (with lab) include practical work.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/BCA.pdf"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/BCA.pdf"
+        },
+        {
+          "label": "Internship",
+          "value": "Internship in semester 5",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+        },
+        {
+          "label": "Project",
+          "value": "Minor Project in semester 6",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+        },
+        {
+          "label": "Exam mode",
+          "value": "Proctored online exams at designated examination centres",
+          "source": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/BCA.pdf"
+        }
+      ],
+      "sources": [
+        "https://dbuniversity.ac.in/dbucdoe/online-bca"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Computer Programming in C Language (with lab)",
+          "Cyber Law and Ethics",
+          "Computer Fundamentals",
+          "Fundamentals of Business, Management & Economics",
+          "Environmental Studies",
+          "Service Learning",
+          "Business Communication"
+        ],
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Data Structures Using C (with lab)",
+          "E-Commerce Technologies",
+          "Hardware and Server Maintenance",
+          "Communicative English I",
+          "Indian Economy",
+          "Digital and Technological Solutions",
+          "Understanding India",
+          "Service-Learning Practice"
+        ],
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Introduction to Java Programming (with lab)",
+          "Digital Logic Design (with lab)",
+          "Enterprise Resource Planning",
+          "Multimedia and Graphics",
+          "Service-Learning Practice",
+          "Emotional Intelligence"
+        ],
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Operating System (with lab)",
+          "Computer Organization and Architecture (with lab)",
+          "Relational Database Management Systems (with lab)",
+          "Basics of Web Designing (with lab)",
+          "Communicative English II"
+        ],
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Computer Network Fundamentals (with lab)",
+          "Web Technologies (with lab)",
+          "Software Engineering (with lab)",
+          "Basics of Python (with lab)",
+          "Internship"
+        ],
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Cloud Computing",
+          "Android Application Development Fundamentals",
+          "Network Security",
+          "Business Statistics",
+          "Minor Project"
+        ],
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+      }
+    ],
+    "learning": {
+      "text": "The programme runs fully online on the university's learning platform, and you can work through it at your own pace.",
+      "items": [
+        {
+          "text": "Live and recorded lectures, digital study material, assignments and quizzes on the learning platform.",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+        },
+        {
+          "text": "Case studies, projects, faculty guidance and discussion forums.",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A pass in Class 12 (10+2) or an equivalent, in any stream, from a recognised board. The university's FAQ notes that subject and minimum-mark rules may vary, so confirm with it before you apply.",
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+    },
+    "examMode": {
+      "value": "Proctored online exams; the programme report says semester-end exams are held at designated examination centres",
+      "source": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/BCA.pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You finished Class 12 in any stream. No particular subject is required.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You would like economics, business and ERP subjects alongside your programming.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want an internship inside the degree. It sits in semester 5.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You already know you want data science, AI or cyber security as a named track. This BCA has no tracks.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want nothing but computing. Service learning, Indian Economy and Understanding India are part of the list.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The BCA page lists the roles below and adds that outcomes depend on your skills and the employer. Some graduates also continue to an MCA.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Data analyst",
+        "IT support executive"
+      ],
+      "sources": [
+        "https://dbuniversity.ac.in/dbucdoe/online-bca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Who can apply for the Assam Don Bosco University online BCA?",
+        "a": "You need a pass in Class 12 or an equivalent, in any stream, from a recognised board. The FAQ adds that subject and minimum-mark rules may vary.",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+      },
+      {
+        "q": "Does the Assam Don Bosco University online BCA have specialisations?",
+        "a": "No. It is a single general programme with a fixed subject list for each semester.",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+      },
+      {
+        "q": "Is there an internship in the Assam Don Bosco University online BCA?",
+        "a": "Yes. The internship comes in semester 5, followed by a Minor Project in semester 6.",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-bca"
+      },
+      {
+        "q": "How are Assam Don Bosco University online BCA exams held?",
+        "a": "Exams are online and proctored. The programme report says semester-end exams take place at designated examination centres, so check your centre before you enrol.",
+        "source": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/BCA.pdf"
+      }
+    ]
+  }
+}

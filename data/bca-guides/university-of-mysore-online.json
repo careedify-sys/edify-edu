@@ -1,0 +1,195 @@
+{
+  "id": "university-of-mysore-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/university-of-mysore-online-online-bca-2026-12-02.md",
+  "officialDomains": [
+    "uni-mysore.in"
+  ],
+  "sections": {
+    "overview": {
+      "text": "The University of Mysore's online BCA is a single general programme of 3 years and six semesters, with up to 5 years allowed to finish. There are no specialisations. Five semesters of programming, maths, systems and networks subjects lead into a final semester of project work.",
+      "sources": [
+        "https://www.uni-mysore.in/online-bca-degree-program"
+      ]
+    },
+    "structure": {
+      "text": "No tracks are offered. The whole of semester 6 is project work.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years, 6 semesters",
+          "source": "https://www.uni-mysore.in/online-bca-degree-program"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "5 years",
+          "source": "https://www.uni-mysore.in/online-bca-degree-program"
+        },
+        {
+          "label": "Credits",
+          "value": "120",
+          "source": "https://www.uni-mysore.in/online-bca-degree-program"
+        },
+        {
+          "label": "Project",
+          "value": "Project Work in semester 6",
+          "source": "https://www.uni-mysore.in/online-bca-degree-program"
+        },
+        {
+          "label": "Exam cycles",
+          "value": "January and July",
+          "source": "https://www.uni-mysore.in/assets/PDFS/national/mysore-university-online-bca-brochure.pdf"
+        }
+      ],
+      "sources": [
+        "https://www.uni-mysore.in/online-bca-degree-program"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "English-I",
+          "Basics of Digital Electronics",
+          "Mathematics",
+          "Computer Fundamentals & Problem Solving",
+          "C Programming",
+          "C Programming Lab"
+        ],
+        "source": "https://www.uni-mysore.in/online-bca-degree-program"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "English-II",
+          "Data Structures & Applications",
+          "Operating System",
+          "Discrete Mathematics",
+          "Accounting and Financial Management",
+          "Data Structures Lab"
+        ],
+        "source": "https://www.uni-mysore.in/online-bca-degree-program"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "English-III",
+          "Computer Architecture & Microprocessor",
+          "OOPS with C++",
+          "Software Engineering",
+          "DBMS",
+          "OOPS with C++ Lab"
+        ],
+        "source": "https://www.uni-mysore.in/online-bca-degree-program"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "English-IV",
+          "Data Communication & Computer Networks",
+          "Computer Oriented Numerical Analysis & Statistical Methods",
+          "Data Warehousing & Data Mining",
+          "Computer Graphics",
+          "DBMS Lab"
+        ],
+        "source": "https://www.uni-mysore.in/online-bca-degree-program"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Constitution of India",
+          "Environmental Studies",
+          "Java",
+          "Operation Research",
+          "Computer Systems & Network Security",
+          "System Software"
+        ],
+        "source": "https://www.uni-mysore.in/online-bca-degree-program"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Project Work"
+        ],
+        "source": "https://www.uni-mysore.in/online-bca-degree-program"
+      }
+    ],
+    "learning": {
+      "text": "Study is built around online resources you work through at your own pace.",
+      "items": [
+        {
+          "text": "E-books, study guides, self-assessment, discussion forums, interactive videos and web resources.",
+          "source": "https://www.uni-mysore.in/online-bca-degree-program"
+        },
+        {
+          "text": "E-content, e-tutorials (recorded lectures) and web resources.",
+          "source": "https://www.uni-mysore.in/assets/PDFS/national/mysore-university-online-bca-brochure.pdf"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "You need a Class 12 pass from a recognised board or NIOS, or Class 10 plus a diploma equivalent to Class 12. Your Class 12 must include an elective such as Mathematics, Computer Science and IT, Business Mathematics, Statistics, IT, Computer Maintenance, Quantitative Techniques, Business Statistics or Economics.",
+      "source": "https://www.uni-mysore.in/online-bca-degree-program"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your Class 12 electives included maths, statistics, computer science or economics.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You may need extra time, and up to 5 years to finish would help.",
+          "basis": "structure"
+        },
+        {
+          "text": "You like the idea of a final semester given to a single project.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "None of your Class 12 electives was in maths, computing, statistics or economics.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You are looking for a specialisation track. Mysore has none.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "DBMS, networks and security subjects in the syllabus line up with developer, database and network support jobs. Many graduates go on to an MCA.",
+      "roles": [
+        "Software developer",
+        "Database administrator",
+        "Network support engineer",
+        "IT support executive"
+      ],
+      "sources": [
+        "https://www.uni-mysore.in/online-bca-degree-program"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths for the University of Mysore online BCA?",
+        "a": "In effect, yes. The programme section and prospectus ask for a Class 12 elective such as Mathematics, Computer Science and IT, Statistics or Economics, and Business Mathematics and Quantitative Techniques also count.",
+        "source": "https://www.uni-mysore.in/online-bca-degree-program"
+      },
+      {
+        "q": "How long do I have to finish the Mysore online BCA?",
+        "a": "Up to 5 years, though the standard length is 3.",
+        "source": "https://www.uni-mysore.in/online-bca-degree-program"
+      },
+      {
+        "q": "When are Mysore online BCA exams held?",
+        "a": "In January and July, according to the prospectus.",
+        "source": "https://www.uni-mysore.in/assets/PDFS/national/mysore-university-online-bca-brochure.pdf"
+      },
+      {
+        "q": "What happens in semester 6 of the Mysore online BCA?",
+        "a": "Only Project Work. All the taught subjects come in semesters 1 to 5.",
+        "source": "https://www.uni-mysore.in/online-bca-degree-program"
+      }
+    ]
+  }
+}

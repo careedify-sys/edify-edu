@@ -1,0 +1,119 @@
+{
+  "id": "srinivas-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": null,
+  "brochureUrl": null,
+  "blocked": [
+    {
+      "url": "https://srinivasuniversity.edu.in",
+      "why": "robots.txt: User-agent ClaudeBot Disallow /"
+    },
+    {
+      "url": "https://srinivasgroup.com/robots.txt",
+      "why": "ClaudeBot disallowed (also www.); srinivasuniversity.ac.in and online subdomains do not resolve (2026-12-02)"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "variants": [],
+    "source": null,
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:11303 'Not published'",
+    "verdict": "NOT FOUND"
+  },
+  "duration": {
+    "value": "4 years",
+    "max": null,
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": null,
+    "mathsRequired": null,
+    "minPercent": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": null,
+    "credits": null,
+    "project": null,
+    "internship": null,
+    "source": null
+  },
+  "curriculum": [],
+  "learning": [],
+  "examMode": {
+    "value": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [],
+  "deb": {
+    "rows": [
+      {
+        "sr": "13465",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "Bachelor of Computer Applications - 4 years"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "No 2025-26 BCA row"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "content JSON doctoral-route claim",
+      "siteNow": "page-content JSON line 31",
+      "official": "not stated by any source read",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+    }
+  ],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Fee",
+        "value": "No readable official source",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://srinivasuniversity.edu.in",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Eligibility",
+        "value": "No readable official source",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://srinivasuniversity.edu.in",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Specialisations",
+        "value": "No readable official source",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://srinivasuniversity.edu.in",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Exam mode",
+        "value": "No readable official source",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://srinivasuniversity.edu.in",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "Srinivas online BCA fee, eligibility, exam mode: srinivasuniversity.edu.in blocks our crawler; we show \"Not published\", \"10+2 for UG programmes\" and \"Online\". Please send the official BCA page or brochure. https://srinivasuniversity.edu.in",
+      "Srinivas BCA content JSON says the fee is \"not published\"; we could not check (site blocked). Is a fee published? https://srinivasuniversity.edu.in"
+    ]
+  }
+}

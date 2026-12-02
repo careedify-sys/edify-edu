@@ -1,0 +1,120 @@
+{
+  "id": "gls-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": null,
+    "variants": [],
+    "source": "https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:4395 \"₹60K – ₹200K\"",
+    "verdict": "NOT FOUND"
+  },
+  "duration": {
+    "value": "3 Years (same block says \"Total of 4 semesters\")",
+    "max": null,
+    "source": "https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "10+2 (HSC) in Commerce or Science, first attempt; English compulsory plus one of Mathematics, Physics, Statistics, Business Mathematics, Elements of Accountancy, Elements of Book Keeping, Computers; minimum aggregate 45% (open) / 40% (SC/ST/SEBC); English proficiency",
+    "mathsRequired": false,
+    "minPercent": "45% (open), 40% (reserved)",
+    "source": "https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": null,
+    "note": "Online page names none. Campus FCAIT brochure (linked from the online page): BCA dual specialisation AI & Machine Learning and Web Development",
+    "source": "https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": null,
+    "credits": null,
+    "project": null,
+    "internship": null,
+    "source": "https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/",
+    "note": "Online page structure tab shows B.Com subjects (template error)"
+  },
+  "curriculum": [],
+  "learning": [
+    {
+      "claim": "300+ hours of recorded lectures; recommended 8-10 hours/week",
+      "source": "https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "LMS with live lectures, pre-recorded videos, interactive discussions and virtual classrooms; material available 24x7",
+      "source": "https://onlineglsuniversity.ac.in/faq/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "Remote online proctored",
+    "source": "https://onlineglsuniversity.ac.in/faq/",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [
+    {
+      "claim": "Degrees awarded by GLS University, NAAC A+; online programmes per UGC regulations",
+      "source": "https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "4100",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS (GENERAL)"
+      }
+    ],
+    "onlineEntitled2026_27": false,
+    "note": "No 2026-27 BCA row; GLS 2026-27 rows 10845-10849 cover B.Com, BBA, M.Com, MCA, MBA only"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "deb",
+      "siteNow": "approvals \"UGC DEB\"; hub indexed",
+      "official": "No 2026-27 online BCA row",
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+    },
+    {
+      "field": "fees",
+      "siteNow": "lib/data.ts:4395 \"₹60K – ₹200K\"",
+      "official": "No fee printed",
+      "source": "https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/"
+    },
+    {
+      "field": "specs",
+      "siteNow": "lib/data.ts:4394 [\"AI & Machine Learning\", \"Cyber Security\", \"Data Science\"]",
+      "official": "None online; campus BCA: AI & ML, Web Development",
+      "source": "https://onlineglsuniversity.ac.in/wp-content/uploads/2025/08/FCAIT-BROCHURE-2025.pdf"
+    },
+    {
+      "field": "topCompanies",
+      "siteNow": "lib/data.ts:4399",
+      "official": "None named in text",
+      "source": "https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/"
+    },
+    {
+      "field": "roles",
+      "siteNow": "lib/data.ts:4397",
+      "official": "Junior Software Developer, Web Designer/Developer, IT Support Executive, Database Assistant, QA Tester, Systems Support Technician (entry level)",
+      "source": "https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/"
+    }
+  ],
+  "questions": [
+    "GLS online BCA: the UGC-DEB register has no 2026-27 BCA row for GLS (only B.Com, BBA, M.Com, MCA, MBA; BCA last listed 2025-26, row 4100), and its disclosure page lists only MBA and MCA (https://onlineglsuniversity.ac.in/mandatory-disclosure/). Should the GLS BCA hub join the mode-unverified gate (noindex plus status note)?",
+    "GLS online BCA fee: no fee is printed on the BCA page (https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/). Our hub shows \"₹60K – ₹200K\" with no source. Remove it pending an official figure?",
+    "GLS online BCA curriculum: the BCA page's structure tab lists B.Com subjects, and its brochure is the campus FCAIT brochure (https://onlineglsuniversity.ac.in/bachelor-of-computer-applications/). There is no usable online BCA curriculum; leave curriculum out of the GLS section?"
+  ]
+}

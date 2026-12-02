@@ -1,0 +1,259 @@
+{
+  "id": "hindustan-institute-technology-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://code.hindustanuniv.ac.in/bca/",
+  "brochureUrl": null,
+  "otherPages": [
+    "https://code.hindustanuniv.ac.in/evaluation/",
+    "https://code.hindustanuniv.ac.in/pdf/bca-curriculum-new-ol-mode.pdf (linked, not read)"
+  ],
+  "blocked": [],
+  "fee": {
+    "printed": "B.C.A. (Database Management Systems / Data Analytics / Multimedia and Animation) BY OL: I Year (Rs.) 39,000; II Year (Rs.) 39,000; III Year (Rs.) 39,000",
+    "variants": [
+      "Semester plan: I-VI Sem (Rs.) 19,500 each",
+      "Application fee INR Rs.1000 + Applicable Bank Charges",
+      "Arrears exam fee Rs. 500 per course per attempt"
+    ],
+    "source": "https://code.hindustanuniv.ac.in/bca/",
+    "accessed": "2026-12-02",
+    "siteNow": "No BCA block in programDetails (lib/data.ts:3569-3592); programs list includes 'BCA' (lib/data.ts:3568); record feeMin/feeMax 60000/200000 placeholder (lib/data.ts:3559-3560)",
+    "verdict": "NOT FOUND",
+    "examFee": {
+      "value": null,
+      "note": "NOT PUBLISHED (conflicting): \"Examination fees of INR Rs.3000/- will be charged annually\" vs \"Examination fee for the First attempt is already included in the course fee\""
+    }
+  },
+  "duration": {
+    "value": "3 years",
+    "max": "6 academic years (registration validity)",
+    "source": "https://code.hindustanuniv.ac.in/bca/",
+    "accessed": "2026-12-02",
+    "maxSource": "https://code.hindustanuniv.ac.in/bca/"
+  },
+  "eligibility": {
+    "value": "10+2 in any stream (Science, Commerce or Arts) with 50% or more, without approximation; plus Institute/AICTE/UGC norms",
+    "mathsRequired": false,
+    "minPercent": "50%",
+    "source": "https://code.hindustanuniv.ac.in/bca/",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [
+      "Database Management Systems",
+      "Data Analytics",
+      "Multimedia and Animation"
+    ],
+    "general": false,
+    "note": "Fee table names the OL programme as 'B.C.A. (Database Management Systems / Data Analytics / Multimedia and Animation)'. DEB 2026-27 rows are plain 'BACHELOR OF COMPUTER APPLICATIONS'",
+    "source": "https://code.hindustanuniv.ac.in/bca/",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "creditsPerSemester": {
+      "1": 18,
+      "2": 17,
+      "3": 21,
+      "4": 18,
+      "5": 17,
+      "6": 19
+    },
+    "project": "Project Work in Semester VI",
+    "internship": null,
+    "source": "https://code.hindustanuniv.ac.in/bca/"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "English I",
+        "Applied Mathematics",
+        "Computer Concepts & Problem Solving (practical integrated)",
+        "Introduction to Digital Logic Fundamentals",
+        "Programming in C (practical integrated)"
+      ],
+      "source": "https://code.hindustanuniv.ac.in/bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "English II",
+        "Business Statistics",
+        "Data Structures (practical integrated)",
+        "Microprocessors",
+        "Introduction to Accounting"
+      ],
+      "source": "https://code.hindustanuniv.ac.in/bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Web Designing (practical integrated)",
+        "PC Hardware & Networking",
+        "Software Engineering",
+        "Object Oriented Programming (practical integrated)",
+        "Computer Organization"
+      ],
+      "source": "https://code.hindustanuniv.ac.in/bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Web Programming using PHP",
+        "Operating Systems (practical integrated)",
+        "Computer Networks",
+        "Database Management Systems (practical integrated)",
+        "Enterprise Resource Planning"
+      ],
+      "source": "https://code.hindustanuniv.ac.in/bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Multimedia Systems (practical integrated)",
+        "Introduction to Java Programming (practical integrated)",
+        "Software Engineering",
+        "Introduction to Python Programming",
+        "Elective I",
+        "Elective II"
+      ],
+      "source": "https://code.hindustanuniv.ac.in/bca/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Computer Graphics",
+        "Elective III",
+        "Elective IV",
+        "Elective V",
+        "Project Work"
+      ],
+      "source": "https://code.hindustanuniv.ac.in/bca/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "electives": {
+    "Data Analytics": [
+      "Machine learning",
+      "R Programming",
+      "Data visualization & Visualization Frameworks",
+      "Hadoop Administration",
+      "Big Data Analytics"
+    ],
+    "Database Systems": [
+      "Mobile Application Development",
+      "Machine Learning-R Programming",
+      "Data Visualization & Visualization Frameworks",
+      "Hadoop Administration",
+      "Business Intelligence"
+    ],
+    "Multimedia and Animation": [
+      "Sketching & Drawing",
+      "Graphic Design & Visual Arts",
+      "Online ads designs and management",
+      "2-D Animation",
+      "3D Animation"
+    ],
+    "source": "https://code.hindustanuniv.ac.in/bca/"
+  },
+  "learning": [],
+  "examMode": {
+    "value": "For online UG programmes (BBA, B.Com, BCA), end-semester exams are online proctored; continuous assessment via online assignments, quizzes and two online assessments",
+    "source": "https://code.hindustanuniv.ac.in/evaluation/",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [
+    {
+      "claim": "Page describes BCA as the best alternative to B.Tech/BE (marketing claim, not recommended for reuse)",
+      "source": "https://code.hindustanuniv.ac.in/bca/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "12466",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "13481",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "13786",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "3444",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS (GENERAL)"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Three identical 2026-27 Online(OL) rows in the register copy; likely one per specialisation, but the register does not say so"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "programDetails.BCA",
+      "siteNow": "lib/data.ts:3568 programs includes 'BCA' but programDetails has no BCA block (hub noindexed)",
+      "official": "Online BCA exists: Rs. 39,000 a year (Rs. 19,500 a semester), 3 years, 3 specialisations, DEB Online(OL) 2026-27",
+      "source": "https://code.hindustanuniv.ac.in/bca/"
+    },
+    {
+      "field": "eligibility (record level)",
+      "siteNow": "lib/data.ts:3562 'Graduation with 50% marks'",
+      "official": "BCA: 10+2 any stream, 50% without approximation",
+      "source": "https://code.hindustanuniv.ac.in/bca/"
+    }
+  ],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Tuition",
+        "value": "Rs 39,000 per year x I-III Year; Rs 19,500 per semester I-VI; no total",
+        "status": "FOUND",
+        "source": "https://code.hindustanuniv.ac.in/bca/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Exam fee",
+        "value": "Two lines contradict",
+        "status": "NOT PUBLISHED (conflicting)",
+        "source": "https://code.hindustanuniv.ac.in/bca/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Registration validity",
+        "value": "6 academic years",
+        "status": "FOUND",
+        "source": "https://code.hindustanuniv.ac.in/bca/",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "HITS BCA: fee printed only per year (Rs. 39,000) and per semester (Rs. 19,500), no total; the exam-fee lines contradict (Rs. 3,000 a year vs included in course fee). Can we publish the per-year figure only? https://code.hindustanuniv.ac.in/bca/"
+    ]
+  }
+}

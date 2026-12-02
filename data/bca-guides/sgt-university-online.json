@@ -1,0 +1,258 @@
+{
+  "id": "sgt-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/sgt-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "SGT University's online BCA takes 3 years over six semesters, and the first three semesters are the same for everyone. In semester 4 you choose one of five tracks: AI and machine learning, data science, full stack web development, cyber security or cloud computing. There are two internships, one in semester 3 and one in semester 5.",
+      "sources": [
+        "https://sgtonline.in/bca.html",
+        "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf"
+      ]
+    },
+    "structure": {
+      "text": "All learners share semesters 1 to 3. From semester 4 to 6 you take five courses in the track you picked.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years, 6 semesters",
+          "source": "https://sgtonline.in/bca.html"
+        },
+        {
+          "label": "Credits",
+          "value": "128 in total",
+          "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf"
+        },
+        {
+          "label": "Internships",
+          "value": "Internship I in semester 3 and Internship II in semester 5",
+          "source": "https://sgtonline.in/bca.html"
+        },
+        {
+          "label": "Assessment",
+          "value": "Each course is marked out of 100: 30 formative and 70 summative",
+          "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf"
+        },
+        {
+          "label": "Exam mode",
+          "value": "Online exams taken from home",
+          "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf"
+        }
+      ],
+      "sources": [
+        "https://sgtonline.in/bca.html",
+        "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Introduction to Programming Methodology using C (with lab)",
+          "Web Programming (with lab)",
+          "Artificial Intelligence For Everyone",
+          "Management Concepts",
+          "Foundational Course: Communicative English",
+          "Design Thinking & Innovation",
+          "Environmental Science"
+        ],
+        "source": "https://sgtonline.in/bca.html"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Python Programming (with lab)",
+          "Computer Networks (with lab)",
+          "Mathematics",
+          "Essentials of Marketing",
+          "Advanced Course: Communicative English",
+          "Basics of Entrepreneurship Skills",
+          "Human Values & Ethics"
+        ],
+        "source": "https://sgtonline.in/bca.html"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Object Oriented Programming using C++ (with lab)",
+          "Storage Technology Foundation (with lab)",
+          "Probability and Statistics",
+          "Digital & Social Media Marketing",
+          "Creative English: Exploring Stories, Poems, Personal Narratives",
+          "Competitive Programming Lab",
+          "Internship I"
+        ],
+        "source": "https://sgtonline.in/bca.html"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Data Structures & Algorithms using C (with lab)",
+          "Operating System (with lab)",
+          "Specialization Course I",
+          "Sustainable Engineering",
+          "Campus to Corporate: Professional Communication & Workplace Skills",
+          "Corporate Governance & CSR"
+        ],
+        "source": "https://sgtonline.in/bca.html"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Database Management Systems (with lab)",
+          "Computer Organization & Architecture",
+          "Specialization Course II",
+          "Specialization Course III",
+          "Internet of Things (with lab)",
+          "Internship II"
+        ],
+        "source": "https://sgtonline.in/bca.html"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Software Engineering",
+          "Java Programming (with lab)",
+          "Specialization Course IV",
+          "Specialization Course V",
+          "Human Resource Management"
+        ],
+        "source": "https://sgtonline.in/bca.html"
+      }
+    ],
+    "learning": {
+      "text": "Teaching runs on a learning management system, with live lectures at weekends.",
+      "items": [
+        {
+          "text": "Live lectures on weekends, about 4 hours on Saturday and about 6 hours on Sunday, with recordings available.",
+          "source": "https://sgtonline.in/bca.html"
+        },
+        {
+          "text": "A learning management system with mobile app access.",
+          "source": "https://sgtonline.in/bca.html"
+        },
+        {
+          "text": "Self-learning material, discussion forums, expert talks and a progress dashboard.",
+          "source": "https://sgtonline.in/bca.html"
+        },
+        {
+          "text": "A 24x7 helpdesk, a Student Relationship Manager and faculty mentorship.",
+          "source": "https://sgtonline.in/bca.html"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "specSlug": "ai-machine-learning",
+        "text": "Covers Supervised ML, Unsupervised ML, Deep Learning & Neural Network, Advanced Computer Vision and Natural Language Processing.",
+        "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf"
+      },
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "text": "Starts with Data Analysis using MS-Excel and Data Science Tools, then moves to R, Predictive Analysis using Python and Big Data Technologies.",
+        "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf"
+      },
+      {
+        "name": "Full Stack Web Development",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Built around PHP & MySQL, React/MongoDB, mobile web development, MVC Programming and advanced web development with APIs and AJAX.",
+        "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf"
+      },
+      {
+        "name": "Cyber Security",
+        "specSlug": "cyber-security",
+        "text": "Runs from Principles of Cyber Security and Cryptography & Network Security to database security, cyber threats, and Ethical Hacking & Penetration Testing.",
+        "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf"
+      },
+      {
+        "name": "Cloud Computing",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Takes in Virtualization Concepts, Cloud Security Essentials, Private Cloud Management, cloud architecture and deployment models, and Cloud & Fog Computing.",
+        "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf"
+      }
+    ],
+    "eligibility": {
+      "text": "A Class 12 pass. The page says no science background is required and offers bridge courses for learners from a non-technical background.",
+      "source": "https://sgtonline.in/bca.html"
+    },
+    "examMode": {
+      "value": "Exams are online and taken from home",
+      "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You came from commerce or arts and want into computing. No science background is needed, and bridge courses are offered.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You would like three common semesters before committing to a track like cyber security or cloud.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "Weekdays go to work, but Saturdays and Sundays are free for live classes.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You cannot keep weekends free and would be watching recordings only.",
+          "basis": "learning"
+        },
+        {
+          "text": "You would rather sit exams at a centre. SGT holds them online, from home.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Where you end up depends a lot on the semester 4 track: development, data, security or cloud work. An MCA remains open after the degree.",
+      "roles": [
+        "Software developer",
+        "Full stack web developer",
+        "Data analyst",
+        "Cybersecurity analyst",
+        "Cloud support associate"
+      ],
+      "support": [
+        {
+          "text": "A Center for Career Advancement that connects students with recruiters and runs recruitment drives.",
+          "source": "https://sgtonline.in/bca.html"
+        },
+        {
+          "text": "Career guidance from the first year, with workshops on communication, group discussion and mock interviews.",
+          "source": "https://sgtonline.in/bca.html"
+        }
+      ],
+      "sources": [
+        "https://sgtonline.in/bca.html"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need a science background for the SGT online BCA?",
+        "a": "No. A Class 12 pass is enough, and SGT says no science background is required. Learners from a non-technical background can take bridge courses.",
+        "source": "https://sgtonline.in/bca.html"
+      },
+      {
+        "q": "When do I choose a specialisation in the SGT online BCA?",
+        "a": "At the start of semester 4. The first three semesters are common, then five track courses run through semesters 4 to 6.",
+        "source": "https://sgtonline.in/assets/files/online-bca-brochure-2026-July.pdf"
+      },
+      {
+        "q": "Does the SGT online BCA include internships?",
+        "a": "Yes, two of them: Internship I in semester 3 and Internship II in semester 5.",
+        "source": "https://sgtonline.in/bca.html"
+      },
+      {
+        "q": "When are live classes held in the SGT online BCA?",
+        "a": "At weekends. Expect about 4 hours on Saturday and about 6 on Sunday, and recordings are there if you miss one.",
+        "source": "https://sgtonline.in/bca.html"
+      }
+    ]
+  }
+}

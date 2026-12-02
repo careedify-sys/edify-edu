@@ -1,0 +1,220 @@
+{
+  "id": "ignou-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL",
+  "brochureUrl": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf",
+  "blocked": [],
+  "fee": {
+    "printed": "INR(Rs.): 8,300.00/- for Per Semester; All Sem Rs. 49,800/- (Exam Fees not included)",
+    "variants": [
+      "Samarth: Rs.8300/- per semester Plus Registration Fee & Development Fee as applicable"
+    ],
+    "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:10284 '₹49,800'; programFees.bca 49800 (:10225)",
+    "verdict": "MATCH"
+  },
+  "duration": {
+    "value": "36 months minimum",
+    "max": "72 months",
+    "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "10+2 or equivalent, or a pass in Diploma in Commercial Practice or equivalent",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=98be1f5bacea9d84bc4214c6db5ce884a20839db0abc9e96c52cba7bb67a12871838",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 120,
+    "project": "BCSP-165 Project, 12 credits, Sem 6",
+    "internship": null,
+    "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "BEVAE-181 Environmental Studies",
+        "BEGLA-136 English at Work Place",
+        "BCS-111 Computer Basics and PC Software",
+        "BCSL-013 Computer Basics and PC Software Lab",
+        "BCS-012 Basic Mathematics"
+      ],
+      "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "FEG-02 Foundation Course in English-2",
+        "MCS-202 Computer Organisation",
+        "MCS-203 Operating Systems",
+        "MCSL-204 Windows and Linux Lab",
+        "MCS-201 Programming in C and Python",
+        "MCSL-205 C and Python Lab"
+      ],
+      "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "MCS-208 Data Structures and Algorithms",
+        "MCSL-209 Data Structures and Algorithms Lab",
+        "MCS-207 Database Management Systems",
+        "BCS-131 Programming in C++",
+        "BCSL-135 DBMS and C++ Lab",
+        "BCS-040 Statistical Techniques"
+      ],
+      "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "MCS-206 Object Oriented Programming using Java",
+        "BCSL-146 OOP using Java Lab",
+        "BCS-053 Web Programming",
+        "BCSL-147 Web Programming Lab",
+        "BCS-041 Fundamentals of Computer Networks",
+        "BCOC-131 Financial Accounting"
+      ],
+      "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "BCS-151 Introduction to Software Engineering",
+        "BCS-042 Introduction to Algorithm Design",
+        "BCSL-159 Introduction to Algorithm Design Lab",
+        "BCOS-184 E-Commerce",
+        "MSEI-023 Cyber Security",
+        "BECS-184 Data Analysis"
+      ],
+      "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "BCOS-185 Entrepreneurship",
+        "MSEI-027 Digital Forensics",
+        "BCSP-165 Project"
+      ],
+      "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Learning Management System for online programmes; assignments (one per course) submitted on LMS",
+      "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Online counselling sessions for all theory and practical courses; practical counselling by the nodal Regional Centre",
+      "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Course material also on eGyankosh",
+      "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "70% attendance in practical counselling needed to sit term-end practical exams",
+      "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "Term-end examination, June and December, at an allotted examination centre",
+    "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [
+    {
+      "claim": "Graduates can pursue MCA at IGNOU or a master's elsewhere; entry-level IT/ITES jobs",
+      "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Not offered for international students",
+      "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "English medium",
+      "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "13863",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "Bachelor of Computer Applications"
+      },
+      {
+        "sr": "13807",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Open and Distance Learning (ODL)",
+        "programme": "Bachelor of Computer Applications"
+      },
+      {
+        "sr": "179",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "Bachelor of Computer Applications"
+      },
+      {
+        "sr": "2654",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Open and Distance Learning (ODL)",
+        "programme": "Bachelor of Computer Applications"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Online variant is BCA_NEWOL; BCA_NEW is the ODL programme"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "specs",
+      "siteNow": "lib/data.ts:10283 'Computing & Information Technology Foundation'",
+      "official": "single specialisation \"BCA\"",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=98be1f5bacea9d84bc4214c6db5ce884a20839db0abc9e96c52cba7bb67a12871838"
+    },
+    {
+      "field": "eligibility",
+      "siteNow": "lib/data.ts:10244 MBA eligibility",
+      "official": "10+2 or equivalent, or Diploma in Commercial Practice",
+      "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL"
+    },
+    {
+      "field": "examMode",
+      "siteNow": "lib/data.ts:10237 'Online'",
+      "official": "term-end exam at examination centre",
+      "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf"
+    }
+  ],
+  "questions": []
+}

@@ -1,0 +1,82 @@
+{
+  "id": "amrita-vishwa-vidyapeetham-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "Rs. 1,41,000 Total Tuition Fee (Indian students)",
+    "variants": [
+      "Rs. 23,500 Semester Fee",
+      "Rs. 44,650 1-Year Fee (5% discount)",
+      "Rs. 4375 per month, Zero Cost EMI",
+      "Registration Fee Rs. 700 (one-time); Examination Fee Rs. 2750 per semester",
+      "Foreign nationals: Rs. 28,000 semester; Rs. 53,200 1-year (5% discount); Rs. 1,68,000 total tuition"
+    ],
+    "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:1355 BCA.fees '₹165K – ₹165K'. MAJOR: DO NOT CHANGE, note only",
+    "verdict": "DIFFERS",
+    "note": "MAJOR: note only"
+  },
+  "duration": { "value": "Minimum 3 years", "max": "6 years", "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/", "accessed": "2026-12-02" },
+  "eligibility": {
+    "value": "Passed 10+2 with aggregate minimum 45%; 3-year diploma holders may also apply; work experience an added advantage",
+    "mathsRequired": false,
+    "minPercent": "45",
+    "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": ["Artificial Intelligence and Data Science", "General"],
+    "general": true,
+    "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/",
+    "accessed": "2026-12-02",
+    "electives": ["Advanced Programming in Python", "Digital Image processing", "Cloud Computing Foundation", "Switching, Routing and Wireless Essentials", "Computational Biology", "Business Analytics", "Advanced Java and J2EE", "Enterprise Networking, Security and Automation", "Block chain Technologies", "Introduction to VR Programming", "Distributed Systems", "Introduction to IOT", "CCNA 1 Introduction to Networks", "CCNA 2 Switching, Routing & Wireless Essentials", "CCNA 3 Enterprise Networking, Security & Automation"]
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Sem 5 Case Study; Sem 6 Capstone Project; industry projects",
+    "internship": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Communicative English 1", "Foundations of Applied Mathematics I", "Principles of Management", "Computer Essentials", "Problem Solving and Algorithmic Thinking"], "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Professional Communication", "Foundations of Applied Mathematics II", "Operating System and Computer Architecture", "Object Oriented Programming using Java", "Database Management System", "Database Management System Lab", "Object Oriented Programming using Java Lab"], "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Data Structures and Algorithms", "Computer Networks", "Environmental Science and Sustainability", "Stream Core: Discrete Mathematics", "Professional Elective I", "Professional Elective II", "Data Structures and Algorithms Lab"], "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Soft Skills", "Web Application Development", "Data Mining", "Software Engineering", "Professional Elective III", "Professional Elective IV", "Web Application Development Lab"], "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["C# and .NET Framework", "Foundations of Machine Learning", "Essentials of Cyber Security", "Professional Elective V", "Professional Elective VI", "Case Study"], "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Capstone Project", "Mobile Application Development", "Professional Elective VII", "Professional Elective VIII"], "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/", "accessed": "2026-12-02" }
+  ],
+  "learning": [
+    { "claim": "Recorded videos and live sessions through an LMS", "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/", "accessed": "2026-12-02" },
+    { "claim": "Weekly live interactive doubt-clearing session with faculty (about an hour), recorded and posted", "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/", "accessed": "2026-12-02" },
+    { "claim": "Discussion forums with faculty and teaching assistants; weekly practice quizzes; hands-on laboratories", "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/", "accessed": "2026-12-02" },
+    { "claim": "Suggested study load 20-22 hours per week for working professionals", "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/", "accessed": "2026-12-02" }
+  ],
+  "examMode": { "value": "Entirely online with remote proctoring; no campus visit required", "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/", "accessed": "2026-12-02" },
+  "careerSupport": [
+    { "claim": "Mentorship from industry experts; soft skills, aptitude and interview training; resume building and mock interviews; placement assistance", "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/", "accessed": "2026-12-02" }
+  ],
+  "otherClaims": [
+    { "claim": "International options: student exchange, study abroad and 3+1+x integrated masters with partner universities", "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/", "accessed": "2026-12-02" },
+    { "claim": "Mode 'Online' printed only on the back of the degree certificate", "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/", "accessed": "2026-12-02" }
+  ],
+  "deb": {
+    "rows": [
+      { "sr": "12425", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "No 2025-26 online BCA row; earlier Online (Entitled) rows 10007 (2023-24), 85 (2022-23), 10006 (2021-22)"
+  },
+  "conflictsWithOurSite": [
+    { "field": "fee", "siteNow": "lib/data.ts:1355 '₹165K – ₹165K'", "official": "Rs. 1,41,000 total tuition (Indian)", "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/" },
+    { "field": "eligibility", "siteNow": "lib/data.ts:1313 'Graduation with 50% marks from recognized university' (top-level)", "official": "10+2 with 45% or 3-year diploma", "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/" },
+    { "field": "roles", "siteNow": "lib/data.ts:1357 'Management Trainee', 'Business Analyst', 'Operations Executive'", "official": "Network Administrator, Software Architect, Database Administrator, Web Developer, Data Scientist, Software Engineer (FAQ)", "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/" },
+    { "field": "topCompanies", "siteNow": "lib/data.ts:1359 TCS, Infosys, Wipro, HDFC Bank", "official": "NOT PUBLISHED in text (logos only)", "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/" }
+  ],
+  "questions": [],
+  "decisions": ["Fee (MAJOR): note only", "Internship and employers NOT PUBLISHED: drop lines", "FIX proposed: roles to IT roles printed in FAQ"]
+}

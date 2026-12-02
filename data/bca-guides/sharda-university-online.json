@@ -1,0 +1,252 @@
+{
+  "id": "sharda-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/sharda-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Sharda's online BCA runs 3 years across six semesters. The first four semesters are the same for everyone, and at the start of semester 5 you pick one of six tracks. Those tracks cover AI, MLOps, data, cloud, security and full-stack work.",
+      "sources": [
+        "https://shardaonline.ai/programs/sharda/bca/"
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 to 4 form a shared core. Each of the last two semesters then adds three specialisation courses to the common subjects.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years, 6 semesters",
+          "source": "https://shardaonline.ai/programs/sharda/bca/"
+        },
+        {
+          "label": "Credits",
+          "value": "120 (20 per semester)",
+          "source": "https://shardaonline.ai/programs/sharda/bca/"
+        },
+        {
+          "label": "Track choice",
+          "value": "At the start of semester 5",
+          "source": "https://shardaonline.ai/programs/sharda/bca/"
+        },
+        {
+          "label": "Internship",
+          "value": "Industry Internship/Live Project in semester 5 (3 credits)",
+          "source": "https://shardaonline.ai/programs/sharda/bca/"
+        },
+        {
+          "label": "Project",
+          "value": "Specialisation Capstone/Portfolio in semester 6 (6 credits)",
+          "source": "https://shardaonline.ai/programs/sharda/bca/"
+        }
+      ],
+      "sources": [
+        "https://shardaonline.ai/programs/sharda/bca/"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Computational Thinking & Problem Solving",
+          "Computer Systems, Digital Logic & Architecture",
+          "Web Foundations: HTML, CSS & JavaScript",
+          "Mathematics for Computing I: Logic, Sets & Discrete Structures",
+          "Communication & Professional Skills I",
+          "Environmental Sustainability, Human Values & Green Computing",
+          "AI Literacy, Responsible Technology & Data Privacy"
+        ],
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Data Structures",
+          "Object-Oriented Programming with Java",
+          "Database Management Systems & SQL",
+          "Mathematics for Computing II: Statistics, Probability & Linear Algebra Essentials",
+          "Operating Systems (Unix/Linux & Shell Programming)",
+          "Communication & Professional Skills II"
+        ],
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Computer Networks & Data Security Fundamentals",
+          "Software Engineering",
+          "Frontend Application Development",
+          "Backend Development & REST API Engineering",
+          "Data Analytics & Visualisation",
+          "UI/UX Design"
+        ],
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Design & Analysis of Algorithms (with Lab)",
+          "Applied Machine Learning Foundations",
+          "Cloud Computing & DevOps Foundations",
+          "Cybersecurity Fundamentals",
+          "Advanced Databases & Datawarehousing",
+          "IT Project Management"
+        ],
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "DevOps & Project Delivery",
+          "Career Readiness, Aptitude & Workplace Communication",
+          "Industry Internship/Live Project",
+          "Three specialisation courses"
+        ],
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Technology Entrepreneurship, Product Management & Leadership",
+          "Specialisation Capstone/Portfolio",
+          "Three specialisation courses"
+        ],
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      }
+    ],
+    "learning": {
+      "text": "Study happens on a web platform and a mobile app, with digitised lectures and labs that run in the browser.",
+      "items": [
+        {
+          "text": "Study material and digitised lectures on a web platform, on any device.",
+          "source": "https://shardaonline.ai/programs/sharda/bca/"
+        },
+        {
+          "text": "Six virtual labs in the browser, including a Docker sandbox, ML notebooks, a cyber range and a cloud playground.",
+          "source": "https://shardaonline.ai/programs/sharda/bca/"
+        },
+        {
+          "text": "A mobile app with in-app coding, quizzes, progress reports and class chat.",
+          "source": "https://shardaonline.ai/programs/sharda/bca/"
+        },
+        {
+          "text": "AI-generated quizzes and AI-reviewed code submissions.",
+          "source": "https://shardaonline.ai/programs/sharda/bca/"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "AI & Generative AI",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Semester 5 covers advanced machine learning, deep learning and computer vision, and NLP. Semester 6 moves to generative AI application engineering and agentic AI.",
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      },
+      {
+        "name": "MLOps & AI Engineering",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Covers machine learning engineering, model deployment and data engineering for ML. Semester 6 adds Kubernetes for ML models, model monitoring and GenAI Ops.",
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      },
+      {
+        "name": "Data Science & Big Data",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Covers statistical inference, data wrangling and BI, and predictive analytics. Semester 6 adds big data ecosystems, time series analytics and cloud data platforms.",
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      },
+      {
+        "name": "Cloud Computing",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Covers cloud architecture, cloud networking and security, and containers with infrastructure as code. Semester 6 adds microservices, IoT and edge computing, and multi-cloud migration.",
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      },
+      {
+        "name": "Cyber Security",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Covers network security, cryptography and cyber threat intelligence. Semester 6 adds ethical hacking, identity and endpoint security, and digital forensics.",
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      },
+      {
+        "name": "Full-Stack Development",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Covers advanced frontend work, API engineering and mobile apps. Semester 6 adds system design, AI-powered web apps and modern full-stack frameworks.",
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      }
+    ],
+    "eligibility": {
+      "text": "The page lists Class 12 as the entry requirement. It prints no minimum percentage and no subject requirement.",
+      "source": "https://shardaonline.ai/programs/sharda/bca/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You would like four semesters of common subjects before choosing a track.",
+          "basis": "structure"
+        },
+        {
+          "text": "You already lean toward AI, MLOps, data, cloud, security or full-stack work and want it named in your studies.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "Hands-on practice in browser labs matters to you as much as the lectures.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want specialisation subjects in year one. Sharda starts them in semester 5.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Your semester 5 track does most of the steering here, toward full-stack, data, ML, cloud or security jobs. An MCA is still an option afterwards.",
+      "roles": [
+        "Full-stack developer",
+        "Data analyst",
+        "Machine learning engineer",
+        "Cloud engineer",
+        "Cybersecurity analyst"
+      ],
+      "support": [
+        {
+          "text": "An AI Interviewer for mock interviews and a resume builder in the app.",
+          "source": "https://shardaonline.ai/programs/sharda/bca/"
+        },
+        {
+          "text": "A career readiness course in semester 5 and a link to talk to a placement counsellor.",
+          "source": "https://shardaonline.ai/programs/sharda/bca/"
+        }
+      ],
+      "sources": [
+        "https://shardaonline.ai/programs/sharda/bca/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "When do I choose a specialisation in the Sharda online BCA?",
+        "a": "When semester 5 begins. Until then, semesters 1 to 4 are common to all students.",
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      },
+      {
+        "q": "Which specialisations does the Sharda online BCA offer?",
+        "a": "There are six: AI & Generative AI, MLOps & AI Engineering, Data Science & Big Data, Cloud Computing, Cyber Security, and Full-Stack Development.",
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      },
+      {
+        "q": "Does the Sharda online BCA include an internship?",
+        "a": "Yes. Semester 5 carries an Industry Internship/Live Project for 3 credits, and semester 6 closes with a 6-credit capstone or portfolio.",
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      },
+      {
+        "q": "How many credits is the Sharda online BCA?",
+        "a": "120 in total, which works out to 20 a semester.",
+        "source": "https://shardaonline.ai/programs/sharda/bca/"
+      }
+    ]
+  }
+}

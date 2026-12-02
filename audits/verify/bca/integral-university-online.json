@@ -1,0 +1,70 @@
+{
+  "id": "integral-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://iulonline.in/bachelor-of-computer-applications",
+  "brochureUrl": null,
+  "otherPages": ["https://iulonline.in/bca", "https://iulonline.in/faqs"],
+  "blocked": [
+    { "url": "https://www.iul.ac.in/", "why": "Main site robots.txt disallows ClaudeBot (recorded in the 2026-11-28 MBA audit); not fetched. iulonline.in robots.txt is 404 (allow)" }
+  ],
+  "fee": {
+    "printed": "Total Fee : ₹ 75300/ (all inclusive)",
+    "variants": ["Semester Fee : ₹ 12800/"],
+    "source": "https://iulonline.in/bachelor-of-computer-applications",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:3201 BCA.fees '₹75,300'",
+    "verdict": "MATCH"
+  },
+  "duration": { "value": "3 Years Program; 36 months; 6 semesters", "max": null, "source": "https://iulonline.in/bachelor-of-computer-applications", "accessed": "2026-12-02" },
+  "eligibility": { "value": "12th pass from a recognised board or equivalent (no % or subject printed)", "mathsRequired": null, "minPercent": null, "source": "https://iulonline.in/bachelor-of-computer-applications", "accessed": "2026-12-02" },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "Fixed six-semester course list; highlights mention a 'wide range of electives and Specializations' generically, but none is named for BCA",
+    "source": "https://iulonline.in/bachelor-of-computer-applications",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Project Lab (BCA 605) in Semester 6",
+    "internship": null,
+    "source": "https://iulonline.in/bachelor-of-computer-applications"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Essential Professional Communication", "Computer Fundamentals and C Programming", "Introduction to IT Industry", "Fundamentals of Environmental Science", "Computational Mathematics", "Computer Fundamentals and C Programming Lab"], "source": "https://iulonline.in/bachelor-of-computer-applications", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Data Structure using C", "Cyber Crime and Cyber Law", "Computer Organization & Architecture", "Effective Communication and Media Studies in English", "Numerical and Statistical Methods", "Data Structure using C Lab", "Computer Organization & Architecture Lab"], "source": "https://iulonline.in/bachelor-of-computer-applications", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Object Oriented Programming Concepts Using C++", "Fundamentals of Database Management System", "Web Development", "Discrete Mathematical Structure", "Graph Theory & Applications", "C++ Lab", "DBMS Lab", "Web Development Lab"], "source": "https://iulonline.in/bachelor-of-computer-applications", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Software Engineering and Project Management", "Principles of Operating System", "Java Programming", "Full Stack Web Development-I", "Data Communication and Computer Networks", "Java Programming Lab", "Operating System Lab"], "source": "https://iulonline.in/bachelor-of-computer-applications", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Computer Graphics and Multimedia Application", "Algorithm Analysis and Design", "Full Stack Web Development-II", "Introduction to Mobile Application Development", "Image Processing", "Computer Graphics and Multimedia Application Lab", "Full Stack Web Development-II Lab", "Mobile Application Development Lab"], "source": "https://iulonline.in/bachelor-of-computer-applications", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Introduction to Open-Source Environment", "Fundamentals of Machine Learning with Python", "Fundamentals of Artificial Intelligence", "Management Information System", "Project Lab", "Open Source Lab", "Fundamentals of Machine Learning with Python Lab"], "source": "https://iulonline.in/bachelor-of-computer-applications", "accessed": "2026-12-02" }
+  ],
+  "learning": [
+    { "claim": "E-book, assignments, web resources, recorded video resources, live interactive sessions, digital library, practice tests", "source": "https://iulonline.in/bachelor-of-computer-applications", "accessed": "2026-12-02" },
+    { "claim": "User-friendly learning management system; online classes and recorded lectures", "source": "https://iulonline.in/bachelor-of-computer-applications", "accessed": "2026-12-02" }
+  ],
+  "examMode": { "value": "Online examination (listed in programme highlights); FAQ: semester exams taken online", "source": "https://iulonline.in/bachelor-of-computer-applications", "accessed": "2026-12-02" },
+  "careerSupport": [
+    { "claim": "Career counselling and placement guidance", "source": "https://iulonline.in/bachelor-of-computer-applications", "accessed": "2026-12-02" },
+    { "claim": "Industry readiness programme from the start of the final semester: webinars and career counselling with industry experts", "source": "https://iulonline.in/bachelor-of-computer-applications", "accessed": "2026-12-02" }
+  ],
+  "otherClaims": [
+    { "claim": "Degree at par with regular mode", "source": "https://iulonline.in/bachelor-of-computer-applications", "accessed": "2026-12-02" }
+  ],
+  "deb": {
+    "rows": [
+      { "sr": "11292", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" },
+      { "sr": "5734", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": ""
+  },
+  "conflictsWithOurSite": [
+    { "field": "BCA.specs", "siteNow": "lib/data.ts:3200 ['General Management']", "official": "No named specialisation; a general BCA. 'General Management' is not a BCA track", "source": "https://iulonline.in/bachelor-of-computer-applications" },
+    { "field": "BCA.roles", "siteNow": "lib/data.ts:3203 Management Trainee, Business Analyst, Operations Executive", "official": "Software Developer, Web Developer, Software Testing, Web Designing, Programmer, Technical Support Engineer, QA Executive, Computer Networking", "source": "https://iulonline.in/bachelor-of-computer-applications" },
+    { "field": "BCA.topCompanies", "siteNow": "lib/data.ts:3205 TCS, Infosys, Wipro, HDFC Bank", "official": "No employers named", "source": "https://iulonline.in/bachelor-of-computer-applications" },
+    { "field": "eligibility (record level)", "siteNow": "lib/data.ts:3180 bachelor's degree (MBA rule)", "official": "BCA: 12th pass", "source": "https://iulonline.in/bachelor-of-computer-applications" }
+  ],
+  "questions": []
+}

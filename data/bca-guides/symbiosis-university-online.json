@@ -1,0 +1,212 @@
+{
+  "id": "symbiosis-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/symbiosis-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Symbiosis runs this BCA through its School for Online and Digital Learning (SSODL): 36 months, six semesters, 120 credits. Python comes first in semester 1, followed by data structures, networking, PHP, Java enterprise development and NoSQL databases. No specialisation is named, but semesters 4 and 5 carry elective groups, and semester 6 is an industry internship or a project.",
+      "sources": [
+        "https://ssodl.edu.in/bachelor-of-computer-application"
+      ]
+    },
+    "structure": {
+      "text": "Semester 4 asks you to take two courses from one elective group: mobile and web, cloud and big data, or networks and computer forensics. Semester 5 offers two more groups, cloud security with machine learning, or network monitoring with VAPT.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "36 months",
+          "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+        },
+        {
+          "label": "Credits",
+          "value": "120 (24 internal, 96 external)",
+          "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+        },
+        {
+          "label": "Project",
+          "value": "A 3-credit project in semester 4",
+          "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+        },
+        {
+          "label": "Internship",
+          "value": "Industry Internship or Project in semester 6, 10 credits",
+          "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+        },
+        {
+          "label": "Assessment",
+          "value": "Online assessments, 30% internal and 70% external for most courses",
+          "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+        }
+      ],
+      "sources": [
+        "https://ssodl.edu.in/bachelor-of-computer-application"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Web Technologies",
+          "Computational Thinking",
+          "Business Mathematics",
+          "Data Analytics using MS-Excel",
+          "Relational Database Management System",
+          "Introduction to Operating System",
+          "Introduction to Python",
+          "Vasudhaiva Kutumbakam (non-credit)"
+        ],
+        "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Advanced Programming in Python",
+          "Data Structures",
+          "Web Development using CMS",
+          "Network Essentials",
+          "Linux Shell Scripting",
+          "Software Engineering Practices",
+          "SQL Programming",
+          "Core Environmental Studies (non-credit)"
+        ],
+        "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Object Oriented Programming",
+          "Advance Data Structure and Algorithm",
+          "Software Testing",
+          "Web Development using Python",
+          "Network Security Essentials",
+          "PHP",
+          "Health and Wellness (non-credit)"
+        ],
+        "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Service Learning",
+          "Foundations of Data Warehousing and Data Mining",
+          "Introduction to Java Enterprise Framework",
+          "Business Communication",
+          "Conversational Skills in French",
+          "Project",
+          "Generic elective (one)",
+          "Elective group A/B/C (two courses)"
+        ],
+        "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Enterprise Application Development using JavaEE",
+          "NoSQL Databases",
+          "AI applications in social media",
+          "Elective group A/B (two courses)"
+        ],
+        "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Industry Internship or Project",
+          "Research Methodology in Computational Sciences"
+        ],
+        "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+      }
+    ],
+    "learning": {
+      "text": "Everything happens online, and no campus visit is required.",
+      "items": [
+        {
+          "text": "Live lectures, plus recorded sessions for self-paced study.",
+          "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+        },
+        {
+          "text": "LMS access at any hour of the day.",
+          "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+        },
+        {
+          "text": "Peer-to-peer doubt-solving sessions.",
+          "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A pass in Class 12 (10+2), or a government-approved diploma in engineering or technology, from a recognised board with at least 50% marks. The minimum is 45% for SC/ST candidates.",
+      "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+    },
+    "examMode": {
+      "value": "Online assessments",
+      "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your Class 12 score was 50% or higher, or 45% if you are SC/ST.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You hold a government-approved engineering or technology diploma and want to switch to a BCA.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want the final semester to be your choice of an industry internship or a project.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You scored under 50% in Class 12 and do not fall in the SC/ST category.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You need classes on a campus. This one is fully online.",
+          "basis": "learning"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Testing, networking and database subjects in the course list point toward developer, tester and admin jobs, and an MCA is open afterwards. The BCA page does not describe a placement service.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Network administrator",
+        "Software tester",
+        "Database administrator"
+      ],
+      "sources": [
+        "https://ssodl.edu.in/bachelor-of-computer-application"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What marks do I need for the Symbiosis online BCA?",
+        "a": "50% in Class 12, or in a government-approved engineering or technology diploma. For SC/ST candidates the floor is 45%.",
+        "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+      },
+      {
+        "q": "Does the Symbiosis online BCA have an internship?",
+        "a": "Semester 6 is a 10-credit choice between an Industry Internship and a Project. There is also a 3-credit project back in semester 4.",
+        "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+      },
+      {
+        "q": "How many credits is the Symbiosis online BCA?",
+        "a": "120 across six semesters, split 24 internal and 96 external.",
+        "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+      },
+      {
+        "q": "How is the Symbiosis online BCA assessed?",
+        "a": "All assessments are online, and most courses weight them 30% internal and 70% external.",
+        "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+      }
+    ]
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "id": "vignan-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/vignan-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Vignan's online BCA takes 3 years over six semesters. Its brochure prints one elective, Computer Science and Information Technology, with a single course list. The first year covers C, data structures and maths, then databases, Linux, Python, Java and web technologies follow, and semester 6 brings a project.",
+      "sources": [
+        "https://vignanonline.com/media/program/brochures/BCA.pdf"
+      ]
+    },
+    "structure": {
+      "text": "The syllabus below is the brochure's six-semester list for the Computer Science and Information Technology elective. Lab courses carry the (lab) mark the brochure gives them.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Carried out between semesters 5 and 6, evaluated in semester 6",
+          "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+        },
+        {
+          "label": "Exam mode",
+          "value": "Online proctored exams, twice a year",
+          "source": "https://vignanonline.com/bachelor-computer-application-online-degree"
+        }
+      ],
+      "sources": [
+        "https://vignanonline.com/media/program/brochures/BCA.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "English",
+          "Applied Mathematics",
+          "Introduction to Computer Architecture",
+          "Data Structures (lab)",
+          "Programming in C (lab)",
+          "Quantitative Techniques"
+        ],
+        "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Discrete Mathematics",
+          "Relational Database Management Systems (lab)",
+          "Operating Systems Using Linux (lab)",
+          "Computer Networks",
+          "Technology for Business",
+          "Communicative English"
+        ],
+        "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Statistics",
+          "Design & Analysis of Algorithms (lab)",
+          "Python Programming (lab)",
+          "Cloud Computing Foundations",
+          "Environmental Science"
+        ],
+        "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Internet of Things",
+          "Data Mining",
+          "Web Technologies (lab)",
+          "Object Oriented Programming using JAVA (lab)",
+          "Entrepreneurship"
+        ],
+        "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Software Engineering",
+          "Business Management",
+          "Mobile Application Development",
+          "Research Methodology",
+          "Personal and Managerial Effectiveness"
+        ],
+        "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "IT Project Management",
+          "IT Laws & Cybersecurity",
+          "Introduction To Business Analytics",
+          "Ethics and Values",
+          "Project"
+        ],
+        "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+      }
+    ],
+    "learning": {
+      "text": "Study is built on recorded lectures and e-learning material, with live sessions at weekends.",
+      "items": [
+        {
+          "text": "About 120 study hours per course, through audio-video and pre-recorded lectures, self-study material and a discussion forum.",
+          "source": "https://vignanonline.com/bachelor-computer-application-online-degree"
+        },
+        {
+          "text": "8 to 12 hours of live online sessions on weekends, with live Q&A with faculty.",
+          "source": "https://vignanonline.com/bachelor-computer-application-online-degree"
+        },
+        {
+          "text": "Practical and lab exercises for the technical courses.",
+          "source": "https://vignanonline.com/bachelor-computer-application-online-degree"
+        },
+        {
+          "text": "Study material and assessments on the university's learning platform.",
+          "source": "https://vignanonline.com/bachelor-computer-application-online-degree"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Computer Science and Information Technology",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "The only elective with a published course list. It takes in C, Python and Java, databases, networks, cloud basics, web and mobile app development, and ends with a project.",
+        "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+      }
+    ],
+    "eligibility": {
+      "text": "A pass in Class 12 (+2) in any discipline, from regular, distance or vocational study, with at least 50% or a 5.2 CGPA. SC/ST candidates need 45% or a 4.7 CGPA. The brochure sets no maths requirement.",
+      "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+    },
+    "examMode": {
+      "value": "Online proctored exams, held twice a year",
+      "source": "https://vignanonline.com/bachelor-computer-application-online-degree"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You passed Class 12 in any discipline with 50% or more. The brochure sets no maths rule.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "Your weekdays are busy, but weekend live classes work for you.",
+          "basis": "learning"
+        },
+        {
+          "text": "You are fine with online proctored exams, held twice a year.",
+          "basis": "examMode"
+        }
+      ],
+      "skip": [
+        {
+          "text": "Your Class 12 score was under 50% and the SC/ST relaxation does not apply to you.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want a named data science, cloud or cyber security track. Only the Computer Science and Information Technology elective has a published course list.",
+          "basis": "specialisations"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Programming, web and mobile app subjects in the course list point to developer and IT support jobs. A good share of BCA graduates also move on to an MCA.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Mobile app developer",
+        "IT support analyst"
+      ],
+      "support": [
+        {
+          "text": "A career services team, resume building, placement training and career mentoring.",
+          "source": "https://vignanonline.com/bachelor-computer-application-online-degree"
+        },
+        {
+          "text": "Guest lectures from industry and weekend online mentoring.",
+          "source": "https://vignanonline.com/bachelor-computer-application-online-degree"
+        }
+      ],
+      "sources": [
+        "https://vignanonline.com/media/program/brochures/BCA.pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths in Class 12 for the Vignan online BCA?",
+        "a": "No. Class 12 in any discipline is accepted with 50% or a 5.2 CGPA, and SC/ST candidates need 45% or a 4.7 CGPA.",
+        "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+      },
+      {
+        "q": "Does the Vignan online BCA offer a data science specialisation?",
+        "a": "Not as a separate track. The brochure publishes one elective, Computer Science and Information Technology, though its course list does include Data Mining and Introduction To Business Analytics.",
+        "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+      },
+      {
+        "q": "How are Vignan online BCA exams held?",
+        "a": "Online, with proctoring, twice a year.",
+        "source": "https://vignanonline.com/bachelor-computer-application-online-degree"
+      },
+      {
+        "q": "Is there a project in the Vignan online BCA?",
+        "a": "Yes. It runs between semesters 5 and 6 and is assessed in semester 6.",
+        "source": "https://vignanonline.com/media/program/brochures/BCA.pdf"
+      }
+    ]
+  }
+}

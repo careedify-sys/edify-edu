@@ -1,0 +1,190 @@
+{
+  "id": "jamia-hamdard-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/jamia-hamdard-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Jamia Hamdard runs the same BCA in online and ODL modes, under one course structure and with no specialisation. The six semesters open with C, operating systems and networks and then turn toward AI and data science. By the end you meet Machine Learning, Deep Learning, Big Data Analytics and Data Science Essentials using R.",
+      "sources": [
+        "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf",
+        "https://www.jamiahamdardonline.ac.in/programs"
+      ]
+    },
+    "structure": {
+      "text": "There is one BCA course structure in the prospectus. Every paper is marked out of 30 internal and 70 semester marks.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "6 semesters",
+          "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+        },
+        {
+          "label": "Credits",
+          "value": "138 in total: 20, 22, 24, 24, 26 and 22 across semesters 1 to 6",
+          "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Industrial Project and Dissertation in semester 6, 8 credits",
+          "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+        },
+        {
+          "label": "Mode switch",
+          "value": "You may move between ODL and online mode within 30 days of admissions closing",
+          "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+        }
+      ],
+      "sources": [
+        "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Introduction to 'C' Programming",
+          "Computer System Architecture",
+          "Mathematical Foundation of Computer Science",
+          "Communication Skills",
+          "Media and Information Literacy Communication",
+          "'C' Programming Lab",
+          "Computer System Architecture Lab"
+        ],
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Introduction to Data Structures",
+          "Data communication and Computer Networks Basics",
+          "Fundamental Concepts of Operating Systems",
+          "Elementary Physics",
+          "Data Structures Lab",
+          "Unix/Linux Lab",
+          "Environmental Sciences (non-credit)"
+        ],
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Introduction to Object Oriented Programming",
+          "Introduction to Database Management System",
+          "Discrete Structures",
+          "Introduction to Wireless Communication (programme elective)",
+          "Cyber Security",
+          "'C++' Programming Lab",
+          "Database Management System Lab"
+        ],
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Fundamentals of Probability and Statistics",
+          "Introduction to Artificial Intelligence",
+          "Introduction to Data Science using Python",
+          "Internet and Web Technology",
+          "Organizational Behaviour (open elective)",
+          "Artificial Intelligence Lab",
+          "Data Science using Python Lab",
+          "Internet and Web Technology Lab"
+        ],
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Fundamentals of Software Engineering",
+          "Introduction to Cloud Computing (programme elective)",
+          "Introduction to Java Programming",
+          "Digital Marketing and E-Commerce (open elective)",
+          "Machine Learning",
+          "Software Engineering Lab",
+          "Java Programming Lab",
+          "Machine Learning Lab"
+        ],
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Industrial Project and Dissertation",
+          "Data Science Essentials using R",
+          "Deep Learning",
+          "Big Data Analytics",
+          "Data Science using R Lab"
+        ],
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      }
+    ],
+    "eligibility": {
+      "text": "A Class 12 (10+2) pass in any discipline.",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    "examMode": {
+      "value": "Proctored online exams through the LMS on the Qurio portal, open 8.30 a.m. to 8.30 p.m., 3 hours per exam",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your Class 12 was in commerce, arts or any other discipline. All are accepted.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want AI, machine learning and data science papers without having to pick a track.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You need flexibility on exam day. The portal is open 8.30 a.m. to 8.30 p.m. and each exam takes 3 hours.",
+          "basis": "examMode"
+        }
+      ],
+      "skip": [
+        {
+          "text": "Cyber security or web development as a named specialisation is what you are after. Jamia Hamdard prints none.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want to sit exams in person at a centre near home. They are proctored online.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "A BCA leads most often to entry-level software, web or IT support work, and to the MCA for those who keep studying. Jamia Hamdard's list also includes Java, web technology and cloud papers.",
+      "roles": [
+        "Software developer",
+        "Java developer",
+        "Web developer",
+        "IT support executive"
+      ],
+      "sources": [
+        "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the Jamia Hamdard online BCA after commerce or arts?",
+        "a": "Yes. Any discipline is accepted, as long as you have passed Class 12 (10+2).",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      {
+        "q": "How are Jamia Hamdard online BCA exams held?",
+        "a": "They are proctored online through the LMS on the Qurio portal. You can log in between 8.30 a.m. and 8.30 p.m., and each exam runs for 3 hours.",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      {
+        "q": "How many credits is the Jamia Hamdard online BCA?",
+        "a": "138 credits across 6 semesters, including an 8-credit Industrial Project and Dissertation in semester 6.",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      {
+        "q": "Can I switch from online to ODL mode at Jamia Hamdard?",
+        "a": "Yes, within 30 days of admissions closing you may move between ODL and online mode.",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      }
+    ]
+  }
+}

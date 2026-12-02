@@ -1,0 +1,71 @@
+{
+  "id": "university-of-mumbai-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": null,
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": null,
+    "variants": [],
+    "source": "https://mu.ac.in/old/distance-open-learning.html",
+    "accessed": "2026-12-02",
+    "siteNow": "no BCA block; programs lists BCA (lib/data.ts:8822)",
+    "verdict": "NOT FOUND"
+  },
+  "duration": {
+    "value": null,
+    "max": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": null,
+    "mathsRequired": null,
+    "minPercent": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": null,
+    "credits": null,
+    "project": null,
+    "internship": null,
+    "source": null
+  },
+  "curriculum": [],
+  "learning": [],
+  "examMode": {
+    "value": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [
+    {
+      "claim": "CDOE lists B.Sc (IT), B.Sc (Computer Science), M.Sc and MCA; no BCA in any mode",
+      "source": "https://mu.ac.in/old/distance-open-learning.html",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [],
+    "onlineEntitled2026_27": false,
+    "note": "No BCA row for University of Mumbai in any year of the register. Nearest: 2026-27 ODL B.Sc (Computer Science) 13948, ODL B.Sc (IT) 13947."
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "programs",
+      "siteNow": "lib/data.ts:8822 programs includes 'BCA'",
+      "official": "No BCA offered in any mode; no DEB BCA row",
+      "source": "https://mu.ac.in/old/distance-open-learning.html"
+    }
+  ],
+  "questions": []
+}

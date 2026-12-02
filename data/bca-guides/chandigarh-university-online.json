@@ -1,0 +1,237 @@
+{
+  "id": "chandigarh-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/chandigarh-university-online-online-bca-2026-12.md",
+  "officialDomains": [
+    "onlinecu.in"
+  ],
+  "sections": {
+    "overview": {
+      "text": "Chandigarh University's online BCA lasts 3 years, split into six semesters. The first year is shared by everyone. From semester 3 you follow one track: General, Data Science, Cloud Computing & Cyber Security, Agentic AI, UI / UX Design (Unity) or AR & VR (Meta), and semester 6 is built around a capstone with a live industry project.",
+      "sources": [
+        "https://onlinecu.in/bca.php"
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 and 2 are common to every track. For semesters 3 to 6 the list below follows the General track.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years (six semesters)",
+          "source": "https://onlinecu.in/bca.php"
+        },
+        {
+          "label": "Credits",
+          "value": "120 (20 per semester)",
+          "source": "https://onlinecu.in/bca.php"
+        },
+        {
+          "label": "Project",
+          "value": "Capstone project with a live industry project in semester 6 (12 credits); the UI/UX and AR & VR tracks also have a minor project in semester 5",
+          "source": "https://onlinecu.in/bca.php"
+        }
+      ],
+      "sources": [
+        "https://onlinecu.in/bca.php"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Computer Programming",
+          "Communication Skills",
+          "Finance & Economics",
+          "Discrete Mathematics",
+          "Electrical and Electronic Circuits"
+        ],
+        "source": "https://onlinecu.in/bca.php"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Object Oriented Programming",
+          "Data Structures and Algorithms",
+          "Introduction to Management & Leadership",
+          "Soft Skills",
+          "Computer Systems Architecture"
+        ],
+        "source": "https://onlinecu.in/bca.php"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Design and Analysis of Algorithms",
+          "Software Engineering",
+          "Database Management Systems",
+          "Operating Systems",
+          "Web Applications"
+        ],
+        "source": "https://onlinecu.in/bca.php"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Python Programming",
+          "Computer Graphics",
+          "Machine Learning",
+          "Computer Networks",
+          "Probability & Statistics"
+        ],
+        "source": "https://onlinecu.in/bca.php"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Data Visualization",
+          "Linear Algebra and Optimization",
+          "Data Warehousing and Data Mining",
+          "Cloud Computing",
+          "RAG Systems & Knowledge Engineering"
+        ],
+        "source": "https://onlinecu.in/bca.php"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "AI Governance, Ethics & Safety",
+          "Cloud Native Development",
+          "Capstone Project"
+        ],
+        "source": "https://onlinecu.in/bca.php"
+      }
+    ],
+    "learning": {
+      "text": "Live sessions are combined with recorded material on an LMS.",
+      "items": [
+        {
+          "text": "30+ live sessions and 100+ teaching assistant sessions.",
+          "source": "https://onlinecu.in/bca.php"
+        },
+        {
+          "text": "E-books, webinars and recorded video lectures on the LMS.",
+          "source": "https://onlinecu.in/bca.php"
+        },
+        {
+          "text": "Learner support around the clock.",
+          "source": "https://onlinecu.in/bca.php"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "General",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Algorithms, databases, operating systems, Python and machine learning come first. Semester 5 moves on to cloud computing and RAG systems.",
+        "source": "https://onlinecu.in/bca.php"
+      },
+      {
+        "name": "Data Science",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Python for data science, statistics, big data with Hadoop and Spark, deep learning and NLP. MLOps and model deployment follow in semester 6.",
+        "source": "https://onlinecu.in/bca.php"
+      },
+      {
+        "name": "Cloud Computing & Cyber Security",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Semesters 3 and 4 cover Linux, Cisco networking, and Azure and AWS cloud. In semester 5 the focus shifts to ethical hacking, digital forensics and penetration testing.",
+        "source": "https://onlinecu.in/bca.php"
+      },
+      {
+        "name": "Agentic AI",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Opens with AI foundations and intelligent agents. Later semesters take in NLP, multi-agent systems, generative AI and LLMs, and AI workflow automation.",
+        "source": "https://onlinecu.in/bca.php"
+      },
+      {
+        "name": "UI / UX Design (Unity)",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "UI/UX tools, design thinking and UX research, plus a minor project in semester 5. Mobile app design and motion graphics come in semester 6.",
+        "source": "https://onlinecu.in/bca.php"
+      },
+      {
+        "name": "AR & VR (Meta)",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Animation, 3D modelling and Unity programming in C#. Semester 6 includes VR development and an XR studio.",
+        "source": "https://onlinecu.in/bca.php"
+      }
+    ],
+    "eligibility": {
+      "text": "You need 10+2 or an equivalent in any stream from a recognised board, university or council. No minimum percentage is printed.",
+      "source": "https://onlinecu.in/bca.php"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your Class 12 was in arts, commerce or science. Any stream qualifies.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You are not sure of your direction yet and would like a shared first year before choosing a track.",
+          "basis": "structure"
+        },
+        {
+          "text": "Agentic AI, UI/UX design or AR and VR is the area you want to study.",
+          "basis": "specialisations"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want specialist subjects from semester 1. Tracks only begin in semester 3.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Software, data and general IT jobs at entry level are the usual targets after a BCA, and an MCA is a common next step. Which of the roles below fits depends on the track you pick.",
+      "roles": [
+        "Software developer",
+        "Database administrator",
+        "Data analyst",
+        "Cybersecurity analyst",
+        "UI/UX designer"
+      ],
+      "support": [
+        {
+          "text": "End-to-end placement support, a LinkedIn masterclass and internship support.",
+          "source": "https://onlinecu.in/bca.php"
+        },
+        {
+          "text": "Resume writing workshops, mock interviews and career coaching sessions.",
+          "source": "https://onlinecu.in/bca.php"
+        }
+      ],
+      "sources": [
+        "https://onlinecu.in/bca.php"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the Chandigarh University online BCA without maths?",
+        "a": "Yes. Eligibility is 10+2 or an equivalent in any stream, and no minimum percentage is printed.",
+        "source": "https://onlinecu.in/bca.php"
+      },
+      {
+        "q": "When do I choose a track in the CU online BCA?",
+        "a": "At the end of year one. Semesters 1 and 2 are shared, and track subjects fill semesters 3 to 6.",
+        "source": "https://onlinecu.in/bca.php"
+      },
+      {
+        "q": "Is there a project in the CU online BCA?",
+        "a": "Yes. Semester 6 carries a 12-credit capstone that includes a live industry project.",
+        "source": "https://onlinecu.in/bca.php"
+      },
+      {
+        "q": "How many credits is the CU online BCA?",
+        "a": "120 credits in total, 20 per semester.",
+        "source": "https://onlinecu.in/bca.php"
+      }
+    ]
+  }
+}

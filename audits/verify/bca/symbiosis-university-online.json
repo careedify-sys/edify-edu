@@ -1,0 +1,77 @@
+{
+  "id": "symbiosis-university-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://ssodl.edu.in/bachelor-of-computer-application",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "Indian students: Actual Program Fee (A) ₹1,57,500; Program Fee After Concession ₹1,57,500 (no concession); EMI plan only",
+    "variants": [
+      "Application Fee ₹750 (separate line)",
+      "Registration Fees ₹5,000; Sem 1 ₹27,500; Sem 2 to Sem 6 ₹25,000 each; yearly totals ₹57,500 / ₹50,000 / ₹50,000",
+      "International (NRI/PIO/OCI): $2000 programme fee + $50 administrative fee; $325 per semester",
+      "Foreign nationals from conflict-affected regions (male): $440 + $50; $65 per semester"
+    ],
+    "source": "https://ssodl.edu.in/ug-pg-fees",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:2085 programFees.bca 157500; lib/data.ts:2169 BCA.fees '₹1,57,500'",
+    "verdict": "MATCH"
+  },
+  "duration": { "value": "36 months (online)", "max": null, "source": "https://ssodl.edu.in/bachelor-of-computer-application", "accessed": "2026-12-02" },
+  "eligibility": {
+    "value": "Passed Std XII (10+2) or a government-approved Diploma in Engineering/Technology from a recognised board, minimum 50% (45% SC/ST)",
+    "mathsRequired": null,
+    "minPercent": "50% (45% SC/ST)",
+    "source": "https://ssodl.edu.in/bachelor-of-computer-application",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "No named specialisation. Elective groups: Sem 4 Group A (Mobile Concepts, Advance Web Scripting), Group B (Cloud Computing, Big Data Analytics), Group C (Network Administration, Computer Forensics/IT frauds); Sem 5 Group A (Cloud Architectures and Security, Machine Learning), Group B (Network Monitoring and Troubleshooting, VAPT). Generic elective Sem 4: Creative Writing, Foundations of Ethics, Basic Psychology",
+    "source": "https://ssodl.edu.in/bachelor-of-computer-application",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 120,
+    "project": "3-credit Project in Sem 4; Sem 6 choice of 10-credit Project",
+    "internship": "Sem 6 option: Industry Internship (10 credits) as an alternative to the Project",
+    "source": "https://ssodl.edu.in/bachelor-of-computer-application"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Web Technologies", "Computational Thinking", "Business Mathematics", "Data Analytics using MS-Excel", "Relational Database Management System", "Introduction to Operating System", "Introduction to Python", "Vasudhaiva Kutumbakam (non-credit)"], "source": "https://ssodl.edu.in/bachelor-of-computer-application", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Advanced Programming in Python", "Data Structures", "Web Development using CMS", "Network Essentials", "Linux Shell Scripting", "Software Engineering Practices", "SQL Programming", "Core Environmental Studies (non-credit)"], "source": "https://ssodl.edu.in/bachelor-of-computer-application", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Object Oriented Programming", "Advance Data Structure and Algorithm", "Software Testing", "Web Development using Python", "Network Security Essentials", "PHP", "Health and Wellness (non-credit)"], "source": "https://ssodl.edu.in/bachelor-of-computer-application", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Service Learning", "Foundations of Data Warehousing and Data Mining", "Introduction to Java Enterprise Framework", "Business Communication", "Conversational Skills in French", "Project", "Generic elective (one)", "Elective group A/B/C (two courses)"], "source": "https://ssodl.edu.in/bachelor-of-computer-application", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Enterprise Application Development using JavaEE", "NoSQL Databases", "AI applications in social media", "Elective group A/B (two courses)"], "source": "https://ssodl.edu.in/bachelor-of-computer-application", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Industry Internship or Project", "Research Methodology in Computational Sciences"], "source": "https://ssodl.edu.in/bachelor-of-computer-application", "accessed": "2026-12-02" }
+  ],
+  "learning": [
+    { "claim": "100% online, no campus visit required", "source": "https://ssodl.edu.in/bachelor-of-computer-application", "accessed": "2026-12-02" },
+    { "claim": "Live lectures and recorded sessions for self-paced learning", "source": "https://ssodl.edu.in/bachelor-of-computer-application", "accessed": "2026-12-02" },
+    { "claim": "24x7 LMS access (LMS login at ssodl.onwingspan.com)", "source": "https://ssodl.edu.in/bachelor-of-computer-application", "accessed": "2026-12-02" },
+    { "claim": "Peer-to-peer doubt-sharing and solving sessions", "source": "https://ssodl.edu.in/bachelor-of-computer-application", "accessed": "2026-12-02" }
+  ],
+  "examMode": { "value": "Online assessments; 30% internal / 70% external per course (some courses fully internal); minimum Grade P in each head; minimum CGPA 4 for the degree", "source": "https://ssodl.edu.in/bachelor-of-computer-application", "accessed": "2026-12-02" },
+  "careerSupport": [],
+  "otherClaims": [
+    { "claim": "Curriculum developed with experts from Symbiosis institutes", "source": "https://ssodl.edu.in/bachelor-of-computer-application", "accessed": "2026-12-02" },
+    { "claim": "Page banner: admissions will open soon (read 2026-12-02)", "source": "https://ssodl.edu.in/bachelor-of-computer-application", "accessed": "2026-12-02" }
+  ],
+  "deb": {
+    "rows": [
+      { "sr": "6360", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" },
+      { "sr": "525", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Register name SYMBIOSIS International (Deemed University)"
+  },
+  "conflictsWithOurSite": [
+    { "field": "BCA.specs", "siteNow": "lib/data.ts:2168 ['General Management']", "official": "No 'General Management' specialisation; general BCA with elective groups (mobile/web, cloud/big data, networks/forensics, cloud security/ML, network monitoring/VAPT)", "source": "https://ssodl.edu.in/bachelor-of-computer-application" },
+    { "field": "BCA.topCompanies", "siteNow": "lib/data.ts:2173 Infosys, TCS, HCL, IBM, ... JP Morgan, HDFC Bank", "official": "The BCA page names no employers and no placement service", "source": "https://ssodl.edu.in/bachelor-of-computer-application" },
+    { "field": "eligibility (record level)", "siteNow": "lib/data.ts:2129 'Graduation with 50% marks' (MBA rule)", "official": "BCA: 10+2 or engineering diploma, 50% (45% SC/ST)", "source": "https://ssodl.edu.in/bachelor-of-computer-application" }
+  ],
+  "questions": []
+}

@@ -1,0 +1,298 @@
+{
+  "id": "dayananda-sagar-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/dayananda-sagar-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Dayananda Sagar University teaches its online BCA over three years and six semesters. Maths is part of the first three semesters, one paper in each. Electives begin in semester 4, drawn from a list of 12, and you leave with a major and a minor specialisation.",
+      "sources": [
+        "https://dsuonline.com/online-bca/"
+      ]
+    },
+    "structure": {
+      "text": "There is a project of some kind almost every year: a web programming mini project in semester 2, a term paper in semester 3, another mini project in semester 4, and a two-stage project spread over semesters 5 and 6.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://dsuonline.com/online-bca/"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://dsuonline.com/online-bca/"
+        },
+        {
+          "label": "Specialisation",
+          "value": "One major and one minor, from 12 electives",
+          "source": "https://dsuonline.com/online-bca/"
+        },
+        {
+          "label": "Project",
+          "value": "Mini projects in semesters 2 and 4, Project Stage I and II in semesters 5 and 6",
+          "source": "https://dsuonline.com/online-bca/"
+        },
+        {
+          "label": "Exam mode",
+          "value": "Online examination",
+          "source": "https://dsuonline.com/online-bca/"
+        }
+      ],
+      "sources": [
+        "https://dsuonline.com/online-bca/"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Mathematics-I",
+          "Fundamentals of Programming",
+          "Computer Organization",
+          "Web Programming",
+          "Accounting and Financial Management",
+          "English in Practice",
+          "Constitution of India and Professional Ethics",
+          "Programming Lab",
+          "Web Programming Lab"
+        ],
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Mathematics-II",
+          "Object Oriented Programming using Java",
+          "Data Structures",
+          "Computer Architecture",
+          "Technical Communications",
+          "Environment and Public Health",
+          "OOP using Java Lab",
+          "Data Structures Lab",
+          "English Communication Lab",
+          "Mini Project on Web Programming"
+        ],
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Software Engineering and Testing",
+          "Python Programming",
+          "Mathematics-III",
+          "Computer Networks",
+          "Analysis and Design of Algorithms",
+          "Operating Systems",
+          "Python Programming Lab",
+          "Operating Systems Lab",
+          "Analysis and Design of Algorithms Lab",
+          "Term Paper"
+        ],
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Object-Oriented Analysis and Design",
+          "Web Technologies",
+          "Database Systems",
+          "Data Science with Python",
+          "Elective I",
+          "Liberal Studies I",
+          "Data Science with Python Lab",
+          "Database Systems Lab",
+          "Mini Project"
+        ],
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Information and Network Security",
+          "Elective II",
+          "Elective III",
+          "Web Technologies Lab",
+          "Project Stage I",
+          "Liberal Studies II"
+        ],
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Project Stage II",
+          "Elective IV",
+          "Elective V"
+        ],
+        "source": "https://dsuonline.com/online-bca/"
+      }
+    ],
+    "learning": {
+      "text": "Teaching combines live online sessions with recorded content.",
+      "items": [
+        {
+          "text": "Live online sessions and recorded content.",
+          "source": "https://dsuonline.com/online-bca/"
+        },
+        {
+          "text": "E-tutorials, e-content and web resources, with assessments built into the learning system.",
+          "source": "https://dsuonline.com/online-bca/"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Artificial Intelligence",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "name": "Machine Learning",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "name": "Big Data Analytics",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "name": "Blockchain Technologies",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "name": "Full Stack Development",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "name": "DevOps",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "name": "Ethical Hacking",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "name": "Mobile Programming",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "name": "Database Administration",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "name": "Advanced Database (NoSQL)",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "name": "Internet of Things (IoT)",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "name": "Game Programming",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-bca/"
+      }
+    ],
+    "eligibility": {
+      "text": "A pass in Class 12 (10+2) or an equivalent with at least 45% aggregate, or 40% for SC/ST and OBC candidates. The university prints no maths requirement.",
+      "source": "https://dsuonline.com/online-bca/"
+    },
+    "examMode": {
+      "value": "Online examination",
+      "source": "https://dsuonline.com/online-bca/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You have 45% or more in Class 12, or 40% if you are an SC/ST or OBC candidate.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You would like a major and a minor specialisation rather than a single track.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You learn by building things. Five of the six semesters include a project or a term paper.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "Maths is not your strength. Semesters 1, 2 and 3 each carry a maths paper.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want to write your exams at a centre. DSU runs them online.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "DSU's career section lists IT roles for BCA graduates, among them technical support engineer, software developer, web developer and data analyst. It does not name employers or promise placement.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Data analyst",
+        "Technical support engineer"
+      ],
+      "sources": [
+        "https://dsuonline.com/online-bca/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What marks do I need for the Dayananda Sagar online BCA?",
+        "a": "45% aggregate in Class 12 or an equivalent. SC/ST and OBC candidates need 40%.",
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "q": "How does specialisation work in the Dayananda Sagar online BCA?",
+        "a": "From semester 4 you choose electives from a list of 12, such as AI, machine learning, DevOps, ethical hacking and game programming. One becomes your major and one your minor.",
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "q": "Is there maths in the Dayananda Sagar online BCA?",
+        "a": "Yes. Mathematics-I, II and III sit in semesters 1, 2 and 3.",
+        "source": "https://dsuonline.com/online-bca/"
+      },
+      {
+        "q": "How are Dayananda Sagar online BCA exams held?",
+        "a": "Online. The BCA page describes an online examination format.",
+        "source": "https://dsuonline.com/online-bca/"
+      }
+    ]
+  }
+}

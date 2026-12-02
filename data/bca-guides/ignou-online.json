@@ -1,0 +1,215 @@
+{
+  "id": "ignou-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/ignou-online-online-bca-2026-12-02.md",
+  "sections": {
+    "overview": {
+      "text": "IGNOU's online BCA carries the code BCA_NEWOL and is a separate programme from its distance BCA. There is no specialisation: you take 23 theory courses, 8 practical courses and a final project. Coding starts in semester 2 with C and Python, then C++, Java and web programming follow.",
+      "sources": [
+        "https://www.ignou.ac.in/schools/programme/BCA_NEWOL",
+        "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf"
+      ]
+    },
+    "structure": {
+      "text": "Classes are online, but you sit the term-end exams at an examination centre. Course codes in the list below are IGNOU's own.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years (36 months), 6 semesters",
+          "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "72 months",
+          "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL"
+        },
+        {
+          "label": "Credits",
+          "value": "120 in total, 20 per semester",
+          "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf"
+        },
+        {
+          "label": "Courses",
+          "value": "23 theory courses, 8 practical courses and 1 project",
+          "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "BCSP-165 Project in semester 6, 12 credits",
+          "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf"
+        },
+        {
+          "label": "Exam mode",
+          "value": "Term-end exams in June and December at an allotted examination centre",
+          "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf"
+        }
+      ],
+      "sources": [
+        "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "BEVAE-181 Environmental Studies",
+          "BEGLA-136 English at Work Place",
+          "BCS-111 Computer Basics and PC Software",
+          "BCSL-013 Computer Basics and PC Software Lab",
+          "BCS-012 Basic Mathematics"
+        ],
+        "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "FEG-02 Foundation Course in English-2",
+          "MCS-202 Computer Organisation",
+          "MCS-203 Operating Systems",
+          "MCSL-204 Windows and Linux Lab",
+          "MCS-201 Programming in C and Python",
+          "MCSL-205 C and Python Lab"
+        ],
+        "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "MCS-208 Data Structures and Algorithms",
+          "MCSL-209 Data Structures and Algorithms Lab",
+          "MCS-207 Database Management Systems",
+          "BCS-131 Programming in C++",
+          "BCSL-135 DBMS and C++ Lab",
+          "BCS-040 Statistical Techniques"
+        ],
+        "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "MCS-206 Object Oriented Programming using Java",
+          "BCSL-146 OOP using Java Lab",
+          "BCS-053 Web Programming",
+          "BCSL-147 Web Programming Lab",
+          "BCS-041 Fundamentals of Computer Networks",
+          "BCOC-131 Financial Accounting"
+        ],
+        "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "BCS-151 Introduction to Software Engineering",
+          "BCS-042 Introduction to Algorithm Design",
+          "BCSL-159 Introduction to Algorithm Design Lab",
+          "BCOS-184 E-Commerce",
+          "MSEI-023 Cyber Security",
+          "BECS-184 Data Analysis"
+        ],
+        "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "BCOS-185 Entrepreneurship",
+          "MSEI-027 Digital Forensics",
+          "BCSP-165 Project"
+        ],
+        "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL"
+      }
+    ],
+    "learning": {
+      "text": "Online learners work through IGNOU's learning management system.",
+      "items": [
+        {
+          "text": "IGNOU's learning management system for online programmes, where you submit one assignment per course.",
+          "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf"
+        },
+        {
+          "text": "Online counselling sessions for all theory and practical courses, with practical counselling run by the nodal Regional Centre.",
+          "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf"
+        },
+        {
+          "text": "Course material also available on eGyankosh.",
+          "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf"
+        },
+        {
+          "text": "You need 70% attendance in practical counselling to sit the term-end practical exams.",
+          "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A Class 12 (10+2) pass or equivalent, or a pass in a Diploma in Commercial Practice or equivalent. No minimum percentage or maths requirement is printed. This online programme is not offered to international students.",
+      "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL"
+    },
+    "examMode": {
+      "value": "Term-end exams are held in June and December at an allotted examination centre",
+      "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You have a Class 12 pass or a Diploma in Commercial Practice. IGNOU prints no maths requirement.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You expect to need extra time. The maximum is 72 months.",
+          "basis": "structure"
+        },
+        {
+          "text": "You can get to an exam centre every June and December.",
+          "basis": "examMode"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You were hoping to write every exam online. Term-end exams are at a centre.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You will miss most practical counselling sessions. Term-end practicals need 70% attendance.",
+          "basis": "learning"
+        },
+        {
+          "text": "You live outside India. The online programme is not offered to international students.",
+          "basis": "eligibility"
+        }
+      ]
+    },
+    "careers": {
+      "text": "IGNOU presents the BCA as a way into computing that leads to entry-level IT and ITES jobs. You can also continue to an MCA at IGNOU or a master's degree elsewhere.",
+      "roles": [
+        "Assistant programmer",
+        "Software developer",
+        "Web developer",
+        "IT support executive"
+      ],
+      "sources": [
+        "https://www.ignou.ac.in/schools/programme/BCA_NEWOL"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Are IGNOU online BCA exams held online?",
+        "a": "No. Term-end exams take place in June and December at an allotted examination centre, where you report with your ID card.",
+        "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf"
+      },
+      {
+        "q": "How long can I take to finish the IGNOU online BCA?",
+        "a": "At least 36 months and at most 72 months.",
+        "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL"
+      },
+      {
+        "q": "Do I need maths in Class 12 for the IGNOU online BCA?",
+        "a": "No maths requirement is printed. You need a Class 12 (10+2) pass or equivalent, or a Diploma in Commercial Practice, and BCS-012 Basic Mathematics is part of semester 1.",
+        "source": "https://www.ignou.ac.in/schools/programme/BCA_NEWOL"
+      },
+      {
+        "q": "Does the IGNOU online BCA include a project?",
+        "a": "Yes, BCSP-165 Project in semester 6, worth 12 credits.",
+        "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/BCA-NEWOL-Programme-Guide-July-2025.pdf"
+      }
+    ]
+  }
+}

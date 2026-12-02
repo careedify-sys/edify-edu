@@ -1,0 +1,217 @@
+{
+  "id": "srm-university-sikkim-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/srm-university-sikkim-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "SRM University Sikkim's online BCA is 3 years long, with six semesters and 120 credits. Data shows up early: Introduction to Data Science in semester 1, then Python, R, machine learning, data visualization and data mining by semester 4. You pick one of two tracks, Artificial Intelligence & Machine Learning or Data Science & Analytics, and close with Project Work in semester 6.",
+      "sources": [
+        "https://degree.onlinesrm.in/srmus-online-bca"
+      ]
+    },
+    "structure": {
+      "text": "Below is the common list the university prints. In semesters 5 and 6, two slots each let you take either the listed subject or a course from your track. SRM Sikkim notes that the list is indicative and may be updated.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://degree.onlinesrm.in/srmus-online-bca"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://degree.onlinesrm.in/srmus-online-bca"
+        },
+        {
+          "label": "Credits",
+          "value": "120",
+          "source": "https://degree.onlinesrm.in/srmus-online-bca"
+        },
+        {
+          "label": "Project",
+          "value": "Final-semester project, 6 credits",
+          "source": "https://degree.onlinesrm.in/srmus-online-bca"
+        }
+      ],
+      "sources": [
+        "https://degree.onlinesrm.in/srmus-online-bca"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Professional Communication",
+          "Introduction to Data Science",
+          "Programming for Problem Solving",
+          "Computer Fundamentals",
+          "Discrete Mathematical Structures",
+          "Environmental Science"
+        ],
+        "source": "https://degree.onlinesrm.in/srmus-online-bca"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Programming in Java",
+          "Data Structures and Algorithms",
+          "Database Systems",
+          "Operating System Concepts",
+          "Introduction to Cloud Computing",
+          "Data Structures and DBMS (Online Practical)",
+          "Programming in Java (Online Practical)"
+        ],
+        "source": "https://degree.onlinesrm.in/srmus-online-bca"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Python Programming",
+          "Exploratory Data Analysis",
+          "Introduction to Artificial Intelligence",
+          "Statistics with R",
+          "Exploratory Data Analysis (Online Practical)",
+          "Python Programming (Online Practical)"
+        ],
+        "source": "https://degree.onlinesrm.in/srmus-online-bca"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Programming for Analysis",
+          "Data Visualization",
+          "Machine Learning",
+          "Data Pre-processing Techniques",
+          "Data Mining & Warehousing",
+          "Programming for Analysis (Online Practical)",
+          "Data Visualization (Online Practical)"
+        ],
+        "source": "https://degree.onlinesrm.in/srmus-online-bca"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Web Technologies",
+          "Data Communication and Networks",
+          "Information Storage and Management, or a course from your specialisation",
+          "Internet of Things (IoT), or a course from your specialisation",
+          "Web Technologies (Online Practical)",
+          "Data Communication and Networks (Online Practical)"
+        ],
+        "source": "https://degree.onlinesrm.in/srmus-online-bca"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Innovation and Entrepreneurship",
+          "Software Engineering",
+          "Big Data Analytics, or a course from your specialisation",
+          "Blockchain Technologies, or a course from your specialisation",
+          "Project Work"
+        ],
+        "source": "https://degree.onlinesrm.in/srmus-online-bca"
+      }
+    ],
+    "learning": {
+      "text": "Classes run online, both live and recorded, and the university expects 15 to 20 hours of study a week.",
+      "items": [
+        {
+          "text": "Live and recorded classes, online practical labs, industry-led projects and case studies.",
+          "source": "https://degree.onlinesrm.in/srmus-online-bca"
+        },
+        {
+          "text": "15 to 20 hours of study a week expected.",
+          "source": "https://degree.onlinesrm.in/srmus-online-bca"
+        },
+        {
+          "text": "Teaching by academics and industry experts, with masterclasses by IT professionals and mentoring.",
+          "source": "https://degree.onlinesrm.in/srmus-online-bca"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Artificial Intelligence & Machine Learning",
+        "specSlug": "artificial-intelligence-machine-learning",
+        "text": "Adds Advanced Machine Learning, Natural Language Processing, Introduction to Generative AI, and Cloud Platforms for AI & Big Data as track electives.",
+        "source": "https://degree.onlinesrm.in/srmus-online-bca"
+      },
+      {
+        "name": "Data Science & Analytics",
+        "specSlug": "data-science",
+        "text": "Its electives are Data Engineering, Natural Language Processing, Big Data Analytics, and Cloud Platforms for AI & Big Data.",
+        "source": "https://degree.onlinesrm.in/srmus-online-bca"
+      }
+    ],
+    "eligibility": {
+      "text": "Class 12 (10+2) or an equivalent in the science stream. Students from a non-science stream must take a bridge course.",
+      "source": "https://degree.onlinesrm.in/srmus-online-bca"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want data subjects from semester 1, with machine learning arriving by semester 4.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You can find 15 to 20 hours a week to study.",
+          "basis": "learning"
+        },
+        {
+          "text": "You took science in Class 12.",
+          "basis": "eligibility"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You come from Commerce or Arts and would rather not do a bridge course first.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You were hoping for a web development or cyber security track. The only two are AI and machine learning, and data science and analytics.",
+          "basis": "specialisations"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Both tracks lean on data, so analyst and junior ML roles sit next to the usual developer jobs. An MCA is the common next step for further study.",
+      "roles": [
+        "Software developer",
+        "Data analyst",
+        "Machine learning engineer (junior)",
+        "Web developer"
+      ],
+      "support": [
+        {
+          "text": "Placement drives and hiring camps, job boards, career labs, resume and interview workshops, and one-to-one mentoring.",
+          "source": "https://degree.onlinesrm.in/srmus-online-bca"
+        }
+      ],
+      "sources": [
+        "https://degree.onlinesrm.in/srmus-online-bca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the SRM University Sikkim online BCA from a commerce or arts background?",
+        "a": "Yes, as long as you complete a bridge course. The standard entry is Class 12 or an equivalent in the science stream.",
+        "source": "https://degree.onlinesrm.in/srmus-online-bca"
+      },
+      {
+        "q": "What specialisations does the SRM University Sikkim online BCA offer?",
+        "a": "Two of them: Artificial Intelligence & Machine Learning, and Data Science & Analytics. Each brings its own electives into semesters 5 and 6.",
+        "source": "https://degree.onlinesrm.in/srmus-online-bca"
+      },
+      {
+        "q": "How many credits is the SRM University Sikkim online BCA?",
+        "a": "120 credits across six semesters and 3 years, with 6 of them for the final-semester project.",
+        "source": "https://degree.onlinesrm.in/srmus-online-bca"
+      },
+      {
+        "q": "How much study time does the SRM University Sikkim online BCA need?",
+        "a": "Plan for 15 to 20 hours a week, according to the university. Classes are live and recorded, with practical labs held online.",
+        "source": "https://degree.onlinesrm.in/srmus-online-bca"
+      }
+    ]
+  }
+}

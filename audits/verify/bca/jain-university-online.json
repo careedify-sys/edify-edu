@@ -1,0 +1,469 @@
+{
+  "id": "jain-university-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://onlinejain.com/online-bca",
+  "brochureUrl": null,
+  "blocked": [
+    {
+      "url": "https://onlinejain.com/online-bca (Download Brochure)",
+      "why": "button has no URL; brochure is behind a lead form"
+    }
+  ],
+  "fee": {
+    "printed": "Computer Science and Information Technology: ₹1,20,000 (3 years). Cyber Security and AI, Cloud and DevOps, Data Science and AI, AI and Machine Learning: ₹1,50,000 each (3 years)",
+    "variants": [
+      "CS-IT: Pay Semesterly ₹20,000; Pay Annually ₹40,000; Pay One-Time ₹1,20,000",
+      "Other four electives: Pay Semesterly ₹25,000; Pay Annually ₹50,000; Pay One-Time ₹1,50,000",
+      "Additional fees (India): ₹2,500 one-time registration + ₹3,000 per year examination fee",
+      "Additional fees (SAARC): ₹11,250 one-time registration + ₹3,750 per year examination fee; International: $150 + $50 per year",
+      "EMI: 'Start your online BCA at just ₹5,375 per month' (CS-IT) and ₹6,625 per month (AIML)",
+      "Optional LinkedIn Learning add-on: ₹1,200/year (regular ₹16,800/year), separate from programme fee"
+    ],
+    "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:534 BCA.fees '₹135K – ₹135K'; no programFees.bca (:420). MAJOR: DO NOT CHANGE, list difference only",
+    "verdict": "DIFFERS",
+    "note": "MAJOR: note only, no change proposed"
+  },
+  "duration": {
+    "value": "3 years",
+    "max": null,
+    "source": "https://onlinejain.com/online-bca",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "Pass in the 10+2 examination from State Board / CBSE / NIOS / IGCSE / IB / ICSE recognised by State or Central Government; candidates due to appear in 10+2 may also apply",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [
+      "Computer Science and Information Technology",
+      "Cyber Security and Artificial Intelligence",
+      "Cloud and DevOps",
+      "Data Science and Artificial Intelligence",
+      "Artificial Intelligence and Machine Learning"
+    ],
+    "general": false,
+    "source": "https://onlinejain.com/online-bca",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Semester 6 Major Project; capstone described as an AI-augmented portfolio project",
+    "internship": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "track": "all electives",
+      "subjects": [
+        "Mathematical Foundations for Computer Science",
+        "Problem Solving Techniques using C",
+        "Computer Organisation",
+        "Problem Solving Techniques using C Lab",
+        "Computer Organisation Lab",
+        "English"
+      ],
+      "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "track": "all electives",
+      "subjects": [
+        "Data Structures using C",
+        "Object Oriented Programming using Java",
+        "Data Structures using C Lab",
+        "Object Oriented Programming using Java Lab",
+        "Communicative English",
+        "Business Economics",
+        "Digital and Technological Solutions"
+      ],
+      "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "track": "Computer Science and Information Technology",
+      "subjects": [
+        "Database Management Systems",
+        "Problem Solving using Python",
+        "Database Management Systems Lab",
+        "Problem Solving using Python Lab",
+        "Web Development",
+        "Elements of Corporate and Business Law",
+        "Quantitative Techniques"
+      ],
+      "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "track": "Computer Science and Information Technology",
+      "subjects": [
+        "Introduction to IoT OR Machine Learning with Python",
+        "Introduction to Data Analytics",
+        "Artificial Intelligence",
+        "Introduction to Data Analytics Lab",
+        "Artificial Intelligence Lab",
+        "Research Methodology",
+        "Indian Constitution"
+      ],
+      "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "track": "Computer Science and Information Technology",
+      "subjects": [
+        "Mobile Computing",
+        "Advanced Java OR R Programming",
+        "Modern Cryptography OR NoSQL",
+        "Advanced Java Lab OR R Programming Lab",
+        "Modern Cryptography Lab OR NoSQL Lab",
+        "PC Troubleshooting",
+        "UI/UX Design"
+      ],
+      "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "track": "Computer Science and Information Technology",
+      "subjects": [
+        "Pattern Recognition OR Digital Image Processing",
+        "Natural Language Processing OR AngularJS and Node.js",
+        "Embedded System Design",
+        "Major Project",
+        "Strategic Leadership in IT"
+      ],
+      "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "track": "AIML, Cloud and DevOps, Cyber Security and AI, Data Science and AI",
+      "subjects": [
+        "Database Management Systems",
+        "Problem Solving using Python",
+        "Database Management Systems Lab",
+        "Problem Solving using Python Lab",
+        "MongoDB and NoSQL Databases",
+        "Elements of Corporate and Business Law",
+        "Quantitative Techniques"
+      ],
+      "source": "https://onlinejain.com/online-bca/artificial-intelligence-and-machine-learning",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "track": "Artificial Intelligence and Machine Learning",
+      "subjects": [
+        "Machine Learning with Python OR AI Engineering with Python, PyTorch and TensorFlow",
+        "Front End Development",
+        "React.js Development",
+        "Front End Development Lab",
+        "React.js Development Lab",
+        "Research Methodologies",
+        "Indian Constitution"
+      ],
+      "source": "https://onlinejain.com/online-bca/artificial-intelligence-and-machine-learning",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "track": "Artificial Intelligence and Machine Learning",
+      "subjects": [
+        "Deep Learning",
+        "Advanced Machine Learning OR Data Science and Data Analytics",
+        "Natural Language Processing OR Image Processing",
+        "Advanced Machine Learning Lab OR Data Science and Data Analytics Lab",
+        "Natural Language Processing Lab OR Image Processing Lab",
+        "RESTful API Development",
+        "Web Application Security"
+      ],
+      "source": "https://onlinejain.com/online-bca/artificial-intelligence-and-machine-learning",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "track": "Artificial Intelligence and Machine Learning",
+      "subjects": [
+        "Applied Data Science using Python OR Data Visualisation",
+        "Reinforcement Learning OR Explainable AI",
+        "Full Stack Development using MERN",
+        "Major Project",
+        "Strategic Leadership in IT"
+      ],
+      "source": "https://onlinejain.com/online-bca/artificial-intelligence-and-machine-learning",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "track": "Cloud and DevOps",
+      "subjects": [
+        "DevOps Fundamentals and CI/CD or Containerisation and Microservices",
+        "Front End Development",
+        "React.js Development",
+        "Front End Development Lab",
+        "React.js Development Lab",
+        "Research Methodologies",
+        "Indian Constitution"
+      ],
+      "source": "https://onlinejain.com/online-bca/cloud-and-devops",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "track": "Cloud and DevOps",
+      "subjects": [
+        "Advanced Cloud Technologies",
+        "AI-Driven DevOps and MLOps OR Cloud Native Application Development",
+        "Multi-Cloud Platforms OR Cloud Infrastructure and Services",
+        "matching labs",
+        "RESTful API Development",
+        "Web Application Security"
+      ],
+      "source": "https://onlinejain.com/online-bca/cloud-and-devops",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "track": "Cloud and DevOps",
+      "subjects": [
+        "Cloud Security and Governance OR Cloud AI Infrastructure and Edge Computing",
+        "Big Data for Cloud Computing OR Cloud Governance and Ethical AI",
+        "Full Stack Development using MERN",
+        "Major Project",
+        "Strategic Leadership in IT"
+      ],
+      "source": "https://onlinejain.com/online-bca/cloud-and-devops",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "track": "Cyber Security and Artificial Intelligence",
+      "subjects": [
+        "Artificial Intelligence OR Introduction to Cybersecurity Tools and Cyberattacks",
+        "Front End Development",
+        "React.js Development",
+        "Front End Development Lab",
+        "React.js Development Lab",
+        "Research Methodology",
+        "Indian Constitution"
+      ],
+      "source": "https://onlinejain.com/online-bca/cyber-security-and-artificial-intelligence",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "track": "Cyber Security and Artificial Intelligence",
+      "subjects": [
+        "Machine Learning for Cyber Security",
+        "Ethical Hacking OR Cryptography and Network Security",
+        "Natural Language Processing OR Computer Vision",
+        "matching labs",
+        "RESTful API Development",
+        "Web Application Security"
+      ],
+      "source": "https://onlinejain.com/online-bca/cyber-security-and-artificial-intelligence",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "track": "Cyber Security and Artificial Intelligence",
+      "subjects": [
+        "Network Defense or Modern Cryptography",
+        "AI Ethics and Explainable AI OR Generative AI",
+        "Full Stack Development using MERN",
+        "Major Project",
+        "Strategic Leadership in IT"
+      ],
+      "source": "https://onlinejain.com/online-bca/cyber-security-and-artificial-intelligence",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "track": "Data Science and Artificial Intelligence",
+      "subjects": [
+        "Machine Learning OR Data Visualisation",
+        "Front End Development",
+        "React.js Development",
+        "Front End Development Lab",
+        "React.js Development Lab",
+        "Research Methodologies",
+        "Indian Constitution"
+      ],
+      "source": "https://onlinejain.com/online-bca/data-science-and-artificial-intelligence",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "track": "Data Science and Artificial Intelligence",
+      "subjects": [
+        "Predictive Analytics",
+        "Deep Learning OR Natural Language Processing",
+        "Reinforcement Learning OR Computer Vision",
+        "matching labs",
+        "RESTful API Development",
+        "Web Application Security"
+      ],
+      "source": "https://onlinejain.com/online-bca/data-science-and-artificial-intelligence",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "track": "Data Science and Artificial Intelligence",
+      "subjects": [
+        "Large Language Model OR Artificial Neural Networks",
+        "Explainable AI OR Generative AI",
+        "Full Stack Development using MERN",
+        "Major Project",
+        "Strategic Leadership in IT"
+      ],
+      "source": "https://onlinejain.com/online-bca/data-science-and-artificial-intelligence",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live + Recorded Classes; live classes on weekends",
+      "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Personalised 1:1 mentorship, dedicated batch owner support, discussion forums, domain-based learner clubs, AI learning companion 'JO'",
+      "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Faculty from JAIN, IITs, IIMs and other universities plus industry mentors",
+      "source": "https://onlinejain.com/online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Optional LinkedIn Learning add-on with certificates; LinkedIn Learning certifications mapped per semester",
+      "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "NOT PUBLISHED (decision: drop the line)",
+    "source": null,
+    "accessed": "2026-12-02",
+    "searched": [
+      "https://onlinejain.com/online-bca",
+      "https://onlinejain.com/online-bca/computer-science-and-information-technology",
+      "https://onlinejain.com/",
+      "https://onlinejain.com/blogs/is-online-bca-worth-it"
+    ]
+  },
+  "careerSupport": [
+    {
+      "claim": "Career Readiness Program: resume building, LinkedIn optimisation, interview preparation, soft skills, business communication",
+      "source": "https://onlinejain.com/online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "'Placement cell' listed under Career Edge",
+      "source": "https://onlinejain.com/online-bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "otherClaims": [
+    {
+      "claim": "Year 1 is a common core; specialisation from Year 2",
+      "source": "https://onlinejain.com/online-bca",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "UGC Entitled Program; EMI options available",
+      "source": "https://onlinejain.com/online-bca",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "12431",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "11634",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Open and Distance Learning (ODL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "285",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "1614",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Open and Distance Learning (ODL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Listed as JAIN(Deemed-to- be University), Karnataka"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "fee",
+      "siteNow": "lib/data.ts:534 '₹135K – ₹135K'",
+      "official": "₹1,20,000 (CS-IT) or ₹1,50,000 (other four electives), plus ₹2,500 registration and ₹3,000/yr exam fee",
+      "source": "https://onlinejain.com/online-bca"
+    },
+    {
+      "field": "eligibility",
+      "siteNow": "lib/data.ts:460 'Graduation with 50% marks from recognized university' (top-level)",
+      "official": "Pass in 10+2; no % floor",
+      "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+    },
+    {
+      "field": "specs",
+      "siteNow": "lib/data.ts:533 'Computer Science & IT', 'Data Science', 'Cyber Security', 'Artificial Intelligence', 'Cloud Computing'",
+      "official": "Computer Science and Information Technology; Cyber Security and Artificial Intelligence; Cloud and DevOps; Data Science and Artificial Intelligence; Artificial Intelligence and Machine Learning",
+      "source": "https://onlinejain.com/online-bca"
+    },
+    {
+      "field": "topCompanies",
+      "siteNow": "lib/data.ts:538 TCS, Infosys, Wipro, HDFC Bank ... Amazon",
+      "official": "NOT PUBLISHED (decision: drop the line): no employers named in BCA page text",
+      "source": "https://onlinejain.com/online-bca"
+    },
+    {
+      "field": "internshipType",
+      "siteNow": "lib/data.ts:539 'Industry project and virtual internship'",
+      "official": "Major Project and capstone printed; internship NOT PUBLISHED (decision: drop the internship wording)",
+      "source": "https://onlinejain.com/online-bca"
+    },
+    {
+      "field": "examMode",
+      "siteNow": "lib/data.ts:453 Online (top-level)",
+      "official": "NOT PUBLISHED (decision: drop the line)",
+      "source": "https://onlinejain.com/online-bca"
+    }
+  ],
+  "questions": [],
+  "decisions": [
+    "Fee (MAJOR): note only; ₹1,20,000 / ₹1,50,000 by elective vs our ₹135K",
+    "Exam mode NOT PUBLISHED: drop line",
+    "Internship and employer list NOT PUBLISHED: drop lines"
+  ]
+}

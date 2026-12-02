@@ -1,0 +1,266 @@
+{
+  "id": "vivekananda-global-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://onlinevgu.com/programs/online-bca",
+  "brochureUrl": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf",
+  "blocked": [
+    {
+      "url": "https://onlinevgu.com/programs/online-bca",
+      "why": "Connection refused / timed out (curl and WebFetch), 2026-12-02"
+    },
+    {
+      "url": "https://onlinevgu.com/bca.php",
+      "why": "Same host, connection timed out"
+    },
+    {
+      "url": "https://onlinevgu.com/programs/online-bca",
+      "why": "Resolution retry 2026-12-02: ECONNREFUSED 13.233.17.73:443; robots.txt unreachable, treated as disallow"
+    }
+  ],
+  "fee": {
+    "printed": "₹44,000 /year (CDOE page card)",
+    "variants": [
+      "2023 Programme Guide: 38,000 per year (superseded)",
+      "Registration Rs 1,000 non-refundable (2023 guide)"
+    ],
+    "source": "https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:4682 \"₹132K – ₹132K\"",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "3 years",
+    "max": "6 years",
+    "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "12th or equivalent in any stream from a recognised board, or a 3-year polytechnic diploma",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [
+      "AI",
+      "Cloud",
+      "Blockchain"
+    ],
+    "general": null,
+    "note": "Current CDOE card text \"AI, Cloud, Blockchain\". 2023 Programme Guide: General plus UX, Data Science, Cloud Technology and Information Security, Block-chain Technology, Artificial Intelligence",
+    "source": "https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education",
+    "accessed": "2026-12-02",
+    "decision": "Current vgu.ac.in CDOE card list used over the January 2023 programme guide"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 138,
+    "project": "Major Project (Sem 6, 14 credits); Project Formulation and Appraisal (Sem 5)",
+    "internship": null,
+    "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf",
+    "note": "Programme Guide for session beginning January 2023"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Basic Mathematics",
+        "Fundamental of C",
+        "Basic Electronics",
+        "Principle of Programming Languages",
+        "Fundamentals of C Lab",
+        "PC Software and Automation",
+        "Elective 1"
+      ],
+      "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Object Oriented Programming with C++",
+        "Data Structures and Algorithms",
+        "Management Information System",
+        "Object Oriented Programming with C++ Lab",
+        "Data Structures Lab",
+        "Soft Skill and Professional Aptitude",
+        "Elective 2"
+      ],
+      "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Database Management Systems",
+        "Computer Networks",
+        "Operating Systems",
+        "Elective 3",
+        "Elective 4",
+        "Database Management Systems Lab",
+        "Internet & Web Programming Lab"
+      ],
+      "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Programming in Java",
+        "Artificial Intelligence",
+        "Computer Graphics and Visualization",
+        "Elective 5",
+        "Elective 6",
+        "Computer Graphics Lab",
+        "Programming in Java Lab"
+      ],
+      "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Software Engineering",
+        "Software Engineering Lab",
+        "Python Programming",
+        "Python Programming Lab",
+        "Elective 7",
+        "Elective 8",
+        "Project Formulation and Appraisal"
+      ],
+      "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Major Project",
+        "Elective 9",
+        "Elective 10"
+      ],
+      "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Self-paced learning with live webinars, recorded sessions, e-books, quizzes and assignments through an LMS",
+      "source": "https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "SLM e-content with synchronous live interactive sessions through the LMS",
+      "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "Online proctored (2023 Programme Guide)",
+    "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11732",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATION"
+      },
+      {
+        "sr": "12752",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "ODL",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "1044",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATION"
+      },
+      {
+        "sr": "1253",
+        "year": "2025-26",
+        "session": "",
+        "mode": "ODL",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Online and ODL BCA both listed"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "fees",
+      "siteNow": "lib/data.ts:4682 \"₹132K – ₹132K\"",
+      "official": "₹44,000 /year; no total printed",
+      "source": "https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education"
+    },
+    {
+      "field": "specs",
+      "siteNow": "lib/data.ts:4681 [\"General\", \"UX Design\", \"Data Science\", \"Cloud Technology and Information Security\"]",
+      "official": "CDOE card: AI, Cloud, Blockchain",
+      "source": "https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education"
+    },
+    {
+      "field": "topCompanies",
+      "siteNow": "lib/data.ts:4686",
+      "official": "None named",
+      "source": "https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education"
+    }
+  ],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Fee",
+        "value": "₹44,000 /year (vgu.ac.in CDOE card); no total printed. Site ₹132K is derived",
+        "status": "FOUND",
+        "source": "https://vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Specialisations",
+        "value": "AI, Cloud, Blockchain (as printed on the card)",
+        "status": "FOUND",
+        "source": "https://vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Eligibility",
+        "value": "12th or equivalent in any stream, or 3-year polytechnic diploma (Jan 2023 OL programme guide; no newer source prints it)",
+        "status": "FOUND (dated 2023)",
+        "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Exam mode",
+        "value": "Online proctored term-end exams (Jan 2023 OL programme guide)",
+        "status": "FOUND (dated 2023)",
+        "source": "https://www.vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/Annexure%207.4.1%20Prog.%20Guide%20BCA.pdf",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Online portal",
+        "value": "onlinevgu.com unreachable again",
+        "status": "BLOCKED",
+        "source": "https://onlinevgu.com/programs/online-bca",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "VGU online BCA portal: onlinevgu.com (our officialUrl) refused every connection on 2 Dec, so the BCA page (https://onlinevgu.com/programs/online-bca) could not be read; facts here come from vgu.ac.in and a January 2023 programme guide. Can you open the portal in a browser and confirm the current BCA fee and specialisations?",
+      "VGU online BCA specialisations: today's CDOE card says \"AI, Cloud, Blockchain\" (https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education) but we list General, UX Design, Data Science, Cloud Technology and Information Security, and onlinevgu.com was unreachable to confirm. Which list is current?",
+      "VGU online BCA fee: the CDOE card prints \"₹44,000 /year\" and no total (https://www.vgu.ac.in/centers-and-cells/centre-for-distance-and-online-education). Our hub shows \"₹132K\", a total we worked out. Show the yearly figure instead?"
+    ]
+  }
+}

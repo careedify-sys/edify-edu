@@ -1,0 +1,207 @@
+{
+  "id": "gujarat-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A",
+  "brochureUrl": "https://online.gujaratuniversity.ac.in/pdf/National_Fees%20Structure_GU.pdf",
+  "blocked": [],
+  "fee": {
+    "printed": "Yearly Fees For Indian: ₹12,000 (fee PDF: 12,000 yearly; 1st year 13,125; 2nd year onwards 12,000)",
+    "variants": [
+      "Application fee 500 one time",
+      "University development fee 1,000 per semester",
+      "UG enrolment fee 125",
+      "Exam fee 250 per subject per semester; re-exam 450 per subject",
+      "Other than Indian: ₹103,800 yearly"
+    ],
+    "source": "https://online.gujaratuniversity.ac.in/pdf/National_Fees%20Structure_GU.pdf",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:4200 \"₹12K – ₹36K\"",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "4 Years",
+    "max": null,
+    "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "12th pass any stream / ITI pass with 12th English pass / 10+2 diploma with equivalency certificate",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": null,
+    "credits": 132,
+    "project": "System Development Project (internal evaluation of SDP1 in Sem 5; external evaluation of SDP1 & SDP2 in Sem 6)",
+    "internship": "Internship (Sem 6)",
+    "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A",
+    "note": "Page says 4 years but lists Semesters 1-6"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Elements of Programming & Computer Organization",
+        "C Programming Practical",
+        "Introduction to Web Technologies",
+        "Web Designing",
+        "Emerging Computer Technologies",
+        "Understanding Business Using Google Sheets - Practical",
+        "Literature and Language - I",
+        "Writing and Presentation Skills",
+        "Indic Knowledge System (IKS) 1"
+      ],
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Data Structures Using C",
+        "Data Structures Using C Practical",
+        "Advanced Web Technologies",
+        "Applications of Dynamic Web Technologies",
+        "Data Management Software for Business",
+        "Working with Data using MySQL",
+        "Practical English",
+        "Personality and Leadership Development",
+        "Introduction to Indic Knowledge Tradition"
+      ],
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Operating System Concepts",
+        "Object Oriented Concepts using Java",
+        "Object Oriented Concepts using Java Practical",
+        "Ecommerce Technologies",
+        "Graphics and Animation",
+        "English and Communication",
+        "Common Employability Skills",
+        "Indic Knowledge System (IKS) 3"
+      ],
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Software Engineering",
+        "Database Management Concepts",
+        "Structured Query Language using SQL Plus",
+        "Principles of Web Application Development",
+        "Web Application Development using ASP.net-C#",
+        "Fundamentals of Communication in English - 1",
+        "Essential Marketing Communication"
+      ],
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "System Analysis: Design & Development (internal evaluation of SDP 1: viva voce)",
+        "Problem Solving Using Python",
+        "Practical Solutions Using Python",
+        "Digital Marketing in E-Commerce",
+        "Concepts of IOT"
+      ],
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Computer Network",
+        "Cloud Computing",
+        "System Development Project (external evaluation of SDP1 & SDP2)",
+        "Cognitive Maths",
+        "Data Security",
+        "Web Technologies",
+        "Fundamentals of Communication in English - II",
+        "Internship"
+      ],
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "All lectures, study material and examinations are completely online",
+      "source": "https://online.gujaratuniversity.ac.in/",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Live and recorded classes; LMS login",
+      "source": "https://online.gujaratuniversity.ac.in/",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "Online exams",
+    "source": "https://online.gujaratuniversity.ac.in/",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [
+    {
+      "claim": "English medium; open to citizens of any country",
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "12330",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "3610",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": ""
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "fees",
+      "siteNow": "lib/data.ts:4200 \"₹12K – ₹36K\"",
+      "official": "₹12,000 yearly (1st year 13,125); no total printed",
+      "source": "https://online.gujaratuniversity.ac.in/pdf/National_Fees%20Structure_GU.pdf"
+    },
+    {
+      "field": "duration",
+      "siteNow": "lib/data.ts:4201 \"3 Years\"",
+      "official": "4 Years",
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+    },
+    {
+      "field": "topCompanies",
+      "siteNow": "lib/data.ts:4204",
+      "official": "None named",
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+    }
+  ],
+  "questions": [
+    "Gujarat University online BCA fee: the university prints Rs 12,000 a year (first year Rs 13,125) for a 4-year BCA and no programme total (https://online.gujaratuniversity.ac.in/pdf/National_Fees%20Structure_GU.pdf). Our hub shows \"₹12K – ₹36K\" and \"3 Years\". Show the yearly figure and 4 years instead?"
+  ]
+}

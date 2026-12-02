@@ -1,0 +1,229 @@
+{
+  "id": "kl-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/kl-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "KL University's online BCA takes 3 years and six semesters. Alongside the core subjects you choose one of four elective baskets: Cloud Technology & Information Security, Data Science, Artificial Intelligence or Internet of Things. The later semesters also hold two internships, a term paper and a major project.",
+      "sources": [
+        "https://kluonline.edu.in/online-bachelor-computer-applications"
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 and 2 are core subjects only. Professional electives from your basket start in semester 3, together with open electives.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years, 6 semesters",
+          "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+        },
+        {
+          "label": "Internships",
+          "value": "Internship-1 in semester 3 and Internship-2 in semester 5",
+          "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+        },
+        {
+          "label": "Project work",
+          "value": "Term Paper in semester 4 and Major Project in semester 6",
+          "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+        },
+        {
+          "label": "MOOCs",
+          "value": "Two MOOC certifications in semester 6",
+          "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+        },
+        {
+          "label": "Assessment",
+          "value": "30 marks formative (assignment, quiz, lab) and 70 marks end-semester exam",
+          "source": "https://kluonline.edu.in/examination-pattern"
+        }
+      ],
+      "sources": [
+        "https://kluonline.edu.in/online-bachelor-computer-applications"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Integrated Professional English",
+          "Mathematics for Computer Science",
+          "Problem Solving through Programming",
+          "Computer Organization & Architecture",
+          "Ecology & Environment",
+          "Essentials of Information Technology"
+        ],
+        "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "English Proficiency",
+          "Operating System",
+          "Data Structures",
+          "Object Oriented Programming through Java",
+          "Mobile Application Development",
+          "Web and Social Media Technologies"
+        ],
+        "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Software Engineering",
+          "Database Management Systems",
+          "Computer Networks",
+          "Web Development using Python",
+          "Design Thinking & Innovation",
+          "Internship-1",
+          "Professional Elective 1",
+          "Open Elective 1"
+        ],
+        "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Essential Skills for Employability",
+          "Universal Human Values & Professional Ethics",
+          "Java Full Stack Development",
+          "Object Oriented Analysis & Design",
+          "Professional Elective 2",
+          "Open Elective 2",
+          "Term Paper"
+        ],
+        "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Foreign Language",
+          "Corporate Readiness Skills",
+          "Internship-2",
+          "Professional Elective 3",
+          "Open Elective 3"
+        ],
+        "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Major Project",
+          "Professional Elective 4",
+          "Professional Elective 5",
+          "MOOCS Certification 1",
+          "MOOCS Certification 2"
+        ],
+        "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+      }
+    ],
+    "learning": {
+      "text": "Live classes happen at weekends, and you can go back to the course material as often as you need.",
+      "items": [
+        {
+          "text": "Live classes during weekends, with repeated access to course material.",
+          "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+        },
+        {
+          "text": "An onboarding session, an academic calendar and a weekly learning schedule on the LMS.",
+          "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+        },
+        {
+          "text": "Faculty and mentor connect.",
+          "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Cloud Technology & Information Security",
+        "specSlug": "cloud-technology-information-security",
+        "text": "Five courses on cloud technology and information security, taken as Professional Electives 1 to 5 between semesters 3 and 6.",
+        "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+      },
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "text": "Five data science courses, spread over semesters 3 to 6.",
+        "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+      },
+      {
+        "name": "Artificial Intelligence",
+        "specSlug": "artificial-intelligence",
+        "text": "Five courses in artificial intelligence, taken across semesters 3 to 6.",
+        "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+      },
+      {
+        "name": "Internet of Things",
+        "specSlug": "iot-internet-of-things",
+        "text": "Five Internet of Things courses, running from semester 3 to semester 6.",
+        "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+      }
+    ],
+    "eligibility": {
+      "text": "You need to have completed +2 or an equivalent, with no minimum percentage printed. The course FAQ says the BCA calls for a strong grasp of mathematics, even though the entry rule does not ask for maths.",
+      "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You have finished +2 and are at ease with maths. The course FAQ says the BCA needs a strong grasp of it.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You study around a job or college and can give weekends to live classes.",
+          "basis": "learning"
+        },
+        {
+          "text": "You want two internships and a major project inside the degree.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You hope to keep maths to a minimum. Semester 1 has Mathematics for Computer Science, and the FAQ stresses maths.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "Your weekends are not free for live classes.",
+          "basis": "learning"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Entry-level software, web and IT support jobs are the usual openings for a BCA graduate, and an MCA is an option after it. The elective basket you pick sets the area you study in more depth.",
+      "roles": [
+        "Software developer",
+        "Java full stack developer",
+        "Mobile app developer",
+        "Data analyst",
+        "IT support engineer"
+      ],
+      "sources": [
+        "https://kluonline.edu.in/online-bachelor-computer-applications"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Which electives does the KL online BCA offer?",
+        "a": "Four professional elective baskets: Cloud Technology & Information Security, Data Science, Artificial Intelligence, and Internet of Things. You take five courses from your basket between semesters 3 and 6.",
+        "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+      },
+      {
+        "q": "Does the KL online BCA have internships?",
+        "a": "Yes, two. Internship-1 is in semester 3 and Internship-2 in semester 5, with a term paper in semester 4 and a major project in semester 6.",
+        "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+      },
+      {
+        "q": "How is the KL online BCA assessed?",
+        "a": "Every course has 30 marks of formative assessment and a 70-mark end-semester exam. The exam pattern page does not say whether exams are online or at a centre.",
+        "source": "https://kluonline.edu.in/examination-pattern"
+      },
+      {
+        "q": "Do I need maths for the KL online BCA?",
+        "a": "The entry rule asks only for +2 or equivalent. Still, the course FAQ says the BCA needs a strong grasp of mathematics, and semester 1 includes Mathematics for Computer Science.",
+        "source": "https://kluonline.edu.in/online-bachelor-computer-applications"
+      }
+    ]
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "id": "yenepoya-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/yenepoya-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Yenepoya's online BCA lasts 3 years and comes in four versions: Computer Science and IT, Data Science and Artificial Intelligence, Cloud Computing & Cyber Security, and Multimedia and Animation. Every track has its own semester plan. They all open with English, Programming in C and Fundamentals of Mathematics and close with a project in semester 6.",
+      "sources": [
+        "https://onlineyenepoya.com/",
+        "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it",
+        "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence",
+        "https://onlineyenepoya.com/programs/online-bca-cloud-computing-and-cyber-security",
+        "https://onlineyenepoya.com/programs/online-bca-animation-and-graphic-design"
+      ]
+    },
+    "structure": {
+      "text": "The syllabus shown below belongs to the Computer Science and IT track. The other three tracks bring in their own subjects from semester 1 onwards.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it"
+        },
+        {
+          "label": "Credits",
+          "value": "132",
+          "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence"
+        },
+        {
+          "label": "Project",
+          "value": "Project in semester 6 on every track; the Data Science and AI track calls it a capstone project",
+          "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence"
+        }
+      ],
+      "sources": [
+        "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it",
+        "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence",
+        "https://onlineyenepoya.com/programs/online-bca-cloud-computing-and-cyber-security",
+        "https://onlineyenepoya.com/programs/online-bca-animation-and-graphic-design"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "English",
+          "Programming in C",
+          "Fundamentals of Mathematics",
+          "Computer Fundamentals and Organization",
+          "Operating Systems",
+          "Quantitative Techniques for Management"
+        ],
+        "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Data structures using C",
+          "OOPS with C++",
+          "Computer Networks",
+          "Introduction to Linux",
+          "E-Commerce",
+          "Communicative English"
+        ],
+        "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Relational Database Management Systems",
+          "Object Oriented Programming Using JAVA",
+          "Mathematical Foundation for Computer Applications",
+          "Environment Science"
+        ],
+        "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Python Programming",
+          "Cloud Computing Foundation",
+          "Predictive Analytics using Machine Learning",
+          "Data Mining",
+          "Ethics and Values"
+        ],
+        "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Entrepreneurship",
+          "Object Oriented Modelling and Design Pattern",
+          "IT Laws and Cyber Security"
+        ],
+        "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Internet of things",
+          "IT Project Management",
+          "Presentation Skills",
+          "Introduction to Business Analytics",
+          "Project"
+        ],
+        "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it"
+      }
+    ],
+    "specialisations": [
+      {
+        "name": "Computer Science and IT",
+        "specSlug": "computer-science-and-it",
+        "text": "The early semesters teach C, C++ and Java alongside databases, networks and Linux. Python, cloud foundations, machine learning and IT project management come later.",
+        "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it"
+      },
+      {
+        "name": "Data Science and Artificial Intelligence",
+        "specSlug": "data-science-and-artificial-intelligence",
+        "text": "Opens with Excel, SQL and NoSQL in semester 1 and builds toward machine learning, deep learning, NLP and generative AI. Reinforcement learning and complex AI applications fill semester 6.",
+        "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence"
+      },
+      {
+        "name": "Cloud Computing & Cyber Security",
+        "specSlug": "cloud-computing-and-cyber-security",
+        "text": "You learn Windows and Linux servers, Cisco networking, and Azure and AWS cloud administration, then move on to ethical hacking, digital forensics and penetration testing.",
+        "source": "https://onlineyenepoya.com/programs/online-bca-cloud-computing-and-cyber-security"
+      },
+      {
+        "name": "Multimedia and Animation",
+        "specSlug": "animation-and-graphic-design",
+        "text": "Drawing, 2D and 3D design, motion graphics and visual effects form the base. UI/UX design arrives in semester 5 and game design in semester 6.",
+        "source": "https://onlineyenepoya.com/programs/online-bca-animation-and-graphic-design"
+      }
+    ],
+    "eligibility": {
+      "text": "You need to have cleared Class 10 and Class 12 from a recognised board, such as CBSE, ICSE, a State Board, NIOS, IB or IGCSE. Students due to sit Class 12 may also apply. The university prints no minimum percentage.",
+      "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it"
+    },
+    "examMode": {
+      "value": "Online proctored examinations",
+      "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You already know you want data science, cloud and security, or animation, and you want to start in semester 1.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You have finished Class 12 from a recognised board, or are about to sit it.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "Online proctored exams suit you.",
+          "basis": "examMode"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a year of general computing before choosing a direction.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You would rather sit exams at a centre near home.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Your track does the sorting here: software, data, cloud and security, or design work. An MCA remains an option after any of them.",
+      "roles": [
+        "Software developer",
+        "Data analyst",
+        "Cloud support engineer",
+        "Cybersecurity analyst",
+        "UI/UX or graphic designer"
+      ],
+      "sources": [
+        "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it",
+        "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence",
+        "https://onlineyenepoya.com/programs/online-bca-cloud-computing-and-cyber-security",
+        "https://onlineyenepoya.com/programs/online-bca-animation-and-graphic-design"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "How many specialisations does the Yenepoya online BCA have?",
+        "a": "Four, each with its own semester plan: Computer Science and IT, Data Science and Artificial Intelligence, Cloud Computing & Cyber Security, and Multimedia and Animation.",
+        "source": "https://onlineyenepoya.com/"
+      },
+      {
+        "q": "How many credits is the Yenepoya online BCA?",
+        "a": "The course FAQ puts it at 132 credits over six semesters.",
+        "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence"
+      },
+      {
+        "q": "Are Yenepoya online BCA exams held online?",
+        "a": "Yes. The course FAQ says online proctored examinations are conducted.",
+        "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence"
+      },
+      {
+        "q": "Is there a project in the Yenepoya online BCA?",
+        "a": "Yes, in semester 6 on every track. The Data Science and AI track calls it a capstone project.",
+        "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence"
+      }
+    ]
+  }
+}

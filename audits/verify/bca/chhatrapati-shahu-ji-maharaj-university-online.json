@@ -1,0 +1,244 @@
+{
+  "id": "chhatrapati-shahu-ji-maharaj-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://csjmu.ac.in/decode/",
+  "brochureUrl": "https://csjmu.ac.in/wp-content/uploads/docs/2025/08/Pospectus-CDOE.pdf",
+  "blocked": [],
+  "fee": {
+    "printed": null,
+    "variants": [],
+    "source": "https://csjmu.ac.in/decode/",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:9470 '₹30K – ₹72K'",
+    "verdict": "DIFFERS",
+    "note": "NOT PUBLISHED (decision: drop the line). Rs 17,000 per year is in the prospectus linked as \"Prospectus (ODL)\" beside ODL course codes; no online-specific fee exists"
+  },
+  "duration": {
+    "value": "3 years, 6 semesters",
+    "max": null,
+    "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "Passed 10+2 with Mathematics from a recognised board",
+    "mathsRequired": true,
+    "minPercent": null,
+    "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Minor Project (Sem 5, 2 credits); Major Project (Sem 6, 5 credits) plus seminar (1 credit)",
+    "internship": "Four-week summer training after Sem 4, viva-voce in Sem 5 (1 credit)",
+    "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Computer Fundamental & Problem Solving Techniques",
+        "C Programming",
+        "Principle of Management",
+        "Business Communication",
+        "Mathematics-I",
+        "Lab: Office Automation",
+        "Lab: C Programming"
+      ],
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Object Oriented Programming Using C++",
+        "Internet Technology and Web Design",
+        "Organization Behavior",
+        "Financial Accounting & Management",
+        "Mathematics II",
+        "Lab: C++ Programming"
+      ],
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Python Programming",
+        "Data Structure Using C & C++",
+        "Operating System",
+        "Digital Electronics & Computer Organization",
+        "Elements of Statistics",
+        "Lab: Python",
+        "Lab: Data Structures"
+      ],
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Computer Graphics & Animation",
+        "Database Management System",
+        "Software Engineering",
+        "Optimization Techniques",
+        "Mathematics-III",
+        "Lab: Computer Graphics & DBMS"
+      ],
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Knowledge Management",
+        "Java Programming and Dynamic Webpage Design",
+        "Computer Network",
+        "Numerical Methods",
+        "Minor Project",
+        "Viva-Voce on Summer Training",
+        "Lab: Java & Dynamic Webpage Design"
+      ],
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Information & Cyber Security",
+        "Internet of Things",
+        "E-Commerce",
+        "Data Science and Machine Learning",
+        "Major Project",
+        "Presentation/Seminar on Major Project"
+      ],
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Self-learning materials in print, supplemented by audio-visual material",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "One programme coordinator, one course coordinator and one course mentor per batch of 50",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "Continuous internal assessment (projects, assignments) plus end-semester offline examination",
+    "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [
+    {
+      "claim": "BCA listed under Online Mode, 3 years, English medium (Ref CSJMU/R.Comp/560/2024, 28.05.24)",
+      "source": "https://csjmu.ac.in/dcode/letter/Programme%20offered%20under%20OL.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "Admission on Samarth requires a DEB ID / ABC (APAAR) ID",
+      "source": "https://csjmu.ac.in/wp-content/uploads/docs/2025/08/Pospectus-CDOE.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "claim": "CDOE Admission 2026-27 portal lists 13 programmes, all (ODL), incl. \"Bachelor of Computer Applications(BCA) (ODL)\", 01-Jul-2026 to 13-Oct-2026, Closed; no online BCA listed",
+      "source": "https://csjmucdoeadm.samarth.edu.in/index.php/site/programme",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "4948",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "12168",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Open and Distance Learning (ODL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "368",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "1236",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Open and Distance Learning (ODL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Register name: Chatrapati Shahuji Maharaj Kanpur University"
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "fee",
+      "siteNow": "lib/data.ts:9470 '₹30K – ₹72K'",
+      "official": "Rs. 17,000/- Per Year (no total)",
+      "source": "https://csjmu.ac.in/wp-content/uploads/docs/2025/08/Pospectus-CDOE.pdf"
+    },
+    {
+      "field": "specs",
+      "siteNow": "lib/data.ts:9469 six template specs",
+      "official": "general BCA, no specialisation",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf"
+    },
+    {
+      "field": "eligibility",
+      "siteNow": "lib/data.ts:9440 '50% in graduation'",
+      "official": "10+2 with Mathematics",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf"
+    },
+    {
+      "field": "examMode",
+      "siteNow": "lib/data.ts:9425 'Online'",
+      "official": "end-semester offline examination",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20BCA%20OL.pdf"
+    }
+  ],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Online BCA fee",
+        "value": "Rs 17,000/yr is ODL-prospectus only; no online fee published",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://csjmu.ac.in/decode/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "2026-27 online intake",
+        "value": "Admission portal lists BCA (ODL) only",
+        "status": "FOUND",
+        "source": "https://csjmucdoeadm.samarth.edu.in/index.php/site/programme",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "CSJMU BCA fee: the CDOE prospectus prints \"Programme Fee : Rs. 17,000/- Per Year\" beside ODL course codes and lists BCA in both modes; does Rs 17,000 a year apply to the online BCA? https://csjmu.ac.in/wp-content/uploads/docs/2025/08/Pospectus-CDOE.pdf"
+    ]
+  }
+}

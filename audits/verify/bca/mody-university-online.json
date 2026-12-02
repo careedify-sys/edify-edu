@@ -1,0 +1,123 @@
+{
+  "id": "mody-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": null,
+  "brochureUrl": null,
+  "blocked": [
+    {
+      "url": "https://www.modyuniversity.ac.in/",
+      "why": "Sucuri CloudProxy JavaScript challenge (bot check), not bypassed"
+    },
+    {
+      "url": "https://online.modyuniversity.ac.in/",
+      "why": "robots.txt disallows ClaudeBot"
+    },
+    {
+      "url": "https://www.modyuniversity.ac.in/",
+      "why": "robots allows ClaudeBot but every HTML page returns a Sucuri JS challenge (HTTP 307); not bypassed. Sitemaps list no online/CDOE page (2026-12-02)"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "variants": [],
+    "source": null,
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:10033 '₹45K – ₹108K'",
+    "verdict": "NOT FOUND"
+  },
+  "duration": {
+    "value": null,
+    "max": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": null,
+    "mathsRequired": null,
+    "minPercent": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": null,
+    "credits": null,
+    "project": null,
+    "internship": null,
+    "source": null
+  },
+  "curriculum": [],
+  "learning": [],
+  "examMode": {
+    "value": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11313",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "3198",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": ""
+  },
+  "conflictsWithOurSite": [],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Fee",
+        "value": "No readable official source",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://online.modyuniversity.ac.in/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Eligibility",
+        "value": "No readable official source",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://online.modyuniversity.ac.in/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Specialisations",
+        "value": "No readable official source",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://online.modyuniversity.ac.in/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Exam mode",
+        "value": "No readable official source",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://online.modyuniversity.ac.in/",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "Mody online BCA fee: our hub shows ₹45K – ₹108K with no source, and both Mody sites block automated reads; what is the official fee? https://online.modyuniversity.ac.in/",
+      "Mody online BCA specs, eligibility, exam mode: we show the 6-item template specs and \"50% in graduation\"; please send the official BCA page or brochure. https://online.modyuniversity.ac.in/"
+    ]
+  }
+}

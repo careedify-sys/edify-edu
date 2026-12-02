@@ -1,0 +1,198 @@
+{
+  "id": "gujarat-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/gujarat-university-online-online-bca-2026-12-02.md",
+  "sections": {
+    "overview": {
+      "text": "Gujarat University runs this online BCA through its Centre for Distance and Online Education, and teaches it in English. Six semesters of subjects appear on the course page, starting with C programming and web design and moving on to Java, ASP.net with C#, Python, IoT and cloud computing. A system development project spans semesters 5 and 6, and semester 6 also carries an internship.",
+      "sources": [
+        "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+      ]
+    },
+    "structure": {
+      "text": "Subjects are listed for semesters 1 to 6, and the course page gives 132 programme credits in total.",
+      "items": [
+        {
+          "label": "Credits",
+          "value": "132",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+        },
+        {
+          "label": "Project",
+          "value": "System Development Project: internal evaluation in semester 5, external evaluation of SDP1 and SDP2 in semester 6",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+        },
+        {
+          "label": "Internship",
+          "value": "Internship in semester 6",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+        },
+        {
+          "label": "Medium",
+          "value": "English",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+        }
+      ],
+      "sources": [
+        "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Elements of Programming & Computer Organization",
+          "C Programming Practical",
+          "Introduction to Web Technologies",
+          "Web Designing",
+          "Emerging Computer Technologies",
+          "Understanding Business Using Google Sheets - Practical",
+          "Literature and Language - I",
+          "Writing and Presentation Skills",
+          "Indic Knowledge System (IKS) 1"
+        ],
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Data Structures Using C",
+          "Data Structures Using C Practical",
+          "Advanced Web Technologies",
+          "Applications of Dynamic Web Technologies",
+          "Data Management Software for Business",
+          "Working with Data using MySQL",
+          "Practical English",
+          "Personality and Leadership Development",
+          "Introduction to Indic Knowledge Tradition"
+        ],
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Operating System Concepts",
+          "Object Oriented Concepts using Java",
+          "Object Oriented Concepts using Java Practical",
+          "Ecommerce Technologies",
+          "Graphics and Animation",
+          "English and Communication",
+          "Common Employability Skills",
+          "Indic Knowledge System (IKS) 3"
+        ],
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Software Engineering",
+          "Database Management Concepts",
+          "Structured Query Language using SQL Plus",
+          "Principles of Web Application Development",
+          "Web Application Development using ASP.net-C#",
+          "Fundamentals of Communication in English - 1",
+          "Essential Marketing Communication"
+        ],
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "System Analysis: Design & Development (internal evaluation of SDP 1: viva voce)",
+          "Problem Solving Using Python",
+          "Practical Solutions Using Python",
+          "Digital Marketing in E-Commerce",
+          "Concepts of IOT"
+        ],
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Computer Network",
+          "Cloud Computing",
+          "System Development Project (external evaluation of SDP1 & SDP2)",
+          "Cognitive Maths",
+          "Data Security",
+          "Web Technologies",
+          "Fundamentals of Communication in English - II",
+          "Internship"
+        ],
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+      }
+    ],
+    "learning": {
+      "text": "Lectures, study material and exams all happen online.",
+      "items": [
+        {
+          "text": "Live and recorded classes, with an LMS login.",
+          "source": "https://online.gujaratuniversity.ac.in/"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "You need a Class 12 pass in any stream, an ITI pass with Class 12 English, or a 10+2 diploma with an equivalency certificate. No percentage is printed.",
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+    },
+    "examMode": {
+      "value": "Online exams",
+      "source": "https://online.gujaratuniversity.ac.in/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You have a Class 12 pass in any stream, or an ITI or diploma route in.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want to start web design and web technologies in your very first semester.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "Travelling to an exam centre is hard for you. Gujarat University's exams are online.",
+          "basis": "examMode"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You prefer pen-and-paper exams at a centre near home.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "After a BCA most people look at entry-level web, software or database work, and some take an MCA next.",
+      "roles": [
+        "Web developer",
+        "Software developer",
+        "Database support executive",
+        "IT support executive"
+      ],
+      "sources": [
+        "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Are Gujarat University online BCA exams held online?",
+        "a": "Yes. The portal states that lectures, study material and examinations are completely online.",
+        "source": "https://online.gujaratuniversity.ac.in/"
+      },
+      {
+        "q": "Can I join the Gujarat University online BCA with an ITI or a diploma?",
+        "a": "Yes. An ITI pass with Class 12 English is accepted, and so is a 10+2 diploma with an equivalency certificate. A Class 12 pass in any stream works too.",
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+      },
+      {
+        "q": "How many credits is the Gujarat University online BCA?",
+        "a": "132 programme credits, according to the course page.",
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+      },
+      {
+        "q": "Does the Gujarat University online BCA include an internship?",
+        "a": "Yes, in semester 6. The external evaluation of the system development project happens in the same semester.",
+        "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=B.C.A"
+      }
+    ]
+  }
+}

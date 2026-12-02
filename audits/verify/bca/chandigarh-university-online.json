@@ -1,0 +1,77 @@
+{
+  "id": "chandigarh-university-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://onlinecu.in/bca.php",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "Two plans. '3 Value-added Certificate': INR 1,99,998; After Early Bird Scholarship INR 1,49,999/- (annual INR 50,000, semester INR 25,000). '1 Value-added Certificate': INR 1,86,000; After Early Bird Scholarship INR 1,39,500/- (annual INR 46,500, semester INR 23,250)",
+    "variants": [
+      "Header: 'Fee Per Semester ₹ 23,250/-'; 'Upto 25% Early Bird Concession'; 'No Cost EMI Plan Available' (no monthly figure)",
+      "Book your seat by paying ₹10,000",
+      "GenAI highlight: '₹25,000 GenAI specialization' (marketing line, no separate fee row)"
+    ],
+    "source": "https://onlinecu.in/bca.php",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:2972 programFees.bca 177000; lib/data.ts:3065 BCA.fees '₹1,77,000'",
+    "verdict": "DIFFERS"
+  },
+  "duration": { "value": "03 Years (Six Semesters)", "max": null, "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" },
+  "eligibility": { "value": "10+2 or equivalent in any stream from a recognised Board / University / Council (no % printed)", "mathsRequired": false, "minPercent": null, "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" },
+  "specialisations": {
+    "list": ["General", "Data Science", "Cloud Computing & Cyber Security", "Agentic AI", "UI / UX Design (Unity)", "AR & VR (Meta)"],
+    "general": true,
+    "note": "'Online BCA Specializations Offered' lists the five named tracks; elective tables also carry a 'General' track",
+    "source": "https://onlinecu.in/bca.php",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 120,
+    "project": "Sem 6 Capstone Project (Specialization-Based, with Live Industry Project), 12 credits; UI/UX and AR/VR tracks also have a Minor Project in Sem 5",
+    "internship": "Internship support listed under career assistance",
+    "source": "https://onlinecu.in/bca.php"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Computer Programming", "Communication Skills", "Finance & Economics", "Discrete Mathematics", "Electrical and Electronic Circuits"], "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Object Oriented Programming", "Data Structures and Algorithms", "Introduction to Management & Leadership", "Soft Skills", "Computer Systems Architecture"], "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Five electives as per specialisation. General: Design and Analysis of Algorithms; Software Engineering; Database Management Systems; Operating Systems; Web Applications. Data Science: Intro to Data Science; Python for DS; ML Fundamentals; Probability & Statistics for DS; Data Visualization & EDA. Cloud & Cyber: Network Essentials & OS-1; Deploying Windows & Linux; Inter-Networking with Cisco; Server OS-1; Server OS-2. Agentic AI: Intro to AI; Python for AI and DS; Data Analytics and Visualization; Foundations of Intelligent Agents; AI Tools, APIs and Frameworks. UI/UX: Intro of UI/UX Design; UI/UX Tools-I; Fundamental of Design; Design Thinking Techniques; UI Design and Application. AR & VR: Fundamentals of AR & VR; Digital Media Design & Editing; Fundamentals of Animation; Design Thinking and Creativity; Environmental, Waste and Disaster Management"], "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Five electives as per specialisation. General: Python Programming; Computer Graphics; Machine Learning; Computer Networks; Probability & Statistics. Data Science: Advanced DSA; Linear Algebra for DS; Big Data Technologies (Hadoop & Spark); Statistical Methods for DS; Data Warehousing & BI. Cloud & Cyber: Enterprise Linux (RHCSA); Azure Cloud; Python & Shell scripting; Wireshark/SNIA/Checkpoint; AWS Cloud. Agentic AI: ML Fundamentals; NLP; Cloud Computing for AI; Autonomous Intelligent Systems; AI Application Development. UI/UX: UX Research; UI/UX Tools-II; Design Thinking Techniques; Python programming; Computer Networks. AR & VR: Animation Techniques & Visual Storytelling; 3D Animation and Modelling; Design Thinking Techniques; Python programming; Computer Networks"], "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Five electives as per specialisation. General: Data Visualization; Linear Algebra and Optimization; Data Warehousing and Data Mining; Cloud Computing; RAG Systems & Knowledge Engineering. Data Science: Cloud Computing for DS; Deep Learning Fundamentals; NLP; Data Mining & Predictive Analytics; Data Engineering & Pipelines. Cloud & Cyber: CEH-V11; Cyber Laws & Kali Tools; Digital Forensics (CHFI-V.9); Penetration Testing & Bug Bounty; Cyber Security with Splunk. Agentic AI: Foundations of Agentic AI Systems; Multi-Agent Systems; Generative AI and LLMs; AI Workflow Automation and Agents; Agentic AI Architecture. UI/UX: UI Design and Application; Website Design UI; Wireflow Creation; Service Design; Minor Project. AR & VR: Programming in Unity using C#; 3D and VR Workflows; Modern Art and Design; VR context and Technology; Minor Project"], "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Two electives plus Capstone Project (12 credits). General: AI Governance, Ethics & Safety; Cloud Native Development. Data Science: AI Governance, Ethics & Safety; MLOps & Model Deployment. Cloud & Cyber: Internet of Things; AI Governance, Ethics & Safety. Agentic AI: Human-AI Interaction and Cognitive Systems; AI Ethics, Governance and Responsible AI. UI/UX: Machine Learning; Mobile App Development using UI/UX; UI Animation and Motion Graphics; AI for All; Major Project. AR & VR: Service Design; E Portfolio; VR Development; XR Studio; Major Project"], "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" }
+  ],
+  "learning": [
+    { "claim": "Stats block: 30+ live sessions, 100+ TA sessions, 30+ case studies and projects", "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" },
+    { "claim": "E-books, webinars and recorded video lectures; LMS; 24x7 learner support", "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" },
+    { "claim": "Harvard ManageMentor course modules (10 listed)", "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" }
+  ],
+  "examMode": { "value": "On-Demand Examination: student schedules the exam when ready (delivery mode, online or centre, not stated)", "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" },
+  "careerSupport": [
+    { "claim": "Career & Placement Assistance: end-to-end placement support, LinkedIn masterclass, internship support, resume writing workshops, mock interviews, career coaching sessions", "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" },
+    { "claim": "Page says 300+ hiring partners (as stated by the university)", "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" }
+  ],
+  "otherClaims": [
+    { "claim": "5 certificates incl. Microsoft (Azure AI engineering), NSDC and Harvard Business Publishing (3 on the higher plan, 1 on the lower)", "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" },
+    { "claim": "100% sponsorship for the Microsoft Azure AI certification exam", "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" },
+    { "claim": "Optional one-week campus immersion", "source": "https://onlinecu.in/bca.php", "accessed": "2026-12-02" }
+  ],
+  "deb": {
+    "rows": [
+      { "sr": "11390", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" },
+      { "sr": "1249", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" },
+      { "sr": "2603", "year": "2025-26", "session": "", "mode": "Open and Distance Learning (ODL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Also an ODL BCA row for 2025-26; no 2026-27 ODL row in the copy"
+  },
+  "conflictsWithOurSite": [
+    { "field": "programFees.bca / BCA.fees", "siteNow": "lib/data.ts:2972 177000; lib/data.ts:3065 '₹1,77,000'", "official": "INR 1,86,000 list / INR 1,39,500 after Early Bird (1 certificate); INR 1,99,998 / INR 1,49,999 (3 certificates). ₹1,77,000 is not printed. MAJOR: list only", "source": "https://onlinecu.in/bca.php" },
+    { "field": "BCA.specs", "siteNow": "lib/data.ts:3064 ['General Management']", "official": "Data Science; Cloud Computing & Cyber Security; Agentic AI; UI / UX Design (Unity); AR & VR (Meta); plus a General track", "source": "https://onlinecu.in/bca.php" },
+    { "field": "BCA.roles", "siteNow": "lib/data.ts:3067 Management Trainee, Business Analyst, Operations Executive", "official": "Page names software developer, database administrator, data analyst", "source": "https://onlinecu.in/bca.php" },
+    { "field": "eligibility (record level)", "siteNow": "lib/data.ts:2993 bachelor's degree (MBA rule)", "official": "BCA: 10+2 any stream", "source": "https://onlinecu.in/bca.php" }
+  ],
+  "questions": [
+    "CU BCA fee: our ₹1,77,000 is not on the portal, which prints INR 1,86,000 / 1,39,500 after Early Bird (1 certificate) and INR 1,99,998 / 1,49,999 (3 certificates). MAJOR, Rishi's call. https://onlinecu.in/bca.php"
+  ]
+}

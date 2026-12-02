@@ -1,0 +1,227 @@
+{
+  "id": "swami-rama-himalayan-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/swami-rama-himalayan-university-online-online-bca-2026-12-02.md",
+  "sections": {
+    "overview": {
+      "text": "Swami Rama Himalayan University sells its online BCA as a 4-year BCA (Hons) over eight semesters. Leave after 6 semesters and you get a BCA; stay for all 8 and you get the BCA (Hons). AI appears early, with Introduction to AI in semester 1 and Prompt Engineering in semester 4, and the later semesters lead to a major project and a dissertation.",
+      "sources": [
+        "https://srhuonline.com/online-bca-hons.html"
+      ]
+    },
+    "structure": {
+      "text": "The syllabus below lists all eight semesters as the university prints them. Exiting after semester 6 earns a BCA, and finishing semester 8 earns the BCA (Hons). Semester 8 also has an honours-with-research route.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "4 years",
+          "source": "https://srhuonline.com/online-bca-hons.html"
+        },
+        {
+          "label": "Semesters",
+          "value": "8",
+          "source": "https://srhuonline.com/online-bca-hons.html"
+        },
+        {
+          "label": "Exit option",
+          "value": "BCA after 6 semesters; BCA (Hons) after 8 semesters",
+          "source": "https://srhuonline.com/online-bca-hons.html"
+        },
+        {
+          "label": "Credits",
+          "value": "20 per semester",
+          "source": "https://srhuonline.com/online-bca-hons.html"
+        },
+        {
+          "label": "Internship",
+          "value": "Internship or Skill Certification in semester 5 (2 credits)",
+          "source": "https://srhuonline.com/online-bca-hons.html"
+        },
+        {
+          "label": "Projects",
+          "value": "Project Work in semester 6 (5 credits), Major Project or Research in semester 7 (8 credits), Project Development and Dissertation in semester 8 (12 credits)",
+          "source": "https://srhuonline.com/online-bca-hons.html"
+        },
+        {
+          "label": "Exam mode",
+          "value": "AI-assisted remote proctoring, with human real-time proctoring also possible",
+          "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+        }
+      ],
+      "sources": [
+        "https://srhuonline.com/online-bca-hons.html"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Fundamentals of Information Technology",
+          "Programming Concepts using C Language",
+          "Introduction to AI",
+          "Mathematics-I",
+          "English Communication",
+          "Environmental Studies"
+        ],
+        "source": "https://srhuonline.com/online-bca-hons.html"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Introduction to Data Science",
+          "Data Structures using C",
+          "Fundamentals of Digital Marketing",
+          "Mathematics-II",
+          "Value Added Course (Principles of Management or Financial Accounting)",
+          "Soft Skills"
+        ],
+        "source": "https://srhuonline.com/online-bca-hons.html"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Object Oriented Programming using JAVA",
+          "Database Management Systems",
+          "Data Communication and Computer Networks",
+          "Computer Organization",
+          "Discrete Mathematics",
+          "Human Values & Professional Ethics"
+        ],
+        "source": "https://srhuonline.com/online-bca-hons.html"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Web Technology",
+          "Python Programming",
+          "Operating Systems",
+          "Prompt Engineering",
+          "Business Communication",
+          "DSE-I (NoSQL Databases or Introduction to NLP)"
+        ],
+        "source": "https://srhuonline.com/online-bca-hons.html"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Design and Analysis of Algorithms",
+          ".Net Framework using C#",
+          "Introduction to Cyber Security",
+          "Introduction to Deep Learning",
+          "DSE-II (E-Commerce or Multimedia and Animations)",
+          "Internship/Skill Certification"
+        ],
+        "source": "https://srhuonline.com/online-bca-hons.html"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Data Visualization Techniques",
+          "Software Engineering",
+          "Introduction to Social Media Technologies",
+          "Cloud Computing",
+          "DSE-III (Digital Image Processing or Cyber Security Ethics and Laws)",
+          "Project Work"
+        ],
+        "source": "https://srhuonline.com/online-bca-hons.html"
+      },
+      {
+        "semester": 7,
+        "subjects": [
+          "Design Thinking",
+          "DSE-IV (Applied Data Science using Python or Fundamentals of Ethical Hacking)",
+          "Introduction to DevOps",
+          "Major Project Work / Research Work"
+        ],
+        "source": "https://srhuonline.com/online-bca-hons.html"
+      },
+      {
+        "semester": 8,
+        "subjects": [
+          "Fundamentals of Big Data",
+          "Software Testing",
+          "Project Development & Dissertation (Honours with Research: Research Methodology, Research Analysis using SPSS & R, Research & Dissertation)"
+        ],
+        "source": "https://srhuonline.com/online-bca-hons.html"
+      }
+    ],
+    "learning": {
+      "text": "Delivery is online, and you work through the material at your own pace.",
+      "items": [
+        {
+          "text": "Online delivery, with students learning at their own pace.",
+          "source": "https://srhuonline.com/online-bca-hons.html"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A pass in Class 12 or an equivalent examination from a recognised board. The university prints no minimum percentage and no maths requirement.",
+      "source": "https://srhuonline.com/online-bca-hons.html"
+    },
+    "examMode": {
+      "value": "Online exams with AI-assisted remote proctoring; human real-time proctoring may also be used",
+      "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You like having a fourth year of research and a dissertation on the table, with an exit after semester 6 if you need it.",
+          "basis": "structure"
+        },
+        {
+          "text": "You passed Class 12 from a recognised board. No subject, maths or percentage rule is printed.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want to meet AI early: Introduction to AI in semester 1, Prompt Engineering in semester 4.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You are after a named specialisation. The electives come as four either/or pairs, not a track.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want to sit exams at a centre. SRHU uses remote proctoring.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "SRHU's BCA page lists the roles below and mentions the MCA as a route to further study.",
+      "roles": [
+        "Software developer",
+        "Web designer",
+        "Database administrator",
+        "Systems analyst",
+        "IT support"
+      ],
+      "sources": [
+        "https://srhuonline.com/online-bca-hons.html"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Is the Swami Rama Himalayan University online BCA 3 years or 4 years?",
+        "a": "Both, in a way. The BCA (Hons) takes 4 years over eight semesters, but you can exit after 6 semesters with a BCA.",
+        "source": "https://srhuonline.com/online-bca-hons.html"
+      },
+      {
+        "q": "Do I need maths in Class 12 for the Swami Rama Himalayan University online BCA?",
+        "a": "No. You need a pass in Class 12 or an equivalent from a recognised board, and no maths rule or minimum percentage is printed.",
+        "source": "https://srhuonline.com/online-bca-hons.html"
+      },
+      {
+        "q": "Does the Swami Rama Himalayan University online BCA include an internship?",
+        "a": "Yes. Semester 5 has a 2-credit Internship or Skill Certification, and project work follows in semesters 6, 7 and 8.",
+        "source": "https://srhuonline.com/online-bca-hons.html"
+      },
+      {
+        "q": "How are Swami Rama Himalayan University online exams held?",
+        "a": "The exam regulation describes AI-assisted remote proctoring. Human proctoring in real time may be used as well.",
+        "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+      }
+    ]
+  }
+}

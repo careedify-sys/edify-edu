@@ -1,0 +1,181 @@
+{
+  "id": "charusat-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/charusat-university-online-online-bca-2026-12-02.md",
+  "officialDomains": [
+    "charusat.online"
+  ],
+  "sections": {
+    "overview": {
+      "text": "CHARUSAT's online BCA is a 3-year, six-semester general degree with no named tracks. Choice comes through electives instead: you pick one of two options in most semesters, and SWAYAM courses can stand in as electives. Project work comes in the final semester.",
+      "sources": [
+        "https://charusat.online/programs/bca.html",
+        "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf"
+      ]
+    },
+    "structure": {
+      "text": "The subject list below is taken from the university's 2026-27 syllabus booklet.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years (6 semesters)",
+          "source": "https://charusat.online/programs/bca.html"
+        },
+        {
+          "label": "Project",
+          "value": "Project Work in semester 6",
+          "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf"
+        }
+      ],
+      "sources": [
+        "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Foundation of Programming",
+          "Fundamentals of Web Designing",
+          "Elective-I: Computer Essentials and Information Technology / Business Organization and Principles of Management",
+          "Digital Electronics",
+          "Mathematics for Computer Science",
+          "Environmental Sciences",
+          "Communicative English"
+        ],
+        "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Fundamentals of Object Oriented Programming",
+          "Database Fundamentals",
+          "Elective-II: Fundamentals of E-Commerce",
+          "Data Communications and Networks",
+          "Fundamentals of Accounting",
+          "Digital Marketing",
+          "Presentation Skills"
+        ],
+        "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Fundamentals of Data Structures and Algorithms",
+          "Fundamentals of Operating Systems",
+          "Computer Oriented Management System / Computer Oriented Numerical Methods (select one)",
+          "Life Management",
+          "University Elective-I: Human Computer Interactions"
+        ],
+        "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "System Analysis and Design",
+          "Programming the Internet",
+          "Open Source Technology",
+          "Advanced Networking / Artificial Intelligence (AI) Fundamentals (select one)",
+          "Social Media and Blog Writing",
+          "University Elective-II: Modern Application Development",
+          "Indian Knowledge System"
+        ],
+        "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Object Oriented Programming Using JAVA",
+          "Fundamentals of Visual Programming",
+          "Software Engineering",
+          "Python Programming",
+          "Introduction to Data Warehousing / Geographical Information System (select one)",
+          "Communication and Soft Skills"
+        ],
+        "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Project Work",
+          "Introduction to Data Science / Fundamentals of Digital Image Processing (select one)",
+          "Mobile Application Development",
+          "Professional Communication, Soft Skills and Personality Development"
+        ],
+        "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf"
+      }
+    ],
+    "learning": {
+      "text": "Everything runs on an LMS, and you never need to attend in person.",
+      "items": [
+        {
+          "text": "Recorded lectures, quizzes, assignments and case studies on the LMS.",
+          "source": "https://charusat.online/programs/bca.html"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "You need a Class 12 pass, or an equivalent, in any stream with English as a subject. The FAQ confirms that any stream counts, NIOS included. No percentage is printed.",
+      "source": "https://charusat.online/programs/bca.html"
+    },
+    "examMode": {
+      "value": "Online proctored exams with MCQ and descriptive questions",
+      "source": "https://charusat.online/programs/bca.html"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "English was one of your Class 12 subjects. Any stream is fine after that, NIOS included.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You cannot travel to a campus. No physical attendance is required.",
+          "basis": "learning"
+        },
+        {
+          "text": "You are happy to take proctored online exams with MCQ and descriptive questions.",
+          "basis": "examMode"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You would prefer a paper exam at a local centre. CHARUSAT holds its exams online.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You want a degree titled with a specialisation such as data science. The options here are single electives.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Junior software, web and IT support jobs are the common first step after a BCA, and an MCA is an option if you want to keep studying.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Mobile app developer",
+        "IT support executive"
+      ],
+      "sources": [
+        "https://charusat.online/programs/bca.html"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Are CHARUSAT online BCA exams held online?",
+        "a": "Yes. According to the course FAQ they are proctored online exams that mix MCQ and descriptive questions.",
+        "source": "https://charusat.online/programs/bca.html"
+      },
+      {
+        "q": "Can I join the CHARUSAT online BCA from any stream?",
+        "a": "Yes, provided English was one of your Class 12 subjects. NIOS students can apply too.",
+        "source": "https://charusat.online/programs/bca.html"
+      },
+      {
+        "q": "Does the CHARUSAT online BCA have specialisations?",
+        "a": "There are no named tracks. In several semesters you choose between two electives, for example Advanced Networking or AI Fundamentals in semester 4.",
+        "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "id": "amity-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/amity-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Amity runs its online BCA over three years and six semesters. Years one and two build the base: C, data structures, operating systems, databases, Java and Python. From semester 4 the list turns to cloud, cyber security, data science, AI and blockchain, and semester 6 ends with a Major Project.",
+      "sources": [
+        "https://amityonline.com/bachelor-of-computer-applications-online"
+      ]
+    },
+    "structure": {
+      "text": "Amity publishes a single semester-wise syllabus for the BCA, shown below. It names six specialisations, but it does not print a separate subject list for any of them.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+        },
+        {
+          "label": "Project",
+          "value": "Major Project in semester 6, plus live industry projects",
+          "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+        },
+        {
+          "label": "Internship",
+          "value": "Internships through the university's corporate network, as stated by the university",
+          "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+        },
+        {
+          "label": "Exam mode",
+          "value": "Online, remotely proctored, for all six semesters",
+          "source": "https://amityonline.com/noida/bca"
+        }
+      ],
+      "sources": [
+        "https://amityonline.com/bachelor-of-computer-applications-online"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Basic Mathematics I",
+          "Computer and Information Technology",
+          "Programming in C",
+          "Introduction to Cyber Laws",
+          "Business Communication"
+        ],
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Data Structures Using C",
+          "Environmental Studies",
+          "Operating System Concepts",
+          "Software Engineering and Modeling",
+          "Individual Excellence and Social Dynamic"
+        ],
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Introduction to Data Base Management Systems",
+          "Computational Statistics",
+          "Network Basics",
+          "Object Oriented Programming Using Java",
+          "Green computing"
+        ],
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Unix Operating System and Shell Programming",
+          "Python Programming",
+          "Cyber and Information Security",
+          "Fundamental of Cloud Computing and Enterprise",
+          "Fundamentals of Digital Marketing",
+          "IT Project Management",
+          "Introduction to Data Science",
+          "AI and Machine Learning",
+          "Generative Artificial Intelligence"
+        ],
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Fundamentals of Ecommerce",
+          "Introduction to Artificial Intelligence",
+          "Professional Ethics and Social Responsibility",
+          "Data Warehousing and Mining",
+          "Internet of Things",
+          "Introduction to Enterprise Resource Planning"
+        ],
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Major Project",
+          "Introduction to e Governance",
+          "Blockchain Technologies",
+          "Fundamentals of Human Resource Management"
+        ],
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      }
+    ],
+    "learning": {
+      "text": "Teaching runs through live classes, and virtual labs give you a place to practise code.",
+      "items": [
+        {
+          "text": "Live classes with an instructor, and virtual labs to write and test code.",
+          "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+        },
+        {
+          "text": "The Amigo app for live classes, progress tracking and study material.",
+          "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+        },
+        {
+          "text": "An AI mentor called Prof. AMI for doubt solving.",
+          "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+        },
+        {
+          "text": "Optional hybrid elements such as workshops, campus classes and industry visits.",
+          "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Data Science",
+        "specSlug": "computer-applications-data-science",
+        "text": null,
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      },
+      {
+        "name": "Fintech & AI",
+        "specSlug": "computer-applications-financial-technology-ai",
+        "text": null,
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      },
+      {
+        "name": "Cloud and Security",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      },
+      {
+        "name": "Data Analytics",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      },
+      {
+        "name": "Data Engineering",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      },
+      {
+        "name": "Software Engineering",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      }
+    ],
+    "eligibility": {
+      "text": "Class 12 (10+2, Higher Secondary) or an equivalent from a recognised board. The university prints no minimum percentage and no maths requirement.",
+      "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+    },
+    "examMode": {
+      "value": "Online exams with remote proctoring for all six semesters",
+      "source": "https://amityonline.com/noida/bca"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You skipped maths in Class 12. Amity prints no maths requirement for the BCA.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You are comfortable with online exams under remote proctoring in all six semesters.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You want to sample cloud, cyber security, data science and AI in a single semester (semester 4) before picking a direction.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You would rather write exams in person at a centre. Amity holds them online.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You want computing subjects only. The list also carries digital marketing, e-commerce, ERP and HR management.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Graduates of a BCA usually start in junior software, web or IT jobs, and plenty move on to an MCA.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Data analyst",
+        "Cybersecurity analyst",
+        "IT support analyst"
+      ],
+      "support": [
+        {
+          "text": "A placement support team for interview preparation, internships and recruiter access.",
+          "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+        },
+        {
+          "text": "An AI resume builder, mock interviews and one-to-one sessions with career coaches.",
+          "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+        }
+      ],
+      "sources": [
+        "https://amityonline.com/bachelor-of-computer-applications-online"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Does the Amity online BCA need maths in Class 12?",
+        "a": "No maths requirement is printed. You need Class 12 or an equivalent from a recognised board, with no minimum percentage stated.",
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      },
+      {
+        "q": "How are Amity online BCA exams held?",
+        "a": "Online, with remote proctoring, in all six semesters. Amity says you sit them through the student portal.",
+        "source": "https://amityonline.com/noida/bca"
+      },
+      {
+        "q": "What specialisations does the Amity online BCA list?",
+        "a": "Six: Cloud and Security, Data Analytics, Fintech & AI, Data Science, Data Engineering and Software Engineering. None of them has its own published syllabus.",
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      },
+      {
+        "q": "Is there a project in the Amity online BCA?",
+        "a": "Yes, a Major Project in semester 6.",
+        "source": "https://amityonline.com/bachelor-of-computer-applications-online"
+      }
+    ]
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "id": "maharishi-markandeshwar-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/maharishi-markandeshwar-university-online-online-bca-2026-12-02.md",
+  "sections": {
+    "overview": {
+      "text": "MMU's online BCA is a general degree, with no named specialisation. The BCA itself takes 3 years over six semesters, and an optional fourth year turns it into a BCA (Hons). There is programming in every year (C and C++ first, then Java, Python and R), and semesters 4, 5 and 6 each carry a project.",
+      "sources": [
+        "https://online.mmumullana.org/assets/pdf/bca.pdf"
+      ]
+    },
+    "structure": {
+      "text": "The brochure sets out the course plan in a wide table with many columns. The syllabus below keeps only the subjects that come with a lab or project in the same semester, where the table makes the semester clear.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years, 6 semesters for the BCA degree",
+          "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+        },
+        {
+          "label": "Honours year",
+          "value": "Semesters 7 and 8 lead to BCA (Hons) and need a CGPA of 7.53 up to semester 6",
+          "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+        },
+        {
+          "label": "Early exits",
+          "value": "Certificate after year 1 and diploma after year 2, each with a 6-week summer internship",
+          "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+        },
+        {
+          "label": "Projects",
+          "value": "Project I in semester 4, Project-II with a training viva-voce in semester 5, and Project III or an Industrial Project in semester 6",
+          "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+        },
+        {
+          "label": "Exam mode",
+          "value": "AI-powered online proctored, computer-based examinations",
+          "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+        }
+      ],
+      "sources": [
+        "https://online.mmumullana.org/assets/pdf/bca.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Programming in C",
+          "C Lab",
+          "Computer Fundamentals & MS Office",
+          "MS Office Lab"
+        ],
+        "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Object Oriented Programming Using C++",
+          "C++ Lab",
+          "Data Structure",
+          "Data Structure Lab"
+        ],
+        "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Database Management System",
+          "DBMS Lab",
+          "Web Designing Fundamentals",
+          "Web Designing Lab"
+        ],
+        "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Java Programming",
+          "Java Lab",
+          "Open Source Programming",
+          "Open Source Programming Lab",
+          "Project I"
+        ],
+        "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Python Programming",
+          "Python Programming Lab",
+          "Mobile Application Development",
+          "Mobile Application Development Lab",
+          "Project-II"
+        ],
+        "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "R Programming",
+          "R Programming Lab",
+          "Cloud Computing",
+          "Cloud Computing Lab",
+          "Project III"
+        ],
+        "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+      }
+    ],
+    "learning": {
+      "text": "Live classes sit alongside recorded lectures and online study material.",
+      "items": [
+        {
+          "text": "Live, instructor-led sessions, with regular webinars and live classes.",
+          "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+        },
+        {
+          "text": "Pre-recorded audio-video lectures, e-content and a discussion forum, plus assignments, quizzes and case studies.",
+          "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+        },
+        {
+          "text": "A dedicated course mentor for each student.",
+          "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A Class 12 (10+2) pass with at least five subjects, English compulsory, and Mathematics passed at Class 10 level. Maths in Class 12 is not required. A diploma in Commercial Practice is also accepted.",
+      "source": "https://online.mmumullana.org/view-program/online-bachelor-of-computer-application"
+    },
+    "examMode": {
+      "value": "Exams are AI-powered online proctored, computer-based examinations",
+      "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You passed maths in Class 10 but dropped it in Class 12.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want a project in every semester from 4 to 6.",
+          "basis": "structure"
+        },
+        {
+          "text": "You might want to add a fourth year later for an Honours degree.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want pen-and-paper exams at a centre near home. MMU's exams are computer-based and proctored online.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You want to choose a named specialisation such as data science. MMU offers single electives only.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "With a BCA you can apply for junior software, web and IT support jobs, or move on to an MCA. MMU's final year adds mobile app development and cloud computing.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Mobile app developer",
+        "IT support executive"
+      ],
+      "support": [
+        {
+          "text": "Career assistance and virtual job fairs.",
+          "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+        },
+        {
+          "text": "Professional mentorship and help from student relationship managers.",
+          "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+        }
+      ],
+      "sources": [
+        "https://online.mmumullana.org/assets/pdf/bca.pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths in Class 12 for the MMU online BCA?",
+        "a": "No. MMU needs Mathematics passed at Class 10 level, plus a Class 12 pass with English and at least five subjects. A diploma in Commercial Practice also qualifies.",
+        "source": "https://online.mmumullana.org/view-program/online-bachelor-of-computer-application"
+      },
+      {
+        "q": "Is the MMU online BCA 3 years or 4 years?",
+        "a": "Three years over 6 semesters for the BCA. A fourth year (semesters 7 and 8) leads to BCA (Hons), for which you need a CGPA of 7.53 up to semester 6.",
+        "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+      },
+      {
+        "q": "How are MMU online BCA exams held?",
+        "a": "As AI-powered, computer-based exams with online proctoring, according to the brochure.",
+        "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+      },
+      {
+        "q": "Does the MMU online BCA include projects?",
+        "a": "Yes, three. Project I is in semester 4, Project-II with a training viva-voce in semester 5, and Project III or an Industrial Project in semester 6.",
+        "source": "https://online.mmumullana.org/assets/pdf/bca.pdf"
+      }
+    ]
+  }
+}

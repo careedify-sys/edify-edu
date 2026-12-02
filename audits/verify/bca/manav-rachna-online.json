@@ -1,0 +1,82 @@
+{
+  "id": "manav-rachna-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://manavrachnaonline.com/online-bca/",
+  "brochureUrl": "https://manavrachnaonline.com/wp-content/uploads/2026/04/Online-BCA-Brochure_JULY-26-27.pdf",
+  "blocked": [],
+  "fee": {
+    "printed": "Domestic: Per Semester ₹30,000/-; Per Year ₹55,000/-; Pay Lumpsum Fee (One Time Payment) ₹1,51,400/-",
+    "variants": [
+      "International: $500 per semester; $1,000 per year; lump sum $2,850",
+      "Banner: '18 Months EMI Starts ₹ 8,411 Per Month'"
+    ],
+    "source": "https://manavrachnaonline.com/online-bca/",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:3314 BCA.fees '₹150K – ₹150K'; no programFees.bca",
+    "verdict": "DIFFERS"
+  },
+  "duration": { "value": "6 semesters (curriculum tabs Semester 1-6); profile records 3 years (6 semesters)", "max": null, "source": "https://manavrachnaonline.com/online-bca/", "accessed": "2026-12-02" },
+  "eligibility": {
+    "value": "Indian students: passed 10+2 from a recognised board. International: secondary education equivalent to 10+2 plus an AIU equivalence certificate",
+    "mathsRequired": null,
+    "minPercent": null,
+    "source": "https://manavrachnaonline.com/online-bca/",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": ["Cyber Security", "Artificial Intelligence and Machine Learning", "Data Science and Big Data Analytics"],
+    "general": true,
+    "note": "Brochure 'Electives offered' also lists General. Specialisation pages: /online-bca/bca-in-cyber-security/, /bca-in-artificial-intelligence-and-machine-learning/, /bca-in-data-science-and-big-data-analytics/",
+    "source": "https://manavrachnaonline.com/online-bca/",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Minor Project-I (Sem 3); Major Project (Sem 6); capstone projects listed as a feature",
+    "internship": "Internship (Sem 3); Summer Internship (Sem 5)",
+    "source": "https://manavrachnaonline.com/online-bca/"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Elements of Mathematics", "Introduction to IT & Programming in C", "Web Technologies", "Database Management System", "Indian Knowledge System", "Placement Competency Enhancement - I", "Introduction to Sustainable Development Goals"], "source": "https://manavrachnaonline.com/online-bca/", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Mathematical Foundation of Computer Science", "Data Structures using C", "Object Oriented Programming using Java", "Environmental Studies", "Digital Editing & Motion Graphics", "Elective (one): Information Security Fundamentals and Ethical Hacking / Cloud Fundamentals / Statistics for Machine Learning"], "source": "https://manavrachnaonline.com/online-bca/", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Digital Logic and Computer System Architecture", "Python Programming", "Software Engineering", "Minor Project-I", "Internship", "Universal Human Values", "Foreign Language-I (German)", "Research Innovation Catalyst I", "Placement Competency Enhancement - III", "Elective (one): Cloud Based AI Solutions / Network Monitoring, Assessment, Troubleshooting and Risk Management / Programming for Data Science"], "source": "https://manavrachnaonline.com/online-bca/", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Numerical Analysis and Statistical Techniques", "Operating System", "Foreign Language", "Research Innovation Catalyst II", "Placement Competency Enhancement - IV", "Sports & Yoga", "Elective (one): Introduction to Data Science / Fundamental of AI & ML / Introduction to Cyber Security, Cyber laws & Act", "Elective (one): Cloud Based ML Solutions / Cyber Security Framework and digital forensics / Data Management Techniques"], "source": "https://manavrachnaonline.com/online-bca/", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Computer Networks", "Computer Graphics", "Research Innovation Catalyst III", "Summer Internship", "Elective (one): Data Visualization using Python / Introduction to Block Chain / Full Stack Development", "Elective (one): Data Warehousing & Data Mining / Fundamentals of Open-Source Software / System Programming", "Elective (one): Advanced Cloud Based ML Solutions / Security of Cloud-based platforms / Visual Statistics and Model Building"], "source": "https://manavrachnaonline.com/online-bca/", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Major Project", "Elective (one): Cloud Computing / Soft Computing", "Elective (one): Mobile Application Development / Advanced Web Technologies", "Elective (one): Digital Image Processing / Mobile Computing / Ethical Hacking"], "source": "https://manavrachnaonline.com/online-bca/", "accessed": "2026-12-02" }
+  ],
+  "learning": [
+    { "claim": "Live & recorded lectures; live lectures on Friday and Saturday", "source": "https://manavrachnaonline.com/online-bca/", "accessed": "2026-12-02" },
+    { "claim": "24x7 LMS access; digital content hosted on the Swayam platform", "source": "https://manavrachnaonline.com/online-bca/", "accessed": "2026-12-02" },
+    { "claim": "Brochure: free access to LinkedIn Learning, e-books and e-library", "source": "https://manavrachnaonline.com/wp-content/uploads/2026/04/Online-BCA-Brochure_JULY-26-27.pdf", "accessed": "2026-12-02" }
+  ],
+  "examMode": { "value": null, "source": null, "accessed": "2026-12-02", "note": "Not stated on the BCA page; site links end-semester datesheet PDFs only" },
+  "careerSupport": [
+    { "claim": "100% Placement Assistance (banner); resume building, mock interviews, aptitude training, training and internship help", "source": "https://manavrachnaonline.com/online-bca/", "accessed": "2026-12-02" },
+    { "claim": "200+ hiring partners (as stated by the university)", "source": "https://manavrachnaonline.com/online-bca/", "accessed": "2026-12-02" }
+  ],
+  "otherClaims": [
+    { "claim": "Microsoft is knowledge partner; certificate from Microsoft", "source": "https://manavrachnaonline.com/online-bca/", "accessed": "2026-12-02" },
+    { "claim": "UGC-Entitled & AICTE-Approved (banner)", "source": "https://manavrachnaonline.com/online-bca/", "accessed": "2026-12-02" }
+  ],
+  "deb": {
+    "rows": [
+      { "sr": "13503", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS (HONS.)" },
+      { "sr": "3750", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Register name 'ManavRachna International Institute of Research & Studies' (missed by the filtered BCA csv). The 2026-27 row is BCA (HONS.), not plain BCA; the portal page markets a 6-semester BCA"
+  },
+  "conflictsWithOurSite": [
+    { "field": "BCA.fees", "siteNow": "lib/data.ts:3314 '₹150K – ₹150K'", "official": "Lump sum (one-time) ₹1,51,400; per semester ₹30,000; per year ₹55,000. MAJOR: list only", "source": "https://manavrachnaonline.com/online-bca/" },
+    { "field": "BCA.specs", "siteNow": "lib/data.ts:3313 ['Cyber Security', 'Data Science and Big Data Analytics']", "official": "Adds 'Artificial Intelligence and Machine Learning' (and General in the brochure)", "source": "https://manavrachnaonline.com/online-bca/" },
+    { "field": "BCA.roles", "siteNow": "lib/data.ts:3316 Management Trainee, Business Analyst, Operations Executive", "official": "Software Developer, Systems Analyst, Web Developer, Network Administrator, Application Developer, Cybersecurity Analyst, IT Support Specialist", "source": "https://manavrachnaonline.com/online-bca/" },
+    { "field": "BCA.topCompanies", "siteNow": "lib/data.ts:3318 TCS, Infosys, Wipro, HDFC Bank", "official": "No employer names in text", "source": "https://manavrachnaonline.com/online-bca/" },
+    { "field": "eligibility (record level)", "siteNow": "lib/data.ts:3271 bachelor's degree of 3 years", "official": "BCA: 10+2 from a recognised board", "source": "https://manavrachnaonline.com/online-bca/" }
+  ],
+  "questions": [
+    "Manav Rachna BCA fee: our hub shows ₹150K, the portal prints lump sum ₹1,51,400 (₹30,000 a semester, ₹55,000 a year). MAJOR, Rishi's call. https://manavrachnaonline.com/online-bca/",
+    "Manav Rachna: the 2026-27 DEB row is 'BCA (HONS.)' while the portal sells a 6-semester BCA; is the July 2026 intake an Honours degree? https://manavrachnaonline.com/online-bca/"
+  ]
+}

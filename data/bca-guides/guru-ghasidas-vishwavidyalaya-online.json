@@ -1,0 +1,197 @@
+{
+  "id": "guru-ghasidas-vishwavidyalaya-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/guru-ghasidas-vishwavidyalaya-online-online-bca-2026-12-02.md",
+  "officialDomains": [
+    "ggu.ac.in"
+  ],
+  "sections": {
+    "overview": {
+      "text": "GGV offers one general online BCA, 3 years over six semesters, without a named specialisation. Data and AI run through the course list, with Introduction to Data Science, Python, Machine Learning and Big Data Analytics all in place by semester 5. Two-week industrial training projects sit in semesters 3 to 5, and semester 6 is a single industrial project or dissertation.",
+      "sources": [
+        "https://www.ggu.ac.in/cdoe-programs",
+        "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+      ]
+    },
+    "structure": {
+      "text": "This syllabus comes from the document linked on the programme card, titled Proposed Curriculum and Syllabus 2022-23. Where a slot in semesters 2, 4 or 5 shows a slash, you take one subject or the other.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://www.ggu.ac.in/cdoe-programs"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://www.ggu.ac.in/cdoe-programs"
+        },
+        {
+          "label": "Credits",
+          "value": "140",
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+        },
+        {
+          "label": "Internship",
+          "value": "Industrial Internship in semester 2",
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Two-week industrial training project in each of semesters 3, 4 and 5; Industrial Project or Dissertation in semester 6 (25 credits)",
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+        }
+      ],
+      "sources": [
+        "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Soft Skills",
+          "Foundation of Mathematics (Discrete, Probability, Statistics)",
+          "Computer Organization",
+          "Programming in C",
+          "Introduction to Operating Systems",
+          "Lab: Programming in C",
+          "Lab: Linux & Shell Programming"
+        ],
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Environmental Studies",
+          "Introduction to Data Science",
+          "Programming in Java",
+          "Data Structures",
+          "MOOC-1 / Theory of Automata",
+          "Lab: Programming in Java",
+          "Industrial Internship"
+        ],
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Introduction to AI",
+          "Relational Database Management Systems",
+          "Computer Networks",
+          "Programming in Python",
+          "Lab: Programming in Python",
+          "Lab: RDBMS (MySQL/Oracle)",
+          "Project (Industrial Training for 2 weeks)"
+        ],
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Web Technology",
+          "Data Mining / MOOC-2",
+          "IoT",
+          "Software Project Management",
+          "Lab: Web Technology",
+          "Lab: IoT",
+          "Project (Industrial Training for 2 weeks)"
+        ],
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Big Data Analytics",
+          "Machine Learning",
+          "Data Visualization / MOOC-3",
+          "Network Security / Cyber Security and Cyber Law",
+          "Lab: Big Data Analytics",
+          "Lab: Machine Learning",
+          "Project (Industrial Training for 2 weeks)"
+        ],
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Industrial Project / Dissertation"
+        ],
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+      }
+    ],
+    "learning": {
+      "text": "The university's online programmes run on the SWAYAM platform.",
+      "items": [
+        {
+          "text": "Online programmes are delivered through the SWAYAM platform, according to the July 2025 admission brochure.",
+          "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "At least 50% aggregate in Class 12 (10+2) from a recognised board, or an equivalent. SC, ST and PwD candidates are admitted on a pass. The July 2025 admission brochure sets no upper age limit.",
+      "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want data science, machine learning and big data in your BCA without committing to a specialisation.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want industry contact early: an internship in semester 2 and three short training projects before the final semester.",
+          "basis": "structure"
+        },
+        {
+          "text": "You are coming back to study later in life. The July 2025 brochure sets no upper age limit.",
+          "basis": "eligibility"
+        }
+      ],
+      "skip": [
+        {
+          "text": "A named track is a must for you. Apart from a few either/or subjects, everyone follows the same list.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "Your Class 12 aggregate is below 50% and you are not an SC, ST or PwD candidate.",
+          "basis": "eligibility"
+        }
+      ]
+    },
+    "careers": {
+      "text": "BCA graduates commonly start in software, web or IT support roles, and the MCA is the standard next degree for those who want one.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Python developer",
+        "Network or IT support"
+      ],
+      "sources": [
+        "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What marks do I need for the GGV online BCA?",
+        "a": "50% aggregate in Class 12 from a recognised board. SC, ST and PwD candidates need only a pass, and the July 2025 brochure sets no upper age limit.",
+        "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf"
+      },
+      {
+        "q": "Does the GGV online BCA have specialisations?",
+        "a": "No, it is a single general programme. Semesters 2, 4 and 5 have either/or slots, for example Network Security or Cyber Security and Cyber Law in semester 5.",
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+      },
+      {
+        "q": "Is there an internship or project in the GGV online BCA?",
+        "a": "Yes, both. There is an Industrial Internship in semester 2 and a two-week industrial training project in each of semesters 3, 4 and 5. Semester 6 is a 25-credit Industrial Project or Dissertation.",
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+      },
+      {
+        "q": "How many credits is the GGV online BCA?",
+        "a": "140 credits over six semesters, according to the syllabus document.",
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-BCA.pdf"
+      }
+    ]
+  }
+}

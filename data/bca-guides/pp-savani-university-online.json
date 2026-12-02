@@ -1,0 +1,89 @@
+{
+  "id": "pp-savani-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/pp-savani-university-online-online-bca-2026-12-02.md",
+  "sections": {
+    "overview": {
+      "text": "P P Savani University runs its online BCA through its Centre for Distance and Online Education, as a 3-year undergraduate programme. No BCA syllabus or specialisation list has been published, so this guide covers only what the centre's page says.",
+      "sources": [
+        "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      ]
+    },
+    "structure": {
+      "text": "The centre lists the BCA at 3 years. It has not put out a semester-wise syllabus or any specialisations.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+        }
+      ],
+      "sources": [
+        "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      ]
+    },
+    "learning": {
+      "text": "All of the centre's online programmes run on an LMS.",
+      "items": [
+        {
+          "text": "Video lectures, multimedia, e-books, quizzes and feedback on submitted assignments.",
+          "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+        },
+        {
+          "text": "Discussion forums, live classes and expert webinars.",
+          "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "Undergraduate programmes ask for 10+2 or an equivalent from a recognised board. No percentage is printed.",
+      "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You hold a 10+2 pass or equivalent from a recognised board.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "Recorded lectures alone are not enough for you, and you want live classes and webinars too.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You need to see the full syllabus, or choose a track like data science, before applying.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Graduates usually aim for junior software, web or IT support jobs. An MCA is open to those who want more study.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "IT support executive"
+      ],
+      "sources": [
+        "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "How long is the P P Savani online BCA?",
+        "a": "3 years. That is the length the Centre for Distance and Online Education lists.",
+        "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      },
+      {
+        "q": "What do I need to apply for the P P Savani online BCA?",
+        "a": "A 10+2 pass or equivalent from a recognised board. The centre prints this rule for all its undergraduate programmes.",
+        "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      },
+      {
+        "q": "How is the P P Savani online BCA taught?",
+        "a": "On an LMS. You get video lectures, e-books, quizzes and discussion forums, plus live classes and webinars.",
+        "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+      }
+    ]
+  }
+}

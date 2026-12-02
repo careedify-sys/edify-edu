@@ -1,0 +1,96 @@
+{
+  "id": "pp-savani-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "One Time Fees ₹1,00,000",
+    "variants": [
+      "Fees (Per Semester) ₹25,000"
+    ],
+    "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:3965 \"₹1,00,000\"",
+    "verdict": "MATCH"
+  },
+  "duration": {
+    "value": "3 years",
+    "max": null,
+    "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "10+2 or equivalent from a recognised board (UG programmes, CDOE page)",
+    "mathsRequired": null,
+    "minPercent": null,
+    "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": null,
+    "internship": null,
+    "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+  },
+  "curriculum": [],
+  "learning": [
+    {
+      "claim": "LMS with video lectures, multimedia, e-books, quizzes, assignment submission and feedback, discussion forums, live classes and expert webinars (online mode)",
+      "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11546",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "5768",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": ""
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "examMode",
+      "siteNow": "lib/data.ts:3928 \"Online\"",
+      "official": "Not stated for BCA",
+      "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+    },
+    {
+      "field": "topCompanies",
+      "siteNow": "lib/data.ts:3969",
+      "official": "None named",
+      "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+    }
+  ],
+  "questions": [
+    "PP Savani online BCA exam mode: the CDOE page says nothing about BCA exams; only the MBA section of the brochure says exams are online (https://www.ppsu.ac.in/centre-for-distance-and-online-education). Our hub prints \"Online examinations.\" Keep it?"
+  ]
+}

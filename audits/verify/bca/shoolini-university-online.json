@@ -1,0 +1,80 @@
+{
+  "id": "shoolini-university-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://shoolini.online/bca.php",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "Regular Fee ₹1,35,000",
+    "variants": [
+      "OFFER 2: Standard BCA: scholarship ₹39,000; fee after scholarship ₹96,000; fee per semester ₹16,000 (16,000 x 6)",
+      "OFFER 1: Pay After Placement BCA: scholarship ₹20,000; fee after scholarship ₹115,000; fee per semester ₹16,292; payable before placement ₹97,750 (16,292 x 6); pay after placement ₹17,250",
+      "Application Fee ₹500 (non-refundable)",
+      "Percentage-only discounts (not recorded as fees): 10% merit (>90% in Class 12), 15% if opting out of PAP, 10% single full payment, 5% one-year advance"
+    ],
+    "source": "https://shoolini.online/bca.php",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:1602 BCA.fees '₹90K – ₹110K'. MAJOR: DO NOT CHANGE, note only",
+    "verdict": "DIFFERS",
+    "note": "MAJOR: note only"
+  },
+  "duration": { "value": "3 years, 6 semesters", "max": null, "source": "https://shoolini.online/bca.php", "accessed": "2026-12-02" },
+  "eligibility": {
+    "value": "10+2 in any discipline with 40% marks in the last qualifying examination; 60% for international students",
+    "mathsRequired": false,
+    "minPercent": "40",
+    "source": "https://shoolini.online/bca.php",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": ["Artificial Intelligence and Machine Learning", "Cyber Security", "Full-Stack Development", "Data Science"],
+    "general": false,
+    "source": "https://shoolini.online/bca.php",
+    "accessed": "2026-12-02",
+    "note": "Printed as 'Subject Areas'; taken as Subject Area Electives I-III in Sem 5-6"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Sem 5 Minor Project; Sem 6 Major Project",
+    "internship": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://shoolini.online/bca.php"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Functional English 1", "Problem Solving with Programming", "Mathematics", "Creativity Decoded", "Open Elective (e.g. Fundamentals of Journalism, Principles of Management)"], "source": "https://shoolini.online/bca.php", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Entrepreneurship", "Functional English 2", "Data Structure with C", "Web Technology", "Open Elective (e.g. Saying it with Presentations, Entrepreneurship)"], "source": "https://shoolini.online/bca.php", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Acing Interviews with AI", "Operating System", "Object-Oriented Programming with C++", "Software Engineering", "Open Elective (e.g. Critical Thinking and Problem Solving, New Media)"], "source": "https://shoolini.online/bca.php", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Database Management System", "Python Programming", "Digital Marketing", "Organizational Behavior", "Open Elective (e.g. Advertising, Effective Negotiations)"], "source": "https://shoolini.online/bca.php", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Java Programming", "Subject Area Elective I", "Introduction to Cloud Computing", "Minor Project", "Open Elective (e.g. Emotional Intelligence, Public Relations)"], "source": "https://shoolini.online/bca.php", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Major Project", "Project Management", "Subject Area Elective II", "Subject Area Elective III", "Open Elective (e.g. Corporate Communication, Stock Market and Investment)"], "source": "https://shoolini.online/bca.php", "accessed": "2026-12-02" }
+  ],
+  "learning": [
+    { "claim": "Learning Management System (LMS) for interactive learning", "source": "https://shoolini.online/bca.php", "accessed": "2026-12-02" },
+    { "claim": "Masterclasses with industry leaders", "source": "https://shoolini.online/bca.php", "accessed": "2026-12-02" },
+    { "claim": "One free value add-on: Career Tigers Premium, Global Gateway (study abroad pathways), govt test prep (Banking/SSC/Railways or UPSC/State PCS), or upskilling courses (Data Science, Python, Full Stack Dev)", "source": "https://shoolini.online/bca.php", "accessed": "2026-12-02" }
+  ],
+  "examMode": { "value": "AI-based proctored exams online (facial and ID verification, webcam and screen share); methodology also covers physically invigilated exams on campus. Document dated 09-08-2022", "source": "https://shoolini.online/uploads/mandatory_disclosure/9.Proctored%20Examination/Online_Proctored_exam_methodology.pdf", "accessed": "2026-12-02" },
+  "careerSupport": [
+    { "claim": "Career Tigers Premium access: AI-based interview prep, mock interviews, certifications, job matching (free add-on option)", "source": "https://shoolini.online/bca.php", "accessed": "2026-12-02" },
+    { "claim": "Pay After Placement BCA offer: ₹17,250 of the fee payable after placement (terms on page)", "source": "https://shoolini.online/bca.php", "accessed": "2026-12-02" }
+  ],
+  "otherClaims": [],
+  "deb": {
+    "rows": [
+      { "sr": "12373", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" },
+      { "sr": "2212", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Shoolini University of Biotechnology and Management Sciences, Himachal Pradesh"
+  },
+  "conflictsWithOurSite": [
+    { "field": "fee", "siteNow": "lib/data.ts:1602 '₹90K – ₹110K'", "official": "₹1,35,000 regular; ₹96,000 standard offer; ₹1,15,000 PAP offer", "source": "https://shoolini.online/bca.php" },
+    { "field": "eligibility", "siteNow": "lib/data.ts:1557 'Graduation with 50% marks from recognized university' (top-level)", "official": "10+2 any discipline, 40%", "source": "https://shoolini.online/bca.php" },
+    { "field": "specs", "siteNow": "lib/data.ts:1601 'Web Development', 'Data Science', 'Cloud Technology & Information Security', 'Artificial Intelligence', 'Full Stack Development'", "official": "AI and Machine Learning; Cyber Security; Full-Stack Development; Data Science", "source": "https://shoolini.online/bca.php" },
+    { "field": "topCompanies", "siteNow": "lib/data.ts:1605 Accenture, Deloitte, Ericsson, ICICI Bank, KPMG, L&T, Mercer, Adani Group, Grant Thornton, L'Oreal", "official": "NOT PUBLISHED in page text (decision: drop the line)", "source": "https://shoolini.online/bca.php" },
+    { "field": "comment", "siteNow": "lib/data.ts:1561 says PAP line is an MBA offer", "official": "BCA page prints a BCA-specific Pay After Placement offer with rupee figures", "source": "https://shoolini.online/bca.php" }
+  ],
+  "questions": [],
+  "decisions": ["Fee (MAJOR): note only", "Internship and employers NOT PUBLISHED: drop lines", "FIX proposed: specs to the four subject areas"]
+}

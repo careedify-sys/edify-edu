@@ -1,0 +1,201 @@
+{
+  "id": "srm-institute-science-technology-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/srm-institute-science-technology-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "SRMIST's online BCA is a data science programme through and through, since that is its only specialisation. Across 3 years and six semesters it goes from Excel, Java and Python to machine learning, deep learning, NoSQL and cloud application development. You do an internship in semester 3, a mini project in semester 5 and project work in semester 6.",
+      "sources": [
+        "https://degrees.srmonline.in/online-bca-srm"
+      ]
+    },
+    "structure": {
+      "text": "All learners follow the same data science curriculum. Semesters 5 and 6 each offer one elective choice.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years, 6 semesters",
+          "source": "https://degrees.srmonline.in/online-bca-srm"
+        },
+        {
+          "label": "Internship",
+          "value": "A mandatory internship in semester 3",
+          "source": "https://degrees.srmonline.in/online-bca-srm"
+        },
+        {
+          "label": "Projects",
+          "value": "Mini Project in semester 5 and Project Work in semester 6",
+          "source": "https://degrees.srmonline.in/online-bca-srm"
+        }
+      ],
+      "sources": [
+        "https://degrees.srmonline.in/online-bca-srm"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Business English",
+          "Introduction to Data Science",
+          "Programming for Problem Solving",
+          "Data Analysis using Excel",
+          "Discrete Mathematical Structures"
+        ],
+        "source": "https://degrees.srmonline.in/online-bca-srm"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Programming in Java",
+          "Data Structures and Algorithms",
+          "Database Systems",
+          "Mathematical Foundation",
+          "Introduction to Cloud Computing"
+        ],
+        "source": "https://degrees.srmonline.in/online-bca-srm"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Python Programming",
+          "Exploratory Data Analysis",
+          "Introduction to AI",
+          "Statistics with R",
+          "Internship"
+        ],
+        "source": "https://degrees.srmonline.in/online-bca-srm"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Programming for Analytics",
+          "Data Visualization",
+          "Machine Learning",
+          "Data Pre-Processing Techniques",
+          "Data Mining & Warehousing"
+        ],
+        "source": "https://degrees.srmonline.in/online-bca-srm"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Deep Learning",
+          "NoSQL",
+          "Elective: Natural Language Processing, Data Analytics or RPA Developer Foundation",
+          "Mini Project"
+        ],
+        "source": "https://degrees.srmonline.in/online-bca-srm"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Application Development on Cloud",
+          "Design Thinking",
+          "Elective: Fintech Primer or Innovation & Entrepreneurship",
+          "Project Work"
+        ],
+        "source": "https://degrees.srmonline.in/online-bca-srm"
+      }
+    ],
+    "learning": {
+      "text": "Weekdays are for recorded lectures, and weekends bring live sessions.",
+      "items": [
+        {
+          "text": "Pre-recorded lectures on weekdays and live sessions with experts on weekends.",
+          "source": "https://degrees.srmonline.in/online-bca-srm"
+        },
+        {
+          "text": "Weekend doubt-clearing sessions with a mentor, including practice on live datasets.",
+          "source": "https://degrees.srmonline.in/online-bca-srm"
+        },
+        {
+          "text": "A digital learning platform with self-paced resources, assessments and academic support.",
+          "source": "https://degrees.srmonline.in/online-bca-srm"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "text": "The only specialisation, so the whole BCA follows it. Subjects include Exploratory Data Analysis, Machine Learning, Data Visualization and Deep Learning.",
+        "source": "https://degrees.srmonline.in/online-bca-srm"
+      }
+    ],
+    "eligibility": {
+      "text": "A Class 12 (10+2) pass, NIOS included, with at least 50%, or an engineering diploma (10+3 or 10+2+2) with 50% aggregate. You need at least one of Mathematics, Business Mathematics, Statistics or Allied Mathematics. Admission also includes an online interview based on your profile.",
+      "source": "https://degrees.srmonline.in/online-bca-srm"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You took Mathematics, Business Mathematics, Statistics or Allied Mathematics in Class 12.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want data science from semester 1, with machine learning arriving in semester 4.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "Recorded lectures on weekdays and live sessions at weekends fit around your week.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You had no maths or statistics subject in Class 12. SRMIST requires one.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You would rather do a general BCA without a data science focus.",
+          "basis": "specialisations"
+        }
+      ]
+    },
+    "careers": {
+      "text": "With data science running through every semester, data and analytics jobs are the natural fit, alongside junior developer and IT support roles. Some graduates continue to an MCA.",
+      "roles": [
+        "Data analyst",
+        "Junior software developer",
+        "Web application developer",
+        "IT support"
+      ],
+      "support": [
+        {
+          "text": "Job-readiness training, industry-led sessions and job fairs.",
+          "source": "https://degrees.srmonline.in/online-bca-srm"
+        },
+        {
+          "text": "Up to three personalised interview opportunities.",
+          "source": "https://degrees.srmonline.in/online-bca-srm"
+        }
+      ],
+      "sources": [
+        "https://degrees.srmonline.in/online-bca-srm"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths in Class 12 for the SRMIST online BCA?",
+        "a": "Yes, in a broad sense. You need at least one of Mathematics, Business Mathematics, Statistics or Allied Mathematics, plus 50% in Class 12 (NIOS counts) or 50% aggregate in an engineering diploma.",
+        "source": "https://degrees.srmonline.in/online-bca-srm"
+      },
+      {
+        "q": "Does the SRMIST online BCA have specialisations?",
+        "a": "Just one, Data Science, and the whole curriculum is built on it. Semesters 5 and 6 each add an elective choice.",
+        "source": "https://degrees.srmonline.in/online-bca-srm"
+      },
+      {
+        "q": "Is there an internship in the SRMIST online BCA?",
+        "a": "Yes, a mandatory one in semester 3. A Mini Project follows in semester 5 and Project Work in semester 6.",
+        "source": "https://degrees.srmonline.in/online-bca-srm"
+      },
+      {
+        "q": "Is there an interview for SRMIST online BCA admission?",
+        "a": "Yes. There is an online interview based on your profile.",
+        "source": "https://degrees.srmonline.in/online-bca-srm"
+      }
+    ]
+  }
+}

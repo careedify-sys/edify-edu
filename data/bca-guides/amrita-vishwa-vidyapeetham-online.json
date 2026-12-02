@@ -1,0 +1,230 @@
+{
+  "id": "amrita-vishwa-vidyapeetham-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/amrita-vishwa-vidyapeetham-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Amrita's online BCA has two streams: General, and Artificial Intelligence and Data Science. It runs for a minimum of three years over six semesters, and you get up to six years to complete it. From semester 3 everyone picks eight professional electives, and the General stream's list takes in cloud, blockchain, IoT and Cisco CCNA networking.",
+      "sources": [
+        "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      ]
+    },
+    "structure": {
+      "text": "This is the syllabus printed on Amrita's BCA page. Semesters 3 to 6 each carry two professional electives, semester 5 has a case study, and semester 6 closes with a capstone project.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years minimum",
+          "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "6 years",
+          "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+        },
+        {
+          "label": "Project",
+          "value": "Case Study in semester 5, Capstone Project in semester 6",
+          "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+        },
+        {
+          "label": "Exam mode",
+          "value": "Online with remote proctoring, no campus visit",
+          "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+        }
+      ],
+      "sources": [
+        "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Communicative English 1",
+          "Foundations of Applied Mathematics I",
+          "Principles of Management",
+          "Computer Essentials",
+          "Problem Solving and Algorithmic Thinking"
+        ],
+        "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Professional Communication",
+          "Foundations of Applied Mathematics II",
+          "Operating System and Computer Architecture",
+          "Object Oriented Programming using Java",
+          "Database Management System",
+          "Database Management System Lab",
+          "Object Oriented Programming using Java Lab"
+        ],
+        "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Data Structures and Algorithms",
+          "Computer Networks",
+          "Environmental Science and Sustainability",
+          "Stream Core: Discrete Mathematics",
+          "Professional Elective I",
+          "Professional Elective II",
+          "Data Structures and Algorithms Lab"
+        ],
+        "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Soft Skills",
+          "Web Application Development",
+          "Data Mining",
+          "Software Engineering",
+          "Professional Elective III",
+          "Professional Elective IV",
+          "Web Application Development Lab"
+        ],
+        "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "C# and .NET Framework",
+          "Foundations of Machine Learning",
+          "Essentials of Cyber Security",
+          "Professional Elective V",
+          "Professional Elective VI",
+          "Case Study"
+        ],
+        "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Capstone Project",
+          "Mobile Application Development",
+          "Professional Elective VII",
+          "Professional Elective VIII"
+        ],
+        "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      }
+    ],
+    "learning": {
+      "text": "Classes come as recorded videos and live sessions on an LMS.",
+      "items": [
+        {
+          "text": "Recorded videos and live sessions on the LMS.",
+          "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+        },
+        {
+          "text": "A weekly live doubt-clearing session with faculty, about an hour long, recorded for later viewing.",
+          "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+        },
+        {
+          "text": "Discussion forums with faculty and teaching assistants, weekly practice quizzes and hands-on labs.",
+          "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+        },
+        {
+          "text": "A suggested study load of 20 to 22 hours a week for working professionals.",
+          "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Artificial Intelligence and Data Science",
+        "specSlug": "artificial-intelligence-and-data-science",
+        "text": null,
+        "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      },
+      {
+        "name": "General (Computer Applications)",
+        "specSlug": "general-computer-applications",
+        "text": "The regular stream. Its elective list includes Advanced Programming in Python, Cloud Computing Foundation, Business Analytics, Blockchain Technologies, Introduction to IoT and the CCNA networking modules.",
+        "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      }
+    ],
+    "eligibility": {
+      "text": "A pass in Class 12 (10+2) with at least 45% aggregate. Holders of a 3-year diploma can also apply, and the university counts work experience as an added advantage. It prints no maths requirement.",
+      "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+    },
+    "examMode": {
+      "value": "Entirely online with remote proctoring, with no campus visit",
+      "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your Class 12 aggregate is 45% or higher, or you have a 3-year diploma.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "Networking interests you. The General stream's electives include Cisco CCNA modules.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "Your schedule is unpredictable and you may need up to six years to finish.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You can spare well under 20 hours a week. Amrita suggests 20 to 22.",
+          "basis": "learning"
+        },
+        {
+          "text": "You prefer an exam hall. Every exam here is online and remotely proctored.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Amrita's FAQ names roles such as network administrator, software engineer, database administrator, web developer and data scientist. An MCA is another route after a BCA.",
+      "roles": [
+        "Software engineer",
+        "Web developer",
+        "Network administrator",
+        "Database administrator",
+        "Data scientist"
+      ],
+      "support": [
+        {
+          "text": "Mentorship from industry experts, soft skills, aptitude and interview training, resume building, mock interviews and placement assistance.",
+          "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+        }
+      ],
+      "sources": [
+        "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What marks do I need for the Amrita online BCA?",
+        "a": "You need a Class 12 pass with at least 45% aggregate, or a 3-year diploma. Amrita prints no maths requirement.",
+        "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      },
+      {
+        "q": "How long can I take to finish the Amrita online BCA?",
+        "a": "Three years at minimum, six at most.",
+        "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      },
+      {
+        "q": "How are Amrita online BCA exams held?",
+        "a": "Fully online, with remote proctoring. No campus visit is needed.",
+        "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      },
+      {
+        "q": "How many hours a week does the Amrita online BCA need?",
+        "a": "Amrita suggests 20 to 22 hours a week for working professionals, including a weekly live doubt-clearing session of about an hour.",
+        "source": "https://onlineamrita.com/program/online-bca-course-bachelor-of-computer-applications/"
+      }
+    ]
+  }
+}

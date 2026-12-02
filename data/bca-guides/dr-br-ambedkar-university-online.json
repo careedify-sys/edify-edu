@@ -1,0 +1,186 @@
+{
+  "id": "dr-br-ambedkar-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/dr-br-ambedkar-university-online-online-bca-2026-12-02.md",
+  "sections": {
+    "overview": {
+      "text": "Dr. B.R. Ambedkar University, Agra offers its online BCA through the CDOE as one general programme with a single course list. The degree takes 3 years over six semesters, and you get lab courses in C, Java, Python and web technology. Semesters 4, 5 and 6 bring a mini project, an internship and a major project in turn.",
+      "sources": [
+        "https://www.dbrauagracdoe.com/online-bca.html"
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 to 4 each include a programming lab. Semesters 4 to 6 add a mini project, an internship and a major project.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years, 6 semesters",
+          "source": "https://www.dbrauagracdoe.com/online-bca.html"
+        },
+        {
+          "label": "Mini Project",
+          "value": "Semester 4",
+          "source": "https://www.dbrauagracdoe.com/online-bca.html"
+        },
+        {
+          "label": "Internship",
+          "value": "Semester 5",
+          "source": "https://www.dbrauagracdoe.com/online-bca.html"
+        },
+        {
+          "label": "Major Project",
+          "value": "Semester 6",
+          "source": "https://www.dbrauagracdoe.com/online-bca.html"
+        }
+      ],
+      "sources": [
+        "https://www.dbrauagracdoe.com/online-bca.html"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Introduction to Programming Using 'C'",
+          "Database Management System",
+          "Elementary Mathematics",
+          "Business Communication and Ethical Values",
+          "Computer Fundamentals and MS-Office",
+          "Introduction to Programming using C Lab",
+          "Indian Knowledge System"
+        ],
+        "source": "https://www.dbrauagracdoe.com/online-bca.html"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Java Programming",
+          "Data Structure using 'C'",
+          "Mathematics-I",
+          "Human Values and Environment Studies",
+          "Cyber Security",
+          "Java Programming Lab"
+        ],
+        "source": "https://www.dbrauagracdoe.com/online-bca.html"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Python Programming",
+          "Digital Electronics",
+          "Numerical Methods",
+          "Principles of Management",
+          "AI for Everyone",
+          "Python Programming Lab"
+        ],
+        "source": "https://www.dbrauagracdoe.com/online-bca.html"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Web Technology with HTML-CSS-XML, PHP & MySQL",
+          "Operating System",
+          "Optimization Techniques",
+          "Data Science",
+          "Mini Project",
+          "Web Technology Lab"
+        ],
+        "source": "https://www.dbrauagracdoe.com/online-bca.html"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Visual Basic .NET",
+          "Computer Organization and Architecture",
+          "Computer Network and Security",
+          "Cloud Computing",
+          "Internship"
+        ],
+        "source": "https://www.dbrauagracdoe.com/online-bca.html"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Design & Analysis of Algorithms",
+          "Software Engineering",
+          "Computer Graphics",
+          "Artificial Intelligence & Machine Learning",
+          "Major Project"
+        ],
+        "source": "https://www.dbrauagracdoe.com/online-bca.html"
+      }
+    ],
+    "learning": {
+      "text": "Learning happens on the university's online platform, with hands-on work built in.",
+      "items": [
+        {
+          "text": "Access to the learning management system once you complete the academic payment.",
+          "source": "https://www.dbrauagracdoe.com/online-bca.html"
+        },
+        {
+          "text": "Hands-on projects and coding bootcamps, with lab courses in C, Java, Python and Web Technology.",
+          "source": "https://www.dbrauagracdoe.com/online-bca.html"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A Class 12 (10+2) pass from any recognised board with at least 45% aggregate, or 40% for reserved categories. No maths requirement is printed.",
+      "source": "https://www.dbrauagracdoe.com/online-bca.html"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You have at least 45% in Class 12, or 40% if you belong to a reserved category. No maths requirement is printed.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want work experience inside the degree. Semester 5 is an internship.",
+          "basis": "structure"
+        },
+        {
+          "text": "You want web development with PHP and MySQL, next to Java and Python.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You scored under 45% in Class 12 (under 40% in a reserved category).",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You are set on a named specialisation. There is one general course list.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The CDOE page names a handful of entry-level roles for BCA graduates and points to the MCA as a next step.",
+      "roles": [
+        "Frontend developer",
+        "QA engineer",
+        "IT support specialist",
+        "Database administrator"
+      ],
+      "sources": [
+        "https://www.dbrauagracdoe.com/online-bca.html"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What marks do I need for the DBRAU Agra online BCA?",
+        "a": "45% aggregate in Class 12 (10+2) from any recognised board, or 40% for reserved categories. The page sets no maths requirement.",
+        "source": "https://www.dbrauagracdoe.com/online-bca.html"
+      },
+      {
+        "q": "Does the DBRAU Agra online BCA include an internship?",
+        "a": "Yes, in semester 5. A Mini Project comes before it in semester 4 and a Major Project after it in semester 6.",
+        "source": "https://www.dbrauagracdoe.com/online-bca.html"
+      },
+      {
+        "q": "Does the DBRAU Agra online BCA have specialisations?",
+        "a": "No. There is one general course list, covering C, Java, Python, web technology, cloud computing and AI.",
+        "source": "https://www.dbrauagracdoe.com/online-bca.html"
+      }
+    ]
+  }
+}

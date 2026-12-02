@@ -1,0 +1,216 @@
+{
+  "id": "graphic-era-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/graphic-era-university-online-online-bca-2026-12.md",
+  "officialDomains": [
+    "geuonline.com"
+  ],
+  "sections": {
+    "overview": {
+      "text": "Graphic Era's online BCA does not offer a specialisation. From semester 2 you take one discipline-specific elective per term, and those choices let you lean toward cyber security, cloud, AI, data analytics or machine learning. The degree takes at least 3 years over six semesters, with mini projects from semester 3 and a capstone project in semester 6.",
+      "sources": [
+        "https://geuonline.com/bca/",
+        "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      ]
+    },
+    "structure": {
+      "text": "The subjects below follow the scheme that applies from July 2024. That scheme also includes semesters 7 and 8 for BCA (Honors), which are left out here.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years, 6 semesters",
+          "source": "https://geuonline.com/bca/"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "6 years",
+          "source": "https://geuonline.com/bca/"
+        },
+        {
+          "label": "Credits per semester",
+          "value": "20, 20, 21, 22, 22 and 20 for semesters 1 to 6",
+          "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        },
+        {
+          "label": "Projects",
+          "value": "Mini Projects 1 to 3 in semesters 3, 4 and 5, then a 6-credit Capstone Project in semester 6",
+          "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        },
+        {
+          "label": "Electives",
+          "value": "One discipline-specific elective in each of semesters 2 to 6, chosen from a list",
+          "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        }
+      ],
+      "sources": [
+        "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Computational Thinking and Fundamentals of IT",
+          "Foundations of Computer Programming",
+          "Mathematical Foundation of Computer Science",
+          "Professional English Skills",
+          "Open/General Elective 1",
+          "Computer Programming Laboratory",
+          "Digital Productivity Tools for Modern Workplaces Lab",
+          "Seminar 1",
+          "Environmental Science (MNG)"
+        ],
+        "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Introduction to Data Structures",
+          "Introduction to Object-Oriented Programming",
+          "Introduction to Operating Systems",
+          "Probability and Statistics for Data Science",
+          "DSE 1",
+          "Data Structures Laboratory",
+          "Object-Oriented Programming Laboratory",
+          "General Proficiency",
+          "Indian Constitution (audit)",
+          "Indian Knowledge System (MNG)"
+        ],
+        "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Web Application Development",
+          "Introductions to Database Management Systems",
+          "Digital Logic Design",
+          "DSE 2",
+          "Skills for Career Success 1",
+          "UHV-II",
+          "Database Management Systems Laboratory",
+          "Web Application Development Laboratory",
+          "Mini Project 1"
+        ],
+        "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Algorithm Design and Analysis Essentials",
+          "Introduction to Software Engineering",
+          "Computer Organization",
+          "Data Communications and Computer Networks",
+          "DSE 3",
+          "Skills for Career Success 2",
+          "Algorithm Design and Analysis Essentials Laboratory",
+          "Data Communications and Computer Networks Laboratory",
+          "Mini Project 2",
+          "General Proficiency"
+        ],
+        "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Introduction to Java Programming",
+          "Introduction to Data Mining",
+          "Introduction to Microcontrollers",
+          "Open/General Elective 2",
+          "DSE 4",
+          "Skills for Career Success 3",
+          "Data Mining Laboratory",
+          "Java Programming Laboratory",
+          "Mini Project 3"
+        ],
+        "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Introduction to Mobile Application Development",
+          "Operation Research",
+          "Disaster Management",
+          "DSE 5",
+          "Mobile Application Development Laboratory",
+          "Capstone Project",
+          "General Proficiency"
+        ],
+        "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      }
+    ],
+    "learning": {
+      "text": "Once you are admitted, you get a login for the e-learning platform.",
+      "items": [
+        {
+          "text": "Login details on admission, with video sessions, e-books, announcements and quizzes on the e-learning platform.",
+          "source": "https://geuonline.com/bca/"
+        },
+        {
+          "text": "Personal counselling sessions.",
+          "source": "https://geuonline.com/bca/"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A Class 12 (10+2) pass with mathematics, or an equivalent examination in any stream, from a recognised board, university or council. No minimum percentage is printed.",
+      "source": "https://geuonline.com/bca/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You took mathematics in Class 12.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want to tilt your electives toward cyber security, cloud, AI or data analytics without signing up for a single track.",
+          "basis": "structure"
+        },
+        {
+          "text": "You like steady project work: a mini project in each of semesters 3, 4 and 5, then a capstone.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "Having a specialisation named on the degree matters to you. This BCA offers electives only.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "BCA graduates generally aim for junior software, web or IT support jobs, or go on to an MCA. Graphic Era's scheme also teaches web application, Java and mobile app development.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Mobile app developer",
+        "Network support engineer",
+        "IT support executive"
+      ],
+      "sources": [
+        "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths in Class 12 for the Graphic Era online BCA?",
+        "a": "The page asks for a Class 12 (10+2) pass with mathematics, or an equivalent examination in any stream. It prints no minimum percentage.",
+        "source": "https://geuonline.com/bca/"
+      },
+      {
+        "q": "How long can I take to finish the Graphic Era online BCA?",
+        "a": "Up to 6 years. The normal length is 3 years over 6 semesters.",
+        "source": "https://geuonline.com/bca/"
+      },
+      {
+        "q": "Does the Graphic Era online BCA have specialisations?",
+        "a": "No named ones. Instead you choose one discipline-specific elective in every semester from 2 to 6.",
+        "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      },
+      {
+        "q": "Does the Graphic Era online BCA include a project?",
+        "a": "Yes. There are three mini projects, in semesters 3, 4 and 5, and a 6-credit Capstone Project in semester 6.",
+        "source": "https://geuonline.com/wp-content/uploads/2025/03/BCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,248 @@
+{
+  "id": "jain-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/jain-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "JAIN's online BCA runs for three years in six semesters, and the first year is the same for everyone: C, Java, data structures and computer organisation. From Year 2 you follow one of five electives. Three combine AI with another field (cyber security, data science, or machine learning), one is Cloud and DevOps, and one is a Computer Science and IT track.",
+      "sources": [
+        "https://onlinejain.com/online-bca",
+        "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+      ]
+    },
+    "structure": {
+      "text": "All five electives share semesters 1 and 2. The list below shows that shared year, then the Computer Science and Information Technology track for semesters 3 to 6; the other four electives bring in their own subjects from semester 3 or 4.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://onlinejain.com/online-bca"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+        },
+        {
+          "label": "Electives",
+          "value": "5, chosen from Year 2",
+          "source": "https://onlinejain.com/online-bca"
+        },
+        {
+          "label": "Project",
+          "value": "Major Project in semester 6",
+          "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+        }
+      ],
+      "sources": [
+        "https://onlinejain.com/online-bca",
+        "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Mathematical Foundations for Computer Science",
+          "Problem Solving Techniques using C",
+          "Computer Organisation",
+          "Problem Solving Techniques using C Lab",
+          "Computer Organisation Lab",
+          "English"
+        ],
+        "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Data Structures using C",
+          "Object Oriented Programming using Java",
+          "Data Structures using C Lab",
+          "Object Oriented Programming using Java Lab",
+          "Communicative English",
+          "Business Economics",
+          "Digital and Technological Solutions"
+        ],
+        "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Database Management Systems",
+          "Problem Solving using Python",
+          "Database Management Systems Lab",
+          "Problem Solving using Python Lab",
+          "Web Development",
+          "Elements of Corporate and Business Law",
+          "Quantitative Techniques"
+        ],
+        "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Introduction to IoT OR Machine Learning with Python",
+          "Introduction to Data Analytics",
+          "Artificial Intelligence",
+          "Introduction to Data Analytics Lab",
+          "Artificial Intelligence Lab",
+          "Research Methodology",
+          "Indian Constitution"
+        ],
+        "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Mobile Computing",
+          "Advanced Java OR R Programming",
+          "Modern Cryptography OR NoSQL",
+          "Advanced Java Lab OR R Programming Lab",
+          "Modern Cryptography Lab OR NoSQL Lab",
+          "PC Troubleshooting",
+          "UI/UX Design"
+        ],
+        "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Pattern Recognition OR Digital Image Processing",
+          "Natural Language Processing OR AngularJS and Node.js",
+          "Embedded System Design",
+          "Major Project",
+          "Strategic Leadership in IT"
+        ],
+        "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+      }
+    ],
+    "learning": {
+      "text": "Classes come in two forms, live and recorded.",
+      "items": [
+        {
+          "text": "Live and recorded classes, with live classes held on weekends.",
+          "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+        },
+        {
+          "text": "One-to-one mentorship, a batch owner for support, discussion forums and learner clubs.",
+          "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+        },
+        {
+          "text": "An AI learning companion called JO.",
+          "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+        },
+        {
+          "text": "An optional LinkedIn Learning add-on, sold separately from the programme.",
+          "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Computer Science and Information Technology",
+        "specSlug": "computer-science-it",
+        "text": "The widest of the five. Later semesters take in data analytics, AI, mobile computing, UI/UX design and embedded systems.",
+        "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+      },
+      {
+        "name": "Cyber Security and Artificial Intelligence",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Builds in machine learning for cyber security, and lets you choose between options such as ethical hacking or cryptography and network security.",
+        "source": "https://onlinejain.com/online-bca/cyber-security-and-artificial-intelligence"
+      },
+      {
+        "name": "Cloud and DevOps",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Advanced cloud technologies, DevOps and CI/CD, with cloud security and governance among the options.",
+        "source": "https://onlinejain.com/online-bca/cloud-and-devops"
+      },
+      {
+        "name": "Data Science and Artificial Intelligence",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Centres on predictive analytics, with options in deep learning, NLP, computer vision and generative AI.",
+        "source": "https://onlinejain.com/online-bca/data-science-and-artificial-intelligence"
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Deep learning and machine learning with Python, plus options in NLP, image processing and reinforcement learning.",
+        "source": "https://onlinejain.com/online-bca/artificial-intelligence-and-machine-learning"
+      }
+    ],
+    "eligibility": {
+      "text": "A pass in Class 12 (10+2) from a State Board, CBSE, NIOS, IGCSE, IB or ICSE. Students who are due to appear in Class 12 can also apply. The university prints no minimum percentage and no maths requirement.",
+      "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Maths was not one of your Class 12 subjects. JAIN prints no maths requirement.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You would like a year of general computing first, then a move into AI, cloud or security.",
+          "basis": "structure"
+        },
+        {
+          "text": "Weekends suit you for live classes.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a BCA with no AI at all. Even the Computer Science and IT track has AI and data analytics in semester 4.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "BCA graduates tend to start as junior developers or in IT roles, and some go straight on to an MCA. Which role below lines up with your syllabus depends on the elective you choose.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Data analyst",
+        "Cybersecurity analyst",
+        "Cloud support engineer"
+      ],
+      "support": [
+        {
+          "text": "A Career Readiness Program covering resumes, LinkedIn profiles, interview preparation and soft skills.",
+          "source": "https://onlinejain.com/online-bca"
+        },
+        {
+          "text": "A placement cell, listed under the university's career services.",
+          "source": "https://onlinejain.com/online-bca"
+        }
+      ],
+      "sources": [
+        "https://onlinejain.com/online-bca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths in Class 12 for the JAIN online BCA?",
+        "a": "No maths requirement is printed, and neither is a minimum percentage. You need a Class 12 pass from a recognised board.",
+        "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+      },
+      {
+        "q": "When do I choose my elective in the JAIN online BCA?",
+        "a": "After the first year. Year 1 is a shared core, and the elective starts in Year 2.",
+        "source": "https://onlinejain.com/online-bca"
+      },
+      {
+        "q": "How many electives does the JAIN online BCA offer?",
+        "a": "Five: Computer Science and Information Technology, Cyber Security and AI, Cloud and DevOps, Data Science and AI, and AI and Machine Learning.",
+        "source": "https://onlinejain.com/online-bca"
+      },
+      {
+        "q": "Is there a project in the JAIN online BCA?",
+        "a": "Yes. Every elective ends with a Major Project in semester 6.",
+        "source": "https://onlinejain.com/online-bca/computer-science-and-information-technology"
+      }
+    ]
+  }
+}

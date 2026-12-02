@@ -1,0 +1,101 @@
+{
+  "id": "yenepoya-university-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it",
+  "brochureUrl": null,
+  "otherPages": [
+    "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence",
+    "https://onlineyenepoya.com/programs/online-bca-cloud-computing-and-cyber-security",
+    "https://onlineyenepoya.com/programs/online-bca-animation-and-graphic-design"
+  ],
+  "blocked": [],
+  "fee": {
+    "printed": "Domestic: Yearly Fee Plan ₹22,000; Total Fee Plan ₹66,000 (same on all four BCA specialisation pages)",
+    "variants": [
+      "One-time registration fee ₹1,500 (separate note)",
+      "Examination fee ₹3,000 per year for Indian and SAARC students (separate note)",
+      "International: yearly $367; total $1,100; exam $50 a year",
+      "CS and IT page only: 'EMI starting ₹3,050/month*'"
+    ],
+    "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:2348 BCA.fees '₹105K – ₹120K'; no programFees.bca",
+    "verdict": "DIFFERS"
+  },
+  "duration": { "value": "3 Years", "max": null, "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it", "accessed": "2026-12-02" },
+  "eligibility": {
+    "value": "Cleared 10th and 12th from a State Board, CBSE, NIOS, IGCSE, IB or ICSE recognised by government; students due to sit Class 12 may apply (not on the Cloud page)",
+    "mathsRequired": null,
+    "minPercent": null,
+    "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": ["Data Science and Artificial Intelligence", "Computer Science and IT", "Cloud Computing & Cyber Security", "Multimedia and Animation"],
+    "general": false,
+    "source": "https://onlineyenepoya.com/",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 132,
+    "project": "Project in Semester 6 (all four specialisations); Data Science page also names a capstone project",
+    "internship": null,
+    "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence (FAQ: 132 credits)"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["English", "Programming in C", "Fundamentals of Mathematics", "Computer Fundamentals and Organization", "Operating Systems", "Quantitative Techniques for Management"], "specialisation": "Computer Science and IT", "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Data structures using C", "OOPS with C++", "Computer Networks", "Introduction to Linux", "E-Commerce", "Communicative English"], "specialisation": "Computer Science and IT", "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Relational Database Management Systems", "Object Oriented Programming Using JAVA", "Mathematical Foundation for Computer Applications", "Environment Science"], "specialisation": "Computer Science and IT", "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Python Programming", "Cloud Computing Foundation", "Predictive Analytics using Machine Learning", "Data Mining", "Ethics and Values"], "specialisation": "Computer Science and IT", "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Entrepreneurship", "Object Oriented Modelling and Design Pattern", "IT Laws and Cyber Security"], "specialisation": "Computer Science and IT", "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Internet of things", "IT Project Management", "Presentation Skills", "Introduction to Business Analytics", "Project"], "specialisation": "Computer Science and IT", "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it", "accessed": "2026-12-02" },
+    { "semester": 1, "subjects": ["English", "Programming in C", "Fundamentals of Mathematics", "Understanding Data Science and Problem Solving", "Excel for Data Analytics", "Fundamentals of SQL and NoSQL DB"], "specialisation": "Data Science and AI", "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Data structures using C", "OOPS with C++", "Quantitative Methods-I", "Fundamentals of Python and Libraries", "Data Manipulation Tools and Techniques", "Communicative English"], "specialisation": "Data Science and AI", "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Relational Database Management Systems", "Quantitative Methods-II", "Business Intelligence and Analytics", "Data Visualization Tools and Techniques", "Environmental Science"], "specialisation": "Data Science and AI", "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["ML Algorithms and AI Overview", "Fundamentals of AI and Deep Learning", "Understanding NLP and Applications", "Data Mining", "Ethics and Values"], "specialisation": "Data Science and AI", "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Entrepreneurship", "Object Oriented Modeling and Design Patterns", "Data Engineering and Big Data Analytics", "Business and Time Series Analytics", "Generative AI Fundamentals and AI Ethics"], "specialisation": "Data Science and AI", "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Internet of Things", "Implementing Complex AI Applications", "Understanding Reinforcement Learning", "Research Methodology and Data Governance", "Project"], "specialisation": "Data Science and AI", "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence", "accessed": "2026-12-02" },
+    { "semester": 1, "subjects": ["English", "Programming in C", "Fundamentals of Mathematics", "Office Applications and Hardware Tech Skills", "Deploying Windows (10/11) and Linux Environment (Ubuntu)"], "specialisation": "Cloud Computing & Cyber Security", "source": "https://onlineyenepoya.com/programs/online-bca-cloud-computing-and-cyber-security", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Data structures using C", "OOPS with C++", "Outlook and Messaging", "Inter-Networking with Cisco", "Server OS-1 (W2K22-P1)", "Communicative English"], "specialisation": "Cloud Computing & Cyber Security", "source": "https://onlineyenepoya.com/programs/online-bca-cloud-computing-and-cyber-security", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Relational Database Management Systems", "Server OS-2 (W2K22-P2) and Projects", "Working with Enterprise Linux (RHCSA)", "Deploying and Administering Azure Cloud", "Environmental Science"], "specialisation": "Cloud Computing & Cyber Security", "source": "https://onlineyenepoya.com/programs/online-bca-cloud-computing-and-cyber-security", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Programming with Python and Shell scripting", "Wireshark NW Monitoring, Storage with SNIA and Checkpoint Security", "Administering AWS Cloud", "Data Mining", "Ethics and Values"], "specialisation": "Cloud Computing & Cyber Security", "source": "https://onlineyenepoya.com/programs/online-bca-cloud-computing-and-cyber-security", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Entrepreneurship", "Object Oriented Modeling and Design Patterns", "Hacking Safeguards and CyberSec (CEH-V11)", "Digital Forensics (CHFI-V.9) with usecases"], "specialisation": "Cloud Computing & Cyber Security", "source": "https://onlineyenepoya.com/programs/online-bca-cloud-computing-and-cyber-security", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Internet of Things", "Penetration Testing and Deploying Bug Bounty", "Security with Kali (PWK)", "Project"], "specialisation": "Cloud Computing & Cyber Security", "source": "https://onlineyenepoya.com/programs/online-bca-cloud-computing-and-cyber-security", "accessed": "2026-12-02" },
+    { "semester": 1, "subjects": ["English", "Programming in C", "Fundamentals of Mathematics", "Drawing and Sketching", "Design Principles and Color Theory", "Designing in 2D"], "specialisation": "Multimedia and Animation (24 credits)", "source": "https://onlineyenepoya.com/programs/online-bca-animation-and-graphic-design", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Illustrative Designing", "Data structures", "Designing Creative Text and 2D-Cartoons", "OOPS with C++", "Photography and Audio/Video Editing", "Communicative English"], "specialisation": "Multimedia and Animation (24 credits)", "source": "https://onlineyenepoya.com/programs/online-bca-animation-and-graphic-design", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["3D Modelling, Animation and Compositing", "3D Sculpting", "Rotoscopy", "Environmental Science"], "specialisation": "Multimedia and Animation (20 credits)", "source": "https://onlineyenepoya.com/programs/online-bca-animation-and-graphic-design", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Fluid Dynamics, Simulation and Texturing", "Understanding Motion Graphics", "Data Mining", "3D Conversion and Advanced Visual Effects", "Ethics and Values"], "specialisation": "Multimedia and Animation (20 credits)", "source": "https://onlineyenepoya.com/programs/online-bca-animation-and-graphic-design", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Entrepreneurship", "Object Oriented Modeling and Design Patterns", "Concept of UI/UX Design and Wireframing", "Cross-platform UI/UX Development-1", "Create, Share & Test Designs with Cloud UI/UX Tool"], "specialisation": "Multimedia and Animation (20 credits)", "source": "https://onlineyenepoya.com/programs/online-bca-animation-and-graphic-design", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Internet of Things", "Gaming & Metaverse, NFT & Multi-platform Deployment", "Game Design", "Soft skills, Interview Prep and Profiling Building", "Project"], "specialisation": "Multimedia and Animation (24 credits)", "source": "https://onlineyenepoya.com/programs/online-bca-animation-and-graphic-design", "accessed": "2026-12-02" }
+  ],
+  "learning": [
+    { "claim": "Page header badge: 'Live Online Classes'", "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it", "accessed": "2026-12-02" },
+    { "claim": "FAQ: 24x7 access to self-learning material and pre-recorded lectures on the LMS, on any device", "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence", "accessed": "2026-12-02" }
+  ],
+  "examMode": { "value": "Online proctored examinations (FAQ: can take the exam from anywhere)", "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence", "accessed": "2026-12-02" },
+  "careerSupport": [],
+  "otherClaims": [
+    { "claim": "Cloud Computing & Cyber Security: page says students are awarded international certifications on completion; course names cite CEH-V11, CHFI-V.9, RHCSA, PWK, Cisco, Azure, AWS", "source": "https://onlineyenepoya.com/programs/online-bca-cloud-computing-and-cyber-security", "accessed": "2026-12-02" },
+    { "claim": "FAQ: university is UGC entitled for online degrees; degree has no validity expiry", "source": "https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence", "accessed": "2026-12-02" }
+  ],
+  "deb": {
+    "rows": [
+      { "sr": "11170", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" },
+      { "sr": "1405", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Register lists one BCA row; specialisations are not separate register rows"
+  },
+  "conflictsWithOurSite": [
+    { "field": "BCA.fees", "siteNow": "lib/data.ts:2348 '₹105K – ₹120K'", "official": "Total Fee Plan ₹66,000; yearly ₹22,000; registration ₹1,500 one-time and exam ₹3,000/yr listed separately. MAJOR: list only, do not change", "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it" },
+    { "field": "BCA.specs", "siteNow": "lib/data.ts:2347 'Animation and Graphic Design'", "official": "Named 'Multimedia and Animation' (URL slug is animation-and-graphic-design)", "source": "https://onlineyenepoya.com/programs/online-bca-animation-and-graphic-design" },
+    { "field": "BCA.topCompanies", "siteNow": "lib/data.ts:2352 Infosys, Wipro, Amazon, IBM, ... Apollo Hospitals, Max Healthcare", "official": "BCA pages name no employers", "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it" },
+    { "field": "eligibility (record level)", "siteNow": "lib/data.ts:2305 'Graduation with 50% marks' (MBA rule)", "official": "BCA: cleared 10th and 12th from a recognised board, no % printed", "source": "https://onlineyenepoya.com/programs/online-bca-computer-science-and-it" }
+  ],
+  "questions": [
+    "Yenepoya BCA: our hub shows ₹105K-₹120K, the portal prints Total Fee Plan ₹66,000 (yearly ₹22,000) on all four BCA pages; MAJOR uni, so Rishi decides. https://onlineyenepoya.com/programs/online-bca-computer-science-and-it",
+    "Yenepoya BCA: the page badge says 'Live Online Classes' while the FAQ describes pre-recorded lectures on the LMS; which should we print? https://onlineyenepoya.com/programs/online-bca-data-science-and-artificial-intelligence"
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "sage-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": null,
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": null,
+    "variants": [],
+    "source": "https://sageuniversity.in/",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:10126 '₹36K – ₹90K'",
+    "verdict": "NOT FOUND",
+    "note": "NOT PUBLISHED (decision: drop the line)"
+  },
+  "duration": {
+    "value": null,
+    "max": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": null,
+    "note": "NOT PUBLISHED (decision: drop the line)",
+    "mathsRequired": null,
+    "minPercent": null,
+    "source": "https://sageuniversity.in/",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": null,
+    "note": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://sageuniversity.in/",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": null,
+    "credits": null,
+    "project": null,
+    "internship": null,
+    "source": null
+  },
+  "curriculum": [],
+  "learning": [],
+  "examMode": {
+    "value": null,
+    "source": null,
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [
+    {
+      "claim": "SAGE Indore Public Self Disclosure: List of UGC-recognized ODL/Online programs: \"Link: NA\"",
+      "source": "https://sageuniversity.in/assets/pdf/Format_Public_Self_Disclosure.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11528",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "3696",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Register name \"Sage University\" (Madhya Pradesh); no official online page found on either SAGE domain"
+  },
+  "conflictsWithOurSite": [],
+  "questions": [],
+  "resolution2Dec": {
+    "note": "Resolution (2 Dec): resolved from official sources with robots-obeying fetches; questions closed per Rishi rule (no rows in QUESTIONS-FOR-RISHI.md)",
+    "items": [
+      {
+        "fact": "Online BCA page",
+        "value": "None on sageuniversity.in or sageuniversity.edu.in; sageuniversityonline.com is a parked domain",
+        "status": "NOT PUBLISHED",
+        "source": "https://sageuniversity.in/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Fee",
+        "value": "None",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://sageuniversity.in/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Eligibility",
+        "value": "None",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://sageuniversity.in/",
+        "accessed": "2026-12-02"
+      },
+      {
+        "fact": "Specialisations",
+        "value": "None",
+        "status": "NOT PUBLISHED (decision: drop the line)",
+        "source": "https://sageuniversity.in/",
+        "accessed": "2026-12-02"
+      }
+    ],
+    "closedQuestions": [
+      "SAGE online BCA: UGC-DEB lists it (row 11528) but neither sageuniversity.in nor sageuniversity.edu.in has an online BCA page; where is the official online page? https://sageuniversity.in",
+      "SAGE online BCA fee: we show ₹36K – ₹90K with no source; what is the official fee? https://sageuniversity.in",
+      "SAGE online BCA specs: we show the 6-item template; no official online list exists to check against. Keep, or show a general BCA? https://sageuniversity.in"
+    ]
+  }
+}

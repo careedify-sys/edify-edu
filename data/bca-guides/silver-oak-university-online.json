@@ -1,0 +1,173 @@
+{
+  "id": "silver-oak-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/silver-oak-university-online-online-bca-2026-12-02.md",
+  "sections": {
+    "overview": {
+      "text": "Silver Oak University's online BCA is a general 3-year programme with no specialisation. The course lists reach past core programming into Flutter, UI/UX, Django, MongoDB and Power BI. In the final semester you get Android and iOS app development, plus machine learning.",
+      "sources": [
+        "https://ol.silveroakuni.ac.in/bca",
+        "https://ol.silveroakuni.ac.in/bca/sem3",
+        "https://ol.silveroakuni.ac.in/bca/sem4",
+        "https://ol.silveroakuni.ac.in/bca/sem6"
+      ]
+    },
+    "structure": {
+      "text": "Course lists are printed for semesters 1 to 4 and 6. The semester 5 page lists no courses, so it does not appear below.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years, 6 semesters",
+          "source": "https://ol.silveroakuni.ac.in/bca"
+        },
+        {
+          "label": "On-the-job training",
+          "value": "OJT1 and Internship Training in semester 4; OJT-III in semester 6",
+          "source": "https://ol.silveroakuni.ac.in/bca/sem4"
+        }
+      ],
+      "sources": [
+        "https://ol.silveroakuni.ac.in/bca"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Language Proficiency and Communication Skills",
+          "Web Designing using HTML",
+          "Computer Organization Architecture",
+          "Database Management System",
+          "Logic Development Programming-1",
+          "Foundations of Indian Knowledge System",
+          "Mathematical Foundation of Computer Application",
+          "Professional Excellence through Entrepreneurship and Soft Skills"
+        ],
+        "source": "https://ol.silveroakuni.ac.in/bca/sem1"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Professional Development and Soft Skills for IT Success",
+          "Advance Web Designing",
+          "IT Infrastructure",
+          "Relational Database Management System",
+          "Logic Development Programming-II",
+          "Art of Being Happy",
+          "Discrete Structure",
+          "Advance Spreadsheet"
+        ],
+        "source": "https://ol.silveroakuni.ac.in/bca/sem2"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Digital Professionalism and Interpersonal Competence",
+          "Time Management & Productivity",
+          "Core Java",
+          "Python Programming",
+          "Flutter",
+          "Vedic Mathematics and Its Applications in Modern Computing",
+          "UI/UX",
+          "Cyber Security",
+          "Software Testing",
+          "Business Analytics"
+        ],
+        "source": "https://ol.silveroakuni.ac.in/bca/sem3"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Content & Blog Writing",
+          "Business Communication",
+          "Fundamentals of IoT",
+          "OJT1",
+          "Advance Python",
+          "Integrated Web Solutions with Django and Basic of Odoo",
+          "Advanced Database with MongoDB",
+          "Computational Linguistics for Indian Languages",
+          "Multimedia and VFX",
+          "Internship Training"
+        ],
+        "source": "https://ol.silveroakuni.ac.in/bca/sem4"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Digital Marketing & E-Business Strategies",
+          "Startup Ecosystem & Business Development",
+          "Android Application Development",
+          "iOS Application Development",
+          "Data Visualization & Business Intelligence with Power BI",
+          "Machine Learning & Deep Neural Networks",
+          "IoT Applications & Smart Systems",
+          "OJT-III"
+        ],
+        "source": "https://ol.silveroakuni.ac.in/bca/sem6"
+      }
+    ],
+    "learning": {
+      "items": [
+        {
+          "text": "Practical learning through projects, assignments and hands-on programming tasks.",
+          "source": "https://ol.silveroakuni.ac.in/bca"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A Class 12 (10+2) pass from a recognised board, or equivalent. No minimum percentage or maths requirement is printed.",
+      "source": "https://ol.silveroakuni.ac.in/bca"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You have a Class 12 pass from a recognised board. No percentage or subject rule is printed.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "Mobile apps interest you: Flutter comes in semester 3, Android and iOS development in semester 6.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want on-the-job training counted as part of the degree.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want every semester's subjects in front of you before applying. Semester 5 is not listed yet.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Silver Oak says the BCA leads to entry-level roles and to further study such as an MCA.",
+      "roles": [
+        "Junior software developer",
+        "Web developer",
+        "IT support executive",
+        "System assistant"
+      ],
+      "sources": [
+        "https://ol.silveroakuni.ac.in/bca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Does the Silver Oak online BCA have specialisations?",
+        "a": "No, it is a general BCA. The course lists take in Flutter, Django, MongoDB, Power BI and machine learning, among others.",
+        "source": "https://ol.silveroakuni.ac.in/bca"
+      },
+      {
+        "q": "Does the Silver Oak online BCA include an internship?",
+        "a": "Yes. Semester 4 includes OJT1 and Internship Training, and semester 6 has OJT-III.",
+        "source": "https://ol.silveroakuni.ac.in/bca/sem4"
+      },
+      {
+        "q": "What do I need to join the Silver Oak online BCA?",
+        "a": "A 10+2 pass from a recognised board, or an equivalent. The portal sets no minimum percentage.",
+        "source": "https://ol.silveroakuni.ac.in/bca"
+      }
+    ]
+  }
+}

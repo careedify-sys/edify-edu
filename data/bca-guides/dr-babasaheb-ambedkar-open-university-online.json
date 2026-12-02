@@ -1,0 +1,158 @@
+{
+  "id": "dr-babasaheb-ambedkar-open-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/dr-babasaheb-ambedkar-open-university-online-online-bca-2026-12-02.md",
+  "sections": {
+    "overview": {
+      "text": "BAOU runs its online BCA under programme code BCAOL. It is a general 3-year degree with no specialisation, and the maximum time allowed is 8 years. Class 12 is not the only way in: ITI and polytechnic diploma holders qualify, some diplomas allow lateral entry, and the first three semesters cover C, HTML, DBMS, networking and cyber security.",
+      "sources": [
+        "https://baouonline.edu.in/index.php/bca"
+      ]
+    },
+    "structure": {
+      "text": "Only semesters 1 to 3 have a course list on the BCA page. Nothing is published there yet for semesters 4 to 6.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://baouonline.edu.in/index.php/bca"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "8 years",
+          "source": "https://baouonline.edu.in/index.php/bca"
+        },
+        {
+          "label": "Lateral entry",
+          "value": "Into semester 3 with a 10+3 diploma in CE, IT or CS, or 10+2 with a one-year DCA; into year 3 with an Advance Diploma in Computer Application",
+          "source": "https://baouonline.edu.in/index.php/bca"
+        },
+        {
+          "label": "Marks split",
+          "value": "30% continuous evaluation through assignments and 70% term-end evaluation",
+          "source": "https://baouonline.edu.in/index.php/bca"
+        }
+      ],
+      "sources": [
+        "https://baouonline.edu.in/index.php/bca"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Fundamental of Programming using C Language",
+          "Fundamental of Computer & Information Technology",
+          "Introduction to Internet Technologies and HTML",
+          "Financial Accounting and Management",
+          "Communication Skills-I",
+          "Practical based on BCAOL-101 & 103",
+          "Environmental Studies-I"
+        ],
+        "source": "https://baouonline.edu.in/index.php/bca"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Operating System and Software Installation",
+          "Data Structure Using C",
+          "Database Management System (DBMS)",
+          "Digital Electronics and Computer Organization",
+          "Communication Skills-II",
+          "Practical (BCAOL-206)",
+          "Environmental Studies-II"
+        ],
+        "source": "https://baouonline.edu.in/index.php/bca"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Object Oriented Concepts & Programming - I",
+          "Introduction to Computer Network",
+          "Relational Database Management System (RDBMS)",
+          "Cyber Security",
+          "Digital Marketing and SEO",
+          "Practical (BCAOL-306)",
+          "Personality Development-I"
+        ],
+        "source": "https://baouonline.edu.in/index.php/bca"
+      }
+    ],
+    "learning": {
+      "text": "Study relies on recorded video lectures and self-learning material you download.",
+      "items": [
+        {
+          "text": "Recorded video lectures on Swadhyay TV for most semester 1 and 2 courses, with others marked coming soon.",
+          "source": "https://baouonline.edu.in/index.php/bca"
+        },
+        {
+          "text": "Self-learning material and assignments you can download for each course.",
+          "source": "https://baouonline.edu.in/index.php/bca"
+        },
+        {
+          "text": "Counselling sessions at the study centre in the year of registration.",
+          "source": "https://baouonline.edu.in/index.php/bca"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "For semester 1: a Class 12 pass or equivalent; or Class 10 plus an ITI course of two years or more with NCVT/GCVT and a Class 12 English exam; or Class 10 plus a 3-year diploma. No minimum percentage is printed.",
+      "source": "https://baouonline.edu.in/index.php/bca"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You have an ITI certificate or a polytechnic diploma instead of a Class 12 pass.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You already hold a CE, IT or CS diploma or a DCA, which can let you start in semester 3.",
+          "basis": "structure"
+        },
+        {
+          "text": "Work or family may slow you down. The maximum duration is 8 years.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "Live online classes matter to you. The BCA page describes recorded lectures, downloadable material and counselling at a study centre, and mentions no live online classes.",
+          "basis": "learning"
+        },
+        {
+          "text": "You want the full six-semester subject list in hand before applying. Only three semesters are published.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "With a BCA you can apply for entry-level software, web and IT support jobs, or carry on to an MCA.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Database assistant",
+        "IT support executive"
+      ],
+      "sources": [
+        "https://baouonline.edu.in/index.php/bca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the BAOU online BCA after ITI or a diploma?",
+        "a": "Yes. Class 10 plus an ITI course of two years or more with NCVT/GCVT and a Class 12 English exam qualifies, and so does Class 10 plus a 3-year diploma. A CE, IT or CS diploma or a DCA can also get you in at semester 3.",
+        "source": "https://baouonline.edu.in/index.php/bca"
+      },
+      {
+        "q": "How long can I take to finish the BAOU online BCA?",
+        "a": "The programme is 3 years long, and you have at most 8 years to complete it.",
+        "source": "https://baouonline.edu.in/index.php/bca"
+      },
+      {
+        "q": "How is the BAOU online BCA marked?",
+        "a": "Assignments make up 30% as continuous evaluation and the term-end evaluation makes up 70%. The BCA page does not say how the term-end exam is held.",
+        "source": "https://baouonline.edu.in/index.php/bca"
+      }
+    ]
+  }
+}

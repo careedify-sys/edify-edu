@@ -1,0 +1,75 @@
+{
+  "id": "jamia-hamdard-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://www.jamiahamdardonline.ac.in/programme/bachelor-of-computer-applications-bca-online-and-odl-modes",
+  "brochureUrl": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf",
+  "blocked": [
+    { "url": "https://www.jamiahamdardonline.ac.in/programme/bachelor-of-computer-applications-bca-online-and-odl-modes", "why": "JS-rendered; WebFetch returned an empty body. Prospectus used instead" }
+  ],
+  "fee": {
+    "printed": "Prospectus 2026-27 p.21 'List Of Online Programmes': BCA (code 401), Per Semester fees ₹16,500; footnote: Rs. 500/- admission fee (one time) and Rs. 2000/- Exam fee included",
+    "variants": [
+      "Details_of_ODL_and_Online_Programmes PDF prints the same 16,500 under 'Total Fee with Registration' without a per-semester label",
+      "Other fees (ODL/Online): application/registration/enrolment ₹500; examination ₹2,000 per semester; re-appear ₹500 per paper; degree issue ₹1,500; provisional certificate ₹500; migration ₹500",
+      "No programme total printed"
+    ],
+    "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:8232 BCA.fees '₹45K – ₹108K'; top-level feeMin 75000 / feeMax 180000 at :8200-8201",
+    "verdict": "DIFFERS"
+  },
+  "duration": { "value": "Six semesters", "max": null, "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf", "accessed": "2026-12-02" },
+  "eligibility": { "value": "10+2 in any discipline", "mathsRequired": false, "minPercent": null, "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf", "accessed": "2026-12-02" },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "Prospectus prints one BCA course structure (code 401) with no specialisation; programme electives are single named papers",
+    "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 138,
+    "project": "Industrial Project and Dissertation (BCA 601, 8 credits, Semester 6)",
+    "internship": null,
+    "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf (pp. 28-31)",
+    "note": "Semester credits: I 20, II 22, III 24, IV 24, V 26, VI 22; printed total 138 Credits. Each paper 30 internal + 70 semester marks (dissertation 150 + 50)"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Introduction to 'C' Programming", "Computer System Architecture", "Mathematical Foundation of Computer Science", "Communication Skills", "Media and Information Literacy Communication", "'C' Programming Lab", "Computer System Architecture Lab"], "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Introduction to Data Structures", "Data communication and Computer Networks Basics", "Fundamental Concepts of Operating Systems", "Elementary Physics", "Data Structures Lab", "Unix/Linux Lab", "Environmental Sciences (non-credit)"], "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Introduction to Object Oriented Programming", "Introduction to Database Management System", "Discrete Structures", "Introduction to Wireless Communication (programme elective)", "Cyber Security", "'C++' Programming Lab", "Database Management System Lab"], "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Fundamentals of Probability and Statistics", "Introduction to Artificial Intelligence", "Introduction to Data Science using Python", "Internet and Web Technology", "Organizational Behaviour (open elective)", "Artificial Intelligence Lab", "Data Science using Python Lab", "Internet and Web Technology Lab"], "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Fundamentals of Software Engineering", "Introduction to Cloud Computing (programme elective)", "Introduction to Java Programming", "Digital Marketing and E-Commerce (open elective)", "Machine Learning", "Software Engineering Lab", "Java Programming Lab", "Machine Learning Lab"], "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Industrial Project and Dissertation", "Data Science Essentials using R", "Deep Learning", "Big Data Analytics", "Data Science using R Lab"], "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf", "accessed": "2026-12-02" }
+  ],
+  "learning": [],
+  "examMode": { "value": "Proctored online examinations through the LMS on the Qurio portal; portal open 8.30 a.m. to 8.30 p.m., three hours per exam, at the student's convenience", "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf", "accessed": "2026-12-02" },
+  "careerSupport": [],
+  "otherClaims": [
+    { "claim": "Learners may switch between ODL and Online mode in the same programme (notice F.No. CDOE/ODL-OL/2025/112, 3 Oct 2025), within 30 days of admission closing; no extra fee; later switches need VC approval and Rs. 1500 fee", "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf", "accessed": "2026-12-02" },
+    { "claim": "Backlog papers re-appeared in the next exam at Rs. 500 per paper", "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf", "accessed": "2026-12-02" },
+    { "claim": "jamiahamdardonline.ac.in/programs lists 'Bachelor of Computer Applications (BCA) - Online and ODL modes' under UGC-DEB approved programmes", "source": "https://www.jamiahamdardonline.ac.in/programs", "accessed": "2026-12-02" }
+  ],
+  "deb": {
+    "rows": [
+      { "sr": "12302", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" },
+      { "sr": "13751", "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" },
+      { "sr": "3390", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" },
+      { "sr": "4297", "year": "2025-26", "session": "", "mode": "Open and Distance Learning (ODL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Jamia Hamdard, Deemed University"
+  },
+  "conflictsWithOurSite": [
+    { "field": "fee", "siteNow": "lib/data.ts:8232 '₹45K – ₹108K' (same string as graphic-era-university-online :8621: placeholder pattern)", "official": "₹16,500 per semester (admission ₹500 one-time and exam ₹2,000 included); no programme total", "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf" },
+    { "field": "specs", "siteNow": "lib/data.ts:8231 ['Data Science','Web Development','Cloud Computing','Cybersecurity','AI & ML','Mobile Development'] (identical to Graphic Era :8620)", "official": "no specialisation; single BCA structure", "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf" },
+    { "field": "eligibility (top-level)", "siteNow": "lib/data.ts:8203 \"Bachelor's Degree in any Discipline\"", "official": "10+2 in any discipline", "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf" },
+    { "field": "internshipType", "siteNow": "lib/data.ts:8237 'Project-based'", "official": "Industrial Project and Dissertation, Sem 6, 8 credits", "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf" },
+    { "field": "topCompanies", "siteNow": "lib/data.ts:8236 TCS, Wipro, HCL, Infosys, Tech Mahindra", "official": "no employer named", "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf" }
+  ],
+  "questions": [
+    "Jamia Hamdard BCA: official fee is ₹16,500 per semester with no total; our '₹45K-₹108K' and 6 specs are a placeholder clone shared with Graphic Era. Replace with the per-semester figure (Q85 template) and drop the specs? Prospectus p.21: https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+  ]
+}

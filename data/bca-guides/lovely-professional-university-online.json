@@ -1,0 +1,212 @@
+{
+  "id": "lovely-professional-university-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/lovely-professional-university-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "LPU's online BCA lasts three years over six semesters, and the university's programme data gives it 124 credits. No specialisation is named. The core covers programming, databases, networks, operating systems and web programming, and elective slots (generic, discipline-specific and skill enhancement) begin in semester 3.",
+      "sources": [
+        "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+      ]
+    },
+    "structure": {
+      "text": "Every term combines core subjects with elective slots. Terms 5 and 6 offer a field project and a term paper, and you can replace either one with courses from the generic elective basket.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+        },
+        {
+          "label": "Credits",
+          "value": "124",
+          "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+        },
+        {
+          "label": "Project",
+          "value": "Field Project in term 5 and Term Paper in term 6, each with a generic elective option instead",
+          "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+        },
+        {
+          "label": "Exam mode",
+          "value": "Online proctored end-term exams through the LMS",
+          "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+        }
+      ],
+      "sources": [
+        "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Fundamentals of Information Technology",
+          "Programming Methodology",
+          "Discrete Structures",
+          "English Communication Skills",
+          "Environmental Sciences"
+        ],
+        "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Object Oriented Programming",
+          "Database Management Systems",
+          "Computer Networks",
+          "Computer System Architecture",
+          "Advanced English Communication Skills"
+        ],
+        "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Data Structures",
+          "Operating System",
+          "Generic Elective I",
+          "Fundamentals of Web Programming"
+        ],
+        "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Software Engineering",
+          "Artificial Intelligence",
+          "Discipline Specific Elective I",
+          "Skill Enhancement Course I",
+          "Generic Elective II"
+        ],
+        "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Discipline Specific Elective II",
+          "Field Project OR 2 courses from GE basket",
+          "Discipline Specific Elective III",
+          "Skill Enhancement Course II",
+          "Generic Elective III"
+        ],
+        "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Discipline Specific Elective IV",
+          "Skill Enhancement Course III",
+          "Skill Enhancement Course IV",
+          "Generic Elective IV",
+          "Term Paper OR 1 course from GE basket 3"
+        ],
+        "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+      }
+    ],
+    "learning": {
+      "text": "Faculty give live lectures at weekends, and recorded video lectures sit on the LMS.",
+      "items": [
+        {
+          "text": "Live lectures by faculty on weekends, plus recorded video lectures.",
+          "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+        },
+        {
+          "text": "Master classes by industry experts.",
+          "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+        },
+        {
+          "text": "An LMS with a mobile app. The university suggests 8 to 10 hours of study a week.",
+          "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+        },
+        {
+          "text": "Access to LinkedIn Learning.",
+          "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+        },
+        {
+          "text": "Tools taught include Python, PHP, Linux, Java, SQL and Bootstrap.",
+          "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "Class 12 (10+2) in any stream, or an equivalent. The university prints no minimum percentage and no maths requirement.",
+      "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+    },
+    "examMode": {
+      "value": "Online proctored end-term exams through the LPU Online LMS",
+      "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your Class 12 was in arts or commerce. Any stream is accepted.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You have a weekday job and can manage 8 to 10 hours a week, weekend live lectures included.",
+          "basis": "learning"
+        },
+        {
+          "text": "You like assembling your own set of electives instead of following one fixed track.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You were hoping for a named track like data science. LPU lists none for this programme.",
+          "basis": "structure"
+        },
+        {
+          "text": "You would prefer centre-based exams. End-term exams are online and proctored.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "A BCA can take you into entry-level software, web, database or IT roles, and on to an MCA if you want a master's.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Database administrator",
+        "IT support analyst"
+      ],
+      "support": [
+        {
+          "text": "Placement assistance, career support and virtual placement drives.",
+          "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+        }
+      ],
+      "sources": [
+        "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the LPU online BCA without maths?",
+        "a": "Yes, as far as the printed rules go. You need Class 12 in any stream or an equivalent, with no maths requirement and no minimum percentage.",
+        "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+      },
+      {
+        "q": "Does the LPU online BCA have specialisations?",
+        "a": "None are named in the university's programme data. From semester 3 you fill generic, discipline-specific and skill enhancement elective slots instead.",
+        "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+      },
+      {
+        "q": "How are LPU online BCA exams held?",
+        "a": "Online and proctored, through the LPU Online LMS.",
+        "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+      },
+      {
+        "q": "How many credits is the LPU online BCA?",
+        "a": "124 credits over six semesters, according to the university's programme data.",
+        "source": "https://www.lpuonline.com/bachelor-of-computer-application-course-online"
+      }
+    ]
+  }
+}

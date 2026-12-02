@@ -1,0 +1,78 @@
+{
+  "id": "srm-institute-science-technology-online",
+  "checkedOn": "2026-12-02",
+  "major": true,
+  "pageUrl": "https://degrees.srmonline.in/online-bca-srm",
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://degrees.srmonline.in/online-bca-srm", "why": "WebFetch returned 403; robots.txt allows the path; read through Agent Reach (reader proxy). No challenge or CAPTCHA bypassed. Brochure is behind a lead form, not read" }
+  ],
+  "fee": {
+    "printed": "The total tuition fee for the online BCA degree is ₹1,29,000. Examination Fee is not included in the Program Fee",
+    "variants": [
+      "₹21,500 per semester",
+      "₹43,000 per year"
+    ],
+    "source": "https://degrees.srmonline.in/online-bca-srm",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:7548 BCA.fees '₹1.50L total (₹25,000/sem)'; top-level feeMin 150000 at :7460. MAJOR: DO NOT CHANGE, list difference only",
+    "verdict": "DIFFERS"
+  },
+  "duration": { "value": "3 years, six semesters", "max": null, "source": "https://degrees.srmonline.in/online-bca-srm", "accessed": "2026-12-02" },
+  "eligibility": { "value": "Pass in 10+2 (incl. NIOS) with minimum 50%, or Diploma in Engineering (10+3 or 10+2+2) with 50% aggregate; mandatory subject: at least one of Mathematics, Business Mathematics, Statistics, Allied Mathematics. Foreign-educated: 12 years of schooling plus AIU equivalence certificate (diploma not accepted)", "mathsRequired": true, "minPercent": "50%", "source": "https://degrees.srmonline.in/online-bca-srm", "accessed": "2026-12-02" },
+  "specialisations": {
+    "list": ["Data Science"],
+    "general": false,
+    "note": "Only specialisation offered; DEB row is 'BCA (DATA SCIENCE)'. Sem 5-6 offer elective choices (see curriculum)",
+    "source": "https://degrees.srmonline.in/online-bca-srm",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": null,
+    "project": "Mini Project (Sem 5); Project Work (Sem 6)",
+    "internship": "Mandatory internship in Semester 3",
+    "source": "https://degrees.srmonline.in/online-bca-srm"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Business English", "Introduction to Data Science", "Programming for Problem Solving", "Data Analysis using Excel", "Discrete Mathematical Structures"], "source": "https://degrees.srmonline.in/online-bca-srm", "accessed": "2026-12-02" },
+    { "semester": 2, "subjects": ["Programming in Java", "Data Structures and Algorithms", "Database Systems", "Mathematical Foundation", "Introduction to Cloud Computing"], "source": "https://degrees.srmonline.in/online-bca-srm", "accessed": "2026-12-02" },
+    { "semester": 3, "subjects": ["Python Programming", "Exploratory Data Analysis", "Introduction to AI", "Statistics with R", "Internship"], "source": "https://degrees.srmonline.in/online-bca-srm", "accessed": "2026-12-02" },
+    { "semester": 4, "subjects": ["Programming for Analytics", "Data Visualization", "Machine Learning", "Data Pre-Processing Techniques", "Data Mining & Warehousing"], "source": "https://degrees.srmonline.in/online-bca-srm", "accessed": "2026-12-02" },
+    { "semester": 5, "subjects": ["Deep Learning", "NoSQL", "Natural Language Processing / Data Analytics / RPA - Developer Foundation (choice)", "Social Media & Text Analytics / Learning for AI / Intelligence (choice, as printed)", "Mini Project"], "source": "https://degrees.srmonline.in/online-bca-srm", "accessed": "2026-12-02" },
+    { "semester": 6, "subjects": ["Application Development on Cloud", "Design Thinking", "Fintech Primer / Innovation & Entrepreneurship (choice)", "Project Work"], "source": "https://degrees.srmonline.in/online-bca-srm", "accessed": "2026-12-02" }
+  ],
+  "learning": [
+    { "claim": "Live sessions with experts on weekends; pre-recorded lectures on weekdays; weekend doubt-clearing and practice on live datasets with a mentor", "source": "https://degrees.srmonline.in/online-bca-srm", "accessed": "2026-12-02" },
+    { "claim": "Delivered fully online through a digital learning platform with live sessions, self-paced resources, assessments and academic support", "source": "https://degrees.srmonline.in/online-bca-srm", "accessed": "2026-12-02" }
+  ],
+  "examMode": { "value": null, "source": null, "accessed": "2026-12-02" },
+  "careerSupport": [
+    { "claim": "Job-readiness training, industry-led sessions, job fairs and up to three personalised interview opportunities", "source": "https://degrees.srmonline.in/online-bca-srm", "accessed": "2026-12-02" },
+    { "claim": "Roles named: System Analyst, Web Application Developer, Software Testing Consultant, Junior Software Developer, entry-level IT Support", "source": "https://degrees.srmonline.in/online-bca-srm", "accessed": "2026-12-02" }
+  ],
+  "otherClaims": [
+    { "claim": "Page calls the BCA UGC-entitled and AICTE-approved; LIVE online", "source": "https://degrees.srmonline.in/online-bca-srm", "accessed": "2026-12-02" },
+    { "claim": "Admission: online application, online interview based on profile, then admission letter and admission fee. Application closes 2 Dec 2026", "source": "https://degrees.srmonline.in/online-bca-srm", "accessed": "2026-12-02" }
+  ],
+  "deb": {
+    "rows": [
+      { "sr": "6353", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS (DATA SCIENCE)" },
+      { "sr": "1210", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "BACHELOR OF COMPUTER APPLICATIONS (DATA SCIENCE)" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "SRM Institute of Science and Technology, Deemed University"
+  },
+  "conflictsWithOurSite": [
+    { "field": "fee (MAJOR: list only)", "siteNow": "lib/data.ts:7548 '₹1.50L total (₹25,000/sem)'; :7460 feeMin 150000", "official": "Total tuition ₹1,29,000 (exam fee extra); ₹21,500 per semester or ₹43,000 per year", "source": "https://degrees.srmonline.in/online-bca-srm" },
+    { "field": "specs", "siteNow": "lib/data.ts:7547 ['Data Science', 'Data Analytics']", "official": "Data Science only (Data Analytics is one Sem 5 elective option)", "source": "https://degrees.srmonline.in/online-bca-srm" },
+    { "field": "syllabus", "siteNow": "lib/data.ts:7556-7561 (Mathematical Foundations, Problem Solving using C, Digital Logic, OOP in C++, Mobile App Dev, Big Data...)", "official": "Different list (see curriculum); e.g. Sem 1 Business English, Intro to Data Science, Programming for Problem Solving, Data Analysis using Excel, Discrete Mathematical Structures", "source": "https://degrees.srmonline.in/online-bca-srm" },
+    { "field": "internshipType / capstone", "siteNow": "lib/data.ts:7553 'Mini Project (Sem 5) + Major Project (Sem 6)'; :7561 capstone 'Major Project (Semester 6)'", "official": "Internship (Sem 3, mandatory), Mini Project (Sem 5), Project Work (Sem 6)", "source": "https://degrees.srmonline.in/online-bca-srm" },
+    { "field": "eligibility (top-level)", "siteNow": "lib/data.ts:7463 'Graduation with minimum 50% aggregate marks'", "official": "10+2 with 50% and a maths-type subject, or engineering diploma with 50%", "source": "https://degrees.srmonline.in/online-bca-srm" },
+    { "field": "examMode", "siteNow": "lib/data.ts:7457 'Online'", "official": "not stated on the BCA page", "source": "https://degrees.srmonline.in/online-bca-srm" }
+  ],
+  "questions": [
+    "SRMIST BCA (major, fee is yours): page prints total tuition ₹1,29,000 (exam fee extra), ₹21,500/sem; our hub shows ₹1.50L (₹25,000/sem). Change? https://degrees.srmonline.in/online-bca-srm",
+    "SRMIST BCA: exam mode not stated on the BCA page; our site says Online. Confirm? https://degrees.srmonline.in/online-bca-srm"
+  ]
+}

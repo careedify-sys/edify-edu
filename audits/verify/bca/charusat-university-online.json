@@ -1,0 +1,188 @@
+{
+  "id": "charusat-university-online",
+  "checkedOn": "2026-12-02",
+  "major": false,
+  "pageUrl": "https://charusat.online/programs/bca.html",
+  "brochureUrl": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf",
+  "blocked": [],
+  "fee": {
+    "printed": "Annual Fee : 50,000 INR",
+    "variants": [],
+    "source": "https://charusat.online/programs/bca.html",
+    "accessed": "2026-12-02",
+    "siteNow": "lib/data.ts:4312 \"₹50K – ₹150K\"",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "3 years (6 semesters)",
+    "max": null,
+    "source": "https://charusat.online/programs/bca.html",
+    "accessed": "2026-12-02"
+  },
+  "eligibility": {
+    "value": "Passed 12th standard (or equivalent) in any stream with English as a subject; FAQ: 10+2 any stream incl. NIOS",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://charusat.online/programs/bca.html",
+    "accessed": "2026-12-02"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "Choice electives: Sem 1 Computer Essentials and IT / Business Organization and Principles of Management; Sem 3 Computer Oriented Management System / Computer Oriented Numerical Methods; Sem 4 Advanced Networking / AI Fundamentals; Sem 5 Introduction to Data Warehousing / Geographical Information System; Sem 6 Introduction to Data Science / Fundamentals of Digital Image Processing. SWAYAM courses may be included as electives",
+    "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf",
+    "accessed": "2026-12-02"
+  },
+  "structure": {
+    "semesters": 6,
+    "credits": 132,
+    "creditsNote": "Web page says 145; 2026-27 syllabus says 132",
+    "project": "Project Work (Sem 6)",
+    "internship": null,
+    "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Foundation of Programming",
+        "Fundamentals of Web Designing",
+        "Elective-I: Computer Essentials and Information Technology / Business Organization and Principles of Management",
+        "Digital Electronics",
+        "Mathematics for Computer Science",
+        "Environmental Sciences",
+        "Communicative English"
+      ],
+      "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Fundamentals of Object Oriented Programming",
+        "Database Fundamentals",
+        "Elective-II: Fundamentals of E-Commerce",
+        "Data Communications and Networks",
+        "Fundamentals of Accounting",
+        "Digital Marketing",
+        "Presentation Skills"
+      ],
+      "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Fundamentals of Data Structures and Algorithms",
+        "Fundamentals of Operating Systems",
+        "Computer Oriented Management System / Computer Oriented Numerical Methods (select one)",
+        "Life Management",
+        "University Elective-I: Human Computer Interactions"
+      ],
+      "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "System Analysis and Design",
+        "Programming the Internet",
+        "Open Source Technology",
+        "Advanced Networking / Artificial Intelligence (AI) Fundamentals (select one)",
+        "Social Media and Blog Writing",
+        "University Elective-II: Modern Application Development",
+        "Indian Knowledge System"
+      ],
+      "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 5,
+      "subjects": [
+        "Object Oriented Programming Using JAVA",
+        "Fundamentals of Visual Programming",
+        "Software Engineering",
+        "Python Programming",
+        "Introduction to Data Warehousing / Geographical Information System (select one)",
+        "Communication and Soft Skills"
+      ],
+      "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf",
+      "accessed": "2026-12-02"
+    },
+    {
+      "semester": 6,
+      "subjects": [
+        "Project Work",
+        "Introduction to Data Science / Fundamentals of Digital Image Processing (select one)",
+        "Mobile Application Development",
+        "Professional Communication, Soft Skills and Personality Development"
+      ],
+      "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Delivered through an LMS with recorded lectures, quizzes, assignments and case studies; no physical attendance required",
+      "source": "https://charusat.online/programs/bca.html",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "examMode": {
+    "value": "Online, proctored (MCQ and descriptive)",
+    "source": "https://charusat.online/programs/bca.html",
+    "accessed": "2026-12-02"
+  },
+  "careerSupport": [],
+  "otherClaims": [
+    {
+      "claim": "Online BCA degree valid for WES evaluation (FAQ)",
+      "source": "https://charusat.online/programs/bca.html",
+      "accessed": "2026-12-02"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "20",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      },
+      {
+        "sr": "2427",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)",
+        "programme": "BACHELOR OF COMPUTER APPLICATIONS"
+      }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": ""
+  },
+  "conflictsWithOurSite": [
+    {
+      "field": "fees",
+      "siteNow": "lib/data.ts:4312 \"₹50K – ₹150K\"",
+      "official": "Annual Fee 50,000 INR; no total printed",
+      "source": "https://charusat.online/programs/bca.html"
+    },
+    {
+      "field": "specs",
+      "siteNow": "lib/data.ts:4311 [\"General Management\"]",
+      "official": "None",
+      "source": "https://charusat.online/catalogs/Online%20BCA%20Syllabus%202026%E2%80%932027.pdf"
+    },
+    {
+      "field": "topCompanies",
+      "siteNow": "lib/data.ts:4316",
+      "official": "None named",
+      "source": "https://charusat.online/programs/bca.html"
+    }
+  ],
+  "questions": [
+    "CHARUSAT online BCA fee: the page prints only \"Annual Fee : 50,000 INR\" (https://charusat.online/programs/bca.html). Our hub shows \"₹50K – ₹150K\", a total we worked out. Show the annual figure instead?",
+    "CHARUSAT online BCA credits: the BCA page says 145 total credits but the 2026-27 syllabus it links says 132 (https://charusat.online/programs/bca.html). Which should a section quote, if any?"
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": "hindustan-institute-technology-online",
+  "checkedOn": "2026-12-02",
+  "verifySheet": "audits/verify/hindustan-institute-technology-online-online-bca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Hindustan's online BCA is 3 years long, in six semesters. Semesters 1 to 4 deal with C, data structures, web design, PHP, operating systems, networks and databases. The final year is where you choose a track (Database Management Systems, Data Analytics, or Multimedia and Animation), and semester 6 closes with Project Work.",
+      "sources": [
+        "https://code.hindustanuniv.ac.in/bca/"
+      ]
+    },
+    "structure": {
+      "text": "Below is the core list the university prints. Semesters 5 and 6 add five elective slots between them, which your chosen track fills.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "3 years",
+          "source": "https://code.hindustanuniv.ac.in/bca/"
+        },
+        {
+          "label": "Semesters",
+          "value": "6",
+          "source": "https://code.hindustanuniv.ac.in/bca/"
+        },
+        {
+          "label": "Credits per semester",
+          "value": "18, 17, 21, 18, 17 and 19, semester 1 to semester 6",
+          "source": "https://code.hindustanuniv.ac.in/bca/"
+        },
+        {
+          "label": "Project",
+          "value": "Project Work in semester 6",
+          "source": "https://code.hindustanuniv.ac.in/bca/"
+        },
+        {
+          "label": "Registration validity",
+          "value": "Up to 6 academic years",
+          "source": "https://code.hindustanuniv.ac.in/bca/"
+        },
+        {
+          "label": "Exam mode",
+          "value": "Online proctored end-semester exams, plus online assignments and quizzes",
+          "source": "https://code.hindustanuniv.ac.in/evaluation/"
+        }
+      ],
+      "sources": [
+        "https://code.hindustanuniv.ac.in/bca/"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "English I",
+          "Applied Mathematics",
+          "Computer Concepts & Problem Solving (practical integrated)",
+          "Introduction to Digital Logic Fundamentals",
+          "Programming in C (practical integrated)"
+        ],
+        "source": "https://code.hindustanuniv.ac.in/bca/"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "English II",
+          "Business Statistics",
+          "Data Structures (practical integrated)",
+          "Microprocessors",
+          "Introduction to Accounting"
+        ],
+        "source": "https://code.hindustanuniv.ac.in/bca/"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Web Designing (practical integrated)",
+          "PC Hardware & Networking",
+          "Software Engineering",
+          "Object Oriented Programming (practical integrated)",
+          "Computer Organization"
+        ],
+        "source": "https://code.hindustanuniv.ac.in/bca/"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Web Programming using PHP",
+          "Operating Systems (practical integrated)",
+          "Computer Networks",
+          "Database Management Systems (practical integrated)",
+          "Enterprise Resource Planning"
+        ],
+        "source": "https://code.hindustanuniv.ac.in/bca/"
+      },
+      {
+        "semester": 5,
+        "subjects": [
+          "Multimedia Systems (practical integrated)",
+          "Introduction to Java Programming (practical integrated)",
+          "Software Engineering",
+          "Introduction to Python Programming",
+          "Elective I",
+          "Elective II"
+        ],
+        "source": "https://code.hindustanuniv.ac.in/bca/"
+      },
+      {
+        "semester": 6,
+        "subjects": [
+          "Computer Graphics",
+          "Elective III",
+          "Elective IV",
+          "Elective V",
+          "Project Work"
+        ],
+        "source": "https://code.hindustanuniv.ac.in/bca/"
+      }
+    ],
+    "specialisations": [
+      {
+        "name": "Database Management Systems",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Its electives are Mobile Application Development, machine learning with R, data visualization, Hadoop Administration and Business Intelligence.",
+        "source": "https://code.hindustanuniv.ac.in/bca/"
+      },
+      {
+        "name": "Data Analytics",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Electives here are machine learning, R Programming, data visualization, Hadoop Administration and Big Data Analytics.",
+        "source": "https://code.hindustanuniv.ac.in/bca/"
+      },
+      {
+        "name": "Multimedia and Animation",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "A design-side track: sketching and drawing, graphic design, online ad design, and 2-D and 3D animation.",
+        "source": "https://code.hindustanuniv.ac.in/bca/"
+      }
+    ],
+    "eligibility": {
+      "text": "A pass in Class 12 (10+2) in any stream, Science, Commerce or Arts, with 50% or more. The university says the 50% is applied without rounding up, and it sets no maths requirement.",
+      "source": "https://code.hindustanuniv.ac.in/bca/"
+    },
+    "examMode": {
+      "value": "Online proctored end-semester exams, with online assignments and quizzes during the term",
+      "source": "https://code.hindustanuniv.ac.in/evaluation/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You took Commerce or Arts in Class 12 and have 50% or more.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want your final year to lean toward design and animation, not only code.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You are fine with online proctored end-semester exams and online assignments and quizzes during the term.",
+          "basis": "examMode"
+        }
+      ],
+      "skip": [
+        {
+          "text": "Your Class 12 score is 49.5% or close to it. The 50% floor is applied without rounding up.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You are after a cloud or cyber security track. The three on offer are databases, data analytics, and multimedia and animation.",
+          "basis": "specialisations"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Entry-level software, web and IT jobs are open to BCA graduates, and some go on to an MCA. Your final-year track decides which of the roles below you lean toward.",
+      "roles": [
+        "Web developer",
+        "Software developer",
+        "Database administrator",
+        "Data analyst",
+        "Multimedia designer"
+      ],
+      "sources": [
+        "https://code.hindustanuniv.ac.in/bca/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the Hindustan online BCA without maths in Class 12?",
+        "a": "Yes. Any Class 12 stream (Science, Commerce or Arts) is accepted with 50% or more, and the university does not round the 50% up.",
+        "source": "https://code.hindustanuniv.ac.in/bca/"
+      },
+      {
+        "q": "What specialisations does the Hindustan online BCA offer?",
+        "a": "Three: Database Management Systems, Data Analytics, and Multimedia and Animation. Your choice fills the elective slots in semesters 5 and 6.",
+        "source": "https://code.hindustanuniv.ac.in/bca/"
+      },
+      {
+        "q": "How long do I get to finish the Hindustan online BCA?",
+        "a": "The programme is 3 years, but your registration stays valid for 6 academic years.",
+        "source": "https://code.hindustanuniv.ac.in/bca/"
+      },
+      {
+        "q": "How are Hindustan online BCA exams held?",
+        "a": "End-semester exams are online and proctored. During the term you are assessed through online assignments and quizzes.",
+        "source": "https://code.hindustanuniv.ac.in/evaluation/"
+      }
+    ]
+  }
+}
