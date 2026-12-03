@@ -38,10 +38,9 @@ const PROGRAM_ELSEWHERE: Record<string, string[]> = {
     'You need a written placement guarantee with a minimum salary commitment',
     'You want a 1-year accelerated full-time MBA format',
   ],
-  MCA: [
-    'You want a core systems programming or VLSI role, needs B.Tech/M.Tech',
-    'You expect FAANG-tier product roles straight after graduation',
-  ],
+  // MCA pipeline QA F7 (3 Dec 2026): the VLSI and FAANG lines were opinion
+  // with no source. MCA prints no "look elsewhere" box; other programmes keep theirs.
+  MCA: [],
   BBA: [
     'You want a full-time campus experience with hostel and placements at top MNCs',
     'You are interested in engineering: consider B.Tech instead',
@@ -79,6 +78,7 @@ export default function HonestVerdict({ u, program, cleanName }: Props) {
           </ul>
         </div>
 
+        {elsewhere.length > 0 && (
         <div className="p-4 rounded-lg bg-slate-50 border border-slate-200">
           <h3 className="text-sm font-bold text-slate-700 mb-3 flex items-center gap-1.5">
             <XCircle size={14} className="text-slate-400" />
@@ -93,6 +93,7 @@ export default function HonestVerdict({ u, program, cleanName }: Props) {
             ))}
           </ul>
         </div>
+        )}
       </div>
     </section>
   )

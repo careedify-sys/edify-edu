@@ -86,7 +86,8 @@ function findSpecKey(progData: Record<string, any>, specSlug: string): string | 
 export function getSyllabus(
   uniId: string,
   program: string,
-  spec?: string
+  spec?: string,
+  opts?: { legacy?: boolean }
 ): SyllabusData | null {
   const manifest = syllabusManifest as Record<string, Record<string, any>>
   const uniData  = manifest[uniId]
@@ -125,7 +126,10 @@ export function getSyllabus(
   // ── Fallback to legacy MASTER_SYLLABUS (content.ts) ─────────────────────────
   // Keys are like 'amity-university-online||MBA'
   const programUpper = program.toUpperCase()
-  const master = getMasterSyllabus(uniId, programUpper)
+  // MCA fact fixes 2026-12-03 (M11): callers pass { legacy: false } to skip the
+  // unsourced MASTER_SYLLABUS row (UniSpecBody does this for MCA where a
+  // sourced guide syllabus exists or the sheet shows the row wrong).
+  const master = opts?.legacy === false ? null : getMasterSyllabus(uniId, programUpper)
   // BCA (P0, 2 Dec 2026): the legacy BCA rows store sem5/sem6 (this path only
   // copied sem56, so semesters 5 and 6 vanished), split "&amp;" into fake
   // subjects ("Object Oriented Concepts &amp | Programming - I"), and carry

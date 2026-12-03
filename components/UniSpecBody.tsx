@@ -289,11 +289,29 @@ function SpecChooseSection({
   )
 }
 
+// MCA fact fixes 2026-12-03 (M11): verify sheets audits/verify/{id}-online-mca-2026-12.md
+// row 6. Crescent: host down, row unverifiable. SPPU: portal lists no subjects.
+// GLA: no semester list published. Manav Rachna: two official versions differ.
+// MATS, Mody: official site blocked, nothing to check the row against.
+const MCA_LEGACY_SYLLABUS_OFF = new Set([
+  'bs-abdur-rahman-university-online',
+  'savitribai-phule-pune-university-online',
+  'gla-university-online',
+  'manav-rachna-online',
+  'mats-university-online',
+  'mody-university-online',
+])
+
 // ── Main component ───────────────────────────────────────────────────────────
 
 export default function UniSpecBody({ u, program, programSlug, spec, specSlug, pd, keywords }: Props) {
   const cleanName  = getShortUniversityName(u.name)
-  const syllabus   = getSyllabus(u.id, program, specSlug)
+  // MCA fact fixes 2026-12-03 (M11): the legacy lib/content.ts MCA syllabus rows
+  // carry no source. They are hidden where a sourced guide syllabus exists (the
+  // guide syllabus prints instead) and where the verify sheet shows the row
+  // unverifiable or wrong. MBA, BBA and BCA are unchanged.
+  const mcaLegacySyllabusOff = program === 'MCA' && (!!getMcaGuide(u.id)?.syllabus || MCA_LEGACY_SYLLABUS_OFF.has(u.id))
+  const syllabus   = getSyllabus(u.id, program, specSlug, mcaLegacySyllabusOff ? { legacy: false } : undefined)
   const peers      = getPeerUniversities(program, u.id, 3)
   const coupon     = COUPONS.find(c => c.universityId === u.id && (c.program === program || c.program === 'All')) || null
   // [BCA page rules] P0 2 Dec 2026: BCA spec pages read only the BCA-safe subset
@@ -573,7 +591,8 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                   )}
 
                   {/* §3A Our video review (lib/videos.ts) */}
-                  <UniversityVideo ids={[u.id]} pageUrl={`https://edifyedu.in/universities/${u.id}/${programSlug}/${specSlug}`} />
+                  {/* MCA fact fixes 2026-12-03: the review videos are MBA reviews; none on MCA. */}
+                  {program !== 'MCA' && <UniversityVideo ids={[u.id]} pageUrl={`https://edifyedu.in/universities/${u.id}/${programSlug}/${specSlug}`} />}
 
                   {/* §4 Syllabus */}
                   {specJson.sections.syllabus && (
@@ -724,7 +743,8 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                   <ProgrammeModeNotice uniId={u.id} program={program} />
                   {/* [BCA guide slot] this spec's guide entry follows About. */}
                   {withMca(withBca(<SectionAbout u={u} program={program} pd={pd} cleanName={cleanName} spec={spec} />, ['specEntry']), ['specEntry'])}
-                  <UniversityVideo ids={[u.id]} pageUrl={`https://edifyedu.in/universities/${u.id}/${programSlug}/${specSlug}`} />
+                  {/* MCA fact fixes 2026-12-03: the review videos are MBA reviews; none on MCA. */}
+                  {program !== 'MCA' && <UniversityVideo ids={[u.id]} pageUrl={`https://edifyedu.in/universities/${u.id}/${programSlug}/${specSlug}`} />}
                   <SectionWhoCanApply u={u} program={program} cleanName={cleanName} hideLists={isBca || isMca} />
                   {/* Suppressed for mode-unverified universities: both sections
                       assert online delivery. See lib/seo/should-index.ts. */}
@@ -743,7 +763,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                     <SectionSyllabus syllabus={syllabus} program={program} universityName={cleanName} />
                   ) : (
                     <RequestSyllabusCard uniId={u.id} uniName={cleanName} program={program} />
-                  ), ['structure']), ['structure'])}
+                  ), ['structure']), syllabus ? ['structure'] : ['structure', 'syllabus'])}
 
                   <FeeBreakdown u={u} pd={pd} program={program} cleanName={cleanName} spec={specSlug} />
 

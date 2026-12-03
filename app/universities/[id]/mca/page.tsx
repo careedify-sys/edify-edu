@@ -22,7 +22,7 @@ import UniProgramBody from '@/components/UniProgramBody'
 import { pageKeywords } from '@/lib/page-keywords'
 import { resolveProgramme } from '@/lib/seo/resolve-programme'
 import { naacSuffix, naacSegment, naacAccredited, naacPhrase } from '@/lib/seo/display-guards'
-import { shouldIndexUniversity, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
+import { shouldIndexUniversity, shouldIndexProgramme, unverifiedDescription, onlinePrefix } from '@/lib/seo/mode-unverified'
 import { formatUniversityDisplayName } from '@/lib/format'
 import { durationYears as parseDurationYears } from '@/lib/seo/duration'
 import { bodyDebBasis } from '@/lib/seo/deb-basis'
@@ -79,16 +79,21 @@ export async function generateMetadata(
   // head. They won on 52 hubs, printed unsourced "Rs. NNK total" fees (Parul
   // 4x below the body) and bypassed the fee gates. The code-built description
   // and keywords below follow the body. The title never read them.
+  // MCA pipeline QA F4 (3 Dec 2026): "1+ specialisations" read wrong on
+  // single-spec hubs. Exact count, singular or plural, no "+".
+  const specPhrase = specCount === 1 ? '1 specialisation' : `${specCount} specialisations`
   const baseDescription = clampDescription((feeTok
-    ? `${titleName} ${onlinePrefix(u.id)}MCA ${year}: ${feeTok} fees${specCount > 0 ? `, ${specCount}+ specialisations` : ''}${naacSegment(u.naac)}${nirfStr}. ${debTail} Check syllabus and eligibility free.`
-    : `${titleName} ${onlinePrefix(u.id)}MCA ${year}${specCount > 0 ? `: ${specCount}+ specialisations` : ''}${naacSegment(u.naac)}${nirfStr}.${bodyPrintsFee ? '' : ' Fee on request from our counsellor.'} ${debTail}`))
+    ? `${titleName} ${onlinePrefix(u.id)}MCA ${year}: ${feeTok} fees${specCount > 0 ? `, ${specPhrase}` : ''}${naacSegment(u.naac)}${nirfStr}. ${debTail} Check syllabus and eligibility free.`
+    : `${titleName} ${onlinePrefix(u.id)}MCA ${year}${specCount > 0 ? `: ${specPhrase}` : ''}${naacSegment(u.naac)}${nirfStr}.${bodyPrintsFee ? '' : ' Fee on request from our counsellor.'} ${debTail}`))
 
+  // QA F4: u.name often ends in "Online", which doubled the word.
+  const kwName = u.name.replace(/\s+online$/i, '')
   const dynamicKw = [
-    `${u.name} online MCA fees`,
-    `${u.name} online MCA syllabus`,
-    `${u.name} online MCA placements`,
-    `${u.name} online MCA reviews`,
-    `${u.name} online MCA admission ${year}`,
+    `${kwName} online MCA fees`,
+    `${kwName} online MCA syllabus`,
+    `${kwName} online MCA placements`,
+    `${kwName} online MCA reviews`,
+    `${kwName} online MCA admission ${year}`,
     `${u.abbr} online MCA`,
   ].join(', ')
 
@@ -126,12 +131,12 @@ function MCAProgramSchema({
     '@context': 'https://schema.org',
     '@type': 'EducationalOccupationalProgram',
     name: `${formatUniversityDisplayName(u.name)} ${onlinePrefix(u.id)}MCA`,
-    description: `UGC-DEB approved ${onlinePrefix(u.id)}MCA from ${u.name}.${naacAccredited(u.naac)} ${pd.specs?.length || 0}+ specialisations${getProgramSchemaFeeFragment(u, 'MCA')}.`,
+    description: `UGC-DEB approved ${onlinePrefix(u.id)}MCA from ${u.name}.${naacAccredited(u.naac)}${pd.specs?.length ? ` ${pd.specs.length} specialisation${pd.specs.length === 1 ? '' : 's'}` : ''}${getProgramSchemaFeeFragment(u, 'MCA')}.`,
     url: pageUrl,
     provider: {
       '@type': 'CollegeOrUniversity',
       name: u.name,
-      sameAs: `${baseUrl}/universities/${u.id}`,
+      url: `${baseUrl}/universities/${u.id}`,
     },
     educationalProgramMode: 'Online',
     timeToComplete: `P${durationYears}Y`,
@@ -147,12 +152,17 @@ function MCAProgramSchema({
   // BreadcrumbList blocks (hub template audit 2026-12-02, P1-2).
 
 
+  // MCA fact fixes 2026-12-03, as BCA: the schema says "UGC-DEB approved" and
+  // educationalProgramMode 'Online', so a gated MCA emits no programme schema.
+  const emitProgram = shouldIndexProgramme(u.id, 'MCA')
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(programSchema) }}
-      />
+      {emitProgram && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(programSchema) }}
+        />
+      )}
     </>
   )
 }

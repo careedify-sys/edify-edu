@@ -210,7 +210,7 @@ export default function McaGuideSections({ guide: g, parts, cleanName, specLinks
             return specEntry && spec ? (
               <section key={part} className={HUB_SECTION} id="mca-guide-spec">
                 <h2 className={HUB_H2} style={H2_STYLE}>{spec} in the {cleanName} MCA</h2>
-                {specEntry.text ? <p className={P}>{specEntry.text}</p> : <p className={P}>The university lists {specEntry.name} as a MCA specialisation.</p>}
+                {specEntry.text ? <p className={P}>{specEntry.text}</p> : <p className={P}>The university lists {specEntry.name} as an MCA specialisation.</p>}
                 <SourcesNote checkedOnText={date} domains={[sourceDomain(specEntry.source)].filter((d): d is string => !!d)} className={NOTE} />
               </section>
             ) : null

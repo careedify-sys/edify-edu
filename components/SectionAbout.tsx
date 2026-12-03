@@ -161,7 +161,8 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
               <p>
                 {u.naac ? (naacDatedGrade(u.id, u.naac) ? `The university was graded NAAC ${naacDatedGrade(u.id, u.naac)}` : `The university holds NAAC ${u.naac} accreditation`) : debGap ? 'The university has no NAAC grade on record here' : 'The university is UGC-DEB entitled for online delivery'}
                 {(() => { const r = formatRank(u, preferForProgram(program)); return r.rank !== null ? `${u.naac && naacDatedGrade(u.id, u.naac) ? '. It holds' : ' and'} a ${r.label} rank` : '' })()}.
-                {u.psuEligible ? ' The degree is also eligible for PSU recruitment portals.' : ''}
+                {/* MCA pipeline QA F7 (3 Dec 2026): the PSU line has no source on MCA pages. */}
+                {u.psuEligible && program !== 'MCA' ? ' The degree is also eligible for PSU recruitment portals.' : ''}
               </p>
             ) : (
               <p>

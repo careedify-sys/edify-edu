@@ -21,7 +21,7 @@ function getMBAFlags(cleanName: string): string[] {
 
 function getMCAFlags(cleanName: string): string[] {
   return [
-    `An online MCA from ${cleanName} alone will not land you a product role at FAANG-tier tech companies. These roles require a strong portfolio, consistent DSA performance, and open-source contributions alongside the degree.`,
+    // MCA pipeline QA F7 (3 Dec 2026): the FAANG-tier flag was opinion with no source; removed.
     `Placement assistance is not a placement guarantee. Ask ${cleanName} in writing which career services it offers online learners. Final placement depends on your technical skills, project work, and interview readiness.`,
     `Online MCA lab work intensity is lower than an on-campus program. Self-discipline to build projects, contribute to GitHub, and do mock coding interviews is essential to bridge this gap.`,
     `An online MCA is not a direct substitute for a B.Tech in Computer Science for core software engineering roles at top product firms. It works best as a career accelerator for working professionals or a lateral entry into IT from other fields.`,

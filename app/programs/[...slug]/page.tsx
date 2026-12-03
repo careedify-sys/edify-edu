@@ -401,7 +401,7 @@ export default async function CatchAllProgramPage(
     // providers are the universities listed on this page.
     provider: hubIds
       ? (activeSpec ? universities.filter(u => u.programDetails[program]?.specs?.some(s => getSpecName(s) === activeSpec)) : universities)
-          .map(u => ({ '@type': 'CollegeOrUniversity', name: formatUniversityDisplayName(u.name), sameAs: `https://edifyedu.in/universities/${u.id}` }))
+          .map(u => ({ '@type': 'CollegeOrUniversity', name: formatUniversityDisplayName(u.name), url: `https://edifyedu.in/universities/${u.id}` }))
       : { '@type': 'Organization', name: 'edifyedu.in', sameAs: 'https://edifyedu.in' },
     educationalLevel: program.startsWith('M') ? 'Postgraduate' : 'Undergraduate',
     // Price range from getDisplayFee only. The raw feeMin/feeMax above are
