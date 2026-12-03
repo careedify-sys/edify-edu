@@ -326,6 +326,15 @@ const DRIFT_PAIRS: ReadonlySet<string> = new Set([
   'chhatrapati-shahu-ji-maharaj-university-online|bca',
   'vtu-online|bca',
   'karnataka-state-open-university-online|bca',
+  // MCA fact fixes (2026-12-03, decisions M2 and M8): no official online MCA fee,
+  // or two official figures that conflict, so the figure we held must not print on
+  // MCA pages. Sheets: audits/verify/{id}-online-mca-2026-12.md. ignou-online|mca
+  // above already covers IGNOU (₹12,700 vs ₹13,000 per semester).
+  'ganpat-university-online|mca',
+  'jamia-hamdard-online|mca',
+  'savitribai-phule-pune-university-online|mca',
+  'assam-down-town-university-online|mca',
+  'shobhit-university-online|mca',
 ])
 
 type BreakdownKey = 'mba' | 'bba' | 'mca' | 'bca' | 'mcom' | 'bcom' | 'ba' | 'ma' | 'msc' | 'bsc'
@@ -461,6 +470,7 @@ export function getFeeExtras(u: University, program: Program): { label: string; 
   if (program === 'MBA') return u.feeExtras?.mba ?? []
   if (program === 'BBA') return u.feeExtras?.bba ?? []
   if (program === 'BCA') return u.feeExtras?.bca ?? []
+  if (program === 'MCA') return u.feeExtras?.mca ?? []
   return []
 }
 

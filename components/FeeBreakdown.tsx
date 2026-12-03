@@ -60,8 +60,12 @@ export const NO_UNSOURCED_BCA_FEE_COMPONENTS = new Set([
 ])
 
 /** True when the generic lender and study-material lines must not print for this programme. */
+// MCA fact fixes (2026-12-03, decisions M5, inventory L14): no MCA verify sheet
+// names a lending partner or says study material is included, for any
+// university, so the two template lines never print on an MCA page. Scoped to
+// MCA so every other programme's page is unchanged.
 export function noUnsourcedFeeComponents(id: string, program: string): boolean {
-  return NO_UNSOURCED_FEE_COMPONENTS.has(id) || (program === 'BCA' && NO_UNSOURCED_BCA_FEE_COMPONENTS.has(id))
+  return NO_UNSOURCED_FEE_COMPONENTS.has(id) || (program === 'BCA' && NO_UNSOURCED_BCA_FEE_COMPONENTS.has(id)) || program === 'MCA'
 }
 
 /**

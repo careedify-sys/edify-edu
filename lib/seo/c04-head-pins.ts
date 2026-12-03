@@ -14,6 +14,7 @@ export interface HeadPin { title?: string; description?: string }
 
 // BCA fact fixes (2026-12-02): same mechanism, separate list.
 import { BCA_FACTFIX_HEAD_PINS } from './bca-factfix-head-pins'
+import { MCA_FACTFIX_HEAD_PINS } from './mca-factfix-head-pins'
 
 export const C04_HEAD_PINS: Readonly<Record<string, HeadPin>> = {
   "/universities/arka-jain-university-online": {
@@ -59,7 +60,7 @@ export const C04_HEAD_PINS: Readonly<Record<string, HeadPin>> = {
 // openGraph/twitter copies of both. title is set as absolute so the root
 // layout template cannot alter the pinned string.
 export function applyHeadPin<T extends Record<string, any>>(path: string, meta: T): T {
-  const pin = C04_HEAD_PINS[path] ?? BCA_FACTFIX_HEAD_PINS[path]
+  const pin = C04_HEAD_PINS[path] ?? BCA_FACTFIX_HEAD_PINS[path] ?? MCA_FACTFIX_HEAD_PINS[path]
   if (!pin) return meta
   const out: Record<string, any> = { ...meta }
   if (pin.title) {

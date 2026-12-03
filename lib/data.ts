@@ -114,7 +114,7 @@ export interface University {
    * verify sheet. Printed as their own rows and never added into a total
    * (B3 batch 2, 2026-11-18).
    */
-  feeExtras?: { mba?: { label: string; amount: number; per?: string }[]; bba?: { label: string; amount: number; per?: string }[]; bca?: { label: string; amount: number; per?: string }[]; source: string; checkedOn: string }
+  feeExtras?: { mba?: { label: string; amount: number; per?: string }[]; bba?: { label: string; amount: number; per?: string }[]; bca?: { label: string; amount: number; per?: string }[]; mca?: { label: string; amount: number; per?: string }[]; source: string; checkedOn: string }
   nirfCategory?: string    // e.g. "Management"
   /**
    * Internal and end-semester weighting as the university publishes it, or
@@ -498,7 +498,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         internshipType: 'Industry project and virtual internship',
         careerOutcome: 'UGC DEB approved MBA from JAIN (Deemed-to-be University), recognised for corporate hiring.'},
       'MCA': {
-        specs: ['Artificial Intelligence and Machine Learning', 'Cybersecurity', 'Data Science', 'Internet of Things (IoT)', 'Full Stack Development', 'Cloud Computing', 'General', 'Blockchain Technology'],
+        // MCA fact fixes 2026-12-03 (M4): IoT, Full Stack Development and Blockchain Technology
+        // are not JAIN MCA electives. General stays (standing site rule).
+        specs: ['Artificial Intelligence and Machine Learning', 'Cybersecurity', 'Data Science', 'Cloud Computing', 'General'],
         // Verified 2026-10-06 on onlinejain.com/online-mca. Priced per elective:
         // Rs 1,30,000 for Computer Science and Information Technology, Rs 1,60,000
         // for the six others. '₹1.6L' printed the top tier as the whole price.
@@ -792,7 +794,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         internshipType: 'Industry project and virtual internship',
         careerOutcome: 'UGC DEB approved MBA from Lovely Professional University (LPU), recognised for corporate hiring.'},
       'MCA': {
-        specs: ['AR/VR (Game Development)', 'Machine Learning & AI', 'Data Science', 'Cybersecurity', 'Full Stack Web Development', 'Cloud Computing'],
+        // MCA fact fixes 2026-12-03 (M4): Cloud Computing is a semester-2 core course, not a specialisation.
+        specs: ['AR/VR (Game Development)', 'Machine Learning & AI', 'Data Science', 'Cybersecurity', 'Full Stack Web Development'],
         fees: '₹1,17,440–₹1,30,000',
         duration: '2 Yrs',
         roles: ['Software Developer', 'Web Developer', 'Data Analyst', 'System Analyst', 'Software Engineer'],
@@ -929,7 +932,11 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved MBA from Dayananda Sagar University, recognised for corporate hiring.',
       },
       'MCA': {
-        specs: ['Artificial Intelligence & Machine Learning', 'Data Science', 'Cybersecurity', 'Internet of Things (IoT)', 'Cloud Computing', 'Full Stack Development', 'Blockchain Technology', 'Business Analytics', 'Data Engineering', 'DevOps', 'Digital Marketing Technology', 'Game Development', 'UI/UX Design', 'General'],
+        // MCA fact fixes 2026-12-03 (decisions M4): Cybersecurity, Full Stack Development,
+        // Data Engineering, DevOps, Digital Marketing Technology, Game Development and
+        // UI/UX Design removed; DSU's MCA page does not offer them
+        // (audits/verify/dayananda-sagar-university-online-online-mca-2026-12.md).
+        specs: ['Artificial Intelligence & Machine Learning', 'Data Science', 'Internet of Things (IoT)', 'Cloud Computing', 'Blockchain Technology', 'Business Analytics', 'General'],
         fees: '₹1.3L',
         duration: '2 Yrs',
         roles: ['Software Developer', 'Web Developer', 'Data Analyst', 'System Analyst', 'Software Engineer'],
@@ -1094,7 +1101,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         internshipType: 'Industry project and virtual internship',
         careerOutcome: 'UGC DEB approved MBA from University of Petroleum & Energy Studies (UPES), recognised for corporate hiring.'},
       'MCA': {
-        specs: ['Artificial Intelligence & Machine Learning', 'Cybersecurity', 'Data Science'],
+        // MCA fact fixes 2026-12-03 (M4): official track name, URL kept.
+        specs: ['Artificial Intelligence & Machine Learning', { slug: 'cybersecurity', name: 'Cyber Security and Forensics' }, 'Data Science'],
         fees: 'Not published',
         duration: '2 Yrs',
         roles: ['Software Developer', 'Web Developer', 'Data Analyst', 'System Analyst', 'Software Engineer'],
@@ -1576,7 +1584,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved MBA from Shoolini University, recognised for corporate hiring.',
       },
       'MCA': {
-        specs: ['Artificial Intelligence & Machine Learning', 'Cybersecurity', 'Data Science'],
+        // MCA fact fixes 2026-12-03 (M4): Shoolini's MCA page offers no Cybersecurity track.
+        specs: ['Artificial Intelligence & Machine Learning', 'Data Science'],
         fees: '₹1.3L',
         duration: '2 Yrs',
         roles: ['Software Developer', 'Web Developer', 'Data Analyst', 'System Analyst', 'Software Engineer'],
@@ -2434,7 +2443,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         internshipType: 'Industry project and virtual internship',
         careerOutcome: 'UGC DEB approved MBA from Sharda University (Sharda Online), recognised for corporate hiring.'},
       'MCA': {
-        specs: ['Artificial Intelligence & Machine Learning', 'Cybersecurity', 'Data Science'],
+        // MCA fact fixes 2026-12-03 (M4): official track names, URLs kept.
+        specs: [{ slug: 'artificial-intelligence-machine-learning', name: 'AI & Generative AI' }, 'Cybersecurity', { slug: 'data-science', name: 'Data Science & Big Data' }],
         fees: '₹1.2L',
         duration: '2 Yrs',
         roles: ['Software Developer', 'Web Developer', 'Data Analyst', 'System Analyst', 'Software Engineer'],
@@ -2534,7 +2544,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved MBA from Vignan\'s Foundation for Science, Technology & Research, recognised for corporate hiring.',
       },
       'MCA': {
-        specs: ['Artificial Intelligence & Machine Learning', 'Data Science'],
+        // MCA fact fixes 2026-12-03 (M4): AI & ML is an add-on certification, not an elective.
+        specs: ['Data Science'],
         fees: '₹90K',
         duration: '2 Yrs',
         roles: ['Software Developer', 'Web Developer', 'Data Analyst', 'System Analyst', 'Software Engineer'],
@@ -2820,7 +2831,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved MBA from Manipal Academy of Higher Education (MAHE), recognised for corporate hiring.',
       },
       'MCA': {
-        specs: ['Artificial Intelligence and Machine Learning', 'Cybersecurity', 'Data Science', 'General'],
+        // MCA fact fixes 2026-12-03 (M4): MAHE's MCA has no Data Science specialisation.
+        specs: ['Artificial Intelligence and Machine Learning', 'Cybersecurity', 'General'],
         fees: '₹2.2L',
         duration: '2 Yrs',
         roles: ['Software Developer', 'Web Developer', 'Data Analyst', 'System Analyst', 'Software Engineer'],
@@ -3559,7 +3571,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeBreakdown: { bca: { list: 39000, modes: [{ amount: 39000, label: 'per year' }, { amount: 19500, label: 'per semester' }], source: 'https://code.hindustanuniv.ac.in/bca/, read 2026-12-02' } },
+    feeExtras: { mca: [{ label: 'Examination fee', amount: 3000, per: 'a year' }], source: 'https://code.hindustanuniv.ac.in/mca/, read 2026-12-03', checkedOn: '2026-12-03' },
+    feeBreakdown: { mca: { list: 50000, modes: [{ amount: 50000, label: 'per year' }, { amount: 25000, label: 'per semester' }], source: 'https://code.hindustanuniv.ac.in/mca/, read 2026-12-03' }, bca: { list: 39000, modes: [{ amount: 39000, label: 'per year' }, { amount: 19500, label: 'per semester' }], source: 'https://code.hindustanuniv.ac.in/bca/, read 2026-12-02' } },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -3626,7 +3639,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeBreakdown: { bca: { list: 147200, listLabel: 'total fees', source: 'https://www.ggu.ac.in/cdoe-programs and July 2025 admission brochure, read 2026-12-02' } },
+    feeBreakdown: { mca: { list: 34700, modes: [{ amount: 34700, label: 'per semester, Semester 1, ₹1,000 registration included' }, { amount: 30500, label: 'per semester, Semester 2' }, { amount: 31500, label: 'per semester, Semester 3' }, { amount: 30500, label: 'per semester, Semester 4' }], source: 'https://www.ggu.ac.in/cdoe-programs (MCA card) and July 2025 admission brochure, read 2026-12-03; the two printed totals conflict, so no total' }, bca: { list: 147200, listLabel: 'total fees', source: 'https://www.ggu.ac.in/cdoe-programs and July 2025 admission brochure, read 2026-12-02' } },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -3716,7 +3729,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeBreakdown: { bca: { list: 7500, modes: [{ amount: 7500, label: 'per semester' }], source: 'https://baouonline.edu.in/index.php/fees-structure, read 2026-12-02' } },
+    feeBreakdown: { mca: { list: 12500, modes: [{ amount: 12500, label: 'per semester' }], source: 'https://baouonline.edu.in/index.php/fees-structure, read 2026-12-03' }, bca: { list: 7500, modes: [{ amount: 7500, label: 'per semester' }], source: 'https://baouonline.edu.in/index.php/fees-structure, read 2026-12-02' } },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -4030,7 +4043,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeBreakdown: { bca: { list: 52875, listLabel: 'programme fee, whole programme', source: 'https://www.uni-mysore.in/online-bca-degree-program and BCA prospectus, read 2026-12-02' } },
+    feeBreakdown: { mca: { list: 72625, listLabel: 'programme fee, whole programme', source: 'https://www.uni-mysore.in/online-mca-degree-program, read 2026-12-03' }, bca: { list: 52875, listLabel: 'programme fee, whole programme', source: 'https://www.uni-mysore.in/online-bca-degree-program and BCA prospectus, read 2026-12-02' } },
     // Question resolutions 2026-12-02 (audits/verify/question-resolutions-2026-12-02.md):
     // MBA total ₹68,625 from https://www.uni-mysore.in/online-mba-degree-program, read 2026-12-02: Programme fee INR 68,625, total fee for the whole programme.
     // Head held by MBA_HEAD_FROZEN_FEE_TOKEN (lib/seo/mba-fee-title-freeze.ts).
@@ -4288,7 +4301,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
-    feeBreakdown: { bca: { list: 50000, modes: [{ amount: 50000, label: 'per year' }], source: 'https://charusat.online/programs/bca.html, read 2026-12-02' } },
+    feeBreakdown: { mca: { list: 75000, modes: [{ amount: 75000, label: 'per year' }], source: 'https://charusat.online/programs/mca.html, read 2026-12-03' }, bca: { list: 50000, modes: [{ amount: 50000, label: 'per year' }], source: 'https://charusat.online/programs/bca.html, read 2026-12-02' } },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -4369,6 +4382,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    // MCA fact fixes 2026-12-03 (M2): GLS prints a per-semester MCA fee only; ₹1,60,000 was our own 4 x 40,000.
+    feeBreakdown: { mca: { list: 40000, modes: [{ amount: 40000, label: 'per semester' }], source: 'GLS University online MCA programme page (onlineglsuniversity.ac.in), read 2026-12-03' } },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -4469,6 +4484,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    // MCA fact fixes 2026-12-03 (M2): total and semester fee as printed (Indian students).
+    feeBreakdown: { mca: { list: 100000, listLabel: 'total fee, Indian students', perSemester: { list: 25000, listLabel: 'per semester' }, source: 'https://online.mmumullana.org/view-program/online-master-of-computer-application, read 2026-12-03' } },
+    feeExtras: { mca: [{ label: 'Registration fee', amount: 500, per: 'one-time' }], source: 'https://online.mmumullana.org/view-program/online-master-of-computer-application, read 2026-12-03', checkedOn: '2026-12-03' },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -5044,6 +5062,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    // MCA fact fixes 2026-12-03 (M2): the July 2026 MCA brochure prints a programme total of
+    // ₹1,41,000 (registration included) and ₹35,000 a semester; ₹98,000 had no source.
+    feeBreakdown: { mca: { list: 141000, listLabel: 'programme total, registration included', perSemester: { list: 35000, listLabel: 'course fee per semester' }, source: 'https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf, read 2026-12-03' } },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -5291,7 +5312,10 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved MBA from Vellore Institute of Technology (VIT), recognised for corporate hiring.',
       },
       'MCA': {
-        specs: ['Artificial Intelligence and Machine Learning', 'Cybersecurity', 'Data Science', 'Internet of Things (IoT)', 'Full Stack Development', 'Cloud Computing', 'Blockchain Technology', 'Data Analytics', 'Software Engineering', 'Game Development', 'General'],
+        // MCA fact fixes 2026-12-03 (M4): VIT offers AI & ML and Cyber Security only; the eight
+        // other tracks are removed and their URLs 301 to the hub. Cybersecurity is relabelled
+        // with its URL kept.
+        specs: ['Artificial Intelligence and Machine Learning', { slug: 'cybersecurity', name: 'Cyber Security' }, 'General'],
         fees: '₹1.6L',
         duration: '2 Yrs',
         roles: ['Software Developer', 'Web Developer', 'Data Analyst', 'System Analyst', 'Software Engineer'],
@@ -5909,7 +5933,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     officialUrl: 'https://dbuniversity.ac.in/dbucdoe',
     feeVerifiedOn: '2026-11-28',
     // QA F3: a single total mode, so /fees counts the stated total as a published total.
-    feeBreakdown: { bca: { list: 25000, modes: [{ amount: 25000, label: 'per semester' }], source: 'https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/BCA.pdf (Programme Project Report 2025-26, s.6.3), read 2026-12-02' }, mba: { list: 96000, listLabel: 'total programme fee, full payment', modes: [{ amount: 96000, label: 'total programme fee, full payment' }], source: 'dbuniversity.ac.in/dbucdoe/online-mba, read 2026-11-28' } },
+    feeBreakdown: { mca: { list: 26000, modes: [{ amount: 26000, label: 'per semester' }], source: 'https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/MCA.pdf (Programme Project Report 2025-26), read 2026-12-03' }, bca: { list: 25000, modes: [{ amount: 25000, label: 'per semester' }], source: 'https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/BCA.pdf (Programme Project Report 2025-26, s.6.3), read 2026-12-02' }, mba: { list: 96000, listLabel: 'total programme fee, full payment', modes: [{ amount: 96000, label: 'total programme fee, full payment' }], source: 'dbuniversity.ac.in/dbucdoe/online-mba, read 2026-11-28' } },
     feePlans: {
       mba: [{
         id: 'standard', label: 'Online MBA',
@@ -6256,6 +6280,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    // MCA fact fixes 2026-12-03 (decisions M2): the published MCA fee; the ₹1.2L in programDetails.MCA.fees had no source.
+    feeBreakdown: { mca: { list: 88000, listLabel: 'programme fee', perSemester: { list: 22000, listLabel: 'per semester' }, source: 'https://dbuonline.in/program/master-of-computer-applications-2/ and DBU online brochure 2027, read 2026-12-03' } },
+    feeExtras: { mca: [{ label: 'Application fee', amount: 500, per: 'one-time' }], source: 'DBU online brochure 2027 (dbuonline.in), read 2026-12-03', checkedOn: '2026-12-03' },
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
@@ -7039,7 +7066,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved MBA from Noida International University, recognised for corporate hiring.',
       },
       'MCA': {
-        specs: ['Artificial Intelligence & Machine Learning', 'Cybersecurity', 'Data Science'],
+        // MCA fact fixes 2026-12-03 (M4): official track name, URL kept.
+        specs: ['Artificial Intelligence & Machine Learning', 'Cybersecurity', { slug: 'data-science', name: 'AI & Data Science' }],
         fees: '₹1.18L',
         duration: '2 Yrs',
         roles: ['Software Developer', 'Web Developer', 'Data Analyst', 'System Analyst', 'Software Engineer'],
@@ -7263,6 +7291,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    // MCA fact fixes 2026-12-03 (M2): ₹70,000 is tuition per year, not a programme total.
+    feeBreakdown: { mca: { list: 70000, modes: [{ amount: 70000, label: 'tuition fee per year' }], source: 'https://www.dmiheronline.edu.in/master-of-computer-applications, read 2026-12-03' } },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -7324,7 +7354,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     // MBA total ₹1,01,000 from https://cutmonline.in/programme-detail/centurion-university/mba.html, read 2026-12-02.
     // Head held by MBA_HEAD_FROZEN_FEE_TOKEN (lib/seo/mba-fee-title-freeze.ts).
     programFees: { mba: { fee: 101000 } },
-    feeBreakdown: { mba: { list: 101000, listLabel: 'total course fee, including registration', source: 'https://cutmonline.in/programme-detail/centurion-university/mba.html, read 2026-12-02' } },
+    feeBreakdown: { mca: { list: 101000, listLabel: 'total course fee, including registration', source: 'https://cutmonline.in/programme-detail/centurion-university/mca.html, read 2026-12-03' }, mba: { list: 101000, listLabel: 'total course fee, including registration', source: 'https://cutmonline.in/programme-detail/centurion-university/mba.html, read 2026-12-02' } },
     feeMin: 101000,
     feeMax: 101000,
     emiFrom: 0,
@@ -7376,6 +7406,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    // MCA fact fixes 2026-12-03 (M2): tuition per semester as printed; no total is published.
+    feeBreakdown: { mca: { list: 22500, modes: [{ amount: 22500, label: 'tuition fee per semester' }], source: 'https://gkuonline.in/Master-of-Computer-Application.php, read 2026-12-03' } },
+    feeExtras: { mca: [{ label: 'Registration and examination fee', amount: 2000, per: 'per semester' }, { label: 'Application fee', amount: 500, per: 'one-time' }], source: 'https://gkuonline.in/Master-of-Computer-Application.php, read 2026-12-03', checkedOn: '2026-12-03' },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -7418,6 +7451,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    // MCA fact fixes 2026-12-03 (M2): the university's own total and semester fee.
+    feeBreakdown: { mca: { list: 106400, listLabel: 'total fee, Indian students', perSemester: { list: 26600, listLabel: 'per semester' }, source: 'https://online.jnujaipur.ac.in/online-mca, read 2026-12-03' } },
     feeMin: 60000,
     feeMax: 200000,
     emiFrom: 0,
@@ -7978,7 +8013,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         internshipType: 'Industry project and virtual internship',
         careerOutcome: 'UGC DEB approved MBA from GLA University (GLA Online), recognised for corporate hiring.'},
       'MCA': {
-        specs: ['General', 'Data Science & AI', 'Cybersecurity', 'Cloud Computing'],
+        // MCA fact fixes 2026-12-03 (M4): GLA lists no MCA specialisations; Data Science & AI,
+        // Cybersecurity and Cloud Computing removed (audits/verify/gla-university-online-online-mca-2026-12.md).
+        specs: ['General'],
         fees: '₹94,300',
         duration: '2 Yrs',
         roles: ['Software Developer', 'Web Developer', 'Data Analyst', 'System Analyst', 'Software Engineer'],
@@ -8341,8 +8378,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         specs: ['General'],
         fees: '₹87.5K',
         duration: '2 Yrs',
-        // jamiahamdardonline.ac.in/eligibility-criteria (programme review 2026-12-02, rev-p1.md #9).
-        eligibility: "Bachelor's degree (B.Tech, BCA or B.Sc) with Mathematics at 10+2 or graduation level and at least 50% marks; bridge courses for non-IT backgrounds",
+        // MCA fact fixes 2026-12-03 (decisions M7): the portal rule (programme review
+        // 2026-12-02) conflicts with Prospectus 2026-27, so no MCA eligibility is printed
+        // (audits/verify/jamia-hamdard-online-online-mca-2026-12.md).
         roles: ['Software Developer', 'Web Developer', 'Data Analyst', 'System Analyst', 'Software Engineer'],
         avgSalary: '',
         topCompanies: ['TCS', 'Infosys', 'Wipro', 'HCL', 'Tech Mahindra', 'Cognizant', 'Capgemini', 'Accenture'],
@@ -10343,7 +10381,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'IGNOU MBA is valid for all private and government sector jobs. UGC DEB approved and NAAC A++ accredited.',
       },
       'MCA': {
-        specs: ["Software Development", "Computer Applications", "IT Management"],
+        // MCA fact fixes 2026-12-03 (M4): Software Development and IT Management are not
+        // IGNOU MCA specialisations (audits/verify/ignou-online-online-mca-2026-12.md).
+        specs: ["Computer Applications"],
         fees: '₹50,800',
         duration: '2 Yrs',
         roles: ['Software Developer', 'Web Developer', 'System Analyst', 'IT Consultant', 'Data Analyst'],
@@ -10672,6 +10712,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programFees: { mba: { fee: 48500 } },
     feeBreakdown: {
       mba: { list: 48500, listLabel: 'total programme fee, tuition, examination and registration included', source: 'https://www.dbrauagracdoe.com/online-mba.html, read 2026-11-28' },
+      mca: { list: 54500, listLabel: 'total programme fee, tuition, examination and registration included', source: 'https://www.dbrauagracdoe.com/online-mca.html, read 2026-12-03' },
       bca: { list: 63500, listLabel: 'total fee, tuition, examination and registration included', source: 'https://www.dbrauagracdoe.com/online-bca.html, read 2026-12-02' },
     },
     logo: '/logos/university_logos/dr-br-ambedkar-university-online.webp',
@@ -10875,6 +10916,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    // MCA fact fixes 2026-12-03 (M2): total fee as printed, exam fees included.
+    feeBreakdown: { mca: { list: 74000, listLabel: 'total fee, examination fees included', perSemester: { list: 18500, listLabel: 'per semester' }, source: 'https://www.svuonline.in/online-mca, read 2026-12-03' } },
+    feeExtras: { mca: [{ label: 'Admission processing fee', amount: 1000, per: 'one-time' }], source: 'https://www.svuonline.in/online-mca, read 2026-12-03', checkedOn: '2026-12-03' },
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
@@ -10949,6 +10993,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         ],
         source: 'https://srhuonline.com/fee-structure.html and /mba-ol.html, read 2026-11-28',
       },
+      // MCA fact fixes 2026-12-03 (M2): the regular total only; the yearly and one-time
+      // figures conflict on the fee page, so they are not printed.
+      mca: { list: 69000, listLabel: 'total regular fee, Indian students', source: 'https://srhuonline.com/fee-structure.html, read 2026-12-03' },
       bca: {
         list: 97000,
         listLabel: 'total regular fee, 4 years',
@@ -11435,6 +11482,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    // MCA fact fixes 2026-12-03 (M2): two printed totals, one per variant.
+    feeBreakdown: { mca: { list: 80000, modes: [{ amount: 80000, label: 'total fee, without Applied AI' }, { amount: 120000, label: 'total fee, with Applied AI' }], source: 'https://staloysiusonline.com/programmes/mca/mca-computer-science-it, read 2026-12-03' } },
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
@@ -11669,10 +11718,12 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    // MCA fact fixes 2026-12-03 (M2): total fee as printed.
+    feeBreakdown: { mca: { list: 60000, listLabel: 'total fee', source: 'https://www.ssaheonline.com/mca.html, read 2026-12-03' } },
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
-    eligibility: 'Bachelor degree with mathematics at 10+2 or graduation level, as required for MCA admission',
+    eligibility: "BCA, a bachelor's degree in Computer Science Engineering or equivalent, or B.Sc., B.Com or B.A. with Mathematics at 10+2 or graduation level (with bridge courses as per university norms); at least 50% aggregate in all years of the degree (45% for SC, ST and Category I)",
     eligibilityPct: 0,
     tagline: 'Karnataka deemed-to-be university, entitled for a single online MCA',
     description: 'Sri Siddhartha Academy of Higher Education is a deemed-to-be university in Karnataka listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it one programme for online delivery: the MCA. That single programme is the whole entitlement, so there is no other degree available here. For an online MCA from a deemed-to-be university, AICTE approval is the relevant legal anchor alongside UGC-DEB entitlement, and no AICTE status is recorded on this page, so ask for it in writing before you pay. Fees for the current intake are not published on this page yet. Confirm entitlement for your admission year at deb.ugc.ac.in.',
@@ -11681,8 +11732,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programs: ['MCA'],
     programDetails: {
       'MCA': {
-        // B3 batch 2: the record-level eligibility, copied verbatim; it names this programme.
-        eligibility: 'Bachelor degree with mathematics at 10+2 or graduation level, as required for MCA admission',
+        // MCA fact fixes 2026-12-03 (M7): the rule as printed on https://www.ssaheonline.com/mca.html
+        // (audits/verify/sri-siddhartha-academy-online-online-mca-2026-12.md); the old line had no percentage.
+        eligibility: "BCA, a bachelor's degree in Computer Science Engineering or equivalent, or B.Sc., B.Com or B.A. with Mathematics at 10+2 or graduation level (with bridge courses as per university norms); at least 50% aggregate in all years of the degree (45% for SC, ST and Category I)",
         specs: ['General'],
         fees: 'Not published',
         duration: '2 Years',

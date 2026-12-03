@@ -30,6 +30,16 @@
       "status": "Karnataka State Open University does not offer this BCA in online mode. The UGC-DEB register lists no online BCA for 2026-27; it lists the BCA under Open and Distance Learning only.",
       "checkedOn": "2026-12-02",
       "sheet": "audits/verify/karnataka-state-open-university-online-online-bca-2026-12.md"
+    },
+    "shobhit-university-online|MCA": {
+      "status": "The UGC-DEB register lists no online MCA for Shobhit University for 2026-27 or 2025-26. Its last online MCA entry is for 2024-25, so edifyedu.in cannot confirm that this MCA is open for online admission.",
+      "checkedOn": "2026-12-03",
+      "sheet": "audits/verify/shobhit-university-online-online-mca-2026-12.md"
+    },
+    "sri-siddhartha-academy-online|MCA": {
+      "status": "The UGC-DEB register lists no online MCA for Sri Siddhartha Academy of Higher Education for 2026-27, or for any earlier year in any mode, so edifyedu.in cannot confirm that this MCA is approved for online delivery.",
+      "checkedOn": "2026-12-03",
+      "sheet": "audits/verify/sri-siddhartha-academy-online-online-mca-2026-12.md"
     }
   }
 }

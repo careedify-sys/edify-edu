@@ -215,16 +215,16 @@
       ],
       "curriculum": [],
       "eligibility": {
-        "value": "Graduate in Computer/IT or any discipline with an IT background, relevant IT experience/training, or ADBU's Bridge Course",
-        "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+        "value": null,
+        "source": null
       },
       "duration": {
         "value": "2 Years",
         "source": "https://dbuniversity.ac.in/dbucdoe/"
       },
       "examMode": {
-        "value": "NOT FOUND on the MCA page",
-        "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+        "value": null,
+        "source": null
       },
       "careerSupport": []
     },

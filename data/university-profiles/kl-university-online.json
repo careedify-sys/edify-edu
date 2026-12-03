@@ -173,8 +173,8 @@
         }
       ],
       "eligibility": {
-        "value": "15/16 years of education or Bachelor's degree or equivalent",
-        "source": "https://kluonline.edu.in/online-mca"
+        "value": null,
+        "source": null
       },
       "duration": {
         "value": "2 Years (4 Semesters)",

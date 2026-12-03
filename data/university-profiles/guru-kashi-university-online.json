@@ -117,7 +117,7 @@
         }
       ],
       "eligibility": {
-        "value": "Bachelor's degree of at least 3 years with 50% marks (45% reserved category), preferably with Mathematics at 10+2 or graduation; a bridge course is required for candidates without Mathematics",
+        "value": "Bachelor's degree of minimum 3 years (B.E./B.Tech./B.Sc./B.Com./B.A./B.Voc./BCA etc.) with at least 50% marks (45% for reserved category), preferably with Mathematics at 10+2 or graduation level. Candidates with no Mathematics background must take a compulsory bridge course; additional computer bridge courses as applicable.",
         "source": "https://gkuonline.in/Master-of-Computer-Application.php"
       },
       "duration": {
@@ -125,8 +125,8 @@
         "source": "https://gkuonline.in/Master-of-Computer-Application.php"
       },
       "examMode": {
-        "value": "Continuous assessment plus final examination; the portal links guidelines for proctored examinations",
-        "source": "https://gkuonline.in/Master-of-Computer-Application.php"
+        "value": null,
+        "source": null
       },
       "careerSupport": [
         {

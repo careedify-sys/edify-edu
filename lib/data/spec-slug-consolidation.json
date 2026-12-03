@@ -125,6 +125,16 @@
     "chhatrapati-shahu-ji-maharaj-university-online|bca": ["data-science", "web-development", "cloud-computing", "cybersecurity", "ai-ml", "mobile-development"],
     "mody-university-online|bca": ["data-science", "web-development", "cloud-computing", "cybersecurity", "ai-ml", "mobile-development"],
     "sage-university-online|bca": ["data-science", "web-development", "cloud-computing", "cybersecurity", "ai-ml", "mobile-development"],
-    "ignou-online|bca": ["computing-information-technology-foundation"]
+    "ignou-online|bca": ["computing-information-technology-foundation"],
+    "dayananda-sagar-university-online|mca": ["cybersecurity", "full-stack-development", "data-engineering", "devops", "digital-marketing-technology", "game-development", "ui-ux-design"],
+    "gla-university-online|mca": ["data-science-ai", "cybersecurity", "cloud-computing"],
+    "ignou-online|mca": ["software-development", "it-management"],
+    "jain-university-online|mca": ["internet-of-things-iot", "full-stack-development", "blockchain-technology"],
+    "lovely-professional-university-online|mca": ["cloud-computing"],
+    "shoolini-university-online|mca": ["cybersecurity"],
+    "vignan-university-online|mca": ["artificial-intelligence-machine-learning"],
+    "vit-university-online|mca": ["data-science", "internet-of-things-iot", "full-stack-development", "cloud-computing", "blockchain-technology", "data-analytics", "software-engineering", "game-development", "blockchain-technologies"],
+    "manipal-academy-higher-education-online|mca": ["data-science"],
+    "marwadi-university-online|mca": ["software-engineering", "web-and-mobile"]
   }
 }

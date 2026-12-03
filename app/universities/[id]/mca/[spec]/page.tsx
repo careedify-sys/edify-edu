@@ -1,5 +1,6 @@
 // app/universities/[id]/mca/[spec]/page.tsx
 import { headView } from '@/lib/seo/c05-head-freeze'
+import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 import { notFound, redirect } from 'next/navigation'
 import type { Metadata } from 'next'
 import { getUniversityById } from '@/lib/data'
@@ -74,7 +75,8 @@ export async function generateMetadata(
     ? baseDescription
     : unverifiedDescription(u.name, 'MCA', u.id)
 
-  return {
+  // MCA fact fixes (2026-12-03): title pins keep the 8bf09b8b title (lib/seo/mca-factfix-head-pins.ts).
+  return applyHeadPin(`/universities/${u.id}/mca/${canonicalSlug}`, {
     title,
     description,
     alternates: { canonical: `https://edifyedu.in/universities/${u.id}/mca/${canonicalSlug}` },
@@ -84,7 +86,7 @@ export async function generateMetadata(
     // programme-level doubt (mode-unverified-programmes.json) takes its spec
     // pages out with the hub.
     robots: { index: shouldIndexProgramme(u.id, 'MCA') && !isSpecNoindexed(u.id, 'mca', canonicalSlug), follow: true },
-  }
+  })
 }
 
 // ── Page Component ────────────────────────────────────────────────────────────

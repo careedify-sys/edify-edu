@@ -471,9 +471,8 @@
         }
       ],
       "eligibility": {
-        "value": "Any Graduation",
-        "excerpt": "Any Graduation",
-        "source": "https://sgtonline.in/mca"
+        "value": null,
+        "source": null
       },
       "duration": {
         "value": "2 years (4 Semesters)",

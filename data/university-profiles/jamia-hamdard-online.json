@@ -226,8 +226,8 @@
       ],
       "curriculum": [],
       "eligibility": {
-        "value": "Bachelor's degree (B.Tech, BCA, B.Sc) with Mathematics at 10+2 or graduation level, at least 50% marks; bridge courses for non-IT backgrounds",
-        "source": "https://www.jamiahamdardonline.ac.in/eligibility-criteria"
+        "value": null,
+        "source": null
       },
       "duration": {
         "value": "Four semesters (programme code 667)",

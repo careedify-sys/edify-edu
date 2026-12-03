@@ -199,16 +199,16 @@
       ],
       "curriculum": [],
       "eligibility": {
-        "value": "UG in Computer Applications, CS or Engineering; or UG in Maths, Physics, Chemistry, or Commerce with Maths at graduation or 12th; minimum CGPA 5.0 / 50%",
-        "source": "https://online.crescent-institute.edu.in/mca"
+        "value": null,
+        "source": null
       },
       "duration": {
         "value": "2 years",
         "source": "https://online.crescent-institute.edu.in/mca"
       },
       "examMode": {
-        "value": "Online through the LMS",
-        "source": "https://online.crescent-institute.edu.in/faq"
+        "value": null,
+        "source": null
       },
       "careerSupport": [],
       "copy": "The Department of Computer Applications has offered the MCA since 1994, and the online version takes two years in semesters. Applicants sit the CPGEE test unless they hold a valid TANCET score. Exams run online through the LMS."
