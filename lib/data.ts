@@ -11739,10 +11739,14 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     emiFrom: 0,
     eligibility: "BCA, a bachelor's degree in Computer Science Engineering or equivalent, or B.Sc., B.Com or B.A. with Mathematics at 10+2 or graduation level (with bridge courses as per university norms); at least 50% aggregate in all years of the degree (45% for SC, ST and Category I)",
     eligibilityPct: 0,
-    tagline: 'Karnataka deemed-to-be university, entitled for a single online MCA',
-    description: 'Sri Siddhartha Academy of Higher Education is a deemed-to-be university in Karnataka listed in the UGC Distance Education Bureau recognition list of August 2026, which grants it one programme for online delivery: the MCA. That single programme is the whole entitlement, so there is no other degree available here. For an online MCA from a deemed-to-be university, AICTE approval is the relevant legal anchor alongside UGC-DEB entitlement, and no AICTE status is recorded on this page, so ask for it in writing before you pay. Fees for the current intake are not published on this page yet. Confirm entitlement for your admission year at deb.ugc.ac.in.',
+    // MCA final pre-merge QA R2-F1 (2026-12-03): the UGC-DEB register has no row for this
+    // university in any year or mode, while the UGC August 2026 list names its MCA. The two
+    // official sources conflict, so tagline, description and notFor make no entitlement claim.
+    // Facts: audits/verify/sri-siddhartha-academy-online-online-mca-2026-12.md rows 2, 3, 7.
+    tagline: 'Karnataka deemed-to-be university with a single MCA listed here',
+    description: 'Sri Siddhartha Academy of Higher Education is a deemed-to-be university in Karnataka, and the MCA is the only programme edifyedu.in lists for it. As stated by the university, the MCA runs for two years over four semesters and ends with an industry internship and a project. The university prints a total fee of ₹60,000 for the programme. Check the MCA\'s UGC-DEB status for your admission year at deb.ugc.ac.in before you pay.',
     forWho: ['Graduates who want an MCA specifically and have confirmed the AICTE position', 'Working IT professionals in Karnataka wanting a postgraduate computing degree'],
-    notFor: ['Anyone wanting a degree other than the MCA, since that is the entire grant', 'Applicants who need AICTE approval confirmed in writing before applying', 'Applicants who need a published fee before shortlisting'],
+    notFor: ['Anyone wanting a degree other than the MCA, the only programme listed here', 'Applicants who need AICTE approval confirmed in writing before applying', 'Applicants who need a confirmed UGC-DEB online entitlement before applying'],
     programs: ['MCA'],
     programDetails: {
       'MCA': {
@@ -11756,7 +11760,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         avgSalary: '',
         topCompanies: [],
         internshipType: 'Not published',
-        careerOutcome: 'UGC-DEB entitled MCA and the only programme in this grant. For a deemed-to-be university, AICTE approval is the relevant anchor for an online tech degree and is not recorded here, so confirm it before enrolling.',
+        careerOutcome: 'The only programme listed for this university here. For a deemed-to-be university, AICTE approval is the relevant anchor for an online tech degree and is not recorded here, so confirm it before enrolling.',
       },
     },
     color: '#9333EA',

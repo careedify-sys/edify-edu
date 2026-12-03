@@ -36,6 +36,7 @@ import { FirstHandText } from '@/components/FirstHandShared'
 import OwnerMbaSentence from '@/components/OwnerMbaSentence'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeConfirmed, isExamModeUnknown, examUnknownLine, isExamFromHome, EXAM_ONLINE_LINE } from '@/lib/exam-mode'
 import { profileDebBasis, programmeModeBasis } from '@/lib/seo/deb-basis'
+import { profileOnlyMcaModeGated } from '@/lib/seo/meta-deb-sentence'
 import { programmeEligibility } from '@/lib/seo/display-guards'
 import { feeCheckedLine, debSessionLine } from '@/lib/provenance'
 import UniversityCover from '@/components/UniversityCover'
@@ -132,6 +133,10 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
   // basis the hub uses. MCA only, so every other programme's profile copy is unchanged (Q-IG2).
   const mcaModeGate = displayProgram === 'MCA' ? programmeModeBasis(u.id, 'MCA') : null
   const basis = profileDebBasis(u.id, displayProgram) ?? mcaModeGate
+  // MCA final pre-merge QA R2-F1 (2026-12-03): with no NAAC grade the Recognition
+  // tile fell back to "UGC-DEB". For a university whose only programme is a
+  // mode-gated MCA (Sri Siddhartha) the tile prints the gate's badge instead.
+  const onlyGatedMcaBasis = profileOnlyMcaModeGated(u) ? programmeModeBasis(u.id, 'MCA') : null
   // A9 (2026-11-18): the scholarship card said "Save up to ₹20,000 - ₹40,000"
   // on every university. Only u.mbaScholarships (published, with a source)
   // may name a figure; otherwise the card asks rather than claims.
@@ -519,7 +524,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                   <div className="bg-surface-2 rounded-lg p-4 text-center">
                     <div className="text-2xl mb-2">⭐</div>
                     <div className="text-xs text-ink-3 uppercase tracking-wider">{u.naac ? 'NAAC Grade' : 'Recognition'}</div>
-                    <div className="font-bold text-navy">{u.naac || 'UGC-DEB'}</div>
+                    <div className="font-bold text-navy">{u.naac || (onlyGatedMcaBasis ? `${onlyGatedMcaBasis.badge} ${onlyGatedMcaBasis.badgeSub}` : 'UGC-DEB')}</div>
                   </div>
                   {u.nirfMgt && u.nirfMgt > 0 && u.nirfMgt < 200 ? (
                     <div className="bg-surface-2 rounded-lg p-4 text-center">

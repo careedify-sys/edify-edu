@@ -30,7 +30,7 @@ The BCA rules R1 to R14 (audits/bca-decisions-2026-12-02.md) apply to MCA as wel
 - **M6 Online status.** The register's mode column is the authority.
   - Gated as mode-unverified, meaning noindex, no approval claim, and a status line saying the register lists no online MCA for 2026-27:
     - sri-siddhartha-academy-online: no MCA row in any year or mode;
-    - shobhit-university-online: last online MCA row 2024-25 (row 7334).
+    - shobhit-university-online: no Online(OL) MCA row for 2026-27; the last online row is 2025-26 (Sr No 4078, listed as "Shobit"). Corrected 2026-12-03 (QA R2-F2): the first reading missed the "Shobit" spelling and gave row 7334, 2024-25. The gate stands, because the 2026-27 rows are ODL only.
   - Anna, KSOU and Madurai Kamaraj are ODL-only, and Mumbai has no MCA hub to gate. All of them leave the /programs/mca count and ItemList, together with every other university whose MCA hub returns 404: Andhra, CUHP and Integral.
 - **M7 Eligibility.** MCA pages print the university's own MCA rule: the degree, the maths requirement or bridge course, the minimum percentage and any reserved-category relaxation. They never print the MBA rule ("graduation with 50% in any discipline", or an MBA entrance test). Where official rules conflict (Jamia, KL, CHARUSAT, Assam Don Bosco, Parul's maths rule) or no rule is published (Mohan Babu, Srinivas, St Aloysius, Centurion, SPPU, MATS, Mody, Ganpat, SMU, VTU, Shobhit), the page prints the neutral MCA line.
 - **M8 Conflicting official figures are not printed.**

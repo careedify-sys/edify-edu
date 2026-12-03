@@ -7,6 +7,7 @@ import { MapPin } from 'lucide-react'
 import type { UniSlim } from '@/lib/data-slim'
 import { getUniversityLogo } from '@/lib/content'
 import { buildHighlight, preferForProgram } from '@/lib/highlight'
+import { profileOnlyMcaModeGated } from '@/lib/seo/meta-deb-sentence'
 import EnquiryModal from './EnquiryModalDynamic'
 
 function UniLogo({ src, name, abbr, color }: { src?: string | null; name: string; abbr: string; color: string }) {
@@ -81,7 +82,9 @@ export default function UniversityCard({ u, highlightProgram, specSlug, programF
 
   // Every university always shows NAAC + UGC DEB + AICTE (all online unis are approved by these)
   // WES and AIU shown only if explicitly in approvals array (not all unis have them)
-  const defaultApprovals = ['UGC DEB', 'AICTE']
+  // MCA final pre-merge QA R2-F1 (2026-12-03): no UGC DEB logo for a university
+  // whose only programme is a mode-gated MCA (Sri Siddhartha); the register has no row for it.
+  const defaultApprovals = profileOnlyMcaModeGated(u) ? ['AICTE'] : ['UGC DEB', 'AICTE']
   const bonusApprovals = (u.approvals || []).filter(a =>
     a.startsWith('WES') || a.startsWith('AIU') || a.startsWith('QS')
   )
