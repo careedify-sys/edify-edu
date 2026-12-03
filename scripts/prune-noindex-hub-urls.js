@@ -399,6 +399,23 @@ const PROGRAMME_MODE_PREFIXES = Object.keys(
 for (const u of urls) {
   if (PROGRAMME_MODE_PREFIXES.some(p => u === p || u.startsWith(p + '/'))) noindexHubUrls.add(u)
 }
+// Invariant (f), 2026-12-03: the MA per-subject DEB gate in
+// lib/seo/ma-deb-subjects.ts noindexes an MA hub with no online register row
+// and each MA subject page with none (isSpecNoindexed, shouldIndexProgramme),
+// and app/sitemap.ts drops them. Read as text through
+// scripts/lib/ma-deb-subjects-text.js (CRLF-safe, throws on a missing marker);
+// scripts/check-ma-guides.mjs proves that read equals the TS import.
+const { parseMaDebSubjects, isMaPathGated } = require('./lib/ma-deb-subjects-text.js')
+let MA_DEB_GATE
+try {
+  MA_DEB_GATE = parseMaDebSubjects(fs.readFileSync(path.join(ROOT, 'lib', 'seo', 'ma-deb-subjects.ts'), 'utf8'))
+} catch (e) {
+  console.error(`FAIL: ${e.message}; update scripts/lib/ma-deb-subjects-text.js`)
+  process.exit(1)
+}
+for (const u of urls) {
+  if (isMaPathGated(u, MA_DEB_GATE)) noindexHubUrls.add(u)
+}
 const removedNoindex = urls.filter(u => noindexHubUrls.has(u) || isMbaDebGatedUrl(u))
 const removed404 = urls.filter(u => !noindexHubUrls.has(u) && !isMbaDebGatedUrl(u) && is404OrRedirectByAllowlist(u))
 const removed = [...removedNoindex, ...removed404]

@@ -1214,6 +1214,40 @@ export function getBcaSpecContent(spec: string): SpecContent | null {
   }
 }
 
+// ── MA subject pages (MA page rules, 3 Dec 2026) ─────────────────────────────
+// Same contract as getBcaSpecContent, for MA. MA spec pages fell through to
+// getSpecFallback, which prints MBA copy ("broad management/technical
+// foundation"), "Management Trainee" and "General Manager / VP" careers and a
+// ₹4L to ₹15L per annum salary range on every MA subject page. No
+// SPEC_CONTENT entry is an MA subject: all are MBA, MCA or BCA tracks, and none
+// of the 38 distinct programDetails.MA spec names in lib/data.ts matched one
+// directly or through SPEC_ALIASES on 3 Dec 2026. MA_SPEC_TARGETS is therefore
+// empty and getMaSpecContent returns null, so the curriculum block does not
+// render. An entry added here later must be an MA subject, and only its topic
+// list and a clean overview survive (the BCA filter, with MBA/MCA/BBA/BCA
+// names, figures and superlatives refused).
+const MA_SPEC_TARGETS: Record<string, RegExp> = {}
+const MA_UNSAFE_TEXT_RE = /\b(?:MBA|MCA|BBA|BCA|PGDM)\b|\d|\bmost\b|\bhighest\b|\bfastest\b|\bbest\b|\blargest\b|\bdeficit\b|\bmandatory\b|\bundersupplied\b|\bin-demand\b|\bMcKinsey\b|\bBCG\b|\bBain\b|\bDeloitte\b|\bIndia'?s\b/i
+
+export function getMaSpecContent(spec: string): SpecContent | null {
+  const key = spec.toLowerCase().replace(/[^a-z0-9 &]/g, '').trim()
+  const direct = SPEC_CONTENT[key] ? key : SPEC_CONTENT[key.replace(/ & /g, ' ')] ? key.replace(/ & /g, ' ') : null
+  const target = direct ?? SPEC_ALIASES[key] ?? null
+  if (!target || !Object.prototype.hasOwnProperty.call(MA_SPEC_TARGETS, target)) return null
+  if (!direct && !MA_SPEC_TARGETS[target].test(key)) return null
+  const src = SPEC_CONTENT[target]
+  if (!src) return null
+  const overview = src.overview && !MA_UNSAFE_TEXT_RE.test(src.overview) ? src.overview : ''
+  const skills = (src.skills ?? []).filter(s => !/\b(?:MBA|MCA|BBA|BCA)\b/.test(s))
+  if (!overview && !skills.length) return null
+  return {
+    ...src,
+    overview, skills,
+    whyChoose: [], certifications: [], careerBeginner: [], careerMid: [], careerSenior: [],
+    projectIdeas: [], topCompanies: [], salaryRange: '', salaryGrowth: '', faqs: [],
+  }
+}
+
 export function getProgramContent(program: string): ProgramContent | null {
   return PROGRAM_CONTENT[program] || null
 }

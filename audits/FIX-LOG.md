@@ -1,5 +1,46 @@
 # Fix log
 
+## 2026-12-03 · MA guides: module, sections, gate, page rules (branch claude/ma-enrichment-525406, local only, not pushed)
+
+- **Why:** audits/ma-inventory-2026-12-03.md found that none of the 2 Dec BCA rules applied to MA. Every MA hub and all 179 MA subject pages printed the pre-cleanup template, with MBA copy, unsourced lists and exam modes the MA was never checked for. This commit adds the MA guide pipeline, modelled on BCA, and applies the BCA page rules to MA. It adds no data: data/ma-guides/ and both gate lists start empty, and the data team fills them from the verify sheets.
+- **Pipeline:**
+  - lib/ma-guides.ts imports the BCA text, domain and FAQ helpers instead of copying them, so a rule tightened for BCA also tightens for MA.
+  - components/MaGuideSections.tsx renders the MA guide sections.
+  - scripts/check-ma-guides.mjs blocks bad guide files and runs a self-test first: 59 injected defects, 10 controls, cross-checks.
+- **Subjects, not specialisations:**
+  - An MA is entitled subject by subject. The UGC-DEB register can list an online MA in English and only an ODL MA in History for the same university.
+  - Every subject therefore carries its own register reading, { online, row, source }, and the source must be deb.ugc.ac.in.
+  - A subject with online false prints only its name and one fixed line, and is never linked. Its page is listed in lib/seo/ma-deb-subjects.ts.
+- **Per-subject noindex gate (lib/seo/ma-deb-subjects.ts):**
+  - MA_SUBJECT_NOT_DEB_ONLINE takes effect through isSpecNoindexed. That is the only check the generic spec route makes; its robots line never asks about the hub, and that is left unchanged on purpose.
+  - MA_NO_ONLINE_MA takes effect through shouldIndexProgramme and isSpecNoindexed.
+  - app/sitemap.ts drops both sets. scripts/prune-noindex-hub-urls.js drops them through invariant (f).
+  - The prune reads the TS file as text, normalising CRLF and throwing if a marker is missing. WHY: the MBA DEB gate read broke on CRLF on 3 Dec. The gate now proves the text read equals the import on every commit.
+- **MA page rules, and why each exists.** Each rule prints a fact only when a source backs it.
+  - **Eligibility:** MaEligibilityBlock uses the guide, then the profile's programmes.MA.eligibility, then a neutral graduation line. It never uses u.eligibility, which is the MBA rule. AdmissionSteps prints no eligibility of its own on MA, so two sources cannot disagree on one page. This drops BRAOU's "Graduation in any discipline for PG programmes, 10+2 for UG programmes".
+  - **Exam mode:** taken only from the guide, else examUnknownLine. This covers SectionClasses, SectionExams, QuickFactsCard and both FAQ sets. WHY: u.examMode was confirmed for the MBA, and Parul's MA printed "from home" on that basis.
+  - **Live Sessions:** the line prints only when the guide's learning section backs it. The mobile-app line, the capstone row and the industry-project clause are removed. WHY: no MA source states any of them, and open universities (IGNOU, PSSOU, BRAOU) are the riskiest for a live-class claim.
+  - **Lists removed:** TopHirers, Beyond Admission, the u.forWho lists and the pd.roles list no longer render on MA, nor does the management-sectors fallback. WHY: 21 hirer lists name category words as companies, with Apple and Tesla on Parul; 18 roles lists are clones carrying "HR Executive"; and the forWho lists are MBA text.
+  - **Subject page content:** comes from lib/content.ts getMaSpecContent, which returns null today because no SPEC_CONTENT entry is an MA subject. WHY: getSpecFallback put MBA "management" copy and a rupee salary range on all 179 MA subject pages, and the same text fed the FAQPage. The heading reads "Topics in {spec}".
+  - **Subject FAQs:**
+    - The validity answer says "Confirm in writing", not "identical to an on-campus degree".
+    - The work-while-studying answer gives the counsellor line plus the exam line, not "Live sessions on weekends, recordings 24/7". Both old lines were in FAQPage.
+    - The syllabus answer comes only from the guide's semester list for that subject, else a neutral pointer to the university.
+  - **HonestVerdict:** MA now has its own neutral lists. WHY: MA had no entry and printed the MBA lists ("IIM/XLRI/ISB", "1-year full-time MBA").
+  - **SectionAbout:**
+    - MA hubs no longer print the MBA career phrase or the live and recorded sessions claim.
+    - MA subject pages print NAAC only when the record has a grade. BRAOU /ma/telugu printed "accredited NAAC .".
+    - Subject pages state that DEB entitles each subject separately, not "same institutional weight".
+  - **FeeBreakdown:** the lender and digital study-material lines are removed on MA. WHY: none of the four MA fee sources names either.
+  - **Content JSON shape:** on MA hubs the template also accepts ugcDeb as a string and redFlags as a string array. WHY: the 7 MA content JSONs use that shape, so the template silently dropped their UGC-DEB and red-flag sections.
+  - **/programs/ma ItemList:** lists only hubs that resolve and are indexable. WHY: 9 of its 20 URLs returned 404.
+- **Shared predicate:** lib/sourced-only.ts isSourcedOnlyProgramme (BCA, MA) replaces the literal 'BCA' checks in SectionClasses, SectionExams, AdmissionSteps and SectionAbout. BCA output is unchanged.
+- **Byte-identical elsewhere:** every change is guarded on program === 'MA', or on the predicate that is true only for BCA and MA. With no guide file, an MA page gets no guide children.
+- **Noted, not changed:**
+  - The shared URL rule (lib/university-profiles.ts URL_RE) misses short .ac.in hosts such as "uoc.ac.in" and "ignou.ac.in". MA text adds a second-level .in check on top. The BCA and profile rules still have this gap.
+  - The restored Calicut ugcDeb text says the August 2026 list grants programmes "for online delivery", but those PDFs carry no mode column. Check it against the register before merge.
+  - The MA hero careerOutcome ("ideal for civil services...") is not yet cleaned.
+
 ## 2026-12-03 · BCA final QA r2 F1: two more profile tiles called a per-period fee a total; UP MBA blog date restored (local only, not pushed)
 
 - **F1:** on the profile BCA tab, the programme card (components/UniversityPageClient.tsx, "Total Fees") and the GatedContent fee strip ("Total Fee") printed "₹7,500 per semester" (DBAOU) and the Gujarat first-year/yearly figures under a Total label. WHY: cfb584ec fixed only the stat tile. Both now read "Fee(s)" when programSchema.perPeriod is set. Non-per-period programmes keep the exact label as before, and only the 8 per-period BCA records change.

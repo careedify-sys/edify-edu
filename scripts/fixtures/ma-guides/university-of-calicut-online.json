@@ -1,0 +1,87 @@
+{
+  "id": "university-of-calicut-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/ma/university-of-calicut-online.json",
+  "fixture": true,
+  "sections": {
+    "overview": {
+      "text": "Fixture overview for layout testing only. This paragraph stands in for the two to four sentences a writer drafts from official sources. It never ships to a live page.",
+      "sources": ["https://cdoe.uoc.ac.in/online-ma"]
+    },
+    "structure": {
+      "text": "Fixture structure lead. The programme runs over 2 years in four semesters.",
+      "items": [
+        { "label": "Duration", "value": "2 years, 4 semesters", "source": "https://cdoe.uoc.ac.in/online-ma" },
+        { "label": "Exam mode", "value": "Fixture exam mode value", "source": "https://cdoe.uoc.ac.in/online-ma" },
+        { "label": "Dissertation", "value": "Fixture final-semester dissertation line", "source": "https://cdoe.uoc.ac.in/online-ma" }
+      ],
+      "sources": ["https://cdoe.uoc.ac.in/online-ma"]
+    },
+    "learning": {
+      "text": "Fixture learning lead, standing in for what the university says about delivery.",
+      "items": [
+        { "text": "Fixture learning item: recorded lectures on the learning platform.", "source": "https://cdoe.uoc.ac.in/online-ma" },
+        { "text": "Fixture learning item: live sessions with faculty each week.", "source": "https://cdoe.uoc.ac.in/online-ma" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "Economics", "specSlug": "economics",
+        "text": "Fixture description of the Economics subject, one or two sentences long.",
+        "source": "https://cdoe.uoc.ac.in/online-ma",
+        "deb": { "online": true, "row": "Fixture register row: 2026-27, Online, MA Economics", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Fixture course: microeconomic theory", "Fixture course: macroeconomic theory", "Fixture course: quantitative methods"], "source": "https://cdoe.uoc.ac.in/online-ma/economics" },
+          { "semester": 2, "subjects": ["Fixture course: public economics", "Fixture course: Indian economy"], "source": "https://cdoe.uoc.ac.in/online-ma/economics" }
+        ]
+      },
+      {
+        "name": "History", "specSlug": null,
+        "text": "Fixture description of the History subject.",
+        "source": "https://cdoe.uoc.ac.in/online-ma",
+        "deb": { "online": true, "row": "Fixture register row: 2026-27, Online, MA History", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Sociology", "specSlug": "sociology",
+        "source": "https://cdoe.uoc.ac.in/online-ma",
+        "deb": { "online": false, "row": "Fixture register reading: ODL rows only in 2025-26 and 2026-27", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Fixture Elective Subject", "specSlug": null, "notOnSite": true,
+        "text": "Fixture subject the university lists that has no page here yet.",
+        "source": "https://cdoe.uoc.ac.in/online-ma",
+        "deb": { "online": true, "row": "Fixture register row: 2026-27, Online", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      }
+    ],
+    "examMode": {
+      "value": "Fixture exam line: term-end examinations at notified centres",
+      "source": "https://cdoe.uoc.ac.in/online-ma"
+    },
+    "eligibility": {
+      "text": "Fixture eligibility line: a bachelor's degree from a recognised university, as the university prints it.",
+      "source": "https://cdoe.uoc.ac.in/online-ma"
+    },
+    "fit": {
+      "suits": [
+        { "text": "Fixture fit line: you hold a degree and want to study a subject in depth around work.", "basis": "eligibility" },
+        { "text": "Fixture fit line: you can give four semesters of steady study time.", "basis": "structure" }
+      ],
+      "skip": [
+        { "text": "Fixture skip line: you want a subject this university does not list.", "basis": "subjects" },
+        { "text": "Fixture skip line: you want a syllabus heavy on fieldwork.", "basis": "syllabus" },
+        { "text": "Fixture skip line: you cannot travel to an exam centre.", "basis": "examMode" }
+      ]
+    },
+    "careers": {
+      "text": "Fixture careers lead, standing in for the roles the university lists.",
+      "roles": ["Research assistant", "Content writer", "Policy analyst"],
+      "support": [
+        { "text": "Fixture support item: a career guidance cell for final-semester learners.", "source": "https://cdoe.uoc.ac.in/online-ma" }
+      ]
+    },
+    "faqs": [
+      { "q": "How long is the fixture MA?", "a": "Fixture answer: 2 years across 4 semesters.", "source": "https://cdoe.uoc.ac.in/online-ma" },
+      { "q": "Does the fixture MA have a dissertation?", "a": "Fixture answer: yes, in the final semester.", "source": "https://cdoe.uoc.ac.in/online-ma" }
+    ]
+  }
+}

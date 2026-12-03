@@ -1,4 +1,5 @@
 import { MessageSquare, FileCheck, CreditCard, BookOpen } from 'lucide-react'
+import { isSourcedOnlyProgramme } from '@/lib/sourced-only'
 
 const STEPS = [
   { icon: MessageSquare, label: 'Enquire', desc: 'Fill the counsellor form or call us', color: '#3b82f6' },
@@ -22,13 +23,16 @@ const POSTGRADUATE = new Set(['MBA', 'MCA', 'M.Com', 'MA', 'MSc', 'MBA (WX)'])
 // so the last step makes no LMS or live-session claim (integ QA 2026-12-02).
 export default function AdmissionSteps({ program, eligibility, noPaymentModes, deliveryUnconfirmed }: { program?: string; eligibility?: string; noPaymentModes?: boolean; deliveryUnconfirmed?: boolean } = {}) {
   const elig = program && POSTGRADUATE.has(program) ? eligibility?.trim() : undefined
+  // [MA page rules] 2026-12-03: MA pages take the BCA rules below (no unsourced
+  // start-date, document or entrance-test line), through one shared predicate.
+  const sourcedOnly = isSourcedOnlyProgramme(program)
   const steps = (noPaymentModes
     ? STEPS.map(s => (s.label === 'Pay Fees' ? { ...s, desc: 'Pay the fee as listed by the university' } : s))
     : STEPS)
     // BCA (P0, 2 Dec 2026): "live sessions start within 7 days" has no source.
-    .map(s => ((deliveryUnconfirmed || program === 'BCA') && s.label === 'Attend Class' ? { ...s, desc: 'Confirm the start date and study mode with the university' } : s))
+    .map(s => ((deliveryUnconfirmed || sourcedOnly) && s.label === 'Attend Class' ? { ...s, desc: 'Confirm the start date and study mode with the university' } : s))
     // BCA fact fixes E (2 Dec 2026): no source lists the documents or a two-minute check.
-    .map(s => (program === 'BCA' && s.label === 'Verify Docs' ? { ...s, desc: 'Documents as the university lists them' } : s))
+    .map(s => (sourcedOnly && s.label === 'Verify Docs' ? { ...s, desc: 'Documents as the university lists them' } : s))
   return (
     <section className="rounded-xl border border-slate-200 bg-white p-6">
       <h2 className="text-lg font-bold text-navy mb-5" style={{ color: '#0B1533' }}>Admission Process</h2>
@@ -55,7 +59,7 @@ export default function AdmissionSteps({ program, eligibility, noPaymentModes, d
         ))}
       </div>
       <p className="text-xs text-slate-400 mt-4 text-center">
-        {program === 'BCA' ? 'Confirm the admission route, including any entrance test, with the university.' : 'No entrance exam required for most programs.'}{elig ? ` Eligibility: ${elig}${/[.)]$/.test(elig) ? '' : '.'}` : ''}
+        {sourcedOnly ? 'Confirm the admission route, including any entrance test, with the university.' : 'No entrance exam required for most programs.'}{elig ? ` Eligibility: ${elig}${/[.)]$/.test(elig) ? '' : '.'}` : ''}
       </p>
     </section>
   )

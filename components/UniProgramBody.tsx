@@ -74,6 +74,9 @@ import { getStudentVoicesFor } from '@/lib/student-voices'
 // BCA guide (2026-12-02): data/bca-guides/<id>.json, BCA hubs only.
 import { getBcaGuide, foldProfileForBcaGuide, appendBcaGuideFaqs, getBcaProfileEligibility, bcaEligibilityAnswer, bcaExamLine, bcaGuideBacksLiveSessions } from '@/lib/bca-guides'
 import BcaGuideSections, { bcaPartsHaveData, BcaEligibilityBlock, type BcaGuidePart } from './BcaGuideSections'
+// [MA guide slot] MA guide (2026-12-03): data/ma-guides/<id>.json, MA hubs only.
+import { getMaGuide, foldProfileForMaGuide, appendMaGuideFaqs, getMaProfileEligibility, maEligibilityAnswer, maExamLine, maGuideBacksLiveSessions } from '@/lib/ma-guides'
+import MaGuideSections, { maPartsHaveData, MaEligibilityBlock, type MaGuidePart } from './MaGuideSections'
 
 interface Props {
   u: University
@@ -106,6 +109,22 @@ function GeneratedRedFlagsBlock({ redFlags }: { redFlags: NonNullable<PageConten
       </div>
     </section>
   )
+}
+
+// [MA page rules] Accept ugcDeb: string and redFlags: string[] (the shape the
+// MA content JSONs were written in). Returns the input when neither applies.
+function normaliseMaJsonShape(sec: PageContent['sections'] | undefined): PageContent['sections'] | undefined {
+  if (!sec) return sec
+  const ugc = sec.ugcDeb as unknown
+  const flags = sec.redFlags as unknown
+  const fixUgc = typeof ugc === 'string' && ugc.trim() !== ''
+  const fixFlags = Array.isArray(flags) && flags.every(f => typeof f === 'string')
+  if (!fixUgc && !fixFlags) return sec
+  return {
+    ...sec,
+    ...(fixUgc ? { ugcDeb: { body: (ugc as string).trim() } } : {}),
+    ...(fixFlags ? { redFlags: { flags: (flags as string[]).filter(f => f.trim()).map(f => ({ sentence1: f.trim(), sentence2: '' })) } } : {}),
+  }
 }
 
 // ── Main component ───────────────────────────────────────────────────────────
@@ -163,7 +182,12 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   // Rishi's first-hand content (lib/data/first-hand/). MBA hub only; every
   // other university and programme renders exactly as before.
   const fh = program === 'MBA' ? resolveFirstHand(u) : undefined
-  const s = content?.sections
+  const sRaw = content?.sections
+  // [MA page rules] 2026-12-03: the 7 MA content JSONs store ugcDeb as a string
+  // and redFlags as a string array, so the template's .body / .flags reads
+  // dropped both sourced sections. On MA hubs only, both shapes are accepted.
+  // Every other programme gets the same object back.
+  const s = program === 'MA' ? normaliseMaJsonShape(sRaw) : sRaw
   // Official-site programme data (data/university-profiles/<id>.json,
   // programmes[KEY]). null for every hub without a file, which renders as before.
   // [BCA guide slot] data/bca-guides/<id>.json (lib/bca-guides.ts). BCA hubs
@@ -176,9 +200,18 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   // guide or the profile (never u.eligibility); an exam mode only from the guide.
   const isBca = program === 'BCA'
   const bcaExam = isBca ? bcaExamLine(u, bcaGuide) : undefined
+  // [MA guide slot] data/ma-guides/<id>.json (lib/ma-guides.ts), MA hubs only,
+  // hidden in the same cases as the BCA guide. null without a file.
+  const maGuide = program === 'MA' && shouldIndexProgramme(u.id, program) && !bodyDebBasis(u.id, program)?.deliveryUnconfirmed ? getMaGuide(u.id) : null
+  // [MA page rules] 2026-12-03: MA hubs take the BCA page rules. No TopHirers,
+  // Beyond Admission or u.forWho lists; eligibility from the guide or the
+  // profile, else a neutral graduation line (never u.eligibility, the MBA
+  // rule); an exam mode only from the guide.
+  const isMa = program === 'MA'
+  const maExam = isMa ? maExamLine(u, maGuide) : undefined
   // With a guide, the profile's curriculum notes and career list give way to the
   // guide's learning and careers.support (one fact never shows twice).
-  const profProg = foldProfileForBcaGuide(getProgrammeProfile(u.id, program), bcaGuide)
+  const profProg = foldProfileForMaGuide(foldProfileForBcaGuide(getProgrammeProfile(u.id, program), bcaGuide), maGuide)
   const profDate = profProg?.checkedOnText ?? ''
   // Each profile block rides in the JSX slot of the section it follows, so a
   // hub with no profile renders the exact same element tree (and RSC payload)
@@ -193,9 +226,20 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   // [BCA guide slot] Same contract as withProfile: no guide, or no data for
   // these parts, returns the node untouched, so the tree is unchanged.
   const withBca = (node: ReactNode, after: BcaGuidePart[], before: BcaGuidePart[] = []) => {
+    // [MA guide slot] on an MA hub the same slots carry the MA guide.
+    if (maGuide) return withMa(node, after.map(toMaPart), before.map(toMaPart))
     if (!bcaGuide || !bcaPartsHaveData(bcaGuide, [...before, ...after])) return node
     const render = (parts: BcaGuidePart[]) => bcaPartsHaveData(bcaGuide, parts)
       ? <BcaGuideSections guide={bcaGuide} parts={parts} cleanName={cleanName} specLinks={specLinks} specBase={`/universities/${u.id}/${programSlug}`} />
+      : null
+    return <>{render(before)}{node}{render(after)}</>
+  }
+  // [MA guide slot] Same contract as withBca. BCA slot names map to MA parts.
+  const toMaPart = (p: BcaGuidePart): MaGuidePart => p === 'specialisations' ? 'subjects' : p === 'specEntry' ? 'subjectEntry' : p
+  const withMa = (node: ReactNode, after: MaGuidePart[], before: MaGuidePart[] = []) => {
+    if (!maGuide || !maPartsHaveData(maGuide, [...before, ...after])) return node
+    const render = (parts: MaGuidePart[]) => maPartsHaveData(maGuide, parts)
+      ? <MaGuideSections guide={maGuide} parts={parts} cleanName={cleanName} specLinks={specLinks} specBase={`/universities/${u.id}/${programSlug}`} />
       : null
     return <>{render(before)}{node}{render(after)}</>
   }
@@ -283,11 +327,14 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
           a: u.eligibility || `Any Bachelor's degree with minimum 50% aggregate marks. Final year students may apply.` }]
       : isBca
         ? [{ q: `What is the eligibility for ${program} at ${cleanName}?`, a: bcaEligibilityAnswer(u.id, cleanName, bcaGuide) }]
+      // [MA page rules] guide, profile or the neutral graduation line.
+      : isMa
+        ? [{ q: `What is the eligibility for ${program} at ${cleanName}?`, a: maEligibilityAnswer(u.id, cleanName, maGuide) }]
       : programmeEligibility(u, program)
         ? [{ q: `What is the eligibility for ${program} at ${cleanName}?`, a: programmeEligibility(u, program)! }]
         : []),
     { q: `What exam mode does ${cleanName} use?`,
-      a: bcaExam ?? (isExamModeUnknown(u) ? examUnknownLine(u) : isExamCentre(u) ? EXAM_CENTRE_LINE : `${u.examMode} examinations.`) },
+      a: bcaExam ?? maExam ?? (isExamModeUnknown(u) ? examUnknownLine(u) : isExamCentre(u) ? EXAM_CENTRE_LINE : `${u.examMode} examinations.`) },
     { q: `How long does the ${program} program take at ${cleanName}?`,
       a: `${pd.duration || '2 years'}.` },
     { q: `Can I study ${program} at ${cleanName} while working full-time?`,
@@ -358,11 +405,12 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
   // no answer is dropped, and a hub left with none renders no FAQ block.
   // [BCA guide slot] guide FAQs go last, deduped on question text; FAQBlock
   // emits them in the page's single FAQPage. Same list back without a guide.
-  const shownFaqs = appendBcaGuideFaqs((hubAnswers
+  // [MA guide slot] MA guide FAQs go last the same way (same list back without a guide).
+  const shownFaqs = appendMaGuideFaqs(appendBcaGuideFaqs((hubAnswers
     ? [...baseFaqs.filter(notRepeated), ...hubAnswers.faqs.filter(f => !askedQ.has(f.q.trim().toLowerCase()))]
     : baseFaqs
   ).filter(f => !isCounsellorOnlyAnswer(f.a))
-    .filter(f => !!f.q?.trim() && !!f.a?.trim()), bcaGuide?.faqs?.items)
+    .filter(f => !!f.q?.trim() && !!f.a?.trim()), bcaGuide?.faqs?.items), maGuide?.faqs?.items)
 
   return (
     <>
@@ -494,7 +542,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
               )}
 
               {/* §5 Who Can Apply */}
-              <SectionWhoCanApply u={u} program={program} cleanName={cleanName} hideLists={!!fh || isBca} />
+              <SectionWhoCanApply u={u} program={program} cleanName={cleanName} hideLists={!!fh || isBca || isMa} />
               {fh && <FirstHandMbaSections fh={fh} part="who" />}
 
               {/* §6 Class Schedule and §7 Exams describe online delivery, so they
@@ -504,8 +552,8 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                 <FirstHandMbaSections fh={fh} part="classes" />
               ) : shouldIndexProgramme(u.id, program) && (
                 <>
-                  <SectionClasses u={u} program={program} cleanName={cleanName} examLine={bcaExam} liveBacked={isBca ? bcaGuideBacksLiveSessions(bcaGuide) : undefined} />
-                  <SectionExams u={u} program={program} cleanName={cleanName} examLine={bcaExam} />
+                  <SectionClasses u={u} program={program} cleanName={cleanName} examLine={bcaExam ?? maExam} liveBacked={isBca ? bcaGuideBacksLiveSessions(bcaGuide) : isMa ? maGuideBacksLiveSessions(maGuide) : undefined} />
+                  <SectionExams u={u} program={program} cleanName={cleanName} examLine={bcaExam ?? maExam} />
                 </>
               )}
 
@@ -572,6 +620,9 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                 {/* [BCA page rules] every BCA hub gets BcaEligibilityBlock (guide, profile or neutral line). */}
                 {isBca
                   ? <><AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} deliveryUnconfirmed={modeUnconfirmed} /><BcaEligibilityBlock guide={bcaGuide} profile={getBcaProfileEligibility(u.id)} cleanName={cleanName} /></>
+                  // [MA page rules] every MA hub gets MaEligibilityBlock; the steps print no eligibility of their own.
+                  : isMa
+                  ? <><AdmissionSteps program={program} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} deliveryUnconfirmed={modeUnconfirmed} /><MaEligibilityBlock guide={maGuide} profile={getMaProfileEligibility(u.id)} cleanName={cleanName} /></>
                   : withBca(fh
                   ? <FirstHandMbaSections fh={fh} part="admission" eligibility={programmeEligibility(u, program)} />
                   : <AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} deliveryUnconfirmed={modeUnconfirmed} />, ['eligibility'])}
@@ -604,8 +655,9 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                   exists, and the hirer lists have no source. */}
               {/* [BCA page rules] neither renders on a BCA hub: the hirer lists and
                   the alumni/placement line have no source. */}
-              {!fh && !isBca && <BeyondAdmissionSection cleanName={cleanName} />}
-              {!fh && !isBca && <TopHirers pd={pd} program={program} cleanName={cleanName} />}
+              {/* [MA page rules] nor on an MA hub. */}
+              {!fh && !isBca && !isMa && <BeyondAdmissionSection cleanName={cleanName} />}
+              {!fh && !isBca && !isMa && <TopHirers pd={pd} program={program} cleanName={cleanName} />}
               {fh && <FirstHandMbaSections fh={fh} part="notice" />}
 
               {/* §16 Reviews. CTA only until first-party rows exist. */}
@@ -714,7 +766,7 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
                   defaultProgram={program}
                 />
                 {coupon && <CouponCard coupon={coupon} universityId={u.id} program={program} universityName={cleanName} />}
-                <QuickFactsCard u={u} pd={pd} program={program} examValue={isBca ? (bcaGuide?.examMode?.value ?? null) : undefined} />
+                <QuickFactsCard u={u} pd={pd} program={program} examValue={isBca ? (bcaGuide?.examMode?.value ?? null) : isMa ? (maGuide?.examMode?.value ?? null) : undefined} />
               </div>
             </aside>
           </div>

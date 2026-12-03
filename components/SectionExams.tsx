@@ -1,4 +1,5 @@
 import type { University } from '@/lib/data'
+import { isSourcedOnlyProgramme } from '@/lib/sourced-only'
 import { ClipboardList, BookOpen, Briefcase } from 'lucide-react'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeUnknown, examUnknownLine, isExamFromHome, EXAM_ONLINE_LINE } from '@/lib/exam-mode'
 
@@ -47,7 +48,8 @@ export default function SectionExams({ u, program, cleanName, examLine }: Props)
         : `Internal assessment contributes ${u.assessmentWeighting.internal}% and the end-semester examination ${u.assessmentWeighting.external}%, as the university publishes it.`,
     }] : []),
     // BCA (P0, 2 Dec 2026): no university-specific source backs this line.
-    ...(program === 'BCA' ? [] : [{
+    // [MA page rules] 2026-12-03: nor on MA pages.
+    ...(isSourcedOnlyProgramme(program) ? [] : [{
       icon: Briefcase,
       label: 'Capstone / Project',
       desc: `Final semester includes an industry project or research dissertation. Project topic is chosen by the student with faculty guidance.`,

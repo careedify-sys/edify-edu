@@ -25,6 +25,13 @@ const PROGRAM_SUITS: Record<string, string[]> = {
     'Aspiring entrepreneurs and sales professionals',
     'Working individuals who need a UGC-approved graduation certificate',
   ],
+  // [MA page rules] 2026-12-03: MA had no entry and printed the MBA lists. These
+  // lines state no fact about any university; they describe the format.
+  MA: [
+    'Graduates who want a postgraduate degree in one subject while they keep working',
+    'Learners who can study on their own for most of each week',
+    "Readers who want a master's degree for teaching, research or further study, and will check each recruiter's own rules",
+  ],
   BCA: [
     '12th pass students interested in software development and IT',
     'Students planning the BCA → MCA career path',
@@ -45,6 +52,11 @@ const PROGRAM_ELSEWHERE: Record<string, string[]> = {
   BBA: [
     'You want a full-time campus experience with hostel and placements at top MNCs',
     'You are interested in engineering: consider B.Tech instead',
+  ],
+  MA: [
+    'You want daily classroom teaching and campus seminars',
+    'You expect the university to place you in a job after the MA',
+    'Your subject needs lab, studio or fieldwork the online format may not cover; confirm with the university',
   ],
   BCA: [
     'You want deep core CS roles, consider B.Tech instead',
