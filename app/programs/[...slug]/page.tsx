@@ -133,6 +133,15 @@ const SPEC_SLUG_MAP: Record<string, { display: string; contentKey: string; keywo
   'ai-and-ml':                     { display: 'AI and ML', contentKey: 'artificial intelligence', keywords: ['mba ai and ml india 2026'] },
 }
 
+// MCA P0 (3 Dec 2026, audits/mca-inventory-2026-12-03.md section 5): 7
+// universities list MCA in u.programs with no programDetails.MCA, so they have
+// no MCA hub (Anna, Andhra and Mumbai were in the ItemList and 404). On the MCA
+// hub and spec hubs only universities with an MCA page are counted or listed.
+// undefined for every other programme, which renders exactly as before.
+function mcaPageIds(program: string): string[] | undefined {
+  return program === 'MCA' ? UNIVERSITIES.filter(u => u.programs.includes('MCA') && !!u.programDetails?.MCA).map(u => u.id) : undefined
+}
+
 function findUniId(slug: string) {
   return UNIVERSITIES.find(u => u.id === slug || u.abbr.toLowerCase() === slug)?.id
 }
@@ -222,6 +231,12 @@ export async function generateMetadata(
   // the defect check-university-count.mjs exists to stop.
   const hubUniCount = UNIS_SLIM.filter(u => u.programs.includes(program)).length
   const hubOverride = !activeSpec ? getProgramHubSeo(programSlug, hubUniCount, year) : null
+  // MCA: the title stays frozen on hubUniCount; the description counts only
+  // universities with an MCA page, the same number the H1 prints.
+  const mcaIds = mcaPageIds(program)
+  const mcaHubDescription = !activeSpec && mcaIds
+    ? getProgramHubSeo(programSlug, UNIS_SLIM.filter(u => u.programs.includes(program) && mcaIds.includes(u.id)).length, year)?.description
+    : undefined
 
   // CTR-tuned title pattern (2026-05-25): lead with concrete number, year-in-
   // brackets hook, no em dashes, no "Compare/Explore" lead. clampTitle below
@@ -241,7 +256,8 @@ export async function generateMetadata(
 
   // CTR-tuned description: lead with most specific number, micro-CTA at end,
   // never start with "Compare" or "Explore".
-  const rawDescription = hubOverride?.description
+  const rawDescription = mcaHubDescription
+    || hubOverride?.description
     || specOverride?.description
     || specDesc
     || (activeSpec
@@ -336,7 +352,8 @@ export default async function CatchAllProgramPage(
 
   const meta = PROGRAM_META[program]
   const content = getProgramContent(program)
-  const universities = getUniversitiesByProgram(program)
+  const hubIds = mcaPageIds(program)
+  const universities = hubIds ? getUniversitiesByProgram(program).filter(u => hubIds.includes(u.id)) : getUniversitiesByProgram(program)
   // Spec pages called every non-PG programme a "3-year postgraduate program",
   // so BBA, BCA, B.Com, BA and BSc specialisations all claimed the wrong level.
   const isPgProgram = ['MBA', 'MCA', 'M.Com', 'MA', 'MSc'].includes(program)
@@ -380,7 +397,12 @@ export default async function CatchAllProgramPage(
     description: activeSpec
       ? `UGC DEB approved online ${program} with ${activeSpec} specialisation. Compare ${universities.length} top-ranked universities in India.`
       : `UGC DEB approved online ${program} programs in India. Compare ${universities.length} top-ranked universities.`,
-    provider: { '@type': 'Organization', name: 'edifyedu.in', sameAs: 'https://edifyedu.in' },
+    // MCA P0 (3 Dec 2026): edifyedu.in does not run the course. On MCA the
+    // providers are the universities listed on this page.
+    provider: hubIds
+      ? (activeSpec ? universities.filter(u => u.programDetails[program]?.specs?.some(s => getSpecName(s) === activeSpec)) : universities)
+          .map(u => ({ '@type': 'CollegeOrUniversity', name: formatUniversityDisplayName(u.name), sameAs: `https://edifyedu.in/universities/${u.id}` }))
+      : { '@type': 'Organization', name: 'edifyedu.in', sameAs: 'https://edifyedu.in' },
     educationalLevel: program.startsWith('M') ? 'Postgraduate' : 'Undergraduate',
     // Price range from getDisplayFee only. The raw feeMin/feeMax above are
     // MBA-led and include placeholder range floors, so they never reach schema.
@@ -804,7 +826,7 @@ export default async function CatchAllProgramPage(
             </Link>
           </div>
         </div>
-        <ProgramHubClient program={program} programFees={programFees} />
+        <ProgramHubClient program={program} programFees={programFees} onlyIds={hubIds} />
         <div className="max-w-7xl mx-auto px-4 pb-10">
           <ProgrammeComparisonTable program={program} programSlug={programSlug} />
         </div>

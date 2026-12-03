@@ -8,7 +8,7 @@ import { ChevronRight, CheckCircle } from 'lucide-react'
 import type { University, ProgramDetail } from '@/lib/data'
 import { getUniversitiesByProgram, getPeerUniversities } from '@/lib/data'
 import { getShortUniversityName } from '@/lib/format'
-import { getSpecContent, getSpecFallback, getBcaSpecContent } from '@/lib/content'
+import { getSpecContent, getSpecFallback, getBcaSpecContent, getMcaSpecContent } from '@/lib/content'
 import { getSyllabus } from '@/lib/syllabus'
 import { bodyDebBasis, isOnDebRegisterBody } from '@/lib/seo/deb-basis'
 import { COUPONS } from '@/lib/coupons'
@@ -63,6 +63,9 @@ import { isExamCentre, EXAM_CENTRE_LINE, isExamModeUnknown, examUnknownLine, isE
 // BCA guide (2026-12-02): data/bca-guides/<id>.json, BCA spec pages only.
 import { getBcaGuide, appendBcaGuideFaqs, bcaGuideSpecFor, bcaGuideFaqsForSpec, getBcaProfileEligibility, bcaExamLine, bcaGuideBacksLiveSessions } from '@/lib/bca-guides'
 import BcaGuideSections, { bcaPartsHaveData, BcaEligibilityBlock, type BcaGuidePart } from './BcaGuideSections'
+// MCA guide (2026-12-03): data/mca-guides/<id>.json, MCA spec pages only. Same contract as BCA.
+import { getMcaGuide, appendMcaGuideFaqs, mcaGuideSpecFor, mcaGuideFaqsForSpec, getMcaProfileEligibility, mcaExamLine, mcaExamValue, mcaGuideBacksLiveSessions } from '@/lib/mca-guides'
+import McaGuideSections, { mcaPartsHaveData, McaEligibilityBlock, type McaGuidePart } from './McaGuideSections'
 
 // ── Inline bold renderer: converts **text** → <strong> at render time ─────────
 
@@ -295,7 +298,8 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
   const coupon     = COUPONS.find(c => c.universityId === u.id && (c.program === program || c.program === 'All')) || null
   // [BCA page rules] P0 2 Dec 2026: BCA spec pages read only the BCA-safe subset
   // (lib/content.ts getBcaSpecContent), with no MBA/MCA fallback.
-  const specContent = program === 'BCA' ? getBcaSpecContent(spec) : (getSpecContent(spec) || getSpecFallback(spec, program))
+  // [MCA page rules] P0 3 Dec 2026: MCA spec pages use the same safe lookup (getMcaSpecContent).
+  const specContent = program === 'BCA' ? getBcaSpecContent(spec) : program === 'MCA' ? getMcaSpecContent(spec) : (getSpecContent(spec) || getSpecFallback(spec, program))
 
   // Sibling specialisation links. Built from the same two sources the programme
   // hub uses, canonicalised through resolveSpec so no href is an alias that
@@ -349,7 +353,15 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
   // university-syllabus claim in the FAQs, eligibility from the guide or the
   // profile, and an exam mode only from the guide.
   const isBca = program === 'BCA'
-  const bcaExam = isBca ? bcaExamLine(u, bcaGuide) : undefined
+  // [MCA guide slot + page rules] 3 Dec 2026 (audits/mca-inventory-2026-12-03.md
+  // 2B, L1-L18): the BCA rules, for MCA spec pages. mcaLiveGuide is the guide
+  // without the specJson condition, for the live-sessions checks (as BCA does).
+  const isMca = program === 'MCA'
+  const mcaLiveGuide = isMca && shouldIndexProgramme(u.id, program) && !bodyDebBasis(u.id, program)?.deliveryUnconfirmed ? getMcaGuide(u.id) : null
+  const mcaGuide = !specJson ? mcaLiveGuide : null
+  const mcaLive = isMca && mcaGuideBacksLiveSessions(mcaLiveGuide)
+  // The exam line for BCA and MCA spec pages (sources only); undefined elsewhere.
+  const bcaExam = isBca ? bcaExamLine(u, bcaGuide) : isMca ? mcaExamLine(u, mcaLiveGuide) : undefined
 
   // Exact rupees via getExactFee; this FAQ printed raw pd.fees ("₹1.61L–₹2.00L")
   // or a "₹{feeMin/1000}K+" built from the MBA-led feeMin.
@@ -367,12 +379,12 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
     ? `Total fee is ${specFeeText}.`
     : feeAnswerSentences(getExactFee(u, program as Program), { u, program: program as Program })
   const templateFaqs: { q: string; a: string }[] = [
-    { q: `Is ${cleanName} Online ${program} in ${spec} valid for jobs?`, a: bodyDebBasis(u.id, program) ? `${bodyDebBasis(u.id, program)!.sentence}${u.naac ? ` It is NAAC ${u.naac} accredited.` : ''} Confirm in writing that the degree meets the recognition your employer asks for.` : `Yes. ${cleanName} is UGC DEB approved${u.naac ? ` and NAAC ${u.naac} accredited` : ''}.${isBca ? ' Confirm in writing that the degree meets the recognition your employer asks for.' : ' The degree is identical to an on-campus degree.'}` },
+    { q: `Is ${cleanName} Online ${program} in ${spec} valid for jobs?`, a: bodyDebBasis(u.id, program) ? `${bodyDebBasis(u.id, program)!.sentence}${u.naac ? ` It is NAAC ${u.naac} accredited.` : ''} Confirm in writing that the degree meets the recognition your employer asks for.` : `Yes. ${cleanName} is UGC DEB approved${u.naac ? ` and NAAC ${u.naac} accredited` : ''}.${isBca || isMca ? ' Confirm in writing that the degree meets the recognition your employer asks for.' : ' The degree is identical to an on-campus degree.'}` },
     { q: `What is the fee for ${program} ${spec} at ${cleanName}?`, a: `${specFeeAnswer ?? 'The fee for the current intake is not published on this page yet.'} ${emiSentence(ownPlan?.rows.find(r => /emi/i.test(r.mode))?.instalment ?? programmeEmiFrom(u, program), program === 'MBA' ? undefined : NO_PROGRAMME_EMI)}` },
     // integ QA 2026-12-02: no live-session claim where the online mode is not confirmed.
-    { q: `Can I work while doing ${program} in ${spec} from ${cleanName}?`, a: isBca ? `Our counsellor can confirm the current class schedule and attendance policy for this programme. ${bcaExam}` : `${bodyDebBasis(u.id, program)?.deliveryUnconfirmed ? 'Our counsellor can confirm the current class schedule and attendance policy for this programme.' : 'Yes. Live sessions on weekends, recordings available 24/7.'} ${isExamModeUnknown(u) ? examUnknownLine(u) : isExamCentre(u) ? EXAM_CENTRE_LINE : isExamFromHome(u) ? `${u.examMode} assessments. No campus visits required.` : `${u.examMode} assessments.`}` },
+    { q: `Can I work while doing ${program} in ${spec} from ${cleanName}?`, a: isBca ? `Our counsellor can confirm the current class schedule and attendance policy for this programme. ${bcaExam}` : isMca ? `${mcaLive ? `${cleanName} lists live online sessions for this MCA. Confirm the current class schedule and attendance policy with the university.` : 'Our counsellor can confirm the current class schedule and attendance policy for this programme.'} ${bcaExam}` : `${bodyDebBasis(u.id, program)?.deliveryUnconfirmed ? 'Our counsellor can confirm the current class schedule and attendance policy for this programme.' : 'Yes. Live sessions on weekends, recordings available 24/7.'} ${isExamModeUnknown(u) ? examUnknownLine(u) : isExamCentre(u) ? EXAM_CENTRE_LINE : isExamFromHome(u) ? `${u.examMode} assessments. No campus visits required.` : `${u.examMode} assessments.`}` },
     { q: `What career opportunities does ${spec} specialisation offer?`, a: specContent?.careerBeginner?.length ? `${specContent.careerBeginner[0]?.title} and other roles.` : pd.avgSalary ? `Graduates typically enter ${spec}-related roles with salary ranges of ${pd.avgSalary} depending on experience.` : `Graduates typically enter ${spec}-related roles.` },
-    { q: `What syllabus is covered in ${spec} specialisation?`, a: isBca ? `Ask ${cleanName} for the current semester-wise course list for the ${spec} specialisation.` : specContent?.skills?.length ? `Key areas include: ${specContent.skills.slice(0, 5).join(', ')}.` : `The specialisation covers core ${spec} subjects along with project work and industry case studies.` },
+    { q: `What syllabus is covered in ${spec} specialisation?`, a: isBca || isMca ? `Ask ${cleanName} for the current semester-wise course list for the ${spec} specialisation.` : specContent?.skills?.length ? `Key areas include: ${specContent.skills.slice(0, 5).join(', ')}.` : `The specialisation covers core ${spec} subjects along with project work and industry case studies.` },
     { q: `Is ${cleanName} NAAC accredited?`, a: (() => { const r = formatRank(u, preferForProgram(program)); return u.naac ? `Yes. ${cleanName} is NAAC ${u.naac} accredited${r.rank !== null ? ` with a ${r.label} rank` : ''}.` : `No NAAC grade is published on this page yet. Check the current grade at naac.gov.in.` })() },
     { q: `What is the exam mode for ${cleanName} ${program}?`, a: bcaExam ?? (isExamModeUnknown(u) ? examUnknownLine(u) : isExamCentre(u) ? EXAM_CENTRE_LINE : `${u.examMode} assessments.`) },
     { q: `How long is the ${program} ${spec} program at ${cleanName}?`, a: `${pd.duration || '2 years'}.` },
@@ -406,6 +418,12 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
     return <>{node}<BcaGuideSections guide={bcaGuide} parts={after} cleanName={cleanName} spec={spec} specEntry={bcaSpecEntry} /></>
   }
   const bcaSpecFaqs = bcaGuideFaqsForSpec(bcaGuide, spec)
+  const mcaSpecEntry = mcaGuideSpecFor(mcaGuide, specSlug, spec)
+  const withMca = (node: React.ReactNode, after: McaGuidePart[]) => {
+    if (!mcaGuide || !mcaPartsHaveData(mcaGuide, after, mcaSpecEntry)) return node
+    return <>{node}<McaGuideSections guide={mcaGuide} parts={after} cleanName={cleanName} spec={spec} specEntry={mcaSpecEntry} /></>
+  }
+  const mcaSpecFaqs = mcaGuideFaqsForSpec(mcaGuide, spec)
 
   // Curriculum deep dive section (generic path only)
   const CurriculumDive = () => {
@@ -419,7 +437,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
         {specContent.skills?.length > 0 && (
           <>
             {/* [BCA page rules] generic subject topics, not this university's courses. */}
-            <h3 className="text-sm font-bold text-slate-700 mb-2">{isBca ? `Topics in ${spec}` : "Skills You'll Build"}</h3>
+            <h3 className="text-sm font-bold text-slate-700 mb-2">{isBca || isMca ? `Topics in ${spec}` : "Skills You'll Build"}</h3>
             <div className="flex flex-wrap gap-2 mb-4">
               {specContent.skills.slice(0, 10).map(s => (
                 <span key={s} className="px-2.5 py-1 bg-blue-50 text-blue-700 border border-blue-100 text-xs rounded-full font-medium">
@@ -705,14 +723,14 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                   <UniHighlights u={u} program={program} cleanName={cleanName} />
                   <ProgrammeModeNotice uniId={u.id} program={program} />
                   {/* [BCA guide slot] this spec's guide entry follows About. */}
-                  {withBca(<SectionAbout u={u} program={program} pd={pd} cleanName={cleanName} spec={spec} />, ['specEntry'])}
+                  {withMca(withBca(<SectionAbout u={u} program={program} pd={pd} cleanName={cleanName} spec={spec} />, ['specEntry']), ['specEntry'])}
                   <UniversityVideo ids={[u.id]} pageUrl={`https://edifyedu.in/universities/${u.id}/${programSlug}/${specSlug}`} />
-                  <SectionWhoCanApply u={u} program={program} cleanName={cleanName} hideLists={isBca} />
+                  <SectionWhoCanApply u={u} program={program} cleanName={cleanName} hideLists={isBca || isMca} />
                   {/* Suppressed for mode-unverified universities: both sections
                       assert online delivery. See lib/seo/should-index.ts. */}
                   {shouldIndexProgramme(u.id, program) && (
                     <>
-                      <SectionClasses u={u} program={program} cleanName={cleanName} examLine={bcaExam} liveBacked={isBca ? bcaGuideBacksLiveSessions(shouldIndexProgramme(u.id, program) && !bodyDebBasis(u.id, program)?.deliveryUnconfirmed ? getBcaGuide(u.id) : null) : undefined} />
+                      <SectionClasses u={u} program={program} cleanName={cleanName} examLine={bcaExam} liveBacked={isBca ? bcaGuideBacksLiveSessions(shouldIndexProgramme(u.id, program) && !bodyDebBasis(u.id, program)?.deliveryUnconfirmed ? getBcaGuide(u.id) : null) : isMca ? mcaLive : undefined} />
                       <SectionExams u={u} program={program} cleanName={cleanName} examLine={bcaExam} />
                     </>
                   )}
@@ -721,11 +739,11 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                   <CurriculumDive />
 
                   {/* [BCA guide slot] programme structure follows the syllabus. */}
-                  {withBca(syllabus && (['sem1','sem2','sem3','sem4','sem56','coreSpec','research','capstone'] as const).some(k => !!(syllabus as any)[k]) ? (
+                  {withMca(withBca(syllabus && (['sem1','sem2','sem3','sem4','sem56','coreSpec','research','capstone'] as const).some(k => !!(syllabus as any)[k]) ? (
                     <SectionSyllabus syllabus={syllabus} program={program} universityName={cleanName} />
                   ) : (
                     <RequestSyllabusCard uniId={u.id} uniName={cleanName} program={program} />
-                  ), ['structure'])}
+                  ), ['structure']), ['structure'])}
 
                   <FeeBreakdown u={u} pd={pd} program={program} cleanName={cleanName} spec={specSlug} />
 
@@ -742,11 +760,14 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                   {/* [BCA page rules] every BCA spec page gets BcaEligibilityBlock (guide, profile or neutral line). */}
                   {isBca
                     ? <><AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} deliveryUnconfirmed={!!bodyDebBasis(u.id, program)?.deliveryUnconfirmed} /><BcaEligibilityBlock guide={bcaGuide} profile={getBcaProfileEligibility(u.id)} cleanName={cleanName} /></>
+                    : isMca
+                    ? <><AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} deliveryUnconfirmed={!!bodyDebBasis(u.id, program)?.deliveryUnconfirmed} /><McaEligibilityBlock guide={mcaLiveGuide} profile={getMcaProfileEligibility(u.id)} cleanName={cleanName} /></>
                     : withBca(<AdmissionSteps program={program} eligibility={programmeEligibility(u, program)} noPaymentModes={hasNoPublishedPaymentPlan(u, program as Program)} deliveryUnconfirmed={!!bodyDebBasis(u.id, program)?.deliveryUnconfirmed} />, ['eligibility'])}
                   <SectionPlacements pd={pd} cleanName={cleanName} program={program} deliveryUnconfirmed={!!bodyDebBasis(u.id, program)?.deliveryUnconfirmed} />
                   {/* [BCA page rules] neither renders on a BCA spec page (no source). */}
-                  {!isBca && <BeyondAdmissionSection cleanName={cleanName} />}
-                  {!isBca && <TopHirers pd={pd} program={program} cleanName={cleanName} />}
+                  {/* [MCA page rules] nor on an MCA spec page (inventory L1, L2). */}
+                  {!isBca && !isMca && <BeyondAdmissionSection cleanName={cleanName} />}
+                  {!isBca && !isMca && <TopHirers pd={pd} program={program} cleanName={cleanName} />}
                   <section className="rounded-xl border border-slate-200 bg-white p-6">
                     <h2 className="text-lg font-bold mb-2" style={{ color: '#0B1533' }}>Studied here?</h2>
                     <p className="text-sm text-slate-600 mb-4">
@@ -783,7 +804,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                   />
 
                   {/* [BCA guide slot] programme-wide guide FAQs appended (deduped), then their sources note. */}
-                  {withBca(<FAQBlock faqs={appendBcaGuideFaqs(faqs, bcaSpecFaqs)} title={`${cleanName} ${shouldIndexUniversity(u.id) ? 'Online ' : ''}${program} FAQs`} />, bcaSpecFaqs.length ? ['faqSources'] : [])}
+                  {withMca(withBca(<FAQBlock faqs={appendMcaGuideFaqs(appendBcaGuideFaqs(faqs, bcaSpecFaqs), mcaSpecFaqs)} title={`${cleanName} ${shouldIndexUniversity(u.id) ? 'Online ' : ''}${program} FAQs`} />, bcaSpecFaqs.length ? ['faqSources'] : []), mcaSpecFaqs.length ? ['faqSources'] : [])}
                   {siblingSpecBlock}
                   {keywordLinkBlock}
 
@@ -807,7 +828,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
               <div className="sticky top-4 space-y-4">
                 <StickyLeadCard universityName={u.name} universityId={u.id} defaultProgram={program} />
                 {coupon && <CouponCard coupon={coupon} universityId={u.id} program={program} universityName={cleanName} />}
-                <QuickFactsCard u={u} pd={pd} program={program} examValue={isBca ? (bcaGuide?.examMode?.value ?? null) : undefined} />
+                <QuickFactsCard u={u} pd={pd} program={program} examValue={isBca ? (bcaGuide?.examMode?.value ?? null) : isMca ? mcaExamValue(u.id, mcaLiveGuide) : undefined} />
               </div>
             </aside>
           </div>

@@ -211,6 +211,13 @@ echo "pre-commit: check-bca-guides"
 npx tsx scripts/check-bca-guides.mjs --self-test || exit 1
 npx tsx scripts/check-bca-guides.mjs || exit 1
 
+# MCA guides (data/mca-guides/<id>.json, 2026-12-03). The BCA validator through
+# lib/programme-guide-core.ts plus MCA rules (no MBA-style eligibility or
+# management roles, aicte-india.org allowed). Self-test first, then the files.
+echo "pre-commit: check-mca-guides"
+npx tsx scripts/check-mca-guides.mjs --self-test || exit 1
+npx tsx scripts/check-mca-guides.mjs || exit 1
+
 # Fact-sweep leftovers: broken "**...):**" role labels, unbalanced whoHires
 # lines, typed "N% cheaper" fee comparisons. Batch 3.1 shipped 103 broken
 # labels to 51 live pages. See scripts/check-page-content-facts.mjs.

@@ -76,18 +76,21 @@ interface Props {
   // null = suppressed or unknown. UNIS_SLIM feeMin/feeMax are MBA-led and must
   // not be shown on a non-MBA hub.
   programFees: Record<string, string | null>
+  // MCA P0 (3 Dec 2026): only these universities are counted and listed (the
+  // ones with an MCA page). Undefined for every other programme.
+  onlyIds?: string[]
 }
 
 // No hub-wide "from X to Y" fee: the floor of a cross-university range is a
 // derived superlative, and floors like IGNOU's BA Rs 9,600 or a 3x-wide range
 // are exactly where those go wrong (memory: feedback_never_derive_fees).
-export default function ProgramHubClient({ program, programFees }: Props) {
+export default function ProgramHubClient({ program, programFees, onlyIds }: Props) {
   const info = PROGRAM_INFO[program] || { title: `Online ${program} in India`, level: 'Degree', duration: '2-3 Years', description: `UGC-DEB approved online ${program} programmes.` }
 
   const unis = useMemo(() => {
     const prefer = preferForProgram(program)
     return UNIS_SLIM
-      .filter(u => u.programs.includes(program))
+      .filter(u => u.programs.includes(program) && (!onlyIds || onlyIds.includes(u.id)))
       .sort((a, b) => {
         // Preferred unis first, then by the right NIRF category for this program
         // (Management rank on MBA/management surfaces, University elsewhere).
@@ -96,7 +99,7 @@ export default function ProgramHubClient({ program, programFees }: Props) {
         const bPref = PREFERRED_UNI_IDS.includes(b.id) ? -1000 : 0
         return (aPref + formatRank(a, prefer).sortKey) - (bPref + formatRank(b, prefer).sortKey)
       })
-  }, [program])
+  }, [program, onlyIds])
 
   const feeKnown = Object.values(programFees).filter(Boolean).length
 
@@ -155,7 +158,7 @@ export default function ProgramHubClient({ program, programFees }: Props) {
             { q: `Is online ${program} valid for jobs?`, a: `Yes, when the university is UGC-DEB entitled for online ${program} in your admission session. Regulation 22 of the UGC ODL and Online Regulations 2020 treats these degrees as equivalent to campus degrees. Check the entitlement on deb.ugc.ac.in before you pay.` },
             { q: `How much does online ${program} cost?`, a: feeKnown > 0 ? `It depends on the university. Each card below shows the total ${program} fee where we can confirm it, which is ${feeKnown} of ${unis.length} universities. Fees are indicative, so talk to our counsellor for the current figure.` : `We cannot yet confirm a ${program} fee for these universities. Talk to our counsellor for the current fee.` },
             { q: `How long is online ${program}?`, a: `Standard duration is ${info.duration}. Universities set a maximum period to finish, which is longer than the standard duration.` },
-            { q: `What is the eligibility for online ${program}?`, a: `${info.level === 'Postgraduate' ? 'A bachelor\'s degree from a recognised university. Many universities ask for 50% marks, so check the programme page.' : 'Class 12 (10+2) or equivalent from a recognised board, including open schooling. Some universities set a minimum percentage, so check the programme page.'}` },
+            { q: `What is the eligibility for online ${program}?`, a: `${program === 'MCA' ? 'A bachelor\'s degree from a recognised university. Each university sets its own subject, maths and minimum-marks rules, so check the university\'s programme page.' : info.level === 'Postgraduate' ? 'A bachelor\'s degree from a recognised university. Many universities ask for 50% marks, so check the programme page.' : 'Class 12 (10+2) or equivalent from a recognised board, including open schooling. Some universities set a minimum percentage, so check the programme page.'}` },
           ].map((faq, i) => (
             <details key={i} className="rounded-xl border border-slate-200 bg-white">
               <summary className="px-5 py-3 text-sm font-semibold cursor-pointer" style={{ color: '#0B1533' }}>{faq.q}</summary>

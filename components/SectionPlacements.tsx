@@ -14,7 +14,8 @@ export default function SectionPlacements({ pd, cleanName, program, deliveryUnco
   // BCA (P0, 2 Dec 2026): the BCA roles lists are MBA roles on 16 records and
   // unsourced on the rest, and the fallback line below names management
   // sectors. Neither renders on a BCA page.
-  const isBca = program === 'BCA'
+  // MCA (P0, 3 Dec 2026): the MCA roles are one unsourced list on 56 of 67 records.
+  const isBca = program === 'BCA' || program === 'MCA'
   const hasRoles = !isBca && pd.roles && pd.roles.length > 0
 
   return (

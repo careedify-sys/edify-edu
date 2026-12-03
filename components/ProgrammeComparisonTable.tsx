@@ -56,7 +56,9 @@ export default function ProgrammeComparisonTable({
   const today = new Date()
   const asOf = today.toISOString().slice(0, 10)
 
+  // MCA P0 (3 Dec 2026): only universities with an MCA page (programDetails.MCA).
   const rows = (getUniversitiesByProgram(program) as University[])
+    .filter(u => program !== 'MCA' || !!u.programDetails?.MCA)
     .map(u => {
       const naac = verifiedNaac(u.id, today)
       const nirf = nirfCell(u)

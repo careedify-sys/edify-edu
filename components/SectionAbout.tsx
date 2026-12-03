@@ -122,15 +122,22 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
       <div className="space-y-3 text-[15px] text-slate-600 leading-relaxed">
         {spec ? (
           <>
+            {program === 'MCA' ? (
+              // MCA (P0, 3 Dec 2026): no "accredited NAAC ." when the university has no grade on record.
+              <p>
+                {cleanName} offers an Online {program} with {spec} specialisation{(() => { const c = [debGap ? '' : basis ? 'run under UGC approval as an Institution of Eminence' : 'approved by UGC DEB', u.naac ? `accredited NAAC ${u.naac}` : ''].filter(Boolean).join(' and '); return c ? `, ${c}` : '' })()}. The {yearsText} program is designed for working professionals and fresh graduates who want to build expertise in {spec.toLowerCase()} without stepping away from work.
+              </p>
+            ) : (
             <p>
               {cleanName} offers an Online {program} with {spec} specialisation, {debGap ? '' : `${basis ? 'run under UGC approval as an Institution of Eminence' : 'approved by UGC DEB'} and `}accredited NAAC {u.naac}. The {yearsText} program is designed for working professionals and fresh graduates who want to build expertise in {spec.toLowerCase()} without stepping away from work.
             </p>
+            )}
             <p>
               {debGap
                 ? debGap.warning
                 : basis
                 ? basis.sentence
-                : program === 'BCA'
+                : program === 'BCA' || program === 'MCA'
                 ? 'UGC DEB approval means the degree meets Indian regulatory standards for distance and online education. Confirm in writing that it meets the recognition your employer or next university asks for.'
                 : `The degree carries the same institutional weight as an on-campus ${program} and is valid for private sector employers, government recruitment portals, and further postgraduate studies. UGC DEB approval means the degree meets Indian regulatory standards for distance and online education.`}
             </p>
@@ -139,8 +146,8 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
           <>
             {customIntro ? (
               <p>{customIntro}</p>
-            ) : program === 'BCA' ? (
-              // BCA fact fixes E (2 Dec 2026): no source for live and recorded sessions on a BCA.
+            ) : program === 'BCA' || program === 'MCA' ? (
+              // BCA fact fixes E (2 Dec 2026), MCA P0 (3 Dec 2026): no source for live and recorded sessions.
               <p>
                 {cleanName} runs an Online {program} program{debGap ? '' : ` ${basis ? 'under UGC approval as an Institution of Eminence' : 'recognised by UGC DEB'}`}, designed for working professionals and fresh graduates aiming for careers in {isIT ? 'software development, data science, and IT management' : 'business management, finance, and leadership'}. The {yearsText} programme is studied online. Confirm the class schedule and study mode with the university.
               </p>
@@ -150,7 +157,7 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
               </p>
             )}
             {/* Hub facts 2026-12-02: a grade whose cycle passed our computed date is dated, never "holds" (lib/seo/naac-dated.ts). */}
-            {program === 'BCA' ? (
+            {program === 'BCA' || program === 'MCA' ? (
               <p>
                 {u.naac ? (naacDatedGrade(u.id, u.naac) ? `The university was graded NAAC ${naacDatedGrade(u.id, u.naac)}` : `The university holds NAAC ${u.naac} accreditation`) : debGap ? 'The university has no NAAC grade on record here' : 'The university is UGC-DEB entitled for online delivery'}
                 {(() => { const r = formatRank(u, preferForProgram(program)); return r.rank !== null ? `${u.naac && naacDatedGrade(u.id, u.naac) ? '. It holds' : ' and'} a ${r.label} rank` : '' })()}.
@@ -166,7 +173,7 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
             {pd.specs && pd.specs.length > 0 && (
               <p>
                 {/* BCA (P0, 2 Dec 2026): no exam clause above (sources-only exam rule) and no capstone clause here; neither has a BCA source. */}
-                Students choose a specialisation from {formatSpecList(officialSpecNames(u.id, program) ? [...officialSpecNames(u.id, program)!] : pd.specs, 4)}{program === 'BCA' ? '.' : ', completing the program with an industry project or capstone that reflects their chosen track.'}
+                Students choose a specialisation from {formatSpecList(officialSpecNames(u.id, program) ? [...officialSpecNames(u.id, program)!] : pd.specs, 4)}{program === 'BCA' || program === 'MCA' ? '.' : ', completing the program with an industry project or capstone that reflects their chosen track.'}
               </p>
             )}
           </>

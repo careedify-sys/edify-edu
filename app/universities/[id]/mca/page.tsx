@@ -18,7 +18,6 @@ import { getExactFee, formatExactFeeShort } from '@/lib/fees'
 import { hubBodyPrintsFee } from '@/lib/fee-plans'
 import { shouldIndexProgrammeHub } from '@/lib/seo/should-index'
 import { getProgramSchemaOffer, getProgramSchemaFeeFragment } from '@/lib/seo/program-schema'
-import { getMasterSyllabus } from '@/lib/content'
 import UniProgramBody from '@/components/UniProgramBody'
 import { pageKeywords } from '@/lib/page-keywords'
 import { resolveProgramme } from '@/lib/seo/resolve-programme'
@@ -52,7 +51,6 @@ export async function generateMetadata(
   const year = new Date().getFullYear()
   const titleName = getTitleName(u.id, u.name, u.abbr)
   const shortName = getShortTitleName(u.id, u.shortName, u.name, u.abbr)
-  const syllabus = getMasterSyllabus(u.id, 'MCA') as any
   // Title and description fee: exact rupees from getExactFee, list price for a
   // list-vs-discount fee. getDisplayFee's compact form was parsed from
   // abbreviated pd.fees ("₹1.61L" for a ₹1,61,600 fee).
@@ -76,7 +74,12 @@ export async function generateMetadata(
   // leave a description; titles stay frozen).
   const debTail = bodyDebBasis(u.id, 'MCA')?.metaSentence ?? 'UGC-DEB approved.'
   const bodyPrintsFee = hubBodyPrintsFee(uReal, 'MCA')
-  const baseDescription = clampDescription(syllabus?.metaDesc || (feeTok
+  // MCA P0 (3 Dec 2026, audits/mca-inventory-2026-12-03.md 0b, 2C): the legacy
+  // lib/content.ts MASTER_SYLLABUS metaDesc/metaKeywords no longer reach the
+  // head. They won on 52 hubs, printed unsourced "Rs. NNK total" fees (Parul
+  // 4x below the body) and bypassed the fee gates. The code-built description
+  // and keywords below follow the body. The title never read them.
+  const baseDescription = clampDescription((feeTok
     ? `${titleName} ${onlinePrefix(u.id)}MCA ${year}: ${feeTok} fees${specCount > 0 ? `, ${specCount}+ specialisations` : ''}${naacSegment(u.naac)}${nirfStr}. ${debTail} Check syllabus and eligibility free.`
     : `${titleName} ${onlinePrefix(u.id)}MCA ${year}${specCount > 0 ? `: ${specCount}+ specialisations` : ''}${naacSegment(u.naac)}${nirfStr}.${bodyPrintsFee ? '' : ' Fee on request from our counsellor.'} ${debTail}`))
 
@@ -90,14 +93,16 @@ export async function generateMetadata(
   ].join(', ')
 
   // Mode-unverified universities: see lib/seo/mode-unverified.ts.
-  const description = shouldIndexUniversity(u.id)
+  // MCA P0 (3 Dec 2026), as BCA final QA B1: passing 'MCA' also applies a
+  // programme-level doubt, so a gated MCA hub carries no approval claim.
+  const description = shouldIndexUniversity(u.id, 'MCA')
     ? baseDescription
-    : unverifiedDescription(u.name, 'MCA')
+    : unverifiedDescription(u.name, 'MCA', u.id)
 
   return {
     title,
     description,
-    keywords: syllabus?.metaKeywords || dynamicKw,
+    keywords: dynamicKw,
     alternates: { canonical: `https://edifyedu.in/universities/${u.id}/mca` },
     openGraph: { title, description, type: 'website', images: [{ url: 'https://edifyedu.in/og.png', width: 1200, height: 630 }] },
     twitter: { card: 'summary', title, description, images: ['https://edifyedu.in/og.png'] },

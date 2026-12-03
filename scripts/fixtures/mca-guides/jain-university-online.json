@@ -1,0 +1,67 @@
+{
+  "id": "jain-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/jain-university-online-online-mca-2026-12.md",
+  "fixture": true,
+  "sections": {
+    "overview": {
+      "text": "Fixture overview for layout testing only. This paragraph stands in for the two to four sentences a writer drafts from official sources. It never ships to a live page.",
+      "sources": ["https://onlinejain.com/online-mca"]
+    },
+    "structure": {
+      "text": "Fixture structure lead. The programme runs over 2 years in four semesters.",
+      "items": [
+        { "label": "Duration", "value": "2 years, 4 semesters", "source": "https://onlinejain.com/online-mca" },
+        { "label": "Exam mode", "value": "Fixture exam mode value", "source": "https://onlinejain.com/online-mca" },
+        { "label": "Credits", "value": "Fixture credit count", "source": "https://onlinejain.com/online-mca" },
+        { "label": "Project", "value": "Fixture final-semester project line", "source": "https://onlinejain.com/online-mca" }
+      ],
+      "sources": ["https://onlinejain.com/online-mca"]
+    },
+    "syllabus": [
+      { "semester": 1, "subjects": ["Fixture subject: advanced programming", "Fixture subject: discrete mathematics", "Fixture subject: computer networks", "Fixture subject: office packages"], "source": "https://onlinejain.com/online-mca" },
+      { "semester": 2, "subjects": ["Fixture subject: data structures and algorithms", "Fixture subject: web development with ASP.NET", "Fixture subject: database systems"], "source": "https://onlinejain.com/online-mca" }
+    ],
+    "learning": {
+      "text": "Fixture learning lead, standing in for what the university says about delivery.",
+      "items": [
+        { "text": "Fixture learning item: recorded lectures on the learning platform.", "source": "https://onlinejain.com/online-mca" },
+        { "text": "Fixture learning item: live sessions with faculty each week.", "source": "https://onlinejain.com/online-mca" }
+      ]
+    },
+    "specialisations": [
+      { "name": "Data Science", "specSlug": "data-science", "text": "Fixture description of the Data Science track, one or two sentences long.", "source": "https://onlinejain.com/online-mca" },
+      { "name": "Cloud Computing", "specSlug": null, "text": "Fixture description of the Cloud Computing track.", "source": "https://onlinejain.com/online-mca" },
+      { "name": "Fixture Elective Track", "specSlug": null, "text": "Fixture track the university lists that has no page here yet.", "source": "https://onlinejain.com/online-mca", "notOnSite": true }
+    ],
+    "examMode": {
+      "value": "Fixture exam line: online proctored examinations",
+      "source": "https://onlinejain.com/online-mca"
+    },
+    "eligibility": {
+      "text": "Fixture eligibility line: a bachelor's degree with Mathematics at 10+2 or graduation level and 50% marks, as the university prints it.",
+      "source": "https://onlinejain.com/online-mca"
+    },
+    "fit": {
+      "suits": [
+        { "text": "Fixture fit line: you hold a degree with maths and want a master's you can study around work.", "basis": "eligibility" },
+        { "text": "Fixture fit line: you can give four semesters of steady study time.", "basis": "structure" }
+      ],
+      "skip": [
+        { "text": "Fixture skip line: you want exams at a campus centre.", "basis": "examMode" },
+        { "text": "Fixture skip line: you want a syllabus heavy on hardware.", "basis": "syllabus" }
+      ]
+    },
+    "careers": {
+      "text": "Fixture careers lead, standing in for the roles the university lists.",
+      "roles": ["Software developer", "Data analyst", "Cloud engineer"],
+      "support": [
+        { "text": "Fixture support item: resume workshops for final-semester learners.", "source": "https://onlinejain.com/online-mca" }
+      ]
+    },
+    "faqs": [
+      { "q": "How long is the fixture MCA?", "a": "Fixture answer: 2 years across 4 semesters.", "source": "https://onlinejain.com/online-mca" },
+      { "q": "Does the fixture MCA have a project?", "a": "Fixture answer: yes, a final-semester project.", "source": "https://onlinejain.com/online-mca" }
+    ]
+  }
+}

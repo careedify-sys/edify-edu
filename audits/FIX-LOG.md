@@ -11703,3 +11703,28 @@ Passed in the browser: paste counts (7 valid, 4 eligible, 1 opted out), save to 
 - Low (security 4): people ineligible at approval stayed queued and were sent once consent arrived, so a campaign could exceed the approved count. Fix: approval skips them with the reason; back to draft re-queues them. Low (security 3): the recipients trigger now reads the campaign FOR SHARE, so a row cannot slip in during an approval. Low (security 7): table grants revoked from anon and authenticated on the 5 new tables.
 - Nits: the sweep skips campaigns when WA_INBOX_MOCK=1, so a developer machine with real keys never sends; a stale file name in a migration comment.
 Left as is, with reasons: the template's text is not frozen at approval (Meta sends edits of an approved template back to review, and the worker checks the live status before each batch); non-owner roles can page phones (only the owner role exists); rows stuck in "sending" after a killed sweep count against the budget until the next claim (errs towards spending less).
+
+## 2026-12-03 · MCA guide pipeline and MCA P0 cleanup (branch claude/mca-enrichment-54b5d0, not pushed)
+
+What: the BCA guide pipeline now serves MCA, and MCA pages stop printing the template claims the BCA cleanup (840bb450) removed. Sources: audits/mca-inventory-2026-12-03.md sections 2, 3 and 5.
+
+Why a shared core: the BCA validator is 600 lines of rules that QA has already passed three times. A copy would drift. lib/programme-guide-core.ts holds it now; lib/bca-guides.ts is a wrapper that passes no hook, so BCA runs the 2 Dec rules exactly. Proof: a dump of every data/bca-guides file through validateBcaGuide is identical before and after (423 keys), and 950 rendered MBA, BBA, BCA and MCA bodies were identical after the refactor.
+
+MCA rules (lib/mca-guides.ts, gate scripts/check-mca-guides.mjs with --self-test, in pre-commit after check-bca-guides):
+- Semesters 1 to 8; a warning when a syllabus lists more semesters than the duration implies ("2 Yrs" means 4).
+- An eligibility that reads like the MBA rule (a degree, no maths or computing subject) is refused, because 3 profiles carry exactly that and the MCA rule differs. A percentage that differs from lib/data.ts warns.
+- Management roles (marketing, sales, HR, management trainee) are refused in careers: the MCA fallback printed MBA roles on 56 spec pages.
+- aicte-india.org is an allowed source for MCA only (AICTE regulates the MCA). BCA still refuses it.
+- A profile eligibility or exam value with a writer's note in brackets ("(summary tile)", "(text truncated)") is refused: 14 of 46 MCA profile values would have printed one.
+
+MCA P0 cleanup (MCA only; MBA, BBA and BCA renders byte-identical, 759 files compared):
+- Hidden on MCA hubs and spec pages: Top Hiring Companies (54 hubs, no source), Beyond Admission, u.forWho/notFor lists (MBA copy on 55 hubs), Common Roles, the hero careerOutcome ("recognised for corporate hiring", 61 hubs), the live-session, mobile-app, capstone, "live and recorded sessions", "strong institutional credibility" and "same institutional weight" lines, and the AdmissionSteps lines with no source.
+- Exam mode: the guide, then the profile's sourced MCA examMode, then the neutral line. Never u.examMode, which is a university-level field.
+- Eligibility: the guide, then the profile, then a neutral line (McaEligibilityBlock and the FAQ). The empty "Eligibility 2026" heading is gone on 185 of 191 rendered pages; the 6 left print the lib/data.ts rule.
+- Spec pages: getMcaSpecContent (the BCA-safe lookup) replaces the MBA fallback, so no Management Trainee, General Manager / VP, "most in-demand MBA and MCA", McKinsey/BCG copy or market figures. "accredited NAAC ." no longer prints for a university with no grade. The FAQ "Live sessions on weekends, recordings available 24/7" is gone; the answer names live sessions only when the guide backs them.
+- Head: the legacy lib/content.ts MASTER_SYLLABUS metaDesc and metaKeywords no longer reach MCA hubs or spec pages. They won on 52 hubs and printed "Rs. NNK total" fees outside every fee gate (Parul said Rs. 30K, the body Rs 1,20,000). Titles are unchanged. Spec robots use shouldIndexProgramme(u.id, 'MCA') and both descriptions pass 'MCA' to the mode gate, as BCA does.
+- /programs/mca: only universities with programDetails.MCA are counted and listed (the 7 others have no hub; Anna, Andhra and Mumbai were in the ItemList and 404). The title keeps its count (frozen); the description and H1 use the new count. The eligibility answer has no "50%". The Course provider is the listed universities, not edifyedu.in.
+
+Mode gate: an entry "{id}|MCA" in lib/data/mode-unverified-programmes.json works with no code change. Probed with a temporary Jain entry (file restored, sha1 checked): shouldIndexProgramme false, hub and spec robots noindex, the status notice prints, the body and descriptions drop the approval claim, and prune-noindex-hub-urls.js --check lists the 13 URLs to remove from valid-urls.json.
+
+Not done: FeeBreakdown "EMI available through lending partners" and "Study Material: Included" on 13 MCA hubs (L14) need fee-component facts; the 24 MCA content JSONs; the 2 data-gated universities (Shobhit, Sri Siddhartha) wait for the fact-checkers.
