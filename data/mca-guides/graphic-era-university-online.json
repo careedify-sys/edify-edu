@@ -1,0 +1,180 @@
+{
+  "id": "graphic-era-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/graphic-era-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Graphic Era's online MCA follows a scheme in use from July 2024, with a discipline-specific elective in every semester. The semester 1 elective list alone includes probability and statistics, cloud computing, cyber security, IoT and AI. Career Skills papers appear in the first three semesters, and the programme ends with an internship, dissertation or capstone project.",
+      "sources": [
+        "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      ]
+    },
+    "structure": {
+      "text": "The scheme also lists bridge courses in semesters 1 and 2, among them Mathematical Foundation of Computer Science and Introduction to Object-Oriented Programming. Mini projects in semesters 2 and 3 can be swapped for a research publication or a research seminar.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years",
+          "source": "https://geuonline.com/mca/"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "5 years",
+          "source": "https://geuonline.com/mca/"
+        },
+        {
+          "label": "Semester credits",
+          "value": "21, 24, 20 and 20",
+          "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Internship, dissertation or capstone project in semester 4 (8 credits)",
+          "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        },
+        {
+          "label": "Assessment",
+          "value": "Internal 30 marks and external 70 marks per course",
+          "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+        }
+      ],
+      "sources": [
+        "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Full Stack Development",
+          "Computer Networks",
+          "Programming and Problem-Solving",
+          "Advanced Operating Systems",
+          "Discipline-Specific Elective I, one of: Probability and Statistics / Green Computing / Cloud Computing / Cyber Security / Internet of Things / Artificial Intelligence / AI and Data Science / Python Programming",
+          "Career Skills - I",
+          "Full Stack Development Laboratory",
+          "Advanced Operating Systems and Computer Networks Laboratory",
+          "Programming and Problem-Solving Laboratory"
+        ],
+        "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Advanced Database Management Systems",
+          "Advanced Java Programming",
+          "Data Structures",
+          "Discipline-Specific Elective, one of: Machine Learning - 1 / Computer-Aided Simulation and Modelling / Cloud based application development and management / Information security / Human-Computer Interaction",
+          "General Elective I: Research Methodology or Entrepreneurship",
+          "Career Skills - II",
+          "Mini Project - I / Research Publication",
+          "Advanced Database Management Systems Laboratory",
+          "Advanced Java Programming Laboratory",
+          "Data Structures Laboratory",
+          "General Proficiency"
+        ],
+        "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Design and Analysis of Algorithms",
+          "Mobile Application Development",
+          "Software Engineering",
+          "Discipline-Specific Elective, one of: Machine Learning-2 / DevOps on cloud / Computer system security / Data Visualization / Data Warehousing and Mining",
+          "Career Skills - III",
+          "Mini Project - II / Research Seminar",
+          "Mobile Application Development Laboratory",
+          "Software Engineering Laboratory"
+        ],
+        "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Data Science using R",
+          "Discipline-Specific Elective, from: Visual Computing / Advanced Algorithms / Block chain and its applications / Software Project Management / Soft Computing / Cryptography / Natural Language Processing / Generative AI",
+          "General Elective II: Personal Finance or Digital Marketing",
+          "Internship/Dissertation/Capstone Project",
+          "Data Science using R Laboratory",
+          "General Proficiency"
+        ],
+        "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      }
+    ],
+    "learning": {
+      "text": "Support runs on an online portal, with personal counselling sessions alongside.",
+      "items": [
+        {
+          "text": "Learning support on an online portal, plus personal counselling sessions.",
+          "source": "https://geuonline.com/mca/"
+        },
+        {
+          "text": "After admission, a login to study material, video sessions, e-books, announcements and quizzes.",
+          "source": "https://geuonline.com/mca/"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "10+2+3 with Mathematics or its equivalent examination in any stream, from a recognised board, university or council.",
+      "source": "https://geuonline.com/mca/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You studied Mathematics and want a wide spread of electives, one in every semester.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You need room to pause. Graphic Era allows up to 5 years to finish.",
+          "basis": "structure"
+        },
+        {
+          "text": "You would rather publish research than build a mini project. The scheme allows either in semesters 2 and 3.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "Your degree had no Mathematics. Graphic Era asks for it.",
+          "basis": "eligibility"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The MCA page does not describe a career or placement service. Full stack development and Java in the first year, mobile apps in semester 3 and data science with R in semester 4 cover developer and data work.",
+      "roles": [
+        "Full-stack developer",
+        "Software developer",
+        "Mobile app developer",
+        "Data analyst",
+        "Database administrator"
+      ],
+      "sources": [
+        "https://geuonline.com/mca/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Is Mathematics required for the Graphic Era online MCA?",
+        "a": "Yes. Graphic Era asks for 10+2+3 with Mathematics or its equivalent examination.",
+        "source": "https://geuonline.com/mca/"
+      },
+      {
+        "q": "How long can I take to finish the Graphic Era online MCA?",
+        "a": "The minimum is 2 years and the maximum is 5 years.",
+        "source": "https://geuonline.com/mca/"
+      },
+      {
+        "q": "What is the final project in the Graphic Era online MCA?",
+        "a": "Semester 4 has an internship, dissertation or capstone project worth 8 credits.",
+        "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      },
+      {
+        "q": "How is the Graphic Era online MCA assessed?",
+        "a": "Each course has 30 internal marks and 70 external marks. The MCA pages do not state whether the end-semester exams are online.",
+        "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+      }
+    ]
+  }
+}

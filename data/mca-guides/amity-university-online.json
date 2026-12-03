@@ -1,0 +1,212 @@
+{
+  "id": "amity-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/amity-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Amity's online MCA gives everyone the same first semester: Python data structures, advanced databases, core Java and software engineering. In semesters 2 and 3 you add two electives each from a published pool, with options such as robotics, image processing, deep learning and NLP. Semester 4 is the Major Project and nothing else.",
+      "sources": [
+        "https://amityonline.com/master-of-computer-applications-online"
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 to 3 combine core subjects with electives, and semester 4 is set aside for the project.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years",
+          "source": "https://amityonline.com/master-of-computer-applications-online"
+        },
+        {
+          "label": "Semesters",
+          "value": "4",
+          "source": "https://amityonline.com/master-of-computer-applications-online"
+        },
+        {
+          "label": "Electives",
+          "value": "Two in semester 2 and two in semester 3, from the university's list",
+          "source": "https://amityonline.com/master-of-computer-applications-online"
+        },
+        {
+          "label": "Project",
+          "value": "Major Project in semester 4",
+          "source": "https://amityonline.com/master-of-computer-applications-online"
+        }
+      ],
+      "sources": [
+        "https://amityonline.com/master-of-computer-applications-online"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Data Structures using Python Programming",
+          "Advanced Database Management Systems",
+          "Core Java",
+          "Advanced Software Engineering Principles",
+          "Professional Communication"
+        ],
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "TCP and Advanced Computer Networks",
+          "Network Security and Cryptography",
+          "Research Methodology",
+          "Two electives from: Artificial Intelligence and Robotics, Image Processing Techniques, Introduction to Data Analytics, Routing and Switching Essentials, Statistics Using R, Principles of Machine Learning, Data Warehousing and Data Mining, Cognitive Analytics and Social Skills for Professional"
+        ],
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Unix/Linux Programming",
+          "Professional Ethics and Social Responsibility for Sustainability",
+          "Quantitative Aptitude",
+          "Seminar (Evaluation)",
+          "Cloud Infrastructure and Services",
+          "Two electives from: Advanced Web Technologies, Internet of Everything, Machine Learning using Python, Software Testing and Reliability, Natural Language Processing and Understanding, Deep Learning"
+        ],
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Major Project"
+        ],
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      }
+    ],
+    "learning": {
+      "text": "Lessons are on video at your own pace, and live classes run alongside them.",
+      "items": [
+        {
+          "text": "Video lessons you can take at your own pace.",
+          "source": "https://amityonline.com/master-of-computer-applications-online"
+        },
+        {
+          "text": "Live classes through the Amigo app, and live sessions with mentors and faculty.",
+          "source": "https://amityonline.com/master-of-computer-applications-online"
+        },
+        {
+          "text": "Virtual lab environments for practical work.",
+          "source": "https://amityonline.com/master-of-computer-applications-online"
+        },
+        {
+          "text": "An AI tutor that the university calls Prof. Ami.",
+          "source": "https://amityonline.com/master-of-computer-applications-online"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Machine Learning and Artificial Intelligence",
+        "specSlug": "artificial-intelligence-and-machine-learning",
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      },
+      {
+        "name": "Fintech and AI",
+        "specSlug": "financial-technology-and-ai",
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      },
+      {
+        "name": "Cyber Security",
+        "specSlug": "cyber-security",
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      },
+      {
+        "name": "Software Engineering",
+        "specSlug": "software-engineering",
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      },
+      {
+        "name": "Blockchain",
+        "specSlug": "blockchain-technology",
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      },
+      {
+        "name": "MCA with PMI Certification Pathways",
+        "specSlug": null,
+        "notOnSite": true,
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      }
+    ],
+    "eligibility": {
+      "text": "A bachelor's degree, with BCA or an equivalent degree preferred. Graduates in Science, Commerce or Arts need Mathematics at 10+2. Without Mathematics at 10+2, you can apply after completing the university's bridge course. No minimum percentage appears in Amity's rule.",
+      "source": "https://amityonline.com/master-of-computer-applications-online"
+    },
+    "examMode": {
+      "value": "Online proctored exams, with semester exams held through remote proctoring",
+      "source": "https://amityonline.com/noida/mca"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You hold a Science, Commerce or Arts degree and studied Mathematics at 10+2.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "Maths was not part of your 10+2, and you are willing to finish a bridge course first.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You would rather choose electives over two semesters than commit to one track on day one.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want to write exams on paper at a centre. Amity runs its semester exams online with remote proctoring.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The MCA page describes career services and names no employers. Core Java, Python data structures, advanced databases and network security papers point to developer, database and security work.",
+      "roles": [
+        "Software developer",
+        "Software engineer",
+        "Database administrator",
+        "Network security analyst",
+        "Data analyst"
+      ],
+      "support": [
+        {
+          "text": "Personalised career coaching and counselling, with profile-to-job matching.",
+          "source": "https://amityonline.com/master-of-computer-applications-online"
+        },
+        {
+          "text": "Interview preparation and placement assistance services.",
+          "source": "https://amityonline.com/master-of-computer-applications-online"
+        }
+      ],
+      "sources": [
+        "https://amityonline.com/master-of-computer-applications-online"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the Amity online MCA without Mathematics at 10+2?",
+        "a": "Yes, after you complete the university's bridge course. Science, Commerce and Arts graduates who studied Mathematics at 10+2 can apply directly, and no minimum percentage is printed.",
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      },
+      {
+        "q": "How are Amity online MCA exams held?",
+        "a": "Online. The semester exams are remote-proctored.",
+        "source": "https://amityonline.com/noida/mca"
+      },
+      {
+        "q": "When do I choose electives in the Amity online MCA?",
+        "a": "In semesters 2 and 3. You pick two electives in each from a list the university publishes.",
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      },
+      {
+        "q": "What do I study in semester 4 of the Amity online MCA?",
+        "a": "Semester 4 is the Major Project.",
+        "source": "https://amityonline.com/master-of-computer-applications-online"
+      }
+    ]
+  }
+}

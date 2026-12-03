@@ -184,7 +184,10 @@
         }
       ],
       "curriculum": [],
-      "eligibility": null,
+      "eligibility": {
+        "value": "Passed BCA / B.Sc (Computer Science/IT) / bachelor's in Computer Science and Engineering/IT or equivalent with at least 50% (45% SC/ST); OR any bachelor's of at least three years (B.E./B.Tech./B.Sc./B.Com./B.A./B.Voc.) with at least 50% (45% SC/ST) and Mathematics as a subject at 10+2 or graduation level",
+        "source": "https://programmes.vitonline.in/master-of-computer-application"
+      },
       "duration": null,
       "examMode": null,
       "careerSupport": [],

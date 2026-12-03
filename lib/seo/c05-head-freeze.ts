@@ -97,6 +97,39 @@ function withoutBcaPdFee(u: University): University {
   return { ...u, programDetails: { ...u.programDetails, BCA: { ...pd, fees: 'Not published' } } }
 }
 
+// MCA fact fixes (2026-12-03): the same freeze for the first sourced MCA fee in
+// lib/data.ts feeBreakdown.mca. Head templates and the /fees head count read the
+// record without it, exactly as before; body copy uses the real record.
+const MCA_FEE_ADDED_20261203: ReadonlySet<string> = new Set([
+  'desh-bhagat-university-online', 'dr-babasaheb-ambedkar-open-university-online', 'gls-university-online',
+  'datta-meghe-university-online', 'guru-ghasidas-vishwavidyalaya-online', 'guru-kashi-university-online',
+  'hindustan-institute-technology-online', 'jaipur-national-university-online', 'sgt-university-online',
+  'university-of-mysore-online', 'maharishi-markandeshwar-university-online', 'centurion-university-online',
+  'charusat-university-online', 'assam-don-bosco-university-online', 'dr-br-ambedkar-university-online',
+  'sri-venkateswara-university-online', 'swami-rama-himalayan-university-online', 'st-aloysius-university-online',
+  'sri-siddhartha-academy-online',
+])
+
+function withoutMcaFee(u: University): University {
+  if (!u.feeBreakdown?.mca) return u
+  const { mca: _m, ...rest } = u.feeBreakdown as Record<string, unknown>
+  return { ...u, feeBreakdown: rest as University['feeBreakdown'] }
+}
+
+// MCA fact fixes (2026-12-03), as BCA final QA B2: programDetails.MCA.fees strings
+// that are not a published total. GLS ₹1,60,000 is our own 4 x ₹40,000 per semester;
+// SGT ₹98,000 has no source (its brochure prints ₹1,41,000). With feeBreakdown.mca
+// removed above, the head would fall back to them, so the head sees no MCA fee and
+// the title and meta take the no-fee form. Head only: the body and the robots gate
+// keep the real record, so indexing is unchanged.
+const MCA_HEAD_DERIVED_FEE: ReadonlySet<string> = new Set(['gls-university-online', 'sgt-university-online'])
+
+function withoutMcaPdFee(u: University): University {
+  const pd = u.programDetails?.['MCA']
+  if (!pd) return u
+  return { ...u, programDetails: { ...u.programDetails, MCA: { ...pd, fees: 'Not published' } } }
+}
+
 // MA fact fixes (2026-12-03, FIX-LOG "MA fact fixes"): these universities publish
 // a different MA fee per subject (IGNOU, PSSOU) or for one subject only (Mody:
 // MA Journalism). A head cannot name the subject, so a title or meta on another
@@ -123,7 +156,9 @@ export function headView<T extends University | undefined | null>(u0: T): T {
   if (!u0) return u0
   const u00 = (MA_HEAD_SUBJECT_FEE.has(u0.id) ? withoutMaFee(u0) : u0) as NonNullable<T>
   const u1 = (BCA_FEE_ADDED_20261202.has(u00.id) ? withoutBcaFee(u00) : u00) as NonNullable<T>
-  const u = (BCA_HEAD_DERIVED_FEE.has(u1.id) ? withoutBcaPdFee(u1) : u1) as NonNullable<T>
+  const u2 = (BCA_HEAD_DERIVED_FEE.has(u1.id) ? withoutBcaPdFee(u1) : u1) as NonNullable<T>
+  const u3 = (MCA_FEE_ADDED_20261203.has(u2.id) ? withoutMcaFee(u2) : u2) as NonNullable<T>
+  const u = (MCA_HEAD_DERIVED_FEE.has(u3.id) ? withoutMcaPdFee(u3) : u3) as NonNullable<T>
   const b = BEFORE_C05[u.id]
   if (!b) return u as T
   const v: University = { ...u }

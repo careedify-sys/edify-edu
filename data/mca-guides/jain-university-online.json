@@ -1,0 +1,228 @@
+{
+  "id": "jain-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/jain-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "JAIN's online MCA has six electives, and five of them are built around AI. Everyone takes the same first semester, with Python, data structures and an introduction to AI. From semester 2 you follow one elective. The newest, Generative and Agentic AI, teaches LLMs, retrieval augmented generation and AI agents.",
+      "sources": [
+        "https://onlinejain.com/online-mca",
+        "https://onlinejain.com/online-mca/computer-science-and-it",
+        "https://onlinejain.com/online-mca/generative-and-agentic-ai"
+      ]
+    },
+    "structure": {
+      "text": "All six electives share semester 1. The list below shows that semester, then the Computer Science and Information Technology elective for semesters 2 to 4; the other five bring in their own subjects from semester 2.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years",
+          "source": "https://onlinejain.com/online-mca"
+        },
+        {
+          "label": "Electives",
+          "value": "6, followed from semester 2",
+          "source": "https://onlinejain.com/online-mca"
+        },
+        {
+          "label": "Project",
+          "value": "Project in semester 4 on every elective",
+          "source": "https://onlinejain.com/online-mca/computer-science-and-it"
+        }
+      ],
+      "sources": [
+        "https://onlinejain.com/online-mca",
+        "https://onlinejain.com/online-mca/computer-science-and-it"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Data Structures and Algorithms",
+          "Python Programming",
+          "Artificial Intelligence",
+          "Mathematical Foundation for Computer Applications",
+          "Operating System",
+          "International Business",
+          "Data Structures and Algorithms Lab",
+          "Python Programming Lab"
+        ],
+        "source": "https://onlinejain.com/online-mca/computer-science-and-it"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Object Oriented Programming using Java",
+          "Database Technologies",
+          "Machine Learning",
+          "Essentials of Cloud Computing OR Essentials of Cyber Security",
+          "Probability and Statistics",
+          "Object Oriented Programming using Java Lab",
+          "Database Technologies Lab",
+          "Machine Learning Lab"
+        ],
+        "source": "https://onlinejain.com/online-mca/computer-science-and-it"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "NoSQL Databases",
+          "Design and Analysis of Algorithms",
+          "Web Technologies",
+          "Data Science or Data Visualisation",
+          "Computer Vision",
+          "Software Engineering",
+          "Design and Analysis of Algorithms Lab",
+          "Computer Vision Lab"
+        ],
+        "source": "https://onlinejain.com/online-mca/computer-science-and-it"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Professional Ethics and Values OR IT Governance and Ethics",
+          "Natural Language Processing OR Software Quality Assurance and Testing",
+          "Software Project Management OR Essentials of Blockchain",
+          "Project",
+          "Strategic Leadership in IT"
+        ],
+        "source": "https://onlinejain.com/online-mca/computer-science-and-it"
+      }
+    ],
+    "learning": {
+      "text": "Classes come in two forms, live and recorded.",
+      "items": [
+        {
+          "text": "Live and recorded classes, with live classes held on weekends.",
+          "source": "https://onlinejain.com/online-mca"
+        },
+        {
+          "text": "One-to-one mentorship and a dedicated batch owner.",
+          "source": "https://onlinejain.com/online-mca/computer-science-and-it"
+        },
+        {
+          "text": "Discussion forums and domain-based learner clubs.",
+          "source": "https://onlinejain.com/online-mca/computer-science-and-it"
+        },
+        {
+          "text": "An AI learning companion called JO.",
+          "source": "https://onlinejain.com/online-mca/computer-science-and-it"
+        },
+        {
+          "text": "An optional LinkedIn Learning add-on, sold separately from the programme.",
+          "source": "https://onlinejain.com/online-mca/computer-science-and-it"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "specSlug": "artificial-intelligence-and-machine-learning",
+        "text": "Deep learning, NLP, time series forecasting and large language model development in semester 3, with MLOps or reinforcement learning as a semester 4 option.",
+        "source": "https://onlinejain.com/online-mca/artificial-intelligence-and-machine-learning"
+      },
+      {
+        "name": "Cyber Security and Artificial Intelligence",
+        "specSlug": "cybersecurity",
+        "text": "Cyber forensics, modern cryptography and penetration testing, plus intelligent cyber defence systems that bring AI into security work.",
+        "source": "https://onlinejain.com/online-mca/cyber-security-artificial-intelligence"
+      },
+      {
+        "name": "Data Science and Artificial Intelligence",
+        "specSlug": "data-science",
+        "text": "Deep learning, predictive analytics, NLP and data visualisation, with big data analytics on Hadoop among the options.",
+        "source": "https://onlinejain.com/online-mca/data-science-and-artificial-intelligence"
+      },
+      {
+        "name": "Cloud and DevOps",
+        "specSlug": "cloud-computing",
+        "text": "Cloud web services, cloud analytics, and Google Cloud and Microsoft Azure essentials, with DevOps or containers and microservices in semester 4.",
+        "source": "https://onlinejain.com/online-mca/cloud-and-devops"
+      },
+      {
+        "name": "Computer Science and Information Technology",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "It adds NoSQL databases, web technologies, computer vision and software engineering after the shared first semester.",
+        "source": "https://onlinejain.com/online-mca/computer-science-and-it"
+      },
+      {
+        "name": "Generative and Agentic AI",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Multimodal AI, retrieval augmented generation, large language models and AI agents built with LangChain and LangGraph.",
+        "source": "https://onlinejain.com/online-mca/generative-and-agentic-ai"
+      }
+    ],
+    "eligibility": {
+      "text": "A pass in a bachelor's programme of at least three years in any stream from a UGC-recognised university, with a minimum aggregate of 50% or an equivalent grade. SC/ST candidates get a 5% relaxation. Students in their final semester can also apply.",
+      "source": "https://onlinejain.com/online-mca/computer-science-and-it",
+      "anyDisciplineAsPrinted": true
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your degree is in commerce, arts or another non-computing stream. JAIN accepts any stream and prints no maths requirement.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want to build with AI, such as LLMs, agents or computer vision, inside an MCA.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "Weekends suit you for live classes.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want an MCA with no AI at all. Every learner takes Artificial Intelligence in semester 1 and Machine Learning in semester 2.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Five of JAIN's six electives centre on AI, so the elective you pick largely decides whether you head for machine learning, data, security or cloud work.",
+      "roles": [
+        "Software developer",
+        "Machine learning engineer",
+        "Data scientist",
+        "Cybersecurity analyst",
+        "Cloud engineer",
+        "DevOps engineer"
+      ],
+      "support": [
+        {
+          "text": "Career readiness help with resume building, LinkedIn profiles, interview preparation, soft skills and job-search guidance.",
+          "source": "https://onlinejain.com/online-mca/computer-science-and-it"
+        }
+      ],
+      "sources": [
+        "https://onlinejain.com/online-mca/computer-science-and-it"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the JAIN online MCA without a computer science degree?",
+        "a": "Yes. JAIN accepts a three-year bachelor's in any stream with a 50% aggregate, and SC/ST candidates get a 5% relaxation. It prints no maths requirement.",
+        "source": "https://onlinejain.com/online-mca/computer-science-and-it"
+      },
+      {
+        "q": "How many electives does the JAIN online MCA offer?",
+        "a": "Six: Computer Science and Information Technology, Cyber Security and AI, AI and Machine Learning, Data Science and AI, Generative and Agentic AI, and Cloud and DevOps.",
+        "source": "https://onlinejain.com/online-mca"
+      },
+      {
+        "q": "When do I start my elective in the JAIN online MCA?",
+        "a": "In semester 2. Semester 1 is the same for every learner.",
+        "source": "https://onlinejain.com/online-mca/computer-science-and-it"
+      },
+      {
+        "q": "Can I apply to the JAIN online MCA in the final semester of my degree?",
+        "a": "Yes. Students in their final semester can apply.",
+        "source": "https://onlinejain.com/online-mca/computer-science-and-it"
+      }
+    ]
+  }
+}

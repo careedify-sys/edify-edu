@@ -1,0 +1,85 @@
+{
+  "id": "assam-down-town-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://adtuonline.in/mca.html",
+  "brochureUrl": "https://adtuonline.in/pdf/Brochure_Online.pdf",
+  "structureUrl": "https://adtuonline.in/pdf/MCA-program-structure.pdf",
+  "blocked": [],
+  "fee": {
+    "printed": null,
+    "variants": [],
+    "searched": ["https://adtuonline.in/mca.html", "https://adtuonline.in/admission-guidelines.html", "https://adtuonline.in/faq.html", "https://adtuonline.in/pdf/Brochure_Online.pdf"],
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10286 '₹90K'; :10273-10274 feeMin/feeMax 90000; lib/content.ts:4831 metaDesc 'Rs. 90K total'",
+    "verdict": "FIX",
+    "note": "No official figure: suppress the unsourced fee (R2)"
+  },
+  "duration": { "value": "2 years (4 semesters)", "max": null, "source": "https://adtuonline.in/mca.html", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "A recognised bachelor's degree",
+    "mathsRequired": false,
+    "minPercent": null,
+    "detail": "MCA page: 'Bachelor's Degree'. FAQ: PG programmes need a recognized bachelor's degree; the 50% floor is stated for the MBA only",
+    "source": "https://adtuonline.in/faq.html",
+    "alsoSource": "https://adtuonline.in/mca.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10276 'Graduation with 50% marks from a recognised university'",
+    "verdict": "FIX"
+  },
+  "specialisations": {
+    "list": ["Data Science", "AI/ML"],
+    "general": false,
+    "rule": "One specialisation chosen in the third semester and continued to the last semester",
+    "ourSpecs": ["Artificial Intelligence & Machine Learning", "Data Science"],
+    "notOffered": [],
+    "officialMissingOnSite": [],
+    "source": "https://adtuonline.in/mca.html",
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "creditConflict": "82 on the MCA page and structure PDF; 84 in the general brochure: not printed (R8)",
+    "project": "Project I (Semester 3, 6 credits); Project II (Semester 4, 12 credits)",
+    "internship": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://adtuonline.in/mca.html"
+  },
+  "curriculum": [
+    { "semester": 1, "track": "all", "subjects": ["Programming and Data Structures (With Lab), 5 (4+1) credits", "Operating Systems, 3 credits", "Computer Organization and Architecture, 3 credits", "Fundamentals of Discrete Mathematics, 3 credits", "Web Technology (With Lab), 5 (4+1) credits", "Fundamentals of Probability and Statistics, 3 credits"] },
+    { "semester": 2, "track": "all", "subjects": ["Python Programming (With Lab), 5 (4+1) credits", "Object Oriented Paradigm Using JAVA (With Lab), 5 (4+1) credits", "Design and Analysis of Algorithms, 3 credits", "Usability Design of Software Application, 3 credits", "Data Visualization, 3 credits", "Computer Network and Information Security, 3 credits"] },
+    { "semester": 3, "track": "all", "subjects": ["Database Management Systems (With Lab), 5 (4+1) credits", "Introduction to Computer Graphics, 3 credits", "Project I, 6 credits", "Programme Elective I (specialisation), 3 credits"] },
+    { "semester": 4, "track": "all", "subjects": ["Cloud Fundamentals, 3 credits", "Computer Vision, 3 credits", "Project II, 12 credits", "Programme Elective II (specialisation), 3 credits"] }
+  ],
+  "specialisationCourses": {
+    "Data Science": { "semester3": "Introduction to Data Science", "semester4": "Business Analytics" },
+    "AI/ML": { "semester3": "Fundamentals of AI/ML", "semester4": "Deep Learning and Neural Networks" }
+  },
+  "curriculumSource": "https://adtuonline.in/mca.html",
+  "learning": {
+    "items": ["100% online with live and recorded sessions"],
+    "source": "https://adtuonline.in/mca.html",
+    "accessed": "2026-12-03",
+    "dropOnSite": ["24x7 LMS access (lib/data.ts:10279)", "24x7 Learning Support (lib/content.ts:4828)"]
+  },
+  "examMode": {
+    "value": "End-semester examinations conducted online through a secure, AI-enabled proctored system; quizzes, assignments, projects and final exams all conducted online",
+    "source": "https://adtuonline.in/evaluation-system.html",
+    "alsoSource": "https://adtuonline.in/faq.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10270 'Online'",
+    "verdict": "MATCH"
+  },
+  "careerSupport": { "items": [], "note": "No career-support services described; brochure recruiter names not recorded", "accessed": "2026-12-03" },
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 11545, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Assam Down Town University", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 2597, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Assam Down Town University", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "guideReady": true
+}

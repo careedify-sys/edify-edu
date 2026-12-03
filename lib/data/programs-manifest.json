@@ -3116,12 +3116,6 @@
   {
     "university_slug": "jain-university-online",
     "program": "mca",
-    "spec_slug": "data-analytics",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "jain-university-online",
-    "program": "mca",
     "spec_slug": "data-science",
     "spec_name": ""
   },
@@ -3129,18 +3123,6 @@
     "university_slug": "jain-university-online",
     "program": "mca",
     "spec_slug": "devops",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "jain-university-online",
-    "program": "mca",
-    "spec_slug": "full-stack-development",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "jain-university-online",
-    "program": "mca",
-    "spec_slug": "natural-language-processing-large-language-models-development",
     "spec_name": ""
   },
   {
@@ -4573,18 +4555,6 @@
   },
   {
     "university_slug": "marwadi-university-online",
-    "program": "mca",
-    "spec_slug": "software-engineering",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "marwadi-university-online",
-    "program": "mca",
-    "spec_slug": "web-and-mobile",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "marwadi-university-online",
     "program": "msc",
     "spec_slug": "business-analytics",
     "spec_name": ""
@@ -5241,12 +5211,6 @@
     "university_slug": "sgt-university-online",
     "program": "mca",
     "spec_slug": "cybersecurity",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "sgt-university-online",
-    "program": "mca",
-    "spec_slug": "data-analytics",
     "spec_name": ""
   },
   {
@@ -6284,61 +6248,7 @@
   {
     "university_slug": "vit-university-online",
     "program": "mca",
-    "spec_slug": "big-data-analytics",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "blockchain-technologies",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "computer-architecture",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "cyber-forensics",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
     "spec_slug": "cyber-security",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "data-mining-techniques",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "machine-learning",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "mobile-application-development",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "software-quality-assurance-and-reliability",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "virtual-and-augmented-reality",
     "spec_name": ""
   },
   {
@@ -6709,18 +6619,6 @@
   },
   {
     "university_slug": "ignou-online",
-    "program": "mca",
-    "spec_slug": "it-management",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "ignou-online",
-    "program": "mca",
-    "spec_slug": "software-development",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "ignou-online",
     "program": "mcom",
     "spec_slug": "accounting",
     "spec_name": ""
@@ -6980,20 +6878,8 @@
   {
     "university_slug": "jain-university-online",
     "program": "mca",
-    "spec_slug": "internet-of-things-iot",
-    "spec_name": "Internet of Things (IoT)"
-  },
-  {
-    "university_slug": "jain-university-online",
-    "program": "mca",
     "spec_slug": "general",
     "spec_name": "General"
-  },
-  {
-    "university_slug": "jain-university-online",
-    "program": "mca",
-    "spec_slug": "blockchain-technology",
-    "spec_name": "Blockchain Technology"
   },
   {
     "university_slug": "jain-university-online",
@@ -7087,12 +6973,6 @@
   },
   {
     "university_slug": "lovely-professional-university-online",
-    "program": "mca",
-    "spec_slug": "cloud-computing",
-    "spec_name": "Cloud Computing"
-  },
-  {
-    "university_slug": "lovely-professional-university-online",
     "program": "bba",
     "spec_slug": "entrepreneurship",
     "spec_name": "Entrepreneurship"
@@ -7148,20 +7028,8 @@
   {
     "university_slug": "dayananda-sagar-university-online",
     "program": "mca",
-    "spec_slug": "cybersecurity",
-    "spec_name": "Cybersecurity"
-  },
-  {
-    "university_slug": "dayananda-sagar-university-online",
-    "program": "mca",
     "spec_slug": "cloud-computing",
     "spec_name": "Cloud Computing"
-  },
-  {
-    "university_slug": "dayananda-sagar-university-online",
-    "program": "mca",
-    "spec_slug": "full-stack-development",
-    "spec_name": "Full Stack Development"
   },
   {
     "university_slug": "dayananda-sagar-university-online",
@@ -7174,36 +7042,6 @@
     "program": "mca",
     "spec_slug": "business-analytics",
     "spec_name": "Business Analytics"
-  },
-  {
-    "university_slug": "dayananda-sagar-university-online",
-    "program": "mca",
-    "spec_slug": "data-engineering",
-    "spec_name": "Data Engineering"
-  },
-  {
-    "university_slug": "dayananda-sagar-university-online",
-    "program": "mca",
-    "spec_slug": "devops",
-    "spec_name": "DevOps"
-  },
-  {
-    "university_slug": "dayananda-sagar-university-online",
-    "program": "mca",
-    "spec_slug": "digital-marketing-technology",
-    "spec_name": "Digital Marketing Technology"
-  },
-  {
-    "university_slug": "dayananda-sagar-university-online",
-    "program": "mca",
-    "spec_slug": "game-development",
-    "spec_name": "Game Development"
-  },
-  {
-    "university_slug": "dayananda-sagar-university-online",
-    "program": "mca",
-    "spec_slug": "ui-ux-design",
-    "spec_name": "UI/UX Design"
   },
   {
     "university_slug": "dayananda-sagar-university-online",
@@ -7645,12 +7483,6 @@
   },
   {
     "university_slug": "shoolini-university-online",
-    "program": "mca",
-    "spec_slug": "cybersecurity",
-    "spec_name": "Cybersecurity"
-  },
-  {
-    "university_slug": "shoolini-university-online",
     "program": "bba",
     "spec_slug": "marketing",
     "spec_name": "Marketing"
@@ -8028,12 +7860,6 @@
     "spec_name": "Logistics & Supply Chain Management"
   },
   {
-    "university_slug": "vignan-university-online",
-    "program": "mca",
-    "spec_slug": "artificial-intelligence-machine-learning",
-    "spec_name": "Artificial Intelligence & Machine Learning"
-  },
-  {
     "university_slug": "manonmaniam-sundaranar-university-online",
     "program": "mba",
     "spec_slug": "financial-management",
@@ -8110,12 +7936,6 @@
     "program": "mca",
     "spec_slug": "artificial-intelligence-and-machine-learning",
     "spec_name": "Artificial Intelligence and Machine Learning"
-  },
-  {
-    "university_slug": "manipal-academy-higher-education-online",
-    "program": "mca",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
   },
   {
     "university_slug": "manipal-academy-higher-education-online",
@@ -8798,62 +8618,14 @@
   {
     "university_slug": "vit-university-online",
     "program": "mca",
+    "spec_slug": "cybersecurity",
+    "spec_name": "Cyber Security"
+  },
+  {
+    "university_slug": "vit-university-online",
+    "program": "mca",
     "spec_slug": "artificial-intelligence-and-machine-learning",
     "spec_name": "Artificial Intelligence and Machine Learning"
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "cybersecurity",
-    "spec_name": "Cybersecurity"
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "internet-of-things-iot",
-    "spec_name": "Internet of Things (IoT)"
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "full-stack-development",
-    "spec_name": "Full Stack Development"
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "cloud-computing",
-    "spec_name": "Cloud Computing"
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "blockchain-technology",
-    "spec_name": "Blockchain Technology"
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "data-analytics",
-    "spec_name": "Data Analytics"
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "software-engineering",
-    "spec_name": "Software Engineering"
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "game-development",
-    "spec_name": "Game Development"
   },
   {
     "university_slug": "vit-university-online",
@@ -9410,14 +9182,14 @@
   {
     "university_slug": "noida-international-university-online",
     "program": "mca",
-    "spec_slug": "cybersecurity",
-    "spec_name": "Cybersecurity"
+    "spec_slug": "data-science",
+    "spec_name": "AI & Data Science"
   },
   {
     "university_slug": "noida-international-university-online",
     "program": "mca",
-    "spec_slug": "data-science",
-    "spec_name": "Data Science"
+    "spec_slug": "cybersecurity",
+    "spec_name": "Cybersecurity"
   },
   {
     "university_slug": "noida-international-university-online",
@@ -9700,24 +9472,6 @@
     "program": "mca",
     "spec_slug": "general",
     "spec_name": "General"
-  },
-  {
-    "university_slug": "gla-university-online",
-    "program": "mca",
-    "spec_slug": "data-science-ai",
-    "spec_name": "Data Science & AI"
-  },
-  {
-    "university_slug": "gla-university-online",
-    "program": "mca",
-    "spec_slug": "cybersecurity",
-    "spec_name": "Cybersecurity"
-  },
-  {
-    "university_slug": "gla-university-online",
-    "program": "mca",
-    "spec_slug": "cloud-computing",
-    "spec_name": "Cloud Computing"
   },
   {
     "university_slug": "gla-university-online",

@@ -1,0 +1,76 @@
+{
+  "id": "guru-kashi-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://gkuonline.in/Master-of-Computer-Application.php",
+  "brochureUrl": "https://gkuonline.in/assets/Syllbus/MCA.pdf",
+  "blocked": [],
+  "fee": {
+    "printed": "Tuition Fee ₹22,500 per semester",
+    "variants": [
+      "Tution Fee : 22500 /- Per Semester (page spelling)",
+      "Registration + Examination Fee : 2000/- Per Semester",
+      "Application Fee : 500/-"
+    ],
+    "total": null,
+    "totalNote": "No programme total is published. Do not compute one.",
+    "source": "https://gkuonline.in/Master-of-Computer-Application.php",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:7392 MCA.fees 'Not published'; page-content guru-kashi-university-online-mca.json says no confirmed fee",
+    "verdict": "DIFFERS"
+  },
+  "duration": { "value": "2 years (4 semesters)", "max": null, "source": "https://gkuonline.in/Master-of-Computer-Application.php ; https://gkuonline.in/assets/Syllbus/MCA.pdf", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Bachelor's degree of minimum 3 years (B.E./B.Tech./B.Sc./B.Com./B.A./B.Voc./BCA etc.) with at least 50% marks (45% for reserved category), preferably with Mathematics at 10+2 or graduation level. Candidates with no Mathematics background must take a compulsory bridge course; additional computer bridge courses as applicable.",
+    "mathsRequired": "preferred; compulsory bridge course without it",
+    "minPercent": 50,
+    "reservedPercent": 45,
+    "source": "https://gkuonline.in/Master-of-Computer-Application.php",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": { "list": [], "general": true, "note": "No named specialisations. Students pick Discipline Electives from baskets in semesters 1 and 2.", "source": "https://gkuonline.in/assets/Syllbus/MCA.pdf", "accessed": "2026-12-03" },
+  "structure": {
+    "semesters": 4,
+    "creditsBySemester": { "1": 24, "2": 22, "3": 20, "4": 21 },
+    "creditsTotal": null,
+    "creditsNote": "PDF prints Grand Total 89 but its semester totals add to 87. Two figures conflict: do not print a programme credit total.",
+    "project": "Semester 4 Dissertation (20 credits)",
+    "internship": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://gkuonline.in/assets/Syllbus/MCA.pdf"
+  },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Object Oriented Programming using C++", "Advanced Database Management System", "Digital Electronics", "Object Oriented Programming using C++ Lab", "Advanced Database Management System Lab", "Discipline Elective I (one of: Cloud Computing; Big Data; Software Engineering)", "Discipline Elective II (one of: Machine Learning; IoT and Its Applications; Digital Image Processing)", "Value Added Course: Ethical hacking"], "source": "https://gkuonline.in/assets/Syllbus/MCA.pdf", "accessed": "2026-12-03" },
+    { "semester": 2, "subjects": ["Programming using Python", "Artificial Intelligence (Using LISP)", "Analysis & Design of Algorithms", "Soft Computing", "Design and Analysis of Algorithms using Python Lab", "Discipline Elective III (one of: Data Warehousing and Data Mining Techniques; Information and Network Security; Deep Learning)", "Discipline Elective IV (one of: Software Project Management; Mobile Application Development; Advanced Web Technologies)"], "note": "MOOC slot printed as 'Not Offered'", "source": "https://gkuonline.in/assets/Syllbus/MCA.pdf", "accessed": "2026-12-03" },
+    { "semester": 3, "subjects": ["Research Methodology", "Computer Lab", "Service Learning", "Research Publications and Ethics (IPR)", "Computer System Architecture", "Digital Marketing", "Value Added Course: Numerical Aptitude & Reasoning", "Open Elective Course"], "note": "MOOC slot printed as 'Not offered'", "source": "https://gkuonline.in/assets/Syllbus/MCA.pdf", "accessed": "2026-12-03" },
+    { "semester": 4, "subjects": ["Dissertation", "Communication Skills"], "source": "https://gkuonline.in/assets/Syllbus/MCA.pdf", "accessed": "2026-12-03" }
+  ],
+  "learning": [],
+  "learningNote": "NOT PUBLISHED on the MCA page. Page says courses mix 'continuous assessments and a final exam'.",
+  "examMode": { "value": null, "note": "NOT PUBLISHED. Page states continuous assessments plus a final exam, not the mode.", "source": "https://gkuonline.in/Master-of-Computer-Application.php", "accessed": "2026-12-03" },
+  "careerSupport": [],
+  "careerRoles": { "value": "Software developer/programmer, system analyst/IT consultant, database administrator, cybersecurity specialist, AI/data scientist, cloud & network engineer, academic/researcher (as stated by the university)", "source": "https://gkuonline.in/Master-of-Computer-Application.php" },
+  "deb": {
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      { "sr": "11627", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "1246", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "575", "year": "2024-25", "session": "", "mode": "Online (Entitled)", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true
+  },
+  "naac": "not checked",
+  "conflictsWithOurSite": [
+    { "field": "fee", "siteNow": "lib/data.ts:7392 'Not published'", "official": "₹22,500 per semester tuition; ₹2,000 per semester registration + examination; ₹500 application", "source": "https://gkuonline.in/Master-of-Computer-Application.php" },
+    { "field": "eligibility", "siteNow": "lib/data.ts:7382 'Graduation with 50% marks' (MBA-style, top-level); content JSON FAQ 'with mathematics or computer science'", "official": "3-year bachelor's, 50% (45% reserved), Maths preferred, bridge course without it", "source": "https://gkuonline.in/Master-of-Computer-Application.php" },
+    { "field": "examMode", "siteNow": "lib/data.ts:7376 'Online'", "official": "NOT PUBLISHED (decision: drop the line)", "source": "https://gkuonline.in/Master-of-Computer-Application.php" },
+    { "field": "topCompanies/internshipType", "siteNow": "lib/data.ts:7396-7397", "official": "NOT PUBLISHED (decision: drop the lines)", "source": "https://gkuonline.in/Master-of-Computer-Application.php" }
+  ],
+  "questions": [],
+  "decisions": [
+    "Fee: print ₹22,500 per semester (tuition) as a per-period fee; never a total",
+    "Credit total: conflict (89 printed vs 87 from semester totals): do not print",
+    "Exam mode, internship, employer list NOT PUBLISHED: drop lines",
+    "Guide-ready: yes"
+  ]
+}

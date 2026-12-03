@@ -1,0 +1,201 @@
+{
+  "id": "parul-university-online",
+  "name": "Parul University",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "chunk": "m03",
+  "pageUrl": "https://paruluniversity.online/postgraduate/online-mca-program/",
+  "brochureUrl": "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf",
+  "sourcesRead": "https://paruluniversity.online/postgraduate/online-mca-program/ (plain GET, robots checked), syllabus index https://paruluniversity.online/wp-content/uploads/2026/08/II.-Syllabus-updated.pdf (linked from https://paruluniversity.online/mandatory-disclosure/), MCA syllabus https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf, FAQ https://paruluniversity.online/wp-content/uploads/2025/08/FAQs.pdf",
+  "fee": {
+    "printed": "Fee table: Lump sum 80,000; Annual 1,00,000 (50,000 per year); Semester 1,20,000 (30,000 as printed)",
+    "variants": [
+      "Summary tile: Fee (Lump Sum) 90,000",
+      "EMI options available"
+    ],
+    "conflict": "lump sum printed as 80,000 and 90,000",
+    "source": "https://paruluniversity.online/postgraduate/online-mca-program/",
+    "verdict": "DIFFERS",
+    "note": "MAJOR: note only, no change",
+    "siteNow": "lib/data.ts:1176 \"₹1,20,000\"",
+    "accessed": "2026-12-03"
+  },
+  "duration": {
+    "value": "2 years (4 semesters)",
+    "max": null,
+    "source": "https://paruluniversity.online/postgraduate/online-mca-program/ ; https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf",
+    "accessed": "2026-12-03"
+  },
+  "eligibility": {
+    "value": "Bachelor's degree with minimum 50% marks (45% for reserved / SC/ST/OBC categories)",
+    "mathsRequired": "conflict: one statement adds maths at 10+2 or graduation, another says any bachelor degree; not printed",
+    "minPercent": 50,
+    "reservedRelaxation": "45%",
+    "source": "https://paruluniversity.online/postgraduate/online-mca-program/",
+    "siteNow": "lib/data.ts:1153; profile :244",
+    "verdict": "MATCH (maths not printed)",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": [
+      "Cybersecurity & Forensic",
+      "Full Stack Web Development",
+      "Artificial Intelligence / Machine Learning"
+    ],
+    "general": false,
+    "source": "https://paruluniversity.online/postgraduate/online-mca-program/ ; https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf",
+    "siteNow": "lib/data.ts:1172",
+    "verdict": "MATCH",
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "project": "Sem 3 Seminar & Minor Project; Sem 4 Major Project",
+    "internship": null,
+    "source": "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf",
+    "accessed": "2026-12-03"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "track": "all",
+      "subjects": [
+        "Fundamental of Programming",
+        "Advanced Database Management System",
+        "Operating System and Shell Programming",
+        "Java Programming",
+        "Data Structures and Algorithms",
+        "Professional Communication Skill"
+      ]
+    },
+    {
+      "semester": 2,
+      "track": "all",
+      "subjects": [
+        "Advanced Java Programming",
+        "Data Communications and Networking",
+        "Open-source Technology Using PHP",
+        "Advanced Software Engineering",
+        "Cloud Infrastructure and Services",
+        "Specialisation course I"
+      ]
+    },
+    {
+      "semester": 3,
+      "track": "all",
+      "subjects": [
+        "Python Programming",
+        "Computer Vision",
+        "Cyber Security",
+        "Seminar & Minor Project",
+        "Specialisation courses II and III"
+      ]
+    },
+    {
+      "semester": 4,
+      "track": "all",
+      "subjects": [
+        "Major Project"
+      ]
+    },
+    {
+      "semester": "2-3",
+      "track": "Artificial Intelligence / Machine Learning",
+      "subjects": [
+        "Artificial Intelligence & Robotics (Sem 2)",
+        "Machine Learning (Sem 3)",
+        "Deep Learning (Sem 3)"
+      ]
+    },
+    {
+      "semester": "2-3",
+      "track": "Cybersecurity & Forensic",
+      "subjects": [
+        "Information and Network Security (Sem 2)",
+        "Advanced Cryptography and Blockchain Security (Sem 3)",
+        "Digital Forensics and Cyber Law (Sem 3)"
+      ]
+    },
+    {
+      "semester": "2-3",
+      "track": "Full Stack Web Development",
+      "subjects": [
+        "Advanced Web Development Framework using Laravel (Sem 2)",
+        "NoSQL MongoDB (Sem 3)",
+        "Mern Stack Development (Sem 3)"
+      ]
+    }
+  ],
+  "learning": [
+    "Live and recorded sessions",
+    "LMS with 24/7 access to recorded lectures, study materials and discussion forums",
+    "100% online lectures, exams and projects"
+  ],
+  "examMode": {
+    "value": "Online AI-proctored examinations from anywhere; online mode only; 70% end-semester, 30% continuous evaluation",
+    "source": "https://paruluniversity.online/wp-content/uploads/2025/08/FAQs.pdf",
+    "accessed": "2026-12-03"
+  },
+  "careerSupport": [
+    "Dedicated placement assistance",
+    "Career development and competence building"
+  ],
+  "deb": {
+    "register": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      {
+        "srNo": "11464",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "12574",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Open and Distance Learning (ODL)"
+      },
+      {
+        "srNo": "582",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "3269",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Open and Distance Learning (ODL)"
+      },
+      {
+        "srNo": "10129",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      },
+      {
+        "srNo": "4929",
+        "year": "2024-25",
+        "session": "",
+        "mode": "ODL (Category-I)"
+      },
+      {
+        "srNo": "2607",
+        "year": "2023-24",
+        "session": "",
+        "mode": "Online (Entitled)"
+      }
+    ],
+    "online2026_27": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (MAJOR): note only for FIX-LOG. Portal lump sum printed as 80,000 (table) and 90,000 (tile), annual 1,00,000, semester plan 1,20,000; we show ₹1,20,000. No change.",
+    "Eligibility: print bachelor's degree with minimum 50% (45% reserved). The maths condition appears in one statement and is contradicted by \"any bachelor degree\" in the other, so it is not printed (R8); the profile `:244` maths wording should drop to the agreed part.",
+    "Specs: no change.",
+    "Exam mode \"Online\" is sourced; keep.",
+    "Guide-ready: yes."
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "amrita-vishwa-vidyapeetham-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://onlineamrita.com/program/master-of-computer-applications/",
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://onlineamrita.com/program/master-of-computer-applications/ (Download Brochure)", "why": "button has no URL" }
+  ],
+  "fee": {
+    "printed": "Rs. 1,40,000 Total Tuition Fee (Indian students); Rs. 35,000 Semester Fee; Rs. 66,500 1-Year Fee",
+    "variants": [
+      "Semester fee Rs. 35,000",
+      "One-year fee Rs. 66,500",
+      "Total tuition fee Rs. 1,40,000",
+      "Registration fee Rs. 700 (separate)",
+      "Examination fee Rs. 2,750 per semester (separate)",
+      "Foreign nationals: Rs. 41,000 semester; Rs. 77,900 one year; Rs. 1,64,000 total tuition",
+      "EMI: Rs. 6,292 per month in the fee block, Rs. 6,250 in the FAQ (conflict, not printed)"
+    ],
+    "source": "https://onlineamrita.com/program/master-of-computer-applications/",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:1332 MCA.fees '₹1.4L'",
+    "verdict": "MATCH",
+    "note": "MAJOR: note only, no change"
+  },
+  "duration": { "value": "2 years", "max": "4 years", "source": "https://onlineamrita.com/program/master-of-computer-applications/", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Passed 10+2; any undergraduate degree with Mathematics at 10+2 level or at graduation level; aggregate minimum of 50% marks in UG; final-year students may apply with last completed semester results",
+    "mathsRequired": true,
+    "minPercent": 50,
+    "reservedRelaxation": null,
+    "source": "https://onlineamrita.com/program/master-of-computer-applications/",
+    "accessed": "2026-12-03",
+    "siteNow": "no MCA eligibility in lib/data.ts; top-level :1313 'Graduation with 50% marks' (MBA-style); profile matches official",
+    "verdict": "MATCH (profile); FIX for any use of :1313 on MCA pages"
+  },
+  "specialisations": {
+    "list": ["Artificial Intelligence", "Cybersecurity & Artificial Intelligence", "General"],
+    "general": true,
+    "ourSpecs": ["Artificial Intelligence and Machine Learning", "Cybersecurity", "General"],
+    "notOffered": [],
+    "labelMap": { "Artificial Intelligence and Machine Learning": "Artificial Intelligence (AI and ML stream)", "Cybersecurity": "Cybersecurity & Artificial Intelligence" },
+    "officialMissingOnSite": [],
+    "source": "https://onlineamrita.com/program/master-of-computer-applications/",
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "project": "Semester 3 Case Study; Semester 4 Capstone Project",
+    "internship": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+  },
+  "curriculum": [
+    { "semester": 1, "track": "all", "subjects": ["Foundations of Computer Systems", "Mathematical Foundations for Computer Applications", "Object Oriented Programming using Java", "Stream Core 1", "Stream Core 2"] },
+    { "semester": 2, "track": "all", "subjects": ["Data Structures and Algorithms", "Soft Skills", "Stream Core – Mathematics", "Stream Core 3", "Stream Core 4", "Professional Elective 1"] },
+    { "semester": 3, "track": "all", "subjects": ["Software Project Management", "Research Methodology", "Stream Core 5", "Stream Core 6", "Professional Elective 2", "Professional Elective 3", "Case Study"] },
+    { "semester": 4, "track": "all", "subjects": ["Capstone Project", "Professional Elective 4", "Professional Elective 5"] }
+  ],
+  "streamCores": {
+    "mathematics": ["Probability and Statistics (Regular Stream)", "Computational Linear Algebra (AI and ML Stream)", "Mathematical Foundations for Cryptography (Cyber Security Stream)"],
+    "regular": ["Programming Essentials in Python", "Advanced Computer Networks", "Software Engineering and Design Patterns", "Advanced DBMS", "Software Testing", "Full Stack Development"],
+    "aiMl": ["Python Programming for AI", "Foundations of Machine Learning", "Deep Learning for AI", "Natural Language Processing", "Complex Network Analysis", "Reinforcement Learning"],
+    "cyberSecurity": ["Python Scripting for Security", "Fundamentals of Security Operations", "ML and AI in Cybersecurity", "Network Security", "Blockchain and Decentralized Applications", "Cyber Forensics"]
+  },
+  "electivePools": {
+    "regular": ["Design and Analysis of Algorithms", "Cloud Computing", "Machine Learning", "Switching, Routing and Wireless Essentials", "Block Chain Technologies", "Deep Learning", "Enterprise Networking, Security and Automation", "Mobile Application Development"],
+    "aiMl": ["Data Engineering for AI", "No SQL databases", "Applications of Machine Learning", "Computational Statistics", "IOT for AI", "Computer Vision", "Business Analytics and Visualization", "Generative AI and LLM"],
+    "cybersecurityAi": ["Cybersecurity Governance, Risk and Compliance", "IOT for AI", "Block Chain and Decentralized Applications", "Reinforcement Learning", "Gen AI and LLM", "System Security", "Web Application Security", "Cloud and Infrastructure Security", "Vulnerability Assessment and Penetration Testing", "Trust Architecture"],
+    "note": "All lists confirmed verbatim in the raw page text"
+  },
+  "curriculumSource": "https://onlineamrita.com/program/master-of-computer-applications/",
+  "learning": {
+    "items": [
+      "Reading material and video lectures on the LMS",
+      "One live interactive faculty session each week, recorded and posted",
+      "Discussion forum",
+      "Weekly practice quizzes",
+      "Virtual labs"
+    ],
+    "source": "https://onlineamrita.com/program/master-of-computer-applications/",
+    "accessed": "2026-12-03"
+  },
+  "examMode": {
+    "value": "Conducted entirely online using remote proctoring; no campus visit required; Windows laptop or PC needed for proctored end-semester exams",
+    "source": "https://onlineamrita.com/program/master-of-computer-applications/",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:1286 'Online'",
+    "verdict": "MATCH"
+  },
+  "careerSupport": {
+    "items": [
+      "Placement assistance",
+      "Soft skills, aptitude, reasoning, group discussion and interview training",
+      "Resume building and mock interviews",
+      "Industry mentorship"
+    ],
+    "source": "https://onlineamrita.com/program/master-of-computer-applications/",
+    "accessed": "2026-12-03"
+  },
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 12423, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Amrita Vishwa Vidyapeetham", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 1430, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Amrita Vishwa Vidyapeetham", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "guideReady": true
+}

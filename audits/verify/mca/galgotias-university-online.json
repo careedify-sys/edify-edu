@@ -1,0 +1,172 @@
+{
+  "id": "galgotias-university-online",
+  "name": "Galgotias University Online",
+  "checkedOn": "2026-12-03",
+  "checker": "fact-checker (MCA chunk m01)",
+  "major": true,
+  "pageUrl": "https://galgotiasonline.edu.in/online-mca-programs-india.php",
+  "brochureUrl": null,
+  "blocked": [
+    {
+      "url": "DOWNLOAD BROCHURE",
+      "why": "lead form"
+    }
+  ],
+  "siteRecord": "lib/data.ts:1859-1970 (programFees.mca :1883; MCA block :1922-1931; examMode :1895; eligibility :1904); data/university-profiles/galgotias-university-online.json:264 programmes.MCA. No hub content JSON.",
+  "fee": {
+    "printed": "Total Course Fee 84,200",
+    "variants": [
+      "Registration Fee (One Time) 1,200",
+      "Exam Fee Per Year 4000",
+      "Yearly Tuition Fee (INR) 37000",
+      "Alumni Fee (One Time) 1000"
+    ],
+    "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php",
+    "siteNow": "lib/data.ts:1924 MCA.fees \"₹84.2K\" (MATCH); lib/data.ts:1883 programFees.mca 74000 (DIFFERS)",
+    "verdict": "MATCH / DIFFERS",
+    "note": "MAJOR: note only, no change. Offer label not recorded"
+  },
+  "duration": {
+    "value": "2 years (24 months, 4 semesters)",
+    "max": null,
+    "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+  },
+  "eligibility": {
+    "value": "Graduation Pass",
+    "mathsRequired": false,
+    "minPercent": null,
+    "relaxation": null,
+    "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php",
+    "siteNow": "lib/data.ts:1904 \"Graduation pass from a recognised university (no minimum percentage published)\"",
+    "verdict": "MATCH"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "Three elective pairs only",
+    "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php",
+    "siteNow": [
+      "General"
+    ],
+    "remove": [],
+    "officialMissing": []
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "project": "Semester 4 Major Project (Specialization-Aligned)",
+    "internship": "NOT PUBLISHED",
+    "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Introduction to Artificial Intelligence",
+        "Database Management Systems",
+        "Computer Organization & Architecture",
+        "Cybersecurity Fundamentals",
+        "Problem Solving & Computer Programming",
+        "Computational Mathematics & Statistics (CMS)"
+      ],
+      "note": "Elective placement per the printed semester grid (Elective I in Sem 2; II and III in Sem 3)",
+      "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Machine Learning with Python",
+        "Data Science with R",
+        "Operating Systems",
+        "Data Structures & Algorithm Analysis",
+        "English Proficiency and Communications",
+        "Elective I: Cloud Computing & Virtualisation OR Network Security & Cryptographic Protocols"
+      ],
+      "note": "Elective placement per the printed semester grid (Elective I in Sem 2; II and III in Sem 3)",
+      "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Neural Networks & Deep Learning Applications",
+        "Big Data Engineering",
+        "Object-Oriented Programming with Java",
+        "Elective II: Cloud Architecture & DevOps OR Application Security & Ethical Hacking",
+        "Elective III: Applied MLOps & AI Model Deployment OR Business Intelligence & Data Analytics"
+      ],
+      "note": "Elective placement per the printed semester grid (Elective I in Sem 2; II and III in Sem 3)",
+      "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Major Project (Specialization-Aligned)",
+        "Personality Development"
+      ],
+      "note": "Elective placement per the printed semester grid (Elective I in Sem 2; II and III in Sem 3)",
+      "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Digital learning platform (GULP) with live classes, recorded lectures, assessments and discussion forums",
+      "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+    },
+    {
+      "claim": "Optional offline academic interactions and select campus events",
+      "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+    },
+    {
+      "claim": "Continuous academic guidance, technical assistance and progress monitoring; faculty-led mentoring",
+      "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+    }
+  ],
+  "examMode": {
+    "value": "Semester-end examination in a proctored online mode; date and slot pre-selection on the LMS; desktop/laptop with webcam and photo ID",
+    "source": "https://galgotiasonline.edu.in/images/galgotia/pdf/Examination-Guidelines-Semester.pdf",
+    "sourceDate": "02.01.2026 notification (Semester 1, July 2025 batch)",
+    "siteNow": "lib/data.ts:1895 \"Online\"",
+    "verdict": "MATCH"
+  },
+  "careerSupport": [
+    {
+      "claim": "Career & Placement Assistance: career awareness and progression support, professional development workshops (resume, interviews, LinkedIn), mentorship, skill development series, industry insight series",
+      "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11401",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "574",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "573",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      }
+    ],
+    "online202627": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee: MAJOR, note only. Portal total 84,200 equals our MCA.fees; programFees.mca 74000 differs. No change.",
+    "Exam mode: proctored online, sourced to the 02.01.2026 notification. Keep \"Online\"; the guide may cite it.",
+    "Eligibility: Galgotias prints only \"Graduation Pass\"; our line matches. Keep.",
+    "Internship, employer list, \"recognised for corporate hiring\": hide (R5).",
+    "Guide-ready: yes."
+  ]
+}

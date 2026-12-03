@@ -141,7 +141,12 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
       <div className="space-y-3 text-[15px] text-slate-600 leading-relaxed">
         {spec ? (
           <>
-            {program === 'MA' ? (
+            {program === 'MCA' ? (
+              // MCA (P0, 3 Dec 2026): no "accredited NAAC ." when the university has no grade on record.
+              <p>
+                {cleanName} offers an Online {program} with {spec} specialisation{(() => { const c = [debGap ? '' : basis ? 'run under UGC approval as an Institution of Eminence' : 'approved by UGC DEB', u.naac ? `accredited NAAC ${u.naac}` : ''].filter(Boolean).join(' and '); return c ? `, ${c}` : '' })()}. The {yearsText} program is designed for working professionals and fresh graduates who want to build expertise in {spec.toLowerCase()} without stepping away from work.
+              </p>
+            ) : program === 'MA' ? (
               // [MA page rules] 2026-12-03: UGC-DEB entitles an MA subject by
               // subject, NAAC prints only when the record has a grade (BRAOU
               // printed "accredited NAAC ."), and no working-professional or
@@ -161,7 +166,7 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
                 ? basis.sentence
                 : program === 'MA'
                 ? `UGC-DEB entitles online MA programmes subject by subject and session by session. Check the ${spec} row for your admission year on deb.ugc.ac.in, and confirm in writing that the degree meets the recognition your employer or next university asks for.`
-                : program === 'BCA'
+                : program === 'BCA' || program === 'MCA'
                 ? 'UGC DEB approval means the degree meets Indian regulatory standards for distance and online education. Confirm in writing that it meets the recognition your employer or next university asks for.'
                 : `The degree carries the same institutional weight as an on-campus ${program} and is valid for private sector employers, government recruitment portals, and further postgraduate studies. UGC DEB approval means the degree meets Indian regulatory standards for distance and online education.`}
             </p>
@@ -177,8 +182,8 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
                   ? `${cleanName} lists an Online ${program}. ${MA_NO_ONLINE_MA_LINE} Confirm the study mode with the university.`
                   : <>{cleanName} runs an Online {program} program{debGap ? '' : ` ${basis ? 'under UGC approval as an Institution of Eminence' : 'recognised by UGC DEB'}`}. The {yearsText} programme is studied online. Confirm the class schedule and study mode with the university.</>}
               </p>
-            ) : program === 'BCA' ? (
-              // BCA fact fixes E (2 Dec 2026): no source for live and recorded sessions on a BCA.
+            ) : program === 'BCA' || program === 'MCA' ? (
+              // BCA fact fixes E (2 Dec 2026), MCA P0 (3 Dec 2026): no source for live and recorded sessions.
               <p>
                 {cleanName} runs an Online {program} program{debGap ? '' : ` ${basis ? 'under UGC approval as an Institution of Eminence' : 'recognised by UGC DEB'}`}, designed for working professionals and fresh graduates aiming for careers in {isIT ? 'software development, data science, and IT management' : 'business management, finance, and leadership'}. The {yearsText} programme is studied online. Confirm the class schedule and study mode with the university.
               </p>
@@ -189,12 +194,13 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
             )}
             {/* Hub facts 2026-12-02: a grade whose cycle passed our computed date is dated, never "holds" (lib/seo/naac-dated.ts). */}
             {/* [MA page rules] MA takes the BCA form (no "strong institutional credibility" clause). */}
-            {isSourcedOnlyProgramme(program) ? (
+            {isSourcedOnlyProgramme(program) || program === 'MCA' ? (
               <p>
                 {u.naac ? (naacDatedGrade(u.id, u.naac) ? `The university was graded NAAC ${naacDatedGrade(u.id, u.naac)}` : `The university holds NAAC ${u.naac} accreditation`) : debGap || maNoOnline ? 'The university has no NAAC grade on record here' : 'The university is UGC-DEB entitled for online delivery'}
                 {(() => { const r = formatRank(u, preferForProgram(program)); return r.rank !== null ? `${u.naac && naacDatedGrade(u.id, u.naac) ? '. It holds' : ' and'} a ${r.label} rank` : '' })()}.
+                {/* MCA pipeline QA F7 (3 Dec 2026): the PSU line has no source on MCA pages. */}
                 {/* MA QA N1 (3 Dec 2026): u.psuEligible is a university flag with no MA source. BCA unchanged. */}
-                {u.psuEligible && program !== 'MA' ? ' The degree is also eligible for PSU recruitment portals.' : ''}
+                {u.psuEligible && program !== 'MCA' && program !== 'MA' ? ' The degree is also eligible for PSU recruitment portals.' : ''}
               </p>
             ) : (
               <p>
@@ -207,7 +213,7 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
               <p>
                 {/* BCA (P0, 2 Dec 2026): no exam clause above (sources-only exam rule) and no capstone clause here; neither has a BCA source. */}
                 {/* [MA page rules] MA: subjects, not specialisations, and no capstone clause. */}
-                {program === 'MA' ? 'Subjects listed here for the MA: ' : 'Students choose a specialisation from '}{formatSpecList(officialSpecNames(u.id, program) ? [...officialSpecNames(u.id, program)!] : pd.specs, 4)}{isSourcedOnlyProgramme(program) ? '.' : ', completing the program with an industry project or capstone that reflects their chosen track.'}
+                {program === 'MA' ? 'Subjects listed here for the MA: ' : 'Students choose a specialisation from '}{formatSpecList(officialSpecNames(u.id, program) ? [...officialSpecNames(u.id, program)!] : pd.specs, 4)}{isSourcedOnlyProgramme(program) || program === 'MCA' ? '.' : ', completing the program with an industry project or capstone that reflects their chosen track.'}
               </p>
             )}
           </>

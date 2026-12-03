@@ -1,0 +1,71 @@
+{
+  "id": "mats-university-online",
+  "name": "MATS University",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "chunk": "m03",
+  "pageUrl": null,
+  "brochureUrl": null,
+  "sourcesRead": "None readable. https://matsuniversityonline.com/robots.txt and https://matsuniversity.ac.in/robots.txt both carry \"User-agent: ClaudeBot / Disallow: /\" (re-checked 2026-12-03). Honoured: no page fetched.",
+  "blocked": [
+    {
+      "url": "https://matsuniversityonline.com/robots.txt",
+      "why": "User-agent: ClaudeBot / Disallow: /"
+    },
+    {
+      "url": "https://matsuniversity.ac.in/robots.txt",
+      "why": "User-agent: ClaudeBot / Disallow: /"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "source": null,
+    "verdict": "MATCH",
+    "siteNow": "lib/data.ts:9992 \"Not published\""
+  },
+  "duration": null,
+  "eligibility": null,
+  "specialisations": {
+    "list": null,
+    "siteNow": "lib/data.ts:9991 [\"General\"]",
+    "verdict": "BLOCKED: keep"
+  },
+  "curriculum": [],
+  "learning": [],
+  "examMode": null,
+  "careerSupport": [],
+  "deb": {
+    "register": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      {
+        "srNo": "10829",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "13349",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Open and Distance Learning (ODL)"
+      },
+      {
+        "srNo": "1373",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      }
+    ],
+    "online2026_27": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "R9: no official source can be read, so no guide is written.",
+    "Fee stays \"Not published\"; nothing to suppress.",
+    "Specs: keep [\"General\"] (BLOCKED is not DIFFERS; FIX-LOG precedent at audits/FIX-LOG.md:2135).",
+    "Eligibility \"50% in graduation\" and exam mode \"Online\" are unsourced: drop both lines on MCA pages (neutral examUnknownLine).",
+    "Hub JSON: faqs.2 and tldr state \"two-year ... four semesters\" without a source; keep \"two-year\" (the DEB row is a PG MCA and the AICTE MCA norm is two years) only if the writer can cite aicte-india.org, otherwise reword to \"a postgraduate MCA\". faqs.1 eligibility is already hedged; keep.",
+    "No DEB gate: the 2026-27 OL row exists."
+  ]
+}

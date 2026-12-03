@@ -1,0 +1,168 @@
+{
+  "id": "marwadi-university-online",
+  "name": "Marwadi University",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "chunk": "m03",
+  "pageUrl": "https://marwadiuniversity.online/online-mca-degree-program/",
+  "brochureUrl": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf",
+  "sourcesRead": "https://marwadiuniversity.online/online-mca-degree-program/ (plain GET, robots checked), MCA brochure https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf, portal home https://marwadiuniversity.online/ (exam line)",
+  "fee": {
+    "printed": "One Time Program Fees INR 89,000 (includes examination fees)",
+    "variants": [
+      "Semester Wise INR 25,000",
+      "Exam fee 2,500 (brochure; non-refundable)",
+      "International: USD 600 per semester",
+      "SAARC: INR 27,500 per semester (page) / 27,000 (brochure); one time INR 92,000"
+    ],
+    "source": "https://marwadiuniversity.online/online-mca-degree-program/ ; https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf",
+    "verdict": "MATCH",
+    "siteNow": "lib/data.ts:3856 \"₹89K\"",
+    "accessed": "2026-12-03"
+  },
+  "duration": {
+    "value": "2 Years (4 Semesters)",
+    "max": null,
+    "source": "https://marwadiuniversity.online/online-mca-degree-program/",
+    "accessed": "2026-12-03"
+  },
+  "eligibility": {
+    "value": "10+2+3 bachelor's degree from a recognised university or equivalent (AIU recognised); minimum 50% marks in graduation (45% for reserved categories)",
+    "mathsRequired": false,
+    "minPercent": 50,
+    "reservedRelaxation": "45%",
+    "source": "https://marwadiuniversity.online/online-mca-degree-program/",
+    "siteNow": "lib/data.ts:3833",
+    "verdict": "MATCH",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf",
+    "siteNow": "lib/data.ts:3855 [\"General\"]",
+    "verdict": "MATCH",
+    "retireManifest": [
+      "software-engineering",
+      "web-and-mobile"
+    ],
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "creditsPerSemester": {
+      "1": 23,
+      "2": 24,
+      "3": 24,
+      "4": 20
+    },
+    "project": "Mini Project 1 (Sem 2); Mini Project 2 (Sem 3)",
+    "internship": "Sem 4 Industry Defined Project (Internship)",
+    "medium": "English for instruction and examinations",
+    "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf",
+    "accessed": "2026-12-03"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "track": "all",
+      "credits": 23,
+      "subjects": [
+        "Data Structure using C",
+        "Web Application Development using PHP",
+        "Object Oriented Programming using JAVA",
+        "Operating Systems",
+        "Relational Database Management System",
+        "Mooc - HTML / CSS / JS"
+      ]
+    },
+    {
+      "semester": 2,
+      "track": "all",
+      "credits": 24,
+      "subjects": [
+        "Computer Networks",
+        "Python Programming",
+        "Mobile Programming",
+        "Mini Project - 1",
+        "Elective Subject - 1 (one of: NoSQL Databases; Image Processing; Data Analytics And Visualization; C# .NET)",
+        "MOOC - Node / Angular / Express / React JS",
+        "Communication Skills"
+      ]
+    },
+    {
+      "semester": 3,
+      "track": "all",
+      "credits": 24,
+      "subjects": [
+        "Software Engineering",
+        "Cryptography",
+        "Artificial Intelligence",
+        "Mini Project - 2",
+        "Elective Subject - 1 (one of: Big Data Tools; Machine Vision; Machine Learning; ASP .Net Programming)",
+        "MOOC - Cloud Computing",
+        "Corporate Etiquettes"
+      ]
+    },
+    {
+      "semester": 4,
+      "track": "all",
+      "credits": 20,
+      "subjects": [
+        "Industry Defined Project (Internship)"
+      ]
+    }
+  ],
+  "learning": [
+    "Live weekend classes for working professionals",
+    "Unlimited access to recorded sessions and study materials",
+    "Videos, eBooks, quizzes and projects",
+    "Course material on the LMS",
+    "MOOC courses within the syllabus"
+  ],
+  "examMode": {
+    "value": "Online proctored examinations with a self-chosen schedule (portal-wide statement)",
+    "source": "https://marwadiuniversity.online/",
+    "accessed": "2026-12-03"
+  },
+  "careerSupport": [
+    "Upskilling and certification",
+    "Employability skill assessment",
+    "Industry interaction",
+    "Access to the university placement portal",
+    "Placement drives and job fairs"
+  ],
+  "deb": {
+    "register": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      {
+        "srNo": "11477",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "2817",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "2165",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      }
+    ],
+    "online2026_27": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (small uni): keep ₹89,000, labelled as the university's one-time programme fee including exam fees.",
+    "Eligibility: matches; add \"45% for reserved categories\" on MCA pages.",
+    "Specs (R4): keep [\"General\"]. The not-offered manifest specs software-engineering and web-and-mobile should 301 to the MCA hub instead of rendering noindexed.",
+    "Exam mode \"Online\" is sourced from the portal home page (all programmes); keep.",
+    "Guide-ready: yes."
+  ]
+}

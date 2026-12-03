@@ -1,0 +1,86 @@
+{
+  "id": "shoolini-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://shoolini.online/mca.php",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "MCA Program Fee Structure, 4 semesters: Regular Fee ₹2,00,000. Offer 2 (Standard MCA): Fee After Scholarship ₹1,25,000; fee per semester ₹31,250. Offer 1 (Pay After Placement MCA): Fee After Scholarship ₹1,50,000; fee per semester ₹31,875; Fee Payable before Placement ₹1,27,500; Pay After Placement ₹22,500",
+    "variants": [
+      "Application fee ₹500 (non-refundable)",
+      "Scholarship amounts printed: ₹75,000 (Offer 2), ₹50,000 (Offer 1)",
+      "International: Africa $1,800 after scholarship ($450 per semester); other regions $2,000 ($500 per semester); application fee $50",
+      "Marketed savings and scholarship percentages not recorded"
+    ],
+    "source": "https://shoolini.online/mca.php",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:1580 MCA.fees '₹1.3L'; no feePlans.mca. MAJOR: DO NOT CHANGE",
+    "verdict": "DIFFERS",
+    "note": "MAJOR: note only, no change"
+  },
+  "duration": {"value": "2 Years; 4 Semesters (fee table)", "max": null, "start": "Start Date: August 2026", "source": "https://shoolini.online/mca.php", "accessed": "2026-12-03"},
+  "eligibility": {
+    "value": "Bachelor's degree in any discipline with minimum 50% marks; 60% for international students. Students without Mathematics at +2 or undergraduate level must take a compulsory bridge course",
+    "mathsRequired": false,
+    "bridge": "compulsory bridge course without Mathematics at +2 or UG level",
+    "minPercent": "50 (60 international)",
+    "relaxation": null,
+    "source": "https://shoolini.online/mca.php",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": ["Artificial Intelligence", "Data Science", "Full Stack"],
+    "listNote": "Course of Study shows 'Specialisation (AI/ DS/ FS)'; Subject Areas heading reads 'Artificial Intelligence and Machine Learning'",
+    "general": false,
+    "siteNow": "lib/data.ts:1579 ['Artificial Intelligence & Machine Learning','Cybersecurity','Data Science']",
+    "notOffered": ["Cybersecurity"],
+    "missing": ["Full-Stack Development"],
+    "source": "https://shoolini.online/mca.php",
+    "accessed": "2026-12-03"
+  },
+  "structure": {"semesters": 4, "credits": null, "project": "Semester 4 'Project Work'", "internship": "not stated", "source": "https://shoolini.online/mca.php"},
+  "curriculum": [
+    {"semester": 1, "track": "all", "subjects": ["Functional English-1", "Problem Solving with C", "Computational Mathematics", "Applied Database Management System", "Open Elective", "Saying it with presentations", "Principles of Management"]},
+    {"semester": 2, "track": "all", "subjects": ["Web Technology", "Functional English-2", "Data Structure and algorithm (C)", "Python Application Programming", "Open Elective", "Digital Marketing for Practitioners", "Entrepreneurship"]},
+    {"semester": 3, "track": "all", "subjects": ["Java Programming", "Object-Oriented Programming with C++", "Operating System Concepts", "Open Elective", "Specialisation (AI/ DS/ FS)", "Specialisation (AI/ DS/ FS)"]},
+    {"semester": 4, "track": "all", "subjects": ["Project Work", "Computer Networking", "Open Elective", "Specialisation (AI/ DS/ FS)", "Specialisation (AI/ DS/ FS)"]},
+    {"semester": "3-4", "track": "Full Stack", "subjects": ["UXUI", "Devops", "Software Architecture", "Prototyping"]},
+    {"semester": "3-4", "track": "Artificial Intelligence", "subjects": ["AI", "Generative AI-1", "ML in Python", "Generative AI-2"]},
+    {"semester": "3-4", "track": "Data Science", "subjects": ["Data Analytics use in Python", "Data Science", "Digital Media Analytics", "IOT and Data Science"]}
+  ],
+  "curriculumSource": "https://shoolini.online/mca.php",
+  "learning": [
+    {"item": "Live sessions plus LMS discussion forum/chat with faculty", "source": "https://shoolini.online/mca.php"},
+    {"item": "Self-Learning Material on the LMS; calendar of due dates on the LMS", "source": "https://shoolini.online/mca.php"},
+    {"item": "Masterclasses with industry leaders (as stated)", "source": "https://shoolini.online/mca.php"},
+    {"item": "Semester system", "source": "https://shoolini.online/mca.php"}
+  ],
+  "examMode": {"value": "NOT PUBLISHED", "source": null, "accessed": "2026-12-03"},
+  "careerSupport": [
+    {"item": "One free value add-on; options include Career Tigers Premium Access (AI-based interview prep, mock interviews, certifications, job matching)", "source": "https://shoolini.online/mca.php"},
+    {"item": "Pay-After-Placement fee option (Offer 1) under Shoolini's pay-after-placement policy", "source": "https://shoolini.online/mca.php"}
+  ],
+  "notRecorded": ["'250+ hiring partners' and ranking claims"],
+  "deb": {
+    "rows": [
+      {"srNo": 10825, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Shoolini University of Biotechnology and Management Sciences", "program": "MASTER OF COMPUTER APPLICATION"},
+      {"srNo": 627, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Shoolini University of Biotechnology and Management Sciences", "program": "MASTER OF COMPUTER APPLICATION"},
+      {"srNo": 7032, "year": "2024-25", "session": "", "mode": "Online (Entitled)", "name": "SHOOLINI UNIVERSITY OF BIOTECHNOLOGY AND MANAGEMENT SCIENCES", "program": "MASTER OF COMPUTER APPLICATION"}
+    ],
+    "onlineEntitled2026_27": true,
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (MAJOR): note only. Portal: regular ₹2,00,000; ₹1,25,000 after scholarship (₹31,250 a semester); Pay-After-Placement ₹1,50,000 (₹1,27,500 before placement, ₹22,500 after). We show ₹1.3L. FIX-LOG note, no change.",
+    "Eligibility: MCA pages fall back to 'Graduation with 50% marks' (lib/data.ts:1558). Add the MCA rule as printed: any bachelor's with 50% (60% international) and a compulsory bridge course without Mathematics at +2 or UG.",
+    "Cybersecurity is not an official MCA specialisation: remove from specs and 301 /universities/shoolini-university-online/mca/{cybersecurity slug} to the MCA hub.",
+    "Full Stack is offered but has no page: no new page during the content freeze; mention in guide text.",
+    "Exam mode: not published on the MCA page. Drop the line.",
+    "Shoolini highlights block (lib/data.ts:1632+) renders on MCA pages; byProgram.mba keeps MBA rupee figures off MCA. No MCA change needed there.",
+    "Employer list (lib/data.ts:1584): drop.",
+    "Guide-ready: yes."
+  ]
+}

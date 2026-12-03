@@ -1,0 +1,142 @@
+{
+  "id": "guru-kashi-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/guru-kashi-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Guru Kashi's online MCA has no named specialisation. You pick electives from the first semester instead, two from set baskets in each of semesters 1 and 2. Semester 3 turns towards research, with research methodology and publication ethics, and semester 4 is mostly a dissertation.",
+      "sources": [
+        "https://gkuonline.in/assets/Syllbus/MCA.pdf"
+      ]
+    },
+    "structure": {
+      "text": "Electives fill the first year, and the last of the four semesters is built around a 20-credit dissertation.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://gkuonline.in/assets/Syllbus/MCA.pdf"
+        },
+        {
+          "label": "Electives",
+          "value": "Two Discipline Electives in semester 1 and two in semester 2, each chosen from a basket of three",
+          "source": "https://gkuonline.in/assets/Syllbus/MCA.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Dissertation in semester 4 (20 credits)",
+          "source": "https://gkuonline.in/assets/Syllbus/MCA.pdf"
+        }
+      ],
+      "sources": [
+        "https://gkuonline.in/assets/Syllbus/MCA.pdf",
+        "https://gkuonline.in/Master-of-Computer-Application.php"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Object Oriented Programming using C++",
+          "Advanced Database Management System",
+          "Digital Electronics",
+          "Object Oriented Programming using C++ Lab",
+          "Advanced Database Management System Lab",
+          "Discipline Elective I (one of: Cloud Computing; Big Data; Software Engineering)",
+          "Discipline Elective II (one of: Machine Learning; IoT and Its Applications; Digital Image Processing)",
+          "Value Added Course: Ethical hacking"
+        ],
+        "source": "https://gkuonline.in/assets/Syllbus/MCA.pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Programming using Python",
+          "Artificial Intelligence (Using LISP)",
+          "Analysis & Design of Algorithms",
+          "Soft Computing",
+          "Design and Analysis of Algorithms using Python Lab",
+          "Discipline Elective III (one of: Data Warehousing and Data Mining Techniques; Information and Network Security; Deep Learning)",
+          "Discipline Elective IV (one of: Software Project Management; Mobile Application Development; Advanced Web Technologies)"
+        ],
+        "source": "https://gkuonline.in/assets/Syllbus/MCA.pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Research Methodology",
+          "Computer Lab",
+          "Service Learning",
+          "Research Publications and Ethics (IPR)",
+          "Computer System Architecture",
+          "Digital Marketing",
+          "Value Added Course: Numerical Aptitude & Reasoning",
+          "Open Elective Course"
+        ],
+        "source": "https://gkuonline.in/assets/Syllbus/MCA.pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Dissertation",
+          "Communication Skills"
+        ],
+        "source": "https://gkuonline.in/assets/Syllbus/MCA.pdf"
+      }
+    ],
+    "eligibility": {
+      "text": "A bachelor's degree of at least 3 years (B.E., B.Tech, B.Sc, B.Com, B.A., B.Voc, BCA or similar) with at least 50% marks, or 45% for reserved categories. Mathematics at 10+2 or graduation level is preferred. Without a Mathematics background you take a compulsory bridge course, plus further computer bridge courses where they apply.",
+      "source": "https://gkuonline.in/Master-of-Computer-Application.php"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You studied no maths at 10+2 or in your degree. A compulsory bridge course lets you in.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want a research slant, with research methodology in semester 3 and a dissertation to finish.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a named specialisation such as data science on your degree. This MCA offers elective baskets only.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Guru Kashi lists these roles for MCA graduates but describes no placement service on the MCA page. Your four discipline electives, such as cloud computing, deep learning or mobile apps, shape which of them suits you.",
+      "roles": [
+        "Software developer",
+        "Systems analyst",
+        "Database administrator",
+        "Cybersecurity specialist",
+        "Data scientist",
+        "Cloud and network engineer"
+      ],
+      "rolesFromUniversity": true,
+      "sources": [
+        "https://gkuonline.in/Master-of-Computer-Application.php"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths for the Guru Kashi online MCA?",
+        "a": "Maths at 10+2 or graduation level is preferred, not required. Without it you take a compulsory bridge course.",
+        "source": "https://gkuonline.in/Master-of-Computer-Application.php"
+      },
+      {
+        "q": "Does the Guru Kashi online MCA have specialisations?",
+        "a": "No. You choose two Discipline Electives in semester 1 and two more in semester 2, each from a basket of three.",
+        "source": "https://gkuonline.in/assets/Syllbus/MCA.pdf"
+      },
+      {
+        "q": "What happens in the last semester of the Guru Kashi online MCA?",
+        "a": "Semester 4 is a dissertation worth 20 credits, taken alongside a Communication Skills course.",
+        "source": "https://gkuonline.in/assets/Syllbus/MCA.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "mody-university-online",
+  "name": "Mody University of Science and Technology",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "chunk": "m03",
+  "pageUrl": null,
+  "brochureUrl": null,
+  "sourcesRead": "None readable. https://www.modyuniversity.ac.in/ answers HTTP 307 with a JavaScript bot check (Sucuri): not bypassed. https://online.modyuniversity.ac.in/robots.txt disallows all agents (\"User-agent: * / Disallow: /\"). Re-checked 2026-12-03.",
+  "blocked": [
+    {
+      "url": "https://www.modyuniversity.ac.in/",
+      "why": "HTTP 307 JavaScript bot check (Sucuri); not bypassed"
+    },
+    {
+      "url": "https://online.modyuniversity.ac.in/robots.txt",
+      "why": "User-agent: * / Disallow: /"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "source": null,
+    "verdict": "MATCH",
+    "siteNow": "lib/data.ts:10156 \"Not published\""
+  },
+  "duration": null,
+  "eligibility": null,
+  "specialisations": {
+    "list": null,
+    "siteNow": "lib/data.ts:10155 four specs",
+    "verdict": "BLOCKED: keep"
+  },
+  "curriculum": [],
+  "learning": [],
+  "examMode": null,
+  "careerSupport": [],
+  "deb": {
+    "register": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      {
+        "srNo": "11315",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "313",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "10696",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      },
+      {
+        "srNo": "9993",
+        "year": "2023-24",
+        "session": "",
+        "mode": "Online (Entitled)"
+      }
+    ],
+    "online2026_27": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "R9: no official source readable; no guide.",
+    "Fee stays \"Not published\".",
+    "Specs: keep the four (unverifiable, not shown wrong). The hub JSON spec sentences (tldr, faqs.3) stay as they are, hedged by \"Confirm the live list with the university\".",
+    "Eligibility \"50% in graduation\" and exam mode \"Online\" are unsourced: drop both on MCA pages.",
+    "Hub JSON: replace the all-caps name with \"Mody University of Science and Technology\" (style only; no fact change).",
+    "No DEB gate: the 2026-27 OL row exists."
+  ]
+}

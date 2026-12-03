@@ -1,0 +1,212 @@
+{
+  "id": "amrita-vishwa-vidyapeetham-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/amrita-vishwa-vidyapeetham-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Amrita's online MCA runs in three streams: Regular, AI and ML, and Cybersecurity and AI. Every stream shares Java, data structures, software project management and research methodology. The stream you pick sets six core papers and the maths paper too: probability and statistics for Regular, linear algebra for AI and ML, and cryptography maths for security.",
+      "sources": [
+        "https://onlineamrita.com/program/master-of-computer-applications/"
+      ]
+    },
+    "structure": {
+      "text": "Each semester mixes shared subjects with stream cores and professional electives. A case study sits in semester 3 and a capstone project in semester 4.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "4 years",
+          "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+        },
+        {
+          "label": "Streams",
+          "value": "Regular, AI and ML, or Cybersecurity and AI",
+          "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+        },
+        {
+          "label": "Project",
+          "value": "Case Study in semester 3 and Capstone Project in semester 4",
+          "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+        }
+      ],
+      "sources": [
+        "https://onlineamrita.com/program/master-of-computer-applications/"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Foundations of Computer Systems",
+          "Mathematical Foundations for Computer Applications",
+          "Object Oriented Programming using Java",
+          "Stream Core 1",
+          "Stream Core 2"
+        ],
+        "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Data Structures and Algorithms",
+          "Soft Skills",
+          "Stream Core (Mathematics)",
+          "Stream Core 3",
+          "Stream Core 4",
+          "Professional Elective 1"
+        ],
+        "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Software Project Management",
+          "Research Methodology",
+          "Stream Core 5",
+          "Stream Core 6",
+          "Professional Elective 2",
+          "Professional Elective 3",
+          "Case Study"
+        ],
+        "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Capstone Project",
+          "Professional Elective 4",
+          "Professional Elective 5"
+        ],
+        "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+      }
+    ],
+    "learning": {
+      "text": "Study runs on the university LMS, with one live class a week.",
+      "items": [
+        {
+          "text": "Reading material and video lectures on the LMS.",
+          "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+        },
+        {
+          "text": "One live interactive session with faculty each week, recorded and posted afterwards.",
+          "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+        },
+        {
+          "text": "A discussion forum and weekly practice quizzes.",
+          "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+        },
+        {
+          "text": "Virtual labs.",
+          "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "General",
+        "specSlug": "general",
+        "text": "The Regular stream. Its cores are Python, advanced computer networks, software engineering and design patterns, advanced DBMS, software testing and full stack development.",
+        "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+      },
+      {
+        "name": "Artificial Intelligence",
+        "specSlug": "artificial-intelligence-and-machine-learning",
+        "text": "The AI and ML stream. Its cores are Python for AI, machine learning, deep learning, NLP, complex network analysis and reinforcement learning, with computational linear algebra as the maths paper.",
+        "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+      },
+      {
+        "name": "Cybersecurity and Artificial Intelligence",
+        "specSlug": "cybersecurity",
+        "text": "Its cores are Python scripting for security, security operations, ML and AI in cybersecurity, network security, blockchain and cyber forensics. The maths paper covers the foundations of cryptography.",
+        "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+      }
+    ],
+    "eligibility": {
+      "text": "A pass in 10+2 and any undergraduate degree, with Mathematics at 10+2 or at graduation level. You need at least 50% aggregate in your undergraduate degree. Final-year students may apply with the results of their last completed semester.",
+      "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+    },
+    "examMode": {
+      "value": "Online end-semester exams with remote proctoring, so no campus visit is needed",
+      "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You studied Mathematics at 10+2 or in your degree, and scored at least 50% in your degree.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want to specialise in security. The Cybersecurity and AI stream has its own cores and its own maths paper.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "A weekly live class you can replay later suits your schedule.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You never studied Mathematics, at 10+2 or in your degree.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You only have a Mac or a tablet. The proctored exams need a Windows laptop or PC.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The MCA page lists placement and training services and names no employers. Each stream maps to different work: development for Regular, machine learning for AI and ML, and security for Cybersecurity and AI.",
+      "roles": [
+        "Software developer",
+        "Full-stack developer",
+        "Machine learning engineer",
+        "Cybersecurity analyst",
+        "Database administrator"
+      ],
+      "support": [
+        {
+          "text": "Placement assistance and industry mentorship.",
+          "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+        },
+        {
+          "text": "Training in soft skills, aptitude, reasoning, group discussion and interviews.",
+          "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+        },
+        {
+          "text": "Resume building and mock interviews.",
+          "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+        }
+      ],
+      "sources": [
+        "https://onlineamrita.com/program/master-of-computer-applications/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths for the Amrita online MCA?",
+        "a": "Yes. You need Mathematics at 10+2 or at graduation level, and at least 50% aggregate in your undergraduate degree.",
+        "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+      },
+      {
+        "q": "Which streams does the Amrita online MCA offer?",
+        "a": "Three: Regular, AI and ML, and Cybersecurity and AI. Each stream has its own core papers and its own maths paper.",
+        "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+      },
+      {
+        "q": "What do I need for the Amrita online MCA exams?",
+        "a": "A Windows laptop or PC for the proctored end-semester exams. The exams run fully online with remote proctoring, so you do not visit the campus.",
+        "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+      },
+      {
+        "q": "How long can I take to finish the Amrita online MCA?",
+        "a": "The programme runs for 2 years, and the university allows up to 4 years.",
+        "source": "https://onlineamrita.com/program/master-of-computer-applications/"
+      }
+    ]
+  }
+}

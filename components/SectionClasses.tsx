@@ -27,9 +27,9 @@ export default function SectionClasses({ u, program, cleanName, examLine, liveBa
     { icon: Clock, label: 'Weekly Time', desc: `${cleanName} sets the weekly study load for its ${program}. Ask for the expected hours per week in writing if you work full-time.` },
     { icon: Monitor, label: 'LMS Access', desc: 'Lecture recordings, study materials, assignments, and discussion forums on the university LMS portal.' },
     { icon: FileText, label: 'Assessments', desc: examLine !== undefined ? examLine : isExamModeUnknown(u) ? examUnknownLine(u) : isExamCentre(u) ? EXAM_CENTRE_LINE : !isExamFromHome(u) ? EXAM_ONLINE_LINE : `${u.examMode} assessments. No mandatory campus visits for exams in most semesters.` },
-    // BCA (P0, 2 Dec 2026): the mobile-app sentence has no source.
-    { icon: Wifi, label: 'Connectivity', desc: sourcedOnly ? 'Any device with a stable internet connection.' : 'Any device with a stable internet connection. Mobile apps available for on-the-go learning.' },
-  ].filter(item => !(sourcedOnly && item.label === 'Live Sessions' && !liveBacked))
+    // BCA (P0, 2 Dec 2026), MCA (P0, 3 Dec 2026): the mobile-app sentence has no source.
+    { icon: Wifi, label: 'Connectivity', desc: sourcedOnly || program === 'MCA' ? 'Any device with a stable internet connection.' : 'Any device with a stable internet connection. Mobile apps available for on-the-go learning.' },
+  ].filter(item => !((sourcedOnly || program === 'MCA') && item.label === 'Live Sessions' && !liveBacked))
 
   return (
     <section className="rounded-xl border border-slate-200 bg-white p-6">

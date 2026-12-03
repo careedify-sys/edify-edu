@@ -1,0 +1,173 @@
+{
+  "id": "chhatrapati-shahu-ji-maharaj-university-online",
+  "name": "Chhatrapati Shahu Ji Maharaj University (CSJMU), Kanpur",
+  "checkedOn": "2026-12-03",
+  "checker": "fact-checker (MCA chunk m01)",
+  "major": false,
+  "pageUrl": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf",
+  "brochureUrl": "https://csjmu.ac.in/wp-content/uploads/docs/2025/08/Pospectus-CDOE.pdf",
+  "blocked": [],
+  "siteRecord": "lib/data.ts:9498-9600 (MCA block :9582-9591; examMode :9509; eligibility :9524); data/university-profiles/chhatrapati-shahu-ji-maharaj-university-online.json:150 programmes.MCA; lib/data/page-content/chhatrapati-shahu-ji-maharaj-university-online-mca.json",
+  "fee": {
+    "printed": null,
+    "variants": [
+      "Prospectus (ODL-coded) MCA block: Rs. 20,000/- Per Year. Not tied to online mode; not used."
+    ],
+    "source": "https://csjmu.ac.in/wp-content/uploads/docs/2025/08/Pospectus-CDOE.pdf",
+    "siteNow": "lib/data.ts:9584 fees \"Not published\"",
+    "verdict": "MATCH",
+    "note": "No online MCA fee published; PPR says fee per university norms"
+  },
+  "duration": {
+    "value": "2 years, 4 semesters",
+    "max": null,
+    "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+  },
+  "eligibility": {
+    "value": "Relevant undergraduate programme from a recognised university; Mathematics passed at 10+2 level and/or graduation level",
+    "mathsRequired": true,
+    "minPercent": null,
+    "relaxation": null,
+    "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf",
+    "siteNow": "lib/data.ts:9524 \"50% in graduation\" (top-level fallback)",
+    "verdict": "DIFFERS"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "No specialisations; electives in Sem III-IV",
+    "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf",
+    "siteNow": [
+      "General"
+    ],
+    "remove": [],
+    "officialMissing": []
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "project": "Sem III Mini Project (AI / ISCL) 4 credits; Sem IV Major Project MCA-4061, 15 credits",
+    "internship": "NOT PUBLISHED",
+    "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Fundamental of Computers & Emerging Technologies (4)",
+        "Problem Solving using C (4)",
+        "Principles of Management & Communication (4)",
+        "Discrete Mathematics (4)",
+        "Computer Organization & Architecture (4)",
+        "Principles of Programming Using C Lab (3)",
+        "Professional Communication Lab (2)"
+      ],
+      "note": "credits in brackets",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Theory of Automata & Formal Languages (4)",
+        "Object Oriented Programming (4)",
+        "Operating Systems (4)",
+        "Database Management Systems (4)",
+        "Data Structures & Analysis of Algorithms (4)",
+        "DBMS Lab (3)",
+        "Object oriented and data structure lab (3)"
+      ],
+      "note": "credits in brackets",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Computer Network (4)",
+        "Artificial Intelligence (4)",
+        "Software Engineering (4)",
+        "Elective 1 (4): Data Warehousing & Data Mining OR Cloud Computing",
+        "Elective 2 (4): Big Data OR Digital Image Processing",
+        "Software Engineering Lab (3)",
+        "Mini Project (AI / ISCL) (4)"
+      ],
+      "note": "credits in brackets",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Elective 3 (4): Soft Computing OR Software Quality Engineering",
+        "Elective 4 (4): Neural Network OR Internet of Things",
+        "Elective 5 (4): Machine Learning OR Quantum Computing",
+        "Major Project (15)"
+      ],
+      "note": "credits in brackets",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Self-learning material in print, supplemented by audio-visual material based on the curriculum",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+    },
+    {
+      "claim": "One programme coordinator, one course coordinator and one course mentor per batch of 50 students",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+    }
+  ],
+  "examMode": {
+    "value": "Continuous internal assessment through projects and assignments, plus end-semester evaluation through offline examination",
+    "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf",
+    "siteNow": "lib/data.ts:9509 \"Online\"",
+    "verdict": "DIFFERS"
+  },
+  "careerSupport": [],
+  "deb": {
+    "rows": [
+      {
+        "sr": "4951",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "12241",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Open and Distance Learning (ODL)"
+      },
+      {
+        "sr": "2355",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "802",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Open and Distance Learning (ODL)"
+      },
+      {
+        "sr": "130",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      }
+    ],
+    "online202627": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee: no online figure published. Keep \"Not published\"; do not apply the ODL prospectus Rs 20,000 per year.",
+    "Eligibility: print the PPR rule (relevant UG degree, Mathematics at 10+2 and/or graduation). The MCA page must not fall back to \"50% in graduation\".",
+    "Exam mode: print offline end-semester examination, sourced to the PPR (R1 exception, as for CSJMU BCA). Remove \"Online\".",
+    "Hub content JSON: replace \"delivered fully online\" (tldr, hero.sub, faqs.2) and redFlags.1 \"no on-campus classes\" with a line saying classes are online and end-semester exams are offline; fix faqs.1 to the Mathematics rule.",
+    "Internship, roles, employer list and \"recognised for corporate hiring\": NOT PUBLISHED, hide (R5).",
+    "Guide-ready: yes (PPR curriculum, duration, eligibility, exam mode)."
+  ]
+}

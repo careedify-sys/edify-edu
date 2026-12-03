@@ -1,0 +1,43 @@
+{
+  "id": "sikkim-manipal-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": null,
+  "brochureUrl": null,
+  "blocked": [
+    {"url": "https://www.onlinemanipal.com/online-mca-degree-smu", "why": "onlinemanipal.com is behind a Cloudflare 403 for this agent (MCA-BRIEF). Not attempted; never bypassed"},
+    {"url": "https://smu.onlinemanipal.com/", "why": "SMU's CDOE link from smu.edu.in; robots.txt returns HTTP 403 (Cloudflare). Not fetched"},
+    {"url": "https://www.smu.edu.in/ and https://www.smu.edu.in/ugc-mandatory-disclosure.php", "why": "Fetched; they only link out to onlinemanipal.com for the online MCA and carry no online MCA facts"}
+  ],
+  "fee": {"printed": null, "source": null, "accessed": "2026-12-03", "siteNow": "lib/data.ts:1977 programFees.mca 110000; :2023 MCA.fees '₹1.1L'. MAJOR: DO NOT CHANGE", "verdict": "NOT CHECKED (blocked)", "note": "MAJOR: note only"},
+  "duration": {"value": null, "source": null, "siteNow": "lib/data.ts:2024 '2 Yrs'"},
+  "eligibility": {"value": null, "source": null, "siteNow": "lib/data.ts:1996 'Graduation with 50% marks from recognized university' (MBA-style). Profile programmes.MCA.eligibility holds an older onlinemanipal read (BCA/CS/IT bachelor's, 50%, 45% reserved) that cannot be re-checked today"},
+  "specialisations": {"list": null, "source": null, "siteNow": "lib/data.ts:2022 ['General']; profile highlight lists AI & ML, Data Science, Cloud Technology, Cyber Security from an earlier onlinemanipal read"},
+  "structure": null,
+  "curriculum": [],
+  "learning": [],
+  "examMode": {"value": null, "source": null, "siteNow": "lib/data.ts:1990 'Online'"},
+  "careerSupport": [],
+  "deb": {
+    "rows": [
+      {"srNo": 12337, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Sikkim- Manipal University", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 4345, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Sikkim- Manipal University", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 81, "year": "2024-25", "session": "", "mode": "Online (Entitled)", "name": "SIKKIM MANIPAL UNIVERSITY", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 320, "year": "2023-24", "session": "", "mode": "Online (Entitled)", "name": "Sikkim Manipal University", "program": "MASTER OF COMPUTER APPLICATIONS"}
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "The register spells the name 'Sikkim- Manipal University' for 2025-26 and 2026-27; the MCA-only CSV misses these rows, the full deb.csv has them",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "decisions": [
+    "No official SMU online MCA page is reachable without bypassing Cloudflare. No guide.",
+    "Fee (MAJOR): cannot be re-checked today. Note only, no change.",
+    "Eligibility: do not print the MBA-style fallback 'Graduation with 50% marks' on MCA pages; drop the line (the profile value is an unverifiable older read).",
+    "Exam mode and employer list: no source today. Drop the lines on MCA pages.",
+    "Specs: keep ['General'] (valid); do not add the profile's four specialisations without a fresh official read.",
+    "DEB: Online(OL) MCA row 12337 for 2026-27. No gating.",
+    "Guide-ready: no."
+  ]
+}

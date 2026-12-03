@@ -2,7 +2,8 @@
 // ✅ Server Component — enables SSG, per-page metadata, and optimal Lighthouse scores
 import { headView, descView } from '@/lib/seo/c05-head-freeze'
 import { naacDatedShort } from '@/lib/seo/naac-dated'
-import { profileMetaDebSentence, mbaModeUnconfirmed } from '@/lib/seo/meta-deb-sentence'
+import { profileMetaDebSentence, mbaModeUnconfirmed, profileOnlyMcaModeGated } from '@/lib/seo/meta-deb-sentence'
+import { programmeModeBasis } from '@/lib/seo/deb-basis'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { UNIVERSITIES, getUniversityById } from '@/lib/data'
@@ -81,9 +82,13 @@ export async function generateMetadata(
   // "UGC-DEB Entitled" is the no-NAAC fallback, but for a mode-unverified
   // university that phrase reads as an online entitlement we cannot support.
   // See lib/seo/mode-unverified.ts.
+  // MCA final pre-merge QA F3 (2026-12-03, decisions M15): a university whose only programme
+  // is a mode-gated MCA (Sri Siddhartha) has no register row behind "UGC-DEB Entitled", so the
+  // title drops the token. No other title changes.
+  const onlyGatedMca = profileOnlyMcaModeGated(u)
   const naacSeg = u.naac
     ? `NAAC ${u.naac}`
-    : shouldIndexUniversity(u.id) ? 'UGC-DEB Entitled' : 'Delivery Mode Unconfirmed'
+    : onlyGatedMca ? '' : shouldIndexUniversity(u.id) ? 'UGC-DEB Entitled' : 'Delivery Mode Unconfirmed'
   // Hub facts 2026-12-02: the description reads descView (O.P. Jindal: title keeps its
   // frozen grade, the meta follows the record) and dates a lapsed-cycle grade (lib/seo/naac-dated.ts).
   const dNaac = descView(uReal)?.naac
@@ -95,7 +100,7 @@ export async function generateMetadata(
     ? `NAAC ${naacDatedShort(u.id, dNaac) ?? dNaac}`
     : shouldIndexUniversity(u.id) ? '' : 'Delivery Mode Unconfirmed'
   const descLead = [nirfForProgramme(u), naacSegDesc].filter(Boolean).join(', ')
-  const descDeb = profileMetaDebSentence(u.id)
+  const descDeb = onlyGatedMca ? programmeModeBasis(u.id, 'MCA')!.metaSentence : profileMetaDebSentence(u.id)
   const mainProg = u.programs[0] || 'MBA'
   // C01 QA F2: the MBA share uses META_MBA_SPEC_COUNT where set (lib/seo/meta-freeze.ts).
   // C00: Sharda keeps its pre-C00 head count, see lib/seo/spec-count-head-freeze.ts.
@@ -107,7 +112,7 @@ export async function generateMetadata(
   // Facts first: the fee and grade earn the click, the brand suffix does not.
   // clampTitle keeps the suffix and cuts the body, which left "Courses" alone.
   const head = `${brandName} ${onlinePrefix(u.id)}${year}: Courses`
-  const title = [
+  const title = !naacSeg ? [hasFee ? `${head}, ${feeStr} | edifyedu.in` : '', `${head} | edifyedu.in`].find(c => c && c.length <= 60) ?? head : [
     `${head}, ${feeSeg}${naacSeg} | edifyedu.in`,
     `${head}, ${feeSeg}${naacSeg}`,
     hasFee ? `${head}, ${feeStr}` : `${head}, ${naacSeg}`,
@@ -213,7 +218,7 @@ function UniversitySchema({ u }: { u: NonNullable<ReturnType<typeof getUniversit
         // 2026-11-16). sameAs points at the official portal where we hold one
         // that belongs to this university alone (see schemaSameAs).
         ...(schemaSameAs(u.officialUrl) ? { sameAs: schemaSameAs(u.officialUrl) } : {}),
-        description: `${u.name} ${debBasis(u.id) ? `offers work-integrated online programmes. ${debBasis(u.id)!.metaSentence}` : u.programs.includes('MBA') && mbaDebBasis(u.id) ? `offers an MBA. ${mbaDebBasis(u.id)!.metaSentence}` : 'is a UGC DEB approved university offering online degrees.'}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}${u.nirf < 200 ? ` NIRF #${u.nirf} University.` : ''}`,
+        description: `${u.name} ${profileOnlyMcaModeGated(u) ? `offers an MCA. ${programmeModeBasis(u.id, 'MCA')!.metaSentence}` : debBasis(u.id) ? `offers work-integrated online programmes. ${debBasis(u.id)!.metaSentence}` : u.programs.includes('MBA') && mbaDebBasis(u.id) ? `offers an MBA. ${mbaDebBasis(u.id)!.metaSentence}` : 'is a UGC DEB approved university offering online degrees.'}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}${u.nirf < 200 ? ` NIRF #${u.nirf} University.` : ''}`,
         ...(kw ? { keywords: kw } : {}),
         // Omit a field we do not have rather than inventing one. This used to
         // read `u.city !== 'Online' ? u.city : u.name.split(' ')[0]`, which

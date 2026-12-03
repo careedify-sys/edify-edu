@@ -1,0 +1,166 @@
+{
+  "id": "jaipur-national-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/jaipur-national-university-online-online-mca-2026-12.md",
+  "officialDomains": [
+    "jnujaipur.ac.in"
+  ],
+  "sections": {
+    "overview": {
+      "text": "Jaipur National's online MCA ends in industry. Semester 4 holds just two items: Industrial Training worth 20 credits and a Research Paper Publication worth 5. The first three semesters stay close to the classic MCA: theory of computation, compiler design, .NET and an introduction to AI and machine learning.",
+      "sources": [
+        "https://online.jnujaipur.ac.in/online-mca"
+      ]
+    },
+    "structure": {
+      "text": "This MCA has no specialisation, but each of the first three semesters carries a generic elective, and semester 3 adds two discipline electives.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://www.jnujaipur.ac.in/programmes/online-learning"
+        },
+        {
+          "label": "Specialisations",
+          "value": "None",
+          "source": "https://www.jnujaipur.ac.in/programmes/online-learning"
+        },
+        {
+          "label": "Training",
+          "value": "Summer Training Presentation in semester 3, Industrial Training (20 credits) in semester 4",
+          "source": "https://online.jnujaipur.ac.in/online-mca"
+        },
+        {
+          "label": "Project",
+          "value": "Research Paper Publication (5 credits) in semester 4",
+          "source": "https://online.jnujaipur.ac.in/online-mca"
+        }
+      ],
+      "sources": [
+        "https://online.jnujaipur.ac.in/online-mca",
+        "https://www.jnujaipur.ac.in/programmes/online-learning"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Object Oriented Programming with C++",
+          "Database Management System",
+          "Computer Graphics",
+          "Information and Network Security",
+          "Management Process and Organizational behavior with Environmental Ethics",
+          "Advance Data Structure and Algorithm Analysis",
+          "Generic Elective (one of: Understanding Prescription, Doses and doses forms; Dining etiquettes; Basics of Photography; Crime and society; Industrial Mathematics)",
+          "Object Oriented Programming with C++ an Java Lab",
+          "Database Management System (lab)",
+          "Computer Graphics Lab",
+          "Advance Data Structure and Algorithm Analysis Lab"
+        ],
+        "source": "https://online.jnujaipur.ac.in/online-mca"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Theory of Computation",
+          "Software Engineering",
+          "Web Technology",
+          "Computer Based Optimization Techniques",
+          "Microprocessor & Assembly Language Programming",
+          "E-Commerce and Digital Marketing",
+          "Generic Elective (one of: Introduction to Epidemiology; Basics of Baking; Videography; Sociology of Health; Nanotechnology)",
+          "Software Engineering Lab",
+          "Web Technology Lab",
+          "Microprocessor Lab",
+          "Seminar"
+        ],
+        "source": "https://online.jnujaipur.ac.in/online-mca"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Compiler Design",
+          "Discipline Specific Elective (one of: Advanced Database Concepts; Internet of Things; Android Programming) with its lab",
+          ".NET Framework and ASP.NET",
+          "Introduction to Artificial Intelligence and Machine Learning",
+          "Discipline Specific Elective (one of: Big Data Analytics; Mobile Computing; Cloud Computing; Human Computer Interaction)",
+          "Generic Elective (one of: Public Health Pharmacy; Rajasthan and Punjabi cuisine; Script writing for film; Sociology of Media; Research Methodology)",
+          ".NET Lab",
+          "Artificial Intelligence Lab using Python Lab",
+          "Communication & Soft Skills",
+          "Summer Training Presentation"
+        ],
+        "source": "https://online.jnujaipur.ac.in/online-mca"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Industrial Training",
+          "Research Paper Publication"
+        ],
+        "source": "https://online.jnujaipur.ac.in/online-mca"
+      }
+    ],
+    "eligibility": {
+      "text": "A bachelor's degree of at least 3 years in any stream from a recognised university, as per UGC norms, with at least 40% marks in the qualifying exam and Mathematics as a subject. If you did not study Maths at graduation level, you must complete a Bridge Program.",
+      "source": "https://online.jnujaipur.ac.in/online-mca"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your marks sit below 50%. The minimum here is 40%.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want a final semester spent on industrial training, plus a research paper to show for it.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want one subject area to define your MCA. Jaipur National lists no specialisation for this MCA, only generic and discipline electives.",
+          "basis": "structure"
+        },
+        {
+          "text": "You want every course to be about computing. The generic electives include subjects such as baking, photography and videography.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The MCA page describes no career service. ASP.NET, web technology and the Android programming elective suit developer roles, and the DBMS papers suit database work.",
+      "roles": [
+        "Software developer",
+        ".NET developer",
+        "Web developer",
+        "Database administrator",
+        "Android developer"
+      ],
+      "sources": [
+        "https://online.jnujaipur.ac.in/online-mca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the Jaipur National online MCA without maths in my degree?",
+        "a": "Yes, but you must complete a Bridge Program if you did not study Maths at graduation level.",
+        "source": "https://online.jnujaipur.ac.in/online-mca"
+      },
+      {
+        "q": "What is the minimum mark for the Jaipur National online MCA?",
+        "a": "At least 40% in the qualifying exam.",
+        "source": "https://online.jnujaipur.ac.in/online-mca"
+      },
+      {
+        "q": "What happens in semester 4 of the Jaipur National online MCA?",
+        "a": "Industrial Training worth 20 credits and a Research Paper Publication worth 5 credits. Semester 4 has no taught subjects.",
+        "source": "https://online.jnujaipur.ac.in/online-mca"
+      },
+      {
+        "q": "Does the Jaipur National online MCA have specialisations?",
+        "a": "No. You choose discipline electives in semester 3 instead.",
+        "source": "https://www.jnujaipur.ac.in/programmes/online-learning"
+      }
+    ]
+  }
+}

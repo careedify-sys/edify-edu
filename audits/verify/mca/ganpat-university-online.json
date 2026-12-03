@@ -1,0 +1,78 @@
+{
+  "id": "ganpat-university-online",
+  "name": "Ganpat University Online",
+  "checkedOn": "2026-12-03",
+  "checker": "fact-checker (MCA chunk m01)",
+  "major": false,
+  "pageUrl": null,
+  "brochureUrl": null,
+  "blocked": [
+    {
+      "url": "https://ganpatuniversity.online/",
+      "why": "robots.txt Disallow: / for all agents"
+    }
+  ],
+  "siteRecord": "lib/data.ts:6317-6380 (MCA block :6352-6361; examMode :6328; eligibility :6334). No officialUrl, no profile JSON, no hub content JSON.",
+  "fee": {
+    "printed": null,
+    "variants": [],
+    "source": null,
+    "siteNow": "lib/data.ts:6354 \"₹97K\"",
+    "verdict": "NOT PUBLISHED",
+    "note": "Portal blocked by robots; suppress"
+  },
+  "duration": {
+    "value": null,
+    "max": null,
+    "source": null
+  },
+  "eligibility": {
+    "value": null,
+    "source": null,
+    "siteNow": "lib/data.ts:6334 \"Graduation with 50% marks from recognized university\"",
+    "verdict": "NOT PUBLISHED"
+  },
+  "specialisations": {
+    "list": null,
+    "general": null,
+    "source": null,
+    "siteNow": [
+      "General"
+    ],
+    "remove": [],
+    "officialMissing": []
+  },
+  "structure": null,
+  "curriculum": [],
+  "learning": [],
+  "examMode": {
+    "value": "NOT PUBLISHED (portal blocked)",
+    "source": null,
+    "siteNow": "lib/data.ts:6328 \"Online\"",
+    "verdict": "NOT PUBLISHED"
+  },
+  "careerSupport": [],
+  "deb": {
+    "rows": [
+      {
+        "sr": "10844",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "4469",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      }
+    ],
+    "online202627": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Portal blocked by robots: no guide (R9). The online MCA exists per DEB row 10844, so the hub stays as is (no gate).",
+    "Unsourced values: suppress fee ₹97K (R2 suppression path), drop exam mode \"Online\" (R1), and stop the MBA-style eligibility fallback on the MCA hub (print no eligibility line).",
+    "Template roles, employers, internship, \"recognised for corporate hiring\": hide (R5)."
+  ]
+}

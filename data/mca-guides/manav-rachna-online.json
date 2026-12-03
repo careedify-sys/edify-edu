@@ -1,0 +1,174 @@
+{
+  "id": "manav-rachna-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/manav-rachna-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Manav Rachna's online MCA can stay general, or you can specialise in AI and data science, cyber security and blockchain, full stack and DevOps, or cloud and IoT. Live lectures happen on Saturdays and Sundays. In the final semester you choose a project or a 20 to 22 week industrial training internship.",
+      "sources": [
+        "https://manavrachnaonline.com/online-mca/",
+        "https://manavrachnaonline.com/filedocs/MCA/CDOE_MCASYLLABUS2026.pdf"
+      ]
+    },
+    "structure": {
+      "text": "The July 2026 scheme asks for at least 80 credits across four semesters. Semester 3 includes Internship I, and semester 4 ends with either a project or Internship II.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://manavrachnaonline.com/online-mca/"
+        },
+        {
+          "label": "Credits",
+          "value": "Minimum 80",
+          "source": "https://manavrachnaonline.com/filedocs/MCA/CDOE_MCASYLLABUS2026.pdf"
+        },
+        {
+          "label": "Internship",
+          "value": "Internship I in semester 3",
+          "source": "https://manavrachnaonline.com/filedocs/MCA/CDOE_MCASYLLABUS2026.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Project, or Internship II with 20 to 22 weeks of industrial training, in semester 4",
+          "source": "https://manavrachnaonline.com/filedocs/MCA/CDOE_MCASYLLABUS2026.pdf"
+        }
+      ],
+      "sources": [
+        "https://manavrachnaonline.com/filedocs/MCA/CDOE_MCASYLLABUS2026.pdf"
+      ]
+    },
+    "learning": {
+      "text": "Classes are live at weekends, with recordings and the LMS for the rest of the week.",
+      "items": [
+        {
+          "text": "Live lectures on Saturday and Sunday.",
+          "source": "https://manavrachnaonline.com/online-mca/"
+        },
+        {
+          "text": "Live and recorded lectures, with 24/7 access to the LMS.",
+          "source": "https://manavrachnaonline.com/online-mca/"
+        },
+        {
+          "text": "Microsoft certification, offered through the university's tie-up with Microsoft for industry curriculum.",
+          "source": "https://manavrachnaonline.com/online-mca/"
+        },
+        {
+          "text": "Certification in Data Intelligence and in Cyber Security.",
+          "source": "https://manavrachnaonline.com/online-mca/"
+        }
+      ],
+      "sources": [
+        "https://manavrachnaonline.com/online-mca/"
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "General",
+        "text": "The MCA without a named specialisation.",
+        "source": "https://manavrachnaonline.com/wp-content/uploads/2026/04/Online-MCA-Brochure_JULY-2026-2027.pdf"
+      },
+      {
+        "name": "Artificial Intelligence & Data Science",
+        "source": "https://manavrachnaonline.com/wp-content/uploads/2026/04/Online-MCA-Brochure_JULY-2026-2027.pdf"
+      },
+      {
+        "name": "Cyber Security & Block Chain",
+        "source": "https://manavrachnaonline.com/wp-content/uploads/2026/04/Online-MCA-Brochure_JULY-2026-2027.pdf"
+      },
+      {
+        "name": "Full Stack Development & DevOps",
+        "source": "https://manavrachnaonline.com/wp-content/uploads/2026/04/Online-MCA-Brochure_JULY-2026-2027.pdf"
+      },
+      {
+        "name": "Cloud Computing & Internet of Things",
+        "text": "Not in the July 2026-27 brochure list, but it has its own programme page on the university site.",
+        "source": "https://manavrachnaonline.com/online-mca/mca-in-cloud-computing-and-internet-of-things/"
+      }
+    ],
+    "examMode": {
+      "value": "Online proctored exams; 30% internal assignments and 70% end-term",
+      "source": "https://manavrachnaonline.com/online-mca/"
+    },
+    "eligibility": {
+      "text": "A BCA or a bachelor's degree in Computer Science Engineering, or an equivalent degree. B.Sc., B.Com. and B.A. graduates can also apply if they studied Mathematics at 10+2 or graduation level, and they take additional bridge courses. The page states no minimum percentage.",
+      "source": "https://manavrachnaonline.com/online-mca/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You have a B.Com. or B.A. and studied maths at 10+2. You can join with bridge courses.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You work on weekdays. Live lectures are held on Saturday and Sunday.",
+          "basis": "learning"
+        },
+        {
+          "text": "You want hands-on industry time. Semester 4 offers 20 to 22 weeks of industrial training instead of a project.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You have no maths at 10+2 or in your degree and no computing degree. The page asks for one of them.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You cannot keep weekends free for live classes.",
+          "basis": "learning"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Each of Manav Rachna's named specialisations, such as Cyber Security & Block Chain or Full Stack Development & DevOps, points to its own kind of job.",
+      "roles": [
+        "Software developer",
+        "Full stack developer",
+        "Data analyst",
+        "Cybersecurity analyst",
+        "Cloud engineer",
+        "DevOps engineer"
+      ],
+      "support": [
+        {
+          "text": "Online mock interview sessions and resume building.",
+          "source": "https://manavrachnaonline.com/online-mca/"
+        },
+        {
+          "text": "Aptitude training through live classes.",
+          "source": "https://manavrachnaonline.com/online-mca/"
+        },
+        {
+          "text": "Help finding training and internship opportunities.",
+          "source": "https://manavrachnaonline.com/online-mca/"
+        }
+      ],
+      "sources": [
+        "https://manavrachnaonline.com/online-mca/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths for the Manav Rachna online MCA?",
+        "a": "Only if you are not a BCA or CSE graduate. B.Sc., B.Com. and B.A. graduates need Mathematics at 10+2 or graduation level, and they take bridge courses.",
+        "source": "https://manavrachnaonline.com/online-mca/"
+      },
+      {
+        "q": "When are live classes held in the Manav Rachna online MCA?",
+        "a": "Live lectures run on Saturday and Sunday. Recorded lectures and the LMS are available at any time.",
+        "source": "https://manavrachnaonline.com/online-mca/"
+      },
+      {
+        "q": "Can I do an internship instead of a project in the Manav Rachna online MCA?",
+        "a": "Yes. In semester 4 you choose between a project and Internship II, which is 20 to 22 weeks of industrial training. Semester 3 also includes Internship I.",
+        "source": "https://manavrachnaonline.com/filedocs/MCA/CDOE_MCASYLLABUS2026.pdf"
+      },
+      {
+        "q": "How are Manav Rachna online MCA exams conducted?",
+        "a": "Exams are online and proctored. Internal assignments count for 30% and the end-term exam for 70%.",
+        "source": "https://manavrachnaonline.com/online-mca/"
+      }
+    ]
+  }
+}

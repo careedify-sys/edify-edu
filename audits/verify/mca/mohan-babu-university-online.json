@@ -1,0 +1,64 @@
+{
+  "id": "mohan-babu-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://mbuonline.asia/online-mca.html",
+  "brochureUrl": "https://mbuonline.asia/img/mbu_online.pdf",
+  "syllabusUrl": "https://mbuonline.asia/img/cdoe_mca_syllabus.pdf",
+  "regulationsUrl": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf",
+  "blocked": [ { "url": "https://admissions.mbuonline.asia/", "why": "lead form; not opened" } ],
+  "fee": {
+    "printed": null,
+    "variants": [],
+    "source": "https://mbuonline.asia/online-mca.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10817 'Not published'",
+    "verdict": "MATCH",
+    "note": "No tuition figure on MCA page, home page, brochure or regulations"
+  },
+  "duration": { "value": "2 years", "min": "2 years", "max": "4 years", "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": null,
+    "status": "NOT PUBLISHED",
+    "note": "Regulations 6.1: minimum qualification stipulated by the Admission Committee every year and notified on the website; the MCA page prints none.",
+    "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10797 'Graduation in any discipline for PG programmes, 10+2 for UG programmes' (fallback)",
+    "verdict": "NOT PUBLISHED (suppress on MCA pages)"
+  },
+  "specialisations": { "list": [], "general": true, "electiveAreas": ["Cybersecurity", "Software Engineering", "Blockchain Technology", "DevOps"], "source": "https://mbuonline.asia/online-mca.html", "accessed": "2026-12-03", "siteNow": "lib/data.ts:10816 ['General']", "verdict": "MATCH" },
+  "structure": { "semesters": 4, "credits": null, "creditsNote": "Web semester totals 23/25/33/20 vs regulations 90 credits: conflict, not printed", "project": "Semester 4 Capstone Project (10 credits)", "internship": "Semester 3 Internship (2 credits); regulations: four-week internship in industry, national laboratory or academic institution, report and presentation", "source": "https://mbuonline.asia/online-mca.html" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["CA25PG0101L Computational Statistics (3)", "CA25PG0102L Computer Organization and Architecture (3)", "CA25PG0201L Python Essentials (4)", "CA25PG0202L Database Management Systems (4)", "CA25PG0103L Software Engineering (3)", "CA25PG0203L Cloud Computing (4)", "CA25PG0104L Essentials of Cyber Security (2)"] },
+    { "semester": 2, "subjects": ["CA25PG0105L Mathematical Foundations for Computer Applications (3)", "CA25PG0204L Data Mining (4)", "CA25PG0205L Computer Networks (4)", "CA25PG0401L Object Oriented Programming through Java (5)", "CA25PG0106L Business Analytics (3)", "CA25PG0107L Internet of Things (3)", "CA25PG0108L Blockchain Technologies (3)"] },
+    { "semester": 3, "subjects": ["CA25PG1101L Internship (2)", "CA25PG0109L Operating Systems (3)", "CA25PG0206L Data Structures and Algorithms with Python (4)", "CA25PG0207L Machine Learning (4)", "CA25PG0208L Natural Language Processing (4)", "CA25PG0209L MERN Stack Development (4)", "CA25PG0210L DevOps (4)", "CA25PG0501L Generative AI Tools and Prompt Engineering (2)", "CA25PG0110L Full Stack Web Development (3)", "CA25PG0111L Entrepreneurship and Innovation Management (3)"] },
+    { "semester": 4, "subjects": ["22CA202015L Natural Language Processing (4)", "22CA201029L Full Stack Web Development (3)", "22CB101701L Cyber Laws and Security (3)", "22CA208001L Capstone Project (10)"] }
+  ],
+  "curriculumSource": "https://mbuonline.asia/online-mca.html",
+  "learning": [
+    { "item": "LMS with AI-driven study tools, recorded lectures, coding exercises", "source": "https://mbuonline.asia/online-mca.html" },
+    { "item": "Live interactive sessions on weekends", "source": "https://mbuonline.asia/" },
+    { "item": "More than 400 hours of recorded video content (as stated by the university)", "source": "https://mbuonline.asia/" }
+  ],
+  "examMode": { "value": "Online continuous internal assessment 30%; one proctored online semester-end examination of 3 hours per course, 70%", "status": "FOUND", "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf" },
+  "careerSupport": [
+    { "item": "Career guidance and counselling; placement training (soft skills, aptitude, mock interviews, group discussions); internship opportunities; resume and LinkedIn support; alumni mentorship", "source": "https://mbuonline.asia/img/mbu_online.pdf" }
+  ],
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 11595, "year": "2026-27", "session": "July", "mode": "Online(OL)", "program": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 2613, "year": "2025-26", "session": "", "mode": "Online(OL)", "program": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": { "status": "not checked" },
+  "guideReady": true,
+  "decisions": [
+    "Fee: Not published (MATCH).",
+    "Eligibility: not published; suppress generic fallback on MCA pages.",
+    "Credits: conflict, not printed.",
+    "Content JSON: remove 'Newly recognised' (2025-26 OL row 2613 exists)."
+  ]
+}

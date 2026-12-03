@@ -1,0 +1,151 @@
+{
+  "id": "datta-meghe-university-online",
+  "name": "Datta Meghe Institute of Higher Education & Research (DMIHER) Online",
+  "checkedOn": "2026-12-03",
+  "checker": "fact-checker (MCA chunk m01)",
+  "major": false,
+  "pageUrl": "https://www.dmiheronline.edu.in/master-of-computer-applications",
+  "brochureUrl": null,
+  "blocked": [],
+  "siteRecord": "lib/data.ts:7252-7306 (MCA block :7289-7298; examMode :7263; eligibility :7270). No profile JSON. No hub content JSON.",
+  "fee": {
+    "printed": "₹70,000/- (Tuition Fees/Yr)",
+    "variants": [],
+    "source": "https://www.dmiheronline.edu.in/master-of-computer-applications",
+    "siteNow": "lib/data.ts:7291 \"₹70K\"",
+    "verdict": "DIFFERS",
+    "note": "Per-year tuition; never label as total"
+  },
+  "duration": {
+    "value": "Two academic years from the year of joining (four semesters)",
+    "max": null,
+    "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+  },
+  "eligibility": {
+    "value": "Passed BCA / Bachelor degree in Computer Science Engineering or equivalent, OR B.Sc./B.Com./B.A. with Mathematics at 10+2 or graduation level (with additional bridge courses); at least 50% in graduation (45% reserved); qualified DMIHER-CET / MAH-MCA CET or similar national or state level entrance examination; final-year candidates may apply",
+    "mathsRequired": true,
+    "minPercent": 50,
+    "relaxation": "45% reserved category",
+    "entrance": "DMIHER-CET-2024 / MAH-MCA CET-2024 or similar (year as printed)",
+    "source": "https://www.dmiheronline.edu.in/master-of-computer-applications",
+    "siteNow": "lib/data.ts:7270 MBA rule",
+    "verdict": "DIFFERS"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://www.dmiheronline.edu.in/master-of-computer-applications",
+    "siteNow": [
+      "General"
+    ],
+    "remove": [],
+    "officialMissing": []
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "project": "Sem 3 AI implementation Capstone; Sem 4 In plant Project Work and Seminar / Company Internship",
+    "internship": "Sem 4 company internship option (as printed)",
+    "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Mathematical Logic Combination & Graph Theory",
+        "Advanced Software Engineering",
+        "UI Frameworks",
+        "Front End Development & Programming",
+        "GEC (Database Design Development)",
+        "SEC (Front End Development & Programming Lab)",
+        "SEC (Database Design Development Lab)",
+        "AECC (Business Communication)"
+      ],
+      "source": "https://www.dmiheronline.edu.in/master-of-computer-applications",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Applied Machine Learning",
+        "Statistical Data Analytics with R",
+        "DSE (Reinforcement Learning | Develop Enterprise Application)",
+        "DSE (Deep Learning | Application integration)",
+        "GEC (Software Testing and Quality Assurance)",
+        "SEC (Machine Learning Lab)",
+        "SEC (R programming Lab)",
+        "AECC (Research Methodology with Writing Research Paper)"
+      ],
+      "source": "https://www.dmiheronline.edu.in/master-of-computer-applications",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "AI implementation Capstone"
+      ],
+      "source": "https://www.dmiheronline.edu.in/master-of-computer-applications",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "In plant Project Work and Seminar / Company Internship"
+      ],
+      "source": "https://www.dmiheronline.edu.in/master-of-computer-applications",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Delivered online through recorded lectures, live sessions, e-books, discussion forums and interactive assignments on an LMS",
+      "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+    },
+    {
+      "claim": "Medium of instruction: English",
+      "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+    }
+  ],
+  "examMode": {
+    "value": "Online, secure proctored system",
+    "source": "https://www.dmiheronline.edu.in/master-of-computer-applications",
+    "siteNow": "lib/data.ts:7263 \"Online\"",
+    "verdict": "MATCH"
+  },
+  "careerSupport": [
+    {
+      "claim": "Career support and placement guidance for online learners: resume building, mock interviews, access to job opportunities",
+      "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11700",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "70",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "9689",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      }
+    ],
+    "online202627": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (small university): print Rs 70,000 tuition per year as per-year, never as a total or programme fee (R2, trap 3). No total.",
+    "Eligibility: replace the MBA entrance rule on MCA pages with the official MCA rule. This is the worst eligibility defect in the chunk.",
+    "Internship: print \"in-plant project work and seminar / company internship (Semester 4)\" as stated; drop \"virtual internship\".",
+    "Guide-ready: yes."
+  ]
+}

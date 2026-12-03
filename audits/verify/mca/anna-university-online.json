@@ -1,0 +1,37 @@
+{
+  "id": "anna-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": null,
+  "onlineMcaExists": false,
+  "evidence": [
+    { "fact": "Programme Offered lists only MBA (Online): Business Analytics and General Management", "source": "https://onlinecde.annauniv.edu/mod/page/view.php?id=46", "accessed": "2026-12-03" },
+    { "fact": "MBA, MCA and M.Sc. (Computer Science) offered through Distance mode from 2007", "source": "https://onlinecde.annauniv.edu/", "accessed": "2026-12-03" }
+  ],
+  "fee": { "printed": null, "verdict": "NOT PUBLISHED (no online MCA)" },
+  "duration": null,
+  "eligibility": null,
+  "specialisations": { "list": [], "ourSpecs": [], "notOffered": [] },
+  "curriculum": [],
+  "curriculumNote": "lib/content.ts:3645-3650 MCA syllabus has no online source: suppress",
+  "examMode": { "value": null, "siteNow": "lib/data.ts:6844 'Online' (MBA)", "verdict": "FIX on MCA pages" },
+  "careerSupport": null,
+  "deb": {
+    "online2026_27": false,
+    "status": "ODL only (no Online MCA row in any year; full deb.csv searched by name fragment and COMPUTER APPLICATION)",
+    "rows": [
+      { "srNo": 12720, "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "name": "Anna University", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 4352, "year": "2025-26", "session": "", "mode": "Open and Distance Learning (ODL)", "name": "Anna University", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 8386, "year": "2024-25", "session": "", "mode": "ODL (Recognised)", "name": "ANNA UNIVERSITY, CHENNAI", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineRows2026_27": [
+      { "srNo": 11349, "programme": "MASTER OF BUSINESS ADMINISTRATION (GENERAL MANAGEMENT)" },
+      { "srNo": 11350, "programme": "MASTER OF BUSINESS ADMINISTRATION (BUSINESS ANALYTICS)" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "decision": "Gate the MCA hub and any MCA spec URLs as mode-unverified (ODL only); no guide",
+  "naac": "not checked",
+  "guideReady": false
+}

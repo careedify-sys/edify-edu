@@ -1,0 +1,176 @@
+{
+  "id": "christ-university-online",
+  "name": "CHRIST (Deemed to be University) Online",
+  "checkedOn": "2026-12-03",
+  "checker": "fact-checker (MCA chunk m01)",
+  "major": false,
+  "pageUrl": "https://online.christuniversity.in/courses/Ng==",
+  "brochureUrl": null,
+  "blocked": [
+    {
+      "url": "Download Brochure button",
+      "why": "lead form; no direct URL"
+    }
+  ],
+  "siteRecord": "lib/data.ts:5644-5713 (MCA block :5671-5680; examMode :5656; eligibility :5662); data/university-profiles/christ-university-online.json:48 programmes.MCA",
+  "fee": {
+    "printed": "Total- Rs.2,30,000 (Indian students, tuition)",
+    "variants": [
+      "1st Year: Rs.1,09,250",
+      "2nd Year: Rs.1,20,750",
+      "Application fee INR 1,500 + GST (non-refundable)",
+      "Admission process fee INR 5,000 (non-refundable)",
+      "Examination fee INR 3,000 per year",
+      "EMI 3 to 12 months (FAQ)"
+    ],
+    "source": "https://online.christuniversity.in/courses/Ng== (Fee Structure tab via https://online.christuniversity.in/php/ajax/get_related_content.php link_id=7)",
+    "siteNow": "lib/data.ts:5673 \"₹2.3L\"",
+    "verdict": "MATCH"
+  },
+  "duration": {
+    "value": "2 years (4 semesters)",
+    "max": null,
+    "source": "https://online.christuniversity.in/courses/Ng=="
+  },
+  "eligibility": {
+    "value": "Undergraduate degree with minimum aggregate 50% from a UGC/AIU-recognised university in India or abroad; final-year students may apply with 50% so far; non-Computer Science applicants must have studied Mathematics, Computer Science or Business Mathematics at Pre-University or degree level",
+    "mathsRequired": true,
+    "minPercent": 50,
+    "relaxation": null,
+    "source": "https://online.christuniversity.in/courses/Ng==",
+    "siteNow": "lib/data.ts:5662 \"Graduation with 50% marks from recognized university\"",
+    "verdict": "DIFFERS"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "Electives only",
+    "source": "https://online.christuniversity.in/courses/Ng==",
+    "siteNow": [
+      "General"
+    ],
+    "remove": [],
+    "officialMissing": []
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "project": "Semester 4 Major Project",
+    "internship": "Page lists \"Opportunities for internships and industry collaborations\"; no internship course",
+    "source": "https://online.christuniversity.in/courses/Ng=="
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Mathematics for Computer Science",
+        "Computer Organization and Architecture",
+        "Problem Solving Techniques using C",
+        "Advanced Operating System",
+        "Advanced Database Management Systems"
+      ],
+      "source": "https://online.christuniversity.in/courses/Ng==",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Data Communication and Computer Networks",
+        "Java Programming",
+        "Data Structures and Algorithms",
+        "Python Programming (Swayam Course)",
+        "Full Stack Development",
+        "Artificial Intelligence and Machine Learning"
+      ],
+      "source": "https://online.christuniversity.in/courses/Ng==",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Cloud Computing",
+        "Software Engineering",
+        "Research Methodology",
+        "Elective 1: AI for Healthcare OR AI for Security OR Quantum Computing",
+        "Elective 2: Applied Statistics using R OR Digital Forensics OR Game Programming",
+        "Elective 3: Business Intelligence OR Network Security and Cryptography OR Robotics Process Automation"
+      ],
+      "source": "https://online.christuniversity.in/courses/Ng==",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Internet of Things",
+        "Sofware Project Management [sic]",
+        "Elective 1: Natural Language Processing OR Blockchain Technology OR Augmented and Virtual Reality",
+        "Elective 2: Neural Networks and Deep Learning OR Cyber Security and Incident Response Management OR Industrial IoT",
+        "Elective 3: Big Data Analytics OR Predictive Analytics OR Generative AI",
+        "Elective 4 (Multi-Disciplinary): Accounting and Finance Management OR Econometrics OR Computational Social Science OR Cognitive Psychology",
+        "Major Project"
+      ],
+      "source": "https://online.christuniversity.in/courses/Ng==",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Mode: Online (Live + Recorded)",
+      "source": "https://online.christuniversity.in/courses/Ng=="
+    },
+    {
+      "claim": "Academic mentors, counselling services, LMS with self-learning materials and e-content, live sessions and doubt-clearing sessions with faculty",
+      "source": "https://online.christuniversity.in/courses/Ng== (FAQ tab)"
+    },
+    {
+      "claim": "LMS used for recorded lectures, material, assignments, discussions, timetable, grades and exam information",
+      "source": "https://online.christuniversity.in/examination"
+    },
+    {
+      "claim": "Selection includes an online interview over Zoom; no entrance test",
+      "source": "https://online.christuniversity.in/courses/Ng== (FAQ tab)"
+    }
+  ],
+  "examMode": {
+    "value": "Online, proctored End Semester Examination taken through the LMS, plus Continuous Internal Assessment; some courses use a submission paper. CIA 30% / ESE 70%; 40% minimum per subject",
+    "conflict": "FAQ also says the ESE is \"conducted in centres in online mode\"; location not printed",
+    "source": "https://online.christuniversity.in/examination ; FAQ tab",
+    "siteNow": "lib/data.ts:5656 \"Online\"",
+    "verdict": "MATCH"
+  },
+  "careerSupport": [
+    {
+      "claim": "\"Placement Support\" section listed in the programme menu",
+      "source": "https://online.christuniversity.in/courses/Ng=="
+    },
+    {
+      "claim": "Career prospects named as roles: software developer, architect, system analyst, DBA, cloud engineer, project manager",
+      "source": "https://online.christuniversity.in/courses/Ng=="
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "12426",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "1390",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      }
+    ],
+    "online202627": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee: CHRIST prints its own total Rs 2,30,000 (tuition). Keep ₹2.3L; the guide may print 1st year Rs 1,09,250 and 2nd year Rs 1,20,750 as printed, with the separate admission and exam fees listed, never added.",
+    "Eligibility: print the 50% rule plus the Mathematics / Computer Science / Business Mathematics rule for non-CS applicants. No MBA-style fallback.",
+    "Exam mode: \"online, proctored, through the LMS\". The test-centre line conflicts with the examination page, so location is not printed (R8).",
+    "Virtual internship, employer list, \"recognised for corporate hiring\": hide (R5).",
+    "Guide-ready: yes."
+  ]
+}

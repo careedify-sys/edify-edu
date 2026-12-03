@@ -1,0 +1,95 @@
+{
+  "id": "upes-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://upesonline.ac.in/online-mca-courses",
+  "specPages": [
+    "https://upesonline.ac.in/online-mca-artificial-intelligence-and-machine-learning",
+    "https://upesonline.ac.in/online-mca-cyber-security-and-forensics",
+    "https://upesonline.ac.in/online-mca-data-science"
+  ],
+  "handbookUrl": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/upesonline/assets/pdf/UPES-Online-Student-Handbook-2026-27.pdf",
+  "blocked": [
+    {"url": "Download Brochure buttons on the MCA pages", "why": "button only, brochure behind a lead form"}
+  ],
+  "fee": {
+    "printed": "Student Handbook 2026-27, Fee Structure for Masters Degree Programs: MCA Artificial Intelligence and Machine Learning ₹ 189,999.00; Cyber Security and Forensics ₹ 189,999.00; Data Science ₹ 189,999.00. Note: fees include the fee for the Immersion Program (optional)",
+    "variants": [
+      "Spec pages: 'EMI Starts ₹8,636'; no total printed in visible text",
+      "Handbook: supplementary examination fee Rs. 1000 per exam (from BCA check, same handbook)"
+    ],
+    "source": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/upesonline/assets/pdf/UPES-Online-Student-Handbook-2026-27.pdf",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:1098 MCA.fees 'Not published'; no programFees.mca (:1047 has bca only); lib/data/page-content/upes-online-mca.json:23 and :63 say not published. MAJOR: DO NOT CHANGE",
+    "verdict": "DIFFERS",
+    "note": "MAJOR: note only, no change"
+  },
+  "duration": {"value": "24 Months", "max": "4 years (Handbook: minimum n = 2 years, maximum n+2 = 4 years; final year at the Vice Chancellor's discretion)", "source": "https://upesonline.ac.in/online-mca-data-science ; handbook", "accessed": "2026-12-03"},
+  "eligibility": {
+    "value": "Passed any graduation degree (e.g. B.E./B.Tech./B.Sc/B.Com./B.A./B.Voc./BCA) preferably with Mathematics at 10+2 or graduation level, with at least 50% marks. Candidates without Mathematics/IT/Computer Science in XII or graduation must complete a Basic Mathematics / Basic Computer Information Systems course; final admission subject to qualifying it within 6 weeks of provisional admission. Candidates with at least 2 years of work experience: bachelor's in any discipline with at least 45% aggregate",
+    "mathsRequired": false,
+    "minPercent": "50 (45 with 2+ years work experience)",
+    "relaxation": "work-experience route at 45%",
+    "source": "https://upesonline.ac.in/online-mca-data-science (same text on all three spec pages, 'View Details')",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": ["Artificial Intelligence and Machine Learning", "Cyber Security and Forensics", "Data Science"],
+    "general": false,
+    "siteNow": "lib/data.ts:1097 ['Artificial Intelligence & Machine Learning','Cybersecurity','Data Science']",
+    "notOffered": [],
+    "renamed": {"Cybersecurity": "Cyber Security and Forensics"},
+    "missing": [],
+    "source": "https://upesonline.ac.in/online-mca-courses",
+    "accessed": "2026-12-03"
+  },
+  "structure": {"semesters": 4, "credits": null, "assessment": "Handbook: Assignment 1 and 2 at 15% each (30%), End-Semester Examination 70%", "project": "Semester IV 'Project Dissertation'; handbook: dissertation in the final semester", "internship": "not stated", "source": "spec pages; handbook"},
+  "curriculum": [
+    {"semester": 1, "track": "common", "subjects": ["Advance Python Programming", "Data Base Management Systems", "Discrete Mathematics", "Object Oriented Programming using C++", "Advance Data Structures"]},
+    {"semester": 2, "track": "common", "subjects": ["Web Technologies", "Operating Systems", "Design and Analysis of Algorithm", "Java Programming", "Computer Graphics"]},
+    {"semester": 3, "track": "common", "subjects": ["Object-Oriented Analysis and Design Using UML", "Computer Networks", "Advanced Java Programming", "Software Engineering and Project Mgmt", "AR/VR Development"]},
+    {"semester": 4, "track": "common", "subjects": ["Project Dissertation", "Android Application Development"]},
+    {"semester": 1, "track": "Data Science", "subjects": ["Fundamentals of Data Science"]},
+    {"semester": 2, "track": "Data Science", "subjects": ["Data Visualization and Interpretation"]},
+    {"semester": 3, "track": "Data Science", "subjects": ["Machine Learning and Deep Learning"]},
+    {"semester": 4, "track": "Data Science", "subjects": ["Cloud Computing for Data Science", "Generative Artificial Intelligence"]},
+    {"semester": 1, "track": "Artificial Intelligence and Machine Learning", "subjects": ["AI for everyone"]},
+    {"semester": 2, "track": "Artificial Intelligence and Machine Learning", "subjects": ["Applied Machine Learning"]},
+    {"semester": 3, "track": "Artificial Intelligence and Machine Learning", "subjects": ["Deep Learning"]},
+    {"semester": 4, "track": "Artificial Intelligence and Machine Learning", "subjects": ["Pattern and Visual Recognition", "Computational Linguistics and Natural Language Processing"]},
+    {"semester": 1, "track": "Cyber Security and Forensics", "subjects": ["Information Technology and Cyber Security"]},
+    {"semester": 2, "track": "Cyber Security and Forensics", "subjects": ["Crytography & Network Security"]},
+    {"semester": 3, "track": "Cyber Security and Forensics", "subjects": ["Digital Forensics- I"]},
+    {"semester": 4, "track": "Cyber Security and Forensics", "subjects": ["Digital Forensics- II", "Ethical Hacking & Penetration Testing"]}
+  ],
+  "curriculumSource": "the three spec pages listed in specPages (subject names verbatim, including 'Crytography')",
+  "learning": [
+    {"item": "Live weekend classes, webinars, pre-recorded videos, readings, quizzes and assignments tracked on the LMS; 75% engagement needed to sit term-end exams", "source": "handbook"},
+    {"item": "Pre-semester specialised courses, workshops and masterclasses (as stated)", "source": "https://upesonline.ac.in/online-mca-data-science"}
+  ],
+  "examMode": {"value": "Online: students register and book a slot on online examination platforms, with training on the platform (Handbook 2026-27). Term-end exam cycles: December (July intake) and June (January intake)", "source": "handbook; https://upesonline.ac.in/online-mca-data-science", "accessed": "2026-12-03"},
+  "careerSupport": [
+    {"item": "Career assistance: resume building, email etiquette, interview preparation, networking, industry insights", "source": "https://upesonline.ac.in/online-mca-data-science"},
+    {"item": "Career orientation sessions, LinkedIn profile help, monthly job-opening updates, virtual apprenticeships (as stated)", "source": "https://upesonline.ac.in/online-mca-data-science"}
+  ],
+  "notRecorded": ["Alumni pay-hike testimonial, recruiter logos, ranking claims"],
+  "deb": {
+    "rows": [
+      {"srNo": 11395, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "University of Petroleum and Energy Studies", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 5002, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "University of Petroleum and Energy Studies", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 12067, "year": "2024-25", "session": "", "mode": "Online (Entitled)", "name": "UNIVERSITY OF PETROLEUM AND ENERGY STUDIES", "program": "MASTER OF COMPUTER APPLICATIONS"}
+    ],
+    "onlineEntitled2026_27": true,
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (MAJOR): note only. Handbook 2026-27 prints ₹1,89,999 for each MCA specialisation (includes the optional Immersion Program fee); we show 'Not published'. FIX-LOG note, no change.",
+    "Eligibility: u.eligibility (lib/data.ts:1066) is MBA-style. Give MCA pages the printed rule (50%, maths 'preferably', bridge course for non-maths/IT/CS, 45% with 2 years' work experience). Page-content JSON :47 says maths or CS is needed; the university says 'preferably'. Replace.",
+    "Cybersecurity: relabel display name to 'Cyber Security and Forensics' (JSON :5 tldr too). Keep the URL.",
+    "Exam mode 'Online': stated in the handbook. Keep.",
+    "Internship and employer list (lib/data.ts:1102-1103): replace with 'Project Dissertation in Semester IV'; drop employers.",
+    "Guide-ready: yes."
+  ]
+}

@@ -35,7 +35,8 @@ import type { StudentVoiceView } from '@/lib/student-voices'
 import { FirstHandText } from '@/components/FirstHandShared'
 import OwnerMbaSentence from '@/components/OwnerMbaSentence'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeConfirmed, isExamModeUnknown, examUnknownLine, isExamFromHome, EXAM_ONLINE_LINE } from '@/lib/exam-mode'
-import { profileDebBasis } from '@/lib/seo/deb-basis'
+import { profileDebBasis, programmeModeBasis } from '@/lib/seo/deb-basis'
+import { profileOnlyMcaModeGated } from '@/lib/seo/meta-deb-sentence'
 import { programmeEligibility } from '@/lib/seo/display-guards'
 import { feeCheckedLine, debSessionLine } from '@/lib/provenance'
 import UniversityCover from '@/components/UniversityCover'
@@ -127,7 +128,15 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
   // C03 QA F2: the MBA DEB gate counts too, so a gated MBA never reads "UGC DEB approved".
   // integ QA 2026-12-02: profileDebBasis leaves out the programme-level mode
   // gate, so the indexed profile prints what it did before (Q-IG2).
-  const basis = profileDebBasis(u.id, displayProgram)
+  // MCA final pre-merge QA F3 (2026-12-03): a mode-gated MCA (lib/data/mode-unverified-programmes.json:
+  // Sri Siddhartha, Shobhit) makes no approval or validity claim on the profile either, the same
+  // basis the hub uses. MCA only, so every other programme's profile copy is unchanged (Q-IG2).
+  const mcaModeGate = displayProgram === 'MCA' ? programmeModeBasis(u.id, 'MCA') : null
+  const basis = profileDebBasis(u.id, displayProgram) ?? mcaModeGate
+  // MCA final pre-merge QA R2-F1 (2026-12-03): with no NAAC grade the Recognition
+  // tile fell back to "UGC-DEB". For a university whose only programme is a
+  // mode-gated MCA (Sri Siddhartha) the tile prints the gate's badge instead.
+  const onlyGatedMcaBasis = profileOnlyMcaModeGated(u) ? programmeModeBasis(u.id, 'MCA') : null
   // A9 (2026-11-18): the scholarship card said "Save up to ₹20,000 - ₹40,000"
   // on every university. Only u.mbaScholarships (published, with a source)
   // may name a figure; otherwise the card asks rather than claims.
@@ -164,8 +173,11 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
       q:`What is the total fee for ${u.name} ${displayProgram}?`,
       // BCA final QA B3 (2026-12-03): a per-period fee is never called the total for
       // the complete program, and on BCA the unsourced semester-wise payment and
-      // bank tie-up lines are dropped. Other programmes print exactly as before.
-      a: displayProgram === 'BCA'
+      // bank tie-up lines are dropped. MCA final pre-merge QA F1 (2026-12-03): the
+      // per-period wording now applies to every programme, and the payment and bank
+      // tie-up sentence is also dropped on MCA and wherever the fee is per period.
+      // A programme total on MBA, BBA and the rest prints exactly as before.
+      a: (displayProgram === 'BCA' || displayProgram === 'MCA' || feePerPeriod(displayProgram))
         ? `${feeText(displayProgram) ? (feePerPeriod(displayProgram) ? `${u.name} publishes the ${displayProgram} fee per period, not as a programme total: ${feeText(displayProgram)}.` : `The total fee for ${u.name} ${displayProgram} is ${feeText(displayProgram)} for the complete program.`) : `${u.name} has not published a fee for ${displayProgram} on this page yet. Request the current intake fee in writing before you apply.`} Confirm the full fee for the whole programme, and how it can be paid, with the university before you apply.`
         : `${feeText(displayProgram) ? `The total fee for ${u.name} ${displayProgram} is ${feeText(displayProgram)} for the complete program.${displayProgram === 'MBA' && u.emiFrom > 0 ? ` EMI options start from ₹${u.emiFrom.toLocaleString()} per month.` : ''}` : `${u.name} has not published a fee for ${displayProgram} on this page yet. Request the current intake fee in writing before you apply.`} Semester-wise payment is available. Scholarships and bank tie-ups may reduce the final cost, so fill the form to check what you qualify for.`
     },
@@ -174,7 +186,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
       a:`${u.name} offers ${u.programs.length} online programs: ${u.programs.join(', ')}. ${displayProgram} is among the most popular.${u.programs.every(p => (u.programDetails?.[p]?.specs?.length || 0) > 1) ? ' Each program has multiple specialisations.' : ''}${feeText(displayProgram) ? ` The ${displayProgram} fee is ${feeText(displayProgram)}.` : ' Fees for the current intake are not published here yet, so request them before you apply.'}`
     },
     {
-      q: mbaDebGap(u.id, displayProgram) ? `Is ${u.name} ${displayProgram} valid, and what does the UGC-DEB register show?` : `Is ${u.name} ${displayProgram} valid and UGC approved?`,
+      q: (mbaDebGap(u.id, displayProgram) || mcaModeGate) ? `Is ${u.name} ${displayProgram} valid, and what does the UGC-DEB register show?` : `Is ${u.name} ${displayProgram} valid and UGC approved?`,
       a: basis ? `${basis.sentence}${u.naac ? ` It is NAAC ${u.naac} accredited.` : ''} Confirm in writing that the ${displayProgram} meets the recognition your employer or recruiter asks for before you enrol.` : `Yes. ${u.name} is UGC DEB approved${u.naac ? ` and NAAC ${u.naac} accredited` : ''}. The ${displayProgram} degree is fully valid for private sector employment, higher education, and banking sector jobs. ${u.govtRecognised ? 'It is also recognised for government recruitment as per UGC 2020 guidelines.' : 'Check specific government job notifications. Some central PSU roles may have restrictions on online degrees.'}`
     },
     // B3 batch 2: only the programme's own rule (MBA: u.eligibility).
@@ -249,11 +261,11 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
       {/* Mode-unverified universities: this node asserts a Course exists, calls it
           UGC DEB approved and stamps courseMode 'online' on its CourseInstance.
           See lib/seo/mode-unverified.ts. */}
-      {shouldIndexUniversity(u.id) && (
+      {shouldIndexUniversity(u.id) && !mcaModeGate && (
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
         '@context':'https://schema.org','@type':'Course',
         name:`${u.name} ${displayProgram}`,
-        description:`${basis ? `${displayProgram} from ${u.name}. ${basis.metaSentence}` : `UGC DEB approved ${displayProgram} from ${u.name}.`}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}${u.nirf > 0 && u.nirf < 200 ? ` NIRF #${u.nirf} University.` : ''}${programSchema[displayProgram]?.feeCompact ? ` Total fee ${programSchema[displayProgram]!.feeCompact}.` : ''}`,
+        description:`${basis ? `${displayProgram} from ${u.name}. ${basis.metaSentence}` : `UGC DEB approved ${displayProgram} from ${u.name}.`}${u.naac ? ` NAAC ${u.naac} accredited.` : ''}${u.nirf > 0 && u.nirf < 200 ? ` NIRF #${u.nirf} University.` : ''}${programSchema[displayProgram]?.feeCompact ? ` ${feePerPeriod(displayProgram) ? 'Fee' : 'Total fee'} ${programSchema[displayProgram]!.feeCompact}.` : ''}`,
         url:`https://edifyedu.in/universities/${u.id}`,
         provider:{'@type':'EducationalOrganization',name:u.name},
         educationalLevel:['MBA','MCA','M.Com','MA','MSc'].includes(displayProgram)?'Postgraduate':'Undergraduate',
@@ -407,6 +419,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                   </div>
                   <ApprovalBadges
                     approvals={u.approvals || []} universityId={u.id}
+                    {...(mcaModeGate ? { program: 'MCA' } : {})}
                     naac={u.naac}
                     nirf={u.nirf}
                     nirfYear={u.nirfYear}
@@ -420,7 +433,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                   <div style={{marginTop:16,paddingTop:14,borderTop:'1px solid rgba(255,255,255,0.08)'}}>
                     <div style={{fontSize:11,color:'#94A3B8',marginBottom:4}}>Govt Job Valid?</div>
                     <div style={{fontSize:13,fontWeight:700,color: u.govtRecognised && !basis ? '#4ADE80' : '#FBBF24'}}>
-                      {basis ? (mbaDebGap(u.id, displayProgram) ? '⚠️ Online MBA not listed on the UGC-DEB register for 2026-27: check the specific notification' : '⚠️ Not on the UGC-DEB register: check the specific notification') : u.govtRecognised ? '✓ Yes: UGC DEB Approved' : '⚠️ Check specific notification'}
+                      {basis ? (mcaModeGate ? '⚠️ Online MCA not listed on the UGC-DEB register for 2026-27: check the specific notification' : mbaDebGap(u.id, displayProgram) ? '⚠️ Online MBA not listed on the UGC-DEB register for 2026-27: check the specific notification' : '⚠️ Not on the UGC-DEB register: check the specific notification') : u.govtRecognised ? '✓ Yes: UGC DEB Approved' : '⚠️ Check specific notification'}
                     </div>
                   </div>
                 </div>
@@ -511,7 +524,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                   <div className="bg-surface-2 rounded-lg p-4 text-center">
                     <div className="text-2xl mb-2">⭐</div>
                     <div className="text-xs text-ink-3 uppercase tracking-wider">{u.naac ? 'NAAC Grade' : 'Recognition'}</div>
-                    <div className="font-bold text-navy">{u.naac || 'UGC-DEB'}</div>
+                    <div className="font-bold text-navy">{u.naac || (onlyGatedMcaBasis ? `${onlyGatedMcaBasis.badge} ${onlyGatedMcaBasis.badgeSub}` : 'UGC-DEB')}</div>
                   </div>
                   {u.nirfMgt && u.nirfMgt > 0 && u.nirfMgt < 200 ? (
                     <div className="bg-surface-2 rounded-lg p-4 text-center">
@@ -594,7 +607,8 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                   </div>
 
                   {/* Career Outcome */}
-                  <div className="bg-green-50 border border-green-200 rounded-lg p-4">
+                  {/* MCA QA F3: the gated MCA careerOutcome says "UGC-DEB entitled". */}
+                  {!mcaModeGate && <div className="bg-green-50 border border-green-200 rounded-lg p-4">
                     <div className="flex items-start gap-3">
                       <TrendingUp className="text-green-600 shrink-0 mt-0.5" size={20}/>
                       <div>
@@ -602,7 +616,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                         <p className="text-sm text-green-700">{displayProgram === 'BCA' ? bcaCareerOutcome(pd.careerOutcome) : cleanCareerOutcome(pd.careerOutcome)}</p>
                       </div>
                     </div>
-                  </div>
+                  </div>}
                 </section>
               )}
 
@@ -655,7 +669,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
               <StudentVoices quotes={studentVoices} name={cleanName} />
 
               {/* Sample Degree Certificate — only shown for universities with configured SVGs */}
-              {SAMPLE_DEGREES[u.id] && (() => {
+              {SAMPLE_DEGREES[u.id] && !mcaModeGate && (() => {
                 const degreeUrl = getSampleDegree(u.id, displayProgram) ?? undefined
                 return (
                   <section className="card-lg p-6">
@@ -700,7 +714,7 @@ export default function UniversityPageClient({ university: u, linkableProgrammes
                     <h2 className="font-display text-xl font-bold text-white mb-2">Admissions Open: January 2027 Batch</h2>
                     <ul className="flex flex-col gap-1.5">
                       <li className="text-sm text-slate-300">📅 Last date to apply: <strong className="text-white">March 2027</strong></li>
-                      <li className="text-sm text-slate-300">💻 Mode: <strong className="text-white">Online classes{isExamModeConfirmed(u) ? (isExamCentre(u) ? '; exams in person at designated centres' : `; ${u.examMode} exams`) : ''}</strong></li>
+                      {!mcaModeGate && <li className="text-sm text-slate-300">💻 Mode: <strong className="text-white">Online classes{isExamModeConfirmed(u) ? (isExamCentre(u) ? '; exams in person at designated centres' : `; ${u.examMode} exams`) : ''}</strong></li>}
                       {programmeEligibility(u, displayProgram) && <li className="text-sm text-slate-300">✅ Eligibility: <strong className="text-white">{programmeEligibility(u, displayProgram)}</strong></li>}
                     </ul>
                   </div>

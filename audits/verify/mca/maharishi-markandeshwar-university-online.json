@@ -1,0 +1,205 @@
+{
+  "id": "maharishi-markandeshwar-university-online",
+  "name": "Maharishi Markandeshwar (Deemed to be University)",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "chunk": "m03",
+  "pageUrl": "https://online.mmumullana.org/view-program/online-master-of-computer-application",
+  "brochureUrl": "https://online.mmumullana.org/assets/pdf/mca.pdf",
+  "sourcesRead": "https://online.mmumullana.org/view-program/online-master-of-computer-application (Angular app, rendered with Obscura `--obey-robots`; robots.txt has no disallow) and the MCA brochure https://online.mmumullana.org/assets/pdf/mca.pdf (plain GET, robots checked). The slug ending \"-applications\" renders the portal home page, so the singular slug is the programme page.",
+  "fee": {
+    "printed": "Total Fee Rs. 1,00,000 (Indian Civilian); Sem I to IV Rs. 25,000 each",
+    "variants": [
+      "One-time registration fee (non-refundable) 500 INR for Indians, 10 USD international",
+      "Foreign (SAARC) $375 a semester, total $1,500; Foreign Others $500 a semester, total $2,000",
+      "Brochure: Annual Fees Indian Students Rs. 50,000; SAARC 750 USD; Non-SAARC 1000 USD"
+    ],
+    "source": "https://online.mmumullana.org/view-program/online-master-of-computer-application",
+    "verdict": "MATCH",
+    "siteNow": "lib/data.ts:4499 fees \"₹1.0L\"",
+    "accessed": "2026-12-03"
+  },
+  "duration": {
+    "value": "2 Years (4 semesters)",
+    "max": null,
+    "source": "https://online.mmumullana.org/assets/pdf/mca.pdf",
+    "accessed": "2026-12-03"
+  },
+  "eligibility": {
+    "value": "Passed BCA / B.Sc. (Computer Science) / B.Sc. (IT) / B.E. (CSE) / B.Tech (CSE) / B.E. (IT) / B.Tech (IT) or equivalent degree; or any graduation degree (B.E./B.Tech/B.Sc./B.Com./B.A./B.Voc etc.) preferably with Mathematics at 10+2 or graduation level. Students with no Mathematics background take compulsory bridge courses, plus computer bridge courses as per university norms.",
+    "mathsRequired": "preferred; bridge course if absent",
+    "minPercent": null,
+    "source": "https://online.mmumullana.org/view-program/online-master-of-computer-application",
+    "siteNow": "lib/data.ts:4477 (top-level, MBA any-discipline rule)",
+    "verdict": "DIFFERS",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "No named specialisation; four elective slots",
+    "source": "https://online.mmumullana.org/assets/pdf/mca.pdf",
+    "siteNow": "lib/data.ts:4498 [\"General\"]",
+    "verdict": "MATCH",
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "project": "Sem 2 Project-I; Sem 4 Industrial Project OR Project-II with coursework",
+    "internship": "Sem 3 \"Industry Internship Viva-Voce\"",
+    "source": "https://online.mmumullana.org/assets/pdf/mca.pdf",
+    "accessed": "2026-12-03"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "track": "all",
+      "subjects": [
+        "Data Structure using C++",
+        "Advanced Database Management System",
+        "Operating System",
+        "Software Engineering",
+        "Business Intelligence and its Applications",
+        "Data Structure using C++ Lab.",
+        "Advanced Database Management System Lab.",
+        "Seminar-I"
+      ]
+    },
+    {
+      "semester": 2,
+      "track": "all",
+      "subjects": [
+        "Object Oriented Programming using Java",
+        "Web Technologies",
+        "Data Communication & Networking",
+        "Software Testing and Quality Assurance",
+        "Digital Marketing",
+        "Object Oriented Programming using Java Lab",
+        "Web Technologies Lab",
+        "Project-I"
+      ]
+    },
+    {
+      "semester": 3,
+      "track": "all",
+      "subjects": [
+        "Programming with Python",
+        "Cloud Computing",
+        "Advanced Computer Architecture",
+        "Elective-I",
+        "Elective-II",
+        "Programming with Python Lab.",
+        "Cloud Computing Lab",
+        "Lab. based on Elective-I",
+        "Industry Internship Viva-Voce"
+      ]
+    },
+    {
+      "semester": 4,
+      "track": "option A",
+      "subjects": [
+        "Industrial Project",
+        "General Fitness & Professional Aptitude Viva-Voce"
+      ]
+    },
+    {
+      "semester": 4,
+      "track": "option B",
+      "subjects": [
+        "Machine Learning",
+        "Open Source Technologies using PHP",
+        "Elective-III",
+        "Elective-IV",
+        "Open Source Technologies using PHP Lab.",
+        "Project-II",
+        "General Fitness & Professional Aptitude Viva-Voce"
+      ]
+    }
+  ],
+  "electives": {
+    "Elective-I (Sem 3)": [
+      "Advanced Java Programming",
+      "Mobile Application Development",
+      "NoSQL Database"
+    ],
+    "Elective-II (Sem 3)": [
+      "Artificial Intelligence",
+      "Software Project Management",
+      "Cryptography & Network Security"
+    ],
+    "Elective-III (Sem 4)": [
+      "Blockchain Technology",
+      "Computer Graphics",
+      "Design and Analysis of Algorithms"
+    ],
+    "Elective-IV (Sem 4)": [
+      "Big Data",
+      "Data Mining and Warehousing",
+      "Internet of Things"
+    ]
+  },
+  "bridgeCourse": {
+    "appliesTo": "students with no Mathematics or Computer background; qualifying only, not counted in semester marks",
+    "subjects": [
+      "Computer Fundamentals and Web Design (Sem 1)",
+      "Logical Organization of Computers (Sem 2)",
+      "Fundamentals of Mathematics (Sem 2)"
+    ],
+    "caution": "semester placement read from a two-column PDF table"
+  },
+  "learning": [
+    "Live, interactive instructor-led sessions",
+    "Pre-recorded audio-video lectures",
+    "Discussion forum for peer interaction",
+    "Regular webinars and live classes",
+    "E-content for reference",
+    "Self-study: assignments, quizzes, case studies",
+    "Dedicated course mentor for each student",
+    "Virtual labs and real-world projects for portfolio building"
+  ],
+  "examMode": {
+    "value": "AI-powered online proctored examinations (computer-based)",
+    "source": "https://online.mmumullana.org/assets/pdf/mca.pdf",
+    "accessed": "2026-12-03"
+  },
+  "careerSupport": [
+    "Career assistance and exclusive virtual job fairs",
+    "Professional mentorship through webinars and expert talks",
+    "Hand-holding by student relationship managers"
+  ],
+  "deb": {
+    "register": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      {
+        "srNo": "12367",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "505",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "7027",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      }
+    ],
+    "online2026_27": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (small uni): print the university's own total Rs 1,00,000 with Rs 25,000 per semester and the Rs 500 one-time registration fee as an extra, via feePlans.mca, same shape as the MBA plan at `:4451-4458`. No sum is computed by us.",
+    "Eligibility: MCA pages print the MCA rule above, sourced. The top-level any-discipline MBA rule must not reach MCA pages.",
+    "Specs: keep [\"General\"]; electives go into the guide as text only.",
+    "Exam mode \"Online\" is sourced (brochure); keep.",
+    "R5 template lines hidden on MCA pages; guide states the printed project and internship items.",
+    "Guide-ready: yes."
+  ]
+}

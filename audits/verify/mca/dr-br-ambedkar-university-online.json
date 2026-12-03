@@ -1,0 +1,61 @@
+{
+  "id": "dr-br-ambedkar-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://www.dbrauagracdoe.com/online-mca.html",
+  "brochureUrl": null,
+  "blocked": [ { "url": "Download Brochure", "why": "lead form, not opened" } ],
+  "fee": {
+    "printed": "Total Program Fee Rs. 54,500",
+    "variants": [
+      "First Year: Registration Fee Rs. 500; Exam Fee Rs. 3,000; Tuition Fee Rs. 24,000; Total Fee Rs. 27,500",
+      "Second Year: Exam Fee Rs. 3,000; Tuition Fee Rs. 24,000; Total Fee Rs. 27,000",
+      "FAQ: fees total Rs. 54,500 for the two-year program, including tuition, examination and registration"
+    ],
+    "source": "https://www.dbrauagracdoe.com/online-mca.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10714 'Not published'; :10691-10692 feeMin/feeMax 0; page-content JSON redFlags[0] and fee FAQ say not published",
+    "verdict": "MISSING ON OUR SITE",
+    "note": "Small university: print ₹54,500 as the printed total"
+  },
+  "duration": { "value": "2 years (4 semesters)", "max": null, "source": "https://www.dbrauagracdoe.com/online-mca.html", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Candidates from any graduation stream with a minimum of 45% aggregate marks. Candidates without a Mathematics or Computer Science background should have at least one year of prior exposure to relevant IT skills.",
+    "mathsRequired": false,
+    "minPercent": 45,
+    "relaxation": null,
+    "source": "https://www.dbrauagracdoe.com/online-mca.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10694 top-level '45% aggregate (40% for SC, ST and OBC)'; profile :176 '50% (45% reserved) with Mathematics'",
+    "verdict": "DIFFERS"
+  },
+  "specialisations": { "list": [], "general": true, "note": "Open Elective-1 to -5, not named", "source": "https://www.dbrauagracdoe.com/online-mca.html", "accessed": "2026-12-03", "siteNow": "lib/data.ts:10713 ['General']", "verdict": "MATCH" },
+  "structure": { "semesters": 4, "credits": null, "project": "Sem 2 Project (Summer Training); Sem 3 Mini Project; Sem 4 Project", "internship": "Summer training project in Sem 2 (as printed)", "source": "https://www.dbrauagracdoe.com/online-mca.html" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Computer Organization and Architecture (COA)", "C Programming and Data Structure", "Human Values, Professional Ethics and Soft Skills", "Software Engineering", "Operating System Concepts", "Discrete Mathematics", "Lab Based on C and Data Structure"] },
+    { "semester": 2, "subjects": ["Computer Communication Network", "OOPS Concepts", "Artificial Intelligence", "Theory of Computation", "Open Elective-1", "Database Management System (DBMS)", "Project (Summer Training)", "Practical"] },
+    { "semester": 3, "subjects": ["Computer Graphics & Image Processing", "Open Elective-2", "Open Elective-3", "Data Warehousing & Data Mining", "Design and Analysis of Algorithm", "Optimization Techniques", "Mini Project", "Practical"] },
+    { "semester": 4, "subjects": ["Soft Computing", "Compiler Design", "Open Elective-4", "Mobile Computing", "Open Elective-5", "Practical", "Project"] }
+  ],
+  "curriculumSource": "https://www.dbrauagracdoe.com/online-mca.html",
+  "learning": [
+    { "item": "Learning mode: 100% online", "source": "https://www.dbrauagracdoe.com/online-mca.html" },
+    { "item": "LMS access given after academic fee payment", "source": "https://www.dbrauagracdoe.com/online-mca.html" }
+  ],
+  "examMode": { "value": null, "status": "NOT PUBLISHED", "source": "https://www.dbrauagracdoe.com/online-mca.html" },
+  "careerSupport": [ { "item": "Career roles listed only: Software Engineer, DevOps Specialist, Data Scientist, Systems Analyst, Application Developer, Database Professional. No placement service described.", "source": "https://www.dbrauagracdoe.com/online-mca.html" } ],
+  "deb": {
+    "online2026_27": true,
+    "rows": [ { "srNo": 13780, "year": "2026-27", "session": "July", "mode": "Online(OL)", "program": "MASTER OF COMPUTER APPLICATIONS" } ],
+    "note": "No earlier MCA row for this university. Row 13834 is Dr. B.R. Ambedkar Open University, Telangana (different HEI).",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": { "status": "not checked" },
+  "guideReady": true,
+  "decisions": [
+    "Fee: print ₹54,500 total as printed (small university); fix JSON 'no fee published' red flag and FAQ.",
+    "Eligibility: add MCA-specific printed rule; replace profile 50%/45% maths rule.",
+    "Exam mode: drop. Profile bridge-course highlight: remove (not on page today)."
+  ]
+}

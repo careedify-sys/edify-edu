@@ -1,0 +1,73 @@
+{
+  "id": "kurukshetra-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://www.kukonline.ac.in/online-mca",
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://www.kukonline.ac.in/online-mca (Semester 2-4 tabs, Download Brochure)", "why": "semester 2-4 subject tabs load client-side and are not in the rendered HTML; brochure behind a form" },
+    { "url": "https://kuk.ac.in/", "why": "HTTP 403 / Cloudflare challenge per 28 Nov sheet; not retried, not bypassed" }
+  ],
+  "fee": {
+    "printed": "Lumpsum ₹76,647",
+    "variants": [
+      "Semester: ₹19,947 1st semester; ₹18,900 2nd sem onwards",
+      "Including non-refundable registration fee of Rs. 1000/- in Semester 1",
+      "Re-appear exam Rs. 500 per subject"
+    ],
+    "total": 76647,
+    "totalNote": "Lumpsum is the university's own figure; print as the lumpsum, never add the semester figures",
+    "source": "https://www.kukonline.ac.in/online-mca",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:5424 MCA.fees '₹76.6K'; no MCA feePlans/feeBreakdown",
+    "verdict": "MATCH (rounded)"
+  },
+  "duration": { "value": "2 years", "max": null, "maxNote": "FAQ says 'typically takes 24 to 36 months... depending on your pace'; not a stated maximum, not printed", "source": "https://www.kukonline.ac.in/online-mca", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Graduation with at least 50% marks (47.5% for SC/ST/Differently abled).",
+    "mathsRequired": false,
+    "minPercent": 50,
+    "reservedPercent": 47.5,
+    "source": "https://www.kukonline.ac.in/online-mca",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": { "list": [], "general": true, "note": "Career tracks (software development, data science, cloud, AI, cybersecurity, blockchain) are roadmap text, not specialisations", "source": "https://www.kukonline.ac.in/online-mca", "accessed": "2026-12-03" },
+  "structure": { "semesters": 4, "credits": null, "project": "Page mentions practical assignments, projects and case-based learning; semester 1 includes a Seminar", "internship": "NOT PUBLISHED (decision: drop the line)", "source": "https://www.kukonline.ac.in/online-mca" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Operating System & Linux", "Data Structures", "Client Side Web Technology", "Programming in Java", "Computer Fundamentals and Problem Solving Through C", "Practical-1", "Practical-2", "Practical-3", "Seminar"], "source": "https://www.kukonline.ac.in/online-mca", "accessed": "2026-12-03" }
+  ],
+  "curriculumNote": "Semesters 2-4 not readable (client-side tabs). The 'MCA Program Scheme for the Pre-July 2025 Batches' PDF covers old batches and is not used.",
+  "learning": [
+    { "item": "Live and recorded video lectures through an LMS", "source": "https://www.kukonline.ac.in/online-mca" },
+    { "item": "Counters: 100+ live lectures, 10+ industry masterclasses", "source": "https://www.kukonline.ac.in/online-mca" },
+    { "item": "Discussion forums, e-books and digital study material", "source": "https://www.kukonline.ac.in/online-mca" },
+    { "item": "Mentorship from professionals and former students", "source": "https://www.kukonline.ac.in/online-mca" }
+  ],
+  "examMode": { "value": "Online: 'Exams and assessments are conducted online through the LMS platform'", "source": "https://www.kukonline.ac.in/online-mca (FAQ)", "accessed": "2026-12-03" },
+  "careerSupport": [
+    { "item": "Resume-building guidance, interview preparation, job portal access and placement drives 'wherever offered by the university'; employment not guaranteed", "source": "https://www.kukonline.ac.in/online-mca" }
+  ],
+  "notRecorded": ["'approximately ₹10 LPA, according to PayScale' (salary figures are not recorded)", "'Where our graduates work' logo strip"],
+  "deb": {
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      { "sr": "4935", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "12551", "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "3165", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true
+  },
+  "naac": "not checked (portal claims NAAC A++)",
+  "conflictsWithOurSite": [
+    { "field": "eligibility", "siteNow": "no MCA eligibility on MCA pages; lib/data.ts:5404 top-level MBA rule says no minimum percentage", "official": "50% (47.5% SC/ST/Differently abled)", "source": "https://www.kukonline.ac.in/online-mca" },
+    { "field": "topCompanies/internshipType", "siteNow": "lib/data.ts:5428-5429", "official": "NOT PUBLISHED (decision: drop the lines)", "source": "https://www.kukonline.ac.in/online-mca" }
+  ],
+  "questions": [],
+  "decisions": [
+    "Fee: keep; optionally add an MCA feePlans entry like the MBA one (Lumpsum total ₹76,647; Semester ₹19,947 then ₹18,900; note on the ₹1,000 registration)",
+    "Eligibility: add programDetails.MCA.eligibility as printed",
+    "Exam mode FOUND (online via LMS): keep",
+    "Guide-ready: yes (semester 1 only for the syllabus)"
+  ]
+}

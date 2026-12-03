@@ -108,7 +108,13 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
     ? `${cleanName} lists an Online MA. Confirm the subject list and study mode with the university.`
     // BCA (P0 and fact fixes E, 2 Dec 2026): bcaCareerOutcome drops the
     // unsourced outcome clauses on the BCA careerOutcome strings.
-    : ((program === 'BCA' ? bcaCareerOutcome(pd.careerOutcome || '') : cleanCareerOutcome(pd.careerOutcome || '')) || `Advance your career with an Online ${program} from ${cleanName}. ${showSpecCount ? `Choose from ${official?.length ?? specs.length}+ industry-relevant specialisations. ` : ''}Study while working.`)
+    // MCA (P0, 3 Dec 2026): the MCA careerOutcome strings ("recognised for corporate
+    // hiring") have no source, so MCA takes the neutral line below.
+    : ((program === 'MCA' ? '' : program === 'BCA' ? bcaCareerOutcome(pd.careerOutcome || '') : cleanCareerOutcome(pd.careerOutcome || '')) || `Advance your career with an Online ${program} from ${cleanName}. ${showSpecCount ? (program === 'MCA'
+      // MCA fact-fix QA F6 (3 Dec 2026): the exact count, as the MCA meta
+      // description prints it. "1+ specialisations" read as more than one.
+      ? ((official?.length ?? specs.length) === 1 ? 'It offers 1 specialisation. ' : `Choose from ${official?.length ?? specs.length} specialisations. `)
+      : `Choose from ${official?.length ?? specs.length}+ industry-relevant specialisations. `) : ''}Study while working.`)
 
   // MBA reads u.eligibility, the string the body and FAQ print, so the tile
   // cannot disagree with them (Amity said "Grad + 50%" here and 40% below).
@@ -181,7 +187,13 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
   const stats = [
     { label: !specOneTime && isLabelledFee(exactFee) ? 'Programme fee' : 'Total Fees', value: feeValue, highlight: true, sub: feeDetail, checked: feeChecked },
     { label: 'Duration',   value: pd.duration || '2 Years',       highlight: false },
-    ...(eligibilityLabel ? [{ label: 'Eligibility', value: eligibilityLabel, highlight: false, sub: eligibilityNote }] : []),
+    // MCA final pre-merge QA F6 (3 Dec 2026): the tile read lib/data.ts pd.eligibility
+    // ("Grad + 50%" on Sri Siddhartha) and dropped the maths or BCA rule that the
+    // sourced eligibility block on the same page prints. Every MCA hero now shows a
+    // neutral short form and leaves the rule itself to that block.
+    ...(eligibilityLabel ? [program === 'MCA'
+      ? { label: 'Eligibility', value: "Bachelor's degree", highlight: false, sub: 'Check the subject and marks rules' }
+      : { label: 'Eligibility', value: eligibilityLabel, highlight: false, sub: eligibilityNote }] : []),
     // Hub facts 2026-12-02: a dated grade carries its cycle and declaration date (lib/seo/naac-dated.ts).
     { label: 'NAAC',       value: u.naac,                         highlight: false, ...(naacDatedNote(u.id, u.naac) ? { sub: naacDatedNote(u.id, u.naac)! } : {}) },
     ...((u as any).nirfMgt && (u as any).nirfMgt < 200

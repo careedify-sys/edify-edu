@@ -1,0 +1,204 @@
+{
+  "id": "vignan-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/vignan-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Vignan's online MCA takes 2 years over four semesters and accepts a bachelor's degree in any stream. The MCA page names Computer Science and IT, and Data Science as electives. The Computer Science and IT course list moves from programming and databases into big data, machine learning, cloud, blockchain and cyber security.",
+      "sources": [
+        "https://vignanonline.com/masters-computer-applications-online-degree",
+        "https://vignanonline.com/online-mca/computer-science-and-it"
+      ]
+    },
+    "structure": {
+      "text": "The syllabus below is the Computer Science and IT elective. The university has not published a separate MCA course list for Data Science.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://vignanonline.com/masters-computer-applications-online-degree"
+        },
+        {
+          "label": "Credits",
+          "value": "80",
+          "source": "https://vignanonline.com/online-mca/computer-science-and-it"
+        },
+        {
+          "label": "Study hours",
+          "value": "120 in each course",
+          "source": "https://vignanonline.com/online-mca/computer-science-and-it"
+        },
+        {
+          "label": "Project",
+          "value": "Project in semester 4",
+          "source": "https://vignanonline.com/online-mca/computer-science-and-it"
+        }
+      ],
+      "sources": [
+        "https://vignanonline.com/masters-computer-applications-online-degree",
+        "https://vignanonline.com/online-mca/computer-science-and-it"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Probability and Statistics",
+          "C & Data Structures",
+          "Operating System",
+          "Computer Architecture and Organization",
+          "Web Technologies"
+        ],
+        "source": "https://vignanonline.com/online-mca/computer-science-and-it"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Design and Analysis of Algorithms",
+          "Database Management System",
+          "Software Engineering",
+          "Java Programming",
+          "Python Programming"
+        ],
+        "source": "https://vignanonline.com/online-mca/computer-science-and-it"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Computer Networks",
+          "Big data Analytics",
+          "Data Visualization",
+          "Machine Learning",
+          "Cloud Computing"
+        ],
+        "source": "https://vignanonline.com/online-mca/computer-science-and-it"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Cryptography and Network Security",
+          "Block Chain Technology",
+          "Cyber Security",
+          "Project"
+        ],
+        "source": "https://vignanonline.com/online-mca/computer-science-and-it"
+      }
+    ],
+    "learning": {
+      "text": "Live classes run at weekends, and recorded lectures fill the rest of the week.",
+      "items": [
+        {
+          "text": "8 to 12 hours of live online sessions at weekends, with live Q&A with faculty.",
+          "source": "https://vignanonline.com/masters-computer-applications-online-degree"
+        },
+        {
+          "text": "Pre-recorded lectures, short learning-chunk videos and self e-learning material.",
+          "source": "https://vignanonline.com/masters-computer-applications-online-degree"
+        },
+        {
+          "text": "A discussion forum, assignments, quizzes, group projects and hands-on lab exercises.",
+          "source": "https://vignanonline.com/masters-computer-applications-online-degree"
+        },
+        {
+          "text": "An LMS with chat, forums and progress analytics.",
+          "source": "https://vignanonline.com/masters-computer-applications-online-degree"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Computer Science and IT",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "The general computing elective. Semester 3 adds big data, data visualisation, machine learning and cloud, and semester 4 adds cryptography, blockchain and cyber security.",
+        "source": "https://vignanonline.com/online-mca/computer-science-and-it"
+      },
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "text": null,
+        "source": "https://vignanonline.com/masters-computer-applications-online-degree"
+      }
+    ],
+    "examMode": {
+      "value": "Online proctored exams, held twice a year",
+      "source": "https://vignanonline.com/masters-computer-applications-online-degree"
+    },
+    "eligibility": {
+      "text": "A pass in a bachelor's programme of at least three years in any stream from a UGC-recognised university, with at least 50% aggregate or an equivalent grade. SC/ST candidates get a 5% relaxation. Students in the final semester of their bachelor's may apply.",
+      "source": "https://vignanonline.com/online-mca/computer-science-and-it",
+      "anyDisciplineAsPrinted": true
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You are in the final semester of your bachelor's and want to apply now.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "Your degree is in any stream, and maths was not a main subject. Vignan prints no maths rule.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You can give a weekend block of live classes.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a full published course list for Data Science before you enrol. The university has not printed one for this MCA.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You need to sit exams in person. Vignan's are online and proctored, held twice a year.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The Computer Science and IT course list covers Java, Python, databases, cloud, machine learning and security. That fits developer, data and security roles.",
+      "roles": [
+        "Software developer",
+        "Data analyst",
+        "Cloud engineer",
+        "Cybersecurity analyst",
+        "Blockchain developer"
+      ],
+      "support": [
+        {
+          "text": "Career advancement services: counselling for further study, career mentorship, resume building and placement training.",
+          "source": "https://vignanonline.com/masters-computer-applications-online-degree"
+        },
+        {
+          "text": "Guest lectures from industry.",
+          "source": "https://vignanonline.com/masters-computer-applications-online-degree"
+        }
+      ],
+      "sources": [
+        "https://vignanonline.com/masters-computer-applications-online-degree"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths for the Vignan online MCA?",
+        "a": "No maths rule is printed. You need a bachelor's of at least three years in any stream, with at least 50% aggregate.",
+        "source": "https://vignanonline.com/online-mca/computer-science-and-it"
+      },
+      {
+        "q": "Can final-year students apply to the Vignan online MCA?",
+        "a": "Yes. Students in the final semester of their bachelor's may apply.",
+        "source": "https://vignanonline.com/online-mca/computer-science-and-it"
+      },
+      {
+        "q": "How often are exams held in the Vignan online MCA?",
+        "a": "Twice a year, as online proctored exams.",
+        "source": "https://vignanonline.com/masters-computer-applications-online-degree"
+      },
+      {
+        "q": "Is AI and machine learning an elective in the Vignan online MCA?",
+        "a": "No. The electives the MCA page names are Computer Science and IT, and Data Science. Machine learning is taught inside the Computer Science and IT course list, in semester 3.",
+        "source": "https://vignanonline.com/online-mca/computer-science-and-it"
+      }
+    ]
+  }
+}

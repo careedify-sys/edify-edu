@@ -1,0 +1,155 @@
+{
+  "id": "charusat-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/charusat-university-online-online-mca-2026-12.md",
+  "officialDomains": [
+    "charusat.online"
+  ],
+  "sections": {
+    "overview": {
+      "text": "CHARUSAT's online MCA packs its development work into the first year. Semester 1 covers cloud computing, open-source web development, Java EE, .NET and database technologies, and semester 2 adds Python, mobile programming and agile DevOps. Semester 3 brings data analytics, quality assurance and green computing with a minor project, and semester 4 is a dissertation or project with industrial training.",
+      "sources": [
+        "https://charusat.online/programs/mca.html"
+      ]
+    },
+    "structure": {
+      "text": "Every learner follows one curriculum, with no specialisation tracks. Semester 4 is given to a single dissertation or project.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years (4 semesters)",
+          "source": "https://charusat.online/programs/mca.html"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "8 semesters (4 academic years)",
+          "source": "https://charusat.online/catalogs/Online%20MCA%20Syllabus%202026%E2%80%932027.pdf"
+        },
+        {
+          "label": "Projects",
+          "value": "Minor Project Work in semester 3; Dissertation or Project Work with Industrial Training in semester 4",
+          "source": "https://charusat.online/programs/mca.html"
+        }
+      ],
+      "sources": [
+        "https://charusat.online/programs/mca.html"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Cloud Computing",
+          "Web Development using Open Source Technologies",
+          "Enterprise Computing using Java EE",
+          "Programming with .NET Architecture",
+          "Database Technologies",
+          "Academic Speaking and Presentation Skills"
+        ],
+        "source": "https://charusat.online/programs/mca.html"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Programming in Python",
+          "Advanced Web Designing",
+          "Advanced Mobile Programming",
+          "Software Engineering with Agile and DevOps",
+          "Academic Writing"
+        ],
+        "source": "https://charusat.online/programs/mca.html"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Data Analytics",
+          "Software Quality Assurance",
+          "Green Computing",
+          "Minor Project Work"
+        ],
+        "source": "https://charusat.online/programs/mca.html"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Dissertation / Project Work: Industrial Training"
+        ],
+        "source": "https://charusat.online/programs/mca.html"
+      }
+    ],
+    "learning": {
+      "text": "Teaching is technology-assisted, and you never need to attend a session in person.",
+      "items": [
+        {
+          "text": "Technology-assisted delivery with e-learning content.",
+          "source": "https://charusat.online/programs/mca.html"
+        },
+        {
+          "text": "No physical attendance; you can study from any location on an internet-connected device.",
+          "source": "https://charusat.online/programs/mca.html"
+        }
+      ]
+    },
+    "examMode": {
+      "value": "All exams held online and proctored, with students under observation",
+      "source": "https://charusat.online/programs/mca.html"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want hands-on development early. Web, Java EE, .NET, Python and mobile programming all come in the first year.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You cannot travel for classes. CHARUSAT requires no physical attendance.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want to specialise. The MCA follows one fixed curriculum.",
+          "basis": "structure"
+        },
+        {
+          "text": "You want to write exams at a centre. All exams are online and proctored.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Java EE, .NET, mobile programming and agile DevOps in the first year, then software quality assurance in semester 3, map onto web, mobile, DevOps and testing jobs.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Mobile app developer",
+        "DevOps engineer",
+        "Quality assurance engineer"
+      ],
+      "sources": [
+        "https://charusat.online/programs/mca.html"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What eligibility rule applies to the CHARUSAT online MCA?",
+        "a": "The MCA page states two different rules in different sections. Confirm the current rule with the university before you apply.",
+        "source": "https://charusat.online/programs/mca.html"
+      },
+      {
+        "q": "How are CHARUSAT online MCA exams held?",
+        "a": "All exams are online and proctored, with students under observation.",
+        "source": "https://charusat.online/programs/mca.html"
+      },
+      {
+        "q": "Does the CHARUSAT online MCA include industrial training?",
+        "a": "Yes. Semester 4 is a dissertation or project with industrial training.",
+        "source": "https://charusat.online/programs/mca.html"
+      },
+      {
+        "q": "How long can I take to finish the CHARUSAT online MCA?",
+        "a": "Up to 8 semesters, which is 4 academic years.",
+        "source": "https://charusat.online/catalogs/Online%20MCA%20Syllabus%202026%E2%80%932027.pdf"
+      }
+    ]
+  }
+}

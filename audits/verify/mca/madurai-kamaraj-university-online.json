@@ -1,0 +1,49 @@
+{
+  "id": "madurai-kamaraj-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": null,
+  "cdoeListing": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme",
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://mkuniversity.ac.in/dde/", "why": "TLS handshake failure today (curl exit 35), as on 28 Nov" }
+  ],
+  "fee": { "printed": null, "source": null, "accessed": "2026-12-03", "siteNow": "no programDetails.MCA (lib/data.ts:8802-8883); programs :8825 lists MCA; top-level feeMin/feeMax 75000-180000 placeholder", "verdict": "NOT PUBLISHED" },
+  "duration": { "value": null },
+  "eligibility": {
+    "value": "Passed in any Under Graduate (UG) Degree with Mathematics at +2 Level",
+    "mode": "not stated (CDOE admission listing; register says ODL)",
+    "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme",
+    "accessed": "2026-12-03",
+    "note": "Listing for 'Master of Computer Application(Computer Application)', window 29-May-2026 to 13-Oct-2026, status Closed. Not an online MCA."
+  },
+  "specialisations": { "list": [] },
+  "structure": null,
+  "curriculum": [],
+  "learning": [],
+  "examMode": { "value": null, "note": "NOT PUBLISHED; lib/data.ts:8813 'Online' has no source" },
+  "careerSupport": [],
+  "deb": {
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "searchNote": "Full deb.csv searched by 'Madurai', 'Kamraj', 'Kamaraj' and 'COMPUTER APPLICATION'. Latest Online row is 2021-22",
+    "rows": [
+      { "sr": "12203", "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "2776", "year": "2025-26", "session": "", "mode": "Open and Distance Learning (ODL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "10055", "year": "2024-25", "session": "", "mode": "ODL (Category-I)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "4850", "year": "2021-22", "session": "", "mode": "Online (Entitled)", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": false,
+    "status": "ODL only for 2026-27; latest online row 2021-22"
+  },
+  "naac": "not checked",
+  "conflictsWithOurSite": [
+    { "field": "online status", "siteNow": "MCA listed among online programmes (:8825)", "official": "No online MCA on official sources; register lists ODL only since 2022-23 search window (latest Online row 2021-22)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+  ],
+  "questions": [],
+  "decisions": [
+    "Gate the MCA hub and any MCA spec pages as mode-unverified (R6 pattern; same as MKU BCA)",
+    "No guide",
+    "Unsourced values (exam mode 'Online', '50% in graduation', placeholder fee) must not print on MCA pages"
+  ]
+}

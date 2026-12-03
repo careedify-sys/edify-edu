@@ -1,0 +1,80 @@
+{
+  "id": "sastra-university-online",
+  "name": "SASTRA Deemed University (Shanmugha Arts, Science, Technology & Research Academy)",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "chunk": "m03",
+  "pageUrl": null,
+  "brochureUrl": null,
+  "sourcesRead": "https://online.sastra.edu/ is unreachable (connection fails, HTTP 000, re-tried today). https://www.sastra.edu/ (reachable) links to online.sastra.edu for online programmes; https://dde.sastra.edu/ 302s to online.sastra.edu. No MCA page read.",
+  "blocked": [
+    {
+      "url": "https://online.sastra.edu/",
+      "why": "connection fails (HTTP 000), unreachable 2026-12-03"
+    }
+  ],
+  "liveOnSite": {
+    "hub": "308 -> /universities/sastra-university-online (next.config.js:149)",
+    "specs": "404 (programDetails.MCA absent; getProgramSpecParams skips manifest rows [839]-[841])",
+    "programs": [
+      "MBA"
+    ]
+  },
+  "fee": null,
+  "duration": null,
+  "eligibility": null,
+  "specialisations": null,
+  "curriculum": [],
+  "learning": [],
+  "examMode": null,
+  "careerSupport": [],
+  "deb": {
+    "register": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      {
+        "srNo": "11264",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "4374",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "10765",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      },
+      {
+        "srNo": "8626",
+        "year": "2023-24",
+        "session": "",
+        "mode": "Online (Entitled)"
+      },
+      {
+        "srNo": "1448",
+        "year": "2022-23",
+        "session": "",
+        "mode": "Online (Entitled)"
+      },
+      {
+        "srNo": "3590",
+        "year": "2021-22",
+        "session": "",
+        "mode": "Online (Entitled)"
+      }
+    ],
+    "online2026_27": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "No change. Adding MCA to u.programs would create a new hub and spec URLs: blocked by the content freeze (no new programme pages until 9 Jan 2027) and by the absence of any readable official MCA fact.",
+    "Keep the next.config.js:149 hub 301. The three spec URLs stay 404: they never served content, and a 301 would need an allowlist change for no traffic (2026-10-29 audit already classed them hub-gated, 404).",
+    "No guide. Revisit after 9 Jan 2027 if online.sastra.edu becomes reachable."
+  ]
+}

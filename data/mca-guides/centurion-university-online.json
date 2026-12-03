@@ -1,0 +1,182 @@
+{
+  "id": "centurion-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/centurion-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Centurion's online MCA puts vendor-linked courses inside the degree: AWS Cloud Practitioner, Azure cloud fundamentals, Cisco information security and Red Hat system administration all sit in semester 2. Semester 1 opens with C, Python data analysis and a job readiness course. Semester 3 turns to algorithms, machine learning, deep learning and Tableau, and the last semester pairs a project with Android development in Kotlin.",
+      "sources": [
+        "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+      ]
+    },
+    "structure": {
+      "text": "Every learner follows the same four semesters, with no specialisation tracks. The load is heaviest in the first year.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years (4 semesters)",
+          "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+        },
+        {
+          "label": "Credits by semester",
+          "value": "27, 26, 18 and 12",
+          "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+        },
+        {
+          "label": "Project",
+          "value": "Project in semester 4, with coding assignments and mini-projects along the way",
+          "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+        },
+        {
+          "label": "Assessment",
+          "value": "Two online objective assignments of 15 questions each carry 30% weightage, then a 2-hour proctored term-end exam per subject",
+          "source": "https://cutmonline.in/assessment.html"
+        }
+      ],
+      "sources": [
+        "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Software Engineering",
+          "Programming in C",
+          "Data Analysis and Visualization using Python",
+          "Relational and Distributed Databases",
+          "Customer Experience Design and Programming",
+          "Job Readiness"
+        ],
+        "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Machine Learning using Python",
+          "Cloud Practitioner (AWS)",
+          "Cloud Fundamentals (Azure)",
+          "Java Programming",
+          "Data Structures with Competitive Coding",
+          "Information Security (CISCO)",
+          "System Administrator (RedHat)"
+        ],
+        "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Design and Analysis of Algorithms",
+          "Machine Learning for Predictive Analytics",
+          "Deep Learning for Image Analytics",
+          "Data Analytics using Tableau"
+        ],
+        "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Project",
+          "Android Development with Kotlin"
+        ],
+        "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+      }
+    ],
+    "learning": {
+      "text": "All study runs on the university LMS, with live sessions and recorded videos.",
+      "items": [
+        {
+          "text": "LMS access within a week of provisional registration, and all academic activity on the LMS.",
+          "source": "https://cutmonline.in/online-conduction.html"
+        },
+        {
+          "text": "Live interactive online sessions with faculty, and recorded tutorial videos on demand.",
+          "source": "https://cutmonline.in/online-conduction.html"
+        },
+        {
+          "text": "A Quick Learning Book and curated web resources.",
+          "source": "https://cutmonline.in/online-conduction.html"
+        },
+        {
+          "text": "Online discussion forums, practice assignments and quizzes.",
+          "source": "https://cutmonline.in/online-conduction.html"
+        }
+      ]
+    },
+    "examMode": {
+      "value": "Online term-end exams on a secure proctored platform, in January and July cycles",
+      "source": "https://cutmonline.in/assessment.html"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want AWS, Azure, Cisco and Red Hat courses inside the degree.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want live classes as well as recorded videos to watch later.",
+          "basis": "learning"
+        },
+        {
+          "text": "You want to sit exams online and book your own slot.",
+          "basis": "examMode"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want to specialise. Centurion's MCA follows one curriculum with no tracks.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The MCA page lists career services and names no employers. The AWS, Azure and Red Hat courses in semester 2 suit cloud and systems jobs, and Android with Kotlin in semester 4 suits app development.",
+      "roles": [
+        "Software developer",
+        "Cloud engineer",
+        "Data analyst",
+        "Android developer",
+        "Systems administrator"
+      ],
+      "support": [
+        {
+          "text": "Soft skills training and interview preparation.",
+          "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+        },
+        {
+          "text": "Resume workshops and resume reviews.",
+          "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+        },
+        {
+          "text": "Placement assistance.",
+          "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+        }
+      ],
+      "sources": [
+        "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "How are Centurion online MCA exams held?",
+        "a": "Term-end exams are online on a secure proctored platform, in January and July cycles. You book your own slot, and each subject exam lasts 2 hours.",
+        "source": "https://cutmonline.in/assessment.html"
+      },
+      {
+        "q": "Does the Centurion online MCA have specialisations?",
+        "a": "No. Every learner follows the same four-semester curriculum.",
+        "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+      },
+      {
+        "q": "When do I get access to the Centurion LMS?",
+        "a": "Within a week of provisional registration.",
+        "source": "https://cutmonline.in/online-conduction.html"
+      },
+      {
+        "q": "Is there a project in the Centurion online MCA?",
+        "a": "Yes. Semester 4 has a Project, alongside Android Development with Kotlin.",
+        "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+      }
+    ]
+  }
+}

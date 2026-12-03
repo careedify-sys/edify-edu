@@ -1,0 +1,120 @@
+{
+  "id": "jain-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://onlinejain.com/online-mca",
+  "electivePages": [
+    "https://onlinejain.com/online-mca/computer-science-and-it",
+    "https://onlinejain.com/online-mca/cyber-security-artificial-intelligence",
+    "https://onlinejain.com/online-mca/artificial-intelligence-and-machine-learning",
+    "https://onlinejain.com/online-mca/data-science-and-artificial-intelligence",
+    "https://onlinejain.com/online-mca/generative-and-agentic-ai",
+    "https://onlinejain.com/online-mca/cloud-and-devops"
+  ],
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://onlinejain.com/online-mca (Download Brochure)", "why": "brochure sits behind a lead form; no document URL" }
+  ],
+  "fee": {
+    "printed": "Computer Science and Information Technology: ₹1,30,000 (2 years). Other five electives: ₹1,60,000 each (2 years)",
+    "variants": [
+      "CS-IT: Pay Semesterly ₹32,500; Pay Annually ₹65,000; Pay One-Time ₹1,30,000",
+      "Cyber Security and AI, AI and ML, Data Science and AI, Generative and Agentic AI, Cloud and DevOps: Pay Semesterly ₹40,000; Pay Annually ₹80,000; Pay One-Time ₹1,60,000",
+      "Additional fees (India): ₹2,500 one-time registration + ₹3,000 per year examination fee",
+      "Additional fees (SAARC): ₹11,250 one-time registration + ₹3,750 per year; International: $150 + $50 per year",
+      "EMI: 'Start your online MCA at just ₹5,667 per month' (CS-IT page)",
+      "Optional LinkedIn Learning add-on ₹1,200/year, separate from the programme fee"
+    ],
+    "source": "https://onlinejain.com/online-mca/computer-science-and-it ; https://onlinejain.com/online-mca/cloud-and-devops",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:420 programFees.mca { fee: 130000, feeMax: 160000 }; :511 MCA.fees '₹1.3L' (renders 'From ₹1.3L')",
+    "verdict": "MATCH",
+    "note": "MAJOR: note only, no change"
+  },
+  "duration": { "value": "2 years", "max": null, "source": "https://onlinejain.com/online-mca", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Pass in a bachelor's programme of minimum three years in any stream from a UGC-recognised university, with a minimum aggregate of 50% or equivalent grade; 5% relaxation for SC/ST; final-semester students may apply.",
+    "mathsRequired": false,
+    "minPercent": 50,
+    "reservedPercent": 45,
+    "reservedNote": "printed as 'A relaxation of 5% shall be given to SC/ST candidates'",
+    "source": "https://onlinejain.com/online-mca/computer-science-and-it (same text on all six elective pages)",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": [
+      "Computer Science and Information Technology",
+      "Cyber Security and Artificial Intelligence",
+      "Artificial Intelligence and Machine Learning",
+      "Data Science and Artificial Intelligence",
+      "Generative and Agentic AI",
+      "Cloud and DevOps"
+    ],
+    "general": false,
+    "source": "https://onlinejain.com/online-mca",
+    "accessed": "2026-12-03"
+  },
+  "structure": { "semesters": 4, "credits": null, "project": "Semester 4 'Project' on every elective", "internship": "NOT PUBLISHED (decision: drop the line)", "source": "https://onlinejain.com/online-mca/computer-science-and-it" },
+  "curriculum": [
+    { "semester": 1, "track": "all electives", "subjects": ["Data Structures and Algorithms", "Python Programming", "Artificial Intelligence", "Mathematical Foundation for Computer Applications", "Operating System", "International Business", "Data Structures and Algorithms Lab", "Python Programming Lab"], "source": "https://onlinejain.com/online-mca/computer-science-and-it", "accessed": "2026-12-03" },
+    { "semester": 2, "track": "Computer Science and Information Technology", "subjects": ["Object Oriented Programming using Java", "Database Technologies", "Machine Learning", "Essentials of Cloud Computing OR Essentials of Cyber Security", "Probability and Statistics", "Object Oriented Programming using Java Lab", "Database Technologies Lab", "Machine Learning Lab"], "source": "https://onlinejain.com/online-mca/computer-science-and-it", "accessed": "2026-12-03" },
+    { "semester": 3, "track": "Computer Science and Information Technology", "subjects": ["NoSQL Databases", "Design and Analysis of Algorithms", "Web Technologies", "Data Science or Data Visualisation", "Computer Vision", "Software Engineering", "Design and Analysis of Algorithms Lab", "Computer Vision Lab"], "source": "https://onlinejain.com/online-mca/computer-science-and-it", "accessed": "2026-12-03" },
+    { "semester": 4, "track": "Computer Science and Information Technology", "subjects": ["Professional Ethics and Values OR IT Governance and Ethics", "Natural Language Processing OR Software Quality Assurance and Testing", "Software Project Management OR Essentials of Blockchain", "Project", "Strategic Leadership in IT"], "source": "https://onlinejain.com/online-mca/computer-science-and-it", "accessed": "2026-12-03" },
+    { "semester": 2, "track": "Cyber Security and Artificial Intelligence", "subjects": ["Object Oriented Programming using Java", "Database Technologies", "Machine Learning", "Ethical Hacking OR Network Security", "Probability and Statistics", "Object Oriented Programming using Java Lab", "Database Technologies Lab", "Machine Learning Lab"], "source": "https://onlinejain.com/online-mca/cyber-security-artificial-intelligence", "accessed": "2026-12-03" },
+    { "semester": 3, "track": "Cyber Security and Artificial Intelligence", "subjects": ["Cyber Forensics", "Modern Cryptography", "Intelligent Cyber Defense Systems", "Secure Software Development OR Web Application Security", "Computer Vision", "Penetration Testing and Intelligent Attack Simulation", "Modern Cryptography Lab", "Computer Vision Lab"], "source": "https://onlinejain.com/online-mca/cyber-security-artificial-intelligence", "accessed": "2026-12-03" },
+    { "semester": 4, "track": "Cyber Security and Artificial Intelligence", "subjects": ["Professional Ethics and Values OR IT Governance and Ethics", "IoT Security OR Machine Learning for Cyber Security", "Cyber Threat Intelligence using AI OR Security Operation Centre Management", "Project", "Strategic Leadership in IT"], "source": "https://onlinejain.com/online-mca/cyber-security-artificial-intelligence", "accessed": "2026-12-03" },
+    { "semester": 2, "track": "Artificial Intelligence and Machine Learning", "subjects": ["Object Oriented Programming using Java", "Database Technologies", "Machine Learning", "Advanced Probability and Statistics OR Computer Vision", "Cloud Computing Foundations", "Object Oriented Programming using Java Lab", "Database Technologies Lab", "Machine Learning Lab"], "source": "https://onlinejain.com/online-mca/artificial-intelligence-and-machine-learning", "accessed": "2026-12-03" },
+    { "semester": 3, "track": "Artificial Intelligence and Machine Learning", "subjects": ["Deep Learning", "Predictive Analytics and Data Visualisation", "Natural Language Processing", "Internet of Things OR Big Data Analytics", "Time Series Analysis and Forecasting", "Large Language Model Development", "Deep Learning Lab", "Natural Language Processing Lab"], "source": "https://onlinejain.com/online-mca/artificial-intelligence-and-machine-learning", "accessed": "2026-12-03" },
+    { "semester": 4, "track": "Artificial Intelligence and Machine Learning", "subjects": ["Professional Ethics and Values OR IT Governance and Ethics", "Digital Image Processing OR Biometrics", "MLOps OR Reinforcement Machine Learning", "Project", "Strategic Leadership in IT"], "source": "https://onlinejain.com/online-mca/artificial-intelligence-and-machine-learning", "accessed": "2026-12-03" },
+    { "semester": 2, "track": "Data Science and Artificial Intelligence", "subjects": ["Object Oriented Programming using Java", "Database Technologies", "Machine Learning", "Foundations of Data Science or Foundations of Data Analytics", "Probability and Statistics", "Object Oriented Programming using Java Lab", "Database Technologies Lab", "Machine Learning Lab"], "source": "https://onlinejain.com/online-mca/data-science-and-artificial-intelligence", "accessed": "2026-12-03" },
+    { "semester": 3, "track": "Data Science and Artificial Intelligence", "subjects": ["Deep Learning", "Predictive Analytics", "Natural Language Processing", "Big Data Analytics with Hadoop OR Blockchain Technologies", "Data Visualisation", "Software Engineering", "Natural Language Processing Lab", "Predictive Analytics Lab"], "source": "https://onlinejain.com/online-mca/data-science-and-artificial-intelligence", "accessed": "2026-12-03" },
+    { "semester": 4, "track": "Data Science and Artificial Intelligence", "subjects": ["Professional Ethics and Values OR IT Governance and Ethics", "AI Systems and Intelligent Applications OR Applied Machine Learning", "Edge AI and IoT Analytics OR Advanced Reinforcement Learning", "Project", "Strategic Leadership in IT"], "source": "https://onlinejain.com/online-mca/data-science-and-artificial-intelligence", "accessed": "2026-12-03" },
+    { "semester": 2, "track": "Generative and Agentic AI", "subjects": ["Object Oriented Programming using Java", "Database Technologies", "Machine Learning", "Advanced Probability and Statistics OR Foundations of Intelligent Agents", "Low-Code/No-Code Application Development", "Object Oriented Programming using Java Lab", "Database Technologies Lab", "Machine Learning Lab"], "source": "https://onlinejain.com/online-mca/generative-and-agentic-ai", "accessed": "2026-12-03" },
+    { "semester": 3, "track": "Generative and Agentic AI", "subjects": ["Multimodal AI", "Retrieval Augmented Generation for Intelligent Applications", "Natural Language Processing", "AI Agents with LangChain and LangGraph OR AI Workflow Automation", "Agentic AI and Autonomous System", "Large Language Models and Transformer Architectures", "Multimodal AI Lab", "Natural Language Processing Lab"], "source": "https://onlinejain.com/online-mca/generative-and-agentic-ai", "accessed": "2026-12-03" },
+    { "semester": 4, "track": "Generative and Agentic AI", "subjects": ["Professional Ethics and Values OR IT Governance and Ethics", "Fine-Tuning and Optimization OR AI Guardrails and Traceability", "Knowledge Graphs and Semantic AI OR Explainable AI", "Project", "Strategic Leadership in IT"], "source": "https://onlinejain.com/online-mca/generative-and-agentic-ai", "accessed": "2026-12-03" },
+    { "semester": 2, "track": "Cloud and DevOps", "subjects": ["Object Oriented Programming using Java", "Database Technologies", "Machine Learning", "Cloud Web Services OR Cloud Computing and Virtualization", "Probability and Statistics", "Object Oriented Programming using Java Lab", "Database Technologies Lab", "Machine Learning Lab"], "source": "https://onlinejain.com/online-mca/cloud-and-devops", "accessed": "2026-12-03" },
+    { "semester": 3, "track": "Cloud and DevOps", "subjects": ["Advanced Cloud Web Services", "Cloud Analytics", "Machine Learning in Cloud Computing", "Programming for Cloud Platform OR Datacenter Virtualization", "Google Cloud Platform Essentials", "Microsoft Azure Essentials", "Advanced Cloud Web Services Lab", "Machine Learning in Cloud Computing Lab"], "source": "https://onlinejain.com/online-mca/cloud-and-devops", "accessed": "2026-12-03" },
+    { "semester": 4, "track": "Cloud and DevOps", "subjects": ["Professional Ethics and Values OR IT Governance and Ethics", "DevOps OR Containers and Microservices", "Cloud Security and Compliance OR OpenStack in Cloud Computing", "Project", "Strategic Leadership in IT"], "source": "https://onlinejain.com/online-mca/cloud-and-devops", "accessed": "2026-12-03" }
+  ],
+  "learning": [
+    { "item": "Live + Recorded Classes; weekend live classes", "source": "https://onlinejain.com/online-mca" },
+    { "item": "Personalised 1:1 mentorship and a dedicated batch owner", "source": "https://onlinejain.com/online-mca/computer-science-and-it" },
+    { "item": "Interactive discussion forums; domain-based learner clubs", "source": "https://onlinejain.com/online-mca/computer-science-and-it" },
+    { "item": "JO, an AI learning companion", "source": "https://onlinejain.com/online-mca/computer-science-and-it" },
+    { "item": "Optional LinkedIn Learning add-on at ₹1,200/year", "source": "https://onlinejain.com/online-mca/computer-science-and-it" },
+    { "item": "Curriculum mapped to outside certifications (OpenEDG, AWS, Microsoft, Google and others); the university does not offer them and the student pays registration", "source": "https://onlinejain.com/online-mca/computer-science-and-it" }
+  ],
+  "examMode": { "value": null, "note": "NOT PUBLISHED. Only 'Flexible Assessments & Examinations' is printed.", "source": "https://onlinejain.com/online-mca/computer-science-and-it", "accessed": "2026-12-03" },
+  "careerSupport": [
+    { "item": "Career readiness: resume building, LinkedIn profile optimisation, interview preparation, soft skills, professional communication, job-search guidance", "source": "https://onlinejain.com/online-mca/computer-science-and-it" }
+  ],
+  "notRecorded": ["'₹8-25 LPA Target salary range' (salary figures are not recorded)", "Mentor names and employers on elective pages"],
+  "deb": {
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      { "sr": "12439", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "11637", "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "3176", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "952", "year": "2025-26", "session": "", "mode": "Open and Distance Learning (ODL)", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Listed as JAIN(Deemed-to- be University), Karnataka"
+  },
+  "naac": "not checked (portal claims NAAC A++)",
+  "conflictsWithOurSite": [
+    { "field": "specs", "siteNow": "lib/data.ts:501 AIML, Cybersecurity, Data Science, IoT, Full Stack Development, Cloud Computing, General, Blockchain Technology", "official": "CS-IT; Cyber Security and AI; AIML; Data Science and AI; Generative and Agentic AI; Cloud and DevOps", "source": "https://onlinejain.com/online-mca" },
+    { "field": "eligibility", "siteNow": "no MCA eligibility on MCA pages (no programDetails.MCA.eligibility; profile programmes.MCA.eligibility null)", "official": "any-stream 3-year bachelor's, 50% aggregate, 5% SC/ST relaxation", "source": "https://onlinejain.com/online-mca/computer-science-and-it" },
+    { "field": "examMode", "siteNow": "lib/data.ts:453 'Online' (top-level)", "official": "NOT PUBLISHED (decision: drop the line)", "source": "https://onlinejain.com/online-mca/computer-science-and-it" },
+    { "field": "topCompanies/internshipType", "siteNow": "lib/data.ts:515-516", "official": "NOT PUBLISHED (decision: drop the lines)", "source": "https://onlinejain.com/online-mca" }
+  ],
+  "questions": [],
+  "decisions": [
+    "Fee (MAJOR): our ₹1,30,000 to ₹1,60,000 matches the portal. Note only",
+    "Specs (R4 applies to majors): remove Internet of Things (IoT), Full Stack Development, Blockchain Technology; rename-map Cybersecurity -> Cyber Security and Artificial Intelligence, Data Science -> Data Science and Artificial Intelligence, Cloud Computing -> Cloud and DevOps only through the existing spec-redirect mechanism (no new URLs); CS-IT and Generative and Agentic AI shown as guide text only",
+    "General: JAIN prints no General track (every learner picks one of six electives). R4 says remove. The standing 'keep General' memory rule protects real General tracks; flag to FIX-LOG when removing",
+    "Eligibility: print JAIN's own rule (any stream, 50%, SC/ST relaxation 5%)",
+    "Exam mode NOT PUBLISHED: drop 'Online' on MCA pages (same as BCA R1)",
+    "Guide-ready: yes"
+  ]
+}

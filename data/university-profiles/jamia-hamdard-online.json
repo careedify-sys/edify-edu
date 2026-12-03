@@ -214,11 +214,6 @@
           "source": "https://www.jamiahamdardonline.ac.in/programs"
         },
         {
-          "claim": "The portal's eligibility page says bridge courses apply for learners from non-IT backgrounds.",
-          "excerpt": "Bridge courses applicable for non-IT backgrounds.",
-          "source": "https://www.jamiahamdardonline.ac.in/eligibility-criteria"
-        },
-        {
           "claim": "The CDOE exam portal page directs learners to Chrome on Android or the Qurio application on Windows or Mac; it does not say which programmes this covers.",
           "excerpt": "Download and install the Qurio application for your Windows desktop or laptop computer.",
           "source": "https://www.jamiahamdardonline.ac.in/exam-portal"
@@ -226,8 +221,8 @@
       ],
       "curriculum": [],
       "eligibility": {
-        "value": "Bachelor's degree (B.Tech, BCA, B.Sc) with Mathematics at 10+2 or graduation level, at least 50% marks; bridge courses for non-IT backgrounds",
-        "source": "https://www.jamiahamdardonline.ac.in/eligibility-criteria"
+        "value": null,
+        "source": null
       },
       "duration": {
         "value": "Four semesters (programme code 667)",
@@ -238,7 +233,7 @@
         "source": "https://www.jamiahamdardonline.ac.in/exam-portal"
       },
       "careerSupport": [],
-      "copy": "Jamia Hamdard's CDOE programmes page lists an online-mode MCA among its UGC-DEB approved programmes. Its eligibility page says learners from non-IT backgrounds take bridge courses. For exams, the portal points learners to Chrome on Android or the Qurio application on Windows or Mac."
+      "copy": "Jamia Hamdard's CDOE programmes page lists an online-mode MCA among its UGC-DEB approved programmes. For exams, the portal points learners to Chrome on Android or the Qurio application on Windows or Mac."
     },
     "BBA": {
       "pageUrl": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",

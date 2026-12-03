@@ -1,0 +1,252 @@
+{
+  "id": "manipal-university-jaipur-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/manipal-university-jaipur-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "MUJ's online MCA has seven specialisations, and two of them go well past the usual list: Generative AI & Agentic Systems, and Business Analysis, ERP & Digital Transformation. Each one adds four electives, spread across semesters 2, 3 and 4. Semester 1 opens with computer and maths fundamentals, which helps if your degree is not in computing.",
+      "sources": [
+        "https://www.onlinemanipal.com/online-mca-degree-muj"
+      ]
+    },
+    "structure": {
+      "text": "The programme carries 85 credits over four semesters. Semester 4 holds a real-world capstone project beside mobile application development and the last elective.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "24 months, 4 semesters",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+        },
+        {
+          "label": "Credits",
+          "value": "85",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "4 years",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+        },
+        {
+          "label": "Project",
+          "value": "Project Work in semester 4",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+        },
+        {
+          "label": "Study time",
+          "value": "15 to 20 hours a week",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+        }
+      ],
+      "sources": [
+        "https://www.onlinemanipal.com/online-mca-degree-muj"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Fundamentals of Computers and IT",
+          "Fundamentals of Mathematics",
+          "Discrete Mathematics and Graph Theory",
+          "Python Programming",
+          "Programming and Problem Solving in C",
+          "Relational Database Management System",
+          "Data Visualisation",
+          "Relational Database Management Systems - Lab",
+          "Programming and Problem Solving in C - Lab",
+          "Python Programming - Lab"
+        ],
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Computer Networks and Protocols",
+          "Object Oriented Programming using Java",
+          "Operating System",
+          "Data Structure and Algorithms",
+          "Computer Architecture",
+          "Object Oriented Programming using Java - Lab",
+          "Data Structure and Algorithms - Lab",
+          "Elective-I"
+        ],
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Unix and Shell Programming",
+          "Web Technology",
+          "Software Engineering and Project Management",
+          "Unix and Shell Programming - Lab",
+          "Web Technology - Lab",
+          "Elective-II",
+          "Elective-III"
+        ],
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Mobile Application Development",
+          "Project Work",
+          "Elective-IV"
+        ],
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      }
+    ],
+    "learning": {
+      "text": "Study is fully online, with a virtual lab for programming work.",
+      "items": [
+        {
+          "text": "An advanced virtual programming lab and e-libraries.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+        },
+        {
+          "text": "Industry expert sessions.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+        },
+        {
+          "text": "Dedicated course mentors and round-the-clock student support.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+        },
+        {
+          "text": "Optional paid Coursera programmes and a Microsoft badge for learners in India.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+        }
+      ],
+      "sources": [
+        "https://www.onlinemanipal.com/online-mca-degree-muj"
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "AI & Data Science",
+        "text": "Artificial Intelligence in semester 2; Categorical Data Analysis and Generalized Linear Models and Deep Learning and Text Mining in semester 3; Applied Data Analytics in semester 4.",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      },
+      {
+        "name": "Generative AI & Agentic Systems",
+        "text": "Foundations of Generative AI in semester 2; Large Language Models and Prompt Engineering and Retrieval-Augmented Generation and Agentic Systems in semester 3; Applied Generative AI: Deployment, Evaluation and Governance in semester 4.",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      },
+      {
+        "name": "Cloud Computing",
+        "text": "Fundamentals of Cloud Computing in semester 2; Cloud Architecture and Services and Google Cloud Essentials in semester 3; Cloud Application Development in semester 4.",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      },
+      {
+        "name": "Cyber Security",
+        "specSlug": "cybersecurity",
+        "text": "Cybersecurity Essentials in semester 2; Cyber Law and Ethics and Ethical Hacking in semester 3; Cryptography and Network Security in semester 4.",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      },
+      {
+        "name": "Artificial Intelligence & Machine Learning",
+        "specSlug": "artificial-intelligence-machine-learning",
+        "text": "Fundamentals of Artificial Intelligence and Problem Solving in semester 2; Introduction to Machine Learning and Fundamentals of Unsupervised Learning in semester 3; AI in Project Management in semester 4.",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      },
+      {
+        "name": "Next-Gen Technologies & Digital Intelligence",
+        "specSlug": "comprehensive-emerging-technologies",
+        "text": "IoT & Smart Connected Systems in semester 2; Data Mining and Advanced Analytics and Blockchain & Decentralized Technologies in semester 3; Big Data Analytics and Business Intelligence in semester 4.",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      },
+      {
+        "name": "Business Analysis, ERP & Digital Transformation",
+        "text": "Business Analysis & Requirements Engineering in semester 2; ERP Systems & Enterprise Applications and Business Process Management, Automation & Process Mining in semester 3; Digital Transformation & Enterprise Systems Integration in semester 4.",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      }
+    ],
+    "examMode": {
+      "value": "Computer-based, online proctored term-end exams on a Windows computer with Chrome and Safe Exam Browser",
+      "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+    },
+    "eligibility": {
+      "text": "A 10+2+3 bachelor's degree in Computer Applications, Computer Science or IT, or an AIU equivalent, with at least 50% aggregate (45% for reserved categories). Graduates of other streams such as science, business, arts or commerce can apply, but they take a compulsory bridge course in computer and IT fundamentals in semester 1. Without mathematics at 10+2 or in your bachelor's, you also take a compulsory maths bridge course.",
+      "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your degree is in commerce or arts. MUJ accepts other streams with bridge courses in computing and maths.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want to specialise in generative AI or agentic systems.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You can set aside 15 to 20 hours a week.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "Your only device is a Mac, iPad or phone. Exams run in Safe Exam Browser on a Windows computer.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You want an exam hall rather than your own screen. MUJ's term-end exams are computer-based and proctored online.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "MUJ has seven specialisations, so the one you pick shapes the job. Cloud Computing and Cyber Security are technical tracks, while Business Analysis, ERP & Digital Transformation suits analyst work.",
+      "roles": [
+        "Software developer",
+        "Data scientist",
+        "Cloud engineer",
+        "Cybersecurity analyst",
+        "Business analyst",
+        "AI engineer"
+      ],
+      "support": [
+        {
+          "text": "Live industry interaction sessions.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+        },
+        {
+          "text": "Recorded modules on communication, resume writing and professional etiquette.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+        },
+        {
+          "text": "An AI-powered placement portal with unlimited mock interviews.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+        },
+        {
+          "text": "Placement drives and job fairs.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+        }
+      ],
+      "sources": [
+        "https://www.onlinemanipal.com/online-mca-degree-muj"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can a B.Com or B.A. graduate join the MUJ online MCA?",
+        "a": "Yes. You take a compulsory bridge course in computer and IT fundamentals in semester 1. Without maths at 10+2 or in your degree, you also take a maths bridge course.",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      },
+      {
+        "q": "What is the minimum percentage for the MUJ online MCA?",
+        "a": "At least 50% aggregate in your bachelor's degree, or 45% for reserved categories.",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      },
+      {
+        "q": "Can I take MUJ online MCA exams on a Mac?",
+        "a": "The university asks for a Windows desktop or laptop with Chrome and Safe Exam Browser for its computer-based term-end exams.",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      },
+      {
+        "q": "When do specialisation subjects start in the MUJ online MCA?",
+        "a": "In semester 2, with one elective. Two more follow in semester 3 and the last in semester 4.",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-muj"
+      }
+    ]
+  }
+}

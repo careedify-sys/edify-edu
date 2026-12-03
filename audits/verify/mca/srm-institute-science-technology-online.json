@@ -1,0 +1,79 @@
+{
+  "id": "srm-institute-science-technology-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://degrees.srmonline.in/online-mca-srm",
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://degrees.srmonline.in/online-mca-srm (WebFetch)", "why": "HTTP 403 to WebFetch; same page read via scraping-env polite_get (robots obeyed, HTTP 200)" },
+    { "url": "Download Brochure / Download Curriculum", "why": "lead form, not opened" }
+  ],
+  "fee": {
+    "printed": "The Course Fee is ₹ 1,50,000 + GST (Full Fee Payment Plan)",
+    "variants": [
+      "Semester-wise Fee Plan: Semester 1-4 ₹40,000 each; 'Total Fee (on semester-wise payment): ₹ 1,60,000'",
+      "Note: Examination Fee is not included in the Program Fee",
+      "Note: Zero Cost EMI available with upfront fee payment; marketing line EMI starting at ₹ 5,882/month",
+      "Online Career Service Track priced separately: ₹4,500-₹6,000 + GST"
+    ],
+    "source": "https://degrees.srmonline.in/online-mca-srm",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:7566 MCA.fees '₹1.5L'",
+    "verdict": "DIFFERS (omits + GST, exam fee and semester-wise ₹1,60,000)",
+    "note": "MAJOR: note only, no change proposed"
+  },
+  "duration": { "value": "2 years, 4 semesters", "max": null, "source": "https://degrees.srmonline.in/online-mca-srm", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Passed any graduation degree (e.g. B.E./B.Tech./B.Sc./B.Com./B.A./B.Voc./BCA) preferably with Mathematics/Statistics at 10+2 or graduation level; at least 50% marks in the qualifying examination; learners without a mathematics background must complete a bridge course. 10th and 12th from NIOS accepted.",
+    "mathsRequired": "preferred; bridge course otherwise",
+    "minPercent": 50,
+    "relaxation": null,
+    "source": "https://degrees.srmonline.in/online-mca-srm",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:7536 'Graduation with minimum 50% aggregate marks from recognized university' (top-level fallback)",
+    "verdict": "DIFFERS"
+  },
+  "specialisations": { "list": ["General Computer Applications", "Generative AI", "Cyber Security and Forensics"], "general": true, "source": "https://degrees.srmonline.in/online-mca-srm", "accessed": "2026-12-03", "siteNow": "lib/data.ts:7565 ['General','Generative AI']", "missingOnSite": ["Cyber Security and Forensics"], "notOffered": [] },
+  "structure": { "semesters": 4, "credits": null, "project": "Semester 3 Mini Project; Semester 4 Capstone Project", "internship": "NOT PUBLISHED", "note": "Page says the curriculum is indicative and subject to updates", "source": "https://degrees.srmonline.in/online-mca-srm" },
+  "curriculum": [
+    { "semester": 1, "track": "core", "subjects": ["Object-Oriented Programming in Java", "Operating Systems", "Database Technology", "Software Engineering", "Advanced Database Technology Lab", "Java Programming Lab", "Career Advancement - I"] },
+    { "semester": 2, "track": "core", "subjects": ["Programming using Python", "Computer Communication", "Modern Optimization Techniques", "Data Analysis Using R", "Python Programming Lab", "Career Advancement - II"] },
+    { "semester": 3, "track": "core", "subjects": ["Design and Analysis of Algorithms", "OOPS Virtual Lab", "Mini Project", "Career Advancement - III"] },
+    { "semester": 4, "track": "core", "subjects": ["Capstone Project"] },
+    { "semester": 2, "track": "General Computer Applications", "subjects": ["Android Application Development"] },
+    { "semester": 2, "track": "Generative AI", "subjects": ["Fundamentals of Generative AI"] },
+    { "semester": 2, "track": "Cyber Security and Forensics", "subjects": ["Cyber Security"] },
+    { "semester": 3, "track": "General Computer Applications", "subjects": ["Artificial Intelligence", "Cloud Computing and Virtualization", "Software Project Management", "Data Warehouse and Data Mining"] },
+    { "semester": 3, "track": "Generative AI", "subjects": ["Generative AI & Large Language Models", "Building Conversational AI for Human Resources", "Advanced Techniques in Generative AI", "Adaptive AI in Data Analytics and Predictive Modeling"] },
+    { "semester": 3, "track": "Cyber Security and Forensics", "subjects": ["Cyber Laws and Ethics", "Cyber Forensics", "Cyber Security Governance, Risk and Compliance", "Cyber Law and Security"] }
+  ],
+  "curriculumSource": "https://degrees.srmonline.in/online-mca-srm",
+  "learning": [
+    { "item": "Live sessions with experts on weekends; pre-recorded lectures on weekdays", "source": "https://degrees.srmonline.in/online-mca-srm" },
+    { "item": "Doubt clarification and practice on live datasets with a mentor on weekends", "source": "https://degrees.srmonline.in/online-mca-srm" },
+    { "item": "Taught by SRMIST faculty and industry professionals (as stated by the university)", "source": "https://degrees.srmonline.in/online-mca-srm" }
+  ],
+  "examMode": { "value": null, "status": "NOT PUBLISHED", "note": "No programme statement; drop 'Online' on MCA pages", "source": "https://degrees.srmonline.in/online-mca-srm" },
+  "careerSupport": [
+    { "item": "Online Career Service Track (OCST): up to 3 core job interview opportunities with review and feedback; assessments; employability skills training", "source": "https://degrees.srmonline.in/online-mca-srm" },
+    { "item": "Placement is supported but not guaranteed; backlogs must be cleared; OCST is priced separately; non-opt-in learners get one virtual job fair if academically eligible", "source": "https://degrees.srmonline.in/online-mca-srm" }
+  ],
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 10833, "year": "2026-27", "session": "July", "mode": "Online(OL)", "program": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 11974, "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "program": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 1010, "year": "2025-26", "session": "", "mode": "Online(OL)", "program": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": { "status": "not checked" },
+  "guideReady": true,
+  "decisions": [
+    "Fee (MAJOR): note only; FIX-LOG difference note.",
+    "Eligibility: add MCA-specific printed rule.",
+    "Specs: keep General and Generative AI; Cyber Security and Forensics as guide text only.",
+    "Exam mode: drop. Internship and topCompanies: drop."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "guru-nanak-dev-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://gndu-online.in/online-mca-degree-program",
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://gndu-online.in/online-mca-degree-program (Prospectus / eProspectus buttons)", "why": "links are '#' anchors; no document URL" }
+  ],
+  "fee": {
+    "printed": null,
+    "variants": ["Payment block lists 'Annual & Full Payment', 'Easy EMI Options', 'Student Loan Available' with no amounts"],
+    "total": null,
+    "source": "https://gndu-online.in/online-mca-degree-program",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:6486 MCA.fees 'Not published'; content JSON says fee not published",
+    "verdict": "MATCH (no figure on either side)"
+  },
+  "duration": { "value": "2 years (4 semesters)", "max": null, "source": "https://gndu-online.in/online-mca-degree-program", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Indian students: BBA / B.Com / B.Sc. (Regular/Hons.) Economics, or graduate in any stream with Mathematics / Statistics / Computer Sciences / Applications / IT / Computer Maintenance / Quantitative Techniques as an elective subject, with 50% (45% SC/ST) in aggregate; OR bachelor's in any stream with 50% (45% SC/ST) and Mathematics as an elective at +2 level. Foreign students: 15 years of formal schooling.",
+    "mathsRequired": true,
+    "minPercent": 50,
+    "reservedPercent": 45,
+    "source": "https://gndu-online.in/online-mca-degree-program",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": { "list": [], "general": true, "source": "https://gndu-online.in/online-mca-degree-program", "accessed": "2026-12-03" },
+  "structure": { "semesters": 4, "credits": 96, "project": "Semester 4: Major Project/Industrial Training/Dissertation", "internship": "Industrial Training is one of the semester-4 options", "assessment": "Internal Assessment 30% (assignments, quizzes, project work); End-Term Exams 70%", "source": "https://gndu-online.in/online-mca-degree-program" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["System Software", "Design And Analysis Of Algorithms", "System Simulation", "Design of Programming Languages", "Programming Laboratory - I", "Secure Software Development"], "source": "https://gndu-online.in/online-mca-degree-program", "accessed": "2026-12-03" },
+    { "semester": 2, "subjects": ["Open Source Software", "Distributed Systems", "Web Technologies", "Microprocessor & It's Applications", "Programming Laboratory - II", "Information Systems and Security"], "source": "https://gndu-online.in/online-mca-degree-program", "accessed": "2026-12-03" },
+    { "semester": 3, "subjects": ["Advanced Software Engineering", "Soft Computing", "Data Warehousing and Data Mining", "Advanced Computer Architecture", "Programming Laboratory - III", "Cloud Native Application development"], "source": "https://gndu-online.in/online-mca-degree-program", "accessed": "2026-12-03" },
+    { "semester": 4, "subjects": ["Major Project/Industrial Training/Dissertation"], "source": "https://gndu-online.in/online-mca-degree-program", "accessed": "2026-12-03" }
+  ],
+  "learning": [
+    { "item": "eVo LMS: live video classes with faculty", "source": "https://gndu-online.in/online-mca-degree-program" },
+    { "item": "Recorded lectures, on demand", "source": "https://gndu-online.in/online-mca-degree-program" },
+    { "item": "Digital study material: e-books, notes, PDFs", "source": "https://gndu-online.in/online-mca-degree-program" },
+    { "item": "Discussion forums for peer learning and doubt-clearing", "source": "https://gndu-online.in/online-mca-degree-program" },
+    { "item": "Progress tracking reports", "source": "https://gndu-online.in/online-mca-degree-program" }
+  ],
+  "examMode": { "value": "End-term exams are AI-proctored online examinations (eVeritas, from home); internal assessment 30%, end-term 70%", "source": "https://gndu-online.in/online-mca-degree-program", "accessed": "2026-12-03" },
+  "careerSupport": [],
+  "careerRoles": { "value": "Software developer, system analyst, IT manager, IT consultant (as stated by the university)", "source": "https://gndu-online.in/online-mca-degree-program" },
+  "notRecorded": ["'85% Placement Rate', '9.5K+ Active Students', '200+ Expert Faculty' counters (placement % and marketing counters are not recorded)"],
+  "deb": {
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      { "sr": "11374", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "11756", "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "3433", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "1635", "year": "2025-26", "session": "", "mode": "Open and Distance Learning (ODL)", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true
+  },
+  "naac": "not checked (portal claims NAAC A++)",
+  "conflictsWithOurSite": [
+    { "field": "eligibility", "siteNow": "content JSON FAQ 'bachelor's degree with mathematics or computer science at 10+2 or graduation'; lib/data.ts:6466 'Graduation with 50% marks' (top-level, MBA-style)", "official": "two routes, both with a Maths/CS-type subject and 50% (45% SC/ST)", "source": "https://gndu-online.in/online-mca-degree-program" },
+    { "field": "topCompanies/internshipType", "siteNow": "lib/data.ts:6490-6491", "official": "No employers named; semester 4 is Major Project/Industrial Training/Dissertation", "source": "https://gndu-online.in/online-mca-degree-program" }
+  ],
+  "questions": [],
+  "decisions": [
+    "Fee NOT PUBLISHED: keep 'Not published' and the counsellor line",
+    "Exam mode FOUND (AI-proctored online): keep 'Online'",
+    "Employer list NOT PUBLISHED: drop; internship line becomes the official semester-4 wording",
+    "Guide-ready: yes"
+  ]
+}

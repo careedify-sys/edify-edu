@@ -10,8 +10,12 @@
 //   [IoE] · [AACSB] · [NIRF rank] · [NAAC grade] · [WES] · [QS Ranked] · [extra]
 
 import { NIRF_EDITION_YEAR } from './constants'
+import { profileOnlyMcaModeGated } from './seo/meta-deb-sentence'
+import { programmeModeBasis } from './seo/deb-basis'
 
 export interface HighlightInput {
+  id?: string
+  programs?: readonly string[]
   nirf?: number
   nirfMgt?: number
   naac?: string
@@ -49,6 +53,13 @@ export function buildHighlight(u: HighlightInput, prefer: RankPreference = 'auto
   // A newly added university can have no rank, no grade and no international
   // tag yet. Fall back to the one thing every record here does have, rather
   // than rendering an empty highlight on the card.
+  // MCA final pre-merge QA R2-F1 (2026-12-03): a university whose only programme
+  // is a mode-gated MCA (Sri Siddhartha) has no UGC-DEB register row behind
+  // "entitled", so the card prints the gate's own badge instead.
+  if (parts.length === 0 && u.id && u.programs && profileOnlyMcaModeGated({ id: u.id, programs: u.programs })) {
+    const b = programmeModeBasis(u.id, 'MCA')!
+    return `${b.badge} ${b.badgeSub}`
+  }
   if (parts.length === 0) return 'UGC-DEB entitled'
 
   return parts.join(' · ')

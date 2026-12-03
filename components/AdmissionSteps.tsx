@@ -29,10 +29,10 @@ export default function AdmissionSteps({ program, eligibility, noPaymentModes, d
   const steps = (noPaymentModes
     ? STEPS.map(s => (s.label === 'Pay Fees' ? { ...s, desc: 'Pay the fee as listed by the university' } : s))
     : STEPS)
-    // BCA (P0, 2 Dec 2026): "live sessions start within 7 days" has no source.
-    .map(s => ((deliveryUnconfirmed || sourcedOnly) && s.label === 'Attend Class' ? { ...s, desc: 'Confirm the start date and study mode with the university' } : s))
+    // BCA (P0, 2 Dec 2026), MCA (P0, 3 Dec 2026): "live sessions start within 7 days" has no source.
+    .map(s => ((deliveryUnconfirmed || sourcedOnly || program === 'MCA') && s.label === 'Attend Class' ? { ...s, desc: 'Confirm the start date and study mode with the university' } : s))
     // BCA fact fixes E (2 Dec 2026): no source lists the documents or a two-minute check.
-    .map(s => (sourcedOnly && s.label === 'Verify Docs' ? { ...s, desc: 'Documents as the university lists them' } : s))
+    .map(s => ((sourcedOnly || program === 'MCA') && s.label === 'Verify Docs' ? { ...s, desc: 'Documents as the university lists them' } : s))
   return (
     <section className="rounded-xl border border-slate-200 bg-white p-6">
       <h2 className="text-lg font-bold text-navy mb-5" style={{ color: '#0B1533' }}>Admission Process</h2>
@@ -59,7 +59,7 @@ export default function AdmissionSteps({ program, eligibility, noPaymentModes, d
         ))}
       </div>
       <p className="text-xs text-slate-400 mt-4 text-center">
-        {sourcedOnly ? 'Confirm the admission route, including any entrance test, with the university.' : 'No entrance exam required for most programs.'}{elig ? ` Eligibility: ${elig}${/[.)]$/.test(elig) ? '' : '.'}` : ''}
+        {sourcedOnly || program === 'MCA' ? 'Confirm the admission route, including any entrance test, with the university.' : 'No entrance exam required for most programs.'}{elig ? ` Eligibility: ${elig}${/[.)]$/.test(elig) ? '' : '.'}` : ''}
       </p>
     </section>
   )

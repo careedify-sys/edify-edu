@@ -38,3 +38,15 @@ export function profileMetaDebSentence(uniId: string): string {
   const gap = mbaDebGap(uniId, 'MBA')
   return gap ? gap.schemaSentence : debApprovedSentence(uniId)
 }
+
+/**
+ * MCA final pre-merge QA F3 (2026-12-03). True when the university's only
+ * programme is an MCA under the programme mode gate
+ * (lib/data/mode-unverified-programmes.json), so nothing on its profile is backed
+ * by a UGC-DEB register row: Sri Siddhartha, whose register search finds no MCA
+ * row in any year or mode. The profile title, meta and EducationalOrganization
+ * schema then make no UGC-DEB claim. MCA only, so no other profile changes.
+ */
+export function profileOnlyMcaModeGated(u: { id: string; programs: readonly string[] }): boolean {
+  return u.programs.length > 0 && u.programs.every(p => p === 'MCA') && programmeModeBasis(u.id, 'MCA') !== null
+}

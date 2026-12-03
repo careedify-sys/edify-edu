@@ -1,0 +1,163 @@
+{
+  "id": "mangalayatan-university-online",
+  "name": "Mangalayatan University",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "chunk": "m03",
+  "pageUrl": "https://www.muonline.ac.in/courses/mca",
+  "brochureUrl": "https://www.muonline.ac.in/Documents/MU%20Online%20Brochure.pdf",
+  "sourcesRead": "https://www.muonline.ac.in/courses/mca (plain GET, robots checked) and the MU Online general brochure https://www.muonline.ac.in/Documents/MU%20Online%20Brochure.pdf",
+  "fee": {
+    "printed": "Total Program Fee: ₹67,000 (all inclusive)",
+    "variants": [
+      "Course Fee: ₹15,000 per semester",
+      "Exam Fee: ₹1,500 per semester",
+      "Annual Fee: ₹33,000",
+      "One-Time Registration Fee: ₹1,000"
+    ],
+    "source": "https://www.muonline.ac.in/courses/mca",
+    "verdict": "MATCH",
+    "siteNow": "lib/data.ts:1454 fees \"₹67K\"",
+    "accessed": "2026-12-03"
+  },
+  "duration": {
+    "value": "2 Years (4 Semesters); PGDCA exit after 2 semesters",
+    "max": null,
+    "source": "https://www.muonline.ac.in/courses/mca",
+    "accessed": "2026-12-03"
+  },
+  "eligibility": {
+    "value": "Completed 10+2 from a recognised board; hold a BCA or equivalent graduation degree from an accredited university",
+    "mathsRequired": null,
+    "minPercent": null,
+    "source": "https://www.muonline.ac.in/courses/mca",
+    "siteNow": "lib/data.ts:1430 top-level any graduation",
+    "verdict": "DIFFERS",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://www.muonline.ac.in/courses/mca",
+    "siteNow": "lib/data.ts:1453 [\"General\"]",
+    "verdict": "MATCH",
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "project": "Sem 4 Project (CSM-7291)",
+    "internship": null,
+    "exit": "PGDCA after 2 semesters",
+    "source": "https://www.muonline.ac.in/courses/mca",
+    "accessed": "2026-12-03"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "track": "all",
+      "subjects": [
+        "Data Communication & Computer Networks (CSM-6111)",
+        "Computer Organization & Architecture (CSM-6112)",
+        "Professional Communication (ENM-6101)",
+        "Discrete Mathematics (CSM-6113)",
+        "Accountancy and Financial Management (CSM-6114)",
+        "Programming with C (CSM-6115)",
+        "Programming with C Lab (CSM-6151)"
+      ]
+    },
+    {
+      "semester": 2,
+      "track": "all",
+      "subjects": [
+        "Web Programming (CSM-6211)",
+        "Advance Cyber Security (CSM-6212)",
+        "Management Information & system (CSM-6213)",
+        "Design & Analysis of Algorithm (CSM-6214)",
+        "Data Structure using C++ (CSM-6215)",
+        "DAA and Web Programming Lab (CSM-6251)",
+        "Data Structure using C++ & Lab (CSM-6252)"
+      ]
+    },
+    {
+      "semester": 3,
+      "track": "all",
+      "subjects": [
+        "Artificial Intelligence and Machine Learning (CSM-7111)",
+        "Data Science using R Programming (CSM-7112)",
+        "OOP’s Technologies and Java Programming (CSM-7113)",
+        "Advanced DBMS (CSM-7114)",
+        "Soft Computing Techniques (CSM-7116)",
+        "Java Programming Lab (CSM-7151)",
+        "Data Science using R Programming Lab (CSM-7152)"
+      ]
+    },
+    {
+      "semester": 4,
+      "track": "all",
+      "subjects": [
+        "Big Data Analytics (CSM-7211)",
+        "Mobile Computing (CSM-7212)",
+        "Deep Learning (CSM-7213)",
+        "Cloud Computing and Internet of Things (CSM-7214)",
+        "Python Programming (CSM-7215)",
+        "Python Programming Lab (CSM-7251)",
+        "Project (CSM-7291)"
+      ]
+    }
+  ],
+  "learning": [
+    "Recorded and live lectures",
+    "Learning management system (LMS) for materials and updates",
+    "Virtual labs on a shared programming platform",
+    "Faculty-curated notes"
+  ],
+  "examMode": {
+    "value": "Proctored online exams, written from home (university-wide brochure)",
+    "source": "https://www.muonline.ac.in/Documents/MU%20Online%20Brochure.pdf",
+    "accessed": "2026-12-03"
+  },
+  "careerSupport": [
+    "Academic support and career guidance from industry experts for interview preparation",
+    "Placement assistance"
+  ],
+  "deb": {
+    "register": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      {
+        "srNo": "11343",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "5245",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "8066",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      },
+      {
+        "srNo": "679",
+        "year": "2023-24",
+        "session": "",
+        "mode": "Online (Entitled)"
+      }
+    ],
+    "online2026_27": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (small uni): keep ₹67,000, labelled as the university's all-inclusive total.",
+    "Eligibility: MCA pages print \"10+2 and a BCA or equivalent graduation degree\", sourced; the top-level any-graduation rule must not reach MCA pages.",
+    "Internship: not published; drop the template line. Project: print Sem 4 Project.",
+    "Exam mode \"Online\" is sourced from the university brochure (all online programmes); keep.",
+    "Guide-ready: yes."
+  ]
+}

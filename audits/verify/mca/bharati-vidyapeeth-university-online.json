@@ -1,0 +1,109 @@
+{
+  "id": "bharati-vidyapeeth-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://bharatividyapeethonline.com/courses/mca/",
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://bvp-prod-media.s3.ap-southeast-1.amazonaws.com/exam/Guidelines+for+students_Summer2026.pdf", "why": "robots.txt disallows" },
+    { "url": "SharePoint link 'MCA(Online)_CBCS_Syllabus_wef_2023'", "why": "third-party file host behind sign-in; not read" }
+  ],
+  "fee": {
+    "printed": "Program Fees (Tuition + Exam fees) ₹146,000; Registration ₹1,000 and Admission ₹1,000 separate (non-refundable)",
+    "variants": [
+      "Fee Structure table: Program Fees (Tuition + Exam fees) ₹146,000",
+      "Header: Price ₹146,000.00",
+      "Program Details table: Fees INR 112000/- (conflicting figure on the same page)",
+      "Registration fees ₹1,000; Admission fees ₹1,000 (non-refundable)",
+      "Backlog exam fee Rs. 400 per subject, charged separately if applicable"
+    ],
+    "source": "https://bharatividyapeethonline.com/courses/mca/",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:5861 MCA.fees '₹1,46,000'; lib/content.ts:3688 metaDesc 'Rs. 134K total'",
+    "verdict": "MATCH (data.ts); content.ts metaDesc stale",
+    "note": "MAJOR: note only, no change"
+  },
+  "duration": { "value": "24 months (4 semesters)", "max": null, "source": "https://bharatividyapeethonline.com/courses/mca/", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Any graduate (10+2+3) of a recognised university who has passed BCA or a bachelor's in computer science, engineering or equivalent; or B.Sc/B.Com/B.A with additional bridge courses; or any graduation preferably with mathematics at 10+2 or graduation level. At least 50% marks (45% for SC/ST) in aggregate at graduation. No mathematics background: compulsory bridge course; no IT background: compulsory computer bridge course. Final-year students may apply provisionally. Admission on merit at the Bharati Vidyapeeth All India Entrance Test",
+    "mathsRequired": false,
+    "mathsNote": "preferably with mathematics; bridge course compulsory without it",
+    "minPercent": 50,
+    "reservedRelaxation": "45% for SC/ST",
+    "entranceTest": "Bharati Vidyapeeth All India Entrance Test",
+    "source": "https://bharatividyapeethonline.com/courses/mca/",
+    "accessed": "2026-12-03",
+    "siteNow": "top-level lib/data.ts:5833 'Graduation with 50% marks' (MBA-style); profile partial",
+    "verdict": "FIX"
+  },
+  "specialisations": {
+    "list": ["Data Science", "Mobile Computing", "Information Systems", "Big Data", "Cyber Security", "Cloud Computing", "Linux", "Open-Source Technologies", "Data Management", "Dot Net Technologies", "IOT", "Net Centric Technologies"],
+    "general": false,
+    "ourSpecs": ["Cloud Computing", "Data Science", "Linux", "Open-Source Technologies", "Mobile Computing", "Dot Net Technologies", "Net Centric Technologies", "Information Systems", "Big Data", "IOT", "Cyber Security", "Data Management"],
+    "notOffered": [],
+    "officialMissingOnSite": [],
+    "electiveGroups": {
+      "Cloud Computing": ["Virtualization", "AWS"],
+      "Data Science": ["Statistical Programming in R", "Introduction to Data Science"],
+      "Linux": ["Linux Desktop Environment, Shell Programming and System Administration", "Linux Internals and Network Administration"],
+      "Open-Source Technologies": ["Perl Scripting", "Ruby"],
+      "Mobile Computing": ["Java Script", "Android"],
+      "Dot Net Technologies": ["C# Programming and Applications", "ASP Dot Net with MVC"],
+      "Net Centric Technologies": ["HTML 5", "AJAX Programming"],
+      "Information Systems": ["Recommender System", "Knowledge Management"],
+      "IOT": ["IoT Architecture Sensors and Fundamentals with Hands-on lab", "Internet Of Things: Sensing And Actuator Devices and Smart city use case"],
+      "Big Data": ["Introduction to Big Data", "Business Intelligence Tools With Hadoop"],
+      "Cyber Security": ["Introduction to Information Security", "Information Security Threats and Mitigation Strategies"],
+      "Data Management": ["Data Management Environment", "Industrial Data Management and Security"]
+    },
+    "source": "https://bharatividyapeethonline.com/courses/mca/",
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": 114,
+    "creditsBySemester": { "1": 32, "2": 32, "3": 30, "4": 20 },
+    "courses": "28 courses and 3 projects",
+    "project": "Minor Project 1 (Semester 2, 3 credits); Minor Project 2 (Semester 3, 3 credits); Major Internship Project (Semester 4, 10 credits)",
+    "internship": "Major Internship Project (Semester 4) as named by the university",
+    "source": "https://bharatividyapeethonline.com/courses/mca/"
+  },
+  "curriculum": [
+    { "semester": 1, "track": "all", "subjects": ["Applied Database Management Systems (4)", "Computer Networks (4)", "Java Programming (4)", "Computational Statistics (4)", "Management Concepts and Applications (4)", "Lab on Applied Database Management Systems (3)", "Lab on Java Programming (3)", "MOOCS-I (4)", "Open Course-I (2): Universal Human Values (UHV) / Cyber Security / Soft Skills"] },
+    { "semester": 2, "track": "all", "subjects": ["Object Oriented Software Engineering (4)", "Cloud Computing Concepts (4)", "Data structures using Python (4)", "Data Warehousing and Data Mining (4)", "Web Supporting Technologies (4)", "Lab on Data Structures using Python (3)", "Minor Project – 1 (3)", "MOOCS-II (4)", "Open Course-II (2): Foreign Language / Digital Technology / Human Psychology at Workplace"] },
+    { "semester": 3, "track": "all", "subjects": ["Software Design Patterns (4)", "Artificial Intelligence (4)", "Information Security (4)", "EL-GRP-1 (A) (3)", "EL-GRP-2 (A) (3)", "Lab on Software Testing (3)", "Minor Project – 2 (3)", "MOOCS-III (4)", "Open Course-III (2): Social Change in Technology / Water Management / Economics for IT Industry"] },
+    { "semester": 4, "track": "all", "subjects": ["Seminar on Recent Trends in IT (4)", "El-GRP - 1 (B) (3)", "El-GRP –2 (B) (3)", "Major Internship Project (10)"] }
+  ],
+  "curriculumSource": "https://bharatividyapeethonline.com/courses/mca/",
+  "learning": {
+    "items": ["LMS lectures by academicians and industry experts", "Synchronous and asynchronous lectures", "Discussion forums", "Hands-on practicals and assignments", "One MOOC course in each of semesters 1-3"],
+    "source": "https://bharatividyapeethonline.com/courses/mca/",
+    "accessed": "2026-12-03"
+  },
+  "examMode": {
+    "value": null,
+    "printed": "Examinations held at the end of each semester; internal 30%, final 70%. Mode not stated",
+    "source": "https://bharatividyapeethonline.com/courses/mca/",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:5827 'Online'",
+    "verdict": "FIX (R1 neutral line)"
+  },
+  "careerSupport": {
+    "items": ["Career counselling and career guidance", "Placement training and grooming sessions: resume writing, interview preparation", "Online mock tests and mock online interviews", "Virtual placement drives (no charge to join)", "Personality and soft-skill development"],
+    "caveat": "FAQ: 'CDOE does not give any placement'; the school provides assistance only",
+    "source": "https://bharatividyapeethonline.com/placement-2/",
+    "accessed": "2026-12-03"
+  },
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 11698, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Bharati Vidyapeeth (Deemed to be University)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 11745, "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "name": "Bharati Vidyapeeth (Deemed to be University)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 4320, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Bharati Vidyapeeth (Deemed to be University)", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked (internal mismatch: lib/data.ts:5824 'A++' vs lib/content.ts:3685 highlight 'NAAC A+')",
+  "guideReady": true
+}

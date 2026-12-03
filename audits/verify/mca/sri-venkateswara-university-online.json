@@ -1,0 +1,62 @@
+{
+  "id": "sri-venkateswara-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://www.svuonline.in/online-mca",
+  "feePageUrl": "https://www.svuonline.in/online-mca/fees",
+  "eligibilityPageUrl": "https://www.svuonline.in/online-mca/eligibility",
+  "brochureUrl": null,
+  "blocked": [ { "url": "Download Brochure", "why": "lead form, not opened" } ],
+  "fee": {
+    "printed": "Indian students: Total Fee ₹74,000 (total Fee is including the exam fees)",
+    "variants": [
+      "Indian: Semester Fee ₹18,500; Annual Fee ₹37,000; Total Fee ₹74,000",
+      "International: ₹24,100 per semester; ₹48,200 per year; ₹96,400 total",
+      "Admission processing fee charged separately: ₹1,000 (Indian), ₹1,500 (international)"
+    ],
+    "source": "https://www.svuonline.in/online-mca",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10901 'Not published'; :10878-10879 feeMin/feeMax 0; page-content JSON redFlags[0] and fee FAQ say not published",
+    "verdict": "MISSING ON OUR SITE",
+    "note": "Small university: print ₹74,000 total as printed; processing fee extra"
+  },
+  "duration": { "value": "2 years, 4 semesters", "max": null, "source": "https://www.svuonline.in/online-mca", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Passed BCA, Computer Science Engineering or any bachelor's degree of at least 3 years, with 10+2 or equivalent with Mathematics; and studied at least one Computer Science subject in all semesters of the degree, or Mathematics as a subject in all semesters. No minimum percentage printed.",
+    "mathsRequired": true,
+    "minPercent": null,
+    "relaxation": null,
+    "source": "https://www.svuonline.in/online-mca/eligibility",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10881 'Graduation in any discipline' (fallback); profile :135 partial",
+    "verdict": "DIFFERS (MBA-style rule)"
+  },
+  "specialisations": { "list": [], "general": true, "electiveAreas": ["Artificial Intelligence", "Neural Networks", "Data Science", "Deep Learning", "Cloud Computing", "Internet of Things", "Cryptography and Network Security"], "source": "https://www.svuonline.in/online-mca", "accessed": "2026-12-03", "siteNow": "lib/data.ts:10900 ['General']", "verdict": "MATCH" },
+  "structure": { "semesters": 4, "credits": 96, "creditsSource": "https://www.svuonline.in/online-mca/eligibility", "project": "Semester 3 Minor Project Work and Technical Seminar; Semester 4 Major Project Work", "internship": null, "source": "https://www.svuonline.in/online-mca" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Discrete Mathematical Structures", "Object Oriented Programming with Java", "Computer Organization", "Operating Systems", "Generic Elective", "Object Oriented Programming Lab", "Operating Systems Lab"] },
+    { "semester": 2, "subjects": ["Computer Oriented Operations Research", "Data Structures using Java", "Data Communication and Computer Networks", "Advanced Database Management Systems", "Generic Elective", "Group Discussion", "Software Lab II", "Data Structures Lab", "Advanced Database Management Systems Lab"] },
+    { "semester": 3, "subjects": ["Software Engineering", "Computer Graphics", "Web Technologies", "Generic Electives", "Open Elective", "Technical Seminar", "Software Lab III", "Web Technologies Lab", "Minor Project Work"] },
+    { "semester": 4, "subjects": ["Generic Electives", "Major Project Work"] }
+  ],
+  "curriculumSource": "https://www.svuonline.in/online-mca",
+  "learning": [
+    { "item": "Delivered online through an interactive LMS; lab work every semester", "source": "https://www.svuonline.in/online-mca" },
+    { "item": "Live vs recorded: box says 'Live & Recorded' but the page text also says no source proves recorded lectures. Conflict, not printed.", "source": "https://www.svuonline.in/online-mca" }
+  ],
+  "examMode": { "value": null, "status": "NOT PUBLISHED", "note": "Internal tests and end-semester examinations per university regulations; mode not stated", "source": "https://www.svuonline.in/online-mca" },
+  "careerSupport": [ { "item": "Career roles listed only (IT Project Manager, IT Consultant, Data & Analytics Manager, Cloud Solutions Architect, Cyber Security Manager, Full-Stack Developer). Salary figures on the page are third-party and not recorded.", "source": "https://www.svuonline.in/online-mca" } ],
+  "deb": {
+    "online2026_27": true,
+    "rows": [ { "srNo": 12025, "year": "2026-27", "session": "July", "mode": "Online(OL)", "program": "MASTER OF COMPUTER APPLICATIONS" } ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": { "status": "not checked" },
+  "guideReady": true,
+  "decisions": [
+    "Fee: print ₹74,000 total as printed (exam fee included; ₹1,000 processing fee extra); fix JSON red flag and fee FAQ.",
+    "Eligibility: add MCA-specific printed rule.",
+    "Exam mode: drop. Live vs recorded: not printed (conflict)."
+  ]
+}

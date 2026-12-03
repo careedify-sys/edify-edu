@@ -1,0 +1,185 @@
+{
+  "id": "assam-don-bosco-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/assam-don-bosco-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Assam Don Bosco University's online MCA is lab-heavy, with three lab courses in each of the first two semesters. Semester 3 adds machine learning, ERP and cyber law, and from there your electives follow either Artificial Intelligence or Data Science. Semester 4 is a major project plus one last elective.",
+      "sources": [
+        "https://dbuniversity.ac.in/dbucdoe/online-mca"
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 and 2 are fixed. The specialisation runs through elective slots in semesters 3 and 4.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years (4 semesters)",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+        },
+        {
+          "label": "Course mix",
+          "value": "13 core, 6 elective and 7 practical courses",
+          "source": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/MCA.pdf"
+        },
+        {
+          "label": "Study load",
+          "value": "30 hours of study per credit",
+          "source": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/MCA.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Major Project in semester 4",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+        }
+      ],
+      "sources": [
+        "https://dbuniversity.ac.in/dbucdoe/online-mca"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Mathematical Foundation for Computer Science",
+          "Theory of Computation",
+          "Operating Systems",
+          "Data Structures and Algorithms",
+          "Programming Through Java",
+          "Operating Systems Lab",
+          "Data Structures and Algorithms Lab",
+          "Programming Through Java Lab"
+        ],
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Software Engineering",
+          "Data Communication and Computer Networks",
+          "Advanced Database Management Systems",
+          "Internet Technology and Applications",
+          "Sensor Networks and Internet of Things",
+          "Data Communication and Computer Networks Lab",
+          "Internet Technology and Applications Lab",
+          "Advanced Database Management Systems Lab",
+          "Service Learning/Community Engagement"
+        ],
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Cyber Law and IT Security",
+          "Machine Learning",
+          "Enterprise Resource Planning",
+          "Research Methodology and IPR",
+          "Elective I: Artificial Intelligence or Data Science",
+          "Elective II: Artificial Intelligence or Data Science",
+          "Machine Learning Lab"
+        ],
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Major Project",
+          "Elective III: Artificial Intelligence or Data Science"
+        ],
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+      }
+    ],
+    "learning": {
+      "text": "Classes run live and are recorded on the university LMS.",
+      "items": [
+        {
+          "text": "Live and recorded classes on the LMS.",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+        },
+        {
+          "text": "Digital study materials, assignments and quizzes.",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+        },
+        {
+          "text": "Case studies and projects, with faculty guidance.",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+        },
+        {
+          "text": "Discussion forums.",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "specSlug": "artificial-intelligence-machine-learning",
+        "text": "Taken as the Artificial Intelligence option in elective slots I and II in semester 3 and slot III in semester 4.",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+      },
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "text": "Taken as the Data Science option in the same three elective slots, two in semester 3 and one in semester 4.",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+      }
+    ],
+    "fit": {
+      "suits": [
+        {
+          "text": "You learn by doing. Semesters 1 and 2 each carry three lab courses.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want to choose between AI and data science, but not before semester 3.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You want live classes with recordings to fall back on.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a wide choice of electives. The elective slots offer only two options, AI or Data Science.",
+          "basis": "specialisations"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The university describes career paths in general terms and promises no particular job outcome. Java, database and networking labs in the first year, then machine learning in semester 3, suit development, data and network roles.",
+      "roles": [
+        "Software developer",
+        "Database administrator",
+        "Network engineer",
+        "Data analyst",
+        "Machine learning engineer"
+      ],
+      "sources": [
+        "https://dbuniversity.ac.in/dbucdoe/online-mca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What eligibility rule applies to the Assam Don Bosco online MCA?",
+        "a": "The MCA page and the programme project report describe different rules. Confirm the current rule with the university before you apply.",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+      },
+      {
+        "q": "When do I choose AI or Data Science in the Assam Don Bosco online MCA?",
+        "a": "In semester 3. Your choice fills two elective slots in semester 3 and one in semester 4.",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+      },
+      {
+        "q": "Does the Assam Don Bosco online MCA have a project?",
+        "a": "Yes. Semester 4 has a Major Project.",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+      },
+      {
+        "q": "Are Assam Don Bosco online MCA classes live?",
+        "a": "Classes are live and recorded on the university LMS.",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+      }
+    ]
+  }
+}

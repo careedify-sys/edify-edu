@@ -1,0 +1,150 @@
+{
+  "id": "gla-university-online",
+  "name": "GLA University Online",
+  "checkedOn": "2026-12-03",
+  "checker": "fact-checker (MCA chunk m01)",
+  "major": true,
+  "pageUrl": "https://glaonline.com/program/online-mca",
+  "brochureUrl": null,
+  "blocked": [
+    {
+      "url": "Download Brochure",
+      "why": "lead form (WhatsApp consent)"
+    }
+  ],
+  "siteRecord": "lib/data.ts:7936-8026 (programFees.mca :7939; MCA block :7980-7989; examMode :7951; eligibility :7957); data/university-profiles/gla-university-online.json:177 programmes.MCA. No hub content JSON.",
+  "fee": {
+    "printed": "Total Course Fee (2 Years): ₹ 86,000 (tuition)",
+    "variants": [
+      "Per Semester ₹21,500; Per Year ₹43,000",
+      "Registration ₹500 one-time; Alumni ₹1,800 one-time",
+      "Exam fee ₹6,000 (full) / ₹3,000 per year / ₹1,500 per semester",
+      "Benefit ₹4,000 on full payment or ₹2,000 on first-year yearly payment (rupee amounts as printed)",
+      "FAQ: \"MCA: ₹94,000\", fee includes a non-refundable ₹2,000 registration fee (conflicts with fee page ₹500)"
+    ],
+    "source": "https://glaonline.com/admission/fee-structure ; https://glaonline.com/program/online-mca ; https://glaonline.com/faq",
+    "siteNow": "lib/data.ts:7982 \"₹94,300\"; lib/data.ts:7939 programFees.mca 94300",
+    "verdict": "DIFFERS",
+    "note": "MAJOR: note only, no change. Our 94,300 is a sum we made; official figures conflict"
+  },
+  "duration": {
+    "value": "About 2 years (4 semesters)",
+    "max": null,
+    "source": "https://glaonline.com/program/online-mca"
+  },
+  "eligibility": {
+    "value": "Bachelor's degree from a recognised university, preferably with a background in Science, Computer Applications or IT; basic programming or logical-thinking understanding recommended; final-year students awaiting results may apply",
+    "mathsRequired": false,
+    "minPercent": null,
+    "relaxation": null,
+    "source": "https://glaonline.com/admission/eligibility",
+    "siteNow": "lib/data.ts:7957 \"Graduation with 50% marks from recognized university\"",
+    "verdict": "DIFFERS"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://glaonline.com/program/online-mca",
+    "siteNow": [
+      "General",
+      "Data Science & AI",
+      "Cybersecurity",
+      "Cloud Computing"
+    ],
+    "remove": [
+      "Data Science & AI",
+      "Cybersecurity",
+      "Cloud Computing"
+    ],
+    "removeSlugs": [
+      "data-science-ai",
+      "cybersecurity",
+      "cloud-computing"
+    ],
+    "officialMissing": []
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "project": "Real-time projects, coding challenges, system design labs, hackathons (no named capstone)",
+    "internship": "Not mandatory; encouraged with guidance (FAQ)",
+    "source": "https://glaonline.com/program/online-mca ; https://glaonline.com/faq"
+  },
+  "curriculum": [
+    {
+      "semester": null,
+      "subjects": [
+        "Core areas named: data structures, operating systems, programming (C, Java, Python), DBMS, software engineering",
+        "Emerging areas named: AI, ML, cloud computing, cybersecurity, data science"
+      ],
+      "note": "No semester-wise list published",
+      "source": "https://glaonline.com/program/online-mca",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Delivered through a digital LMS: pre-recorded video lectures, live interactive sessions, e-books, quizzes, formative assessments, discussion forums",
+      "source": "https://glaonline.com/faq"
+    },
+    {
+      "claim": "Live classes run to a schedule and recordings are posted on the LMS",
+      "source": "https://glaonline.com/faq"
+    },
+    {
+      "claim": "Dedicated Program Coordinator, technical support, doubt-clearing sessions, academic mentoring",
+      "source": "https://glaonline.com/faq"
+    },
+    {
+      "claim": "Live coding sessions, hackathons and project-based learning",
+      "source": "https://glaonline.com/program/online-mca"
+    }
+  ],
+  "examMode": {
+    "value": "End-semester examinations online on a secure AI-proctored platform; term-end 70%, internal assessment 30%",
+    "source": "https://glaonline.com/faq ; https://glaonline.com/admission/evaluation-system",
+    "siteNow": "lib/data.ts:7951 \"Online\"",
+    "verdict": "MATCH"
+  },
+  "careerSupport": [
+    {
+      "claim": "Career services: resume building, mock interviews, mentorship and access to job opportunities via industry partnerships",
+      "source": "https://glaonline.com/program/online-mca"
+    },
+    {
+      "claim": "Placement support and industry mentoring",
+      "source": "https://glaonline.com/program/online-mca"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11289",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "4532",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "9359",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      }
+    ],
+    "online202627": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee: MAJOR, note only, no change. FIX-LOG: portal tuition total ₹86,000 (fee page) vs FAQ ₹94,000 vs ours ₹94,300 (computed sum).",
+    "Specs (R4 applies to majors): remove Data Science & AI (data-science-ai), Cybersecurity (cybersecurity), Cloud Computing (cloud-computing); 301 each to /universities/gla-university-online/mca. Keep General.",
+    "Eligibility: print the official rule (bachelor's degree, preferably Science / CA / IT; final-year may apply). Remove the 50% fallback from MCA pages.",
+    "Curriculum: not published; the guide prints only the named core areas, labelled as stated by the university.",
+    "Guide-ready: yes (fee note, eligibility, learning, exam mode, career support; no semester list)."
+  ]
+}

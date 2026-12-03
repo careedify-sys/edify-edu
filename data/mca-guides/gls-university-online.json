@@ -1,0 +1,166 @@
+{
+  "id": "gls-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/gls-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "GLS University's online MCA builds on Python from the first semester and adds AI, data science and blockchain in the second. Each of the first three semesters includes one MOOC paper, on web technologies, Python web frameworks and cyber security. The whole of semester 4 is a 24-credit dissertation project.",
+      "sources": [
+        "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 to 3 have six papers of 4 credits each, including a practical paper. GLS suggests setting aside 10 to 12 hours a week.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+        },
+        {
+          "label": "Study time",
+          "value": "10 to 12 hours a week recommended",
+          "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+        },
+        {
+          "label": "Project",
+          "value": "Dissertation project in semester 4, 24 credits",
+          "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+        }
+      ],
+      "sources": [
+        "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Problem Solving using Python",
+          "Techniques Object Oriented",
+          "Practicals based on Python",
+          "Computer Networks Virtualization",
+          "Analysis and Design using UML",
+          "MOOC - Web Technologies (HTML, CSS, PHP)"
+        ],
+        "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Artificial Intelligence",
+          "Data Science",
+          "Practicals based on Data Science using Python",
+          "Block Chain Technology",
+          "Elective - I: Unstructured Database / Big Data Technologies",
+          "MOOC - Web Development using Python Framework"
+        ],
+        "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Machine Learning",
+          "Elective - II: Distributed Database Systems / Image Processing",
+          "Mobile Application Development",
+          "Software Engineering with DevOps",
+          "Practicals based on Machine Learning using Python",
+          "MOOC - Cyber Security"
+        ],
+        "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Dissertation Project"
+        ],
+        "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+      }
+    ],
+    "learning": {
+      "text": "Learning runs on an LMS with recorded lectures, live sessions and study material.",
+      "items": [
+        {
+          "text": "350+ hours of recorded lectures by faculty.",
+          "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+        },
+        {
+          "text": "Round-the-clock LMS access to live sessions, study material and assignments.",
+          "source": "https://onlineglsuniversity.ac.in/faq/"
+        },
+        {
+          "text": "Video lectures, a virtual classroom, eText, interactive material, virtual simulation and discussion forums.",
+          "source": "https://onlineglsuniversity.ac.in/wp-content/uploads/2025/08/Online-MCA-Brochures.pdf"
+        }
+      ]
+    },
+    "examMode": {
+      "value": "Online proctored, computer-based semester-end exams, taken from home with a webcam",
+      "source": "https://onlineglsuniversity.ac.in/wp-content/uploads/2025/08/Online-MCA-Brochures.pdf"
+    },
+    "eligibility": {
+      "text": "10+2 completed and a graduation degree from a recognised university or institution, with at least 50% (45% for SC, ST and OBC candidates). Equivalent qualifications are accepted, and GLS prints no maths requirement.",
+      "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/",
+      "anyDisciplineAsPrinted": true
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want to work in Python. It runs from semester 1 through data science and machine learning practicals.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You prefer one long piece of work at the end. Semester 4 is a 24-credit dissertation project.",
+          "basis": "structure"
+        },
+        {
+          "text": "You did not study maths after school. GLS prints no maths requirement.",
+          "basis": "eligibility"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You cannot set up a webcam-equipped computer at home. Semester-end exams are proctored online.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The GLS MCA page lists potential job roles at entry, mid and advanced level, and it does not describe a placement service. Python runs from semester 1, and the data science, machine learning, mobile and DevOps papers each open a direction.",
+      "roles": [
+        "Junior software developer",
+        "System analyst",
+        "Web developer",
+        "Network administrator",
+        "Database administrator",
+        "IT consultant"
+      ],
+      "rolesFromUniversity": true,
+      "sources": [
+        "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths for the GLS online MCA?",
+        "a": "GLS prints no maths requirement. You need 10+2 and a graduation degree with at least 50%, or 45% if you are an SC, ST or OBC candidate.",
+        "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+      },
+      {
+        "q": "What is in the final semester of the GLS online MCA?",
+        "a": "Semester 4 is a single dissertation project worth 24 credits.",
+        "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+      },
+      {
+        "q": "How are GLS online MCA exams held?",
+        "a": "Semester-end exams are computer-based and online proctored. You take them from home on a computer with a webcam.",
+        "source": "https://onlineglsuniversity.ac.in/wp-content/uploads/2025/08/Online-MCA-Brochures.pdf"
+      },
+      {
+        "q": "How many hours a week does the GLS online MCA need?",
+        "a": "GLS recommends 10 to 12 hours a week.",
+        "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+      }
+    ]
+  }
+}

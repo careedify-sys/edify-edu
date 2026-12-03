@@ -1,0 +1,171 @@
+{
+  "id": "galgotias-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/galgotias-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Galgotias puts AI at the start of its online MCA: semester 1 opens with an introduction to artificial intelligence and cybersecurity fundamentals. You then pick from three elective pairs that split between cloud and security, such as cloud architecture and DevOps or application security and ethical hacking. The last semester is a major project aligned to those choices.",
+      "sources": [
+        "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+      ]
+    },
+    "structure": {
+      "text": "Semester 2 adds machine learning with Python and data science with R, and semester 3 covers deep learning and big data engineering. There is no named specialisation.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years (24 months), 4 semesters",
+          "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+        },
+        {
+          "label": "Electives",
+          "value": "Three elective pairs: one in semester 2, two in semester 3",
+          "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+        },
+        {
+          "label": "Project",
+          "value": "Major project (specialization-aligned) in semester 4",
+          "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+        }
+      ],
+      "sources": [
+        "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Introduction to Artificial Intelligence",
+          "Database Management Systems",
+          "Computer Organization & Architecture",
+          "Cybersecurity Fundamentals",
+          "Problem Solving & Computer Programming",
+          "Computational Mathematics & Statistics (CMS)"
+        ],
+        "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Machine Learning with Python",
+          "Data Science with R",
+          "Operating Systems",
+          "Data Structures & Algorithm Analysis",
+          "English Proficiency and Communications",
+          "Elective I: Cloud Computing & Virtualisation or Network Security & Cryptographic Protocols"
+        ],
+        "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Neural Networks & Deep Learning Applications",
+          "Big Data Engineering",
+          "Object-Oriented Programming with Java",
+          "Elective II: Cloud Architecture & DevOps or Application Security & Ethical Hacking",
+          "Elective III: Applied MLOps & AI Model Deployment or Business Intelligence & Data Analytics"
+        ],
+        "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Major Project (Specialization-Aligned)",
+          "Personality Development"
+        ],
+        "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+      }
+    ],
+    "learning": {
+      "text": "Teaching runs on the GULP learning platform, with optional offline sessions.",
+      "items": [
+        {
+          "text": "Live classes, recorded lectures, assessments and discussion forums on the GULP platform.",
+          "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+        },
+        {
+          "text": "Optional offline academic interactions and select campus events.",
+          "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+        },
+        {
+          "text": "Faculty-led mentoring, academic guidance, technical help and progress monitoring.",
+          "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+        }
+      ]
+    },
+    "examMode": {
+      "value": "Proctored online semester-end examinations, with the date and slot booked on the LMS",
+      "source": "https://galgotiasonline.edu.in/images/galgotia/pdf/Examination-Guidelines-Semester.pdf"
+    },
+    "eligibility": {
+      "text": "Graduation pass. Galgotias prints no minimum percentage and no subject requirement for the online MCA.",
+      "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php",
+      "anyDisciplineAsPrinted": true
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You are a graduate from any stream. Galgotias asks only for a graduation pass.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want early exposure to AI. It starts in semester 1 and runs through deep learning in semester 3.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You do not have a laptop or desktop with a webcam. Semester-end exams are proctored online.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You want cloud or security as a named track. Galgotias offers them only as elective pairs, with no specialisation on the degree.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The MCA page lists potential job roles and a career and placement assistance programme, without an employer list. The elective pairs split between cloud and security, so your picks in semesters 2 and 3 steer you toward one of them.",
+      "roles": [
+        "Software developer",
+        "Machine learning engineer",
+        "Cloud engineer",
+        "Information security analyst",
+        "Data analyst",
+        "Database administrator"
+      ],
+      "rolesFromUniversity": true,
+      "support": [
+        {
+          "text": "Career and placement assistance: career guidance, workshops on resumes, interviews and LinkedIn, and mentoring.",
+          "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+        },
+        {
+          "text": "Skill development and industry insight series.",
+          "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+        }
+      ],
+      "sources": [
+        "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What do I need to join the Galgotias online MCA?",
+        "a": "A graduation pass. The MCA page states no minimum percentage and no maths requirement.",
+        "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+      },
+      {
+        "q": "How are Galgotias online MCA exams held?",
+        "a": "The semester-end exam is proctored online. You book the date and slot on the LMS and need a webcam and photo ID.",
+        "source": "https://galgotiasonline.edu.in/images/galgotia/pdf/Examination-Guidelines-Semester.pdf"
+      },
+      {
+        "q": "Does the Galgotias online MCA have specialisations?",
+        "a": "No named specialisation. You choose from three elective pairs in semesters 2 and 3, and the semester 4 major project aligns with those choices.",
+        "source": "https://galgotiasonline.edu.in/online-mca-programs-india.php"
+      }
+    ]
+  }
+}

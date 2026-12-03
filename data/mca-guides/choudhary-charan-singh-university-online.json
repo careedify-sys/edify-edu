@@ -1,0 +1,150 @@
+{
+  "id": "choudhary-charan-singh-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/choudhary-charan-singh-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "CCSU Meerut's online MCA, offered through its CDOE, is a traditional computer science MCA. There is a mathematics paper in each of the first three semesters, and the later semesters cover theory of computation and compiler design. Two management papers, management information systems and organizational behaviour, sit in the first year.",
+      "sources": [
+        "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+      ]
+    },
+    "structure": {
+      "text": "Each semester has seven courses, including two labs. Semester 4 adds two electives from the university's List A, which the page does not print.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+        },
+        {
+          "label": "Mode of learning",
+          "value": "Online",
+          "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+        },
+        {
+          "label": "Electives",
+          "value": "Two electives from List A in semester 4",
+          "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+        }
+      ],
+      "sources": [
+        "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "MCA-101 Computer Concepts and C Programming",
+          "MCA-102 Computer Organization & Architecture",
+          "MCA-103 Management Information Systems",
+          "MCA-104 Communication and Presentation Skills",
+          "MCA-105 Mathematics I",
+          "MCA-106 Lab of PC Package Tools",
+          "MCA-107 Lab of Structured Language (C)"
+        ],
+        "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "MCA-201 Data Structures and File Organization",
+          "MCA-202 Operating System",
+          "MCA-203 Computer Graphics and Multimedia",
+          "MCA-204 Organizational Behavior & HR",
+          "MCA-205 Mathematics II",
+          "MCA-206 Graphics Lab",
+          "MCA-207 Data Structure Lab"
+        ],
+        "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "MCA-301 Mathematics III",
+          "MCA-302 Computer Networks",
+          "MCA-303 Database Management Systems",
+          "MCA-304 Theory of Computation",
+          "MCA-305 Object Oriented Programming Systems",
+          "MCA-306 DBMS Lab",
+          "MCA-307 OOPS Lab (C++)"
+        ],
+        "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "MCA-401 Software Engineering",
+          "MCA-402 Compiler Design",
+          "MCA-403 Design and Analysis of Algorithm",
+          "MCA-404 Elective-I from List A",
+          "MCA-405 Elective-II from List A",
+          "MCA-406 Software Engineering Lab",
+          "MCA-407 Design and Analysis of Algorithm Lab"
+        ],
+        "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+      }
+    ],
+    "examMode": {
+      "value": "Typically online, through proctored assessments",
+      "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+    },
+    "eligibility": {
+      "text": "A graduate in any stream with Mathematics at 10+2 or UG level, or a BCA or B.Sc. (Computer Science, IT or Computer Applications) or equivalent, with 50% marks. SC and ST candidates get a 5% relaxation.",
+      "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You like maths. Mathematics I, II and III run through the first three semesters.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You hold a BCA or a computing B.Sc. CCSU admits you directly, as it does any graduate with maths.",
+          "basis": "eligibility"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a project or internship built into the degree. The course list shows neither.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want AI, cloud or data science papers. This course list centres on core computer science.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "CCSU's MCA page names career roles but no placement service. Papers such as database management, computer networks and software engineering suit programming, systems and database work.",
+      "roles": [
+        "Software developer",
+        "Systems analyst",
+        "Web developer",
+        "Database administrator",
+        "IT support specialist"
+      ],
+      "sources": [
+        "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can a B.Com graduate join the CCSU online MCA?",
+        "a": "Yes, if you studied Mathematics at 10+2 or UG level and have 50% marks. SC and ST candidates get a 5% relaxation.",
+        "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+      },
+      {
+        "q": "How are CCSU online MCA exams conducted?",
+        "a": "CCSU says the exams are typically conducted online through proctored assessments.",
+        "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+      },
+      {
+        "q": "Does the CCSU online MCA have specialisations?",
+        "a": "No. Semester 4 includes two electives from the university's List A, and the page does not print that list.",
+        "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "charusat-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://charusat.online/programs/mca.html",
+  "brochureUrl": null,
+  "syllabusUrl": "https://charusat.online/catalogs/Online%20MCA%20Syllabus%202026%E2%80%932027.pdf",
+  "blocked": [
+    { "url": "https://charusat.online/programs/mca.html (Download Brochure)", "why": "button has no URL" }
+  ],
+  "fee": {
+    "printed": "Annual Fee : 75,000 INR",
+    "variants": ["Annual fee 75,000 INR; no total printed"],
+    "perPeriod": { "amount": 75000, "period": "year", "count": 2 },
+    "source": "https://charusat.online/programs/mca.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:4315 MCA.fees '₹1.5L' (derived sum); lib/content.ts:3593 metaDesc 'Rs. 150K total'; feeMin/feeMax 60000-200000 placeholder",
+    "verdict": "FIX",
+    "note": "Small uni: print per year as printed; never a total"
+  },
+  "duration": { "value": "2 years (4 semesters)", "max": "8 semesters (4 academic years)", "source": "https://charusat.online/catalogs/Online%20MCA%20Syllabus%202026%E2%80%932027.pdf", "alsoSource": "https://charusat.online/programs/mca.html", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": null,
+    "conflict": [
+      { "text": "Bachelor's degree (or equivalent) in any stream with English as a subject", "source": "https://charusat.online/programs/mca.html (Eligibility Criteria section)" },
+      { "text": "10+2 in any stream, equivalent to all eligible boards (including NIOS)", "source": "https://charusat.online/programs/mca.html (FAQ Q2)" }
+    ],
+    "decision": "Two official rules conflict: print neither (R8); never print a 50% floor",
+    "accessed": "2026-12-03",
+    "siteNow": "top-level lib/data.ts:4295 'Graduation with 50% marks'",
+    "verdict": "FIX"
+  },
+  "specialisations": { "list": [], "general": true, "ourSpecs": ["General"], "notOffered": [], "officialMissingOnSite": [] },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "creditConflict": "Page 108; 2026-27 syllabus PDF 106: not printed (R8)",
+    "project": "Semester III Minor Project Work; Semester IV Dissertation / Project Work - Industrial Training",
+    "internship": "Industrial Training as part of the Semester IV dissertation/project, as named",
+    "source": "https://charusat.online/programs/mca.html"
+  },
+  "curriculum": [
+    { "semester": 1, "track": "all", "subjects": ["Cloud Computing", "Web Development using Open Source Technologies", "Enterprise Computing using Java EE", "Programming with .NET Architecture", "Database Technologies", "Academic Speaking and Presentation Skills"], "note": "Syllabus PDF lists Cloud Computing as the Elective-I course" },
+    { "semester": 2, "track": "all", "subjects": ["Programming in Python", "Advanced Web Designing", "Advanced Mobile Programming", "Software Engineering with Agile and DevOps", "Academic Writing"] },
+    { "semester": 3, "track": "all", "subjects": ["Data Analytics", "Software Quality Assurance", "Green Computing", "Minor Project Work"] },
+    { "semester": 4, "track": "all", "subjects": ["Dissertation / Project Work - Industrial Training"] }
+  ],
+  "curriculumSource": "https://charusat.online/programs/mca.html",
+  "learning": {
+    "items": ["Technology-assisted delivery with e-learning content", "No requirement to attend sessions physically; study from any location with an internet-connected device"],
+    "source": "https://charusat.online/programs/mca.html",
+    "accessed": "2026-12-03",
+    "dropOnSite": ["'Live + Recorded' in lib/content.ts:3593 highlight (not printed on the MCA page)"]
+  },
+  "examMode": {
+    "value": "All exams conducted in online mode; proctored, students under observation. Syllabus: final examination through online mode or practical test or oral test or presentation",
+    "source": "https://charusat.online/programs/mca.html",
+    "alsoSource": "https://charusat.online/catalogs/Online%20MCA%20Syllabus%202026%E2%80%932027.pdf",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:4288 'Online'",
+    "verdict": "MATCH"
+  },
+  "careerSupport": { "items": [], "note": "NOT PUBLISHED" },
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 22, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Charotar University of Science & Technology", "programme": "MASTER OF COMPUTER APPLICATIONS", "note": "row appears twice in the register copy" },
+      { "srNo": 2858, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Charotar University of Science & Technology", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "guideReady": true
+}

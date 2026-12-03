@@ -1,0 +1,194 @@
+{
+  "id": "chandigarh-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/chandigarh-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Chandigarh University's online MCA gives everyone the same first year: databases, networks, web programming, Python, software testing and cyber security. In semester 3 you move into one of five tracks: Cloud Computing, Full Stack Development, Data Analytics, AI and Machine Learning, or Agentic AI. Semester 4 ends in a specialisation-based capstone that includes a live industry project.",
+      "sources": [
+        "https://www.onlinecu.in/online-mca.php"
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 and 2 are common to every track, and the list below shows them. Semesters 3 and 4 depend on your track, so each track's subjects appear under specialisations.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years",
+          "source": "https://www.onlinecu.in/online-mca.php"
+        },
+        {
+          "label": "Credits",
+          "value": "80 (20 per semester)",
+          "source": "https://www.onlinecu.in/online-mca.php"
+        },
+        {
+          "label": "Project",
+          "value": "Specialisation-based capstone with a live industry project in semester 4 (12 credits)",
+          "source": "https://www.onlinecu.in/online-mca.php"
+        },
+        {
+          "label": "Exam scheduling",
+          "value": "On Demand Examination: you schedule each exam when you are ready",
+          "source": "https://www.onlinecu.in/online-mca.php"
+        }
+      ],
+      "sources": [
+        "https://www.onlinecu.in/online-mca.php"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Advanced Database Management System",
+          "Advanced Computer Networks",
+          "Web Programming",
+          "Python Programming",
+          "Network Security and Cryptography"
+        ],
+        "source": "https://www.onlinecu.in/online-mca.php"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Advanced Internet Programming",
+          "Design and Analysis of Algorithms",
+          "Software Testing",
+          "Web Application Development",
+          "Cyber Security"
+        ],
+        "source": "https://www.onlinecu.in/online-mca.php"
+      }
+    ],
+    "learning": {
+      "text": "Study runs on a learning management system, with sessions led by industry experts.",
+      "items": [
+        {
+          "text": "A learning management system powered by upGrad.",
+          "source": "https://www.onlinecu.in/online-mca.php"
+        },
+        {
+          "text": "Interactive sessions with industry experts.",
+          "source": "https://www.onlinecu.in/online-mca.php"
+        },
+        {
+          "text": "Learner support at any hour, every day.",
+          "source": "https://www.onlinecu.in/online-mca.php"
+        },
+        {
+          "text": "Access to Harvard ManageMentor courses.",
+          "source": "https://www.onlinecu.in/online-mca.php"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Cloud Computing",
+        "specSlug": "cloud-computing",
+        "text": "Semester 3 covers cloud basics, AWS, Microsoft Azure services, cloud programming and cloud virtualisation. Semester 4 adds Google Cloud and IBM Cloud services before the capstone.",
+        "source": "https://www.onlinecu.in/online-mca.php"
+      },
+      {
+        "name": "Full Stack Development",
+        "specSlug": "full-stack-development",
+        "text": "Semester 3 covers HTML, CSS and JavaScript, UI and UX design, DevOps with Git, Jenkins and Docker, software architecture and prototyping. Semester 4 adds REST APIs with ReactJS and NodeJS, and DevOps with Ansible, Puppet and Nagios.",
+        "source": "https://www.onlinecu.in/online-mca.php"
+      },
+      {
+        "name": "Data Analytics",
+        "specSlug": "data-analytics",
+        "text": "Semester 3 covers data analytics with Python, SQL, web analytics, digital media analytics, and IoT and data analytics. Semester 4 adds data analytics using R and data analytics for decision making.",
+        "source": "https://www.onlinecu.in/online-mca.php"
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "specSlug": "artificial-intelligence-and-machine-learning",
+        "text": "Semester 3 covers machine learning in Python, statistics for machine learning, business applications of machine learning, deep learning and NLP, and visualisation. Semester 4 adds Big Data Hadoop and AI for Enterprise.",
+        "source": "https://www.onlinecu.in/online-mca.php"
+      },
+      {
+        "name": "Agentic AI",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Semester 3 covers advanced NLP and language models, multi-agent systems, RAG systems, LLM engineering and AI for fintech. Semester 4 adds AI governance and ethics, and AI product management.",
+        "source": "https://www.onlinecu.in/online-mca.php"
+      }
+    ],
+    "eligibility": {
+      "text": "A pass in BCA, B.Sc (Computer Science), B.Sc (IT), or B.E or B.Tech in CSE or IT. Any other degree, such as B.E, B.Tech, B.Sc, B.Com, B.A or B.Voc, qualifies if you studied Mathematics, Business Mathematics, Programming or Statistics at 10+2 or graduation level. The university prints no minimum percentage.",
+      "source": "https://www.onlinecu.in/online-mca.php"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your degree is not in computing, but you studied Mathematics, Business Mathematics, Programming or Statistics at 10+2 or in college.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want a newer track such as Agentic AI or Full Stack after a common first year.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You would rather sit each exam when you feel ready.",
+          "basis": "examMode"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You never studied Mathematics, Business Mathematics, Programming or Statistics at any level, and your degree is not in computing.",
+          "basis": "eligibility"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The MCA page lists placement and internship services. From semester 3 your track sets the direction: cloud, full stack, data analytics, AI or agentic AI.",
+      "roles": [
+        "Cloud engineer",
+        "Full-stack developer",
+        "Data analyst",
+        "Machine learning engineer",
+        "Software developer"
+      ],
+      "support": [
+        {
+          "text": "End-to-end placement support and internship support.",
+          "source": "https://www.onlinecu.in/online-mca.php"
+        },
+        {
+          "text": "Resume writing workshops, mock interviews and career coaching sessions.",
+          "source": "https://www.onlinecu.in/online-mca.php"
+        },
+        {
+          "text": "A LinkedIn masterclass and access to a job portal.",
+          "source": "https://www.onlinecu.in/online-mca.php"
+        }
+      ],
+      "sources": [
+        "https://www.onlinecu.in/online-mca.php"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the Chandigarh University online MCA with a B.Com?",
+        "a": "Yes, if you studied Mathematics, Business Mathematics, Programming or Statistics at 10+2 or graduation level. No minimum percentage is printed.",
+        "source": "https://www.onlinecu.in/online-mca.php"
+      },
+      {
+        "q": "Which tracks does the Chandigarh University online MCA offer?",
+        "a": "Five: Cloud Computing, Full Stack Development, Data Analytics, AI and Machine Learning, and Agentic AI. The track starts in semester 3.",
+        "source": "https://www.onlinecu.in/online-mca.php"
+      },
+      {
+        "q": "When can I take Chandigarh University online MCA exams?",
+        "a": "The university runs On Demand Examination, so you schedule each exam when you are ready.",
+        "source": "https://www.onlinecu.in/online-mca.php"
+      },
+      {
+        "q": "Is there a project in the Chandigarh University online MCA?",
+        "a": "Yes. Semester 4 has a specialisation-based capstone with a live industry project.",
+        "source": "https://www.onlinecu.in/online-mca.php"
+      }
+    ]
+  }
+}

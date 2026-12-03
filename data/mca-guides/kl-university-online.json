@@ -1,0 +1,188 @@
+{
+  "id": "kl-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/kl-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "KL's online MCA keeps the core short and leaves room for your elective group. Semesters 1 and 2 cover networks, data structures, operating systems, databases, programming and data analytics. From semester 2 you take five electives from one of four groups: Artificial Intelligence, Data Science, Cloud Technology or Cybersecurity.",
+      "sources": [
+        "https://kluonline.edu.in/online-mca"
+      ]
+    },
+    "structure": {
+      "text": "Across KL's four semesters, an internship and a term paper sit in semester 3, and a project closes semester 4.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://kluonline.edu.in/online-mca"
+        },
+        {
+          "label": "Electives",
+          "value": "Five programme electives (PE 1 to PE 5) in semesters 2 and 3, two open electives in semester 4",
+          "source": "https://kluonline.edu.in/online-mca"
+        },
+        {
+          "label": "Internship",
+          "value": "Internship and Term Paper in semester 3",
+          "source": "https://kluonline.edu.in/online-mca"
+        },
+        {
+          "label": "Project",
+          "value": "Project in semester 4",
+          "source": "https://kluonline.edu.in/online-mca"
+        }
+      ],
+      "sources": [
+        "https://kluonline.edu.in/online-mca"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Professional Communication Skills",
+          "Computer Networks and Communications",
+          "Data Structures and Algorithms",
+          "Operating Systems Concepts",
+          "Database Systems"
+        ],
+        "source": "https://kluonline.edu.in/online-mca"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Internship",
+          "Web Technologies",
+          "Essentials of Research Design",
+          "PE 3",
+          "PE 4",
+          "PE 5",
+          "Term Paper"
+        ],
+        "source": "https://kluonline.edu.in/online-mca"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "OE 1 (Disaster Management or Robotics)",
+          "OE 2 (Operations Research or E-Commerce)",
+          "Project"
+        ],
+        "source": "https://kluonline.edu.in/online-mca"
+      }
+    ],
+    "learning": {
+      "text": "Live classes run on weekends, with course material on the learning platform.",
+      "items": [
+        {
+          "text": "Live weekend classes.",
+          "source": "https://kluonline.edu.in/online-mca"
+        },
+        {
+          "text": "Unlimited access to course material on the LMS.",
+          "source": "https://kluonline.edu.in/online-mca"
+        },
+        {
+          "text": "An onboarding session, an academic calendar and a weekly learning schedule.",
+          "source": "https://kluonline.edu.in/online-mca"
+        },
+        {
+          "text": "Faculty and mentor connect, with guidance on exam review and preparation.",
+          "source": "https://kluonline.edu.in/online-mca"
+        },
+        {
+          "text": "Virtual labs, case studies, projects and assignments.",
+          "source": "https://kluonline.edu.in/online-mca"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Artificial Intelligence",
+        "specSlug": "artificial-intelligence",
+        "text": "Electives in applied machine learning, pattern recognition, computer vision, applied deep learning and applications of NLP.",
+        "source": "https://kluonline.edu.in/online-mca"
+      },
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "text": "Electives in Hadoop and big data, data visualisation techniques, statistics for data science, and graph and web analytics.",
+        "source": "https://kluonline.edu.in/online-mca"
+      },
+      {
+        "name": "Cloud Technology",
+        "specSlug": "cloud-technology",
+        "text": "Electives in cloud computing, cloud information security, cloud architectures, serverless computing and cloud web services.",
+        "source": "https://kluonline.edu.in/online-mca"
+      },
+      {
+        "name": "Cybersecurity",
+        "specSlug": "cybersecurity",
+        "text": "Electives in ethical hacking, cyber forensics, malware analysis, security governance and cloud security.",
+        "source": "https://kluonline.edu.in/online-mca"
+      }
+    ],
+    "examMode": {
+      "value": "Online exams",
+      "source": "https://kluonline.edu.in/online-mca"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want an internship built into the course. It sits in semester 3, next to a term paper.",
+          "basis": "structure"
+        },
+        {
+          "text": "Weekends suit you for live classes.",
+          "basis": "learning"
+        },
+        {
+          "text": "You already know you want AI, data science, cloud or security work.",
+          "basis": "specialisations"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want exams at a centre. KL holds them online.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The university names software developer, database administrator, IT consultant, systems analyst and network administrator as roles for this MCA. Its MCA page describes no placement service.",
+      "roles": [
+        "Software developer",
+        "Database administrator",
+        "IT consultant",
+        "Systems analyst",
+        "Network administrator"
+      ],
+      "sources": [
+        "https://kluonline.edu.in/online-mca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Does the KL online MCA include an internship?",
+        "a": "Yes. Semester 3 has an internship and a term paper, and semester 4 has a project.",
+        "source": "https://kluonline.edu.in/online-mca"
+      },
+      {
+        "q": "Which elective groups does the KL online MCA offer?",
+        "a": "Four: Artificial Intelligence, Data Science, Cloud Technology and Cybersecurity.",
+        "source": "https://kluonline.edu.in/online-mca"
+      },
+      {
+        "q": "Are the KL online MCA exams held online?",
+        "a": "Yes. The university says learners attend their exams online.",
+        "source": "https://kluonline.edu.in/online-mca"
+      },
+      {
+        "q": "When are the KL online MCA live classes?",
+        "a": "On weekends. Course material stays on the LMS for you to use at any time.",
+        "source": "https://kluonline.edu.in/online-mca"
+      }
+    ]
+  }
+}

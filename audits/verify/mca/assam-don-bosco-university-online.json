@@ -1,0 +1,94 @@
+{
+  "id": "assam-don-bosco-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://dbuniversity.ac.in/dbucdoe/online-mca",
+  "brochureUrl": null,
+  "pprUrl": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/MCA.pdf",
+  "blocked": [
+    { "url": "https://dbuniversity.ac.in/dbucdoe/online-mca (Download Brochure / Download Syllabus)", "why": "javascript placeholders, no URL" },
+    { "url": "https://apply.dbuglobal.com/ (View Latest Fees)", "why": "lead form; not used" }
+  ],
+  "fee": {
+    "printed": "INR 26,000 per semester (semesters 1-4), Programme Project Report session 2025-26. No total printed",
+    "variants": [
+      "1st Semester INR 26,000/- (includes course and examination fee)",
+      "2nd Semester INR 26,000/- (includes course and examination fee)",
+      "3rd Semester INR 26,000/- (includes course and examination fee)",
+      "4th Semester INR 26,000/- (includes course and project fee)"
+    ],
+    "perPeriod": { "amount": 26000, "period": "semester", "count": 4, "session": "2025-26" },
+    "source": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/MCA.pdf",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:5962 MCA.fees 'Not published'; hub JSON says no fee is published",
+    "verdict": "FIX",
+    "note": "Small uni: print per semester as printed; never a total"
+  },
+  "duration": { "value": "2 years (4 semesters)", "max": null, "source": "https://dbuniversity.ac.in/dbucdoe/online-mca", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": null,
+    "conflict": [
+      { "text": "Graduate in Computer/IT or any discipline with an IT background, relevant IT experience/training, or completion of ADBU's Bridge Course", "source": "https://dbuniversity.ac.in/dbucdoe/online-mca" },
+      { "text": "Graduate degree in any discipline with Mathematics as a subject at the 10+2 or graduation level; no entrance test (session 2025-26)", "source": "https://dbuniversity.ac.in/dbucdoe/assets/pdf/documents/PPR/MCA.pdf" }
+    ],
+    "mathsRequired": null,
+    "minPercent": null,
+    "decision": "Two official rules conflict: print neither (R8); remove hub JSON template rule",
+    "accessed": "2026-12-03",
+    "siteNow": "hub JSON faqs[1] template 'bachelor's degree with mathematics or computer science'; profile = page text",
+    "verdict": "FIX"
+  },
+  "specialisations": {
+    "list": ["Data Science", "Artificial Intelligence & Machine Learning"],
+    "general": false,
+    "ourSpecs": ["Artificial Intelligence & Machine Learning", "Data Science"],
+    "notOffered": [],
+    "officialMissingOnSite": [],
+    "source": "https://dbuniversity.ac.in/dbucdoe/online-mca",
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "creditNote": "PPR: 13 core, 6 elective and 7 practical courses; 30 hours of study per credit; no credit total printed",
+    "project": "Semester 4 Major Project",
+    "internship": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://dbuniversity.ac.in/dbucdoe/online-mca"
+  },
+  "curriculum": [
+    { "semester": 1, "track": "all", "subjects": ["Mathematical Foundation for Computer Science", "Theory of Computation", "Operating Systems", "Data Structures and Algorithms", "Programming Through Java"], "labs": ["Operating Systems Lab", "Data Structures and Algorithms Lab", "Programming Through Java Lab"] },
+    { "semester": 2, "track": "all", "subjects": ["Software Engineering", "Data Communication and Computer Networks", "Advanced Database Management Systems", "Internet Technology and Applications", "Sensor Networks and Internet of Things"], "labs": ["Data Communication and Computer Networks Lab", "Internet Technology and Applications Lab", "Advanced Database Management Systems Lab"], "mandatory": ["Service Learning/Community Engagement"] },
+    { "semester": 3, "track": "all", "subjects": ["Cyber Law and IT Security", "Machine Learning", "Enterprise Resource Planning", "Research Methodology and IPR"], "electives": ["Elective-I: Specialization I Artificial Intelligence OR Specialization II Data Science", "Elective-II: Specialization I Artificial Intelligence OR Specialization II Data Science"], "labs": ["Machine Learning Lab"] },
+    { "semester": 4, "track": "all", "subjects": ["Major Project"], "electives": ["Elective-III: Specialization III Artificial Intelligence OR Specialization III Data Science"] }
+  ],
+  "curriculumSource": "https://dbuniversity.ac.in/dbucdoe/online-mca",
+  "learning": {
+    "items": ["Live and recorded classes on the LMS", "Digital study materials", "Interactive LMS", "Assignments and quizzes", "Case studies and projects", "Faculty guidance", "Discussion forums"],
+    "source": "https://dbuniversity.ac.in/dbucdoe/online-mca",
+    "accessed": "2026-12-03"
+  },
+  "examMode": {
+    "value": "Online examination scheduled through the LMS, with live video proctoring, facial recognition and AI-based monitoring",
+    "conflictNote": "PPR 2025-26 section 6.5(e) says semester-end exams are conducted at designated centres; BCA sheet R3 decided online proctored without 'from home' wording",
+    "source": "https://dbuniversity.ac.in/dbucdoe/online-mca",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:5935 'Online'",
+    "verdict": "MATCH"
+  },
+  "careerSupport": {
+    "items": ["Career opportunities overview only; the university states the MCA does not guarantee a specific job role, salary or career outcome"],
+    "source": "https://dbuniversity.ac.in/dbucdoe/online-mca",
+    "accessed": "2026-12-03"
+  },
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 11561, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Assam Don Bosco University", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 3716, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Assam Don Bosco University", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked (internal mismatch: lib/data.ts 'A' vs lib/content.ts:4126 highlight 'NAAC A+')",
+  "guideReady": true
+}

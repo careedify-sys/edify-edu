@@ -80,9 +80,13 @@ interface Props {
   // This programme's governed fee per university (getDisplayFee on the server).
   // u.feeMin/feeMax and u.emiFrom are MBA-led and printed "From Rs 0" on MA pages.
   programFees: Record<string, string | null>
+  // Universities whose fee for this programme is per semester or per year
+  // (lib/fees.ts isPerPeriodFee). When any exists, the fee column is headed
+  // "Fee as published", never "Total Fees" (MCA QA F1, 3 Dec 2026).
+  perPeriodIds?: string[]
 }
 
-export default function ProgramPageClient({ program, programSlug, universities, allSpecs, initialSpec, programFees }: Props) {
+export default function ProgramPageClient({ program, programSlug, universities, allSpecs, initialSpec, programFees, perPeriodIds }: Props) {
   const [enquiryOpen, setEnquiryOpen] = useState(false)
   const [activeSpec, setActiveSpec] = useState<string | null>(initialSpec || null)
   const [sortBy, setSortBy] = useState<'nirf'|'fees'>('nirf')
@@ -367,7 +371,7 @@ export default function ProgramPageClient({ program, programSlug, universities, 
             <thead>
               <tr className="border-b border-border">
                 <th className="text-left pb-3 text-xs font-bold text-ink-3 uppercase tracking-wider">University</th>
-                <th className="text-right pb-3 text-xs font-bold text-ink-3 uppercase tracking-wider">Total Fees</th>
+                <th className="text-right pb-3 text-xs font-bold text-ink-3 uppercase tracking-wider">{perPeriodIds?.length ? 'Fee as published' : 'Total Fees'}</th>
                 <th className="text-right pb-3 text-xs font-bold text-ink-3 uppercase tracking-wider">EMI/month</th>
                 <th className="text-right pb-3 text-xs font-bold text-ink-3 uppercase tracking-wider">Specs</th>
               </tr>

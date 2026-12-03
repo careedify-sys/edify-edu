@@ -1,0 +1,95 @@
+{
+  "id": "vignan-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://vignanonline.com/masters-computer-applications-online-degree",
+  "specPages": [
+    "https://vignanonline.com/online-mca/computer-science-and-it",
+    "https://vignanonline.com/online-mca/data-science"
+  ],
+  "brochureUrl": "https://vignanonline.com/media/program/brochures/MCA.pdf",
+  "blocked": [
+    {"url": "https://vignanonline.com/online-mca/data-science", "why": "Rendered (Obscura --obey-robots, headless). The page serves 'Online BCA in Data Science' content (3 years, BCA syllabus and fees), so no MCA Data Science facts can be taken from it"},
+    {"url": "https://vignanonline.com/media/program/brochures/MCA.pdf", "why": "Mostly image text; only the fee box and duration extracted"}
+  ],
+  "fee": {
+    "printed": "MCA in Computer Science and IT page, Indian National and SAARC: Semester Fee Plan ₹ 22,500.00; Annual Fee Plan ₹ 55,000.00; Total Fee Plan ₹ 110,000.00. University Registration Fee Rs. 1,000.00; Examination Fee per year Rs. 4,000.00",
+    "variants": [
+      "MCA brochure: 'Yearly Fee Plan Rs. 45,000' (Indian nationals); registration Rs 1,000; exam Rs 4,000 per year",
+      "Page EMI: 'EMI starting ₹2,900/ month*'",
+      "SAARC registration ₹2,500, exam ₹4,500 per year. Foreign: $500 semester, $1,000 annual, $2,000 total; registration $20, exam $50 per year",
+      "The page's own three plan figures do not reconcile with each other, and the brochure's yearly figure differs from the page's"
+    ],
+    "source": "https://vignanonline.com/online-mca/computer-science-and-it",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:2500 programFees.mca 90000; :2538 MCA.fees '₹90K'. MAJOR: DO NOT CHANGE",
+    "verdict": "DIFFERS",
+    "conflict": true,
+    "note": "MAJOR: note only, no change. Two official sources conflict (page ₹55,000/year vs brochure ₹45,000/year), so no fee is confirmed"
+  },
+  "duration": {"value": "2 years (4 semesters)", "max": null, "source": "https://vignanonline.com/media/program/brochures/MCA.pdf ; https://vignanonline.com/masters-computer-applications-online-degree", "accessed": "2026-12-03"},
+  "eligibility": {
+    "value": "Pass in an undergraduate (bachelor) programme of at least three years in any stream from a UGC-recognised university, with a minimum aggregate of 50% or equivalent grade. 5% relaxation for SC/ST. Final-semester bachelor's students may apply",
+    "mathsRequired": false,
+    "minPercent": "50",
+    "relaxation": "5% for SC/ST",
+    "overviewVariant": "Main page FAQ: 'learners must have completed a bachelor's degree' (consistent, less detail)",
+    "source": "https://vignanonline.com/online-mca/computer-science-and-it",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": ["Computer Science and IT", "Data Science"],
+    "general": false,
+    "countConflict": "FAQ says 'a total of 5 electives' but lists two; the program API also names only computer science and IT, and Data Science. Count not printed",
+    "siteNow": "lib/data.ts:2537 ['Artificial Intelligence & Machine Learning','Data Science']",
+    "notOffered": ["Artificial Intelligence & Machine Learning"],
+    "missing": ["Computer Science and IT"],
+    "advancedCertifications": "Elective page lists 'Advanced Certifications': Cloud Computing, Cyber Security, Full stack Development, ML & AI (certifications, not MCA electives)",
+    "source": "https://vignanonline.com/masters-computer-applications-online-degree",
+    "accessed": "2026-12-03"
+  },
+  "structure": {"semesters": 4, "credits": 80, "project": "Semester 4 'Project'", "internship": "not stated", "studyHours": "120 study hours in each course", "source": "https://vignanonline.com/online-mca/computer-science-and-it"},
+  "curriculum": [
+    {"semester": 1, "track": "Computer Science and IT", "subjects": ["Probability and Statistics", "C & Data Structures", "Operating System", "Computer Architecture and Organization", "Web Technologies"]},
+    {"semester": 2, "track": "Computer Science and IT", "subjects": ["Design and Analysis of Algorithms", "Database Management System", "Software Engineering", "Java Programming", "Python Programming"]},
+    {"semester": 3, "track": "Computer Science and IT", "subjects": ["Computer Networks", "Big data Analytics", "Data Visualization", "Machine Learning", "Cloud Computing"]},
+    {"semester": 4, "track": "Computer Science and IT", "subjects": ["Cryptography and Network Security", "Block Chain Technology", "Cyber Security", "Project"]},
+    {"semester": "1-4", "track": "Data Science", "subjects": [], "note": "NOT FOUND: the MCA Data Science page serves BCA content"}
+  ],
+  "curriculumSource": "https://vignanonline.com/online-mca/computer-science-and-it",
+  "learning": [
+    {"item": "8 to 12 hours of live online sessions on weekends; live Q&A with faculty", "source": "https://vignanonline.com/masters-computer-applications-online-degree"},
+    {"item": "Interactive audio-video and pre-recorded lectures; short learning-chunk videos; self e-learning material", "source": "https://vignanonline.com/masters-computer-applications-online-degree"},
+    {"item": "Discussion forum; assignments, quizzes, MCQs; independent and group projects; hands-on lab exercises", "source": "https://vignanonline.com/masters-computer-applications-online-degree"},
+    {"item": "LMS with chat/messaging, forums, progress analytics", "source": "https://vignanonline.com/masters-computer-applications-online-degree"}
+  ],
+  "examMode": {"value": "'Technology Enabled Online Proctored Examinations, twice a year'", "source": "https://vignanonline.com/masters-computer-applications-online-degree", "accessed": "2026-12-03"},
+  "careerSupport": [
+    {"item": "Career advancement services: further-study counselling, career mentorship, resume building and placement training", "source": "https://vignanonline.com/masters-computer-applications-online-degree"},
+    {"item": "Academic mentorship; weekend online mentoring; doubt-clearing in live classes and forums; guest lectures from industry", "source": "https://vignanonline.com/masters-computer-applications-online-degree"}
+  ],
+  "deb": {
+    "rows": [
+      {"srNo": 9898, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Vignan`s Foundation for Science, Technology and Research", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 491, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Vignan`s Foundation for Science, Technology and Research", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 6043, "year": "2024-25", "session": "", "mode": "Online (Entitled)", "name": "VIGNAN'S FOUNDATION FOR SCIENCE, TECHNOLOGY AND RESEARCH", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 7232, "year": "2023-24", "session": "", "mode": "Online (Entitled)", "name": "VIGNAN'S FOUNDATION FOR SCIENCE, TECHNOLOGY AND RESEARCH", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 2704, "year": "2022-23", "session": "", "mode": "Online (Entitled)", "name": "VIGNAN'S FOUNDATION FOR SCIENCE, TECHNOLOGY AND RESEARCH", "program": "MASTER OF COMPUTER APPLICATIONS"}
+    ],
+    "onlineEntitled2026_27": true,
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (MAJOR): note only. Page prints Total Fee Plan ₹1,10,000 (₹55,000 annual, ₹22,500 semester); brochure prints ₹45,000 yearly; we show ₹90K, which no official source prints as a total. Official figures conflict: FIX-LOG note, no change, and no fee claim in new MCA copy.",
+    "Eligibility: give MCA pages the printed rule (3-year bachelor's, any stream, 50%, 5% SC/ST relaxation, final-semester may apply) in place of 'Graduation with 50% marks' (lib/data.ts:2518).",
+    "Artificial Intelligence & Machine Learning is not an MCA elective (only an add-on certification): remove from specs and 301 its spec URL to the MCA hub.",
+    "Computer Science and IT is offered but has no page: no new page during the freeze; mention in guide text.",
+    "Data Science elective: keep the spec (listed on the main page and API) but print no syllabus; the official DS page shows BCA content.",
+    "Elective count: '5' vs two listed. Do not print a count.",
+    "Exam mode 'Online': stated (online proctored, twice a year). Keep.",
+    "Internship line (lib/data.ts:2544): reword to 'Project in Semester 4'.",
+    "Guide-ready: yes (CS-IT curriculum only)."
+  ]
+}

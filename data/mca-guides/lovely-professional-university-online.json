@@ -1,0 +1,215 @@
+{
+  "id": "lovely-professional-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/lovely-professional-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "LPU's online MCA has five specialisations, and one of them is AR/VR for game development. The first year is shared and broad: C++, Java, Linux, big data and cloud computing. Your specialisation fills the discipline electives in semesters 3 and 4, and semester 4 ends with project work.",
+      "sources": [
+        "https://www.lpuonline.com/master-of-computer-application"
+      ]
+    },
+    "structure": {
+      "text": "The MCA runs for 2 years in four semesters, and the university suggests 8 to 10 hours of study a week.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://www.lpuonline.com/master-of-computer-application"
+        },
+        {
+          "label": "Credits",
+          "value": "104",
+          "source": "https://www.lpuonline.com/master-of-computer-application"
+        },
+        {
+          "label": "Study time",
+          "value": "8 to 10 hours a week, as the university recommends",
+          "source": "https://www.lpuonline.com/master-of-computer-application"
+        },
+        {
+          "label": "Project",
+          "value": "Seminar on Summer Training (or a generic elective) in semester 3, Project Work in semester 4",
+          "source": "https://www.lpuonline.com/master-of-computer-application"
+        }
+      ],
+      "sources": [
+        "https://www.lpuonline.com/master-of-computer-application"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Object Oriented Programming using C++",
+          "Data Warehousing and Data Mining",
+          "Linux and Shell Scripting",
+          "Software Engineering Practices",
+          "Data Communication and Networking",
+          "Skill Enhancement Course I",
+          "Fundamentals of Computer and C Programming",
+          "Elementary Mathematics"
+        ],
+        "source": "https://www.lpuonline.com/master-of-computer-application"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Programming in Java",
+          "Advanced Data Structures",
+          "Introduction to Big Data",
+          "Cloud Computing",
+          "Mathematical Foundation for Computer Science",
+          "Web Technologies",
+          "Skill Enhancement Course II"
+        ],
+        "source": "https://www.lpuonline.com/master-of-computer-application"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Programming In Python",
+          "Discipline Specific Elective I",
+          "Discipline Specific Elective II",
+          "Generic Elective I",
+          "Generic Elective II",
+          "Skill Enhancement Course III",
+          "Seminar on Summer Training OR one course from GE basket 1 not already chosen"
+        ],
+        "source": "https://www.lpuonline.com/master-of-computer-application"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Skill Enhancement Course IV",
+          "Discipline Specific Elective III",
+          "Discipline Specific Elective IV",
+          "Generic Elective III",
+          "Generic Elective IV",
+          "Project Work"
+        ],
+        "source": "https://www.lpuonline.com/master-of-computer-application"
+      }
+    ],
+    "learning": {
+      "text": "Live lectures run on weekends, with recorded lectures for the rest of the week.",
+      "items": [
+        {
+          "text": "Live lectures by faculty on weekends, plus recorded video lectures.",
+          "source": "https://www.lpuonline.com/master-of-computer-application"
+        },
+        {
+          "text": "Master classes and guest lectures by industry experts.",
+          "source": "https://www.lpuonline.com/master-of-computer-application"
+        },
+        {
+          "text": "An LMS with a mobile app, and virtual labs with tools such as Linux, Python, SQL, Oracle DB, Java, SPSS and GitHub.",
+          "source": "https://www.lpuonline.com/master-of-computer-application"
+        },
+        {
+          "text": "LinkedIn Learning access.",
+          "source": "https://www.lpuonline.com/master-of-computer-application"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Machine Learning & AI",
+        "specSlug": "machine-learning-ai",
+        "source": "https://www.lpuonline.com/master-of-computer-application"
+      },
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "source": "https://www.lpuonline.com/master-of-computer-application"
+      },
+      {
+        "name": "Cybersecurity",
+        "specSlug": "cybersecurity",
+        "source": "https://www.lpuonline.com/master-of-computer-application"
+      },
+      {
+        "name": "Full Stack Web Development",
+        "specSlug": "full-stack-web-development",
+        "source": "https://www.lpuonline.com/master-of-computer-application"
+      },
+      {
+        "name": "AR/VR (Game Development)",
+        "specSlug": "ar-vr-game-development",
+        "source": "https://www.lpuonline.com/master-of-computer-application"
+      }
+    ],
+    "examMode": {
+      "value": "Online exams",
+      "source": "https://www.lpuonline.com/master-of-computer-application"
+    },
+    "eligibility": {
+      "text": "A BCA, B.Sc (Computer Science), B.Sc (IT), a bachelor's in computer science engineering or equivalent. Or any graduation with Computer Science as a subject for three years, plus Mathematics, Statistics, QT or Business Math at graduation or 10+2. Or a B.A., B.Com or B.Sc (any graduation) with Mathematics at graduation or 10+2, with additional bridge courses.",
+      "source": "https://www.lpuonline.com/master-of-computer-application"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want to build games or AR/VR apps, not only business software.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You did a B.A. or B.Com but studied Mathematics at 10+2. You can join with bridge courses.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "Weekends suit you for live lectures.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You have no Mathematics at 10+2 or in your degree. Every route into this MCA asks for it, or for computer science.",
+          "basis": "eligibility"
+        }
+      ]
+    },
+    "careers": {
+      "text": "LPU's five specialisations each point to a different job, and AR/VR (Game Development) is the one for game work.",
+      "roles": [
+        "Software developer",
+        "Machine learning engineer",
+        "Data scientist",
+        "Cybersecurity analyst",
+        "Full stack developer",
+        "Game developer"
+      ],
+      "support": [
+        {
+          "text": "Placement support and placement assistance, listed under placements and other career support.",
+          "source": "https://www.lpuonline.com/master-of-computer-application"
+        }
+      ],
+      "sources": [
+        "https://www.lpuonline.com/master-of-computer-application"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Which specialisations does the LPU online MCA offer?",
+        "a": "Five: Machine Learning & AI, Data Science, Cybersecurity, Full Stack Web Development, and AR/VR (Game Development).",
+        "source": "https://www.lpuonline.com/master-of-computer-application"
+      },
+      {
+        "q": "Can I join the LPU online MCA with a B.Com or B.A.?",
+        "a": "Yes, if you studied Mathematics at graduation or 10+2. You take additional bridge courses.",
+        "source": "https://www.lpuonline.com/master-of-computer-application"
+      },
+      {
+        "q": "How many hours a week does the LPU online MCA take?",
+        "a": "The university recommends 8 to 10 hours a week.",
+        "source": "https://www.lpuonline.com/master-of-computer-application"
+      },
+      {
+        "q": "Are the LPU online MCA exams held online?",
+        "a": "Yes. The university lists flexible online exams.",
+        "source": "https://www.lpuonline.com/master-of-computer-application"
+      }
+    ]
+  }
+}

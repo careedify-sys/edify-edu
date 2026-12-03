@@ -1,0 +1,72 @@
+{
+  "id": "ignou-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://www.ignou.ac.in/schools/programme/MCAOL",
+  "admissionPageUrl": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670",
+  "brochureUrl": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/MCAOL-July-2024.pdf",
+  "blocked": [],
+  "fee": {
+    "printed": null,
+    "variants": [
+      "ignou.ac.in: National students INR(Rs.) 12,700.00/- for Per Semester; Exam Fees is not included",
+      "Samarth: Rs.13000/- per semester Plus Registration Fee & Development Fee as applicable",
+      "Samarth: Category-2 students pay an additional amount of Rs. 2000/- (bridge courses)",
+      "ignou.ac.in: SAARC Rs 21,000 per semester plus 2000 per bridge course; non-SAARC US$1,300 per semester plus 100 per bridge course"
+    ],
+    "source": "https://www.ignou.ac.in/schools/programme/MCAOL ; https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10347 MCA.fees '₹50,800'; :10308 programFees.mca 50800 (= 4 x 12,700, not printed by IGNOU)",
+    "verdict": "DIFFERS",
+    "note": "Two official per-semester figures conflict (12,700 vs 13,000). Decision: print no MCA fee."
+  },
+  "duration": { "value": "2 years", "min": "24 months", "max": "48 months", "source": "https://www.ignou.ac.in/schools/programme/MCAOL", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Passed BCA / Bachelor Degree in Computer Science Engineering or equivalent; OR passed B.Sc. / B.Com. / B.A. with Mathematics at 10+2 level or at graduation level, with additional bridge courses MCS-201 (Programming in C and Python) and MCS-208 (Data Structures and Algorithms). Students without Mathematics at 10+2 or graduation are not eligible.",
+    "mathsRequired": true,
+    "minPercent": null,
+    "relaxation": null,
+    "source": "https://www.ignou.ac.in/schools/programme/MCAOL",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10327 top-level MBA rule (50% / 45% reserved), MCA block has no eligibility",
+    "verdict": "DIFFERS (MBA-style rule)"
+  },
+  "specialisations": { "list": [], "general": true, "officialName": "Computer Applications", "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670", "accessed": "2026-12-03", "siteNow": "lib/data.ts:10346 ['Software Development','Computer Applications','IT Management']", "notOffered": ["Software Development", "IT Management"] },
+  "structure": { "semesters": 4, "credits": 80, "courses": 22, "project": "MCSP-232 Project, 12 credits, Semester 4", "internship": null, "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/MCAOL-July-2024.pdf" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["MCS-211 Design and Analysis of Algorithms (4)", "MCS-212 Discrete Mathematics (4)", "MCS-213 Software Engineering (4)", "MCS-214 Professional Skills and Ethics (2)", "MCS-215 Security and Cyber Laws (2)", "MCSL-216 DAA and Web Design Lab (2)", "MCSL-217 Software Engineering Lab (2)"], "source": "https://www.ignou.ac.in/schools/programme/MCAOL" },
+    { "semester": 2, "subjects": ["MCS-218 Data Communication and Computer Networks (4)", "MCS-219 Object Oriented Analysis and Design (4)", "MCS-220 Web Technologies (4)", "MCS-221 Data Warehousing and Data Mining (4)", "MCSL-222 OOAD and Web Technologies Lab (2)", "MCSL-223 Computer Network and Data Mining Lab (2)"], "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670" },
+    { "semester": 3, "subjects": ["MCS-224 Artificial Intelligence and Machine Learning (4)", "MCS-225 Accountancy and Financial Management (4)", "MCS-226 Data Science and Big Data (4)", "MCS-227 Cloud Computing and IoT (4)", "MCSL-228 AI and Machine Learning Lab (2)", "MCSL-229 Cloud and Data Science Lab (2)"], "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670" },
+    { "semester": 4, "subjects": ["MCS-230 Digital Image Processing and Computer Vision (4)", "MCS-231 Mobile Computing (4)", "MCSP-232 Project (12)"], "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670" }
+  ],
+  "learning": [
+    { "item": "Delivered in online mode only (Samarth: MCAOL shall be delivered in Online Mode only)", "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670" },
+    { "item": "Online theory counselling; recorded video of counselling sessions; compulsory online practical counselling sessions", "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/MCAOL-July-2024.pdf" },
+    { "item": "Assessment: assignments 30% (viva-voce compulsory) and term-end examination 70%", "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/MCAOL-July-2024.pdf" },
+    { "item": "Medium of instruction: English", "source": "https://www.ignou.ac.in/schools/programme/MCAOL" }
+  ],
+  "examMode": { "value": null, "status": "NOT PUBLISHED", "note": "Guide refers to portal announcements; no mode stated. Drop 'Online' on MCA pages.", "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/MCAOL-July-2024.pdf" },
+  "careerSupport": [
+    { "item": "Careers listed: Software Developer / Engineer, Programmer Analyst, Database Administrator, IT Enabled Services, Network Administrator, Cyber Security Analyst, Software Architect", "source": "https://www.ignou.ac.in/schools/programme/MCAOL" }
+  ],
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 13873, "year": "2026-27", "session": "July", "mode": "Online(OL)", "program": "Master of Computer Applications" },
+      { "srNo": 406, "year": "2025-26", "session": "", "mode": "Online(OL)", "program": "Master of Computer Applications" },
+      { "srNo": 13908, "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "program": "Master of Computer Applications" },
+      { "srNo": 1286, "year": "2025-26", "session": "", "mode": "Open and Distance Learning (ODL)", "program": "Master of Computer Applications" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": { "status": "not checked" },
+  "guideReady": true,
+  "decisions": [
+    "Fee: conflicting official per-semester figures; print no MCA fee; remove programFees.mca 50800 and MCA.fees '₹50,800' via suppression.",
+    "Specs: remove Software Development and IT Management; 301 both spec URLs to /universities/ignou-online/mca.",
+    "Eligibility: add programDetails.MCA.eligibility from the official text; stop MBA fallback.",
+    "Exam mode: not published; drop 'Online' on MCA pages; print 30/70 assessment split.",
+    "topCompanies: drop."
+  ]
+}

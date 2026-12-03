@@ -1,0 +1,55 @@
+{
+  "id": "sri-siddhartha-academy-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://www.ssaheonline.com/mca.html",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "Total Fee ₹ 60,000",
+    "variants": [ "Year 1 ₹30,000; Year 2 ₹30,000 (labelled 'Total (per Year)')" ],
+    "source": "https://www.ssaheonline.com/mca.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:11687 'Not published'; :11672-11673 feeMin/feeMax 0; page-content JSON redFlags[0] and fee FAQ say not published",
+    "verdict": "MISSING ON OUR SITE",
+    "note": "Small university: record ₹60,000 total as printed; page is to be gated as mode-unverified"
+  },
+  "duration": { "value": "2 years, 4 semesters", "max": null, "source": "https://www.ssaheonline.com/mca.html", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Passed a recognised BCA / Bachelor Degree in Computer Science Engineering or equivalent, OR B.Sc. / B.Com / B.A. with Mathematics at 10+2 or graduation level (with additional bridge courses as per university norms), with an aggregate of at least 50% in all years of the degree; at least 45% for Scheduled Castes, Scheduled Tribes and Category I.",
+    "mathsRequired": true,
+    "minPercent": 50,
+    "relaxation": "45% for SC, ST and Category I",
+    "source": "https://www.ssaheonline.com/mca.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:11675 and :11685 'Bachelor degree with mathematics at 10+2 or graduation level, as required for MCA admission'",
+    "verdict": "DIFFERS (percentage floor and BCA/BE route missing)"
+  },
+  "specialisations": { "list": [], "general": true, "source": "https://www.ssaheonline.com/mca.html", "accessed": "2026-12-03", "siteNow": "lib/data.ts:11686 ['General']", "verdict": "MATCH" },
+  "structure": { "semesters": 4, "credits": null, "creditsNote": "Per-course credits printed; no programme total printed", "project": "Semester 4 Project Work (15 credits); Semester 3 Technical Seminar - I (2 credits)", "internship": "Semester 4 Industry Internship (2 credits)", "source": "https://www.ssaheonline.com/mca.html" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["25MCA11 Database Management System (4)", "25MCA12 Data Structures and Algorithms (4)", "25MCA13 Advanced Web Programming (4)", "25MCA14 Mathematical Foundation for Computer Applications (3)", "25MCA15 Unix and Shell Programming (3)", "25MCA16 Research Methodology and IPR (3)"] },
+    { "semester": 2, "subjects": ["25MCA21 Advanced Java Programming (4)", "25MCA22 Data Analytics using Python (4)", "25MCA23 Computer Networks (4)", "25MCA24 Software Engineering (3)", "25MCA25X Professional Elective - I (3)", "25MCA26X Professional Elective - II (3)"], "electives": { "Professional Core Elective-I": ["Artificial Intelligence", "Soft Computing", "Augmented Reality & Virtual Reality", "Digital Marketing"], "Professional Core Elective-II": ["Machine Learning", "Big Data", "Cloud Computing", "Software Testing"] } },
+    { "semester": 3, "subjects": ["25MCA31 Mobile Applications (4)", "25MCA32 Internet of Things (4)", "25MCA33 Cyber Security (4)", "25MCA34X Professional Elective - III (3)", "25MCA35X Professional Elective - IV (3)", "25MCA36 Technical Seminar - I (2)"], "electives": { "Professional Core Elective-III": ["Deep Learning", "Natural Language Processing", "Enterprise Resource planning", "Block Chain Technology"], "Professional Core Elective-IV": ["Object Oriented Programming using C#", "Object Oriented Modeling and Design", "R Programming", "DevOps"] } },
+    { "semester": 4, "subjects": ["25MCA41 Professional Communication and Ethics (2)", "25MCA42 Societal Activity (1)", "25MCA43 Industry Internship (2)", "25MCA44 Project Work (15)"] }
+  ],
+  "curriculumSource": "https://www.ssaheonline.com/mca.html",
+  "learning": [ { "item": "100% online learning with complete flexibility (as stated by the university)", "source": "https://www.ssaheonline.com/mca.html" } ],
+  "examMode": { "value": null, "status": "NOT PUBLISHED", "source": "https://www.ssaheonline.com/mca.html" },
+  "careerSupport": [ { "item": "Career roles listed only: Software Developer, Database Administrator, System Analyst, IT Project Manager, Data Scientist, Cloud Solutions Architect", "source": "https://www.ssaheonline.com/mca.html" } ],
+  "deb": {
+    "online2026_27": false,
+    "rows": [],
+    "note": "No row for this university in the register in any year or mode (searched Siddhartha, SSAHE, Academy of Higher, Tumakuru/Tumkur). UGC August 2026 recognition list row 38 (audits/ugc-deb-2026-08/main.raw.txt) names SSAHE, Karnataka, deemed, 1 programme: MASTER OF COMPUTER APPLICATIONS (no mode or session column in that file).",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": { "status": "not checked", "note": "University page claims NAAC A+" },
+  "guideReady": true,
+  "decisions": [
+    "Gate MCA hub and spec pages as mode-unverified (non-major, no register row): add sri-siddhartha-academy-online|MCA to lib/data/mode-unverified-programmes.json; stop printing 'UGC DEB' approval; re-check at next register fetch.",
+    "Fee: record ₹60,000 total as printed; fix JSON red flag and fee FAQ.",
+    "Eligibility: replace with printed rule (50%; 45% SC/ST/Category I).",
+    "Exam mode: drop."
+  ]
+}

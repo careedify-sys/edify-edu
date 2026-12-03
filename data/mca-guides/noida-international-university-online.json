@@ -1,0 +1,189 @@
+{
+  "id": "noida-international-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/noida-international-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "NIU's online MCA has three tracks: AI & Data Science, Cyber Security, and AI & ML. Each track adds four papers, one in semester 2, two in semester 3 and one in semester 4. The rest is a shared core, and semester 4 also has a Banking and Insurance Management paper for every track.",
+      "sources": [
+        "https://niuonline.edu.in/programme-detail/mca/"
+      ]
+    },
+    "structure": {
+      "text": "Semester 4 is light on classes: one core paper, your last track paper and Project Work.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://niuonline.edu.in/wp-content/uploads/2025/06/NIU-Online-All-Prospectus-2025.pdf"
+        },
+        {
+          "label": "Tracks",
+          "value": "3, with four track papers each from semester 2",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        },
+        {
+          "label": "Project",
+          "value": "Project Work in semester 4",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        }
+      ],
+      "sources": [
+        "https://niuonline.edu.in/programme-detail/mca/"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Fundamental of Computers & Emerging Technologies",
+          "Problem Solving using C",
+          "Principles of Management & Communication",
+          "Discrete Mathematics",
+          "Computer Organization & Architecture",
+          "Problem Solving using C Lab",
+          "Computer Organization & Architecture Lab",
+          "Professional Communication Lab"
+        ],
+        "source": "https://niuonline.edu.in/programme-detail/mca/"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Web Technologies",
+          "Object Oriented Programming Using Java",
+          "Data Structures and Algorithms",
+          "Data Base Management System",
+          "Web Technologies Lab",
+          "Object Oriented Programming Using Java Lab",
+          "Data Structures and Algorithms Lab",
+          "DBMS Lab",
+          "Track Paper 1"
+        ],
+        "source": "https://niuonline.edu.in/programme-detail/mca/"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Unix & Shell Programming",
+          "Computer Network & Protocols",
+          "Software Engineering & Project Management",
+          "Unix & Shell Programming lab",
+          "Software Engineering Lab",
+          "Track Papers 2 and 3"
+        ],
+        "source": "https://niuonline.edu.in/programme-detail/mca/"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Banking and Insurance Management",
+          "Project Work",
+          "Track Paper 4"
+        ],
+        "source": "https://niuonline.edu.in/programme-detail/mca/"
+      }
+    ],
+    "learning": {
+      "text": "Teaching is through live lectures and the university's LMS.",
+      "items": [
+        {
+          "text": "Interactive live lectures.",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        },
+        {
+          "text": "Access to the Learning Management System from enrolment.",
+          "source": "https://niuonline.edu.in/programme-detail/mca/"
+        }
+      ],
+      "sources": [
+        "https://niuonline.edu.in/programme-detail/mca/"
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "AI & Data Science",
+        "specSlug": "data-science",
+        "text": "Introduction to Artificial Intelligence in semester 2; Categorical Data Analysis and Generalized Linear Models and Deep Learning and Text Mining in semester 3; Applied Data Analytics in semester 4.",
+        "source": "https://niuonline.edu.in/programme-detail/mca/"
+      },
+      {
+        "name": "Cyber Security",
+        "specSlug": "cybersecurity",
+        "text": "Cyber Security Essentials in semester 2; Cyber Law & Ethics and Ethical Hacking in semester 3; Cryptography and Network Security in semester 4.",
+        "source": "https://niuonline.edu.in/programme-detail/mca/"
+      },
+      {
+        "name": "AI & ML",
+        "specSlug": "artificial-intelligence-machine-learning",
+        "text": "Fundamental of AI and Problem Solving in semester 2; Introduction to Machine Learning and Fundamentals of Unsupervised Learning in semester 3; Artificial Intelligence in Project Management in semester 4.",
+        "source": "https://niuonline.edu.in/programme-detail/mca/"
+      }
+    ],
+    "examMode": {
+      "value": "Term-end online exams in a slot you book, carrying 70% of the marks",
+      "source": "https://niuonline.edu.in/assessments/"
+    },
+    "eligibility": {
+      "text": "A BCA, a B.Sc. in Computer Science or IT, or a degree with Computer Science as a subject for three years or with Mathematics, Statistics, Business Maths or Business Statistics at graduation or 10+2. The university also prints a second route: a bachelor's degree in any discipline, or an equivalent. No minimum percentage is printed.",
+      "source": "https://niuonline.edu.in/programme-detail/mca/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You studied neither computing nor maths. NIU also prints a route for a bachelor's degree in any discipline.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want to book your own slot for term-end exams.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You want an AI track with a choice between a data science and a machine learning focus.",
+          "basis": "specialisations"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want an MCA with no business paper. Every track takes Banking and Insurance Management in semester 4.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The page describes no career service for this MCA. Web technologies and Java in the core suit developer roles, and the three tracks add data, security or machine learning work.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Data analyst",
+        "Cybersecurity analyst",
+        "Machine learning engineer"
+      ],
+      "sources": [
+        "https://niuonline.edu.in/programme-detail/mca/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the NIU online MCA without a computer science degree?",
+        "a": "Yes. Besides the computing and maths routes, the university prints a bachelor's degree in any discipline as eligible.",
+        "source": "https://niuonline.edu.in/programme-detail/mca/"
+      },
+      {
+        "q": "Which tracks does the NIU online MCA offer?",
+        "a": "Three: AI & Data Science, Cyber Security, and AI & ML. Each adds four papers between semesters 2 and 4.",
+        "source": "https://niuonline.edu.in/programme-detail/mca/"
+      },
+      {
+        "q": "How do NIU online MCA exams work?",
+        "a": "Term-end exams are online, in a slot you book yourself, and they carry 70% of the marks.",
+        "source": "https://niuonline.edu.in/assessments/"
+      },
+      {
+        "q": "Is there a project in the NIU online MCA?",
+        "a": "Yes. Project Work sits in semester 4, beside your last track paper.",
+        "source": "https://niuonline.edu.in/programme-detail/mca/"
+      }
+    ]
+  }
+}

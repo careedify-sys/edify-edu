@@ -1,0 +1,177 @@
+{
+  "id": "university-of-mysore-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/university-of-mysore-online-online-mca-2026-12.md",
+  "officialDomains": [
+    "uni-mysore.in"
+  ],
+  "sections": {
+    "overview": {
+      "text": "The University of Mysore offers one online MCA with no specialisations. It runs for 2 years over four semesters, with Java, .Net with C#, cloud computing, machine learning and IoT in the course list. Study is self-paced: the university sets no fixed exam schedule and lets you appear within the course duration.",
+      "sources": [
+        "https://www.uni-mysore.in/online-mca-degree-program"
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 to 3 are taught courses. Semester 4 is mostly Project Work, alongside one course on communication skills and professional management.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://www.uni-mysore.in/online-mca-degree-program"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "4 years from the date of registration",
+          "source": "https://www.uni-mysore.in/online-mca-degree-program"
+        },
+        {
+          "label": "Credits",
+          "value": "84",
+          "source": "https://www.uni-mysore.in/online-mca-degree-program"
+        },
+        {
+          "label": "Project",
+          "value": "Project Work in semester 4",
+          "source": "https://www.uni-mysore.in/online-mca-degree-program"
+        },
+        {
+          "label": "Batch starts",
+          "value": "January and July",
+          "source": "https://www.uni-mysore.in/assets/PDFS/national/mysore-university-online-mca-brochure.pdf"
+        }
+      ],
+      "sources": [
+        "https://www.uni-mysore.in/online-mca-degree-program",
+        "https://www.uni-mysore.in/assets/PDFS/national/mysore-university-online-mca-brochure.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Advanced Data Structures and Indexing",
+          "Object Oriented Programming with C++",
+          "Advanced Database Management System",
+          "Java Programming",
+          "Linux Programming",
+          "E-commerce and E-governance"
+        ],
+        "source": "https://www.uni-mysore.in/online-mca-degree-program"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Data Communication and Networks",
+          "Artificial Intelligence",
+          ".Net with C#",
+          "Cloud Computing",
+          "Data Mining and Data Warehousing",
+          "Cryptography and Network Security"
+        ],
+        "source": "https://www.uni-mysore.in/online-mca-degree-program"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Advanced Software Engineering",
+          "Python Programming",
+          "Machine Learning",
+          "Digital Image Processing",
+          "Internet of Things"
+        ],
+        "source": "https://www.uni-mysore.in/online-mca-degree-program"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Project Work",
+          "Communication Skills and Professional Management"
+        ],
+        "source": "https://www.uni-mysore.in/online-mca-degree-program"
+      }
+    ],
+    "learning": {
+      "text": "You study from e-content and recorded e-tutorials, at your own pace.",
+      "items": [
+        {
+          "text": "An e-book, study guide, self-assessment, discussion forum, interactive videos and web resources.",
+          "source": "https://www.uni-mysore.in/online-mca-degree-program"
+        },
+        {
+          "text": "E-contents and e-tutorials, which are recorded lectures.",
+          "source": "https://www.uni-mysore.in/assets/PDFS/national/mysore-university-online-mca-brochure.pdf"
+        },
+        {
+          "text": "No set exam schedule. You appear when you are ready, within the course duration.",
+          "source": "https://www.uni-mysore.in/online-mca-degree-program"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "Any one of these: a BCA or a bachelor's degree in Computer Science or Engineering; a B.Sc., B.Com or B.A. with Mathematics at 10+2 or graduation level, plus bridge courses as per university norms; a bachelor's in any field with Mathematics, Statistics, Computer Sciences, Applications, IT, Computer Maintenance, Quantitative Techniques, Business Mathematics, Business Statistics or Economics as an elective; or a bachelor's in any field with more than 6 months of IT experience, or a Diploma or Certificate in IT. None of these routes carries a printed minimum percentage.",
+      "source": "https://www.uni-mysore.in/online-mca-degree-program"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your degree has no maths, but you have over 6 months of IT work or an IT diploma or certificate. That is one of the printed routes in.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You need to set your own pace, including when you sit exams.",
+          "basis": "learning"
+        },
+        {
+          "text": "You want .Net, Java and Linux alongside newer subjects like machine learning and IoT.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a specialisation such as data science or cyber security. This MCA has none.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You need fixed live classes to keep you on track. The university describes recorded, self-paced study.",
+          "basis": "learning"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The course list spans programming, databases, networks, cloud and machine learning, which fits developer and systems roles. The university does not describe a career-support service for this MCA.",
+      "roles": [
+        "Software developer",
+        ".Net developer",
+        "Database administrator",
+        "Network engineer",
+        "Machine learning engineer"
+      ],
+      "sources": [
+        "https://www.uni-mysore.in/online-mca-degree-program"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the University of Mysore online MCA without maths?",
+        "a": "Yes, in some cases. A degree with an elective such as Computer Sciences, Applications, IT or Economics qualifies. So does a bachelor's in any field with more than 6 months of IT experience, or a Diploma or Certificate in IT.",
+        "source": "https://www.uni-mysore.in/online-mca-degree-program"
+      },
+      {
+        "q": "How long can I take to finish the University of Mysore online MCA?",
+        "a": "Up to 4 years from the date of registration. The standard length is 2 years.",
+        "source": "https://www.uni-mysore.in/online-mca-degree-program"
+      },
+      {
+        "q": "Does the University of Mysore online MCA have specialisations?",
+        "a": "No. It is a single MCA, and every learner follows the same course list.",
+        "source": "https://www.uni-mysore.in/online-mca-degree-program"
+      },
+      {
+        "q": "Is there a project in the University of Mysore online MCA?",
+        "a": "Yes. Semester 4 is built around Project Work.",
+        "source": "https://www.uni-mysore.in/online-mca-degree-program"
+      }
+    ]
+  }
+}

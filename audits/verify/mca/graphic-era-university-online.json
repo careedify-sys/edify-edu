@@ -1,0 +1,181 @@
+{
+  "id": "graphic-era-university-online",
+  "name": "Graphic Era (Deemed to be University) Online",
+  "checkedOn": "2026-12-03",
+  "checker": "fact-checker (MCA chunk m01)",
+  "major": true,
+  "pageUrl": "https://geuonline.com/mca/",
+  "brochureUrl": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf",
+  "blocked": [],
+  "siteRecord": "lib/data.ts:8649-8741 (MCA block :8723-8732; examMode :8662; eligibility :8676); data/university-profiles/graphic-era-university-online.json:147 programmes.MCA; lib/data/page-content/graphic-era-university-online-mca.json",
+  "fee": {
+    "printed": "Total Fee Per Year 42500 (Year I and Year II)",
+    "variants": [
+      "Per year: Tuition 37500 + Exam 2500 + Online Course Material 2500 = 42500 (as printed)",
+      "No programme total printed"
+    ],
+    "source": "https://geuonline.com/mca/",
+    "siteNow": "lib/data.ts:8725 \"Not published\"",
+    "verdict": "DIFFERS",
+    "note": "MAJOR: note only, no change. Never sum the two years"
+  },
+  "duration": {
+    "value": "2 years minimum",
+    "max": "5 years",
+    "source": "https://geuonline.com/mca/"
+  },
+  "eligibility": {
+    "value": "A person with 10+2+3 with mathematics or its equivalent examination in any stream conducted by a recognised Board/University/Council",
+    "mathsRequired": true,
+    "minPercent": null,
+    "relaxation": null,
+    "source": "https://geuonline.com/mca/",
+    "siteNow": "lib/data.ts:8676 \"A person with 10+2+3 or its equivalent examination in any stream\"",
+    "verdict": "DIFFERS"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf",
+    "siteNow": [
+      "General"
+    ],
+    "remove": [],
+    "officialMissing": []
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "semesterCredits": {
+      "1": 21,
+      "2": 24,
+      "3": 20,
+      "4": 20
+    },
+    "project": "Sem 2 Mini Project I / Research Publication (2); Sem 3 Mini Project II / Research Seminar (2); Sem 4 Internship/Dissertation/Capstone Project (8)",
+    "internship": "Sem 4 Internship/Dissertation/Capstone Project",
+    "bridge": "Bridge courses: Introduction to Operating Systems, Mathematical Foundation of Computer Science (Sem 1); Introduction to Database Management Systems, Introduction to Object-Oriented Programming (Sem 2). Audit: Fundamentals of Computers (Sem 1), Competitive Programming (Sem 3)",
+    "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "TMC101 Full Stack Development (3)",
+        "TMC102 Computer Networks (3)",
+        "TMC103 Programming and Problem-Solving (3)",
+        "TMC104 Advanced Operating Systems (3)",
+        "Discipline-Specific Elective I (4), one of: Probability and Statistics / Green Computing / Cloud Computing / Cyber Security / Internet of Things / Artificial Intelligence / AI and Data Science / Python Programming",
+        "TMC105 Career Skills - I (2)",
+        "PMC101 Full Stack Development Laboratory (1)",
+        "PMC102 Advanced Operating Systems and Computer Networks Laboratory (1)",
+        "PMC103 Programming and Problem-Solving Laboratory (1)"
+      ],
+      "note": "credits in brackets; number of electives chosen per slot not restated here, see PDF",
+      "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "TMC201 Advanced Database Management Systems (3)",
+        "TMC202 Advanced Java Programming (3)",
+        "TMC203 Data Structures (3)",
+        "Discipline-Specific Elective (4), one of: Machine Learning - 1 / Computer-Aided Simulation and Modelling / Cloud based application development and management / Information security / Human-Computer Interaction",
+        "General Elective I (3): Research Methodology OR Entrepreneurship",
+        "TMC204 Career Skills - II (2)",
+        "MCP201 Mini Project - I / Research Publication (2)",
+        "PMC201 Advanced Database Management Systems Laboratory (1)",
+        "PMC202 Advanced Java Programming Laboratory (1)",
+        "PMC203 Data Structures Laboratory (1)",
+        "GP 201 General Proficiency (1)"
+      ],
+      "note": "credits in brackets; number of electives chosen per slot not restated here, see PDF",
+      "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "TMC301 Design and Analysis of Algorithms (3)",
+        "TMC302 Mobile Application Development (3)",
+        "TMC303 Software Engineering (3)",
+        "Discipline-Specific Elective (4), one of: Machine Learning-2 / DevOps on cloud / Computer system security / Data Visualization / Data Warehousing and Mining",
+        "TMC304 Career Skills - III (2)",
+        "MCP301 Mini Project - II / Research Seminar (2)",
+        "PMC302 Mobile Application Development Laboratory (1)",
+        "PMC303 Software Engineering Laboratory (1)"
+      ],
+      "note": "credits in brackets; number of electives chosen per slot not restated here, see PDF",
+      "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "TMC401 Data Science using R (3)",
+        "Discipline-Specific Elective (4), from: Visual Computing / Advanced Algorithms / Block chain and its applications / Software Project Management / Soft Computing / Cryptography / Natural Language Processing / Generative AI",
+        "General Elective II (3): Personal Finance OR Digital Marketing",
+        "MCP401 Internship/Dissertation/Capstone Project (8)",
+        "PMC401 Data Science using R Laboratory (1)",
+        "GP 401 General Proficiency (1)"
+      ],
+      "note": "credits in brackets; number of electives chosen per slot not restated here, see PDF",
+      "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Learning support on an online portal plus personal counselling sessions",
+      "source": "https://geuonline.com/mca/"
+    },
+    {
+      "claim": "After admission, login to study material, video sessions, e-books, announcements and quizzes",
+      "source": "https://geuonline.com/mca/"
+    }
+  ],
+  "examMode": {
+    "value": "NOT PUBLISHED (decision: drop the line). Internal 30 / external 70 marks per course",
+    "source": "https://geuonline.com/wp-content/uploads/2025/03/MCA-Scheme-and-Syllabus-July-2024-Onwards.pdf",
+    "searched": [
+      "https://geuonline.com/mca/",
+      "https://geuonline.com/examination/",
+      "https://geuonline.com/wp-content/uploads/2026/11/ODL-and-OL-Back-Exam-Notification-Notice-Nov-2026-v2.pdf"
+    ],
+    "siteNow": "lib/data.ts:8662 \"Online\"",
+    "verdict": "NOT PUBLISHED"
+  },
+  "careerSupport": [],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11320",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "1474",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "10788",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      }
+    ],
+    "online202627": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee: MAJOR, note only, no change to fee fields. FIX-LOG: portal prints Rs 42,500 per year (Years I and II), we show \"Not published\".",
+    "Hub content JSON: redFlags.0 (\"does not publish a single confirmed fee\") and faqs.4 are inaccurate. Reword without a figure: the university publishes a per-year fee, not a programme total; confirm the current figure in writing. faqs.1 to the official Mathematics rule; faqs.2 may add the 5-year maximum.",
+    "Eligibility: print \"10+2+3 with Mathematics or equivalent\". The top-level line without Mathematics must not reach MCA pages.",
+    "Exam mode: not published. Drop \"Online\" from MCA copy (R1); print the 30/70 split only.",
+    "Guide-ready: yes."
+  ]
+}

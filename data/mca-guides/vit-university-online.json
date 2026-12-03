@@ -1,0 +1,173 @@
+{
+  "id": "vit-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/vit-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "VIT's online MCA runs for 24 months in mixed mode, with recorded lessons and a weekly live session for each subject. End-term exams are held offline, at exam centres. You can specialise in AI and Machine Learning or Cyber Security by earning at least 20 credits from that elective basket, or pick from the General basket.",
+      "sources": [
+        "https://programmes.vitonline.in/master-of-computer-application",
+        "https://vitonline.in/wp-content/uploads/2026/08/AC_27.11.24_Online_MCA_One_Page_Curriculum.pdf"
+      ]
+    },
+    "structure": {
+      "text": "The curriculum counts credits, not a fixed semester plan. Ten core courses, elective courses and a project make up the 80 graded credits, plus a short maths bridge course.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "24 months",
+          "source": "https://programmes.vitonline.in/master-of-computer-application"
+        },
+        {
+          "label": "Credits",
+          "value": "80 graded: Discipline Core 40, Discipline Elective 28, Project 12",
+          "source": "https://vitonline.in/wp-content/uploads/2026/08/AC_27.11.24_Online_MCA_One_Page_Curriculum.pdf"
+        },
+        {
+          "label": "Core courses",
+          "value": "Discrete Mathematical Structures, Python Programming, Data Structures and Algorithms, Operating Systems, Database Systems, Statistics For Data Science, Computer Networks, Software Engineering, Programming In Java, Computer Organization",
+          "source": "https://vitonline.in/wp-content/uploads/2026/08/AC_27.11.24_Online_MCA_One_Page_Curriculum.pdf"
+        },
+        {
+          "label": "Bridge course",
+          "value": "Foundations of Mathematics, 2 non-graded credits",
+          "source": "https://vitonline.in/wp-content/uploads/2026/08/AC_27.11.24_Online_MCA_One_Page_Curriculum.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Project of 12 credits, with a Seminar in semester 4",
+          "source": "https://programmes.vitonline.in/master-of-computer-application"
+        },
+        {
+          "label": "Assessment",
+          "value": "Internal 30% and end-term 70%, with at least 50% overall needed in each course",
+          "source": "https://programmes.vitonline.in/master-of-computer-application"
+        }
+      ],
+      "sources": [
+        "https://programmes.vitonline.in/master-of-computer-application",
+        "https://vitonline.in/wp-content/uploads/2026/08/AC_27.11.24_Online_MCA_One_Page_Curriculum.pdf"
+      ]
+    },
+    "learning": {
+      "text": "Lessons are recorded, with one live hour a week for each subject.",
+      "items": [
+        {
+          "text": "Recorded lessons plus a live session of 1 hour a week per subject.",
+          "source": "https://programmes.vitonline.in/master-of-computer-application"
+        },
+        {
+          "text": "A choice of weekday or weekend batch.",
+          "source": "https://programmes.vitonline.in/master-of-computer-application"
+        },
+        {
+          "text": "V-PROPEL, a virtual programming lab that checks your code automatically in 25+ languages, as the university describes it.",
+          "source": "https://programmes.vitonline.in/master-of-computer-application"
+        },
+        {
+          "text": "Weekly quizzes, a continuous assessment test and digital assignments for internal marks.",
+          "source": "https://programmes.vitonline.in/master-of-computer-application"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "specSlug": "artificial-intelligence-and-machine-learning",
+        "text": "The basket holds Artificial Intelligence, Big Data Analytics, Machine Learning, Exploratory Data Analysis, Foundations of Deep Learning, Data Visualization, Natural Language Processing and Web and Social Media Analytics.",
+        "source": "https://vitonline.in/wp-content/uploads/2026/08/AC_27.11.24_Online_MCA_One_Page_Curriculum.pdf"
+      },
+      {
+        "name": "Cyber Security",
+        "specSlug": "cybersecurity",
+        "text": "The basket holds Blockchain Technologies, Cyber Forensics, Cryptography and Network Security, Information Security, Penetration Testing, Malware Analysis, Web Security and Data Privacy and Preservation.",
+        "source": "https://vitonline.in/wp-content/uploads/2026/08/AC_27.11.24_Online_MCA_One_Page_Curriculum.pdf"
+      },
+      {
+        "name": "General",
+        "specSlug": "general",
+        "text": "The General basket holds Software Quality Assurance and Reliability, Virtual And Augmented Reality, Mobile Application Development, Data Mining Techniques, Cyber Security, Computer Vision, Full Stack Web Development and Software Project Management.",
+        "source": "https://vitonline.in/wp-content/uploads/2026/08/AC_27.11.24_Online_MCA_One_Page_Curriculum.pdf"
+      }
+    ],
+    "examMode": {
+      "value": "End-term exams are held offline at exam centres",
+      "source": "https://programmes.vitonline.in/master-of-computer-application"
+    },
+    "eligibility": {
+      "text": "A BCA, B.Sc. (Computer Science or IT), or a bachelor's in Computer Science and Engineering or IT, or equivalent, with at least 50% (45% for SC/ST). Or any bachelor's of at least three years (B.E., B.Tech., B.Sc., B.Com., B.A. or B.Voc.) with at least 50% (45% for SC/ST) and Mathematics as a subject at 10+2 or graduation level.",
+      "source": "https://programmes.vitonline.in/master-of-computer-application"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You studied maths in Class 12 or in your degree, even if the degree itself is a B.Com or B.A.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You prefer sitting exams in a hall to taking them online.",
+          "basis": "examMode"
+        },
+        {
+          "text": "Your weeks are uneven. VIT offers both weekday and weekend batches.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You did not study maths at 10+2 or in your degree, and your degree is not in computing.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You cannot travel to an exam centre for end-term exams.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The core is strong on programming, systems and statistics, which fits developer and data roles. Pick the AI basket for machine learning jobs, or the Cyber Security basket for security work.",
+      "roles": [
+        "Software developer",
+        "Data analyst",
+        "Machine learning engineer",
+        "Cybersecurity analyst",
+        "Mobile app developer"
+      ],
+      "support": [
+        {
+          "text": "Recorded sessions on LinkedIn profiles, interview preparation, job search and resume building, with interview guidebooks. Emeritus provides these, and VIT states it makes no job commitment.",
+          "source": "https://programmes.vitonline.in/master-of-computer-application"
+        },
+        {
+          "text": "VIT alumni status and access to the alumni network.",
+          "source": "https://programmes.vitonline.in/master-of-computer-application"
+        }
+      ],
+      "sources": [
+        "https://programmes.vitonline.in/master-of-computer-application"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths for the VIT online MCA?",
+        "a": "Only if your degree is not in computing. A B.Com, B.A. or other non-computing degree needs Mathematics as a subject at 10+2 or graduation level, plus at least 50% marks (45% for SC/ST).",
+        "source": "https://programmes.vitonline.in/master-of-computer-application"
+      },
+      {
+        "q": "Are the VIT online MCA exams online?",
+        "a": "No. The end-term exams are held offline at exam centres. Internal marks come from weekly quizzes, a continuous assessment test and digital assignments.",
+        "source": "https://programmes.vitonline.in/master-of-computer-application"
+      },
+      {
+        "q": "How do I specialise in the VIT online MCA?",
+        "a": "Earn at least 20 credits from the AI and Machine Learning basket or the Cyber Security basket. You can also take electives from the General basket.",
+        "source": "https://vitonline.in/wp-content/uploads/2026/08/AC_27.11.24_Online_MCA_One_Page_Curriculum.pdf"
+      },
+      {
+        "q": "Do I need work experience for the VIT online MCA?",
+        "a": "No. The university sets no minimum work experience.",
+        "source": "https://programmes.vitonline.in/master-of-computer-application"
+      }
+    ]
+  }
+}

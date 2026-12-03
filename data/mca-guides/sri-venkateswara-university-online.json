@@ -1,0 +1,155 @@
+{
+  "id": "sri-venkateswara-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/sri-venkateswara-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Sri Venkateswara University's online MCA has a strict entry rule: you need Mathematics at 10+2, and Computer Science or Mathematics in every semester of your degree. The course list is core computer science, with Java in the first two semesters and lab work every semester. There is no specialisation; you shape the degree through generic and open electives.",
+      "sources": [
+        "https://www.svuonline.in/online-mca",
+        "https://www.svuonline.in/online-mca/eligibility"
+      ]
+    },
+    "structure": {
+      "text": "Semester 3 brings a minor project and a technical seminar, and semester 4 is generic electives plus the major project. Elective areas include AI, data science, deep learning, cloud computing, IoT, and cryptography and network security.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://www.svuonline.in/online-mca"
+        },
+        {
+          "label": "Credits",
+          "value": "96 in total",
+          "source": "https://www.svuonline.in/online-mca/eligibility"
+        },
+        {
+          "label": "Projects",
+          "value": "Minor project work and technical seminar in semester 3, major project work in semester 4",
+          "source": "https://www.svuonline.in/online-mca"
+        }
+      ],
+      "sources": [
+        "https://www.svuonline.in/online-mca"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Discrete Mathematical Structures",
+          "Object Oriented Programming with Java",
+          "Computer Organization",
+          "Operating Systems",
+          "Generic Elective",
+          "Object Oriented Programming Lab",
+          "Operating Systems Lab"
+        ],
+        "source": "https://www.svuonline.in/online-mca"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Computer Oriented Operations Research",
+          "Data Structures using Java",
+          "Data Communication and Computer Networks",
+          "Advanced Database Management Systems",
+          "Generic Elective",
+          "Group Discussion",
+          "Software Lab II",
+          "Data Structures Lab",
+          "Advanced Database Management Systems Lab"
+        ],
+        "source": "https://www.svuonline.in/online-mca"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Software Engineering",
+          "Computer Graphics",
+          "Web Technologies",
+          "Generic Electives",
+          "Open Elective",
+          "Technical Seminar",
+          "Software Lab III",
+          "Web Technologies Lab",
+          "Minor Project Work"
+        ],
+        "source": "https://www.svuonline.in/online-mca"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Generic Electives",
+          "Major Project Work"
+        ],
+        "source": "https://www.svuonline.in/online-mca"
+      }
+    ],
+    "learning": {
+      "text": "Teaching runs online on an interactive LMS, with lab work in every semester.",
+      "items": [
+        {
+          "text": "Delivered online through an interactive LMS, with lab work every semester.",
+          "source": "https://www.svuonline.in/online-mca"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A BCA, a Computer Science Engineering degree or any bachelor's degree of at least 3 years, with 10+2 or equivalent with Mathematics. You must also have studied at least one Computer Science subject, or Mathematics, in all semesters of the degree. There is no minimum percentage in the printed rule.",
+      "source": "https://www.svuonline.in/online-mca/eligibility"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your degree had Mathematics or a Computer Science subject every semester, and you had maths at 10+2.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want regular lab practice. Every semester has lab work.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "Your degree had maths or computing in only some semesters. SVU asks for one of them in all semesters.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want a specialisation track. SVU has none, and you shape the degree through generic and open electives.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "SVU's MCA page offers role names but no placement service. Java in the first two semesters, advanced databases and web technologies suit developer and database work, and electives such as cloud computing and cryptography reach further.",
+      "roles": [
+        "Software developer",
+        "Full-stack developer",
+        "Database administrator",
+        "Cloud engineer",
+        "Cybersecurity analyst"
+      ],
+      "sources": [
+        "https://www.svuonline.in/online-mca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can a B.Com graduate join the SVU online MCA?",
+        "a": "Only with Mathematics at 10+2 and either a Computer Science subject or Mathematics in every semester of the degree. SVU prints no minimum percentage.",
+        "source": "https://www.svuonline.in/online-mca/eligibility"
+      },
+      {
+        "q": "How many credits is the SVU online MCA?",
+        "a": "96 credits in total, over 2 years.",
+        "source": "https://www.svuonline.in/online-mca/eligibility"
+      },
+      {
+        "q": "Does the SVU online MCA have a project?",
+        "a": "Yes. Semester 3 has a minor project and a technical seminar, and semester 4 has the major project.",
+        "source": "https://www.svuonline.in/online-mca"
+      }
+    ]
+  }
+}

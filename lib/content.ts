@@ -1214,6 +1214,18 @@ export function getBcaSpecContent(spec: string): SpecContent | null {
   }
 }
 
+// ── MCA spec pages (P0 cleanup, 3 Dec 2026) ──────────────────────────────────
+// audits/mca-inventory-2026-12-03.md 2B and L16: MCA spec pages printed the MBA
+// fallback (Management Trainee, General Manager / VP, "management skills"), the
+// "most in-demand across both MBA and MCA" line, the MBA Business Analytics
+// McKinsey/BCG copy through the 'data analytics' alias, and unsourced market
+// figures. The four BCA subject areas are MCA subject areas too, and the BCA
+// filter drops every one of those strings, so MCA uses the same lookup: no
+// fallback, topics and a clean overview only, null otherwise.
+export function getMcaSpecContent(spec: string): SpecContent | null {
+  return getBcaSpecContent(spec)
+}
+
 // ── MA subject pages (MA page rules, 3 Dec 2026) ─────────────────────────────
 // Same contract as getBcaSpecContent, for MA. MA spec pages fell through to
 // getSpecFallback, which prints MBA copy ("broad management/technical

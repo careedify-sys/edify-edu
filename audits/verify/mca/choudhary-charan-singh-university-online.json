@@ -1,0 +1,57 @@
+{
+  "id": "choudhary-charan-singh-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "Total Fees ₹ 62,200/-",
+    "variants": [
+      "1st Year: Registration Fee ₹200; Exam Fee ₹3,000; Course Fee ₹28,000; Annual Fee ₹31,200",
+      "2nd Year: Exam Fee ₹3,000; Course Fee ₹28,000; Annual Fee ₹31,000"
+    ],
+    "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10453 '₹62,200'; :10432 programFees.mca 62200",
+    "verdict": "MATCH",
+    "note": "University-printed total; includes registration and exam fees"
+  },
+  "duration": { "value": "2 years", "max": null, "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Graduate in any stream with Mathematics at 10+2 or UG level, OR BCA/B.Sc. (Computer Science/IT/Computer Applications) or equivalent, with 50% marks. 5% relaxation for SC/ST.",
+    "mathsRequired": true,
+    "minPercent": 50,
+    "relaxation": "5% for SC/ST",
+    "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10456 same",
+    "verdict": "MATCH"
+  },
+  "specialisations": { "list": [], "general": true, "note": "Sem 4 has two electives from 'List A'; list not printed", "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html", "accessed": "2026-12-03", "siteNow": "lib/data.ts:10452 ['General']", "verdict": "MATCH" },
+  "structure": { "semesters": 4, "credits": null, "project": null, "internship": null, "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["MCA-101 Computer Concepts and C Programming", "MCA-102 Computer Organization & Architecture", "MCA-103 Management Information Systems", "MCA-104 Communication and Presentation Skills", "MCA-105 Mathematics I", "MCA-106 Lab of PC Package Tools", "MCA-107 Lab of Structured Language (C)"] },
+    { "semester": 2, "subjects": ["MCA-201 Data Structures and File Organization", "MCA-202 Operating System", "MCA-203 Computer Graphics and Multimedia", "MCA-204 Organizational Behavior & HR", "MCA-205 Mathematics II", "MCA-206 Graphics Lab", "MCA-207 Data Structure Lab"] },
+    { "semester": 3, "subjects": ["MCA-301 Mathematics III", "MCA-302 Computer Networks", "MCA-303 Database Management Systems", "MCA-304 Theory of Computation", "MCA-305 Object Oriented Programming Systems", "MCA-306 DBMS Lab", "MCA-307 OOPS Lab (C++)"] },
+    { "semester": 4, "subjects": ["MCA-401 Software Engineering", "MCA-402 Compiler Design", "MCA-403 Design and Analysis of Algorithm", "MCA-404 Elective-I from List A", "MCA-405 Elective-II from List A", "MCA-406 Software Engineering Lab", "MCA-407 Design and Analysis of Algorithm Lab"] }
+  ],
+  "curriculumSource": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html",
+  "learning": [ { "item": "Mode of Learning: Online", "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html" } ],
+  "examMode": { "value": "Typically conducted online through proctored assessments (FAQ)", "status": "FOUND", "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html" },
+  "careerSupport": [ { "item": "Career roles listed only: Software Developer, System Analyst, Web & App Developer, Database Administrator, IT Support Specialist. No placement service described.", "source": "https://www.ccsuniversitycdoe.com/masters-computer-applications-ol.html" } ],
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 11991, "year": "2026-27", "session": "July", "mode": "Online(OL)", "program": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 12545, "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "program": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 2358, "year": "2025-26", "session": "", "mode": "Open and Distance Learning (ODL)", "program": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 9632, "year": "2024-25", "session": "", "mode": "ODL (Category-I)", "program": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": { "status": "not checked" },
+  "guideReady": true,
+  "decisions": [ "No site fact change. Guide adds the course list, fee breakdown as printed and exam statement as stated by the university." ]
+}

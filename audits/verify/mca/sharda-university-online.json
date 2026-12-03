@@ -1,0 +1,107 @@
+{
+  "id": "sharda-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://shardaonline.ai/programs/sharda/mca/",
+  "brochureUrl": null,
+  "blocked": [
+    {"url": "https://shardaonline.ai/programs/sharda/mca/ (Download Brochure)", "why": "button only, no PDF URL in the page"}
+  ],
+  "fee": {
+    "printed": "Domestic (Indian nationals): Total Program Fee ₹1,30,000; Per Semester ₹32,500; Per Year ₹65,000",
+    "variants": [
+      "Registration ₹500 one-time and Exam ₹3,500 per year (Indian nationals), listed separately",
+      "SAARC: Registration ₹1,000; Exam ₹5,000 per year. International: Total Program Fee $2,000; $500 per semester; $1,000 per year; Registration $10; Exam $60 per year",
+      "Campus Immersion variant (separate, domestic only): ₹80,000 per semester; ₹1,60,000 per year; Total ₹3,20,000",
+      "FAQ repeats ₹32,500 per semester, ₹65,000 per year, ₹1,30,000 full programme",
+      "Page: 'Curriculum and fees last reviewed: 1 December 2026'"
+    ],
+    "source": "https://shardaonline.ai/programs/sharda/mca/",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:2383 programFees.mca 120000; :2438 MCA.fees '₹1.2L'. MAJOR: DO NOT CHANGE",
+    "verdict": "DIFFERS",
+    "note": "MAJOR: note only, no change"
+  },
+  "duration": {"value": "2 Years, 4 Semesters", "max": null, "intake": "Jan / July", "source": "https://shardaonline.ai/programs/sharda/mca/", "accessed": "2026-12-03"},
+  "eligibility": {
+    "value": "BCA / B.Sc. CS",
+    "mathsRequired": null,
+    "minPercent": null,
+    "relaxation": null,
+    "note": "Only this hero line is printed; no percentage, maths or bridge rule on the page",
+    "source": "https://shardaonline.ai/programs/sharda/mca/",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": ["AI & Generative AI", "MLOps & AI Engineering", "Data Science & Big Data", "Full-Stack Development", "Cloud Computing", "Cybersecurity"],
+    "general": false,
+    "selection": "Chosen at the start of Semester 3 (FAQ)",
+    "countConflict": "Hero says '9 Tracks' and '9 Specialisations'; FAQ says 'Six tracks' and six curricula are published. Count not printed.",
+    "siteNow": "lib/data.ts:2437 ['Artificial Intelligence & Machine Learning','Cybersecurity','Data Science']",
+    "notOffered": ["Artificial Intelligence & Machine Learning (official name is 'AI & Generative AI')"],
+    "renamed": {"Data Science": "Data Science & Big Data", "Artificial Intelligence & Machine Learning": "AI & Generative AI"},
+    "missing": ["MLOps & AI Engineering", "Full-Stack Development", "Cloud Computing"],
+    "source": "https://shardaonline.ai/programs/sharda/mca/",
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": "80 in total (FAQ): Sem 1 18, Sem 2 23, Sem 3 21, Sem 4 18 (as printed)",
+    "project": "Semester 4 'Capstone Project / Professional Portfolio'",
+    "projectCreditConflict": "Curriculum lists the capstone at 6 credits; overview says '8-credit industry capstone'. Credit value not printed.",
+    "internship": "not stated",
+    "source": "https://shardaonline.ai/programs/sharda/mca/"
+  },
+  "curriculum": [
+    {"semester": 1, "track": "all (Computing Foundations, 18 credits)", "subjects": ["Database Management Systems & SQL", "Computational Thinking & Problem Solving", "Operating Systems (Unix & the Command Line)", "Computer Systems, Digital Logic & Architecture", "Mathematics for Computing: Logic, Statistics & Linear Algebra Essentials", "Database Systems & SQL Lab", "Computational Thinking & Problem Solving Lab", "Operating Systems Lab"]},
+    {"semester": 2, "track": "all (Core Programming, Data & AI Foundations, 23 credits)", "subjects": ["Data Structures & Algorithmic Problem Solving", "Application Development with Python", "Applied Machine Learning & AI Foundations", "Data Structures Lab", "Application Development with Python Lab", "Applied Machine Learning & AI Lab", "Data Warehousing & Mining", "Software Engineering, Agile & DevOps Practices", "Aptitude, Logical Reasoning & Professional Skills", "Object-Oriented Programming with Java"]},
+    {"semester": 3, "track": "common core", "subjects": ["Design & Analysis of Algorithms (with Lab)", "Object-Oriented Modelling & Design Patterns (with Lab)", "IT Project & Product Management"]},
+    {"semester": 4, "track": "common core", "subjects": ["Capstone Project / Professional Portfolio"]},
+    {"semester": 3, "track": "MLOps & AI Engineering", "subjects": ["Advanced Machine Learning", "Model Deployment & Serving", "Data Engineering for ML Systems"]},
+    {"semester": 4, "track": "MLOps & AI Engineering", "subjects": ["Model Monitoring & Performance Analytics", "Kubernetes & Scalable ML Workloads", "GenAI Ops (RAG Pipelines, LLMOps & AI Platform Engineering)"]},
+    {"semester": 3, "track": "Data Science & Big Data", "subjects": ["Statistical Methods for Data-Driven Decisions", "Business Intelligence", "Predictive Analytics with Machine Learning"]},
+    {"semester": 4, "track": "Data Science & Big Data", "subjects": ["Data Engineering", "Time Series Analytics", "Cloud Data Platforms & DataOps"]},
+    {"semester": 3, "track": "Full-Stack Development", "subjects": ["Mobile & Cross-Platform App Development", "Advanced Frontend Engineering", "Backend Engineering & API Design"]},
+    {"semester": 4, "track": "Full-Stack Development", "subjects": ["Modern Full-Stack Frameworks & Deployment", "AI-Powered Web Applications", "DevOps & Cloud Delivery for Full-Stack"]},
+    {"semester": 3, "track": "Cloud Computing", "subjects": ["Cloud Networking, Identity & Security", "Containers and Infrastructure as Code", "AI Deployment on the Cloud"]},
+    {"semester": 4, "track": "Cloud Computing", "subjects": ["Cloud Infrastructure and Services", "Internet of Things & Edge Computing", "Cloud-Native Application Development & Microservices"]},
+    {"semester": 3, "track": "Cybersecurity", "subjects": ["Network Security & Cryptography", "Cyber Threat Intelligence", "Cyber Security: Concept and Practices"]},
+    {"semester": 4, "track": "Cybersecurity", "subjects": ["Ethical Hacking & Vulnerability Assessment", "Cloud Security", "Digital Forensics & Privacy"]},
+    {"semester": "3-4", "track": "AI & Generative AI", "subjects": [], "note": "NOT PRINTED: the AI & Generative AI tab (Statistical Methods for Data-Driven Decisions, Applied Machine Learning Foundations, Agentic AI; Predictive Analytics with Machine Learning, Advanced NLP, Generative AI Application Engineering) conflicts with the FAQ's 'Artificial Intelligence specialisation' course list. Two official lists conflict, so the track courses are not printed"}
+  ],
+  "curriculumSource": "https://shardaonline.ai/programs/sharda/mca/",
+  "learning": [
+    {"item": "Web platform with study material and digitised lectures", "source": "https://shardaonline.ai/programs/sharda/mca/"},
+    {"item": "Virtual labs in the browser (Docker sandbox, ML notebooks, cyber range)", "source": "https://shardaonline.ai/programs/sharda/mca/"},
+    {"item": "Progress dashboard; AI mock-interviewer; AI-generated quizzes and code review", "source": "https://shardaonline.ai/programs/sharda/mca/"},
+    {"item": "Mobile app with in-app coding, timetable, attendance and class chat", "source": "https://shardaonline.ai/programs/sharda/mca/"}
+  ],
+  "examMode": {"value": "NOT PUBLISHED (page mentions only examination fees and an 'Exam Portal' link)", "source": null, "accessed": "2026-12-03"},
+  "careerSupport": [
+    {"item": "AI Interviewer for mock interviews; resume builder", "source": "https://shardaonline.ai/programs/sharda/mca/"},
+    {"item": "'Talk to a Placement Counsellor' and end-to-end placement support (as stated)", "source": "https://shardaonline.ai/programs/sharda/mca/"}
+  ],
+  "notRecorded": ["Placement rate, average/highest package, salary bands, recruiter names and student-story employers"],
+  "deb": {
+    "rows": [
+      {"srNo": 11575, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Sharda University", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 3253, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Sharda University", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 3491, "year": "2024-25", "session": "", "mode": "Online (Entitled)", "name": "SHARDA UNIVERSITY", "program": "MASTER OF COMPUTER APPLICATIONS"}
+    ],
+    "onlineEntitled2026_27": true,
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (MAJOR): note only. Portal prints Total Program Fee ₹1,30,000 (₹32,500 a semester, ₹65,000 a year); we show ₹1.2L / 120000. FIX-LOG note, no change.",
+    "Eligibility: printed rule is 'BCA / B.Sc. CS'. Our MCA pages fall back to 'Graduation (no minimum percentage published)' (lib/data.ts:2415), which reads as any graduate. Set an MCA-specific eligibility of 'BCA / B.Sc. CS, as stated by the university'.",
+    "Specialisations: Cybersecurity matches. 'Data Science' is 'Data Science & Big Data' and 'Artificial Intelligence & Machine Learning' is 'AI & Generative AI': relabel display names only, keep existing URLs (content freeze). MLOps & AI Engineering, Full-Stack Development and Cloud Computing are offered but have no page; do not add pages before 9 Jan 2027. Mention them in guide text only.",
+    "Track count: '9' and 'six' both printed. Do not print a count.",
+    "AI & Generative AI track courses: tab and FAQ conflict. Do not print the track's semester 3-4 courses.",
+    "Capstone credits: 6 vs 8 printed. Do not print the credit value.",
+    "Exam mode: not published. Drop the 'Online' exam line from MCA copy.",
+    "Employer list (lib/data.ts:2442) and placement figures: drop.",
+    "Guide-ready: yes."
+  ]
+}

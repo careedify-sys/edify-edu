@@ -1,0 +1,152 @@
+{
+  "id": "silver-oak-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/silver-oak-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Silver Oak University's online MCA is self-paced and leans toward building things. There is a software project in semesters 2 and 3, and the practical electives let you choose between tools, such as PHP with Laravel or WordPress, and React Native or Flutter for mobile apps. Semester 4 closes with a major project or training.",
+      "sources": [
+        "https://ol.silveroakuni.ac.in/mca",
+        "https://ol.silveroakuni.ac.in/mca/sem2",
+        "https://ol.silveroakuni.ac.in/mca/sem3"
+      ]
+    },
+    "structure": {
+      "text": "Most theory papers have a matching practical. Semester 3 adds machine learning and cloud computing, and semester 4 covers information security.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://ol.silveroakuni.ac.in/mca"
+        },
+        {
+          "label": "Projects",
+          "value": "Software Project I in semester 2, Software Project II in semester 3, major project or training in semester 4",
+          "source": "https://ol.silveroakuni.ac.in/mca/sem4"
+        }
+      ],
+      "sources": [
+        "https://ol.silveroakuni.ac.in/mca"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Core Java",
+          "Database Management System",
+          "Computer Network",
+          "Practical 1 - Core Java",
+          "Practical 2 - Data Management System",
+          "Foundation of Mathematics"
+        ],
+        "source": "https://ol.silveroakuni.ac.in/mca/sem1"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Software Engineering",
+          "Python Programming",
+          "Advance Web Design",
+          "Practical-3 Python Programming",
+          "Practical-4 Advance Web Design",
+          "Practical-5 PHP with Laravel or Web Application Development using Wordpress",
+          "Software Project -I"
+        ],
+        "source": "https://ol.silveroakuni.ac.in/mca/sem2"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Research Methodology",
+          "Machine Learning",
+          "Cloud Computing",
+          "Practical 1 - Machine Learning",
+          "Practical 2 - Cloud Computing",
+          "Practical 3 - Mobile Application Development Using React Native or Using Flutter",
+          "Software Project -II"
+        ],
+        "source": "https://ol.silveroakuni.ac.in/mca/sem3"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Digital Marketing and Content Writing or E-Commerce",
+          "Information Security",
+          "Practicals 1 - Information Security",
+          "Major project /Training"
+        ],
+        "source": "https://ol.silveroakuni.ac.in/mca/sem4"
+      }
+    ],
+    "learning": {
+      "text": "Study is self-paced through an online portal.",
+      "items": [
+        {
+          "text": "A self-paced learning system, with portal access to digital lectures and e-resources.",
+          "source": "https://ol.silveroakuni.ac.in/mca"
+        },
+        {
+          "text": "Practical learning through projects, case studies and application-based assignments.",
+          "source": "https://ol.silveroakuni.ac.in/mca"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A bachelor's degree from a recognised university in any discipline, preferably in Computer Science, Information Technology or a related field, with at least 50% aggregate. Applicants from other streams may be considered on merit or relevant experience.",
+      "source": "https://ol.silveroakuni.ac.in/mca"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want to set your own study pace.",
+          "basis": "learning"
+        },
+        {
+          "text": "You want to build web and mobile apps with Laravel, WordPress, React Native or Flutter.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You need scheduled live classes to stay on track. Silver Oak describes a self-paced system.",
+          "basis": "learning"
+        },
+        {
+          "text": "Your degree is below 50% aggregate.",
+          "basis": "eligibility"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Silver Oak's MCA page names roles but no placement service. The Laravel or WordPress and React Native or Flutter practicals give the course a web and mobile focus.",
+      "roles": [
+        "Software developer",
+        "Application programmer",
+        "System analyst",
+        "Database executive"
+      ],
+      "rolesFromUniversity": true,
+      "sources": [
+        "https://ol.silveroakuni.ac.in/mca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need a computer science degree for the Silver Oak online MCA?",
+        "a": "No. Any discipline qualifies, though Silver Oak prefers Computer Science, IT or a related field. You need at least 50% aggregate.",
+        "source": "https://ol.silveroakuni.ac.in/mca"
+      },
+      {
+        "q": "Are there live classes in the Silver Oak online MCA?",
+        "a": "Silver Oak describes a self-paced system with digital lectures and e-resources on its portal.",
+        "source": "https://ol.silveroakuni.ac.in/mca"
+      },
+      {
+        "q": "What projects are in the Silver Oak online MCA?",
+        "a": "Software Project I in semester 2, Software Project II in semester 3, and a major project or training in semester 4.",
+        "source": "https://ol.silveroakuni.ac.in/mca/sem4"
+      }
+    ]
+  }
+}

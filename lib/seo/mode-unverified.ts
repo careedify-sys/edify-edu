@@ -42,9 +42,10 @@ export const MODE_UNVERIFIED_UNIS: ReadonlySet<string> = new Set([
  *
  * shobhit-university-online|MBA: the UGC-DEB register
  * (deb.ugc.ac.in/Home/HEI_Prog_List, downloaded 2026-11-28) has no Online MBA
- * row for Shobhit Institute of Engineering & Technology in 2025-26 or 2026-27.
- * The last one is 2024-25, "Online (Recognised)". The only 2026-27 Shobhit row
- * is ODL. A missing row can mean not applied, not yet published or lapsed, so
+ * row for Shobhit Institute of Engineering & Technology in 2026-27. MCA QA R2-F2
+ * (2026-12-03): the last one is 2025-26, Online(OL), Sr No 6409, listed as
+ * "Shobit" (the earlier reading missed that spelling and said 2024-25). Every
+ * 2026-27 Shobhit row is ODL. A missing row can mean not applied, not yet published or lapsed, so
  * this says "cannot confirm", not "closed".
  * Sheet: audits/verify/shobhit-university-online-mba-2026-11-28.md, row 7.
  *
@@ -58,18 +59,20 @@ export interface ProgrammeModeDoubt {
 
 export const MODE_UNVERIFIED_PROGRAMMES: ReadonlyMap<string, ProgrammeModeDoubt> = new Map([
   ['shobhit-university-online|MBA', {
-    register: 'The UGC DEB programme register shows no Online MBA entry for this university for 2025-26 or 2026-27. The last Online MBA entry is for 2024-25.',
+    register: 'The UGC DEB programme register shows no Online MBA entry for this university for 2026-27. The last Online MBA entry is for 2025-26 (Sr No 6409, listed as "Shobit").',
   }],
   // BCA fact fixes (2026-12-02, decisions R6): deb.ugc.ac.in/Home/HEI_Prog_List
   // read 2026-12-02. GLS: last Online BCA row is 2025-26 (sheet
   // audits/verify/gls-university-online-online-bca-2026-12-02.md, row 2).
-  // Shobhit: no BCA row in any mode or year; the 2026-27 DEB application is only
+  // Shobhit: no Online BCA row for 2026-27; the 2026-27 DEB application is only
   // submitted (audits/verify/shobhit-university-online-online-bca-2026-12.md, rows 12-13).
+  // MCA QA R2-F2 (2026-12-03): the last Online BCA row is 2025-26, Sr No 4996, listed
+  // as "Shobit"; the earlier reading missed that spelling and said no row in any year.
   ['gls-university-online|BCA', {
     register: 'The UGC DEB programme register lists no Online BCA entry for this university for 2026-27. The last Online BCA entry is for 2025-26.',
   }],
   ['shobhit-university-online|BCA', {
-    register: 'The UGC DEB programme register lists no Online BCA entry for this university for 2026-27, or for any earlier year.',
+    register: 'The UGC DEB programme register lists no Online BCA entry for this university for 2026-27. The last Online BCA entry is for 2025-26 (Sr No 4996, listed as "Shobit").',
   }],
 ])
 

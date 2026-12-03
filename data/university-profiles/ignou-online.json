@@ -212,8 +212,8 @@
         }
       ],
       "eligibility": {
-        "value": "Category 1: BCA or bachelor's in Computer Science Engineering or equivalent. Category 2: B.Sc./B.Com./B.A. with Mathematics at 10+2 or graduation level",
-        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670"
+        "value": "Passed BCA / Bachelor Degree in Computer Science Engineering or equivalent; OR passed B.Sc. / B.Com. / B.A. with Mathematics at 10+2 level or at graduation level, with additional bridge courses MCS-201 (Programming in C and Python) and MCS-208 (Data Structures and Algorithms). Students without Mathematics at 10+2 or graduation are not eligible.",
+        "source": "https://www.ignou.ac.in/schools/programme/MCAOL"
       },
       "duration": {
         "value": "2 years",

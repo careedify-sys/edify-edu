@@ -1,0 +1,139 @@
+{
+  "id": "gla-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/gla-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "GLA's online MCA is a single general programme with no specialisation tracks. GLA names its core areas (data structures, operating systems, C, Java and Python, DBMS and software engineering) but publishes no semester-wise subject list. Practice comes through real-time projects, coding challenges and hackathons rather than one named capstone.",
+      "sources": [
+        "https://glaonline.com/program/online-mca"
+      ]
+    },
+    "structure": {
+      "text": "Internships are not mandatory, though GLA encourages them and offers guidance. End-semester exams count for 70% and internal assessment for 30%.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "About 2 years, 4 semesters",
+          "source": "https://glaonline.com/program/online-mca"
+        },
+        {
+          "label": "Practical work",
+          "value": "Real-time projects, coding challenges and hackathons",
+          "source": "https://glaonline.com/program/online-mca"
+        },
+        {
+          "label": "Internship",
+          "value": "Not mandatory; encouraged, with guidance",
+          "source": "https://glaonline.com/faq"
+        },
+        {
+          "label": "Assessment",
+          "value": "Term-end 70%, internal assessment 30%",
+          "source": "https://glaonline.com/admission/evaluation-system"
+        }
+      ],
+      "sources": [
+        "https://glaonline.com/program/online-mca",
+        "https://glaonline.com/faq",
+        "https://glaonline.com/admission/evaluation-system"
+      ]
+    },
+    "learning": {
+      "text": "Classes run on an LMS, with live sessions that are recorded and posted afterwards.",
+      "items": [
+        {
+          "text": "Pre-recorded video lectures, live interactive sessions, e-books, quizzes, formative assessments and discussion forums on the LMS.",
+          "source": "https://glaonline.com/faq"
+        },
+        {
+          "text": "Live classes run to a schedule, and recordings go up on the LMS.",
+          "source": "https://glaonline.com/faq"
+        },
+        {
+          "text": "A dedicated programme coordinator, technical support, doubt-clearing sessions and academic mentoring.",
+          "source": "https://glaonline.com/faq"
+        },
+        {
+          "text": "Core areas: data structures, operating systems, programming in C, Java and Python, DBMS and software engineering, plus AI, ML, cloud computing, cybersecurity and data science.",
+          "source": "https://glaonline.com/program/online-mca"
+        }
+      ]
+    },
+    "examMode": {
+      "value": "Online end-semester exams on a secure AI-proctored platform",
+      "source": "https://glaonline.com/faq"
+    },
+    "eligibility": {
+      "text": "A bachelor's degree from a recognised university, preferably in Science, Computer Applications or IT. Final-year students awaiting results may apply. GLA prints no minimum percentage.",
+      "source": "https://glaonline.com/admission/eligibility"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You hold a non-computing degree. GLA prefers, but does not require, a Science, Computer Applications or IT background.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You miss live classes sometimes. GLA records them and posts them on the LMS.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want to see the full subject list before you apply. GLA names core areas only.",
+          "basis": "learning"
+        },
+        {
+          "text": "You want a set internship. GLA encourages internships but does not require one.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "GLA describes career services and placement support for the MCA, without naming employers on the programme page. Its named core areas, C, Java, Python, DBMS and software engineering, suit developer and database work.",
+      "roles": [
+        "Software developer",
+        "Full-stack developer",
+        "Data analyst",
+        "Systems analyst",
+        "Cloud engineer"
+      ],
+      "support": [
+        {
+          "text": "Career services: resume building, mock interviews, mentorship and access to job opportunities.",
+          "source": "https://glaonline.com/program/online-mca"
+        },
+        {
+          "text": "Placement support and industry mentoring.",
+          "source": "https://glaonline.com/program/online-mca"
+        }
+      ],
+      "sources": [
+        "https://glaonline.com/program/online-mca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need a computer science degree for the GLA online MCA?",
+        "a": "No. GLA asks for a bachelor's degree from a recognised university and prefers a Science, Computer Applications or IT background. It prints no minimum percentage.",
+        "source": "https://glaonline.com/admission/eligibility"
+      },
+      {
+        "q": "Is an internship compulsory in the GLA online MCA?",
+        "a": "No. GLA encourages internships and offers guidance, but they are not mandatory.",
+        "source": "https://glaonline.com/faq"
+      },
+      {
+        "q": "How are GLA online MCA exams conducted?",
+        "a": "End-semester exams are online on a secure AI-proctored platform.",
+        "source": "https://glaonline.com/faq"
+      },
+      {
+        "q": "Does the GLA online MCA have specialisations?",
+        "a": "No. GLA lists no specialisation tracks for the online MCA.",
+        "source": "https://glaonline.com/program/online-mca"
+      }
+    ]
+  }
+}

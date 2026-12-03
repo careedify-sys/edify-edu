@@ -1,0 +1,53 @@
+{
+  "id": "vtu-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": null,
+  "blocked": [
+    {"url": "https://onlinedegree.vtu.ac.in/robots.txt", "why": "Returns HTTP 500 (re-checked 2026-12-03). Treated as disallow, as in the BCA check; no page, fee page or syllabus fetched from this host"},
+    {"url": "https://vtu.ac.in/?s=online+MCA", "why": "Fetched (robots allows). Results are regular-mode MCA circulars only; no online MCA facts"}
+  ],
+  "fee": {"printed": null, "source": null, "accessed": "2026-12-03", "siteNow": "lib/data.ts:3126 MCA.fees 'Not published'; page-content JSON :23 and :63 say not published", "verdict": "MATCH (not published)", "note": "Keep suppressed"},
+  "duration": {"value": null, "source": null, "siteNow": "lib/data.ts:3127 '2 Yrs'; JSON :51 'two-year programme across four semesters'"},
+  "eligibility": {"value": null, "source": null, "siteNow": "lib/data.ts:3106 'Graduation with 50% marks...' (MBA-style); JSON :47 states a maths/CS rule with no source"},
+  "specialisations": {
+    "list": ["MASTER OF COMPUTER APPLICATIONS", "MASTER OF COMPUTER APPLICATIONS (ARTIFICIAL INTELLIGENCE AND DATA SCIENCE)", "MASTER OF COMPUTER APPLICATIONS (CYBER SECURITY AND CLOUD COMPUTING)"],
+    "general": true,
+    "siteNow": "lib/data.ts:3125 ['General','Artificial Intelligence & Data Science','Cyber Security & Cloud Computing']; JSON :5",
+    "notOffered": [],
+    "missing": [],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List (programme names, 2026-27 rows 11163, 4942, 4943)",
+    "accessed": "2026-12-03"
+  },
+  "structure": null,
+  "curriculum": [],
+  "learning": [],
+  "examMode": {"value": null, "source": null, "siteNow": "lib/data.ts:3100 'Online'"},
+  "careerSupport": [],
+  "deb": {
+    "rows": [
+      {"srNo": 11163, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Visveswaraiah Technological University", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 4942, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Visveswaraiah Technological University", "program": "MASTER OF COMPUTER APPLICATIONS (ARTIFICIAL INTELLIGENCE AND DATA SCIENCE)"},
+      {"srNo": 4943, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Visveswaraiah Technological University", "program": "MASTER OF COMPUTER APPLICATIONS (CYBER SECURITY AND CLOUD COMPUTING)"},
+      {"srNo": 2444, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Visveswaraiah Technological University", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 212, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Visveswaraiah Technological University", "program": "MASTER OF COMPUTER APPLICATIONS (ARTIFICIAL INTELLIGENCE AND DATA SCIENCE)"},
+      {"srNo": 637, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Visveswaraiah Technological University", "program": "MASTER OF COMPUTER APPLICATIONS (CYBER SECURITY AND CLOUD COMPUTING)"}
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "The register spells the name 'Visveswaraiah'; the MCA-only CSV filter on 'visvesvaraya' misses these rows. Found in the full deb.csv",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked (site shows B+, below B++; CLAUDE.md asks for a warning callout if confirmed on naac.gov.in)",
+  "decisions": [
+    "Official online portal blocked (robots.txt HTTP 500). No guide.",
+    "Specs: the three DEB programme names match our three specs. Keep.",
+    "DEB: Online(OL) MCA rows for 2026-27 (11163, 4942, 4943). No gating.",
+    "Fee: keep 'Not published'.",
+    "Eligibility: no official source today. Drop the MBA-style fallback on MCA pages and neutralise page-content JSON :47 (no maths/CS claim; tell readers to check eligibility with the university).",
+    "Exam mode and employer list (lib/data.ts:3130): no source. Drop on MCA pages.",
+    "Internship line (lib/data.ts:3131): no source. Drop.",
+    "NAAC B+: not checked on naac.gov.in in this pass. Flag for the NAAC pass; if confirmed below B++, add a warning callout.",
+    "Guide-ready: no."
+  ]
+}
