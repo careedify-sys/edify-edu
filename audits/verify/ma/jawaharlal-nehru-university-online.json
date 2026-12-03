@@ -1,0 +1,131 @@
+{
+  "id": "jawaharlal-nehru-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": false,
+  "debEntitledOnlineMa": true,
+  "pageUrl": null,
+  "otherOfficialUrls": [
+    "https://www.jnu.ac.in/sites/default/files/admission/e-Prospectus-PG-ADOP-2026-27.pdf",
+    "https://www.jnu.ac.in/sites/default/files/admission/eProspectus_DOP2026-27.pdf"
+  ],
+  "blocked": [
+    {
+      "url": "https://www.jnu.ac.in/scel",
+      "why": "HTTP 404; no Special Centre for E-Learning programme page found on jnu.ac.in"
+    },
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "returns HTTP 403 (per brief); not needed"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "perPeriod": null,
+    "source": null,
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:8241 '₹58K – ₹130K'",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": null,
+    "max": null,
+    "source": null
+  },
+  "eligibility": {
+    "value": null,
+    "source": null,
+    "siteNow": "lib/data.ts:8231 '50% in graduation' (top-level; MA block has none)",
+    "verdict": "NOT PUBLISHED"
+  },
+  "subjects": [
+    {
+      "name": "Sanskrit",
+      "onPortal": false,
+      "onOurSite": false,
+      "source": "https://www.jnu.ac.in/sites/default/files/admission/e-Prospectus-PG-ADOP-2026-27.pdf",
+      "debOnline": true,
+      "debRow": "row 12, 2026-27 July Online(OL) MASTER OF ARTS (SANSKRIT); 2025-26 row 3609 Online(OL); entitled every year since 2021-22",
+      "syllabus": []
+    },
+    {
+      "name": "English",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Political Science",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Sociology",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Psychology",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Economics",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "History",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Public Administration",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    }
+  ],
+  "learning": null,
+  "examMode": null,
+  "support": null,
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "naac.gov.in not checked in this pass; site shows A++ at lib/data.ts:8222"
+  },
+  "notes": [
+    "DEB lists exactly one online MA for JNU: MASTER OF ARTS (SANSKRIT), row 12, 2026-27 July Online(OL). No other MA subject has an online row in any year.",
+    "JNU 2026-27 PG/ADOP and DOP prospectuses list only regular programmes admitted through CUET-PG. \"Special Centre for E-Learning\" appears only as a centre name; no online programme, fee or admission route is printed. Decision: offersOnlineMa false (DEB-entitled for Sanskrit, but no official admission route found). Hub should not present an online MA as open for admission.",
+    "All 7 site specs (English, Political Science, Sociology, Psychology, Economics, History, Public Administration) are the templated block: none has a DEB online row and none is on any JNU online page. Sanskrit, the only DEB online subject, is not on our site.",
+    "Fee ₹58K – ₹130K (lib/data.ts:8241) is the suspected placeholder range; no official source backs any part of it. Top-level feeMin 90000 / feeMax 200000 (:8228-8229) also unbacked for MA.",
+    "roles / topCompanies / careerOutcome at :8243-8247 are generic template lines; no official source.",
+    "No data/university-profiles/jawaharlal-nehru-university-online.json exists."
+  ]
+}

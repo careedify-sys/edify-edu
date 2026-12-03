@@ -108,6 +108,9 @@ const publishedHead = feesData.filter(row => {
   // decides the row, and a list-only labelled fee (notTotal) is not a published total.
   for (const p of progs) {
     const e = getExactFee(u, p as Program)
+    // MA fact fixes (2026-12-03): the same per-period rule as feeCells. A per-year
+    // or per-semester fee is not a published total, so it never enters this count.
+    if (isPerPeriodFee(e)) continue
     if (formatExactFeeShort(e) == null) continue
     return !isListOnlyLabelled(e)
   }

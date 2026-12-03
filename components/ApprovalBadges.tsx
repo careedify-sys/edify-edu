@@ -29,6 +29,10 @@ interface ApprovalBadgesProps {
   // C03 QA F2: the programme the badges sit beside. An MBA DEB-gated
   // university (lib/seo/mba-deb-gate.ts) shows the gap, not "UGC DEB".
   program?: string
+  // MA QA F2 (3 Dec 2026): an MA subject page passes its slug, so a subject with
+  // no online register row (lib/seo/ma-deb-subjects.ts) shows a warning pill.
+  // Ignored for every other programme (maDebBasis returns null off MA).
+  specSlug?: string
 }
 
 interface BadgeDef {
@@ -214,6 +218,7 @@ export default function ApprovalBadges({
   universityId,
   debUnconfirmed = false,
   program,
+  specSlug,
 }: ApprovalBadgesProps) {
   const isColumn = layout === 'column'
 
@@ -245,7 +250,7 @@ export default function ApprovalBadges({
   // profile basis it printed before (integ QA 2026-12-02, Q-IG2).
   // Q-IG2 (2026-12-02): the profile also shows "online MBA not confirmed" where the programme
   // mode gate holds (DBAOU, Devi Ahilya), so it reads bodyDebBasis for the MBA too.
-  const basis = program ? bodyDebBasis(universityId, program) : bodyDebBasis(universityId, 'MBA')
+  const basis = program ? bodyDebBasis(universityId, program, specSlug) : bodyDebBasis(universityId, 'MBA')
   const aicteDef = BADGE_DEFS.find(d => d.key === 'AICTE')!
   const naacDef = BADGE_DEFS.find(d => d.key === 'NAAC')!
   const nirfDef = BADGE_DEFS.find(d => d.key === 'NIRF')!

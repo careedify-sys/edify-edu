@@ -1,0 +1,207 @@
+{
+  "id": "jamia-hamdard-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/jamia-hamdard-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Jamia Hamdard's 2026 list of online programmes from its CDOE carries two MAs: Political Science and Islamic Studies. Both run over 4 semesters and take graduates from any discipline. The university has not published a readable semester course list for either.",
+      "sources": [
+        "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "structure": {
+      "text": "Each MA runs over 4 semesters. The university does not state a maximum duration.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "4 semesters",
+          "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+        }
+      ],
+      "sources": [
+        "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+      ]
+    },
+    "learning": {
+      "text": "Online learners study from self-learning material and attend online counselling sessions.",
+      "items": [
+        {
+          "text": "Online programme students attend online classes for their counselling sessions.",
+          "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+        },
+        {
+          "text": "Self-learning material reaches online learners, with further resources on the LMS.",
+          "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+        }
+      ],
+      "sources": [
+        "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      ]
+    },
+    "subjects": [
+      {
+        "name": "Political Science",
+        "specSlug": "political-science",
+        "text": "Political Science is one of the two MAs on the university's 2026 online list.",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+        "deb": {
+          "online": true,
+          "row": "row 12304, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 row 3605 Online(OL)",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Islamic Studies",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Islamic Studies is the second online MA on the 2026 list. The prospectus calls it the Master of Islamic Studies (MAIS).",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+        "deb": {
+          "online": true,
+          "row": "row 12303, 2026-27 July Online(OL) MASTER OF ARTS (ISLAMIC STUDIES); 2025-26 row 266 Online(OL)",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "English",
+        "specSlug": "english",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+        "deb": {
+          "online": false,
+          "row": "no online row in any year",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Sociology",
+        "specSlug": "sociology",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+        "deb": {
+          "online": false,
+          "row": "no online row in any year",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Psychology",
+        "specSlug": "psychology",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+        "deb": {
+          "online": false,
+          "row": "no online row in any year",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Economics",
+        "specSlug": "economics",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+        "deb": {
+          "online": false,
+          "row": "no online row in any year",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "History",
+        "specSlug": "history",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+        "deb": {
+          "online": false,
+          "row": "no online row in any year",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Public Administration",
+        "specSlug": "public-administration",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+        "deb": {
+          "online": false,
+          "row": "no online row in any year",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      }
+    ],
+    "eligibility": {
+      "text": "A bachelor's degree in any discipline, for both MA programmes. No minimum percentage is printed.",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+    },
+    "examMode": {
+      "value": "Proctored online exam on the LMS (Qurio portal), three-hour paper, portal open 8:30 am to 8:30 pm",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You hold a degree in any subject. Neither MA asks for a particular UG subject or a minimum score.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want to sit exams online under proctoring, at a time inside a long daily window.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You want an MA in Islamic Studies taught online.",
+          "basis": "subjects"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want English, Economics, History, Sociology, Psychology or Public Administration. The register shows no online row for these here.",
+          "basis": "subjects"
+        },
+        {
+          "text": "You prefer live weekly lectures. The university describes self-learning material with online counselling sessions.",
+          "basis": "learning"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Political Science and Islamic Studies graduates often look at research, teaching and writing roles. These are general, not outcomes the university reports.",
+      "roles": [
+        "Research assistant",
+        "Policy research associate",
+        "Content writer",
+        "Teacher"
+      ],
+      "support": [
+        {
+          "text": "Programme Coordinators share schedules, programme information and academic support.",
+          "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+        }
+      ],
+      "sources": [
+        "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Which MA subjects does Jamia Hamdard offer online?",
+        "a": "Political Science and Islamic Studies. These are the only two MAs on its 2026 list of online programmes.",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+      },
+      {
+        "q": "Who can apply for the online MA at Jamia Hamdard?",
+        "a": "Any graduate. The university asks for a bachelor's degree in any discipline and prints no minimum percentage.",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+      },
+      {
+        "q": "How are the online MA exams held?",
+        "a": "Through a proctored online exam on the LMS, using the Qurio portal. Each paper runs three hours, and the portal stays open from 8:30 am to 8:30 pm.",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      {
+        "q": "How long is the online MA?",
+        "a": "4 semesters. No maximum duration is stated.",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+      },
+      {
+        "q": "Is MA Economics or MA English available online at Jamia Hamdard?",
+        "a": "No. The UGC-DEB register shows no online row for either, in any year, and neither is on the university's online list.",
+        "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      }
+    ]
+  }
+}

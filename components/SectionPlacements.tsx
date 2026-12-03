@@ -16,7 +16,10 @@ export default function SectionPlacements({ pd, cleanName, program, deliveryUnco
   // sectors. Neither renders on a BCA page.
   // MCA (P0, 3 Dec 2026): the MCA roles are one unsourced list on 56 of 67 records.
   const isBca = program === 'BCA' || program === 'MCA'
-  const hasRoles = !isBca && pd.roles && pd.roles.length > 0
+  // [MA page rules] 2026-12-03: the MA roles lists are unsourced too (the MA
+  // guide's careers section carries roles, labelled as general MA roles).
+  const isMa = program === 'MA'
+  const hasRoles = !isBca && !isMa && pd.roles && pd.roles.length > 0
 
   return (
     <section className="rounded-xl border border-slate-200 bg-white p-6">
@@ -62,7 +65,7 @@ export default function SectionPlacements({ pd, cleanName, program, deliveryUnco
         </div>
       )}
 
-      {!isBca && !hasRoles && !pd.avgSalary && (
+      {!isBca && !isMa && !hasRoles && !pd.avgSalary && (
         <p className="text-sm text-slate-500">
           {cleanName} {program} graduates take on roles across management, operations, finance, and technology sectors. Contact our counsellor for current placement reports specific to this program.
         </p>

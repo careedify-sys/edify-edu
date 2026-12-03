@@ -91,28 +91,27 @@
       "careerSupport": []
     },
     "MA": {
-      "pageUrl": "https://mjpru.ac.in/CODEProgrammsOffered.aspx",
+      "pageUrl": "https://mjpru.ac.in/CODEPFeeStructure.aspx",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
-          "claim": "Study material listed for MA (2 years) in English and Hindi. Mode (online vs ODL) not stated.",
-          "excerpt": "Master of Arts ( English ) 2 Years",
-          "source": "https://mjpru.ac.in/CODEProgrammsOffered.aspx"
+          "claim": "Online MAs are listed in English, Hindi, History, Economics and Education.",
+          "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx"
+        },
+        {
+          "claim": "Students study at their own pace with study materials, online resources and guidance from faculty.",
+          "source": "https://mjpru.ac.in/CODEAbout.aspx"
         }
       ],
       "curriculum": [],
       "eligibility": {
-        "value": "NOT FOUND",
-        "source": null
+        "value": "M.A. (Hindi/English/History): BA or BSc or BCom, minimum 45% marks; SC/ST 5% relaxation, minimum 40%",
+        "source": "https://mjpru.ac.in/pdf/2025/EligibilityCriteria15092025.pdf"
       },
-      "duration": {
-        "value": "NOT FOUND",
-        "source": null
-      },
-      "examMode": {
-        "value": "NOT FOUND",
-        "source": null
-      },
-      "careerSupport": []
+      "duration": null,
+      "examMode": null,
+      "careerSupport": [],
+      "copy": "MJP Rohilkhand University lists online MAs in English, Hindi, History, Economics and Education. You study at your own pace from study material and online resources, with guidance from faculty."
     },
     "M.Com": {
       "pageUrl": "https://mjpru.ac.in/CODEProgrammsOffered.aspx",

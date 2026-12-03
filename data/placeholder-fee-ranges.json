@@ -1,28 +1,10 @@
 {
   "note": "Fee ranges claimed identically by two or more universities. A range is two numbers; identical independent authorship is not plausible, so these are treated as bulk-authored placeholders and suppressed by lib/fees.ts rule 4d. Regenerate with scripts/build-placeholder-fee-ranges.mjs. Single values are deliberately excluded, see that script for why.",
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-03",
   "minUniversities": 2,
-  "rangeCount": 20,
-  "affectedRows": 71,
+  "rangeCount": 17,
+  "affectedRows": 54,
   "ranges": [
-    {
-      "min": 48000,
-      "max": 117000,
-      "universities": [
-        "dayalbagh-educational-institute-online",
-        "devi-ahilya-vishwavidyalaya-online",
-        "jamia-hamdard-online",
-        "madurai-kamaraj-university-online",
-        "maharshi-dayanand-university-online",
-        "mahatma-jyotiba-phule-rohilkhand-university-online",
-        "meenakshi-academy-higher-education-online",
-        "mody-university-online",
-        "university-of-jammu-online"
-      ],
-      "programmes": [
-        "MA"
-      ]
-    },
     {
       "min": 37000,
       "max": 90000,
@@ -87,20 +69,6 @@
       ]
     },
     {
-      "min": 58000,
-      "max": 130000,
-      "universities": [
-        "banasthali-vidyapith-online",
-        "guru-gobind-singh-indraprastha-university-online",
-        "jawaharlal-nehru-university-online",
-        "kalinga-institute-industrial-technology-online",
-        "university-of-mumbai-online"
-      ],
-      "programmes": [
-        "MA"
-      ]
-    },
-    {
       "min": 42000,
       "max": 105000,
       "universities": [
@@ -140,18 +108,6 @@
       ],
       "programmes": [
         "M.Com"
-      ]
-    },
-    {
-      "min": 39000,
-      "max": 97000,
-      "universities": [
-        "bangalore-university-online",
-        "guru-jambheshwar-university-online",
-        "sage-university-online"
-      ],
-      "programmes": [
-        "MA"
       ]
     },
     {

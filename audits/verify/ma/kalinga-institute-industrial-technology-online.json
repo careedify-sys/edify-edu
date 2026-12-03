@@ -1,0 +1,165 @@
+{
+  "id": "kalinga-institute-industrial-technology-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "debEntitledOnlineMa": true,
+  "pageUrl": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+  "otherOfficialUrls": [
+    "https://kiit.ac.in/wp-content/uploads/2026/08/8.Admissioin-Online-Education-Regulation.pdf",
+    "https://kiit.ac.in/wp-content/uploads/2026/08/1.General-Information.pdf",
+    "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf",
+    "https://kiitx.kiit.ac.in/"
+  ],
+  "blocked": [
+    {
+      "url": "https://kiitx.kiit.ac.in/postgraduate-degree/master-eco",
+      "why": "Cloudflare \"Attention Required\" (Obscura --obey-robots) and HTTP 403 (WebFetch); agent-reach got a 404. Fee on this page not read; search-engine snippets of it were not used"
+    },
+    {
+      "url": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf",
+      "why": "HTTP 403 to curl/WebFetch; agent-reach (exa) returned only the first ~20K chars (index + B.Com). MA Economics section (pp. 207-259) not read"
+    },
+    {
+      "url": "https://onlinecourses.kiit.ac.in/",
+      "why": "DNS does not resolve (named in KIIT regulation as the online programme site)"
+    },
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "returns HTTP 403 (per brief); not needed"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "perPeriod": null,
+    "source": null,
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:8410 '₹58K – ₹130K'",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": null,
+    "max": null,
+    "source": null
+  },
+  "eligibility": {
+    "value": null,
+    "source": null,
+    "siteNow": "lib/data.ts:8380 '50% in graduation' (top-level; MA block has none); profile data/university-profiles/kalinga-institute-industrial-technology-online.json:125",
+    "verdict": "NOT PUBLISHED"
+  },
+  "subjects": [
+    {
+      "name": "Economics",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+      "debOnline": true,
+      "debRow": "row 12394, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS); 2025-26 row 972 Online(OL); KIIT CIQA minutes say curricula and materials prepared for MA (Economics)",
+      "syllabus": []
+    },
+    {
+      "name": "Journalism & Mass Communication",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+      "debOnline": true,
+      "debRow": "row 12392, 2026-27 July Online(OL) MASTER OF ARTS (JOURNALISM & MASS COMMUNICATION); 2025-26 row 2529 Online(OL)",
+      "syllabus": []
+    },
+    {
+      "name": "Sociology",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+      "debOnline": true,
+      "debRow": "row 12393, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY); 2025-26 row 4332 Online(OL)",
+      "syllabus": []
+    },
+    {
+      "name": "Tribal Studies",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+      "debOnline": true,
+      "debRow": "row 3637, 2025-26 Online(OL) MASTER OF ARTS (TRIBAL STUDIES); no 2026-27 row",
+      "syllabus": []
+    },
+    {
+      "name": "English",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": true,
+      "debRow": "row 13762, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); new in 2026-27; not in KIIT's 2026 regulation list",
+      "syllabus": []
+    },
+    {
+      "name": "Political Science",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Psychology",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "History",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Public Administration",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    }
+  ],
+  "learning": {
+    "items": [
+      "LMS (studyonline.kiit.ac.in) with semester buckets",
+      "Ebooks (SLM), study guide (PPT), tutorial videos",
+      "Live Interactive Online Sessions",
+      "FAQs, web resources, online discussion forums, practice assignments, gamified tests and case studies"
+    ],
+    "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
+  },
+  "examMode": {
+    "value": "Online end-semester exams (2 hours, slot booking, 70% weightage) plus 2 MCQ assignments per subject (30%)",
+    "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
+  },
+  "support": {
+    "items": [
+      "Student Support and Escalation Matrix (section 6 of the regulation)",
+      "Online counsellor at Step 1 of admission"
+    ],
+    "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "naac.gov.in not checked in this pass. KIIT General Information PDF (DEB screening sheet) records NAAC score 3.52, valid up to 01/08/2029; site shows A++ at :8371"
+  },
+  "notes": [
+    "KIIT 2026 regulation lists four online MAs as permissible: Economics, Journalism & Mass Communication, Sociology, Tribal Studies. The 2025-26 CIQA minutes say curricula/materials were prepared for MA (Economics) only among the MAs, and the PPR index (2026) contains only MA Economics. Decision: Economics is the only MA with evidence of being run; the other three are DEB-entitled/permitted.",
+    "Our site: 7 templated specs. Sociology and Economics are DEB-online; English has a 2026-27 DEB row but is not in KIIT's own list. Political Science, Psychology, History, Public Administration: no DEB online row, not on any KIIT page. J&MC and Tribal Studies are missing from our site.",
+    "Fee ₹58K – ₹130K (lib/data.ts:8410) is the suspected placeholder range; no official source read today backs it. Search-engine snippets of the blocked kiitx page showed two different figures; neither was used (not read from the page).",
+    "kiitx.kiit.ac.in home page reads \"Admissions Open Soon\" with no programme list."
+  ]
+}

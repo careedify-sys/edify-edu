@@ -806,7 +806,10 @@ export default async function CatchAllProgramPage(
     const itemListSchema = {
       '@context': 'https://schema.org',
       '@type': 'ItemList',
-      itemListElement: universities.slice(0, 20).map((u, i) => ({
+      // [MA page rules] 2026-12-03: 9 of the 20 MA entries pointed at hubs that
+      // 404 (no programDetails.MA). On /programs/ma only, list a hub only when it
+      // resolves and is indexable. Every other programme is unchanged.
+      itemListElement: (program === 'MA' ? universities.filter(u => hubResolves(u.id, 'MA') && shouldIndexProgrammeHub(u, 'MA').shouldIndex) : universities).slice(0, 20).map((u, i) => ({
         '@type': 'ListItem',
         position: i + 1,
         url: `https://edifyedu.in/universities/${u.id}/${programSlug}`,

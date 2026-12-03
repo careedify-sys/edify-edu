@@ -1,0 +1,68 @@
+{
+  "id": "silver-oak-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/silver-oak-university-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Silver Oak University's online MA comes in one subject, English Literature. So far the university has published the course list for semester 1 only, which covers classical to pre-modern literatures, world drama and poetry. The UGC-DEB register shows a 2026-27 July online row for it.",
+      "sources": [
+        "https://ol.silveroakuni.ac.in/ma",
+        "https://ol.silveroakuni.ac.in/ma/sem1",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "structure": {
+      "text": "The programme lasts 2 years. No maximum duration is printed.",
+      "items": [
+        { "label": "Duration", "value": "2 years", "source": "https://ol.silveroakuni.ac.in/ma" }
+      ],
+      "sources": ["https://ol.silveroakuni.ac.in/ma"]
+    },
+    "learning": {
+      "text": "The MA is taught fully online.",
+      "items": [
+        { "text": "Digital lectures, reading materials and academic resources on the online portal.", "source": "https://ol.silveroakuni.ac.in/ma" },
+        { "text": "Projects and assignments.", "source": "https://ol.silveroakuni.ac.in/ma" }
+      ],
+      "sources": ["https://ol.silveroakuni.ac.in/ma"]
+    },
+    "subjects": [
+      {
+        "name": "English Literature",
+        "specSlug": "english-literature",
+        "text": "English Literature is the only online MA subject. The first semester reads literature alongside culture, politics and philosophy, from the medieval period to the early modern world.",
+        "source": "https://ol.silveroakuni.ac.in/courses",
+        "deb": { "online": true, "row": "row 12019, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH LITERATURE)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Classical to Pre-modern Literatures", "World Drama", "Life, Literature and Culture I: Medieval Literature", "Life, Literature and Culture II: Early Modern World", "Politics, Literature and Philosophy", "Poetry 1"], "source": "https://ol.silveroakuni.ac.in/ma/sem1" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "text": "A bachelor's degree from a recognised university, preferably with English as the major or honours subject. Graduates from other disciplines may be considered on merit or on shown English proficiency. You need at least 50% aggregate at UG, with a 5% relaxation for SC/ST/SEBC/PwD candidates.",
+      "source": "https://ol.silveroakuni.ac.in/ma"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You took English as a major or honours subject and scored 50% or more at UG.", "basis": "eligibility" },
+        { "text": "You want world drama and classical texts, not only British literature, from the first semester.", "basis": "syllabus" }
+      ],
+      "skip": [
+        { "text": "You want to see all four semesters before applying. Only semester 1 is published.", "basis": "syllabus" },
+        { "text": "You want an MA in anything other than English Literature.", "basis": "subjects" }
+      ]
+    },
+    "careers": {
+      "text": "English Literature postgraduates usually look at writing, editing and teaching work. These roles are general, not outcomes the university reports.",
+      "roles": ["Content writer", "Copy editor", "English tutor", "Research assistant"],
+      "sources": ["https://ol.silveroakuni.ac.in/ma"]
+    },
+    "faqs": [
+      { "q": "Which MA subjects does Silver Oak University offer online?", "a": "Only English Literature.", "source": "https://ol.silveroakuni.ac.in/courses" },
+      { "q": "What marks do I need for the online MA English Literature?", "a": "At least 50% aggregate at UG, with a 5% relaxation for SC/ST/SEBC/PwD candidates. An English major or honours is preferred, but other graduates may be considered.", "source": "https://ol.silveroakuni.ac.in/ma" },
+      { "q": "Is the full syllabus published?", "a": "Only semester 1 is published, with six papers. Pages for later semesters show headings only.", "source": "https://ol.silveroakuni.ac.in/ma/sem1" },
+      { "q": "How long is the online MA?", "a": "2 years. The university prints no maximum duration.", "source": "https://ol.silveroakuni.ac.in/ma" },
+      { "q": "Is the MA English Literature listed as online on the UGC-DEB register?", "a": "Yes. The register shows a 2026-27 July online row for it.", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+    ]
+  }
+}

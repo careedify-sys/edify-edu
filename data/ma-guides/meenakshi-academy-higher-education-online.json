@@ -1,0 +1,79 @@
+{
+  "id": "meenakshi-academy-higher-education-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/meenakshi-academy-higher-education-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "English is the only MA that Meenakshi Academy of Higher Education and Research (MAHER) offers online. The online portal lists it beside a B.Com and a B.A. in English. Alongside literature, the course list includes media study, public relations and film studies.",
+      "sources": ["https://online.maher.ac.in/"]
+    },
+    "structure": {
+      "text": "The MA carries 92 credits. They span 16 core courses including the project, 4 electives, 2 extra-disciplinary courses, 4 soft-skill courses and 1 internship.",
+      "items": [
+        { "label": "Duration", "value": "2 years (4 semesters)", "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf" },
+        { "label": "Maximum duration", "value": "4 years", "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf" },
+        { "label": "Credits", "value": "92", "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf" }
+      ],
+      "sources": ["https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf"]
+    },
+    "learning": {
+      "items": [
+        { "text": "Interactive audiovisual material for self-paced study.", "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf" },
+        { "text": "Self-learning text, case studies and open educational resources.", "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf" },
+        { "text": "Live interactive sessions with faculty.", "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf" },
+        { "text": "A learning platform built on the UGC four-quadrant approach.", "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf" },
+        { "text": "Recorded lectures and interactive forums.", "source": "https://online.maher.ac.in/" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "English", "specSlug": "english",
+        "text": "The portal publishes course titles for Semesters 2 to 4 but not Semester 1. The later terms add Shakespeare, linguistics, copy editing and a research project to the core literature papers.",
+        "source": "https://online.maher.ac.in/",
+        "deb": { "online": true, "row": "row 6352, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 4522 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 2, "subjects": ["American Literature", "Poetry - II Eighteenth to Nineteenth Century", "Drama-II Restoration to Twentieth Century", "Fiction-II Nineteenth to Twentieth Century", "Media Study", "English for Professional Communication"], "source": "https://online.maher.ac.in/courses-page/master-of-arts-english-semester-ii/" },
+          { "semester": 3, "subjects": ["Shakespeare Studies", "English Language and Linguistics", "Literary Criticism and Literary Theory", "Public Relations", "Literature, Analysis, Approaches and Copy Editing", "Essentials of Language and Communication Skills- Advanced"], "source": "https://online.maher.ac.in/courses-page/master-of-arts-english-semester-iii/" },
+          { "semester": 4, "subjects": ["Twentieth Century Poetry", "Writings by and on Women", "Research Methodology and Project Writing", "Project", "Gender and Literature", "Film Studies", "Advanced Soft Skills"], "source": "https://online.maher.ac.in/courses-page/master-of-arts-english-semester-iv/" }
+        ]
+      },
+      { "name": "Political Science", "specSlug": "political-science", "source": "https://online.maher.ac.in/", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not on the online portal", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Sociology", "specSlug": "sociology", "source": "https://online.maher.ac.in/", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not on the online portal", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Psychology", "specSlug": "psychology", "source": "https://online.maher.ac.in/", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not on the online portal", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Economics", "specSlug": "economics", "source": "https://online.maher.ac.in/", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not on the online portal", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "History", "specSlug": "history", "source": "https://online.maher.ac.in/", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not on the online portal", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Public Administration", "specSlug": "public-administration", "source": "https://online.maher.ac.in/", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not on the online portal", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } }
+    ],
+    "eligibility": {
+      "text": "You need a BA in English, or any degree from a recognised university with at least 50% in English, taken as a foundation course or as an English minor. SC and ST candidates need 45%.",
+      "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf"
+    },
+    "examMode": {
+      "value": "Proctored end-semester examinations; 75% participation in online activities is needed to sit them",
+      "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You want live sessions with faculty as well as recorded material.", "basis": "learning" },
+        { "text": "You want an English MA with media study, public relations and film studies next to literature.", "basis": "syllabus" }
+      ],
+      "skip": [
+        { "text": "You cannot keep up regular online activity. You need 75% participation to sit the end-semester exam.", "basis": "examMode" },
+        { "text": "You want any MA subject other than English. None is offered online here.", "basis": "subjects" }
+      ]
+    },
+    "careers": {
+      "text": "The media and public relations papers point toward writing, editing and communications work.",
+      "roles": ["Content writer", "Copy editor", "Public relations assistant", "Research assistant"],
+      "support": [
+        { "text": "The portal lists technical help, academic advising and a support team.", "source": "https://online.maher.ac.in/" }
+      ]
+    },
+    "faqs": [
+      { "q": "Which MA subjects does MAHER offer online?", "a": "Only English. The portal lists it beside a B.Com and a B.A. in English.", "source": "https://online.maher.ac.in/" },
+      { "q": "Are MAHER online MA exams proctored?", "a": "Yes. End-semester exams are proctored, and you need 75% participation in online activities to sit them.", "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf" },
+      { "q": "How long can I take to finish the MAHER online MA in English?", "a": "The normal duration is 2 years over 4 semesters. The maximum is 4 years.", "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf" },
+      { "q": "Who can apply for the MAHER online MA in English?", "a": "Graduates with a BA in English, or any degree with at least 50% in English as a foundation course or minor. SC and ST candidates need 45%.", "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf" }
+    ]
+  }
+}

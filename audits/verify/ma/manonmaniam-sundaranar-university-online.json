@@ -1,0 +1,342 @@
+{
+  "id": "manonmaniam-sundaranar-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://www.msuonline.in/ma-listing.php",
+  "otherOfficialUrls": [
+    "https://www.msuonline.in/ma-tamil.php",
+    "https://www.msuonline.in/ma-economics.php",
+    "https://www.msuonline.in/ma-english.php",
+    "https://www.msuonline.in/ma-jmc.php",
+    "https://www.msuonline.in/ma-history.php",
+    "https://www.msuonline.in/Examination-Guidelines.php",
+    "https://www.msuniv.ac.in/msuniv_distance_education_home.php"
+  ],
+  "blocked": [],
+  "fee": {
+    "printed": null,
+    "perPeriod": null,
+    "source": null,
+    "accessed": "2026-12-03",
+    "siteNow": "no MA fee: no programDetails MA block (top-level feeMin/feeMax :2579-2580 '60000-200000' are not MA); profile MA block has no fee",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": "4 semesters (curriculum tables Semester I-IV); a duration in years is not printed visibly",
+    "max": null,
+    "source": "https://www.msuonline.in/ma-english.php"
+  },
+  "eligibility": {
+    "value": "Per subject. Tamil: B.A degree in Tamil (or any degree with four semesters of Part I Tamil). Economics and History: any undergraduate degree (10+2+3, 10+3+3 or 10+2+4 patterns). English: Pass in any UG degree with English as one of the subjects. JMC: not printed",
+    "source": "https://www.msuonline.in/ma-tamil.php ; https://www.msuonline.in/ma-economics.php ; https://www.msuonline.in/ma-history.php ; https://www.msuonline.in/ma-english.php",
+    "siteNow": "profile `:230` null",
+    "verdict": "NOT PUBLISHED"
+  },
+  "subjects": [
+    {
+      "name": "Tamil",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.msuonline.in/ma-tamil.php",
+      "debOnline": true,
+      "debRow": "row 4963, 2026-27 July Online(OL) Manonmaniam Sundaranar University, MASTER OF ARTS (TAMIL); 2025-26 Online(OL) row 1442",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Ikkala Ilakkiyam",
+            "Ara Ilakkiyam",
+            "Tholkaapiyam Eluthadhigaram",
+            "Naattar Vazhakkatrial",
+            "Ayalaga Tamil Ilakkiam"
+          ],
+          "source": "https://www.msuonline.in/ma-tamil.php"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Bakthi Ilakkiyam",
+            "Kaappiya Ilakkiyam",
+            "Sollathigaram",
+            "Uraiasiriyargal",
+            "Panpattu Manidaviyal",
+            "Thagaval Thodarbiyal"
+          ],
+          "source": "https://www.msuonline.in/ma-tamil.php"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Sitrilakkiyam",
+            "Tholkaappiyam Porulathigaram (first 5 iyals)",
+            "Aaraichi Nerimuraigal",
+            "Padaipputhiran Vilambara Kalai",
+            "Ilakkiya Thiranaivum Kolgaigalum",
+            "Noolagaviyal"
+          ],
+          "source": "https://www.msuonline.in/ma-tamil.php"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Sanga Ilakkiyam",
+            "Tholkaappiyam Porulathigaram (last 4 iyals)",
+            "Tholliyal",
+            "Panithervu Tamil / NET / SLET",
+            "Project"
+          ],
+          "source": "https://www.msuonline.in/ma-tamil.php"
+        }
+      ]
+    },
+    {
+      "name": "Economics",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.msuonline.in/ma-economics.php",
+      "debOnline": true,
+      "debRow": "row 4966, 2026-27 July Online(OL) Manonmaniam Sundaranar University, MASTER OF ARTS (ECONOMICS); 2025-26 Online(OL) row 3660",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Advanced Micro Economics",
+            "Indian Economic Development and Policy",
+            "Statistics for Economists",
+            "Rural Economics",
+            "Regional Economics"
+          ],
+          "source": "https://www.msuonline.in/ma-economics.php"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Monetary Economics",
+            "Labour Economics",
+            "Mathematical Economics",
+            "Gender Economics",
+            "Economics of Climate Change",
+            "Social Ethics and Responsibilities"
+          ],
+          "source": "https://www.msuonline.in/ma-economics.php"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Advanced Macro Economics",
+            "Public Economics",
+            "Research Methodology",
+            "Econometric Methods",
+            "Population Studies",
+            "Personality Development"
+          ],
+          "source": "https://www.msuonline.in/ma-economics.php"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "International Economics",
+            "Development Economics",
+            "Economics of Social Issues",
+            "Role of MSMEs"
+          ],
+          "source": "https://www.msuonline.in/ma-economics.php"
+        }
+      ]
+    },
+    {
+      "name": "English",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.msuonline.in/ma-english.php",
+      "debOnline": true,
+      "debRow": "row 4964, 2026-27 July Online(OL) Manonmaniam Sundaranar University, MASTER OF ARTS (ENGLISH); 2025-26 Online(OL) row 3452",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Poetry",
+            "Drama",
+            "Fiction",
+            "Science Fiction, Fantasy and Detective Literature",
+            "Approaches and Methods in English Language Teaching"
+          ],
+          "source": "https://www.msuonline.in/ma-english.php"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Indian Writing in English",
+            "American Literature",
+            "Shakespeare Studies",
+            "Life Writings",
+            "Literature and Film",
+            "Employability Skill"
+          ],
+          "source": "https://www.msuonline.in/ma-english.php"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Post-colonial Literature",
+            "Contemporary Literary Criticism",
+            "Language and Linguistics",
+            "Research Methodology",
+            "Travel Writing",
+            "Entrepreneurship Development"
+          ],
+          "source": "https://www.msuonline.in/ma-english.php"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Writings of the Marginalized",
+            "A Glimpse of Nobel Laureates",
+            "Theatre Art",
+            "English for Competitive Exams"
+          ],
+          "source": "https://www.msuonline.in/ma-english.php"
+        }
+      ]
+    },
+    {
+      "name": "Journalism & Mass Communication",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.msuonline.in/ma-jmc.php",
+      "debOnline": true,
+      "debRow": "row 4968, 2026-27 July Online(OL) Manonmaniam Sundaranar University, MASTER OF ARTS (JOURNALISM & MASS COMMUNICATION); 2025-26 Online(OL) row 1653",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Understanding Human Communication",
+            "Introduction to Journalism",
+            "News Gathering and Reporting",
+            "Communication Design",
+            "Communication Laws"
+          ],
+          "source": "https://www.msuonline.in/ma-jmc.php"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Mediated Communication",
+            "In-Depth News Reporting",
+            "Media Production Technique - I",
+            "Basic Photography (Practical)",
+            "Film Studies",
+            "Data Visualization and Info graphics Design (Practical)"
+          ],
+          "source": "https://www.msuonline.in/ma-jmc.php"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Advertising and Public Relations",
+            "Critical Media Literacy",
+            "New Media Studies",
+            "Media Production Technique II (Practical)",
+            "Audio Production",
+            "Audience Engagement and Media Analytics"
+          ],
+          "source": "https://www.msuonline.in/ma-jmc.php"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Communication Research",
+            "Capstone Project",
+            "Science Communication",
+            "Digital Media Management"
+          ],
+          "source": "https://www.msuonline.in/ma-jmc.php"
+        }
+      ]
+    },
+    {
+      "name": "History",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.msuonline.in/ma-history.php",
+      "debOnline": true,
+      "debRow": "row 4965, 2026-27 July Online(OL) Manonmaniam Sundaranar University, MASTER OF ARTS (HISTORY); 2025-26 Online(OL) row 766",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "History of Ancient and Early Medieval India, Prehistory to 1206 CE",
+            "Socio Cultural History of Tamil Nadu upto 1565 CE",
+            "History of World Civilizations (Excluding India)",
+            "Indian Art and Architecture",
+            "Administrative History of Tamil Nadu"
+          ],
+          "source": "https://www.msuonline.in/ma-history.php"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "History of Medieval India, 1206-1707 CE",
+            "Socio Cultural History of Tamil Nadu, 1565-1956 CE",
+            "Historiography and Historical Methods",
+            "History of Journalism",
+            "Environmental History of India",
+            "Introduction to Epigraphy"
+          ],
+          "source": "https://www.msuonline.in/ma-history.php"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Colonialism and Nationalism in India",
+            "Intellectual History of India",
+            "Economic History of India since 1857 CE",
+            "Tourism in Tamilnadu",
+            "Principles and Techniques of Archaeology",
+            "Communication Strategies for Leadership Success"
+          ],
+          "source": "https://www.msuonline.in/ma-history.php"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Contemporary India",
+            "Peasant and Labour Movements in India",
+            "International Relations Since 1945 CE",
+            "Women in India through the Ages",
+            "Research and Report Writing"
+          ],
+          "source": "https://www.msuonline.in/ma-history.php"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "items": [
+      "LMS (lms.msuonline.in)",
+      "Live Session link",
+      "Discussion forum link"
+    ],
+    "source": "https://www.msuonline.in/ma-english.php"
+  },
+  "examMode": {
+    "value": "Two options: online from home (MCQ part online; subjective part via online proctoring, laptop/desktop with camera) or at the university premises with prior permission. Internal assignments are handwritten, uploaded as PDF and the hard copy posted",
+    "source": "https://www.msuonline.in/Examination-Guidelines.php"
+  },
+  "support": {
+    "items": [],
+    "source": null
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked today; lib/data.ts:2573 shows 'A+'."
+  },
+  "notes": [
+    "No visible fee. The Tamil, Economics, English and History page sources hold a fee table inside an HTML comment (not displayed to visitors); a hidden figure is not a published fee (decision: drop the line, add no fee). JMC page has no fee at all.",
+    "MA Tamil: medium of instruction and examination is Tamil (printed on the Tamil page).",
+    "DEB also lists MSU MA subjects in ODL mode (rows 13576-13581 etc.); those are distance, not online. MA Criminology and Police Science is ODL only.",
+    "Support services: page links a 'Student Support Services' item but the MA pages state none (decision: drop the line)."
+  ]
+}

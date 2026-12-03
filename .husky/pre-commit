@@ -218,6 +218,14 @@ echo "pre-commit: check-mca-guides"
 npx tsx scripts/check-mca-guides.mjs --self-test || exit 1
 npx tsx scripts/check-mca-guides.mjs || exit 1
 
+# MA guides (data/ma-guides/<id>.json, 2026-12-03). The BCA contract plus the
+# MA-only rules: every subject carries its UGC-DEB register reading (source on
+# deb.ugc.ac.in), and lib/seo/ma-deb-subjects.ts (the per-subject noindex
+# gate) must agree with the guides and with the prune's text read of it.
+echo "pre-commit: check-ma-guides"
+npx tsx scripts/check-ma-guides.mjs --self-test || exit 1
+npx tsx scripts/check-ma-guides.mjs || exit 1
+
 # Fact-sweep leftovers: broken "**...):**" role labels, unbalanced whoHires
 # lines, typed "N% cheaper" fee comparisons. Batch 3.1 shipped 103 broken
 # labels to 51 live pages. See scripts/check-page-content-facts.mjs.

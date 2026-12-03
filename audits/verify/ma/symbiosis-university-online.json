@@ -1,0 +1,63 @@
+{
+  "id": "symbiosis-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "offersOnlineMa": true,
+  "pageUrl": "https://ssodl.edu.in/master-of-arts",
+  "otherOfficialUrls": ["https://ssodl.edu.in/master_of_arts_international_studies", "https://ssodl.edu.in/ug-pg-fees", "https://ssodl.edu.in/"],
+  "blocked": [],
+  "fee": {
+    "printed": "MA (Mass Communication): Academic Fee ₹ 1,00,000; Total ₹ 1,00,000 (Indian students). MA (International Studies): 1st Year ₹ 79,500; 2nd Year ₹ 74,500; Total Programme Fee ₹ 1,54,000 (Batch 2026-28)",
+    "perPeriod": "total",
+    "source": "https://ssodl.edu.in/master-of-arts ; https://ssodl.edu.in/master_of_arts_international_studies",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:2210 '₹1L' (Mass Communication only)",
+    "verdict": "MATCH"
+  },
+  "duration": {"value": "24 months (Online), semester pattern, 4 semesters", "max": null, "source": "https://ssodl.edu.in/master-of-arts"},
+  "eligibility": {
+    "value": "Mass Communication: graduate from any recognised University/INI with minimum 50% (45% SC/ST). International Studies: graduate with minimum 50%; reservation not applicable",
+    "source": "https://ssodl.edu.in/master-of-arts ; https://ssodl.edu.in/master_of_arts_international_studies",
+    "siteNow": "lib/data.ts:2130 'Graduation with 50% marks from recognized university' (top-level); data/university-profiles/symbiosis-university-online.json:398 matches Mass Communication",
+    "verdict": "MATCH"
+  },
+  "subjects": [
+    {
+      "name": "Mass Communication", "onPortal": true, "onOurSite": true,
+      "source": "https://ssodl.edu.in/master-of-arts",
+      "debOnline": true,
+      "debRow": "row 6364, 2026-27 July Online(OL) MASTER OF ARTS (MASS COMMUNICATION); 2025-26 row 302",
+      "syllabus": [
+        {"semester": 1, "subjects": ["Mass Communication Theory", "Perspective on Indian Media", "Introduction to Advertising Industry and Advertising Management", "Introduction to Audio-Visual Communication", "Introduction to Public Relation Industry", "Creative Writing", "Media Research Methods", "Vasudhaiva Kutumbakam (non-credit)"], "source": "https://ssodl.edu.in/master-of-arts"},
+        {"semester": 2, "subjects": ["News Reporting and Editing", "TV News Production", "Keys Concepts in India Film Studies", "Development Communication and Development Journalism", "Fundamentals of Advertising Creative and Copywriting", "Project-I"], "source": "https://ssodl.edu.in/master-of-arts"},
+        {"semester": 3, "subjects": ["Online Journalism", "Media Laws, Ethics & Policies", "Advertising and Society", "Advanced Research Methodology", "Project II", "Health and Wellness (non-credit)", "Generic elective: Corporate Communication or Radio Production"], "source": "https://ssodl.edu.in/master-of-arts"},
+        {"semester": 4, "subjects": ["Social Media and AI Applications for Journalists", "Digital Humanities: Media and Communication in the Digital Era", "Film Appreciation", "Dissertation", "Business Communication - I"], "source": "https://ssodl.edu.in/master-of-arts"}
+      ]
+    },
+    {
+      "name": "International Studies", "onPortal": true, "onOurSite": false,
+      "source": "https://ssodl.edu.in/master_of_arts_international_studies",
+      "debOnline": true,
+      "debRow": "row 6363, 2026-27 July Online(OL) MASTER OF ARTS (INTERNATIONAL STUDIES); 2025-26 row 301",
+      "syllabus": [
+        {"semester": 1, "subjects": ["International Communication", "International Organizations", "International Relations: An Overview", "Research Methodology", "Introduction to Global Political Economy", "Vasudhaiva Kutumbakam (non-credit)"], "source": "https://ssodl.edu.in/master_of_arts_international_studies"},
+        {"semester": 2, "subjects": ["Diplomacy and International Governance", "International Security", "Advanced Research Methods", "Global Political Economy: international trade and development", "Elective: Area Studies - Asia I or Europe and U.S.A I", "Elective: Arabic I, Chinese I, French I or Spanish I"], "source": "https://ssodl.edu.in/master_of_arts_international_studies"},
+        {"semester": 3, "subjects": ["Internship", "International Negotiations and Conflict Resolution", "International Law: An Overview", "Health and Wellness (non-credit)", "Elective: Area Studies - Asia II or Europe and U.S.A II", "Elective: Arabic II, French II, Chinese II or Spanish II", "Elective: Evolution of the Indian Strategic Thought or Narratives In International Relations"], "source": "https://ssodl.edu.in/master_of_arts_international_studies"},
+        {"semester": 4, "subjects": ["Global Common Goods", "Human Rights and Peace Studies", "Geopolitics and Risk Analysis", "AI Ethics", "Elective: Dissertation or Project"], "source": "https://ssodl.edu.in/master_of_arts_international_studies"}
+      ]
+    }
+  ],
+  "learning": {
+    "items": ["100% online, no campus visit required", "Access to recorded sessions", "Live teacher-student lectures and interactions", "Peer-to-peer doubt sharing and solving sessions", "24x7 access to the Learning Management System"],
+    "source": "https://ssodl.edu.in/master-of-arts"
+  },
+  "examMode": {"value": "Online assessments as per UGC Guidelines; 30% internal and 70% external (University) examination per course", "source": "https://ssodl.edu.in/master-of-arts"},
+  "support": {"items": ["SSODL Student Buddy", "Student Grievance Redressal", "Alumni Connect"], "source": "https://ssodl.edu.in/master-of-arts"},
+  "naac": {"value": "A++", "source": "https://naac.gov.in (accredited institutions xlsx as on 14-08-2025, read in an earlier sheet)", "note": "Symbiosis International, cycle 3, CGPA 3.56, declared 20-12-2022; site lib/data.ts:2115 'A++' MATCH"},
+  "notes": [
+    "MAJOR: Mass Communication fee matches. MA (International Studies), ₹1,54,000 total as printed, is missing from our site; listed for Rishi.",
+    "Code comment lib/data.ts:2207-2209 mentions a cheaper one-time plan; today's ug-pg-fees page shows only the EMI row for both MAs.",
+    "lib/data.ts:2216 careerOutcome 'recognised for corporate hiring' is not on any official MA page (decision: drop the phrase).",
+    "No career service is stated on the MA pages."
+  ]
+}

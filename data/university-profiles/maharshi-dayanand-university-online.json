@@ -128,27 +128,68 @@
     },
     "MA": {
       "pageUrl": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "Online MA subjects listed: Hindi, Political Science, History, Economics, Public Administration. English, Sanskrit and JMC are listed under ODL only.",
           "excerpt": "Master of Arts (Hindi) Master of Arts (Political Science)",
           "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43"
+        },
+        {
+          "claim": "The university LMS carries presentations, documents and PDFs, alongside online sessions with faculty.",
+          "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "MA Political Science, Semester 1: Western Political Thought-I, Indian Government and Politics-I, International Politics-I, Research Methodology-I, Government Administrative Structure: Theory and Practice-I, Understanding Globalization.",
+          "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"
+        },
+        {
+          "claim": "MA Political Science, Semester 2: Western Political Thought-II, Indian Government and Politics-II, International Politics-II, Research Methodology-II, Government Administrative Structure: Theory and Practice-II, Understanding BR Ambedkar.",
+          "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"
+        },
+        {
+          "claim": "MA Public Administration, Semester 1: Administrative Theory-I, Research Methods-I, Comparative Public Administration-I, Administrative Thought-I, Central Administration, E-Governance.",
+          "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"
+        },
+        {
+          "claim": "MA Public Administration, Semester 2: Administrative Theory-II, Research Methods-II, Comparative Public Administration-II, Administrative Thought-II, State Administration, Office Management and Secretarial Practices.",
+          "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"
+        },
+        {
+          "claim": "MA Economics, Semester 1: Micro Economics I, Macro Economics I, Economics of Growth and Development I, Mathematics for Economists I, Statistical Methods I, Techniques of Economic Data Collection and Analysis.",
+          "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"
+        },
+        {
+          "claim": "MA Economics, Semester 2: Micro Economics II, Macro Economics II, Economics of Growth and Development II, Mathematics for Economists II, Statistical Methods II, Research Methodology.",
+          "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"
+        },
+        {
+          "claim": "MA History, Semester 1: Ancient Societies-I, Medieval Societies (Islamic and Europe), Modern World: Socio-Economic Trends, History of Haryana (Earliest Times to Sultanate), State in India (Earliest Times to Sultanate), Science & Technology in Pre-colonial India.",
+          "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"
+        },
+        {
+          "claim": "MA History, Semester 2: Ancient Societies-II, Medieval Societies (India), Modern World: Political Trends, History of Haryana (Mughal to 1947), State in India (Mughal to Modern), Nationalism in India.",
+          "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"
+        }
+      ],
       "eligibility": {
-        "value": "NOT FOUND",
-        "source": null
+        "value": "Bachelor Degree in any discipline with at least 45% marks in aggregate (42.75% for SC/ST/Blind/Visually and Differently Abled candidates of Haryana only), or an equivalent recognised by M.D. University",
+        "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"
       },
-      "duration": {
-        "value": "NOT FOUND",
-        "source": null
-      },
+      "duration": null,
       "examMode": {
-        "value": "NOT FOUND",
-        "source": null
+        "value": "Each 4-credit course: Assignment 30 marks plus Term End Examination (Theory) 70 marks",
+        "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"
       },
-      "careerSupport": []
+      "careerSupport": [
+        {
+          "claim": "Student Support Services Camps offer counselling, soft skills, and career counselling and guidance.",
+          "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"
+        }
+      ],
+      "copy": "Maharshi Dayanand University offers online MAs in Hindi, Political Science, History, Economics and Public Administration. Each course has an assignment worth 30 marks and a term-end exam worth 70. Course material is on the university LMS."
     },
     "M.Com": {
       "pageUrl": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43",

@@ -1,0 +1,98 @@
+{
+  "id": "mizoram-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://mzu.edu.in/cdoe/",
+  "otherOfficialUrls": [
+    "https://mzu.edu.in/notifications-approvals-for-online-courses/",
+    "https://mzu.edu.in/admission-brochures/"
+  ],
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "403 (per brief); not fetched"
+    }
+  ],
+  "fee": {
+    "printed": "Each of MA Education, Sociology, Economics, Political Science (Indian/SAARC): registration 210; course fee 7800/sem; exam fee 1570/sem; Semester 1 Fee 9580, Semesters 2-4 9370 each; 'Total fee for the entire program' 37690. Annual table: first year 18950, second year 18740, total 37690. Foreign: USD 845 total",
+    "perPeriod": "total",
+    "source": "https://mzu.edu.in/cdoe/",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:4607-4608 feeMin 60000 / feeMax 200000 (university-wide, not MA); profile MA has no fee",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": null,
+    "max": null,
+    "source": null
+  },
+  "eligibility": {
+    "value": null,
+    "source": null,
+    "siteNow": "profile :113 'NOT FOUND'; lib/data.ts:4610 'Graduation with 50% marks' (university-wide)",
+    "verdict": "NOT PUBLISHED"
+  },
+  "subjects": [
+    {
+      "name": "Education",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://mzu.edu.in/cdoe/",
+      "debOnline": true,
+      "debRow": "row 6369, 2026-27 July Online(OL) MASTER OF ARTS (EDUCATION); 2025-26 row 3428",
+      "syllabus": null,
+      "syllabusNote": "Syllabus linked as a Google Drive file from the CDOE page; not read (decision: drop the line)"
+    },
+    {
+      "name": "Sociology",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://mzu.edu.in/cdoe/",
+      "debOnline": true,
+      "debRow": "row 12382, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY); no 2025-26 online row",
+      "syllabus": null
+    },
+    {
+      "name": "Economics",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://mzu.edu.in/cdoe/",
+      "debOnline": true,
+      "debRow": "row 12384, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS); no 2025-26 online row",
+      "syllabus": null
+    },
+    {
+      "name": "Political Science",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://mzu.edu.in/cdoe/",
+      "debOnline": true,
+      "debRow": "row 12383, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE); no 2025-26 online row",
+      "syllabus": null
+    }
+  ],
+  "learning": {
+    "items": [],
+    "source": null
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": [],
+    "source": null
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in today; site shows A+ at lib/data.ts:4601. Out of MA scope; carried unchanged."
+  },
+  "notes": [
+    "The CDOE fee tables do not label each row online or ODL. Decision: treat them as the online fees, because DEB lists only Online(OL) MA rows for Mizoram (no ODL MA rows in 2025-26 or 2026-27), the four MA subjects match the 2026-27 online rows exactly, and the same table's MBA specialisations match our online MBA record.",
+    "Duration is not stated in words; the fee tables carry two year columns and four semester columns. Decision: duration NOT PUBLISHED, drop the line.",
+    "Profile MA block (profile :103-124) names only MA Education; Sociology, Economics and Political Science are missing.",
+    "No MA block in lib/data.ts, so the placeholder-cluster ranges do not apply."
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "jain-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "offersOnlineMa": true,
+  "pageUrl": "https://onlinejain.com/online-ma",
+  "otherOfficialUrls": [
+    "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy",
+    "https://onlinejain.com/all-programs"
+  ],
+  "blocked": [
+    {"url": "https://www.nirfindia.org", "why": "returns 403 (per brief); not attempted"}
+  ],
+  "fee": {
+    "printed": "'Total MA Fees' Rs 15,000 ('Pay One-Time'). Additional Fees for students in India: Rs 2,500 one-time registration + Rs 1,500 per year examination fee. Optional LinkedIn Learning add-on Rs 1,200/year (struck Rs 16,800/year), not part of the programme fee.",
+    "perPeriod": "total",
+    "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy ; https://onlinejain.com/online-ma (page data totalFeeLabel 'Total MA Fees')",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:466 programs lists 'MA' but there is no programDetails.MA block and no programFees.ma; profile data/university-profiles/jain-university-online.json:285 has no fee",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "2 Years",
+    "max": null,
+    "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy"
+  },
+  "eligibility": {
+    "value": "Pass in a Bachelor programme of minimum three years in any stream from a UGC-recognised university. Final-semester students may apply. No percentage printed.",
+    "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy",
+    "siteNow": "lib/data.ts:460 top-level 'Graduation with 50% marks from recognized university' (no MA-specific line); profile data/university-profiles/jain-university-online.json:285 eligibility null",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "Jainology, Comparative Religion and Philosophy", "onPortal": true, "onOurSite": false, "source": "https://onlinejain.com/online-ma",
+     "debOnline": true, "debRow": "row 12440, 2026-27 July Online(OL) MASTER OF ARTS (JAINOLOGY, COMPARATIVE RELIGION & PHILOSOPHY)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Jain History and Art", "Tattvarth Sutra Part-1", "Introduction to Canonical Literature and its Commentaries", "Introduction to Prakrit Language and Literature", "Jain Ethics and Culture"], "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy"},
+       {"semester": 2, "subjects": ["Jain Metaphysics", "Tattvarth Sutra Part-2", "Jain Meditation and Yoga", "Science of Living (Jeevan Vigyan) and Preksha Meditation (LS)", "Theory of Karma"], "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy (page data for the Semester 2 tab)"},
+       {"semester": 3, "subjects": ["Jain Epistemology", "Samayasara and Acharanga", "Jainism and Comparative Philosophy (Indian and Western)", "Jain Logic", "Research Methodology"], "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy (page data for the Semester 3 tab)"},
+       {"semester": 4, "subjects": ["Anekantvaad, Syadvaad aur Saptbhangi", "Study of Religion", "Manuscript Science", "Jain Management and Science", "Jain Archaeology"], "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy (page data for the Semester 4 tab)"}
+     ]},
+    {"name": "English", "onPortal": false, "onOurSite": false, "source": null,
+     "debOnline": true, "debRow": "row 12434, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH)", "syllabus": null},
+    {"name": "Journalism & Mass Communication", "onPortal": false, "onOurSite": false, "source": null,
+     "debOnline": true, "debRow": "row 12435, 2026-27 July Online(OL) MASTER OF ARTS (JOURNALISM & MASS COMMUNICATION)", "syllabus": null},
+    {"name": "Economics", "onPortal": false, "onOurSite": false, "source": null,
+     "debOnline": true, "debRow": "row 12436, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS)", "syllabus": null},
+    {"name": "Public Policy", "onPortal": false, "onOurSite": false, "source": null,
+     "debOnline": true, "debRow": "row 12437, 2026-27 July Online(OL) MASTER OF ARTS (PUBLIC POLICY)", "syllabus": null}
+  ],
+  "learning": {
+    "items": ["Live + Recorded Classes", "Live classes on weekends", "Interactive discussion forums", "Personalised 1:1 mentorship", "Case studies and learn-by-doing"],
+    "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy ; https://onlinejain.com/online-ma (FAQ JSON-LD)"
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": ["Career Readiness Program: resume building, LinkedIn profile optimisation, interview preparation", "Dedicated batch owner support", "Talk to an advisor / counsellor"],
+    "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in; MA page self-reports NAAC A++; our site A++ at lib/data.ts:450."
+  },
+  "notes": [
+    "MAJOR university: fee recorded as a difference only; do not change fees.",
+    "The portal runs ONE online MA (Jainology, Comparative Religion and Philosophy). DEB 2026-27 also entitles English, JMC, Economics and Public Policy online, but onlinejain.com does not offer them (all-programs lists only this MA). Our site lists 'MA' with no subject; the profile highlight names Jainology.",
+    "Exam mode: the page says only 'Flexible Assessments & Examinations'. Decision: NOT PUBLISHED, drop the line; top-level examMode 'Online' at lib/data.ts:453 is not backed for MA.",
+    "The 'Early bird offer ... first 50 people' banner sits beside the Rs 15,000 figure; the figure is recorded, the offer is not.",
+    "Not in the placeholder cluster (no MA fee string on our site at all)."
+  ]
+}

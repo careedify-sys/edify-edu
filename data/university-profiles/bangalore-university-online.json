@@ -113,34 +113,59 @@
       ]
     },
     "MA": {
-      "pageUrl": "https://www.ddebubonline.in/master-of-arts-english.html",
+      "pageUrl": "https://www.ddebubonline.in/index.html",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "MA offered online in Economics, English, History, Sociology, Political Science, Hindi and Kannada.",
           "excerpt": "Master Of Arts (Economics)",
           "source": "https://www.ddebubonline.in/index.html"
+        },
+        {
+          "claim": "Classes run on an LMS three days a week, Friday to Sunday, and missed lectures can be watched as recordings.",
+          "source": "https://www.ddebubonline.in/faq.html"
         }
       ],
       "curriculum": [
         {
-          "claim": "MA English courses include British Literature and Literary Criticism and Critical Reading.",
+          "claim": "MA English, Semester 1: British Literature Part 1, Literary Criticism & Critical Reading Part 1, Gender Studies Part 1, Indian Literatures in English Part 1, Communicative English Part 1, European Classics Revisited Part 1.",
           "source": "https://www.ddebubonline.in/master-of-arts-english.html"
+        },
+        {
+          "claim": "MA Economics, Semester 1: Micro Economic Analysis, Quantitative Methods, Public Economics, Agricultural Economics, Financial Institutions and Markets.",
+          "source": "https://www.ddebubonline.in/master-of-arts-economics.html"
+        },
+        {
+          "claim": "MA History, Semester 1: Cultural Heritage of India, Political Ideas and Administrative Institutions of India to 1800 A.D, Colonialism and Nationalism in India, Economic History of Modern India, History of Karnataka Since 1761 A.D.",
+          "source": "https://www.ddebubonline.in/master-of-arts-history.html"
+        },
+        {
+          "claim": "MA Sociology, Semester 1: Foundations of Social Thought I, Statistics of Social Research, Structure and Change in Indian Society, Rural Society in India, Stratification and Social mobility, Social Demography.",
+          "source": "https://www.ddebubonline.in/master-of-arts-sociology.html"
+        },
+        {
+          "claim": "MA Political Science, Semester 1: Political and Constitutional Developments in Modern India, Public Administration: Foundations, Indian Politics: Institutional Dynamics, International Relations: Theories and Concepts, Debates in Contemporary Political Theory, Political Analysis: Concepts and Theories.",
+          "source": "https://www.ddebubonline.in/master-of-arts-political-science.html"
+        },
+        {
+          "claim": "MA Kannada, Semester 1: Pracheena Matthu Madhyayakalina Kannada Sahithya, Vishesha Kavi Raghavanka, Kannada Sahithyaddyayanada Sadhana Samagrigalu, Adhunika Sahithya: Bhaga - 1, Kannada Sahithya Vimarshe.",
+          "source": "https://www.ddebubonline.in/master-of-arts-kannada.html"
         }
       ],
       "eligibility": {
-        "value": "MA English: three-year B.A/B.Sc/B.Com with English, not less than 50% in the subject, or a PG Diploma in English (other MA subjects not read)",
-        "source": "https://www.ddebubonline.in/master-of-arts-english.html"
+        "value": "Economics, History, Sociology, Kannada and Political Science: a B.A. pass with at least 40% in the aggregate of optional subjects and 50% in the relevant cognate subject (Political Science also admits Public Administration graduates with 50% and BA LLB graduates who studied Political Science; Kannada also admits a Post-PUC Diploma in Kannada); English: a three-year B.A/B.Sc/B.Com with English as a language and at least 50% in it, or a PG Diploma in English; Hindi: a three-year B.A/B.Sc/B.Com with Hindi as a language and at least 50%, or Hindi as optional or major, or Rashtrabhasha Vidwan, Rashtrabhasha Prakash or Hindi Ratna",
+        "source": "https://www.ddebubonline.in/master-of-arts-economics.html"
       },
       "duration": {
         "value": "2 years",
         "source": "https://www.ddebubonline.in/faq.html"
       },
       "examMode": {
-        "value": "Online examinations",
+        "value": "Online examinations with MCQs, case studies and descriptive questions",
         "source": "https://www.ddebubonline.in/faq.html"
       },
       "careerSupport": [],
-      "copy": "Bangalore University offers the two-year online MA in Economics, English, History, Sociology, Political Science, Hindi and Kannada. MA English courses include British Literature and Literary Criticism and Critical Reading."
+      "copy": "Bangalore University runs its online MA in seven subjects: Economics, English, History, Sociology, Political Science, Hindi and Kannada. Classes are on an LMS from Friday to Sunday, and you can watch a missed lecture later. Exams are online, with MCQs, case studies and descriptive questions."
     },
     "M.Com": {
       "pageUrl": "https://www.ddebubonline.in/master-of-commerce-general.html",

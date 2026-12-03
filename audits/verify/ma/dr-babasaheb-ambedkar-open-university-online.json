@@ -1,0 +1,212 @@
+{
+  "id": "dr-babasaheb-ambedkar-open-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://baouonline.edu.in/index.php/meg",
+  "otherOfficialUrls": [
+    "https://baouonline.edu.in/",
+    "https://baouonline.edu.in/index.php/fees-structure",
+    "https://baouonline.edu.in/index.php/mgt",
+    "https://baouonline.edu.in/index.php/mso",
+    "https://baouonline.edu.in/index.php/majmc"
+  ],
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "403 (per brief); not fetched"
+    }
+  ],
+  "fee": {
+    "printed": "MA English (MEGOL) ₹ 3250/- Per Semester; MA Gujarati (MGTOL) ₹ 6500/- Per Year; MA Sociology (MSOOL) ₹ 6500/- Per Year; MAJMC (MAJMCOL) ₹ 10000/- Per Semester (SAARC INR). Separately: registration ₹ 1000/- one-time; exam fee ₹ 100/- per course; dissertation/project ₹ 1500/-. No total printed",
+    "perPeriod": "semester|year (varies by subject)",
+    "source": "https://baouonline.edu.in/index.php/fees-structure",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:3720-3721 feeMin 60000 / feeMax 200000 (university-wide, not MA); profile MA block has no fee",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "NOT PUBLISHED for English, Gujarati, Sociology (course lists span First Year and Second Year; decision: drop the line). MAJMC: Sem-1 to Sem-4 course list",
+    "max": "MAJMC: 8 years (printed on the MAJMC page); others not printed",
+    "source": "https://baouonline.edu.in/index.php/majmc"
+  },
+  "eligibility": {
+    "value": "English, Gujarati, Sociology: \"Bachelors degree of any recognized university or professional degree.\" MAJMC: graduates of any faculty of any statutory university",
+    "source": "https://baouonline.edu.in/index.php/meg ; https://baouonline.edu.in/index.php/mgt ; https://baouonline.edu.in/index.php/mso ; https://baouonline.edu.in/index.php/majmc",
+    "siteNow": "profile :234 'Bachelor's degree of any recognised university or a professional degree (MA English)'; lib/data.ts:3723 'Graduation with 50% marks' (university-wide)",
+    "verdict": "MATCH (profile); lib/data.ts 50% line DIFFERS for MA"
+  },
+  "subjects": [
+    {
+      "name": "English",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://baouonline.edu.in/index.php/meg",
+      "debOnline": true,
+      "debRow": "row 12318, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 2202",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "MEG-101 Indian Writing in English",
+            "MEG-102 History of English Literature (1550-1660)",
+            "MEG-103 Western Literary Criticism",
+            "MEG-104 Translation Studies",
+            "MEG-105 Film Studies",
+            "MEG-106 Research Methodology"
+          ],
+          "source": "https://baouonline.edu.in/index.php/meg"
+        }
+      ],
+      "syllabusNote": "Only semester 1 printed."
+    },
+    {
+      "name": "Gujarati",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://baouonline.edu.in/index.php/mgt",
+      "debOnline": true,
+      "debRow": "row 12317, 2026-27 July Online(OL) MASTER OF ARTS (GUJARATI); 2025-26 row 1298",
+      "syllabus": [
+        {
+          "semester": null,
+          "year": 1,
+          "subjects": [
+            "MGT-101 Study of Author: Umashankar Joshi",
+            "MGT-102 Gujarati Language: Introduction and Study",
+            "MGT-103 Study of Classical Prose Work",
+            "MGT-104 Literary Essays and Writing Skills"
+          ],
+          "source": "https://baouonline.edu.in/index.php/mgt"
+        },
+        {
+          "semester": null,
+          "year": 2,
+          "subjects": [
+            "MGT-205 Study of Literary Form: Novel",
+            "MGT-206 Representative Gujarati Poetry",
+            "MGT-207 Literary Criticism/Theory",
+            "MGT-208 Indian and World Literature: Introduction to Works"
+          ],
+          "source": "https://baouonline.edu.in/index.php/mgt"
+        }
+      ],
+      "syllabusNote": "Year-wise (FY/SY), not semester-wise. Titles are English renderings of Gujarati titles."
+    },
+    {
+      "name": "Sociology",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://baouonline.edu.in/index.php/mso",
+      "debOnline": true,
+      "debRow": "row 25, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY); 2025-26 row 3742",
+      "syllabus": [
+        {
+          "semester": null,
+          "year": 1,
+          "subjects": [
+            "MSO-01 Principles (Theory) of Sociology 1",
+            "MSO-02 Research Methods in Sociology",
+            "MSO-03 Indian Sociology",
+            "MSO-04 Gender and Society"
+          ],
+          "source": "https://baouonline.edu.in/index.php/mso"
+        },
+        {
+          "semester": null,
+          "year": 2,
+          "subjects": [
+            "MSO-05 Principles of Sociology Part-2",
+            "MSO-06 Urban Sociology",
+            "MSO-07 Environmental Sociology",
+            "MSO-08 Regional Sociology"
+          ],
+          "source": "https://baouonline.edu.in/index.php/mso"
+        }
+      ]
+    },
+    {
+      "name": "Journalism and Mass Communication (MAJMC)",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://baouonline.edu.in/index.php/majmc",
+      "debOnline": true,
+      "debRow": "row 12319, 2026-27 July Online(OL) MASTER OF ARTS (JOURNALISM & MASS COMMUNICATION); 2025-26 row 3741",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Basic English Language Skills for Mass Media-1",
+            "Understanding Media, Mass Comm & Journalism",
+            "Media Occupations and Functions",
+            "Understanding the Society and Issues"
+          ],
+          "source": "https://baouonline.edu.in/index.php/majmc"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Basic English Language Skills for Mass Media-2",
+            "Digital Media, Social Media, Immersive Media",
+            "Reporting Skills - Print, Radio, TV and Digital",
+            "Types of Professional Writing"
+          ],
+          "source": "https://baouonline.edu.in/index.php/majmc"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Social Media Content and Marketing",
+            "Media Laws, Ethics and Challenges",
+            "Editing - Sub-editing, Radio, TV programming",
+            "Elective: Introduction to Essential Social Sciences or Soft Skills & Emotional Intelligence"
+          ],
+          "source": "https://baouonline.edu.in/index.php/majmc"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Media Business",
+            "Specialisations - Beat Reporting & Types",
+            "Introduction to Advertising, PR & Corporate Communications",
+            "Media Research and Research Paper Writing",
+            "Internships",
+            "Studio Time and Editing Practice",
+            "Elective: Filmmaking or Advertising Copy Writing and Creative Planning"
+          ],
+          "source": "https://baouonline.edu.in/index.php/majmc"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "items": [
+      "Self-Learning Material (PDF) per unit",
+      "Video lectures (YouTube links) per unit",
+      "MAJMC page: counselling sessions at the study centre"
+    ],
+    "source": "https://baouonline.edu.in/index.php/meg ; https://baouonline.edu.in/index.php/mgt ; https://baouonline.edu.in/index.php/majmc"
+  },
+  "examMode": {
+    "value": "Continuous evaluation through assignments 30% plus term-end evaluation 70% (English, Gujarati, Sociology); term-end exams in July and January. MAJMC: assignments plus term-end examination. Whether term-end exams are online or at a centre is not stated",
+    "source": "https://baouonline.edu.in/index.php/meg ; https://baouonline.edu.in/index.php/mso ; https://baouonline.edu.in/index.php/majmc"
+  },
+  "support": {
+    "items": [
+      "Programme coordinator named with phone and hours",
+      "Helpdesk email and toll-free number"
+    ],
+    "source": "https://baouonline.edu.in/index.php/meg"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in today; site shows A++ at lib/data.ts:3713. Out of MA scope; carried unchanged."
+  },
+  "notes": [
+    "Profile copy (profile :219-245) already names English, Gujarati, Sociology and MAJMC: MATCH with the portal and DEB.",
+    "MAJMC page anomalies: states 36 credits though 21 four-credit courses are listed, and carries an MSc Cyber Security eligibility line. Recorded, not used.",
+    "The MAJMC page mentions study-centre counselling, which reads as ODL text on an online page; recorded as printed.",
+    "No MA block in lib/data.ts, so the placeholder-cluster ranges do not apply."
+  ]
+}

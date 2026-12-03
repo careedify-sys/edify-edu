@@ -1,0 +1,83 @@
+{
+  "id": "university-of-mumbai-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/university-of-mumbai-online-online-ma-2026-12.md",
+  "officialDomains": ["mucdoeadm.samarth.edu.in", "samarth-notification.s3.ap-south-1.amazonaws.com"],
+  "sections": {
+    "overview": {
+      "text": "At the University of Mumbai, only one MA runs in online mode: Sociology. The CDOE admission portal lists other MA subjects too, but those run in distance mode and have no online row on the UGC-DEB register. The Sociology course list covers all four semesters and ends with field projects.",
+      "sources": [
+        "https://mucdoeadm.samarth.edu.in/index.php/site/programme",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "structure": {
+      "text": "The MA takes 2 years over 4 semesters. No maximum duration is stated.",
+      "items": [
+        { "label": "Duration", "value": "2 years, 4 semesters", "source": "https://samarth-notification.s3.ap-south-1.amazonaws.com/mucdoe.samarth.ac.in/mucdoeadm/2026/adm/may/cdoeadmission26/b724860e441ca493cc585bc0b21a680832e421ebd6d303af383b544ff82418c967/178065735667_admission_docs.pdf" },
+        { "label": "Assessment", "value": "Internal 30 marks (MCQ); external 50 marks, converted to 70", "source": "https://samarth-notification.s3.ap-south-1.amazonaws.com/mucdoe.samarth.ac.in/mucdoeadm/2026/adm/may/cdoeadmission26/b724860e441ca493cc585bc0b21a680832e421ebd6d303af383b544ff82418c967/178065735667_admission_docs.pdf" }
+      ],
+      "sources": ["https://samarth-notification.s3.ap-south-1.amazonaws.com/mucdoe.samarth.ac.in/mucdoeadm/2026/adm/may/cdoeadmission26/b724860e441ca493cc585bc0b21a680832e421ebd6d303af383b544ff82418c967/178065735667_admission_docs.pdf"]
+    },
+    "learning": {
+      "text": "Everything runs on a dedicated LMS.",
+      "items": [
+        { "text": "Study material, videos, quizzes, a discussion forum and the examinations sit on one platform.", "source": "https://samarth-notification.s3.ap-south-1.amazonaws.com/mucdoe.samarth.ac.in/mucdoeadm/2026/adm/may/cdoeadmission26/b724860e441ca493cc585bc0b21a680832e421ebd6d303af383b544ff82418c967/178065735667_admission_docs.pdf" },
+        { "text": "Each learner gets unique credentials and can study on a laptop or a mobile.", "source": "https://samarth-notification.s3.ap-south-1.amazonaws.com/mucdoe.samarth.ac.in/mucdoeadm/2026/adm/may/cdoeadmission26/b724860e441ca493cc585bc0b21a680832e421ebd6d303af383b544ff82418c967/178065735667_admission_docs.pdf" }
+      ],
+      "sources": ["https://samarth-notification.s3.ap-south-1.amazonaws.com/mucdoe.samarth.ac.in/mucdoeadm/2026/adm/may/cdoeadmission26/b724860e441ca493cc585bc0b21a680832e421ebd6d303af383b544ff82418c967/178065735667_admission_docs.pdf"]
+    },
+    "subjects": [
+      {
+        "name": "Sociology",
+        "specSlug": "sociology",
+        "text": "Sociology starts with classical theory and Indian society, then adds gender, development, law and informal work. Semester 2 has a research project, and semester 4 includes a paper on the making of Mumbai plus on-job training or field projects.",
+        "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme",
+        "deb": { "online": true, "row": "row 11704, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY); 2025-26 row 4323 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Classical Sociological Theory", "Perspectives on Indian Society", "Sociology of Globalization", "Academic Reading and Writing", "Research Methodology", "Education and Society"], "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme" },
+          { "semester": 2, "subjects": ["Classical Perspectives in Cultural Anthropology", "Sociology of Marginalized Communities", "Gender and Society", "Feminist Epistemology", "Industry, Labour and Globalization", "Research Project"], "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme" },
+          { "semester": 3, "subjects": ["Modern Sociological Theory", "Sociology of Development", "Sociology of Law", "Virtual Sociology", "Sociology of Informal Sector"], "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme" },
+          { "semester": 4, "subjects": ["Contemporary Sociological Theories", "Contemporary Perspectives in Cultural Anthropology", "Sociology of Social Movements", "The Making of Mumbai", "On-Job Training/ Field Projects"], "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme" }
+        ]
+      },
+      { "name": "English", "specSlug": "english", "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme", "deb": { "online": false, "row": "no online row in any year", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Political Science", "specSlug": "political-science", "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme", "deb": { "online": false, "row": "no online row in any year", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Psychology", "specSlug": "psychology", "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme", "deb": { "online": false, "row": "no online row in any year", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Economics", "specSlug": "economics", "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme", "deb": { "online": false, "row": "no online row in any year", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "History", "specSlug": "history", "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme", "deb": { "online": false, "row": "no online row in any year", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Public Administration", "specSlug": "public-administration", "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme", "deb": { "online": false, "row": "no online row in any year", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } }
+    ],
+    "eligibility": {
+      "text": "Any bachelor's degree, in any subject, from a statutory university (ordinance O.2237). No minimum percentage is printed.",
+      "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme"
+    },
+    "examMode": {
+      "value": "Your choice, made in advance: remote-proctored online exam (laptop only) or a test at an approved centre",
+      "source": "https://samarth-notification.s3.ap-south-1.amazonaws.com/mucdoe.samarth.ac.in/mucdoeadm/2026/adm/may/cdoeadmission26/b724860e441ca493cc585bc0b21a680832e421ebd6d303af383b544ff82418c967/178065735667_admission_docs.pdf"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You hold any bachelor's degree and want Sociology. There is no subject rule or minimum score.", "basis": "eligibility" },
+        { "text": "You want to pick between a home-based proctored exam and a centre-based test.", "basis": "examMode" },
+        { "text": "Urban and labour sociology interest you. The course has papers on Mumbai, the informal sector and industry.", "basis": "syllabus" }
+      ],
+      "skip": [
+        { "text": "You want English, Economics, History, Political Science, Psychology or Public Administration online. Only Sociology runs online here.", "basis": "subjects" },
+        { "text": "You only have a phone. The home-based exam needs a laptop, so you would sit the centre test.", "basis": "examMode" }
+      ]
+    },
+    "careers": {
+      "text": "Sociology postgraduates often move into research, social sector and writing roles. These are general, not outcomes the university reports.",
+      "roles": ["Research assistant", "Field researcher", "Programme associate", "Content writer"],
+      "sources": ["https://mucdoeadm.samarth.edu.in/index.php/site/programme"]
+    },
+    "faqs": [
+      { "q": "Which MA does the University of Mumbai offer online?", "a": "Only Sociology. Its other MA subjects run in distance mode.", "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme" },
+      { "q": "How are the online MA Sociology exams held?", "a": "You choose in advance between a remote-proctored online exam, which needs a laptop, and a test at a University-approved centre.", "source": "https://samarth-notification.s3.ap-south-1.amazonaws.com/mucdoe.samarth.ac.in/mucdoeadm/2026/adm/may/cdoeadmission26/b724860e441ca493cc585bc0b21a680832e421ebd6d303af383b544ff82418c967/178065735667_admission_docs.pdf" },
+      { "q": "How is the MA Sociology assessed?", "a": "Internal assessment is 30 marks of MCQs. The external exam is out of 50 marks, converted to 70.", "source": "https://samarth-notification.s3.ap-south-1.amazonaws.com/mucdoe.samarth.ac.in/mucdoeadm/2026/adm/may/cdoeadmission26/b724860e441ca493cc585bc0b21a680832e421ebd6d303af383b544ff82418c967/178065735667_admission_docs.pdf" },
+      { "q": "Who can apply for the online MA Sociology?", "a": "Anyone with a bachelor's degree in any subject from a statutory university. No minimum percentage is printed.", "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme" },
+      { "q": "Is MA English or MA Economics online at the University of Mumbai?", "a": "No. The UGC-DEB register shows no online row for either, in any year.", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+    ]
+  }
+}

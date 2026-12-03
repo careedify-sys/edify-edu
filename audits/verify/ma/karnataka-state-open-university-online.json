@@ -1,0 +1,110 @@
+{
+  "id": "karnataka-state-open-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": null,
+  "otherOfficialUrls": [],
+  "blocked": [
+    {
+      "url": "https://onlineprogramme.ksoumysuru.ac.in/",
+      "why": "Cloudflare challenge (HTTP 403, cf-mitigated: challenge); not bypassed"
+    },
+    {
+      "url": "https://onlineprogramme.ksoumysuru.ac.in/documents/KSOU_Online_Programmes_Prospectus.pdf",
+      "why": "same Cloudflare 403 (curl and WebFetch)"
+    },
+    {
+      "url": "https://ksoumysuru.ac.in/",
+      "why": "same Cloudflare 403"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "perPeriod": null,
+    "source": null,
+    "accessed": "2026-12-03",
+    "siteNow": "no MA fee: no programDetails MA block (top-level feeMin/feeMax :3373-3374 '60000-200000' are not MA); no profile",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": null,
+    "max": null,
+    "source": null
+  },
+  "eligibility": {
+    "value": null,
+    "source": null,
+    "siteNow": "none",
+    "verdict": "NOT PUBLISHED"
+  },
+  "subjects": [
+    {
+      "name": "English",
+      "onPortal": null,
+      "onOurSite": false,
+      "source": null,
+      "debOnline": true,
+      "debRow": "row 12116, 2026-27 July Online(OL) Karnataka State Open University, MASTER OF ARTS (ENGLISH); 2025-26 Online(OL) row 888",
+      "syllabus": []
+    },
+    {
+      "name": "Economics",
+      "onPortal": null,
+      "onOurSite": false,
+      "source": null,
+      "debOnline": true,
+      "debRow": "row 12114, 2026-27 July Online(OL) Karnataka State Open University, MASTER OF ARTS (ECONOMICS); 2025-26 Online(OL) row 3755",
+      "syllabus": []
+    },
+    {
+      "name": "Hindi",
+      "onPortal": null,
+      "onOurSite": false,
+      "source": null,
+      "debOnline": true,
+      "debRow": "row 12115, 2026-27 July Online(OL) Karnataka State Open University, MASTER OF ARTS (HINDI); 2025-26 Online(OL) row 1107",
+      "syllabus": []
+    },
+    {
+      "name": "Kannada",
+      "onPortal": null,
+      "onOurSite": false,
+      "source": null,
+      "debOnline": true,
+      "debRow": "row 12117, 2026-27 July Online(OL) Karnataka State Open University, MASTER OF ARTS (KANNADA); 2025-26 Online(OL) row 631",
+      "syllabus": []
+    },
+    {
+      "name": "Sanskrit",
+      "onPortal": null,
+      "onOurSite": false,
+      "source": null,
+      "debOnline": true,
+      "debRow": "row 12112, 2026-27 July Online(OL) Karnataka State Open University, MASTER OF ARTS (SANSKRIT); 2025-26 Online(OL) row 1756",
+      "syllabus": []
+    }
+  ],
+  "learning": {
+    "items": [],
+    "source": null
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": [],
+    "source": null
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked today; lib/data.ts:3367 shows 'A+'."
+  },
+  "notes": [
+    "Every KSOU official page is behind a Cloudflare challenge. Fee NOT PUBLISHED on a reachable official page (decision: drop the line). Aggregator figures seen in search results were not used.",
+    "DEB lists many more KSOU MA subjects in ODL mode (Education, Ancient History & Archaeology, Journalism & Mass Communication, Sociology, Public Administration, Political Science, History, Telugu, Urdu, Earth Science, plus the five above); those are distance, not online.",
+    "onPortal is null for every subject: the portal could not be read."
+  ]
+}

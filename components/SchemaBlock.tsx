@@ -1,6 +1,7 @@
 import { headProgrammeSpecCount, specCountBelowOfficial } from '@/lib/seo/spec-count-floor'
 import type { University, ProgramDetail, Program } from '@/lib/data'
 import { bodyDebApprovedSentence as debApprovedSentenceFor, isOnDebRegisterBody } from '@/lib/seo/deb-basis'
+import { isMaSubjectNotDebOnline } from '@/lib/seo/ma-deb-subjects'
 import { META_MBA_SPEC_COUNT } from '@/lib/seo/meta-freeze'
 import type { Coupon } from '@/lib/coupons'
 import { formatUniversityDisplayName } from '@/lib/format'
@@ -61,7 +62,7 @@ export default function SchemaBlock({ u, pd, program, programSlug, spec, specSlu
     '@type': 'Course',
     name: spec ? `${brand} Online ${program}: ${spec} Specialisation` : `${brand} Online ${program}`,
     description: spec
-      ? `Online ${program} with ${spec} specialisation from ${brand}.${u.naac ? ` NAAC ${u.naac} accredited,` : ''} ${debApprovedSentenceFor(u.id, program, 'UGC DEB approved.')} Admissions open for ${year}.`
+      ? `Online ${program} with ${spec} specialisation from ${brand}.${u.naac ? ` NAAC ${u.naac} accredited,` : ''} ${debApprovedSentenceFor(u.id, program, 'UGC DEB approved.', program === 'MA' ? specSlug : undefined)} Admissions open for ${year}.`
       // Spec-count precedence: C02 floor (DBU), C01 partial list (SGT, VGU), C00 head freeze (Sharda), live list.
       // integ QA 2026-12-02: closeSchemaSentence, because a dropped count clause
       // left "NAAC A+ accredited.." on the SGT, VGU, MMU and SAGE MBA hubs.
@@ -113,7 +114,10 @@ export default function SchemaBlock({ u, pd, program, programSlug, spec, specSlu
   // applies (lib/seo/mba-deb-gate.ts). Those hubs are noindex and their body
   // says the register has no 2026-27 online MBA entry, while the Course still
   // stamped courseMode Online with an InStock Offer and no price.
+  // MA QA F2 (3 Dec 2026): the same for an MA subject with no online register
+  // row (lib/seo/ma-deb-subjects.ts). MA-only, so no other Course changes.
   const emitCourse = shouldIndexProgramme(u.id, program) && !isMbaDebGated(u.id, program)
+    && !(program === 'MA' && !!specSlug && isMaSubjectNotDebOnline(u.id, specSlug))
 
   return (
     <>

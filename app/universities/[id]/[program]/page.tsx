@@ -7,6 +7,7 @@
 // page: also !u.programDetails[program]), which let class-A phantom hubs emit
 // metadata + notFound() shell simultaneously. The single resolver closes that.
 import { headView } from '@/lib/seo/c05-head-freeze'
+import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { UNIVERSITIES, getUniversityById } from '@/lib/data'
@@ -121,7 +122,8 @@ export async function generateMetadata(
   const t = title
   const d = description
 
-  return {
+  // MA fact fixes (2026-12-03): frozen titles, lib/seo/ma-factfix-head-pins.ts.
+  return applyHeadPin(`/universities/${u.id}/${programSlug}`, {
     title: t,
     description: d,
     keywords,
@@ -143,7 +145,7 @@ export async function generateMetadata(
       images: ['https://edifyedu.in/og.webp'],
     },
     robots: { index: shouldIndexProgrammeHub(uReal, program).shouldIndex, follow: true },
-  }
+  })
 }
 
 // ── Program JSON-LD (EducationalOccupationalProgram + BreadcrumbList) ──
@@ -167,7 +169,8 @@ function ProgramSchema({
     '@context': 'https://schema.org',
     '@type': 'EducationalOccupationalProgram',
     name: `${formatUniversityDisplayName(u.name)} Online ${program}`,
-    description: `UGC-DEB approved Online ${program} from ${u.name}.${naacAccredited(u.naac)} ${pd.specs?.length || 0}+ specialisations${getProgramSchemaFeeFragment(u, program)}.`,
+    // MA QA F2 (3 Dec 2026): an MA in MA_NO_ONLINE_MA (bodyDebBasis) drops the approval words. Other programmes unchanged.
+    description: `${program === 'MA' && bodyDebBasis(u.id, program) ? `Online ${program} from ${u.name}. ${bodyDebBasis(u.id, program)!.metaSentence}` : `UGC-DEB approved Online ${program} from ${u.name}.`}${naacAccredited(u.naac)} ${pd.specs?.length || 0}+ specialisations${getProgramSchemaFeeFragment(u, program)}.`,
     url: pageUrl,
     provider: {
       '@type': 'CollegeOrUniversity',

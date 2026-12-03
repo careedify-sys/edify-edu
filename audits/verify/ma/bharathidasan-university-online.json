@@ -1,0 +1,180 @@
+{
+  "id": "bharathidasan-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://www.bduedu.in/online-ma/economics",
+  "otherOfficialUrls": [
+    "https://www.bduedu.in/online-ma/english",
+    "https://www.bduedu.in/online-ma/political-science",
+    "https://www.bduedu.in/online-ma/history",
+    "https://www.bduedu.in/online-ma/public-administration",
+    "https://www.bdu.ac.in/"
+  ],
+  "blocked": [],
+  "fee": {
+    "printed": "Indian students, all five subjects: Year 1 Rs. 38,500; Year 2 Rs. 37,500; Total fees Rs. 76,000. Extra, outside the total: admission processing Rs 500; exam fee Rs 1000 per PG subject; mark statement Rs 300 per semester; project/dissertation Rs 2000; cumulative mark statement Rs 500; provisional certificate Rs 500; degree certificate Rs 1000. International (page body text): Year I ₹46,000; Year II ₹45,000; Total ₹91,000",
+    "perPeriod": "year",
+    "source": "https://www.bduedu.in/online-ma/economics ; https://www.bduedu.in/online-ma/english ; https://www.bduedu.in/online-ma/history ; https://www.bduedu.in/online-ma/public-administration",
+    "accessed": "2026-12-03",
+    "siteNow": "no MA fee: no programDetails MA block (feeMin/feeMax :3493-3494 ₹91,000 are MBA); profile MA block has no fee",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": "2 Years (4 semesters)",
+    "max": "extension of up to two years beyond the two-year duration",
+    "source": "https://www.bduedu.in/online-ma/economics"
+  },
+  "eligibility": {
+    "value": "Economics: B.A. Economics / Econometrics. English: passed B.A. in English Literature. Political Science, History, Public Administration: Any UG Degree",
+    "source": "https://www.bduedu.in/online-ma/economics ; https://www.bduedu.in/online-ma/english ; https://www.bduedu.in/online-ma/political-science ; https://www.bduedu.in/online-ma/history ; https://www.bduedu.in/online-ma/public-administration",
+    "siteNow": "profile `:231` 'MA Economics: B.A. Economics / Econometrics (other MA subjects not read)'",
+    "verdict": "MATCH (Economics); other subjects now read, see value"
+  },
+  "subjects": [
+    {
+      "name": "Economics",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.bduedu.in/online-ma/economics",
+      "debOnline": true,
+      "debRow": "row 12454, 2026-27 July Online(OL) Bharathidasan University, MASTER OF ARTS (ECONOMICS); 2025-26 Online(OL) row 87",
+      "syllabus": [
+        {
+          "semester": null,
+          "subjects": [
+            "Macro and Monetary Economics",
+            "Fiscal Economics",
+            "Indian Economic Development and Policy",
+            "Micro Economic Analysis",
+            "Mathematical and Statistical Methods"
+          ],
+          "source": "https://www.bduedu.in/online-ma/economics (listed under Year 1/Year 2 tabs without a per-year mapping)"
+        }
+      ]
+    },
+    {
+      "name": "English",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.bduedu.in/online-ma/english",
+      "debOnline": true,
+      "debRow": "row 12455, 2026-27 July Online(OL) Bharathidasan University, MASTER OF ARTS (ENGLISH); 2025-26 Online(OL) row 3653",
+      "syllabus": [
+        {
+          "semester": null,
+          "subjects": [
+            "Restoration and Eighteenth-Century English Literature",
+            "Nineteenth Century English Literature",
+            "Indian and Other Commonwealth Writers in English",
+            "History of the English Language and Structure of Modern English",
+            "Modern Literature I (English Literature from 1400 to 1660)"
+          ],
+          "source": "https://www.bduedu.in/online-ma/english (no per-year mapping)"
+        }
+      ]
+    },
+    {
+      "name": "Political Science",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.bduedu.in/online-ma/political-science",
+      "debOnline": true,
+      "debRow": "row 12457, 2026-27 July Online(OL) Bharathidasan University, MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 Online(OL) row 1192",
+      "syllabus": [
+        {
+          "semester": null,
+          "subjects": [
+            "Western Political Thought",
+            "Indian Constitution",
+            "International Relations",
+            "Modern Governments (UK, USA, Switzerland, Japan & China)",
+            "Contemporary Political Theory"
+          ],
+          "source": "https://www.bduedu.in/online-ma/political-science (no per-year mapping)"
+        }
+      ]
+    },
+    {
+      "name": "History",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.bduedu.in/online-ma/history",
+      "debOnline": true,
+      "debRow": "row 12456, 2026-27 July Online(OL) Bharathidasan University, MASTER OF ARTS (HISTORY); 2025-26 Online(OL) row 992",
+      "syllabus": [
+        {
+          "semester": null,
+          "subjects": [
+            "History of India from Pre-History to 1206 A.D",
+            "History of India from 1206 to 1707 A.D.",
+            "Colonialism and Independent India",
+            "Historiography",
+            "History of Tamil Nadu from Sangam Epoch to Present Day"
+          ],
+          "source": "https://www.bduedu.in/online-ma/history (no per-year mapping)"
+        }
+      ]
+    },
+    {
+      "name": "Public Administration",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.bduedu.in/online-ma/public-administration",
+      "debOnline": true,
+      "debRow": "row 12458, 2026-27 July Online(OL) Bharathidasan University, MASTER OF ARTS (PUBLIC ADMINISTRATION); 2025-26 Online(OL) row 88",
+      "syllabus": [
+        {
+          "semester": null,
+          "subjects": [
+            "Theories of Administration",
+            "Financial Administration",
+            "Personnel Administration",
+            "Principles of Public Administration",
+            "Indian Administration"
+          ],
+          "source": "https://www.bduedu.in/online-ma/public-administration (no per-year mapping)"
+        }
+      ]
+    },
+    {
+      "name": "Tamil",
+      "onPortal": false,
+      "onOurSite": false,
+      "source": null,
+      "debOnline": true,
+      "debRow": "row 12461, 2026-27 July Online(OL) Bharathidasan University, MASTER OF ARTS (TAMIL); 2025-26 Online(OL) row 89",
+      "syllabus": []
+    }
+  ],
+  "learning": {
+    "items": [
+      "Live interactive online sessions (synchronous)",
+      "Recordings of all lectures",
+      "Discussion forum for every subject",
+      "LMS with videos, study guides, e-books, case studies, practice assignments and tests"
+    ],
+    "source": "https://www.bduedu.in/online-ma/economics"
+  },
+  "examMode": {
+    "value": "Online examinations; students do not have to appear physically",
+    "source": "https://www.bduedu.in/online-ma/economics"
+  },
+  "support": {
+    "items": [
+      "Dedicated assistance, faculty guidance, networking community (as listed on the page)"
+    ],
+    "source": "https://www.bduedu.in/online-ma/economics"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in today; page says NAAC A+ (CGPA 3.32); lib/data.ts:3487 shows 'A+'."
+  },
+  "notes": [
+    "The university prints 'Total fees Rs. 76,000' itself; copy that exactly. It is not all-in: the page lists exam, mark-statement, certificate and dissertation charges outside it, so any label must say the extra charges apply.",
+    "Pages state a NIRF rank ('36th') without category; nirfindia.org returns 403, not verified, not recorded.",
+    "Profile examMode `:239` 'Online proctored exams' cites /examination-guidelines; the MA page itself says only 'online examinations', not proctored. Decision: keep (different official page), not re-read today.",
+    "DEB also lists BDU MA Human Resource Management in ODL only; distance, not online."
+  ]
+}

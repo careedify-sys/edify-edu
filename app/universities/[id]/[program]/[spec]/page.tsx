@@ -1,5 +1,6 @@
 // app/universities/[id]/[program]/[spec]/page.tsx
 import { headView } from '@/lib/seo/c05-head-freeze'
+import { applyHeadPin } from '@/lib/seo/c04-head-pins'
 import { notFound, redirect, permanentRedirect } from 'next/navigation'
 import type { Metadata } from 'next'
 import { UNIVERSITIES, getUniversityById, specSlug as getSpecSlug, specName as getSpecName } from '@/lib/data'
@@ -12,6 +13,8 @@ import UniSpecBody from '@/components/UniSpecBody'
 import { naacSuffix, naacSegment, naacAccredited } from '@/lib/seo/display-guards'
 import { shouldIndexUniversity, unverifiedDescription } from '@/lib/seo/mode-unverified'
 import { isSpecNoindexed } from '@/lib/seo/spec-noindex'
+import { bodyDebBasis } from '@/lib/seo/deb-basis'
+import { isMaSubjectNotDebOnline, hasNoOnlineMa } from '@/lib/seo/ma-deb-subjects'
 
 const PM: Record<string, Program> = {
   'mba': 'MBA', 'mca': 'MCA', 'bba': 'BBA', 'bca': 'BCA', 'ba': 'BA',
@@ -64,14 +67,25 @@ export async function generateMetadata(
     `${shortName} ${program} ${shortSpec} ${year}: ${fees}${naacSegment(u.naac)} | edifyedu.in`,
     shortSpec,
   )
-  const baseDescription = clampDescription(`Online ${program} in ${spec} from ${titleName}: ${feeExact ? `${feeExact} fees` : 'fees on request'}, eligibility, syllabus and admission ${year}.${naacSuffix(u.naac)}${nirfStr}. UGC-DEB approved. Compare before you enrol.`)
+  // MA QA F2 (3 Dec 2026): on MA only, the DEB sentence follows the body gate
+  // (bodyDebBasis with the subject slug), so a subject or university with no
+  // online register row loses "UGC-DEB approved." Every other programme keeps
+  // the fixed sentence. Descriptions may change; titles stay frozen.
+  const debSentence = program === 'MA' ? (bodyDebBasis(u.id, program, canonicalSlug)?.metaSentence ?? 'UGC-DEB approved.') : 'UGC-DEB approved.'
+  // MA content QA F2 (3 Dec 2026): a gated MA subject (no online register row, or a
+  // university with no online MA) is not a programme the fee belongs to; several MA
+  // fees are for one subject only (Jammu, MAHER: English). The description drops the
+  // figure there. The title is frozen and pinned separately.
+  const descFee = program === 'MA' && (isMaSubjectNotDebOnline(u.id, canonicalSlug) || hasNoOnlineMa(u.id)) ? null : feeExact
+  const baseDescription = clampDescription(`Online ${program} in ${spec} from ${titleName}: ${descFee ? `${descFee} fees` : 'fees on request'}, eligibility, syllabus and admission ${year}.${naacSuffix(u.naac)}${nirfStr}. ${debSentence} Compare before you enrol.`)
 
   // Mode-unverified universities: see lib/seo/mode-unverified.ts.
   const description = shouldIndexUniversity(u.id)
     ? baseDescription
     : unverifiedDescription(u.name, program)
 
-  return {
+  // MA fact fixes (2026-12-03): frozen titles, lib/seo/ma-factfix-head-pins.ts.
+  return applyHeadPin(`/universities/${u.id}/${programSlug}/${canonicalSlug}`, {
     title,
     description,
     keywords: [
@@ -89,7 +103,7 @@ export async function generateMetadata(
       index: shouldIndexUniversity(u.id) && !isSpecNoindexed(u.id, programSlug, canonicalSlug),
       follow: true,
     },
-  }
+  })
 }
 
 export default async function UniversitySpecPage(

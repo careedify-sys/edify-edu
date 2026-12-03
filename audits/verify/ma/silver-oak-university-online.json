@@ -1,0 +1,67 @@
+{
+  "id": "silver-oak-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://ol.silveroakuni.ac.in/ma",
+  "otherOfficialUrls": [
+    "https://ol.silveroakuni.ac.in/courses",
+    "https://ol.silveroakuni.ac.in/ma/sem1"
+  ],
+  "blocked": [
+    {"url": "https://www.nirfindia.org", "why": "returns 403 (per brief); not attempted"}
+  ],
+  "fee": {
+    "printed": null,
+    "perPeriod": null,
+    "source": "https://ol.silveroakuni.ac.in/ma (no fee printed; no fee page found on ol.silveroakuni.ac.in, /fees and /fee-structure return 404)",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:11331 'Not published' (MA block)",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": "2 Years",
+    "max": null,
+    "source": "https://ol.silveroakuni.ac.in/ma"
+  },
+  "eligibility": {
+    "value": "Bachelor's degree from a recognised university, preferably with English as major or honours; other disciplines may be considered on merit or demonstrated English proficiency. Minimum 50% aggregate at UG, 5% relaxation for SC/ST/SEBC/PwD.",
+    "source": "https://ol.silveroakuni.ac.in/ma",
+    "siteNow": "lib/data.ts:11271 'Graduation in any discipline for PG programmes, 10+2 for UG programmes' (no 50% floor); MA block :11329 has none; profile data/university-profiles/silver-oak-university-online.json:219 matches portal",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "English Literature", "onPortal": true, "onOurSite": true, "source": "https://ol.silveroakuni.ac.in/courses",
+     "debOnline": true, "debRow": "row 12019, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH LITERATURE)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Classical to Pre-modern Literatures", "World Drama", "Life, Literature and Culture I: Medieval Literature", "Life, Literature and Culture II: Early Modern World", "Politics, Literature and Philosophy", "Poetry 1"], "source": "https://ol.silveroakuni.ac.in/ma/sem1"},
+       {"semester": 2, "subjects": [], "source": "https://ol.silveroakuni.ac.in/ma/sem2 (page renders heading only; NOT PUBLISHED)"},
+       {"semester": 3, "subjects": [], "source": "https://ol.silveroakuni.ac.in/ma/sem3 (heading only; NOT PUBLISHED)"},
+       {"semester": 4, "subjects": [], "source": "https://ol.silveroakuni.ac.in/ma/sem4 (heading only; NOT PUBLISHED)"}
+     ]}
+  ],
+  "learning": {
+    "items": ["Learning Mode: Online", "Digital lectures, reading materials and academic resources through the online portal", "Projects and assignments"],
+    "source": "https://ol.silveroakuni.ac.in/ma"
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": [],
+    "source": null
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in today; lib/data.ts:11259-11261 records an earlier read of the NAAC list (A, cycle 1, CGPA 3.18)."
+  },
+  "notes": [
+    "The only MA is English Literature; matches our site and DEB 2026-27 Online(OL).",
+    "Fee not printed anywhere on the online-learning site. Site's 'Not published' is correct; keep the counsellor-form pattern.",
+    "Part of the MA page body is template filler ('a reader will be distracted by the readable content') and generic MA copy naming economics and psychology; neither is an MA subject offered. Not recorded.",
+    "Semester 2-4 course lists: NOT PUBLISHED (decision: show Semester 1 only or drop the curriculum line).",
+    "Not in the placeholder cluster."
+  ]
+}

@@ -155,26 +155,54 @@
     },
     "MA": {
       "pageUrl": "https://www.pssou.ac.in/academic-programs",
-      "highlights": [],
+      "checkedOn": "2026-12-03",
+      "highlights": [
+        {
+          "claim": "Online MAs are listed in Education, English, Hindi, Political Science, Sanskrit and Sociology.",
+          "source": "https://www.pssou.ac.in/academic-programs"
+        },
+        {
+          "claim": "Learners get e-SLM self-learning material and counselling by department faculty.",
+          "source": "https://www.pssou.ac.in/program/OL_MAENG"
+        }
+      ],
       "curriculum": [
         {
-          "claim": "Online MA pages listed: Education, English, Hindi, Political Science, Sanskrit, Sociology",
-          "source": "https://www.pssou.ac.in/academic-programs"
+          "claim": "MA English, Year 1: From Midd. Plantagenet to Carolino Age (1350-1660 A.D.), From Restoration to Midd. Georgian Age (1660-1798 A.D.), From Later Georgian to Victorian Age (1798-1914 A.D.), The Present Age (1914-2000 A.D.).",
+          "source": "https://www.pssou.ac.in/program/OL_MAENG"
+        },
+        {
+          "claim": "MA Hindi, Year 1: Aadi Avam Madhyakalin Kavya, Adhunik Kavya, Hindi Sahitya Ka Itihas, Kavya Shastra Avam Samalochana.",
+          "source": "https://www.pssou.ac.in/program/OL_MAHIN"
+        },
+        {
+          "claim": "MA Sanskrit, Year 1: Ved Nirukt Evam Vaidik Sahitya, Pali Prakrit Evam Bhasha Vigyan, Vyakaran Evam Nibandh, Bhartiya Darshan.",
+          "source": "https://www.pssou.ac.in/program/OL_MASAN"
+        },
+        {
+          "claim": "MA Education, Year 1: Philosophical and Social Basis of Education, Psychological Basis of Education, Research Methods in Education, Educational Technology.",
+          "source": "https://www.pssou.ac.in/program/OL_MAEDU"
+        },
+        {
+          "claim": "MA Political Science, Year 1: Political Theory, Indian Political Thought, Constitution and Politics in India, International Relations.",
+          "source": "https://www.pssou.ac.in/program/OL_MAPOL"
+        },
+        {
+          "claim": "MA Sociology, Year 1: Basic Elements of Sociology, Methodology of Social Research, Indian Social System, Rural Sociology.",
+          "source": "https://www.pssou.ac.in/program/OL_MASOC"
         }
       ],
       "eligibility": {
-        "value": "MA English: graduate from recognized Board/University in any stream",
+        "value": "English and Hindi: Graduate from recognized Board/University in any stream",
         "source": "https://www.pssou.ac.in/program/OL_MAENG"
       },
-      "duration": {
-        "value": null,
-        "source": null
-      },
+      "duration": null,
       "examMode": {
-        "value": null,
-        "source": null
+        "value": "Continuous assessment through assignments (TMA), a term-end examination (TEE), and a project or viva-voce where applicable",
+        "source": "https://www.pssou.ac.in/program/OL_MAENG"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Pt. Sundarlal Sharma Open University lists online MAs in Education, English, Hindi, Political Science, Sanskrit and Sociology. Assessment combines assignments with a term-end exam. Learners get self-learning material and counselling from department faculty."
     },
     "M.Com": {
       "pageUrl": "https://www.pssou.ac.in/program/OL_MCOM",

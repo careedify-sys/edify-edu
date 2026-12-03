@@ -1,0 +1,115 @@
+{
+  "id": "banasthali-vidyapith-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "debEntitledOnlineMa": true,
+  "pageUrl": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",
+  "otherOfficialUrls": [],
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "returns HTTP 403 (per brief); not needed"
+    }
+  ],
+  "fee": {
+    "printed": "M.A. (English; row merged with Economics, History, Political Science, Sociology): \"Rs. 48,000/- per annum and one time course admission fee of Rs. 2,000/-\". No programme total printed.",
+    "perPeriod": "year",
+    "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:9095 '₹58K – ₹130K'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "2 Years",
+    "max": null,
+    "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"
+  },
+  "eligibility": {
+    "value": "Bachelor's Degree from Banasthali Vidyapith or from a university recognized by Banasthali Vidyapith as equivalent there to (cell spans the five MA rows)",
+    "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",
+    "siteNow": "lib/data.ts:9065 'Women only. A Bachelor's degree recognised by Association of Indian Universities with a minimum of 50% aggregate marks' (top-level; MA block has none); profile data/university-profiles/banasthali-vidyapith-online.json:93",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {
+      "name": "English",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",
+      "debOnline": true,
+      "debRow": "row 12357, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH)",
+      "syllabus": []
+    },
+    {
+      "name": "Economics",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",
+      "debOnline": true,
+      "debRow": "row 11308, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS)",
+      "syllabus": []
+    },
+    {
+      "name": "History",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",
+      "debOnline": true,
+      "debRow": "row 12358, 2026-27 July Online(OL) MASTER OF ARTS (HISTORY)",
+      "syllabus": []
+    },
+    {
+      "name": "Political Science",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",
+      "debOnline": true,
+      "debRow": "row 12359, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE)",
+      "syllabus": []
+    },
+    {
+      "name": "Sociology",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",
+      "debOnline": true,
+      "debRow": "row 11307, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY)",
+      "syllabus": []
+    },
+    {
+      "name": "Psychology",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Public Administration",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    }
+  ],
+  "learning": null,
+  "examMode": null,
+  "support": null,
+  "naac": {
+    "value": "A++",
+    "source": "naac.gov.in xlsx as on 14-08-2025 (via audits/verify/banasthali-vidyapith-online-mba-2026-11-28.md)",
+    "note": "U-0389, cycle 3, CGPA 3.63, declared 11-03-2020; not refetched today"
+  },
+  "notes": [
+    "Portal lists five online MAs: English, Economics, History, Political Science, Sociology. All five have 2026-27 DEB Online(OL) rows.",
+    "Our site: 7 templated specs. Five match the portal; Psychology and Public Administration are not offered (no DEB online row, not on the portal). Remove those two.",
+    "Fee ₹58K – ₹130K (lib/data.ts:9095) is the suspected placeholder range. Official: Rs. 48,000 per annum plus Rs. 2,000 one-time. Do not add into a total.",
+    "The table merges the fee and eligibility cells across rows 5-9 (M.A. English to M.A. Sociology); read as applying to all five.",
+    "Women-only admission is recorded at lib/data.ts:9060 from the MBA check (application form \"(Only for women)\"); the online page read today does not restate it.",
+    "Learning method, exam mode and support: not on the online page. Decision: drop the lines."
+  ]
+}

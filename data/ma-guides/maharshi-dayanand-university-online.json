@@ -1,0 +1,111 @@
+{
+  "id": "maharshi-dayanand-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/maharshi-dayanand-university-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Maharshi Dayanand University (MDU), Rohtak, teaches five MA subjects in online mode: Hindi, Political Science, Public Administration, Economics and History. English, Sanskrit, and Journalism and Mass Communication run as distance (ODL) programmes only. The 2026-27 prospectus prints a four-semester course list for each online subject except Hindi.",
+      "sources": ["https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"]
+    },
+    "structure": {
+      "items": [
+        { "label": "Duration", "value": "Two years", "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+        { "label": "Assessment", "value": "Each 4-credit course: assignment 30 marks and term-end theory examination 70 marks", "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" }
+      ]
+    },
+    "learning": {
+      "items": [
+        { "text": "Faculty run academic counselling, contact programmes and online sessions.", "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+        { "text": "Course content sits on the university's own learning management system as presentations, documents and PDFs.", "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+        { "text": "Student Support Services Camps bring learners together with counsellors.", "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "Hindi", "specSlug": null, "notOnSite": true,
+        "text": "Hindi runs online, but the prospectus prints its course titles in an old Devanagari font that does not extract as readable text. No course list is shown here for that reason.",
+        "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf",
+        "deb": { "online": true, "row": "row 4941, 2026-27 July Online(OL) MASTER OF ARTS (HINDI); 2025-26 row 3168 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Political Science", "specSlug": "political-science",
+        "text": "Western political thought, Indian government and international politics run through year one, each split into two parts. Year two adds international law, diplomacy and India's foreign policy, plus a paper on ethnic conflict in Jammu and Kashmir.",
+        "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf",
+        "deb": { "online": true, "row": "row 10823, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 row 2060 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Western Political Thought-I", "Indian Government and Politics-I", "International Politics-I", "Research Methodology-I", "Government Administrative Structure: Theory and Practice-I", "Understanding Globalization"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+          { "semester": 2, "subjects": ["Western Political Thought-II", "Indian Government and Politics-II", "International Politics-II", "Research Methodology-II", "Government Administrative Structure: Theory and Practice-II", "Understanding BR Ambedkar"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+          { "semester": 3, "subjects": ["Contemporary Political Thought and Theory-I", "Comparative Politics and Political Analysis-I", "International Law-I", "Theory and Practice of Diplomacy-I", "Foreign Policy of India-I", "Politics and Ethnic Conflicts in Jammu & Kashmir"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+          { "semester": 4, "subjects": ["Contemporary Political Thought and Theory-II", "Comparative Politics and Political Analysis-II", "International Law-II", "Theory and Practice of Diplomacy-II", "Foreign Policy of India-II", "Basic Understanding of Political Theory-I"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" }
+        ]
+      },
+      {
+        "name": "Public Administration", "specSlug": "public-administration",
+        "text": "The course list leans practical: central and state administration, e-governance, office management and public policy. Development and financial administration fill most of year two, alongside short papers on communication skills and stress management.",
+        "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf",
+        "deb": { "online": true, "row": "row 12361, 2026-27 July Online(OL) MASTER OF ARTS (PUBLIC ADMINISTRATION); 2025-26 row 946 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Administrative Theory-I", "Research Methods-I", "Comparative Public Administration-I", "Administrative Thought-I", "Central Administration", "E-Governance"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+          { "semester": 2, "subjects": ["Administrative Theory-II", "Research Methods-II", "Comparative Public Administration-II", "Administrative Thought-II", "State Administration", "Office Management and Secretarial Practices"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+          { "semester": 3, "subjects": ["Development Administration-I", "Financial Administration-I", "Public Policy-I", "Social Welfare Administration-I", "Human Resource Development-I", "Communication Skills & Personality Development"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+          { "semester": 4, "subjects": ["Development Administration-II", "Financial Administration-II", "Public Policy-II", "Social Welfare Administration-II", "Human Resource Development-II", "Stress and Time Management"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" }
+        ]
+      },
+      {
+        "name": "Economics", "specSlug": "economics",
+        "text": "Economics is the most quantitative of the five, with mathematics, statistics and data methods in year one. Year two covers the Indian economy, public finance, trade and agriculture, and ends with a paper on computer applications.",
+        "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf",
+        "deb": { "online": true, "row": "row 10824, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS); 2025-26 row 3400 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Micro Economics I", "Macro Economics I", "Economics of Growth and Development I", "Mathematics for Economists I", "Statistical Methods I", "Techniques of Economic Data Collection and Analysis"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+          { "semester": 2, "subjects": ["Micro Economics II", "Macro Economics II", "Economics of Growth and Development II", "Mathematics for Economists II", "Statistical Methods II", "Research Methodology"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+          { "semester": 3, "subjects": ["Indian Economy I", "Public Economics", "International Trade and Finance I", "Agricultural Economics I", "Finance Institutions and Markets I", "Economic Research Review"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+          { "semester": 4, "subjects": ["Indian Economy II", "Indian Public Finance", "International Trade and Finance II", "Agricultural Economics II", "Finance Institutions and Markets II", "Computer Applications in Economics"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" }
+        ]
+      },
+      {
+        "name": "History", "specSlug": "history",
+        "text": "Year one surveys ancient, medieval and modern world history, with a regional thread on Haryana. Year two concentrates on India between 1757 and 1947: politics, the national movement, society and the economy.",
+        "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf",
+        "deb": { "online": true, "row": "row 10822, 2026-27 July Online(OL) MASTER OF ARTS (HISTORY); 2025-26 row 1607 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Ancient Societies-I", "Medieval Societies (Islamic and Europe)", "Modern World: Socio-Economic Trends", "History of Haryana (Earliest Times to Sultanate)", "State in India (Earliest Times to Sultanate)", "Science & Technology in Pre-colonial India"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+          { "semester": 2, "subjects": ["Ancient Societies-II", "Medieval Societies (India)", "Modern World: Political Trends", "History of Haryana (Mughal to 1947)", "State in India (Mughal to Modern)", "Nationalism in India"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+          { "semester": 3, "subjects": ["Historiography: Concepts, Methods & Tools-I", "Political History of India (1757-1947)-I", "Indian National Movement (1885-1919)", "Society & Culture of India (1757-1947)-I", "Economic History of India (1757-1947)-I", "Survey of Sources of Indian History"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+          { "semester": 4, "subjects": ["Historiography: Concepts, Methods & Tools-II", "Political History of India (1757-1947)-II", "Indian National Movement (1920-1947)", "Society & Culture of India (1757-1947)-II", "Economic History of India (1757-1947)-II", "Regional History"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" }
+        ]
+      },
+      { "name": "English", "specSlug": "english", "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf", "deb": { "online": false, "row": "ODL only: row 13740, 2026-27 July Open and Distance Learning (ODL) MASTER OF ARTS (ENGLISH); no Online row in 2025-26 or 2026-27", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Sociology", "specSlug": "sociology", "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not offered by the CDOE in either mode", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Psychology", "specSlug": "psychology", "source": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not offered by the CDOE in either mode", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } }
+    ],
+    "eligibility": {
+      "text": "All five online subjects ask for a bachelor's degree in any discipline with at least 45% marks in aggregate, or an equivalent the university recognises. SC, ST, blind, visually and differently abled candidates of Haryana need 42.75%.",
+      "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You want to read the full course list first. Four of the five online subjects print all four semesters.", "basis": "syllabus" },
+        { "text": "You want some faculty contact, with contact programmes and online sessions alongside the learning platform.", "basis": "learning" },
+        { "text": "Your graduation aggregate is 45% or a little above, which meets the entry rule.", "basis": "eligibility" }
+      ],
+      "skip": [
+        { "text": "You want an online MA in English. MDU runs English in distance mode only.", "basis": "subjects" },
+        { "text": "You need to know where you will sit exams. The prospectus gives the 30 and 70 marks split but not whether exams are proctored online or held at a centre.", "basis": "examMode" }
+      ]
+    },
+    "careers": {
+      "text": "These subjects suit research support, office administration and writing roles.",
+      "roles": ["Research assistant", "Administrative assistant", "Content writer", "Survey field coordinator"],
+      "support": [
+        { "text": "Student Support Services Camps offer counselling, soft skills, career counselling and guidance.", "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" }
+      ]
+    },
+    "faqs": [
+      { "q": "Which MA subjects can I study online at MDU Rohtak?", "a": "Hindi, Political Science, Public Administration, Economics and History. English, Sanskrit, and Journalism and Mass Communication run in distance mode only.", "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+      { "q": "How is each course assessed in the MDU online MA?", "a": "Each 4-credit course carries 30 marks for assignments and 70 for the term-end theory examination.", "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+      { "q": "What marks do I need for the MDU online MA?", "a": "At least 45% in aggregate in a bachelor's degree in any discipline. SC, ST, blind, visually and differently abled candidates of Haryana need 42.75%.", "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" },
+      { "q": "Is the MDU MA in English available online?", "a": "No. MDU runs its MA in English in distance mode only.", "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf" }
+    ]
+  }
+}

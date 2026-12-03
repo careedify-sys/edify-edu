@@ -404,27 +404,67 @@
     },
     "MA": {
       "pageUrl": "https://shoolini.online/ma_eng.php",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
-          "claim": "MA English Literature online; a separate MA in Journalism & Mass Communication is also offered (shoolini.online/majmc.php).",
-          "excerpt": "MA (English Literature)",
+          "claim": "Online MAs in English Literature, and in Journalism and Mass Communication.",
           "source": "https://shoolini.online/"
+        },
+        {
+          "claim": "Live sessions, self-learning material and a discussion forum run on the LMS.",
+          "source": "https://shoolini.online/ma_eng.php"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "MA English Literature, Semester 1: Approaches to Literature 1, British Literature up to 1900 (Drama, Poetry, Fiction), Open elective: Principles of Management or Digital and Technological Solutions.",
+          "source": "https://shoolini.online/ma_eng.php"
+        },
+        {
+          "claim": "MA English Literature, Semester 2: Indian Writing in English, British Literature After 1900 (Drama, Poetry, Fiction), Open elective: Saying it with Presentations or Human Resource Management.",
+          "source": "https://shoolini.online/ma_eng.php"
+        },
+        {
+          "claim": "MA English Literature, Semester 3: World Literature, American Literature, Indian Writing in English-2, Approaches to Literature-2, Open elective: Acing the Interviews through AI or Critical Thinking and Problem Solving.",
+          "source": "https://shoolini.online/ma_eng.php"
+        },
+        {
+          "claim": "MA English Literature, Semester 4: Linguistics, Contemporary Literary Theory, New Literatures, Research Project, Open elective: Advertising or Effective Negotiations.",
+          "source": "https://shoolini.online/ma_eng.php"
+        },
+        {
+          "claim": "MA Journalism and Mass Communication, Semester 1: Introduction to News Reporting, Fundamentals of Journalism and Mass Communication, Growth and Development of Media, Editing and Editorial Writing, Open elective: Principles of Management or Digital and Technological Solutions.",
+          "source": "https://shoolini.online/majmc.php"
+        },
+        {
+          "claim": "MA Journalism and Mass Communication, Semester 2: Advertising & Public Relations, Mass Communication Theories, Radio and TV Production, Digital Marketing for Practitioners, Open elective: Saying it with Presentations or Human Resource Management.",
+          "source": "https://shoolini.online/majmc.php"
+        },
+        {
+          "claim": "MA Journalism and Mass Communication, Semester 3: Approaches to Corporate Communication, Advanced Electronic Media, Film Appreciation, Media Laws, Open elective: Principles of Economics or Critical Thinking and Problem Solving.",
+          "source": "https://shoolini.online/majmc.php"
+        },
+        {
+          "claim": "MA Journalism and Mass Communication, Semester 4: Development Communication, New Media: Advanced Approaches, Event Management, Introduction to Research, Dissertation, Open elective: Acing the Interviews through AI.",
+          "source": "https://shoolini.online/majmc.php"
+        }
+      ],
       "eligibility": {
-        "value": "Bachelor's degree in any discipline with minimum 40% marks (60% international)",
+        "value": "English: Bachelor's degree with any discipline with minimum of 40% marks; 60% for international students; JMC: Graduation in any discipline with minimum 40% marks",
         "source": "https://shoolini.online/ma_eng.php"
       },
       "duration": {
         "value": "2 Years, 4 semesters",
         "source": "https://shoolini.online/ma_eng.php"
       },
-      "examMode": {
-        "value": null,
-        "source": null
-      },
-      "careerSupport": []
+      "examMode": null,
+      "careerSupport": [
+        {
+          "claim": "Students pick one free add-on: interview-prep platform access, study-abroad pathway support, or government-exam prep and upskilling courses.",
+          "source": "https://shoolini.online/ma_eng.php"
+        }
+      ],
+      "copy": "Shoolini University offers online MAs in English Literature and in Journalism and Mass Communication. Live sessions and self-learning material are on the LMS. Any graduate with 40% marks can apply."
     }
   },
   "blocked": [],

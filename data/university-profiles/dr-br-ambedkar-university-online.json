@@ -286,16 +286,38 @@
     },
     "MA": {
       "pageUrl": "https://www.dbrauagracdoe.com/online-ma-sociology.html",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "The online MA is in Sociology, covering social theory, research methods and social change.",
           "excerpt": "introduces learners to social theories, research methods, and the study of social change",
           "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"
+        },
+        {
+          "claim": "The programme runs 100% online through an LMS.",
+          "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Introduction to Sociology, Classical Sociological Thinkers, Research Methods and Techniques - I, Social Anthropology, Social Processes and Social Change, Contemporary Sociological Theories.",
+          "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"
+        },
+        {
+          "claim": "Semester 2: Classical Sociological Theories, Indian Society: Structure and Change, Research Methods & Techniques - II, Social Stratification and Social Mobility, Sociology of Development, Globalization and Society.",
+          "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"
+        },
+        {
+          "claim": "Semester 3: Urban Sociology, Political Sociology, Sociology of Kinship, Marriage & Family, Sociology of Population Studies, Agrarian Society and Emerging Issues in India, Social Demography.",
+          "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"
+        },
+        {
+          "claim": "Semester 4: Sociology of Deviance & Crime, Industrial Sociology, Social Problems in India, Research Project Work.",
+          "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"
+        }
+      ],
       "eligibility": {
-        "value": "Graduation in any stream from a recognised university",
+        "value": "Candidates who have completed graduation from a recognised university are eligible.",
         "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"
       },
       "duration": {
@@ -303,7 +325,8 @@
         "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"
       },
       "examMode": null,
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Dr. Bhimrao Ambedkar University, Agra, runs its online MA in Sociology. It covers social theory, research methods and social change. Any graduate of a recognised university can apply."
     }
   },
   "blocked": [

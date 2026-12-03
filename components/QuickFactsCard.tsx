@@ -11,6 +11,9 @@ interface Props {
   // BCA pages (P0, 2 Dec 2026): the guide's sourced exam mode, or null for no
   // Exams row. undefined keeps the u.examMode rule for every other programme.
   examValue?: string | null
+  // MA QA F2 (3 Dec 2026): an MA subject page passes its slug so the Approval
+  // row follows the per-subject register gate. No effect off MA.
+  specSlug?: string
 }
 
 // A9 (2026-11-18): Mode was "100% Online" and Degree "{program} (Regular)" for
@@ -19,8 +22,8 @@ interface Props {
 // and the Exams row renders only when lib/exam-mode.ts CONFIRMED_EXAM_MODE
 // confirms u.examMode (A9 QA advisory). The Approval row prints the recorded basis
 // for a university that is not on the UGC-DEB register (A8).
-export default function QuickFactsCard({ u, pd, program, examValue }: Props) {
-  const basis = bodyDebBasis(u.id, program)
+export default function QuickFactsCard({ u, pd, program, examValue, specSlug }: Props) {
+  const basis = bodyDebBasis(u.id, program, specSlug)
   const facts = [
     { icon: Clock, label: 'Duration', value: pd.duration || '2 Years' },
     // integ QA 2026-12-02: no "Classes Online" row for a programme whose online

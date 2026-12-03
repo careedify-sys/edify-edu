@@ -1,0 +1,221 @@
+{
+  "id": "chandigarh-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "offersOnlineMa": true,
+  "pageUrl": "https://www.onlinecu.in/ma-english.php",
+  "otherOfficialUrls": [
+    "https://www.onlinecu.in/ma-economics.php",
+    "https://www.onlinecu.in/ma-journalism-and-mass-communication.php"
+  ],
+  "blocked": [],
+  "fee": {
+    "printed": "English and Economics: Program Fee INR 1,05,000; after Early Bird Scholarship INR 78,750; annual INR 39,375; per semester INR 19,688. JMC: Program Fee INR 1,53,000; after Early Bird Scholarship INR 1,14,750; annual INR 57,375; per semester INR 28,688",
+    "perPeriod": "total",
+    "source": "https://www.onlinecu.in/ma-english.php ; https://www.onlinecu.in/ma-economics.php ; https://www.onlinecu.in/ma-journalism-and-mass-communication.php",
+    "accessed": "2026-12-03",
+    "siteNow": "no MA fee: no programDetails MA block (feeMin/feeMax :2989-2990 are MBA); no MA in profile",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": "2 years (4 semesters, 80 credits)",
+    "max": null,
+    "source": "https://www.onlinecu.in/ma-english.php"
+  },
+  "eligibility": {
+    "value": "English: graduation in any discipline, preferably with English as a subject, or BA (Hons.) English. Economics: Bachelor's Degree with Economics as a compulsory subject at graduation. JMC: Bachelor's Degree or equivalent from a recognized Board/University",
+    "source": "https://www.onlinecu.in/ma-english.php ; https://www.onlinecu.in/ma-economics.php ; https://www.onlinecu.in/ma-journalism-and-mass-communication.php",
+    "siteNow": "none",
+    "verdict": "NOT PUBLISHED"
+  },
+  "subjects": [
+    {
+      "name": "English",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://www.onlinecu.in/ma-english.php",
+      "debOnline": true,
+      "debRow": "row 11727, 2026-27 July Online(OL) Chandigarh University, MASTER OF ARTS (ENGLISH); 2025-26 Online(OL) row 3496",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Literary Criticism and Critical Approaches- I",
+            "British Poetry Till 17th Century",
+            "British Drama - I",
+            "Early British Fiction",
+            "English Language"
+          ],
+          "source": "https://www.onlinecu.in/ma-english.php"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Literary Criticism and Critical Approaches- II",
+            "British Poetry of 19th and 20th Century",
+            "British Drama - II (19th and 20th Century)",
+            "British Novel of 19th and 20th Century",
+            "Indian Writing in English"
+          ],
+          "source": "https://www.onlinecu.in/ma-english.php"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Literary Theory - I",
+            "Indian Writing in Translation",
+            "Autobiography",
+            "Post-Colonial Theory",
+            "Post-Colonial Novel"
+          ],
+          "source": "https://www.onlinecu.in/ma-english.php"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Literary Theory - II",
+            "Dalit Literature",
+            "Women's Writing",
+            "Post Colonial Drama",
+            "Post Colonial Poetry"
+          ],
+          "source": "https://www.onlinecu.in/ma-english.php"
+        }
+      ]
+    },
+    {
+      "name": "Economics",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://www.onlinecu.in/ma-economics.php",
+      "debOnline": true,
+      "debRow": "row 11726, 2026-27 July Online(OL) Chandigarh University, MASTER OF ARTS (ECONOMICS); 2025-26 Online(OL) row 2371",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Micro Economic Analysis",
+            "Macro Economic Analysis",
+            "Mathematics for Economics",
+            "Indian Economy",
+            "Professional Business Communication"
+          ],
+          "source": "https://www.onlinecu.in/ma-economics.php"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Advanced Micro Economic Analysis",
+            "Advanced Macro Economic Analysis",
+            "Statistics for Economics",
+            "Agriculture Economics",
+            "Economics of Growth and Development"
+          ],
+          "source": "https://www.onlinecu.in/ma-economics.php"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "International Economics",
+            "Research Methodology",
+            "Industrial Economics",
+            "Group A (Econometrics): Advanced Econometrics, Data Analysis Using SPSS; or Group B (Public Policy and Governance): Economics of Public Policy, Public Policy Analysis and Evaluation"
+          ],
+          "source": "https://www.onlinecu.in/ma-economics.php"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Labour Economics",
+            "Public Economics",
+            "Behavioural Economics",
+            "Environmental Economics and Sustainable Development",
+            "History of Economic Thought"
+          ],
+          "source": "https://www.onlinecu.in/ma-economics.php"
+        }
+      ]
+    },
+    {
+      "name": "Journalism and Mass Communication",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://www.onlinecu.in/ma-journalism-and-mass-communication.php",
+      "debOnline": true,
+      "debRow": "row 11392, 2026-27 July Online(OL) Chandigarh University, MASTER OF ARTS (JOURNALISM AND MASS COMMUNICATION); 2025-26 Online(OL) row 1690",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Print Journalism: Reporting and Editing",
+            "Communication Theories & Models",
+            "Professional Business Communication",
+            "National & International Issues & Affairs",
+            "Mass Media : History and Contemporary Scenario"
+          ],
+          "source": "https://www.onlinecu.in/ma-journalism-and-mass-communication.php"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Media Literacy & Critical Thinking",
+            "Television Journalism",
+            "Radio Journalism",
+            "Media Laws and Ethics",
+            "Introduction to Film Studies"
+          ],
+          "source": "https://www.onlinecu.in/ma-journalism-and-mass-communication.php"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Public Relations Campaign",
+            "Fundamentals of Advertising",
+            "Media Research",
+            "Digital Media & Marketing",
+            "Storytelling"
+          ],
+          "source": "https://www.onlinecu.in/ma-journalism-and-mass-communication.php"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Corporate & Crisis Communication",
+            "Event Management: Principles & Practices",
+            "Capstone Project (with Live Industry Project)"
+          ],
+          "source": "https://www.onlinecu.in/ma-journalism-and-mass-communication.php"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "items": [
+      "40+ live sessions and 80+ TA sessions (page counters)",
+      "LMS with e-books, webinars and recorded video lectures"
+    ],
+    "source": "https://www.onlinecu.in/ma-economics.php"
+  },
+  "examMode": {
+    "value": "Online through the LMS; on-demand examination the student schedules",
+    "source": "https://www.onlinecu.in/ma-english.php"
+  },
+  "support": {
+    "items": [
+      "24x7 learner support",
+      "Free career counselling session",
+      "Job portal access"
+    ],
+    "source": "https://www.onlinecu.in/ma-english.php"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked today; lib/data.ts:2983 shows 'A+'."
+  },
+  "notes": [
+    "MAJOR: note only. All rupee figures are printed by the page (annual and semester figures are the page's own division). The scholarship percentage is marketing and is not recorded. Same domain caveat as the MBA: onlinecu.in is the CU Online portal Rishi supplied fees from; cuchd.in does not link it.",
+    "DEB also has a CU MA English ODL row for 2025-26 (1248); distance, not online.",
+    "Pages claim '300+ hiring partners'; not recorded (no employer names or counts)."
+  ]
+}

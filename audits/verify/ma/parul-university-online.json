@@ -1,0 +1,59 @@
+{
+  "id": "parul-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "offersOnlineMa": true,
+  "pageUrl": "https://paruluniversity.online/postgraduate/online-ma-program/",
+  "otherOfficialUrls": ["https://paruluniversity.online/"],
+  "blocked": [],
+  "fee": {
+    "printed": "Fee (Lump Sum) 42,000; EMI options available",
+    "perPeriod": "total",
+    "source": "https://paruluniversity.online/postgraduate/online-ma-program/",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:1260 '₹60,000' (comment :1257 cites ₹15,000 per semester)",
+    "verdict": "DIFFERS"
+  },
+  "duration": {"value": "2 years", "max": null, "source": "https://paruluniversity.online/postgraduate/online-ma-program/"},
+  "eligibility": {
+    "value": "Any bachelor degree with minimum 50% marks (General) and 45% (Reserve category) from a recognised university; no age restriction",
+    "source": "https://paruluniversity.online/postgraduate/online-ma-program/",
+    "siteNow": "lib/data.ts:1153 'Graduation with 50% marks from recognized university' (top-level); data/university-profiles/parul-university-online.json:461 MA eligibility matches portal",
+    "verdict": "MATCH"
+  },
+  "subjects": [
+    {
+      "name": "English Language Teaching", "onPortal": true, "onOurSite": true,
+      "source": "https://paruluniversity.online/postgraduate/online-ma-program/",
+      "debOnline": true,
+      "debRow": "row 11462, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH LANGUAGE TEACHING); 2025-26 row 2609",
+      "syllabus": []
+    },
+    {
+      "name": "Journalism and Mass Communication", "onPortal": true, "onOurSite": true,
+      "source": "https://paruluniversity.online/postgraduate/online-ma-program/",
+      "debOnline": true,
+      "debRow": "row 11459, 2026-27 July Online(OL) MASTER OF ARTS (JOURNALISM & MASS COMMUNICATION); 2025-26 row 3498",
+      "syllabus": []
+    }
+  ],
+  "learning": {
+    "items": ["Live & recorded sessions", "LMS with live lectures, recorded sessions, discussion forums and digital resources"],
+    "source": "https://paruluniversity.online/postgraduate/online-ma-program/"
+  },
+  "examMode": {"value": null, "source": null},
+  "support": {
+    "items": ["Dedicated placement assistance (marketed; no employer named)", "Faculty mentorship", "Sessions with Entrepreneurs", "Free add-on certifications: ChatGPT, Excel for Beginners"],
+    "source": "https://paruluniversity.online/postgraduate/online-ma-program/"
+  },
+  "naac": {"value": "A++", "source": "https://naac.gov.in (accredited institutions xlsx as on 14-08-2025, read 2026-11-28)", "note": "cycle 1, CGPA 3.55, declared 20-02-2023; site lib/data.ts:1144 'A++' MATCH"},
+  "notes": [
+    "MAJOR: fee differs (portal ₹42,000 lump sum vs site ₹60,000). Note only; no change proposed.",
+    "Semester-wise course lists are not published on the MA page (decision: no syllabus line).",
+    "lib/data.ts:1264 topCompanies lists 10 employers incl. Apple, Tesla, Google; the portal names no employer. Decision: drop.",
+    "lib/data.ts:1265 internshipType 'Industry project and virtual internship' is not on the MA page. Decision: drop.",
+    "Page once calls the second subject 'Journalism and Modern Media'; DEB and the rest of the page say Journalism and Mass Communication.",
+    "DEB 2023-24 row 815 listed MA (Clinical Psychology) as Online (Entitled); no 2025-26 or 2026-27 online row and not on the portal.",
+    "Portal FAQ salary figures and the marketed placement percentage were not recorded (rules)."
+  ]
+}

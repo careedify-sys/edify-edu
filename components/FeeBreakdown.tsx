@@ -65,6 +65,10 @@ export const NO_UNSOURCED_BCA_FEE_COMPONENTS = new Set([
 // university, so the two template lines never print on an MCA page. Scoped to
 // MCA so every other programme's page is unchanged.
 export function noUnsourcedFeeComponents(id: string, program: string): boolean {
+  // [MA page rules] 2026-12-03: no MA fee source (Parul, IGNOU, CCS, DDU print a
+  // fee) names a lending partner or digital study material, so neither line
+  // prints on any MA page (audits/ma-inventory-2026-12-03.md 2A row 16).
+  if (program === 'MA') return true
   return NO_UNSOURCED_FEE_COMPONENTS.has(id) || (program === 'BCA' && NO_UNSOURCED_BCA_FEE_COMPONENTS.has(id)) || program === 'MCA'
 }
 

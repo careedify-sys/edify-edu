@@ -1,0 +1,62 @@
+{
+  "id": "dr-br-ambedkar-open-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://digital.braou.ac.in/viewOnlineProgram?id=2",
+  "otherOfficialUrls": [
+    "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf",
+    "https://digital.braou.ac.in/"
+  ],
+  "blocked": [
+    {"url": "https://digital.braou.ac.in/viewOnlineProgram?id=2", "why": "WebFetch got a WAF 'Request Rejected' page. The page needs JavaScript; Obscura (--obey-robots, no stealth) rendered it normally. Every fact below is also in the admission notification PDF, which is cited as the primary source."},
+    {"url": "https://www.nirfindia.org", "why": "returns 403 (per brief); not attempted"}
+  ],
+  "fee": {
+    "printed": "M.A. (Telugu), domestic: Year I Rs. 15,000 + Rs. 300 Registration; Year II Rs. 15,000; Total Rs. 30,300. Foreign/NRI: Non-SAARC $400/year, total $800; SAARC $200/year, total $400.",
+    "perPeriod": "total",
+    "source": "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf ; https://digital.braou.ac.in/viewOnlineProgram?id=2",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:11228 'Not published' (MA block)",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "Minimum 2 years (4 semesters)",
+    "max": "4 years",
+    "source": "https://digital.braou.ac.in/viewOnlineProgram?id=2 ; notification PDF note 'Maximum Duration of study: For PG-4 Years'"
+  },
+  "eligibility": {
+    "value": "Bachelor's degree with Telugu as Second Language or as one of the optional subjects; or Telugu examinations recognised as equivalent to B.A. (e.g. BOL + English single paper, B.A.L.); or a BRAOU bachelor's degree with Telugu as a Foundation Course.",
+    "source": "https://digital.braou.ac.in/viewOnlineProgram?id=2 ; notification PDF",
+    "siteNow": "lib/data.ts:11226 'Graduation in any discipline for PG programmes, 10+2 for UG programmes' (copied record-level text); profile data/university-profiles/dr-br-ambedkar-open-university-online.json:204 states the Telugu rule",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "Telugu", "onPortal": true, "onOurSite": true, "source": "https://digital.braou.ac.in/viewOnlineProgram?id=2",
+     "debOnline": true, "debRow": "row 13921, 2026-27 July Online(OL) Master of Arts - Telugu",
+     "syllabus": null}
+  ],
+  "learning": {
+    "items": ["BODHI Learning Management System", "BRAOU TV educational video programmes and lectures", "Medium: Telugu (TM per notification)"],
+    "source": "https://digital.braou.ac.in/ (university-wide, not MA-specific) ; notification PDF for medium"
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": ["Learner Support: academic, technical and administrative support", "Academic support email dironline@braou.ac.in"],
+    "source": "https://digital.braou.ac.in/"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in; our site carries naac '' at lib/data.ts:11194."
+  },
+  "notes": [
+    "M.A. Telugu is the only online MA (Vice-Chancellor's note on digital.braou.ac.in names five online programmes incl. M.A. Telugu). All other BRAOU MA rows in the DEB register (English, Hindi, Urdu, Economics, History, Political Science, Public Administration, Sociology, JMC) are ODL, i.e. distance, not online.",
+    "The university publishes its own total Rs. 30,300 (includes the Rs. 300 registration as printed); copy it exactly.",
+    "Semester-wise syllabus: NOT PUBLISHED on the online pages (decision: drop the line).",
+    "Not in the placeholder cluster."
+  ]
+}

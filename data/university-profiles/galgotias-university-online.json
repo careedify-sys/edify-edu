@@ -347,16 +347,46 @@
     },
     "MA": {
       "pageUrl": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "Three online MAs: English, Economics and Political Science; each includes a dissertation.",
           "excerpt": "Includes a dissertation that helps build structured writing and research skills.",
           "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
+        },
+        {
+          "claim": "Classes run on the GULP platform with live classes, recorded lectures, assessments and discussion forums.",
+          "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "MA English, Semester 1: British Literature I, British Literature II, Critical Approaches -1 (Aristotle to New Criticism), The Study of Language, Phonetics and Spoken English.",
+          "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
+        },
+        {
+          "claim": "MA English, Semester 2: British Literature III, American Literature, Critical Approaches - II (Modern Critical Theories), Advanced Grammar, Research Methods and Methodology, Seminar/Field Work.",
+          "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
+        },
+        {
+          "claim": "MA Economics, Semester 1: Advanced Micro Economics, Advanced Macro Economics, Statistics, Quantitative Methods for Economics, Advance Excel.",
+          "source": "https://galgotiasonline.edu.in/online-ma-economics-degree-india.php"
+        },
+        {
+          "claim": "MA Economics, Semester 2: Indian Economy, Growth and Development Economics, Research Methodology in Economics, Econometrics, Agriculture Economics, Introduction to R.",
+          "source": "https://galgotiasonline.edu.in/online-ma-economics-degree-india.php"
+        },
+        {
+          "claim": "MA Political Science, Semester 1: Introduction to Political Theory-I, Western Political Thought: Plato to Kant, Indian Constitution and Political Processes, World History and Theories of International Relations, Writing Skills and Practice in Social Science-I, Contemporary Issues in Indian Politics.",
+          "source": "https://galgotiasonline.edu.in/online-ma-political-science-programs-india.php"
+        },
+        {
+          "claim": "MA Political Science, Semester 2: Political Thought: Hegel to Contemporary Thinkers, Indian Political Thinkers, Citizenship, Refugees and Migration, India's Foreign Policy, Writing Skills and Practice in Social Science-II, Seminar/Field Work.",
+          "source": "https://galgotiasonline.edu.in/online-ma-political-science-programs-india.php"
+        }
+      ],
       "eligibility": {
-        "value": "Graduation pass",
+        "value": "Graduation Pass",
         "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
       },
       "duration": {
@@ -364,7 +394,13 @@
         "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
       },
       "examMode": null,
-      "careerSupport": []
+      "careerSupport": [
+        {
+          "claim": "Career services include resume building, interview preparation, LinkedIn workshops and faculty-led mentorship.",
+          "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
+        }
+      ],
+      "copy": "Galgotias University offers online MAs in English, Economics and Political Science, and each one includes a dissertation. Classes are on the GULP platform, live and recorded. Career services cover resume building, interview preparation and LinkedIn workshops."
     }
   },
   "blocked": [

@@ -1,0 +1,152 @@
+{
+  "id": "jamia-hamdard-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "debEntitledOnlineMa": true,
+  "pageUrl": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+  "otherOfficialUrls": [
+    "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+  ],
+  "blocked": [
+    {
+      "url": "https://www.jamiahamdardonline.in",
+      "why": "named in prospectus; did not resolve on 28 Nov (per profile note); not retried"
+    },
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "returns HTTP 403 (per brief); not needed"
+    }
+  ],
+  "fee": {
+    "printed": "Details of Online Programmes, column \"Total Fee with Registration\": Master of Arts Islamic Studies (MAIS, code 663) 7,500; M.A Political Science (code 665) 7,000. No period stated in the column. The prospectus adds an examination fee of Rs.2000.00 per semester \"deposited along with the semester fee\" (ODL section).",
+    "perPeriod": null,
+    "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:8322 '₹48K – ₹117K'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "Four semesters",
+    "max": null,
+    "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+  },
+  "eligibility": {
+    "value": "Bachelor's Degree in any Discipline (both MA programmes)",
+    "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+    "siteNow": "lib/data.ts:8283 'Bachelor's degree in any discipline with at least 50% aggregate (45% for reserved categories); work experience preferred' (top-level; MA block has none); profile data/university-profiles/jamia-hamdard-online.json:279",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {
+      "name": "Islamic Studies",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+      "debOnline": true,
+      "debRow": "row 12303, 2026-27 July Online(OL) MASTER OF ARTS (ISLAMIC STUDIES); 2025-26 row 266 Online(OL)",
+      "syllabus": []
+    },
+    {
+      "name": "Political Science",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+      "debOnline": true,
+      "debRow": "row 12304, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 row 3605 Online(OL)",
+      "syllabus": []
+    },
+    {
+      "name": "Human Rights",
+      "onPortal": false,
+      "onOurSite": false,
+      "source": null,
+      "debOnline": true,
+      "debRow": "row 1596, 2025-26 Online(OL) MASTER OF ARTS (HUMAN RIGHTS); no 2026-27 row; not in the 2026 online programme list",
+      "syllabus": []
+    },
+    {
+      "name": "English",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Sociology",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Psychology",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Economics",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "History",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Public Administration",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    }
+  ],
+  "learning": {
+    "items": [
+      "Online programme students \"participate in online classes for their counselling sessions\"",
+      "Self-Learning Material delivered to online learners; resources via the LMS"
+    ],
+    "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+  },
+  "examMode": {
+    "value": "Proctored online examination through the LMS on the Qurio portal; portal open 8.30 a.m. to 8.30 p.m., three-hour paper",
+    "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+  },
+  "support": {
+    "items": [
+      "Programme Coordinators provide schedules, programme information and academic support (contacts on the CDOE website and prospectus)"
+    ],
+    "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+  },
+  "naac": {
+    "value": "A+",
+    "source": "naac.gov.in xlsx as on 14-08-2025 (via audits/verify/jamia-hamdard-online-mba-2026-11-28.md)",
+    "note": "U-0107, cycle 4, CGPA 3.41, declared 15-12-2023; not refetched today"
+  },
+  "notes": [
+    "Official 2026 list has two online MAs: Islamic Studies and Political Science. Our site lists 7 templated specs; only Political Science is real. English, Sociology, Psychology, Economics, History, Public Administration: no DEB online row, not on the portal. Islamic Studies is missing from our site.",
+    "Fee ₹48K – ₹117K (lib/data.ts:8322) is the suspected placeholder range. The official figures are ₹7,500 and ₹7,000 (\"Total Fee with Registration\", period not stated). Decision: do not show any MA total until the period is settled; show the printed figures with the column label verbatim, or the counsellor line.",
+    "Prospectus 2026-27 text names \"Master of Arts in Political Science (MAPS) and Master of Islamic Studies (MAIS)\". Fee and course-structure pages in the prospectus are images; no semester course list extractable. Decision: no syllabus line.",
+    "DEB 2025-26 also lists MA (HUMAN RIGHTS) online (row 1596) but there is no 2026-27 row and it is not on the 2026 list. Not on our site. No action.",
+    "roles / topCompanies / careerOutcome at :8324-8328 are template lines; no official source."
+  ]
+}

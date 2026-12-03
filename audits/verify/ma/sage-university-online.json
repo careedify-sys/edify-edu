@@ -1,0 +1,54 @@
+{
+  "id": "sage-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": null,
+  "otherOfficialUrls": [
+    "https://sageuniversity.in/sitemap.xml",
+    "https://sageuniversity.edu.in/sitemap.xml",
+    "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+  ],
+  "blocked": [
+    {"url": "https://www.nirfindia.org/", "why": "returns HTTP 403 (per brief)"}
+  ],
+  "fee": {
+    "printed": "NOT PUBLISHED (decision: drop the line). No official online-programme page or fee document found on sageuniversity.in or sageuniversity.edu.in.",
+    "perPeriod": null,
+    "source": null,
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10219 '₹39K – ₹97K'",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {"value": null, "max": null, "source": null},
+  "eligibility": {
+    "value": "NOT PUBLISHED (decision: drop the line)",
+    "source": null,
+    "siteNow": "lib/data.ts:10189 '50% in graduation' (top-level)",
+    "verdict": "NOT PUBLISHED"
+  },
+  "subjects": [
+    {"name": "Journalism & Mass Communication", "onPortal": false, "onOurSite": false, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+     "debOnline": true, "debRow": "row 11531, 2026-27 July Online(OL) MASTER OF ARTS (JOURNALISM & MASS COMMUNICATION); 2025-26 row 819 Online(OL)", "syllabus": []},
+    {"name": "Economics", "onPortal": false, "onOurSite": true, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+     "debOnline": true, "debRow": "row 11532, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS); 2025-26 row 1051 Online(OL)", "syllabus": []},
+    {"name": "English", "onPortal": false, "onOurSite": true, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+     "debOnline": true, "debRow": "row 11537, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH LITERATURE); no 2025-26 online English row", "syllabus": []},
+    {"name": "Political Science", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Sociology", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Psychology", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "History", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Public Administration", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []}
+  ],
+  "learning": {"items": [], "source": null},
+  "examMode": {"value": null, "source": null},
+  "support": {"items": [], "source": null},
+  "naac": {"value": "A+", "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx", "note": "Not re-fetched today. Per audits/naac-audit-2026-11-19.md row 122: r264, U-0916, 'SAGE UNIVERSITY, INDORE', A+, cycle 1, CGPA 3.41, declared 19-12-2023. Our record says city Bhopal; DEB names only 'Sage University', Madhya Pradesh."},
+  "notes": [
+    "offersOnlineMa is true on DEB evidence only: the register lists online M.A. Journalism & Mass Communication, Economics (2025-26 and 2026-27) and English Literature (2026-27). No SAGE website page offers an online MA.",
+    "Both sitemaps re-read today (sageuniversity.in 523 URLs, sageuniversity.edu.in 812 URLs): only campus MA pages (e.g. /Courses/master-of-arts-economics, /Courses/master-of-arts-ma-in-sociology). No online, CDOE or ODL page. Campus pages are not evidence of online mode and were not used.",
+    "TEMPLATED BLOCK: lib/data.ts:10217-10226 lists 7 MA specs and '₹39K – ₹97K'. Economics and English (as English Literature) are backed by DEB only; Political Science, Sociology, Psychology, History and Public Administration have no online row. JMC is DEB-listed but missing from our specs. The fee range is backed by nothing.",
+    "A web search for SAGE online MA returned only aggregators (not used) plus our own page edifyedu.in/universities/sage-university-online/ma/economics, which shows the unbacked '₹39K-₹97K' range in its title.",
+    "No /ma/ URLs for sage-university-online in lib/data/valid-urls.json."
+  ]
+}

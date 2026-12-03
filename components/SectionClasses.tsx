@@ -1,4 +1,5 @@
 import type { University } from '@/lib/data'
+import { isSourcedOnlyProgramme } from '@/lib/sourced-only'
 import { Wifi, Video, Clock, Monitor, FileText } from 'lucide-react'
 import { isExamCentre, EXAM_CENTRE_LINE, isExamModeUnknown, examUnknownLine, isExamFromHome, EXAM_ONLINE_LINE } from '@/lib/exam-mode'
 
@@ -18,14 +19,17 @@ interface Props {
 // came from a university; BITS WILP publishes 7-8 hours a week and states no
 // 48-hour window. Weekly time is now a question to ask, not a figure we state.
 export default function SectionClasses({ u, program, cleanName, examLine, liveBacked }: Props) {
+  // [MA page rules] 2026-12-03: MA pages take the same two BCA rules (no
+  // mobile-app line; live sessions only when the MA guide backs them).
+  const sourcedOnly = isSourcedOnlyProgramme(program)
   const items = [
     { icon: Video, label: 'Live Sessions', desc: 'Live online sessions with faculty. Timings and recording access are set by the university, so confirm both before you enrol.' },
     { icon: Clock, label: 'Weekly Time', desc: `${cleanName} sets the weekly study load for its ${program}. Ask for the expected hours per week in writing if you work full-time.` },
     { icon: Monitor, label: 'LMS Access', desc: 'Lecture recordings, study materials, assignments, and discussion forums on the university LMS portal.' },
     { icon: FileText, label: 'Assessments', desc: examLine !== undefined ? examLine : isExamModeUnknown(u) ? examUnknownLine(u) : isExamCentre(u) ? EXAM_CENTRE_LINE : !isExamFromHome(u) ? EXAM_ONLINE_LINE : `${u.examMode} assessments. No mandatory campus visits for exams in most semesters.` },
     // BCA (P0, 2 Dec 2026), MCA (P0, 3 Dec 2026): the mobile-app sentence has no source.
-    { icon: Wifi, label: 'Connectivity', desc: program === 'BCA' || program === 'MCA' ? 'Any device with a stable internet connection.' : 'Any device with a stable internet connection. Mobile apps available for on-the-go learning.' },
-  ].filter(item => !((program === 'BCA' || program === 'MCA') && item.label === 'Live Sessions' && !liveBacked))
+    { icon: Wifi, label: 'Connectivity', desc: sourcedOnly || program === 'MCA' ? 'Any device with a stable internet connection.' : 'Any device with a stable internet connection. Mobile apps available for on-the-go learning.' },
+  ].filter(item => !((sourcedOnly || program === 'MCA') && item.label === 'Live Sessions' && !liveBacked))
 
   return (
     <section className="rounded-xl border border-slate-200 bg-white p-6">

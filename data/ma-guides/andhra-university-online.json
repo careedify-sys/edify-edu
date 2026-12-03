@@ -1,0 +1,76 @@
+{
+  "id": "andhra-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/andhra-university-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Sociology is the only MA on Andhra University's online portal. It runs for 2 years across four semesters, with live classes, lecture recordings and online study material. The UGC-DEB register shows an online MA Sociology row for the 2026-27 July session.",
+      "sources": [
+        "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "structure": {
+      "text": "The MA has four semesters. The page prints the semester 1 course list, while the tabs for semesters 2 to 4 carry no text.",
+      "items": [
+        { "label": "Duration", "value": "2 years, 4 semesters", "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology" },
+        { "label": "Pass marks (MA Sociology)", "value": "Internal 9, external 21, aggregate 40", "source": "https://onlineausde.andhrauniversity.edu.in/examination-guidelines" }
+      ],
+      "sources": ["https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"]
+    },
+    "learning": {
+      "text": "Teaching runs through the university's learning management system.",
+      "items": [
+        { "text": "Live interactive classes.", "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology" },
+        { "text": "Lecture recordings for revision.", "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology" },
+        { "text": "Online study materials such as notes, readings and presentations.", "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology" },
+        { "text": "Assignments and assessments.", "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "Sociology",
+        "specSlug": "sociology",
+        "text": "The one MA subject the portal offers. Semester 1 covers sociological concepts, research methodology, classical theory and Indian society.",
+        "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology",
+        "deb": { "online": true, "row": "Row 12275: 2026-27, July, Online(OL), Andhra University, MASTER OF ARTS (SOCIOLOGY); 2025-26 Online row 3149", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Sociological Concepts", "Research Methodology", "Classical Sociological Theories", "Indian Society"], "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "text": "Any bachelor's degree, built on 10+2. The page accepts 10+2 through APOSS, NIOS and two-year ITI courses, and prints no minimum percentage.",
+      "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"
+    },
+    "examMode": {
+      "value": "Online, proctored examinations",
+      "source": "https://onlineausde.andhrauniversity.edu.in/examination-guidelines"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You want to write exams from home. The university holds online, proctored examinations.", "basis": "examMode" },
+        { "text": "Your bachelor's marks are modest. The page sets no minimum percentage.", "basis": "eligibility" }
+      ],
+      "skip": [
+        { "text": "You want an MA in a subject other than Sociology. The portal offers no other.", "basis": "subjects" },
+        { "text": "You want the full course plan up front. Only the semester 1 list is published.", "basis": "syllabus" }
+      ]
+    },
+    "careers": {
+      "text": "An MA in Sociology commonly leads to research, social sector and teaching support work.",
+      "roles": ["Research assistant", "Field investigator", "NGO programme assistant", "Content writer"],
+      "support": [
+        { "text": "Helplines and email for admissions, student support and MOOCs.", "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology" }
+      ],
+      "sources": ["https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"]
+    },
+    "faqs": [
+      { "q": "Which MA subjects does Andhra University offer online?", "a": "Only Sociology. It is the one MA in the online portal's programme menu.", "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology" },
+      { "q": "How long is the online MA Sociology?", "a": "2 years, split into 4 semesters.", "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology" },
+      { "q": "How are exams held, and what is the pass mark?", "a": "The university conducts online, proctored examinations. A pass in MA Sociology needs 9 internal marks, 21 external marks and 40 in aggregate.", "source": "https://onlineausde.andhrauniversity.edu.in/examination-guidelines" },
+      { "q": "Is there a minimum percentage for admission?", "a": "The page prints none. It asks for any bachelor's degree built on 10+2, and it accepts APOSS, NIOS and two-year ITI routes at that level.", "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology" },
+      { "q": "Is the online MA Sociology in the UGC-DEB register?", "a": "Yes. It has an online row for the 2026-27 July session.", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+    ]
+  }
+}

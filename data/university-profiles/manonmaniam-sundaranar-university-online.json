@@ -218,27 +218,58 @@
     },
     "MA": {
       "pageUrl": "https://www.msuonline.in/ma-listing.php",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "MA options: Tamil, Economics, English, Journalism & Mass Communication, History.",
           "excerpt": "MA Specialisations",
           "source": "https://www.msuonline.in/ma-listing.php"
+        },
+        {
+          "claim": "MA Tamil is taught and examined in Tamil.",
+          "source": "https://www.msuonline.in/ma-tamil.php"
+        },
+        {
+          "claim": "Each MA page links the LMS, a live session and a discussion forum.",
+          "source": "https://www.msuonline.in/ma-english.php"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "MA Tamil, Semester 1: Ikkala Ilakkiyam, Ara Ilakkiyam, Tholkaapiyam Eluthadhigaram, Naattar Vazhakkatrial, Ayalaga Tamil Ilakkiam.",
+          "source": "https://www.msuonline.in/ma-tamil.php"
+        },
+        {
+          "claim": "MA Economics, Semester 1: Advanced Micro Economics, Indian Economic Development and Policy, Statistics for Economists, Rural Economics, Regional Economics.",
+          "source": "https://www.msuonline.in/ma-economics.php"
+        },
+        {
+          "claim": "MA English, Semester 1: Poetry, Drama, Fiction, Science Fiction, Fantasy and Detective Literature, Approaches and Methods in English Language Teaching.",
+          "source": "https://www.msuonline.in/ma-english.php"
+        },
+        {
+          "claim": "MA Journalism and Mass Communication, Semester 1: Understanding Human Communication, Introduction to Journalism, News Gathering and Reporting, Communication Design, Communication Laws.",
+          "source": "https://www.msuonline.in/ma-jmc.php"
+        },
+        {
+          "claim": "MA History, Semester 1: History of Ancient and Early Medieval India, Prehistory to 1206 CE, Socio Cultural History of Tamil Nadu upto 1565 CE, History of World Civilizations (Excluding India), Indian Art and Architecture, Administrative History of Tamil Nadu.",
+          "source": "https://www.msuonline.in/ma-history.php"
+        }
+      ],
       "eligibility": {
-        "value": null,
-        "source": null
+        "value": "Tamil: B.A degree in Tamil (or any degree with four semesters of Part I Tamil); Economics and History: any undergraduate degree (10+2+3, 10+3+3 or 10+2+4 patterns); English: Pass in any UG degree with English as one of the subjects",
+        "source": "https://www.msuonline.in/ma-tamil.php"
       },
       "duration": {
-        "value": null,
-        "source": null
+        "value": "4 semesters",
+        "source": "https://www.msuonline.in/ma-english.php"
       },
       "examMode": {
-        "value": null,
-        "source": null
+        "value": "Online from home (MCQ part online, subjective part through online proctoring on a laptop or desktop with a camera), or at the university premises with prior permission",
+        "source": "https://www.msuonline.in/Examination-Guidelines.php"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Manonmaniam Sundaranar University offers online MAs in Tamil, Economics, English, Journalism and Mass Communication, and History. You can sit exams from home under online proctoring, or at the university with prior permission. MA Tamil is taught and examined in Tamil."
     },
     "M.Com": {
       "pageUrl": "https://www.msuonline.in/mcom-af.php",

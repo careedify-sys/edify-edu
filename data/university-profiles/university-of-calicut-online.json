@@ -103,14 +103,51 @@
       "copy": null
     },
     "MA": {
-      "pageUrl": null,
-      "highlights": [],
-      "curriculum": [],
-      "eligibility": null,
+      "pageUrl": "https://cdoe.uoc.ac.in/programmes/",
+      "checkedOn": "2026-12-03",
+      "highlights": [
+        {
+          "claim": "Online MAs: Political Science, Economics, History, Sociology, and Arabic Language and Literature.",
+          "source": "https://cdoe.uoc.ac.in/programmes/"
+        },
+        {
+          "claim": "Scheme B is the fully online route: classes and all examinations are online.",
+          "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "MA Political Science, Semester 1: Modern Political Analysis and Political Sociology, Modern Indian Social and Political Thought, Indian Government and Politics, Theories and Concepts of Public Administration, Ability Enhancement Course: Basics of Computer.",
+          "source": "https://cdoe.uoc.ac.in/ma-political-science/"
+        },
+        {
+          "claim": "MA Economics, Semester 1: Microeconomics: Theory and Applications I, Macroeconomics: Theories and Policies I, Indian Economy: Problems and Policies I, Quantitative Methods for Economic Analysis I, Ability Enhancement Course (community linkage programme).",
+          "source": "https://cdoe.uoc.ac.in/ma-economics/"
+        },
+        {
+          "claim": "MA History, Semester 1: Method of Historical Research, Pre-Modern Kerala: Problems and Perspectives, Problems, Perspectives and Debates in Early Indian History, Early Bronze and Iron Age Civilisations, Ability Enhancement Course (audit).",
+          "source": "https://cdoe.uoc.ac.in/ma-history/"
+        },
+        {
+          "claim": "MA Sociology, Semester 1: Foundations of Sociological Theory, Research Methodology in Sociology, Sociology of Indian Society, Rural and Tribal Societies in India, Ability Enhancement Programme (audit).",
+          "source": "https://cdoe.uoc.ac.in/ma-sociology/"
+        },
+        {
+          "claim": "MA Arabic Language and Literature, Semester 1: Advanced Arabic Structure, Modern and Contemporary Arabic Poetry, Linguistics, Rhetoric and Prosody, Classical Arabic Literature, Book Review and Presentation (audit).",
+          "source": "https://cdoe.uoc.ac.in/m-a-arabic-language-and-literature"
+        }
+      ],
+      "eligibility": {
+        "value": "History and Sociology: any UG degree (10+2+3 or more) with at least 50% aggregate or equivalent CGPA; Political Science: any degree (10+2+3 or more) recognised by University of Calicut, 50%; Economics: BA with Economics/Foreign Trade/Development Economics/Economics with Islamic Finance/Econometrics and Data Management (core/main) with 50%, or B.Sc. with Statistics/Mathematics/Computer Science (core/main) with 70%, or B.Com with 60%; Arabic: BA Arabic/Afsal-ul-ulama/Double Main with Arabic/BA Functional Arabic, or BA/BSc with Arabic as Common Course (Part II), 50%; all subjects: OBC/OEC relaxation up to 5%, SC/ST/PwD need only a pass",
+        "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf"
+      },
       "duration": null,
-      "examMode": null,
+      "examMode": {
+        "value": "Chosen at registration: Scheme A holds exams offline at affiliated colleges or CDOE Learning Support Centres in Wayanad, Kozhikode, Malappuram, Palakkad and Thrissur districts; Scheme B holds all exams online",
+        "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf"
+      },
       "careerSupport": [],
-      "copy": null
+      "copy": "University of Calicut offers online MAs in Political Science, Economics, History, Sociology, and Arabic Language and Literature. You choose an exam scheme at registration. Scheme B is fully online, while Scheme A holds exams at centres in five Kerala districts."
     },
     "BA": {
       "pageUrl": null,

@@ -1,0 +1,176 @@
+{
+  "id": "university-of-mumbai-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "debEntitledOnlineMa": true,
+  "pageUrl": "https://mucdoeadm.samarth.edu.in/index.php/site/programme",
+  "otherOfficialUrls": [
+    "https://samarth-notification.s3.ap-south-1.amazonaws.com/mucdoe.samarth.ac.in/mucdoeadm/2026/adm/may/cdoeadmission26/b724860e441ca493cc585bc0b21a680832e421ebd6d303af383b544ff82418c967/178065735667_admission_docs.pdf"
+  ],
+  "blocked": [
+    {
+      "url": "https://mu.ac.in/distance-open-learnin",
+      "why": "HTTP 404"
+    },
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "returns HTTP 403 (per brief); not needed"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "perPeriod": null,
+    "source": "https://samarth-notification.s3.ap-south-1.amazonaws.com/mucdoe.samarth.ac.in/mucdoeadm/2026/adm/may/cdoeadmission26/b724860e441ca493cc585bc0b21a680832e421ebd6d303af383b544ff82418c967/178065735667_admission_docs.pdf",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:8910 '₹58K – ₹130K'",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": "Four semesters (2 years)",
+    "max": null,
+    "source": "https://samarth-notification.s3.ap-south-1.amazonaws.com/mucdoe.samarth.ac.in/mucdoeadm/2026/adm/may/cdoeadmission26/b724860e441ca493cc585bc0b21a680832e421ebd6d303af383b544ff82418c967/178065735667_admission_docs.pdf"
+  },
+  "eligibility": {
+    "value": "O.2237: Any Bachelor's Degree in any subjects from a Statutory University",
+    "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme",
+    "siteNow": "lib/data.ts:8900 '50% in graduation' (top-level; MA block has none)",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {
+      "name": "Sociology",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme",
+      "debOnline": true,
+      "debRow": "row 11704, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY); 2025-26 row 4323 Online(OL); portal title \"MASTER OF ARTS (SOCIOLOGY) (ONLINE)\"",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Classical Sociological Theory",
+            "Perspectives on Indian Society",
+            "Sociology of Globalization",
+            "Academic Reading and Writing",
+            "Research Methodology",
+            "Education and Society"
+          ],
+          "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Classical Perspectives in Cultural Anthropology",
+            "Sociology of Marginalized Communities",
+            "Gender and Society",
+            "Feminist Epistemology",
+            "Industry, Labour and Globalization",
+            "Research Project"
+          ],
+          "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Modern Sociological Theory",
+            "Sociology of Development",
+            "Sociology of Law",
+            "Virtual Sociology",
+            "Sociology of Informal Sector"
+          ],
+          "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Contemporary Sociological Theories",
+            "Contemporary Perspectives in Cultural Anthropology",
+            "Sociology of Social Movements",
+            "The Making of Mumbai",
+            "On-Job Training/ Field Projects"
+          ],
+          "source": "https://mucdoeadm.samarth.edu.in/index.php/site/programme"
+        }
+      ]
+    },
+    {
+      "name": "English",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Political Science",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Psychology",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Economics",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "History",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Public Administration",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    }
+  ],
+  "learning": {
+    "items": [
+      "Delivered through a dedicated LMS: study material, videos, quiz, discussion forum and examinations on one platform",
+      "Unique student credentials; laptop or mobile for study"
+    ],
+    "source": "https://samarth-notification.s3.ap-south-1.amazonaws.com/mucdoe.samarth.ac.in/mucdoeadm/2026/adm/may/cdoeadmission26/b724860e441ca493cc585bc0b21a680832e421ebd6d303af383b544ff82418c967/178065735667_admission_docs.pdf"
+  },
+  "examMode": {
+    "value": "Student chooses in advance: Option A home-based online exam via Safe Exam Browser with remote proctoring (laptop only), or Option B centre-based pen-and-paper/computer test at a University-approved centre. Internal 30 marks (MCQ), external 50 marks converted to 70",
+    "source": "https://samarth-notification.s3.ap-south-1.amazonaws.com/mucdoe.samarth.ac.in/mucdoeadm/2026/adm/may/cdoeadmission26/b724860e441ca493cc585bc0b21a680832e421ebd6d303af383b544ff82418c967/178065735667_admission_docs.pdf"
+  },
+  "support": null,
+  "naac": {
+    "value": "A++",
+    "source": "naac.gov.in xlsx as on 14-08-2025 (via audits/verify/university-of-mumbai-online-mba-2026-11-28.md)",
+    "note": "U-0318, cycle 3, CGPA 3.65, declared 31-08-2021; not refetched today"
+  },
+  "notes": [
+    "Only one online MA: Sociology (portal title \"(ONLINE)\", prospectus section 5.6 \"M.A Sociology (Online Mode)\"). The portal also lists MA Sociology, English, Economics, History, Politics, Hindi, Marathi, Geography, Education, PR and Communication & Journalism without \"(ONLINE)\"; these are ODL and have no DEB online row.",
+    "Our site: 7 templated specs; only Sociology is online. English, Political Science, Psychology, Economics, History, Public Administration: no DEB online row (University of Mumbai runs several of them in ODL, not online). Psychology and Public Administration are not on the CDOE MA list at all.",
+    "Fee ₹58K – ₹130K (lib/data.ts:8910) is the suspected placeholder range; the official MA chart figures are far lower and the online-mode fee is not printed. Decision: drop the MA fee line (counsellor line) rather than reuse the ODL chart.",
+    "Prospectus is the 2026-27 CDOE admission document attached to the official Samarth admission portal (mucdoeadm). Admissions for 2026-27 closed 14-Oct-2026 per the portal.",
+    "Semester course list read from prospectus pp. 48-49 (layout is tabular; titles as printed, credits omitted)."
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "university-of-jammu-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "debEntitledOnlineMa": true,
+  "pageUrl": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf",
+  "otherOfficialUrls": [
+    "https://distanceeducationju.in/"
+  ],
+  "blocked": [
+    {
+      "url": "https://www.distanceeducationju.in/",
+      "why": "www host certificate name mismatch; the bare host https://distanceeducationju.in/ works and was used"
+    },
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "returns HTTP 403 (per brief); not needed"
+    }
+  ],
+  "fee": {
+    "printed": "Programme Fee M.Com/M.A. (English): Annual Fee (Semester I & II), Indian nationals: Tuition & Programme Fee 15,000/-; Examination Fee 5,140/-; \"Total (i) + (ii)\" 20,140/-. International: USD 350. Application fee Rs. 500/- (non-refundable).",
+    "perPeriod": "year",
+    "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:8951 '₹48K – ₹117K'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "Four semesters (Semester I-IV), 104 credits",
+    "max": null,
+    "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf"
+  },
+  "eligibility": {
+    "value": "B.A. (Honors) in English, or Bachelor Examination with English Literature as main/elective/additional subject in at least 4 semesters; OR a Bachelor's Degree in any discipline with 60% marks",
+    "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf",
+    "siteNow": "lib/data.ts:8941 '50% in graduation' (top-level; MA block has none)",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {
+      "name": "English",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf",
+      "debOnline": true,
+      "debRow": "row 10133, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 280 Online(OL)",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Drama-I",
+            "Poetry-I",
+            "Novel-I",
+            "Literary Criticism"
+          ],
+          "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Drama-II",
+            "Poetry-II",
+            "Novel-II",
+            "Literature & Ecology",
+            "Classical Greek and Roman Literature",
+            "Professional Writing Skills"
+          ],
+          "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Literary Theory-I",
+            "American Literature-I",
+            "Indian Writing in English",
+            "European Literature",
+            "Translation Studies",
+            "Dalit Studies",
+            "Communication Skills",
+            "Course from Swayam/MOOC"
+          ],
+          "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Literary Theory-II",
+            "Poetry-III",
+            "American Literature-II",
+            "Colonial & Post Colonial Literature",
+            "South Asian Diaspora Writing",
+            "Indian Writing in English Translation",
+            "Gender and Literature",
+            "Gender & Popular Media",
+            "Gender and Art",
+            "Course from Swayam/MOOC"
+          ],
+          "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Political Science",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Sociology",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Psychology",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Economics",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "History",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Public Administration",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    }
+  ],
+  "learning": {
+    "items": [
+      "Delivered \"in online mode as per the UGC-DEB Regulations, 2020\"; programme operated completely in online/digital/virtual mode"
+    ],
+    "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf"
+  },
+  "examMode": null,
+  "support": {
+    "items": [
+      "Learner Support Services for all programmes: library (37,742+ books), UGC-Infonet e-resources, OPAC, smart classrooms"
+    ],
+    "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "naac.gov.in not checked in this pass; site shows A++ at :8932"
+  },
+  "notes": [
+    "Brochure 2026-27 (section H): CDOE \"has launched two Online Post Graduate Programmes\": M.Com and M.A. English. Home page: \"Admission Open for M.A.(English) & M.Com in Online Mode\". All other MAs (History, Dogri, Economics, Hindi, Political Science, Punjabi, Urdu, Sociology, Education) are ODL.",
+    "Our site: 7 templated specs; only English is online. Political Science, Sociology, Economics, History: ODL only (no DEB online row). Psychology and Public Administration: not offered by CDOE at all.",
+    "Fee ₹48K – ₹117K (lib/data.ts:8951) is the suspected placeholder range. Official: ₹20,140 per year (the brochure prints this total for Semester I & II). Do not multiply into a programme total.",
+    "Exam mode for the online MA is not stated in the brochure section read. Decision: drop the line."
+  ]
+}

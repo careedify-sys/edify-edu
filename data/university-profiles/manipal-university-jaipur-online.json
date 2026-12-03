@@ -525,27 +525,25 @@
     },
     "MA": {
       "pageUrl": "https://www.onlinemanipal.com/online-ma-journalism-and-mass-communication",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
-          "claim": "MUJ MA options seen: Journalism & Mass Communication; MA International Relations is also listed on the MUJ institution page.",
-          "excerpt": "Online MA in Journalism & Mass Communication from MUJ",
-          "source": "https://www.onlinemanipal.com/online-ma-journalism-and-mass-communication"
+          "claim": "The MUJ menu lists online MAs in Journalism and Mass Communication and in Economics.",
+          "source": "https://jaipur.manipal.edu/"
         }
       ],
       "curriculum": [],
       "eligibility": {
-        "value": "Bachelor's degree (summary tile)",
+        "value": "Bachelor's degree",
         "source": "https://www.onlinemanipal.com/online-ma-journalism-and-mass-communication"
       },
       "duration": {
         "value": "24 months (4 semesters)",
         "source": "https://www.onlinemanipal.com/online-ma-journalism-and-mass-communication"
       },
-      "examMode": {
-        "value": null,
-        "source": null
-      },
-      "careerSupport": []
+      "examMode": null,
+      "careerSupport": [],
+      "copy": "Manipal University Jaipur offers online MAs in Journalism and Mass Communication and in Economics."
     }
   },
   "blocked": [],

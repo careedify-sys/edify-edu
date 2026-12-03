@@ -166,27 +166,67 @@
     },
     "MA": {
       "pageUrl": "https://www.cutnonline.in/online-ma-english",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "Online MA in English and in Hindi.",
           "excerpt": "Online MA in Hindi",
           "source": "https://www.cutnonline.in/"
+        },
+        {
+          "claim": "Students who leave after the first year exit with a PG Diploma.",
+          "source": "https://www.cutnonline.in/online-ma-english"
+        },
+        {
+          "claim": "Classes use recorded content, study materials and academic support on an online platform, under a CBCS credit system.",
+          "source": "https://www.cutnonline.in/online-ma-english"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "MA Hindi, Semester 1: History of Hindi Literature - I (Ancient and Medieval Period), Linguistics Structure and history of Hindi language, Medieval Hindi poetry, Translation: Theory and Usage, Hindi Cinema Studies.",
+          "source": "https://www.cutnonline.in/online-ma-hindi"
+        },
+        {
+          "claim": "MA Hindi, Semester 2: Functional Hindi, History of Hindi Literature - II (Modern Period), Modern Hindi prose-I (Drama, Essay, Travelogue, Autobiography, Biography), Environmental Science.",
+          "source": "https://www.cutnonline.in/online-ma-hindi"
+        },
+        {
+          "claim": "MA Hindi, Semester 3: Modern Hindi prose-II (Novel and short stories), Modern Hindi Poetry, Indian poetic thought, Western Poetic thought, DSE - Indian Literature, Hindi and computer skills.",
+          "source": "https://www.cutnonline.in/online-ma-hindi"
+        },
+        {
+          "claim": "MA Hindi, Semester 4: DSE - Romanticism/Text Analysis, Academic Writing and communication, DSE - Bhakti Literature, World Literature/Modern Discourses and Hindi Literature, DSE - Ecological Discourse and Hindi Literature/Hindi Language teaching.",
+          "source": "https://www.cutnonline.in/online-ma-hindi"
+        },
+        {
+          "claim": "MA English, Semester 1: American Literature, British Literature I (From the Old English Period to the Elizabethan Age), Indian Literatures in English Translation, English Language Teaching, Indian English Literature, Activity-based Teaching of Literature.",
+          "source": "https://www.cutnonline.in/online-ma-english"
+        },
+        {
+          "claim": "MA English, Semester 2: Literary Criticism, Research Methodology, Literature and Translation, Critical Reading and Academic Writing, Tools and Techniques for Translation, Internship/Field Visit/Training.",
+          "source": "https://www.cutnonline.in/online-ma-english"
+        },
+        {
+          "claim": "MA English, Semester 3: British Literature III, Theories of Literature, Postcolonial Studies, Cultural Studies, Practicing Theory, Reporting Skills and Techniques.",
+          "source": "https://www.cutnonline.in/online-ma-english"
+        },
+        {
+          "claim": "MA English, Semester 4: Research Project, DSE - Elective X, DSE - Elective Y, DSE - Elective Z.",
+          "source": "https://www.cutnonline.in/online-ma-english"
+        }
+      ],
       "eligibility": {
-        "value": "Bachelor's degree from a recognised university; minimum 55% General, 50% OBC/EWS (NCL) (same on MA English and MA Hindi)",
+        "value": "Bachelor's degree from a recognised university; minimum 55% General, 50% OBC/EWS (Non-Creamy Layer), 45% SC/ST/PWD; English: English as major or one of the major subjects; Hindi: Hindi studied as Optional, Elective or Compulsory language, otherwise an Oriental B.A. in Hindi recognised by Central or State Government with at least 50%",
         "source": "https://www.cutnonline.in/online-ma-english"
       },
       "duration": {
-        "value": "2 years",
-        "source": "https://www.cutnonline.in/"
+        "value": "2 Years (PG Diploma exit option after year 1)",
+        "source": "https://www.cutnonline.in/online-ma-english"
       },
-      "examMode": {
-        "value": "NOT FOUND",
-        "source": null
-      },
-      "careerSupport": []
+      "examMode": null,
+      "careerSupport": [],
+      "copy": "Central University of Tamil Nadu offers online MAs in English and Hindi. If you leave after the first year, you exit with a PG Diploma. Classes use recorded content and study material on an online platform."
     }
   },
   "blocked": [],

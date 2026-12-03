@@ -1,0 +1,69 @@
+{
+  "id": "madurai-kamaraj-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/madurai-kamaraj-university-online-online-ma-2026-12.md",
+  "officialDomains": ["mkuniversityadmission.samarth.edu.in"],
+  "sections": {
+    "overview": {
+      "text": "Madurai Kamaraj University's CDOE admission portal lists several MA subjects but does not say which are online and which are distance. Three of them hold online rows on the UGC-DEB register for 2026-27: English, Political Science, and Journalism and Mass Communication. The portal does not publish a duration, exam mode or semester course list for these.",
+      "sources": [
+        "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "subjects": [
+      {
+        "name": "English",
+        "specSlug": "english",
+        "text": "The portal lists MA English without naming its mode; the register shows it online. Applicants need English as a part-II paper in the first and second year of their UG degree.",
+        "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme",
+        "deb": { "online": true, "row": "row 4956, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 2774 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Political Science",
+        "specSlug": "political-science",
+        "text": "The portal lists Political Science in English and Tamil medium, without naming the mode. Any UG degree qualifies.",
+        "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme",
+        "deb": { "online": true, "row": "row 4959, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 row 2332 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Journalism and Mass Communication",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Journalism and Mass Communication also appears in English and Tamil medium on the portal. Any UG degree qualifies.",
+        "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme",
+        "deb": { "online": true, "row": "row 4960, 2026-27 July Online(OL) MASTER OF ARTS (JOURNALISM AND MASS COMMUNICATION); 2025-26 row 4364 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      { "name": "Sociology", "specSlug": "sociology", "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme", "deb": { "online": false, "row": "no online row in any year", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Psychology", "specSlug": "psychology", "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme", "deb": { "online": false, "row": "no online row in any year", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Economics", "specSlug": "economics", "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme", "deb": { "online": false, "row": "no online row in any year", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "History", "specSlug": "history", "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme", "deb": { "online": false, "row": "no online row in any year", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Public Administration", "specSlug": "public-administration", "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme", "deb": { "online": false, "row": "no online row in any year", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } }
+    ],
+    "eligibility": {
+      "text": "MA English: any UG degree with English as a part-II paper in the first and second year. MA Political Science and MA Journalism and Mass Communication: a pass in any UG degree. The portal does not say whether these rules are for the online or the distance mode.",
+      "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You hold any UG degree and want Political Science or Journalism and Mass Communication.", "basis": "eligibility" },
+        { "text": "You want to study Political Science or journalism in Tamil medium.", "basis": "subjects" }
+      ],
+      "skip": [
+        { "text": "You want Economics, Sociology, History or Public Administration online. The portal lists some of them, but the register has no online row for any.", "basis": "subjects" },
+        { "text": "You want MA English but did not take English as a part-II paper in your first two UG years.", "basis": "eligibility" }
+      ]
+    },
+    "careers": {
+      "text": "Graduates in English, Political Science or journalism often look at writing, research and media roles. These are general, not outcomes the university reports.",
+      "roles": ["Content writer", "Reporter", "Research assistant", "Copy editor"],
+      "sources": ["https://mkuniversityadmission.samarth.edu.in/index.php/site/programme"]
+    },
+    "faqs": [
+      { "q": "Which MA subjects at Madurai Kamaraj University are online?", "a": "English, Political Science, and Journalism and Mass Communication. These three hold online rows on the UGC-DEB register; the admission portal itself does not mark the mode.", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+      { "q": "What do I need for the online MA English?", "a": "Any UG degree in which you took English as a part-II paper in the first and second year.", "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme" },
+      { "q": "Can I study the MA in Tamil medium?", "a": "The portal lists Political Science and Journalism and Mass Communication in both English and Tamil medium. It does not say which medium applies to the online mode.", "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme" },
+      { "q": "Is MA Economics or MA History online at Madurai Kamaraj University?", "a": "No. The register shows no online row for either, in any year.", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+    ]
+  }
+}

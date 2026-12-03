@@ -1,0 +1,66 @@
+{
+  "id": "dr-br-ambedkar-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://www.dbrauagracdoe.com/online-ma-sociology.html",
+  "otherOfficialUrls": [
+    "https://www.dbrauagracdoe.com/online-programs.html",
+    "https://www.dbrauagracdoe.com/faqs.html"
+  ],
+  "blocked": [
+    {"url": "https://www.nirfindia.org", "why": "returns 403 (per brief); not attempted"}
+  ],
+  "fee": {
+    "printed": "Total Program Fee Rs. 24,500. Breakdown as printed: First Year Registration Rs. 500, Exam Rs. 3,000, Tuition Rs. 9,000, Total Rs. 12,500; Second Year Exam Rs. 3,000, Tuition Rs. 9,000, Total Rs. 12,000. FAQ: total includes tuition, examination and registration charges.",
+    "perPeriod": "total",
+    "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10764 'Not published' (MA block)",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "2 Years (4 Sem), 80 credits",
+    "max": null,
+    "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"
+  },
+  "eligibility": {
+    "value": "Candidates who have completed graduation from a recognised university are eligible. (No minimum percentage printed.)",
+    "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html",
+    "siteNow": "lib/data.ts:10694 top-level 'Graduation in any stream ... at least 45% aggregate (40% for SC, ST and OBC)' (MBA rule); MA block :10762 has no own eligibility; profile data/university-profiles/dr-br-ambedkar-university-online.json:287 'Graduation in any stream from a recognised university'",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "Sociology", "onPortal": true, "onOurSite": true, "source": "https://www.dbrauagracdoe.com/online-programs.html",
+     "debOnline": true, "debRow": "row 13779, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Introduction to Sociology", "Classical Sociological Thinkers", "Research Methods and Techniques - I", "Social Anthropology", "Social Processes and Social Change", "Contemporary Sociological Theories"], "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"},
+       {"semester": 2, "subjects": ["Classical Sociological Theories", "Indian Society: Structure and Change", "Research Methods & Techniques - II", "Social Stratification and Social Mobility", "Sociology of Development", "Globalization and Society"], "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"},
+       {"semester": 3, "subjects": ["Urban Sociology", "Political Sociology", "Sociology of Kinship, Marriage & Family", "Sociology of Population Studies", "Agrarian Society and Emerging Issues in India", "Social Demography"], "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"},
+       {"semester": 4, "subjects": ["Sociology of Deviance & Crime", "Industrial Sociology", "Social Problems in India", "Research Project Work"], "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"}
+     ]}
+  ],
+  "learning": {
+    "items": ["100% Online", "Access to the LMS after the academic fee is paid"],
+    "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": ["Admission helpline and email", "Talk to a Program Expert enquiry form"],
+    "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in today; our site shows A+ at lib/data.ts:10684."
+  },
+  "notes": [
+    "Sociology is the only MA on the portal and the only MA row for this university in the DEB register. Site matches.",
+    "The university publishes its own total (Rs. 24,500); copy it exactly, as the MBA and BCA rows in feeBreakdown already do.",
+    "Exam mode is not stated on the MA page or the FAQ page (FAQ answers not rendered). Decision: drop any exam-mode line for MA; top-level examMode 'Online' at lib/data.ts:10688 is not backed for MA.",
+    "Not in the placeholder cluster."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "mody-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/",
+  "otherOfficialUrls": [
+    "https://onlinemodyuniversity.ac.in/admission/program-fee/",
+    "https://onlinemodyuniversity.ac.in/admission/evaluation-system/",
+    "https://onlinemodyuniversity.ac.in/admission/learning-support/",
+    "https://online.modyuniversity.ac.in/"
+  ],
+  "blocked": [
+    {"url": "https://www.modyuniversity.ac.in/", "why": "Sucuri CloudProxy JavaScript challenge (HTTP 307); bot check, not bypassed"},
+    {"url": "https://online.modyuniversity.ac.in/ (all paths except home, robots.txt and application forms)", "why": "robots.txt disallows ClaudeBot and all agents except those paths; only the allowed home page was read, which links onlinemodyuniversity.ac.in"},
+    {"url": "https://www.nirfindia.org/", "why": "returns HTTP 403 (per brief)"}
+  ],
+  "fee": {
+    "printed": "Program Fee page, Option 1 Yearly Fee, M.A. (Journalism): Tuition 27,000; Digital SLM 4,000; Exam fee 4,000; 'Total Per Year' 35,000; 'Full Program Fee' 70,000 (amounts in Rs).",
+    "perPeriod": "total",
+    "source": "https://onlinemodyuniversity.ac.in/admission/program-fee/",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10126 '₹48K – ₹117K'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {"value": "2+2+1* years: minimum 2 years", "max": "5 years (extendable by 1 year on request with Academic Council approval)", "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/"},
+  "eligibility": {
+    "value": "Graduate or equivalent degree in any stream from a recognised Board/University/Council. Lateral entry: NA.",
+    "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/",
+    "siteNow": "lib/data.ts:10086 '50% in graduation' (top-level)",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "Journalism", "onPortal": true, "onOurSite": false, "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/",
+     "debOnline": true, "debRow": "row 11312, 2026-27 July Online(OL) MASTER OF ARTS (JOURNALISM); 2025-26 row 531 Online(OL)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Introduction to Media", "Principles of Communication", "Principles and Techniques of Reporting", "Media Laws and Ethics", "Photojournalism"], "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/"},
+       {"semester": 2, "subjects": ["Development Communication", "International Communication", "Current Social, Economic, and Political Affairs", "Television and Indian Cinema", "Media Literacy and Information Analysis"], "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/"},
+       {"semester": 3, "subjects": ["Communication Research", "Advertising: Concepts and Management", "Public Relations & Events", "Multimedia Technologies: Culture and Society", "New Media and Digital Technology"], "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/"},
+       {"semester": 4, "subjects": ["Gender, Human Rights, and Media", "AI Tools and Techniques", "Project", "Elective Group A: Corporate Communication & Reputation Management or Brand Management", "Elective Group B: Transmedia Storytelling or Social Media Content & Marketing"], "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/"}
+     ]},
+    {"name": "English", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Political Science", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Sociology", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Psychology", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Economics", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "History", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Public Administration", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []}
+  ],
+  "learning": {
+    "items": ["LMS with study material, video sessions/e-books, announcements and quizzes", "Online counselling sessions", "Counselling in Hindi and English; learning material in English only"],
+    "source": "https://onlinemodyuniversity.ac.in/admission/learning-support/"
+  },
+  "examMode": {"value": "End-term exams on a proctored online platform; each paper 70% End Term + 30% Internal Assessment (assignments and quizzes on the LMS)", "source": "https://onlinemodyuniversity.ac.in/admission/evaluation-system/"},
+  "support": {"items": ["Helpdesk (toll-free, email info.ol@modyuniversity.ac.in)", "Career Development Centre listed under placements (no figures recorded)"], "source": "https://onlinemodyuniversity.ac.in/admission/learning-support/"},
+  "naac": {"value": "A+", "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx", "note": "Not re-fetched today. Per audits/naac-audit-2026-11-19.md row 121: r327, U-0412, A+, cycle 1, CGPA 3.43, declared 14-06-2022. Site lib/data.ts:10077 'A+' matches."},
+  "notes": [
+    "TEMPLATED BLOCK: lib/data.ts:10124-10133 lists 7 MA specs and '₹48K – ₹117K'. NONE is backed. Mody's only online MA is Journalism (M.A.J), which our site does not list. The university publishes its own Full Program Fee: Rs 70,000 (Rs 35,000 per year).",
+    "lib/data/valid-urls.json lists all 7 template MA spec URLs for Mody (/ma/economics, english, history, political-science, psychology, public-administration, sociology): none is an online programme.",
+    "NEW SOURCE: onlinemodyuniversity.ac.in (robots.txt allows all; linked from the official online.modyuniversity.ac.in home page) publishes fees for all online programmes. Earlier MBA/BCA sheets recorded Mody as BLOCKED; this domain unblocks them (e.g. M.B.A. Full Program Fee 90,000; B.C.A. 87,000 on the same page).",
+    "Placement figures and employer names: not recorded (brief rule)."
+  ]
+}

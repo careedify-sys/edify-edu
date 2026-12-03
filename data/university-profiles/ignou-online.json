@@ -341,6 +341,7 @@
     },
     "MA": {
       "pageUrl": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "Online MA options listed: Gandhi and Peace Studies, Hindi, Journalism and Mass Communication, Distance Education, English, Journalism and Digital Media, Rural Development, Sanskrit, Sustainability Science, Translation Studies.",
@@ -357,10 +358,34 @@
         {
           "claim": "MA English covers English and American literatures plus Canadian, Australian and Indian English literature, modular with two compulsory first-year courses.",
           "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=cbf38dcedb2f969db724665f111b4cbd1a20163e0dc253dd73661b8aa76de0931680"
+        },
+        {
+          "claim": "MA English, Year 1: MEG-1 British Poetry, MEG-2 British Drama, MEG-3 British Novel, MEG-5 Literary Criticism and Theory.",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=cbf38dcedb2f969db724665f111b4cbd1a20163e0dc253dd73661b8aa76de0931680"
+        },
+        {
+          "claim": "MA Hindi, Semester 1: आधुनिक हिन्दी कविता, उपन्यास एवं कहानी.",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=1e0a63178f6ab25fa5930db3cbd81762398a2650c011d8d6ad883e62687941571188"
+        },
+        {
+          "claim": "MA Sanskrit, Year 1: MSK 001 संस्कृत साहित्य शास्त्र एवं साहित्य, MSK 002 व्याकरण, MSK 003 दर्शन : न्याय- वैशेषिक, वेदान्त, सांख्य और मीमांसा, MSK 005 वैदिक वाङ्मय एवं भारतीय संस्कृति और सभ्यता.",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=becd4b1ff8c512c794ae977491de6b76ea2dec39e8446990875c5324bb95beda1791"
+        },
+        {
+          "claim": "MA Journalism and Mass Communication, Year 1: MJM 120 Introduction to Journalism and Mass Communication, MJM 021 Reporting Techniques, MJM 022 Writing and Editing for Print Media, MJM 023 Broadcast and Online Journalism, MJM 124 Media and Society, MJM 025 Media Ethics and Laws.",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=edf53780f12871758bad82cccf253b62eb5c11ef5d3345350cc1fcfb6bb27a161673"
+        },
+        {
+          "claim": "MA Gandhi and Peace Studies, Year 1: MGP-001 Gandhi: The Man and His Times, MGP-002 Philosophy of Gandhi, MGP-003 Gandhi's Social Thought, MGP-004 Gandhi's Political Thought, Electives: MGP-006 Gandhi's Economic Thought; MGP-007 Non-Violent Movements after Gandhi; MGP-009 Gandhi in the 21st Century; MGPE-014 Gandhi, Ecology and Sustainable Development.",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=c1f1e27a16c873e6c15f6a1c94a38aa0579914321e83e7905d19c9de179a51a31607"
+        },
+        {
+          "claim": "MA Translation Studies, Year 1: MTT 10 Anuvad Sidhhant, MTT 11 Anuvad : Itihas aur Parampara, MTT 12 Anuvad aur Bhashavigyan, MTT 13 Anuvad ke Kshetra, MTT 14 Anuvad Evam Bhartiya Bhashayen, MTT 15 Anuvad aur Sahitya.",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=720ee963682a33446795c242e36a43c1071d204487ec5b4e08195c39d360b9061611"
         }
       ],
       "eligibility": {
-        "value": "MA English: bachelor's degree or higher from a recognised university",
+        "value": "English, Hindi and Rural Development: Bachelor's degree or a higher degree from a recognised university; Gandhi and Peace Studies: Bachelor's or higher degree in any discipline; Sanskrit: Bachelor degree in any discipline; Distance Education, Journalism and Digital Media, and Sustainability Science: graduate in any discipline; Translation Studies: graduate in any discipline with adequate knowledge of Hindi and English; Journalism and Mass Communication: bachelor's degree in any discipline, plus computer and internet access and basic word-processing skills",
         "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=cbf38dcedb2f969db724665f111b4cbd1a20163e0dc253dd73661b8aa76de0931680"
       },
       "duration": {
@@ -372,7 +397,7 @@
         "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
       },
       "careerSupport": [],
-      "copy": "IGNOU lists online MA options including English, Hindi, Sanskrit, Rural Development and Translation Studies. MA English covers English and American literatures plus Canadian, Australian and Indian English writing, and students can exit with a PG Diploma after 32 credits."
+      "copy": "IGNOU runs ten online MAs, among them English, Hindi, Sanskrit, Rural Development and Translation Studies. MA English covers English and American literatures plus Canadian, Australian and Indian English writing. You can exit with a PG Diploma after 32 credits."
     },
     "M.Com": {
       "pageUrl": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=6b87fb749f3c0fd5083cb23100bffb2f19b6e1668280277ac92b91ea94f4be7c1738",

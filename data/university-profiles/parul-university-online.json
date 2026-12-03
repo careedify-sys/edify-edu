@@ -460,26 +460,34 @@
     },
     "MA": {
       "pageUrl": "https://paruluniversity.online/postgraduate/online-ma-program/",
-      "highlights": [],
-      "curriculum": [
+      "checkedOn": "2026-12-03",
+      "highlights": [
         {
-          "claim": "Specialisations on the portal lead form: English Language Teaching; Journalism and Mass Communication",
-          "source": "https://paruluniversity.online/"
+          "claim": "Two online MA specialisations: English Language Teaching, and Journalism and Mass Communication.",
+          "source": "https://paruluniversity.online/postgraduate/online-ma-program/"
+        },
+        {
+          "claim": "Sessions are live and recorded on an LMS with discussion forums and digital resources.",
+          "source": "https://paruluniversity.online/postgraduate/online-ma-program/"
         }
       ],
+      "curriculum": [],
       "eligibility": {
-        "value": "Any bachelor degree with minimum 50% (General) and 45% (Reserve) from a recognised university",
+        "value": "Any bachelor degree with minimum 50% marks (General) and 45% (Reserve category) from a recognised university",
         "source": "https://paruluniversity.online/postgraduate/online-ma-program/"
       },
       "duration": {
         "value": "2 years",
         "source": "https://paruluniversity.online/postgraduate/online-ma-program/"
       },
-      "examMode": {
-        "value": null,
-        "source": null
-      },
-      "careerSupport": []
+      "examMode": null,
+      "careerSupport": [
+        {
+          "claim": "The page lists placement assistance, faculty mentorship and sessions with entrepreneurs.",
+          "source": "https://paruluniversity.online/postgraduate/online-ma-program/"
+        }
+      ],
+      "copy": "Parul University's online MA comes in English Language Teaching or Journalism and Mass Communication. Sessions are live and recorded on an LMS. Any graduate with 50% marks can apply, or 45% for reserved categories."
     }
   },
   "blocked": [],

@@ -278,16 +278,21 @@
     },
     "MA": {
       "pageUrl": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "Two online MA programmes: Islamic Studies (code 663) and Political Science (code 665).",
           "excerpt": "Master of Arts Islamic studies (MAIS)",
           "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
+        },
+        {
+          "claim": "Counselling sessions for online students run as online classes, and self-learning material comes through the LMS.",
+          "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
         }
       ],
       "curriculum": [],
       "eligibility": {
-        "value": "Bachelor's degree in any discipline",
+        "value": "Bachelor's Degree in any Discipline",
         "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
       },
       "duration": {
@@ -295,10 +300,11 @@
         "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf"
       },
       "examMode": {
-        "value": "Proctored online exam through LMS (Qurio)",
+        "value": "Proctored online examination through the LMS on the Qurio portal",
         "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Jamia Hamdard offers two online MAs, in Islamic Studies and Political Science. Counselling sessions run as online classes, and self-learning material comes through the LMS. Exams are proctored online on the Qurio portal."
     },
     "B.Com": {
       "pageUrl": null,

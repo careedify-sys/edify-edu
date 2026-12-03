@@ -1,0 +1,89 @@
+{
+  "id": "central-university-tamil-nadu-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/central-university-tamil-nadu-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Two subjects make up the Central University of Tamil Nadu's online MA: English and Hindi. Both follow a CBCS credit structure with core and elective papers, and each publishes a course list for all four semesters. On the UGC-DEB register, both hold a 2026-27 July online row.",
+      "sources": [
+        "https://www.cutnonline.in/online-ma-english",
+        "https://www.cutnonline.in/online-ma-hindi",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "structure": {
+      "text": "The MA lasts 2 years. A learner who stops after the first year can leave with a PG Diploma.",
+      "items": [
+        { "label": "Duration", "value": "2 years", "source": "https://www.cutnonline.in/online-ma-english" },
+        { "label": "Exit option", "value": "PG Diploma after the first year", "source": "https://www.cutnonline.in/online-ma-english" }
+      ],
+      "sources": ["https://www.cutnonline.in/online-ma-english"]
+    },
+    "learning": {
+      "text": "Classes run on the university's online platform.",
+      "items": [
+        { "text": "Recorded content, study materials and academic support on the online platform.", "source": "https://www.cutnonline.in/online-ma-english" },
+        { "text": "A CBCS credit system with core and elective courses.", "source": "https://www.cutnonline.in/online-ma-english" }
+      ],
+      "sources": ["https://www.cutnonline.in/online-ma-english"]
+    },
+    "subjects": [
+      {
+        "name": "Hindi",
+        "specSlug": "hindi",
+        "text": "The Hindi course runs from the history of Hindi literature and linguistics to modern prose, poetics and Bhakti literature, with papers on translation, functional Hindi and Hindi cinema. Applicants need Hindi studied as an optional, elective or compulsory language at UG. An Oriental B.A. in Hindi recognised by the Central or State Government, with at least 50%, also qualifies.",
+        "source": "https://www.cutnonline.in/online-ma-hindi",
+        "deb": { "online": true, "row": "row 11602, 2026-27 July Online(OL) MASTERS OF ARTS (HINDI)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["History of Hindi Literature - I (Ancient and Medieval Period)", "Linguistics Structure and history of Hindi language", "Medieval Hindi poetry", "Translation: Theory and Usage", "Hindi Cinema Studies"], "source": "https://www.cutnonline.in/online-ma-hindi" },
+          { "semester": 2, "subjects": ["Functional Hindi", "History of Hindi Literature - II (Modern Period)", "Modern Hindi prose-I (Drama, Essay, Travelogue, Autobiography, Biography)", "Environmental Science"], "source": "https://www.cutnonline.in/online-ma-hindi" },
+          { "semester": 3, "subjects": ["Modern Hindi prose-II (Novel and short stories)", "Modern Hindi Poetry", "Indian poetic thought", "Western Poetic thought", "DSE - Indian Literature", "Hindi and computer skills"], "source": "https://www.cutnonline.in/online-ma-hindi" },
+          { "semester": 4, "subjects": ["DSE - Romanticism/Text Analysis, Academic Writing and communication", "DSE - Bhakti Literature", "World Literature/Modern Discourses and Hindi Literature", "DSE - Ecological Discourse and Hindi Literature/Hindi Language teaching"], "source": "https://www.cutnonline.in/online-ma-hindi" }
+        ]
+      },
+      {
+        "name": "English",
+        "specSlug": "english",
+        "text": "English mixes British, American and Indian literatures with translation, cultural studies and English language teaching. Semester 4 is a research project plus electives. Applicants need English as a major, or one of the major subjects, at UG.",
+        "source": "https://www.cutnonline.in/online-ma-english",
+        "deb": { "online": true, "row": "row 11604, 2026-27 July Online(OL) MASTERS OF ARTS (ENGLISH)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["American Literature", "British Literature I (From the Old English Period to the Elizabethan Age)", "Indian Literatures in English Translation", "English Language Teaching", "Indian English Literature", "Activity-based Teaching of Literature", "Graphic Narratives"], "source": "https://www.cutnonline.in/online-ma-english" },
+          { "semester": 2, "subjects": ["Literary Criticism", "Research Methodology", "Literature and Translation", "Critical Reading and Academic Writing", "Tools and Techniques for Translation", "Internship/Field Visit/Training", "Open Elective X - OE/GE", "Green Literature"], "source": "https://www.cutnonline.in/online-ma-english" },
+          { "semester": 3, "subjects": ["British Literature III", "Theories of Literature", "Postcolonial Studies", "Cultural Studies", "Practicing Theory", "Reporting Skills and Techniques", "DSE Elective X", "DSE Elective Y", "Public Speaking"], "source": "https://www.cutnonline.in/online-ma-english" },
+          { "semester": 4, "subjects": ["Research Project", "DSE - Elective X", "DSE - Elective Y", "DSE - Elective Z"], "source": "https://www.cutnonline.in/online-ma-english" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "text": "A bachelor's degree from a recognised university with at least 55% for General, 50% for OBC/EWS (non-creamy layer) and 45% for SC/ST/PWD candidates. Each subject adds its own rule on what you studied at UG, shown with the subject.",
+      "source": "https://www.cutnonline.in/online-ma-english"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You took English as a major and want translation, ELT and cultural studies papers inside a literature MA.", "basis": "syllabus" },
+        { "text": "You want a Hindi MA with practical papers such as functional Hindi, translation and Hindi with computer skills.", "basis": "syllabus" },
+        { "text": "You are unsure you can finish two years. A PG Diploma exit exists after year one.", "basis": "structure" }
+      ],
+      "skip": [
+        { "text": "Your UG score is under 55% (General), 50% (OBC/EWS) or 45% (SC/ST/PWD).", "basis": "eligibility" },
+        { "text": "You want any MA subject other than English or Hindi.", "basis": "subjects" }
+      ]
+    },
+    "careers": {
+      "text": "Graduates of an MA in English or Hindi often look at teaching, translation and writing work. The roles below are general, not outcomes the university reports.",
+      "roles": ["Translator", "Content writer", "Language tutor", "Proofreader", "Research assistant"],
+      "support": [
+        { "text": "Academic support for learners on the online platform.", "source": "https://www.cutnonline.in/online-ma-english" }
+      ],
+      "sources": ["https://www.cutnonline.in/online-ma-english"]
+    },
+    "faqs": [
+      { "q": "Which MA subjects can I study online at the Central University of Tamil Nadu?", "a": "English and Hindi. Each one publishes a course list for every semester.", "source": "https://www.cutnonline.in/online-ma-english" },
+      { "q": "What UG marks do I need for the online MA?", "a": "At least 55% for General, 50% for OBC/EWS (non-creamy layer) and 45% for SC/ST/PWD candidates. Each subject also has its own rule on what you studied at UG.", "source": "https://www.cutnonline.in/online-ma-english" },
+      { "q": "Can I leave the MA after one year?", "a": "Yes. The 2-year MA has a PG Diploma exit after the first year.", "source": "https://www.cutnonline.in/online-ma-english" },
+      { "q": "Does the online MA English include a research project?", "a": "Yes. Semester 4 of MA English is a Research Project plus three elective papers.", "source": "https://www.cutnonline.in/online-ma-english" },
+      { "q": "Does the UGC-DEB register list both subjects as online?", "a": "Yes. MA Hindi and MA English each have a 2026-27 July online row on the register.", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+    ]
+  }
+}

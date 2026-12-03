@@ -1,0 +1,55 @@
+{
+  "id": "dayalbagh-educational-institute-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://www.dei.ac.in/dei/distanceEducation/index.php/2014-05-03-05-27-40",
+  "otherOfficialUrls": [
+    "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf",
+    "https://www.dei.ac.in/dei/distanceEducation/index.php/fee-structure",
+    "https://www.dei.ac.in/dei/distanceEducation/"
+  ],
+  "blocked": [
+    {"url": "https://www.nirfindia.org/", "why": "returns HTTP 403 (per brief); not needed for MA facts"}
+  ],
+  "fee": {
+    "printed": "CIQA 2025-26 report, PG degree table: M.A. (Theology), 'Fee (Rs.)' column '2,825/-'. The column does not say per semester, per year or total.",
+    "perPeriod": null,
+    "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:9360 '₹48K – ₹117K'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {"value": "2 years (76 credits)", "max": null, "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"},
+  "eligibility": {
+    "value": "Graduate with Honours, or Graduate with at least 55% marks or CGPA of 5.5/10",
+    "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf",
+    "siteNow": "lib/data.ts:9321 '50% in graduation' (top-level); profile data/university-profiles/dayalbagh-educational-institute-online.json:249 matches the official rule",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "Theology", "onPortal": true, "onOurSite": false, "source": "https://www.dei.ac.in/dei/distanceEducation/index.php/2014-05-03-05-27-40",
+     "debOnline": true, "debRow": "row 11286, 2026-27 July Online(OL) MASTER OF ARTS (THEOLOGY); 2025-26 row 3489 Online(OL)",
+     "syllabus": []},
+    {"name": "English", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Political Science", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Sociology", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Psychology", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Economics", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "History", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Public Administration", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []}
+  ],
+  "learning": {
+    "items": ["Videos or e-content on the DEI portal, learn at own pace and time", "E-content follows the SWAYAM four-quadrant approach", "In online programmes each mentor counsels fewer than 50 students"],
+    "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+  },
+  "examMode": {"value": "Proctored examination (conventional pen-paper based); no computer-based online exam, no remote proctoring", "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"},
+  "support": {"items": ["Mentor counselling (fewer than 50 learners per mentor in online programmes)", "Counselling sessions"], "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"},
+  "naac": {"value": "A+", "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx", "note": "Not re-fetched today. Per audits/naac-audit-2026-11-19.md row 111: r439, U-0507, A+, cycle 3, CGPA 3.4, declared 09-08-2019, flagged POSSIBLY LAPSED (more than 5 years, no newer cycle found). Site lib/data.ts:9312 'A+'."},
+  "notes": [
+    "TEMPLATED BLOCK: lib/data.ts:9358-9367 lists 7 MA specs (English, Political Science, Sociology, Psychology, Economics, History, Public Administration) and '₹48K – ₹117K'. NONE is backed. DEI's only online MA is Theology (official online list names five programmes: BBA, B.Com (Hons), BA (Hons), MA Theology, M.Com International Business). DEB has only the Theology MA row for DEI.",
+    "lib/data/valid-urls.json lists /universities/dayalbagh-educational-institute-online/ma/political-science: not offered online.",
+    "Fee: the CIQA table prints 2,825/- with no period. The separate fee-structure page has an undated table with no column labels for UG/PG rows and no MA Theology row; not used.",
+    "Semester-wise Theology course list: NOT PUBLISHED on the pages read (decision: drop the line)."
+  ]
+}

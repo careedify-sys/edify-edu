@@ -19,10 +19,13 @@
 // from a verify sheet. Absence from the register alone is not a basis.
 //
 // No heavy imports: client components (UniHero, ApprovalBadges) read this too.
+// ./ma-deb-subjects and ./ma-deb-lines are import-free.
 // ./mba-deb-gate is import-free as well, and ./mode-unverified imports one JSON file.
 
 import { mbaDebBasis } from './mba-deb-gate'
 import { programmeModeEntry } from './mode-unverified'
+import { hasNoOnlineMa, isMaSubjectNotDebOnline } from './ma-deb-subjects'
+import { MA_NO_ONLINE_MA_LINE, MA_SUBJECT_NOT_DEB_ONLINE_LINE } from './ma-deb-lines'
 
 export interface DebBasis {
   /** Badge title, replaces "UGC DEB". */
@@ -120,6 +123,48 @@ export function profileDebBasis(uniId: string | undefined, program: string = 'MB
 }
 
 /**
+ * MA only (QA F2, 3 Dec 2026, audits/qa/2026-12-03-ma-module-qa.md). UGC-DEB
+ * entitles an online MA subject by subject (lib/seo/ma-deb-subjects.ts), so a
+ * university-level "UGC DEB approved" on an MA page contradicted the register
+ * line the same page prints.
+ *  - MA_NO_ONLINE_MA: no online MA row at all. Online delivery is not
+ *    established either, so it takes the deliveryUnconfirmed treatment the
+ *    programme-level mode gate uses (hub and every subject page).
+ *  - MA_SUBJECT_NOT_DEB_ONLINE: only with `specSlug`, on that subject page.
+ *    The university runs other MA subjects online, so delivery claims stay and
+ *    only the approval wording changes (a warning badge, like the MBA gap).
+ * Every other programme returns null, so non-MA output is unchanged.
+ */
+export function maDebBasis(uniId: string | undefined, program: string, specSlug?: string): (DebBasis & { debGap?: true }) | null {
+  if (program !== 'MA' || !uniId) return null
+  if (hasNoOnlineMa(uniId)) {
+    const b: DebBasis = {
+      badge: 'UGC-DEB',
+      badgeSub: 'no online MA entry',
+      short: 'not listed for an online MA on the UGC-DEB register',
+      sentence: MA_NO_ONLINE_MA_LINE,
+      metaSentence: MA_NO_ONLINE_MA_LINE,
+      checkedOn: '2026-12-03',
+      deliveryUnconfirmed: true,
+    }
+    return b
+  }
+  if (specSlug && isMaSubjectNotDebOnline(uniId, specSlug)) {
+    const b = {
+      badge: 'UGC-DEB',
+      badgeSub: 'no online entry for this subject',
+      short: 'not listed online for this subject on the UGC-DEB register',
+      sentence: MA_SUBJECT_NOT_DEB_ONLINE_LINE,
+      metaSentence: MA_SUBJECT_NOT_DEB_ONLINE_LINE,
+      checkedOn: '2026-12-03',
+      debGap: true as const,
+    }
+    return b
+  }
+  return null
+}
+
+/**
  * Body copy and body JSON-LD only (C03 QA F2, 2026-12-02). debBasis plus the
  * per-programme MBA DEB gate in ./mba-deb-gate: a gated university's MBA pages
  * must not say "UGC DEB approved" while the same page warns that the register
@@ -130,17 +175,18 @@ export function profileDebBasis(uniId: string | undefined, program: string = 'MB
  * debApprovedSentence(id, form, program) (2 Dec 2026 rule: a false claim may
  * leave a description; titles stay frozen).
  */
-export function bodyDebBasis(uniId: string | undefined, program: string = 'MBA'): DebBasis | null {
-  return profileDebBasis(uniId, program) ?? programmeModeBasis(uniId, program)
+export function bodyDebBasis(uniId: string | undefined, program: string = 'MBA', specSlug?: string): DebBasis | null {
+  // MA QA F2 (3 Dec 2026): the per-subject MA register gate, last, MA only.
+  return profileDebBasis(uniId, program) ?? programmeModeBasis(uniId, program) ?? maDebBasis(uniId, program, specSlug)
 }
 
 /** isOnDebRegister for body copy: also false on an MBA DEB-gated page. */
-export function isOnDebRegisterBody(uniId: string | undefined, program: string = 'MBA'): boolean {
-  return bodyDebBasis(uniId, program) === null
+export function isOnDebRegisterBody(uniId: string | undefined, program: string = 'MBA', specSlug?: string): boolean {
+  return bodyDebBasis(uniId, program, specSlug) === null
 }
 
 /** debApprovedSentence for body JSON-LD: the gap's neutral sentence on a gated MBA page. */
-export function bodyDebApprovedSentence(uniId: string | undefined, program: string = 'MBA', form: 'UGC-DEB approved.' | 'UGC DEB approved.' = 'UGC-DEB approved.'): string {
-  const b = bodyDebBasis(uniId, program)
+export function bodyDebApprovedSentence(uniId: string | undefined, program: string = 'MBA', form: 'UGC-DEB approved.' | 'UGC DEB approved.' = 'UGC-DEB approved.', specSlug?: string): string {
+  const b = bodyDebBasis(uniId, program, specSlug)
   return b ? b.metaSentence : form
 }

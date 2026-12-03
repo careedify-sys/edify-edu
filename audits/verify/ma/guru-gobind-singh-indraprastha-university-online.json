@@ -1,0 +1,127 @@
+{
+  "id": "guru-gobind-singh-indraprastha-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": false,
+  "debEntitledOnlineMa": true,
+  "pageUrl": null,
+  "otherOfficialUrls": [
+    "https://cdoe.ipu.ac.in/post-graduate-online-programmes/",
+    "https://cdoe.ipu.ac.in/admissions/",
+    "https://cdoe.ipu.ac.in/scheme-syllabus/",
+    "https://cdoe.ipu.ac.in/programme-coordinators/"
+  ],
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "returns HTTP 403 (per brief); not needed"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "perPeriod": null,
+    "source": null,
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:9187 '₹58K – ₹130K'",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": null,
+    "max": null,
+    "source": null
+  },
+  "eligibility": {
+    "value": null,
+    "source": null,
+    "siteNow": "lib/data.ts:9158 '50% in graduation' (top-level; MA block has none); profile data/university-profiles/guru-gobind-singh-indraprastha-university-online.json:208",
+    "verdict": "NOT PUBLISHED"
+  },
+  "subjects": [
+    {
+      "name": "Mass Communication",
+      "onPortal": false,
+      "onOurSite": false,
+      "source": null,
+      "debOnline": true,
+      "debRow": "row 12298, 2026-27 July Online(OL) MASTER OF ARTS (MASS COMMUNICATION); 2025-26 row 2189 Online(OL); not on the CDOE site",
+      "syllabus": []
+    },
+    {
+      "name": "English",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Political Science",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Sociology",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Psychology",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Economics",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "History",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Public Administration",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    }
+  ],
+  "learning": null,
+  "examMode": null,
+  "support": null,
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "naac.gov.in not checked in this pass; site shows A++ at :9149"
+  },
+  "notes": [
+    "cdoe.ipu.ac.in: the \"Post Graduate Online Programmes\" page has a heading and no programmes. Admissions (Jan. 2026-27) are open only for B.Com. and BBA; Scheme/Syllabus lists only BBA and B.Com; the only programme coordinator is for BBA. Decision: offersOnlineMa false.",
+    "DEB register entitles GGSIPU for online MA (MASS COMMUNICATION) (row 12298, 2026-27; also 2024-25, 2025-26). It is not advertised or open for admission.",
+    "Our site: 7 templated specs at :9186 and fee ₹58K – ₹130K at :9187 are the placeholder cluster; none is backed. None of the 7 has a DEB online row. Profile `:208` already has an empty MA entry (pageUrl only). Recommend noindex/remove the MA programme and spec URLs.",
+    "careerOutcome at :9193 names \"Guru Gobind Singh Indraprastha Vishwavidyalaya\" (template line)."
+  ]
+}

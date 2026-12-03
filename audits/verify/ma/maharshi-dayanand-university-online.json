@@ -1,0 +1,85 @@
+{
+  "id": "maharshi-dayanand-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://mdu.ac.in/Department/OfficeMain.aspx?Dept=43",
+  "otherOfficialUrls": [
+    "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf",
+    "https://mdu.ac.in/Admin/EventPage.aspx?id=1039",
+    "https://ddemduadm.samarth.edu.in/"
+  ],
+  "blocked": [
+    {"url": "https://www.nirfindia.org/", "why": "returns HTTP 403 (per brief)"}
+  ],
+  "fee": {
+    "printed": "CDOE Prospectus 2026-27, 'Undergraduate & Post Graduate Programs (Online Mode)', newly enrolled students: 'Total Fee per Annum (For Indian Students) Including Alumni Membership Fee' 28451 for each online M.A. (Hindi, Political Science, Public Administration, Economics, History); foreign students 168206 per annum. Already-admitted students' online table: 27120 (Indian) / 159720 (foreign) per annum. No programme total printed.",
+    "perPeriod": "year",
+    "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:9830 '₹48K – ₹117K'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {"value": "Two years", "max": null, "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"},
+  "eligibility": {
+    "value": "All five online M.A. subjects: Bachelor Degree in any discipline with at least 45% marks in aggregate (42.75% for SC/ST/Blind/Visually and Differently Abled candidates of Haryana only), or an equivalent recognised by M.D. University.",
+    "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf",
+    "siteNow": "lib/data.ts:9810 '50% in graduation' (top-level); profile data/university-profiles/maharshi-dayanand-university-online.json:140 'NOT FOUND'",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "Hindi", "onPortal": true, "onOurSite": false, "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf",
+     "debOnline": true, "debRow": "row 4941, 2026-27 July Online(OL) MASTER OF ARTS (HINDI); 2025-26 row 3168 Online(OL)",
+     "syllabus": []},
+    {"name": "Political Science", "onPortal": true, "onOurSite": true, "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf",
+     "debOnline": true, "debRow": "row 10823, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 row 2060 Online(OL)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Western Political Thought-I", "Indian Government and Politics-I", "International Politics-I", "Research Methodology-I", "Government Administrative Structure: Theory and Practice-I", "Understanding Globalization"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"},
+       {"semester": 2, "subjects": ["Western Political Thought-II", "Indian Government and Politics-II", "International Politics-II", "Research Methodology-II", "Government Administrative Structure: Theory and Practice-II", "Understanding BR Ambedkar"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"},
+       {"semester": 3, "subjects": ["Contemporary Political Thought and Theory-I", "Comparative Politics and Political Analysis-I", "International Law-I", "Theory and Practice of Diplomacy-I", "Foreign Policy of India-I", "Politics and Ethnic Conflicts in Jammu & Kashmir"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"},
+       {"semester": 4, "subjects": ["Contemporary Political Thought and Theory-II", "Comparative Politics and Political Analysis-II", "International Law-II", "Theory and Practice of Diplomacy-II", "Foreign Policy of India-II", "Basic Understanding of Political Theory-I"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"}
+     ]},
+    {"name": "Public Administration", "onPortal": true, "onOurSite": true, "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf",
+     "debOnline": true, "debRow": "row 12361, 2026-27 July Online(OL) MASTER OF ARTS (PUBLIC ADMINISTRATION); 2025-26 row 946 Online(OL)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Administrative Theory-I", "Research Methods-I", "Comparative Public Administration-I", "Administrative Thought-I", "Central Administration", "E-Governance"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"},
+       {"semester": 2, "subjects": ["Administrative Theory-II", "Research Methods-II", "Comparative Public Administration-II", "Administrative Thought-II", "State Administration", "Office Management and Secretarial Practices"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"},
+       {"semester": 3, "subjects": ["Development Administration-I", "Financial Administration-I", "Public Policy-I", "Social Welfare Administration-I", "Human Resource Development-I", "Communication Skills & Personality Development"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"},
+       {"semester": 4, "subjects": ["Development Administration-II", "Financial Administration-II", "Public Policy-II", "Social Welfare Administration-II", "Human Resource Development-II", "Stress and Time Management"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"}
+     ]},
+    {"name": "Economics", "onPortal": true, "onOurSite": true, "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf",
+     "debOnline": true, "debRow": "row 10824, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS); 2025-26 row 3400 Online(OL)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Micro Economics I", "Macro Economics I", "Economics of Growth and Development I", "Mathematics for Economists I", "Statistical Methods I", "Techniques of Economic Data Collection and Analysis"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"},
+       {"semester": 2, "subjects": ["Micro Economics II", "Macro Economics II", "Economics of Growth and Development II", "Mathematics for Economists II", "Statistical Methods II", "Research Methodology"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"},
+       {"semester": 3, "subjects": ["Indian Economy I", "Pubic Economics", "International Trade and Finance I", "Agricultural Economics I", "Finance Institutions and Markets I", "Economic Research Review"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"},
+       {"semester": 4, "subjects": ["Indian Economy II", "Indian Public Finance", "International Trade and Finance II", "Agricultural Economics II", "Finance Institutions and Markets II", "Computer Applications in Economics"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"}
+     ]},
+    {"name": "History", "onPortal": true, "onOurSite": true, "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf",
+     "debOnline": true, "debRow": "row 10822, 2026-27 July Online(OL) MASTER OF ARTS (HISTORY); 2025-26 row 1607 Online(OL)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Ancient Societies-I", "Medieval Societies (Islamic and Europe)", "Modern World: Socio-Economic Trends", "History of Haryana (Earliest Times to Sultanate)", "State in India (Earliest Times to Sultanate)", "Science & Technology in Pre-colonial India"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"},
+       {"semester": 2, "subjects": ["Ancient Societies-II", "Medieval Societies (India)", "Modern World: Political Trends", "History of Haryana (Mughal to 1947)", "State in India (Mughal to Modern)", "Nationalism in India"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"},
+       {"semester": 3, "subjects": ["Historiography: Concepts, Methods & Tools-I", "Political History of India (1757-1947)-I", "Indian National Movement (1885-1919)", "Society & Culture of India (1757-1947)-I", "Economic History of India (1757-1947)-I", "Survey of Sources of Indian History"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"},
+       {"semester": 4, "subjects": ["Historiography: Concepts, Methods & Tools-II", "Political History of India (1757-1947)-II", "Indian National Movement (1920-1947)", "Society & Culture of India (1757-1947)-II", "Economic History of India (1757-1947)-II", "Regional History"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"}
+     ]},
+    {"name": "English", "onPortal": false, "onOurSite": true, "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf",
+     "debOnline": false, "debRow": "ODL only: row 13740, 2026-27 July Open and Distance Learning (ODL) MASTER OF ARTS (ENGLISH); no Online row in 2025-26 or 2026-27",
+     "syllabus": []},
+    {"name": "Sociology", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Psychology", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []}
+  ],
+  "learning": {
+    "items": ["Academic counselling and contact programmes and online sessions with faculty", "University's own Learning Management System (LMS) with presentations, documents and PDFs", "Student Support Services Camps (SSSCs) with counsellors"],
+    "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"
+  },
+  "examMode": {"value": "Each 4-credit course: Assignment 30 marks + Term End Examination (Theory) 70 marks (online-programme scheme of examinations). Proctoring or exam-centre mode not stated.", "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"},
+  "support": {"items": ["Student Support Services Camps (SSSCs): counselling, soft skills, career counselling and guidance"], "source": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf"},
+  "naac": {"value": null, "source": null, "note": "Per audits/naac-audit-2026-11-19.md row 117: no MDU Rohtak row in the NAAC valid list as on 14-08-2025 (NOT LISTED). mdu.ac.in states A+ with no cycle or date. Site lib/data.ts:9801 'A+'."},
+  "notes": [
+    "TEMPLATED BLOCK: lib/data.ts:9828-9837 lists 7 MA specs and '₹48K – ₹117K'. Backed: Political Science, Economics, History, Public Administration (4 of 7). English is ODL only at MDU, not online. Sociology and Psychology are not offered by CDOE in either mode. Hindi runs online but is missing from our specs. The fee range is not backed: online M.A. is 28451 per annum (Indian, new admissions 2026-27).",
+    "lib/data/valid-urls.json lists /universities/maharshi-dayanand-university-online/ma/english, /ma/psychology and /ma/sociology: none is an online programme. /ma/political-science is backed.",
+    "Hindi online course titles are printed in a legacy Devanagari font that does not extract as text: NOT PUBLISHED in readable form (decision: drop the line).",
+    "Programme total not printed; do not double the per-annum figure."
+  ]
+}

@@ -378,14 +378,24 @@
     },
     "MA": {
       "pageUrl": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "Offered as MA English.",
           "excerpt": "Master of Arts (English)",
           "source": "https://marwadiuniversity.online/"
+        },
+        {
+          "claim": "Classes are 100% online, live and recorded, with course material on the LMS.",
+          "source": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "Courses include: Soft Skills, English Literature up to 1660, World Classics, Classical Criticism, Linguistics and Phonetics, Indian Literature in English Translation.",
+          "source": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/"
+        }
+      ],
       "eligibility": {
         "value": "Bachelor's degree in English or a related field.",
         "source": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/"
@@ -394,11 +404,9 @@
         "value": "2 years (4 semesters)",
         "source": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/"
       },
-      "examMode": {
-        "value": null,
-        "source": null
-      },
-      "careerSupport": []
+      "examMode": null,
+      "careerSupport": [],
+      "copy": "Marwadi University's online MA is in English, for graduates in English or a related field. Classes are live and recorded, and course material is on the LMS."
     },
     "MSc": {
       "pageUrl": "https://marwadiuniversity.online/online-msc-mathematics-program/",

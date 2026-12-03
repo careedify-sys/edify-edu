@@ -1,0 +1,98 @@
+{
+  "id": "sikkim-manipal-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "offersOnlineMa": true,
+  "pageUrl": null,
+  "otherOfficialUrls": [
+    "https://www.smu.edu.in/"
+  ],
+  "blocked": [
+    {
+      "url": "https://www.onlinemanipal.com/master-of-arts-english",
+      "why": "onlinemanipal.com Cloudflare-blocked; treated as blocked per brief"
+    },
+    {
+      "url": "https://www.onlinemanipal.com/master-of-arts-political-science",
+      "why": "same"
+    },
+    {
+      "url": "https://www.onlinemanipal.com/master-of-arts-sociology",
+      "why": "same"
+    },
+    {
+      "url": "https://smu.onlinemanipal.com/",
+      "why": "onlinemanipal.com subdomain; treated as blocked"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "perPeriod": null,
+    "source": null,
+    "accessed": "2026-12-03",
+    "siteNow": "no MA fee: no programDetails MA block (feeMin/feeMax :1993-1994 are MBA ₹1,20,000); profile MA block has no fee",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": null,
+    "max": null,
+    "source": null
+  },
+  "eligibility": {
+    "value": null,
+    "source": null,
+    "siteNow": "profile `:379` \"10+2+3 bachelor's degree from a recognised university\"",
+    "verdict": "NOT PUBLISHED"
+  },
+  "subjects": [
+    {
+      "name": "English",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.smu.edu.in/",
+      "debOnline": true,
+      "debRow": "row 12406, 2026-27 July Online(OL) Sikkim- Manipal University, MASTER OF ARTS (ENGLISH); 2025-26 Online(OL) row 3203",
+      "syllabus": []
+    },
+    {
+      "name": "Political Science",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.smu.edu.in/",
+      "debOnline": true,
+      "debRow": "row 12404, 2026-27 July Online(OL) Sikkim- Manipal University, MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 Online(OL) row 1428",
+      "syllabus": []
+    },
+    {
+      "name": "Sociology",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.smu.edu.in/",
+      "debOnline": true,
+      "debRow": "row 12407, 2026-27 July Online(OL) Sikkim- Manipal University, MASTER OF ARTS (SOCIOLOGY); 2025-26 Online(OL) row 1639",
+      "syllabus": []
+    }
+  ],
+  "learning": {
+    "items": [],
+    "source": null
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": [],
+    "source": null
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked today; lib/data.ts:1987 shows 'A+'."
+  },
+  "notes": [
+    "MAJOR: note only. The online MA fee sits only on onlinemanipal.com, which is blocked; smu.edu.in prints none. smu.edu.in/fhssla/ma-*.php are on-campus MA pages, not used.",
+    "DEB spells the institution 'Sikkim- Manipal University' (2025-26/2026-27) and 'Sikkim Manipal University' (earlier years).",
+    "Syllabus, learning method, exam mode and support are only on onlinemanipal.com (blocked): NOT PUBLISHED on a reachable official page (decision: drop new lines)."
+  ]
+}

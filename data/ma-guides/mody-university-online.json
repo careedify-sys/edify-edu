@@ -1,0 +1,79 @@
+{
+  "id": "mody-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/mody-university-online-online-ma-2026-12.md",
+  "officialDomains": ["onlinemodyuniversity.ac.in"],
+  "sections": {
+    "overview": {
+      "text": "Mody University of Science and Technology has one online MA, in Journalism (M.A.J). The course runs four semesters and 80 credits, covering reporting, media law, communication research and AI tools. Counselling is in Hindi and English, but all study material is in English.",
+      "sources": ["https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/", "https://onlinemodyuniversity.ac.in/admission/learning-support/"]
+    },
+    "structure": {
+      "items": [
+        { "label": "Duration", "value": "2 years", "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/" },
+        { "label": "Maximum duration", "value": "5 years, extendable by 1 year on request with Academic Council approval", "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/" },
+        { "label": "Credits", "value": "80", "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/" }
+      ]
+    },
+    "learning": {
+      "items": [
+        { "text": "A learning platform carries study material, video sessions, e-books, announcements and quizzes.", "source": "https://onlinemodyuniversity.ac.in/admission/learning-support/" },
+        { "text": "Counselling sessions run online.", "source": "https://onlinemodyuniversity.ac.in/admission/learning-support/" },
+        { "text": "Counselling is in Hindi and English; learning material is in English only.", "source": "https://onlinemodyuniversity.ac.in/admission/learning-support/" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "Journalism", "specSlug": null, "notOnSite": true,
+        "text": "Journalism is Mody's only online MA. Semester 4 pairs a project with two elective choices: corporate communication or brand management, and transmedia storytelling or social media content.",
+        "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/",
+        "deb": { "online": true, "row": "row 11312, 2026-27 July Online(OL) MASTER OF ARTS (JOURNALISM); 2025-26 row 531 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Introduction to Media", "Principles of Communication", "Principles and Techniques of Reporting", "Media Laws and Ethics", "Photojournalism"], "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/" },
+          { "semester": 2, "subjects": ["Development Communication", "International Communication", "Current Social, Economic, and Political Affairs", "Television and Indian Cinema", "Media Literacy and Information Analysis"], "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/" },
+          { "semester": 3, "subjects": ["Communication Research", "Advertising: Concepts and Management", "Public Relations & Events", "Multimedia Technologies: Culture and Society", "New Media and Digital Technology"], "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/" },
+          { "semester": 4, "subjects": ["Gender, Human Rights, and Media", "AI Tools and Techniques", "Project", "Elective Group A: Corporate Communication & Reputation Management or Brand Management", "Elective Group B: Transmedia Storytelling or Social Media Content & Marketing"], "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/" }
+        ]
+      },
+      { "name": "English", "specSlug": "english", "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; Journalism is the university's only online MA", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Political Science", "specSlug": "political-science", "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; Journalism is the university's only online MA", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Sociology", "specSlug": "sociology", "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; Journalism is the university's only online MA", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Psychology", "specSlug": "psychology", "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; Journalism is the university's only online MA", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Economics", "specSlug": "economics", "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; Journalism is the university's only online MA", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "History", "specSlug": "history", "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; Journalism is the university's only online MA", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Public Administration", "specSlug": "public-administration", "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; Journalism is the university's only online MA", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } }
+    ],
+    "eligibility": {
+      "text": "A graduate or equivalent degree in any stream from a recognised board, university or council. The course page sets no minimum percentage, and there is no lateral entry.",
+      "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/"
+    },
+    "examMode": {
+      "value": "Proctored online end-term exams; each paper is 70% end term and 30% internal assessment",
+      "source": "https://onlinemodyuniversity.ac.in/admission/evaluation-system/"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You graduated in any stream, whatever your marks. The course page sets no percentage floor.", "basis": "eligibility" },
+        { "text": "You want a media MA that covers advertising, PR, new media and AI tools as well as reporting.", "basis": "syllabus" }
+      ],
+      "skip": [
+        { "text": "You need study material in Hindi. Counselling is bilingual, but the material is English only.", "basis": "learning" },
+        { "text": "You want English, Economics or another common MA subject. Mody runs only Journalism online.", "basis": "subjects" }
+      ]
+    },
+    "careers": {
+      "text": "Journalism graduates typically look at newsroom, editing, content and PR jobs.",
+      "roles": ["Reporter", "Sub-editor", "Content writer", "Public relations assistant"],
+      "support": [
+        { "text": "Learners can reach a toll-free helpdesk and email support.", "source": "https://onlinemodyuniversity.ac.in/admission/learning-support/" },
+        { "text": "A Career Development Centre is listed for learners.", "source": "https://onlinemodyuniversity.ac.in/admission/learning-support/" }
+      ]
+    },
+    "faqs": [
+      { "q": "Which MA does Mody University offer online?", "a": "Journalism (M.A.J) is its only online MA.", "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/" },
+      { "q": "How are exams conducted for the Mody online MA?", "a": "End-term exams run on a proctored online platform. Each paper counts 70% end term and 30% internal assessment.", "source": "https://onlinemodyuniversity.ac.in/admission/evaluation-system/" },
+      { "q": "How long do I have to finish the Mody online MA in Journalism?", "a": "The minimum is 2 years and the maximum is 5. You can request 1 more year with Academic Council approval.", "source": "https://onlinemodyuniversity.ac.in/course/master-of-arts-journalism-m-a-j/" },
+      { "q": "Is Mody online MA study material available in Hindi?", "a": "No. Counselling runs in Hindi and English, but learning material is in English only.", "source": "https://onlinemodyuniversity.ac.in/admission/learning-support/" }
+    ]
+  }
+}

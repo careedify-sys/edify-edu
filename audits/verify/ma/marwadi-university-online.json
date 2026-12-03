@@ -1,0 +1,100 @@
+{
+  "id": "marwadi-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/",
+  "otherOfficialUrls": [
+    "https://marwadiuniversity.online/"
+  ],
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "403 (per brief); not fetched"
+    }
+  ],
+  "fee": {
+    "printed": "Indian students: Semester Wise INR 15,000; One Time Program Fees INR 49,000. SAARC: Semester Wise INR 17,000; One Time Program Fees INR 57,000. International: USD 500 per semester",
+    "perPeriod": "semester (one-time programme fee printed separately)",
+    "source": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:3830-3831 feeMin 60000 / feeMax 200000 (university-wide, not MA); profile MA has no fee",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "2 Years (4 Semesters)",
+    "max": null,
+    "source": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/"
+  },
+  "eligibility": {
+    "value": "Indian: Bachelor's degree in English or a related field from a recognised university (summary box: \"BA or BA (Hons) in English\"). International: graduation recognised in country of study plus AIU equivalence certificate",
+    "source": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/",
+    "siteNow": "profile :389 'Bachelor's degree in English or a related field.'; lib/data.ts:3833 'Graduation with 50% marks' (university-wide)",
+    "verdict": "MATCH (profile); lib/data.ts 50% line DIFFERS for MA (no % printed)"
+  },
+  "subjects": [
+    {
+      "name": "English",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/",
+      "debOnline": true,
+      "debRow": "row 11473, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 3695",
+      "syllabus": [
+        {
+          "semester": null,
+          "subjects": [
+            "Soft Skills",
+            "English Literature up to 1660",
+            "World Classics",
+            "Classical Criticism",
+            "Linguistics and Phonetics",
+            "Indian Literature in English Translation",
+            "English Grammar",
+            "English Literature up to 1800",
+            "Translation Studies",
+            "African-English Literature",
+            "Indian Literature in English",
+            "Introduction to Research Methodology",
+            "English Language Teaching",
+            "English Literature up to Victorian Era",
+            "Critical Approaches up to 20th Century",
+            "Women's Writings",
+            "English Literature: Modernism and Postmodernism",
+            "Electives: Innovations in Language Teaching; Asian Literature in English"
+          ],
+          "source": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/"
+        }
+      ],
+      "syllabusNote": "Course outline is printed under SEM 1-4 tabs, but the page text does not show which course belongs to which semester. Recorded without semester numbers (decision: do not guess the split)."
+    }
+  ],
+  "learning": {
+    "items": [
+      "100% Online (Live + Recorded Classes)",
+      "Course material through the LMS after admission"
+    ],
+    "source": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/"
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": [
+      "Admissions team guidance on eligibility",
+      "On-campus privileges: library (50,000+ books), labs and research facilities"
+    ],
+    "source": "https://marwadiuniversity.online/online-master-of-arts-ma-in-english/"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in today; site shows A+ at lib/data.ts:3824. Out of MA scope; carried unchanged."
+  },
+  "notes": [
+    "Page claims 'UGC & AICTE Approved'; AICTE does not approve MA programmes. Not repeated.",
+    "No MA block in lib/data.ts, so the placeholder-cluster ranges do not apply.",
+    "Page text spells 'Grammer' and 'Litrature'; corrected spelling used in JSON."
+  ]
+}

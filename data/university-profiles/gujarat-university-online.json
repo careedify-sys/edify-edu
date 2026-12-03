@@ -102,11 +102,6 @@
   ],
   "learning": [
     {
-      "claim": "All lectures, study material and examinations are completely online.",
-      "excerpt": "All lectures, study material, and examinations are completely online.",
-      "source": "https://online.gujaratuniversity.ac.in/"
-    },
-    {
       "claim": "Classes are offered live and recorded, with an LMS login for learners.",
       "excerpt": "Live & Recorded Classes",
       "source": "https://online.gujaratuniversity.ac.in/"
@@ -337,27 +332,47 @@
     },
     "MA": {
       "pageUrl": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "The online MA is in English.",
           "excerpt": "M.A. English",
           "source": "https://online.gujaratuniversity.ac.in/Home/Programs"
+        },
+        {
+          "claim": "The programme is fully online in English medium, with an LMS login and an e-library.",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "Semester 1: ENG 401 History of English Literature 1500-1660, ENG 402 History of English Literature 1660-1798, ENG 403 Indian Writing in English, ENG 404 Women's Writing, ENG 405 Communicative English I, ENG 406S Seminar.",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
+        },
+        {
+          "claim": "Semester 2: ENG 407 History of English Literature 1798-1914, ENG 408 History of English Literature 1914-2000, ENG 409 Communicative English II, ENG 410 EB Indian Literature in English Translation, ENG 411 EA World Classics in English Translation, ENG 412S Seminar.",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
+        },
+        {
+          "claim": "Semester 3: ENG 501 World Drama, ENG 502 Research Methodology, ENG 503 Literary Criticism, ENG 504 EA Comparative Literature, ENG 505 EB Communicative English III, ENG 506S Seminar.",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
+        },
+        {
+          "claim": "Semester 4: ENG 507 Special Author, ENG 508 EB Introduction to Film Studies, ENG 509 EB Contemporary Theories (1960 Onwards), ENG 510 Literature & Performing Fine Arts, ENG 511 EC Professional Skill, ENG 512S Seminar.",
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
+        }
+      ],
       "eligibility": {
-        "value": "UG / bachelor's degree / UG Honours in any stream from a UGC-recognised university",
+        "value": "UG/Bachelor's Degree/UG Honours from any stream from a UGC-recognised university/institution",
         "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
       },
       "duration": {
         "value": "2 years",
         "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
       },
-      "examMode": {
-        "value": "Online (portal: examinations are completely online)",
-        "source": "https://online.gujaratuniversity.ac.in/"
-      },
-      "careerSupport": []
+      "examMode": null,
+      "careerSupport": [],
+      "copy": "Gujarat University's online MA is in English and is taught fully online in English medium. Students get an LMS login and e-library access. Any graduate of a UGC-recognised university can apply."
     },
     "MSc": {
       "pageUrl": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.Sc.%20Mathematics",

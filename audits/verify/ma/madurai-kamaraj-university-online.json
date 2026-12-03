@@ -1,0 +1,143 @@
+{
+  "id": "madurai-kamaraj-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "debEntitledOnlineMa": true,
+  "pageUrl": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme",
+  "otherOfficialUrls": [
+    "https://mkuniversityadmission.samarth.edu.in/index.php/site/eligible-programme-list",
+    "https://mkuniversity.ac.in/dde/"
+  ],
+  "blocked": [
+    {
+      "url": "https://mkuniversity.ac.in/dde/",
+      "why": "TLS handshake fails / connection reset (curl, Obscura); agent-reach (exa) returned only the notices strip, no programme or fee pages"
+    },
+    {
+      "url": "https://mkuniversityadmission.samarth.edu.in (Prospectus link)",
+      "why": "prospectus link is script-driven; no PDF URL exposed"
+    },
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "returns HTTP 403 (per brief); not needed"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "perPeriod": null,
+    "source": null,
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:8859 '₹48K – ₹117K'",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": null,
+    "max": null,
+    "source": null
+  },
+  "eligibility": {
+    "value": "Per programme on the CDOE admission portal (mode not stated): M.A. English: any UG degree with English as a part-II paper in the first and second year. M.A. Political Science and M.A. Journalism and Mass Communication: \"Passed in any Under Graduate (UG) Degree\"",
+    "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme",
+    "siteNow": "lib/data.ts:8819 '50% in graduation' (top-level; MA block has none)",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {
+      "name": "English",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme",
+      "debOnline": true,
+      "debRow": "row 4956, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 2774 Online(OL); portal listing does not state mode",
+      "syllabus": []
+    },
+    {
+      "name": "Political Science",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme",
+      "debOnline": true,
+      "debRow": "row 4959, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 row 2332 Online(OL); portal lists English- and Tamil-medium, mode not stated",
+      "syllabus": []
+    },
+    {
+      "name": "Journalism and Mass Communication",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://mkuniversityadmission.samarth.edu.in/index.php/site/programme",
+      "debOnline": true,
+      "debRow": "row 4960, 2026-27 July Online(OL) MASTER OF ARTS (JOURNALISM AND MASS COMMUNICATION); 2025-26 row 4364 Online(OL); portal lists English- and Tamil-medium, mode not stated",
+      "syllabus": []
+    },
+    {
+      "name": "Gandhian Thoughts",
+      "onPortal": false,
+      "onOurSite": false,
+      "source": null,
+      "debOnline": true,
+      "debRow": "row 4957, 2026-27 July Online(OL) MASTER OF ARTS (GANDHIAN THOUGHTS); 2025-26 row 2331 Online(OL); not on the 2026 portal programme list",
+      "syllabus": []
+    },
+    {
+      "name": "Sociology",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Psychology",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Economics",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "History",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Public Administration",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    }
+  ],
+  "learning": null,
+  "examMode": null,
+  "support": null,
+  "naac": {
+    "value": "A++",
+    "source": "naac.gov.in xlsx as on 14-08-2025 (via audits/verify/madurai-kamaraj-university-online-mba-2026-11-28.md)",
+    "note": "U-0463, cycle 4, CGPA 3.54, declared 16-03-2021; not refetched today"
+  },
+  "notes": [
+    "DEB 2026-27 online MA rows: English (4956), Gandhian Thoughts (4957), Political Science (4959), Journalism and Mass Communication (4960). (Row 4958 is not an MA row.)",
+    "The CDOE Samarth portal (Admission 2026, July session, closed 13-Oct-2026) lists MA Economics, Sociology, Public Administration, Political Science, History, Tamil, English and J&MC, without saying which are ODL and which online. Economics, Sociology, Public Administration and History have no DEB online row in 2025-26 or 2026-27, so on our site they must not be presented as online.",
+    "Our site: 7 templated specs. Backed as online: English, Political Science only. Sociology, Psychology, Economics, History, Public Administration: no DEB online row. J&MC and Gandhian Thoughts are missing from our site.",
+    "Fee ₹48K – ₹117K (lib/data.ts:8859) is the suspected placeholder range; no official source backs it.",
+    "Economics on the portal requires Mathematics or Business Mathematics at +2 level (ODL listing; not an online programme per DEB)."
+  ]
+}

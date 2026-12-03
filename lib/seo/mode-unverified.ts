@@ -116,6 +116,8 @@ export function shouldIndexUniversity(uniId: string, program?: string): boolean 
 // noindex,follow, leave the sitemap, lose Course JSON-LD and show the status
 // note from the JSON. The only import is that JSON, which is client-safe.
 import MODE_UNVERIFIED_PROGRAMMES_RAW from '../data/mode-unverified-programmes.json'
+// MA per-subject DEB gate (2026-12-03). Import-free module, so still client-safe.
+import { hasNoOnlineMa } from './ma-deb-subjects'
 
 export interface ProgrammeModeEntry { status: string; checkedOn: string; sheet: string }
 const PROGRAMME_ENTRIES = (MODE_UNVERIFIED_PROGRAMMES_RAW as { entries: Record<string, ProgrammeModeEntry> }).entries
@@ -150,6 +152,8 @@ export function programmeModeEntry(uniId: string, program: string): ProgrammeMod
  * Fold them into one list only with a field that keeps that distinction.
  */
 export function shouldIndexProgramme(uniId: string, program: string): boolean {
+  // MA with no online register row at all (lib/seo/ma-deb-subjects.ts, 2026-12-03).
+  if (program === 'MA' && hasNoOnlineMa(uniId)) return false
   return shouldIndexUniversity(uniId, program) && !isProgrammeModeUnverified(uniId, program)
 }
 

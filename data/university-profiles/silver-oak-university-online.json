@@ -218,27 +218,35 @@
     },
     "MA": {
       "pageUrl": "https://ol.silveroakuni.ac.in/ma",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "Online MA in English; emphasis on research, writing and analytical application through projects and assignments.",
           "excerpt": "emphasizes research, writing and analytical application",
           "source": "https://ol.silveroakuni.ac.in/ma"
+        },
+        {
+          "claim": "Lectures, reading material and academic resources come through the online portal.",
+          "source": "https://ol.silveroakuni.ac.in/ma"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Classical to Pre-modern Literatures, World Drama, Life, Literature and Culture I: Medieval Literature, Life, Literature and Culture II: Early Modern World, Politics, Literature and Philosophy, Poetry 1.",
+          "source": "https://ol.silveroakuni.ac.in/ma/sem1"
+        }
+      ],
       "eligibility": {
-        "value": "Bachelor's degree, preferably with English major/honours, minimum 50% aggregate (5% relaxation for reserved categories)",
+        "value": "Bachelor's degree from a recognised university, preferably with English as major or honours; other disciplines may be considered on merit or demonstrated English proficiency. Minimum 50% aggregate at UG, 5% relaxation for SC/ST/SEBC/PwD.",
         "source": "https://ol.silveroakuni.ac.in/ma"
       },
       "duration": {
         "value": "Two years",
         "source": "https://ol.silveroakuni.ac.in/ma"
       },
-      "examMode": {
-        "value": null,
-        "source": null
-      },
-      "careerSupport": []
+      "examMode": null,
+      "careerSupport": [],
+      "copy": "Silver Oak University's online MA is in English Literature. Lectures and reading material come through the online portal, with projects and assignments. You need a bachelor's degree with 50% aggregate, and English as a major is preferred."
     }
   },
   "blocked": [],

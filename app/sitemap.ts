@@ -27,6 +27,7 @@ import { COUPON_PAGE_SLUGS } from '@/lib/coupon-pages'
 import { RESCUED_PROGRAM_PATHS } from '@/lib/seo/rescued-pages'
 import { PROGRAMS_INDEX_ALLOWLIST, shouldIndexProgramsPath, MODE_UNVERIFIED_UNIS, isProgrammeModeUnverified, shouldIndexUniversity } from '@/lib/seo/should-index'
 import { isMbaDebGated } from '@/lib/seo/mba-deb-gate'
+import { isMaPathNoindexed } from '@/lib/seo/ma-deb-subjects'
 
 // URL segment to programDetails label, for the programme-level mode gate (C04).
 const PROG_SEG_LABEL: Record<string, string> = { mba: 'MBA', mca: 'MCA', bba: 'BBA', bca: 'BCA', bcom: 'B.Com', mcom: 'M.Com', ba: 'BA', ma: 'MA', msc: 'MSc', bsc: 'BSc' }
@@ -178,6 +179,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
         // MBA with no 2026-27 UGC-DEB online entitlement: the hub and spec pages
         // are noindex (lib/seo/mba-deb-gate.ts), so they leave the sitemap too.
         if (path.split('/')[3] === 'mba' && isMbaDebGated(uniSlug)) return false
+        // MA per-subject DEB gate (lib/seo/ma-deb-subjects.ts): an MA hub with no
+        // online register row, or an MA subject page with none, emits noindex.
+        if (path.split('/')[3] === 'ma' && isMaPathNoindexed(path)) return false
       }
 
       // Remove MBA spec pages whose spec slug is a redirect source

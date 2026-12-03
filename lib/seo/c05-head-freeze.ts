@@ -130,9 +130,32 @@ function withoutMcaPdFee(u: University): University {
   return { ...u, programDetails: { ...u.programDetails, MCA: { ...pd, fees: 'Not published' } } }
 }
 
+// MA fact fixes (2026-12-03, FIX-LOG "MA fact fixes"): these universities publish
+// a different MA fee per subject (IGNOU, PSSOU) or for one subject only (Mody:
+// MA Journalism). A head cannot name the subject, so a title or meta on another
+// subject's page would carry the wrong figure. The head sees no MA fee for them
+// and takes the template's no-fee form. Body, schema and robots read the real
+// record: the hub body prints the labelled per-subject figure, and IGNOU's hub
+// stays indexed on its programDetails.MA.fees string.
+const MA_HEAD_SUBJECT_FEE: ReadonlySet<string> = new Set([
+  'ignou-online', 'pt-sundarlal-sharma-open-university-online', 'mody-university-online',
+])
+
+function withoutMaFee(u: University): University {
+  const pd = u.programDetails?.['MA']
+  const fb = u.feeBreakdown as Record<string, unknown> | undefined
+  const { ma: _m, ...rest } = fb ?? {}
+  return {
+    ...u,
+    ...(fb ? { feeBreakdown: rest as University['feeBreakdown'] } : {}),
+    ...(pd ? { programDetails: { ...u.programDetails, MA: { ...pd, fees: 'Not published' } } } : {}),
+  }
+}
+
 export function headView<T extends University | undefined | null>(u0: T): T {
   if (!u0) return u0
-  const u1 = (BCA_FEE_ADDED_20261202.has(u0.id) ? withoutBcaFee(u0) : u0) as NonNullable<T>
+  const u00 = (MA_HEAD_SUBJECT_FEE.has(u0.id) ? withoutMaFee(u0) : u0) as NonNullable<T>
+  const u1 = (BCA_FEE_ADDED_20261202.has(u00.id) ? withoutBcaFee(u00) : u00) as NonNullable<T>
   const u2 = (BCA_HEAD_DERIVED_FEE.has(u1.id) ? withoutBcaPdFee(u1) : u1) as NonNullable<T>
   const u3 = (MCA_FEE_ADDED_20261203.has(u2.id) ? withoutMcaFee(u2) : u2) as NonNullable<T>
   const u = (MCA_HEAD_DERIVED_FEE.has(u3.id) ? withoutMcaPdFee(u3) : u3) as NonNullable<T>
