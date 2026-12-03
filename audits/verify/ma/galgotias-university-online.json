@@ -1,0 +1,231 @@
+{
+  "id": "galgotias-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "offersOnlineMa": true,
+  "pageUrl": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php",
+  "otherOfficialUrls": [
+    "https://galgotiasonline.edu.in/online-ma-economics-degree-india.php",
+    "https://galgotiasonline.edu.in/online-ma-political-science-programs-india.php",
+    "https://www.galgotiasuniversity.edu.in/"
+  ],
+  "blocked": [],
+  "fee": {
+    "printed": "Same table on all three MA pages: Registration Fee (One Time) 1,200; Exam Fee Per Year 4,000; Yearly Tuition Fee 15,000; Alumni Fee (One Time) 1,000; Total Course Fee 40,200 (INR)",
+    "perPeriod": "total",
+    "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php ; https://galgotiasonline.edu.in/online-ma-economics-degree-india.php ; https://galgotiasonline.edu.in/online-ma-political-science-programs-india.php",
+    "accessed": "2026-12-03",
+    "siteNow": "no MA fee: no programDetails MA block (top-level feeMin/feeMax :1898-1900 are MBA ₹80,200); profile MA block has no fee",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": "2 Years (24 months, 4 Sem)",
+    "max": null,
+    "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
+  },
+  "eligibility": {
+    "value": "Graduation Pass (all three subjects)",
+    "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php ; https://galgotiasonline.edu.in/online-ma-economics-degree-india.php ; https://galgotiasonline.edu.in/online-ma-political-science-programs-india.php",
+    "siteNow": "profile `:359` 'Graduation pass'",
+    "verdict": "MATCH"
+  },
+  "subjects": [
+    {
+      "name": "English",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php",
+      "debOnline": true,
+      "debRow": "row 11398, 2026-27 July Online(OL) Galgotias University, MASTER OF ARTS (ENGLISH); 2025-26 Online(OL) row 3257",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "British Literature I",
+            "British Literature II",
+            "Critical Approaches -1 (Aristotle to New Criticism)",
+            "The Study of Language",
+            "Phonetics and Spoken English"
+          ],
+          "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "British Literature III",
+            "American Literature",
+            "Critical Approaches - II (Modern Critical Theories)",
+            "Advanced Grammar",
+            "Research Methods and Methodology",
+            "Seminar/Field Work"
+          ],
+          "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Elective-1",
+            "Elective-2",
+            "Elective-3",
+            "Writing Research Paper",
+            "Internship/MOOC/Teaching Assistance"
+          ],
+          "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Elective-4",
+            "Elective-5",
+            "Elective-6",
+            "Elective-7",
+            "Research Project"
+          ],
+          "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
+        }
+      ]
+    },
+    {
+      "name": "Economics",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://galgotiasonline.edu.in/online-ma-economics-degree-india.php",
+      "debOnline": true,
+      "debRow": "row 11397, 2026-27 July Online(OL) Galgotias University, MASTER OF ARTS (ECONOMICS); 2025-26 Online(OL) row 1478",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Advanced Micro Economics",
+            "Advanced Macro Economics",
+            "Statistics",
+            "Quantitative Methods for Economics",
+            "Advance Excel"
+          ],
+          "source": "https://galgotiasonline.edu.in/online-ma-economics-degree-india.php"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Indian Economy",
+            "Growth and Development Economics",
+            "Research Methodology in Economics",
+            "Econometrics",
+            "Agriculture Economics",
+            "Introduction to R"
+          ],
+          "source": "https://galgotiasonline.edu.in/online-ma-economics-degree-india.php"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Public Economics",
+            "Time Series Econometrics",
+            "Major Elective-I",
+            "Major Elective-II",
+            "Research Paper Writing",
+            "Internship/Project"
+          ],
+          "source": "https://galgotiasonline.edu.in/online-ma-economics-degree-india.php"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "International Trade and Policy",
+            "Major Elective-III",
+            "Major Elective-IV",
+            "Operations Research in Economics",
+            "Post Graduate Thesis"
+          ],
+          "source": "https://galgotiasonline.edu.in/online-ma-economics-degree-india.php"
+        }
+      ]
+    },
+    {
+      "name": "Political Science",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://galgotiasonline.edu.in/online-ma-political-science-programs-india.php",
+      "debOnline": true,
+      "debRow": "row 11404, 2026-27 July Online(OL) Galgotias University, MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 Online(OL) row 2366",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Introduction to Political Theory-I",
+            "Western Political Thought: Plato to Kant",
+            "Indian Constitution and Political Processes",
+            "World History and Theories of International Relations",
+            "Writing Skills and Practice in Social Science-I",
+            "Contemporary Issues in Indian Politics"
+          ],
+          "source": "https://galgotiasonline.edu.in/online-ma-political-science-programs-india.php"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Political Thought: Hegel to Contemporary Thinkers",
+            "Indian Political Thinkers",
+            "Citizenship, Refugees and Migration",
+            "India's Foreign Policy",
+            "Writing Skills and Practice in Social Science-II",
+            "Seminar/Field Work"
+          ],
+          "source": "https://galgotiasonline.edu.in/online-ma-political-science-programs-india.php"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Geopolitics in South Asia / Culture, Norms, Identity and World Politics",
+            "European Union in Global Politics / African Studies",
+            "International Humanitarian Law & Gender",
+            "Research Methodology I",
+            "Internship/MOOC"
+          ],
+          "source": "https://galgotiasonline.edu.in/online-ma-political-science-programs-india.php"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "New Social Movements in India / Environmental Studies",
+            "International Law, Human Rights & Gender",
+            "Research Methodology II",
+            "Security Studies",
+            "Post Graduate Dissertation"
+          ],
+          "source": "https://galgotiasonline.edu.in/online-ma-political-science-programs-india.php"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "items": [
+      "GULP platform with live classes, recorded lectures, assessments and discussion forums",
+      "Flexible, self-paced model",
+      "Optional offline engagements"
+    ],
+    "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": [
+      "Continuous academic guidance, technical assistance and progress monitoring",
+      "Career services: resume building, interview preparation and LinkedIn workshops; faculty-led mentorship; skill development and industry insight series"
+    ],
+    "source": "https://galgotiasonline.edu.in/ma-english-online-courses-india.php"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked today; lib/data.ts:1892 shows 'A+'."
+  },
+  "notes": [
+    "MAJOR: note only. The university publishes its own total, ₹40,200, on each MA page; that is the figure to copy if an MA fee is ever shown. A '15% Off limited period' banner is a marketed percentage and is not recorded.",
+    "The fee line items as listed do not add to 40,200 unless the per-year items are taken twice; the page's own total is copied, nothing summed.",
+    "Each MA page also carries MBA course tables that do not belong to the MA; ignored.",
+    "Exam mode is not described on the MA pages, only links to 'ETE Notification' (decision: drop the line)."
+  ]
+}

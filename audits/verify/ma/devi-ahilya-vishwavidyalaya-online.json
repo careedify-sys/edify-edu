@@ -1,0 +1,122 @@
+{
+  "id": "devi-ahilya-vishwavidyalaya-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": false,
+  "debEntitledOnlineMa": true,
+  "pageUrl": null,
+  "otherOfficialUrls": [
+    "https://www.cdoedavv.ac.in/programs/Online%20programs%20(OL)",
+    "https://www.cdoedavv.ac.in/",
+    "https://www.dauniv.ac.in/cdoe",
+    "https://www.cdoedavv.ac.in/notices"
+  ],
+  "blocked": [
+    {
+      "url": "https://www.dauniv.ac.in/cdoe",
+      "why": "TLS certificate not trusted (WebFetch and curl); read via agent-reach (jina)"
+    },
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "returns HTTP 403 (per brief); not needed"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "perPeriod": null,
+    "source": null,
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:8779 '₹48K – ₹117K'",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": null,
+    "max": null,
+    "source": null
+  },
+  "eligibility": {
+    "value": null,
+    "source": null,
+    "siteNow": "lib/data.ts:8769 '50% in graduation' (top-level; MA block has none)",
+    "verdict": "NOT PUBLISHED"
+  },
+  "subjects": [
+    {
+      "name": "Economics",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": true,
+      "debRow": "row 12476, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS); 2025-26 row 291 Online(OL); not offered per CDOE site",
+      "syllabus": []
+    },
+    {
+      "name": "Sociology",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": true,
+      "debRow": "row 12477, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY); 2025-26 row 3628 Online(OL); not offered per CDOE site",
+      "syllabus": []
+    },
+    {
+      "name": "English",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Political Science",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Psychology",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "History",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    },
+    {
+      "name": "Public Administration",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row in any year",
+      "syllabus": []
+    }
+  ],
+  "learning": null,
+  "examMode": null,
+  "support": null,
+  "naac": {
+    "value": "A+",
+    "source": "naac.gov.in xlsx as on 14-08-2025 (via audits/verify/devi-ahilya-vishwavidyalaya-online-mba-2026-11-28.md)",
+    "note": "U-0270, cycle 4, CGPA 3.3, declared 26-11-2019; not refetched today"
+  },
+  "notes": [
+    "dauniv.ac.in/cdoe: \"At present, the Centre offers MBA ... and MCA\". CDOE programme pages list only MBA and MCA under ODL; the Online programs (OL) page says new programmes are \"Coming Soon\". Notices (2024-2026) cover MBA/MCA only. Decision: offersOnlineMa false.",
+    "DEB register entitles DAVV for online MA Economics (row 12476) and MA Sociology (row 12477) in 2026-27, so the entitlement exists but no programme is run or advertised.",
+    "Our site lists 7 templated specs at :8778 and fee ₹48K – ₹117K at :8779: the placeholder cluster. Nothing is backed. Recommend noindex/remove the MA programme and its spec URLs until DAVV publishes an online MA.",
+    "Top-level feeMin/feeMax are 0 (:8766-8767), consistent with no fee published."
+  ]
+}

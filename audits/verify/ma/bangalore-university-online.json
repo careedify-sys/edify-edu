@@ -1,0 +1,99 @@
+{
+  "id": "bangalore-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://www.ddebubonline.in/index.html",
+  "otherOfficialUrls": [
+    "https://www.ddebubonline.in/master-of-arts-english.html",
+    "https://www.ddebubonline.in/master-of-arts-economics.html",
+    "https://www.ddebubonline.in/master-of-arts-history.html",
+    "https://www.ddebubonline.in/master-of-arts-sociology.html",
+    "https://www.ddebubonline.in/master-of-arts-political-science.html",
+    "https://www.ddebubonline.in/master-of-arts-hindi.html",
+    "https://www.ddebubonline.in/master-of-arts-kannada.html",
+    "https://www.ddebubonline.in/faq.html"
+  ],
+  "blocked": [
+    {"url": "https://www.nirfindia.org/", "why": "returns HTTP 403 (per brief); not needed for MA facts"}
+  ],
+  "fee": {
+    "printed": "Same on all seven MA subject pages (Indian students): 'Per Year Total (Part A+B)' Rs 17,800/- for Semesters I & II; Rs 17,200/- for Semesters III & IV. Part A Sem I & II: Registration 1000 + Processing 1000 + Course Fee 13000 = 15000; Sem III & IV Course Fee 13500. Part B: Exam fee 2800 each year; Convocation 900 in Sem III & IV. Foreign: Indian fee + 440 USD (yr 1) / + 550 USD (yr 2). No programme total printed.",
+    "perPeriod": "year",
+    "source": "https://www.ddebubonline.in/master-of-arts-english.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:9239 '₹39K – ₹97K'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {"value": "2 years", "max": null, "source": "https://www.ddebubonline.in/faq.html"},
+  "eligibility": {
+    "value": "Varies by subject. Economics, History, Sociology, Kannada, Political Science: a B.A. pass with at least 40% in the aggregate of optional subjects and 50% in the relevant cognate subject (Political Science also admits Public Administration graduates with 50% and BA LLB graduates who studied Political Science; Kannada also admits a Post-PUC Diploma in Kannada). English: three-year B.A/B.Sc/B.Com with English as a language and at least 50% in it, or a PG Diploma in English. Hindi: three-year B.A/B.Sc/B.Com with Hindi as a language and at least 50%, or Hindi as optional/major, or Rashtrabhasha Vidwan / Rashtrabhasha Prakash / Hindi Ratna.",
+    "source": "https://www.ddebubonline.in/master-of-arts-economics.html ; https://www.ddebubonline.in/master-of-arts-english.html ; https://www.ddebubonline.in/master-of-arts-hindi.html ; https://www.ddebubonline.in/master-of-arts-political-science.html ; https://www.ddebubonline.in/master-of-arts-kannada.html",
+    "siteNow": "lib/data.ts:9219 '50% in graduation' (top-level); profile data/university-profiles/bangalore-university-online.json:130 (English rule only)",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "English", "onPortal": true, "onOurSite": true, "source": "https://www.ddebubonline.in/master-of-arts-english.html",
+     "debOnline": true, "debRow": "row 10137, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 2279 Online(OL)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["British Literature Part 1", "Literary Criticism & Critical Reading Part 1", "Gender Studies Part 1", "Indian Literatures in English Part 1", "Communicative English Part 1", "European Classics Revisited Part 1", "American Literature/World Literatures in English Part 1"], "source": "https://www.ddebubonline.in/master-of-arts-english.html"},
+       {"semester": 2, "subjects": ["British Literature Part 2", "Literary Criticism and Critical Reading Part 2", "Gender Studies Part 2", "Indian Literatures in English Part 2", "European Classics Revisited Part 2", "American Literature/World Literatures in English Part 2"], "source": "https://www.ddebubonline.in/master-of-arts-english.html"},
+       {"semester": 3, "subjects": ["Critical Theory Part 1", "Post Colonial Studies Part 1", "Literary and Cultural Studies Part 1", "Modern Linguistics Part 1", "Teaching English Language and Literature Part 1", "Popular Literature/Write it Right (open elective)"], "source": "https://www.ddebubonline.in/master-of-arts-english.html"},
+       {"semester": 4, "subjects": ["Critical Theory Part 2", "Postcolonial Studies Part 2", "Literary and Cultural Studies Part 2", "Modern Linguistics Part 2", "Project Work"], "source": "https://www.ddebubonline.in/master-of-arts-english.html"}
+     ]},
+    {"name": "Economics", "onPortal": true, "onOurSite": true, "source": "https://www.ddebubonline.in/master-of-arts-economics.html",
+     "debOnline": true, "debRow": "row 10136, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS); 2025-26 row 2067 Online(OL)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Micro Economic Analysis", "Quantitative Methods", "Public Economics", "Agricultural Economics", "Financial Institutions and Markets"], "source": "https://www.ddebubonline.in/master-of-arts-economics.html"},
+       {"semester": 3, "subjects": ["Macroeconomics", "Development Economics", "Indian Economic Policy", "International Economics", "Human Resource Development"], "source": "https://www.ddebubonline.in/master-of-arts-economics.html"}
+     ]},
+    {"name": "History", "onPortal": true, "onOurSite": true, "source": "https://www.ddebubonline.in/master-of-arts-history.html",
+     "debOnline": true, "debRow": "row 10138, 2026-27 July Online(OL) MASTER OF ARTS (HISTORY); 2025-26 row 3406 Online(OL)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Cultural Heritage of India", "Political Ideas and Administrative Institutions of India to 1800 A.D", "Colonialism and Nationalism in India", "Economic History of Modern India", "History of Karnataka Since 1761 A.D"], "source": "https://www.ddebubonline.in/master-of-arts-history.html"},
+       {"semester": 4, "subjects": ["Historical Method and Historiography", "Twentieth Century World", "Select Debates in Indian History", "History of Emancipatory Politics with Special Reference to Dr.B.R.Ambedkar", "India Since Independence"], "source": "https://www.ddebubonline.in/master-of-arts-history.html"}
+     ]},
+    {"name": "Sociology", "onPortal": true, "onOurSite": true, "source": "https://www.ddebubonline.in/master-of-arts-sociology.html",
+     "debOnline": true, "debRow": "row 10139, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY); 2025-26 row 2721 Online(OL)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Foundations of Social Thought I", "Statistics of Social Research", "Structure and Change in Indian Society", "Rural Society in India", "Stratification and Social mobility", "Social Demography", "Sociology of Family", "Disaster Management & Rehabilitation"], "source": "https://www.ddebubonline.in/master-of-arts-sociology.html"},
+       {"semester": 2, "subjects": ["Social Thought II", "Social History", "Sociology of Health & Happiness", "Labour an Interdisciplinary Perspectives", "Education and Society in India", "Sociology of Marginalized & Weaker Sections", "Sociology of Law"], "source": "https://www.ddebubonline.in/master-of-arts-sociology.html"},
+       {"semester": 3, "subjects": ["Sociological Theories", "Qualitative Social Research", "Urban Society in India", "Politics and Society in India", "Sociology of Gender and Gender issues in India", "Government, Civil Society & NGO's", "Sociology of Crime & Deviance"], "source": "https://www.ddebubonline.in/master-of-arts-sociology.html"},
+       {"semester": 4, "subjects": ["Post-Modern Sociological Theories", "Environmental Sociology", "Science, Technology and Society", "Corporate Social Responsibility", "Globalization, Society and Culture in India", "Indian Diaspora", "Issues of Urbanisation: Case Studies"], "source": "https://www.ddebubonline.in/master-of-arts-sociology.html"}
+     ]},
+    {"name": "Political Science", "onPortal": true, "onOurSite": true, "source": "https://www.ddebubonline.in/master-of-arts-political-science.html",
+     "debOnline": true, "debRow": "row 10373, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 row 2068 Online(OL)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Political and Constitutional Developments in Modern India", "Public Administration: Foundations", "Indian Politics: Institutional Dynamics", "International Relations: Theories and Concepts", "Debates in Contemporary Political Theory", "Political Analysis: Concepts and Theories"], "source": "https://www.ddebubonline.in/master-of-arts-political-science.html"},
+       {"semester": 2, "subjects": ["Modern India Political Thought", "Horizons of Public Administration", "Indian Political Process", "Contemporary Issues in World Politics", "New Political Theories", "India and the International System", "Research Method in Social Science"], "source": "https://www.ddebubonline.in/master-of-arts-political-science.html"},
+       {"semester": 3, "subjects": ["Major Traditions in Political Thought", "Public Policy Studies", "Rural Governance in India", "Development Debates in Karnataka", "Open Elective"], "source": "https://www.ddebubonline.in/master-of-arts-political-science.html"},
+       {"semester": 4, "subjects": ["Major Schools of Political Thought", "Government and Political in Karnataka", "Urban Governance in India", "Indian Administration", "Politics of Development", "Managing Global Challenges or Peace Studies (elective)"], "source": "https://www.ddebubonline.in/master-of-arts-political-science.html"}
+     ]},
+    {"name": "Hindi", "onPortal": true, "onOurSite": false, "source": "https://www.ddebubonline.in/master-of-arts-hindi.html",
+     "debOnline": true, "debRow": "row 10374, 2026-27 July Online(OL) MASTER OF ARTS (HINDI); 2025-26 row 55 Online(OL)",
+     "syllabus": []},
+    {"name": "Kannada", "onPortal": true, "onOurSite": false, "source": "https://www.ddebubonline.in/master-of-arts-kannada.html",
+     "debOnline": true, "debRow": "row 10377, 2026-27 July Online(OL) MASTER OF ARTS (KANNADA); 2025-26 row 2720 Online(OL)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Pracheena Matthu Madhyayakalina Kannada Sahithya", "Vishesha Kavi Raghavanka", "Kannada Sahithyaddyayanada Sadhana Samagrigalu", "Adhunika Sahithya: Bhaga - 1", "Kannada Sahithya Vimarshe"], "source": "https://www.ddebubonline.in/master-of-arts-kannada.html"},
+       {"semester": 3, "subjects": ["Adhunika Kannada Sahithya: Bhaga - 2", "Thoulanika Kavya Meemamse Matthu Adhunika Shithya Vimarshe Moolathattvagalu", "Janapada matthu Sahithyada Adhyayana", "Samskruti Adhyayana", "Kannada Samskruthika Pattyagalu"], "source": "https://www.ddebubonline.in/master-of-arts-kannada.html"}
+     ]},
+    {"name": "Psychology", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Public Administration", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []}
+  ],
+  "learning": {
+    "items": ["Online delivery through an LMS for lectures and course material", "Classes three days a week, Friday to Sunday", "Missed lectures can be watched as recordings", "Student Portal and Digivarsity app"],
+    "source": "https://www.ddebubonline.in/faq.html"
+  },
+  "examMode": {"value": "Online examinations with MCQs, case studies and descriptive questions", "source": "https://www.ddebubonline.in/faq.html"},
+  "support": {"items": ["Phone and email helpdesk (admission@ddebubonline.in)", "Student Portal", "Digivarsity app", "EMI facility for fee payment", "Application fee Rs 1,000"], "source": "https://www.ddebubonline.in/faq.html"},
+  "naac": {"value": "A++", "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx", "note": "Not re-fetched today. Per audits/naac-audit-2026-11-19.md row 109: r166, U-0215, A++, cycle 4, CGPA 3.75, declared 10-06-2023. Site lib/data.ts:9210 'A++' matches."},
+  "notes": [
+    "TEMPLATED BLOCK: lib/data.ts:9237-9246 carries the 7-spec MA template and the '₹39K – ₹97K' placeholder range. The portal backs 5 of the 7 subjects (English, Political Science, Sociology, Economics, History). Psychology and Public Administration are on neither the portal nor the DEB online register. The fee range is not backed: the portal prints Rs 17,800 (year 1) and Rs 17,200 (year 2) per year.",
+    "Hindi and Kannada run online (portal and DEB 2026-27) but are missing from our MA specs.",
+    "lib/data/valid-urls.json lists /universities/bangalore-university-online/ma/psychology and /ma/public-administration: neither subject is offered online.",
+    "Economics, History and Kannada pages print identical course titles for Semesters 1 and 2 and for 3 and 4 (likely a page error). Only one of each pair is recorded. Hindi semester lists are '...' placeholders: NOT PUBLISHED (decision: drop the line).",
+    "English page also lists Semesters 5 and 6 although the programme is 2 years; those rows were ignored.",
+    "Programme total not printed; do not add the two yearly figures into a total."
+  ]
+}

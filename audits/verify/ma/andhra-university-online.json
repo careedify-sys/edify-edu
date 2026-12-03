@@ -1,0 +1,54 @@
+{
+  "id": "andhra-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "offersOnlineMa": true,
+  "pageUrl": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology",
+  "otherOfficialUrls": ["https://onlineausde.andhrauniversity.edu.in/", "https://onlineausde.andhrauniversity.edu.in/examination-guidelines"],
+  "blocked": [{"url": "https://andhrauniversity.edu.in/admissions/school-of-distance-education/sdeonline.html", "why": "HTTP 404"}],
+  "fee": {
+    "printed": "Registration Fees ₹1000 (Year 1); Program Fees ₹26,250 + ₹26,250; Examination Fees ₹2000 + ₹2000; Total: Year 1 ₹29,250, Year 2 ₹28,250, Total ₹57,500",
+    "perPeriod": "total",
+    "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:5004 '₹30,000 total'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {"value": "2 years (4 semesters)", "max": null, "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"},
+  "eligibility": {
+    "value": "Any Bachelor Degree with 10+2 [APOSS, NIOS & ITI (2 years) are eligible]",
+    "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology",
+    "siteNow": "lib/data.ts:4982 'Graduation with 50% marks from recognized university' (top-level); data/university-profiles/andhra-university-online.json:169 truncated",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {
+      "name": "Sociology", "onPortal": true, "onOurSite": true,
+      "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology",
+      "debOnline": true,
+      "debRow": "row 12275, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY); 2025-26 row 3149",
+      "syllabus": [
+        {"semester": 1, "subjects": ["Sociological Concepts", "Research Methodology", "Classical Sociological Theories", "Indian Society"], "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"}
+      ]
+    },
+    {"name": "Political Science", "onPortal": false, "onOurSite": false, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List", "debOnline": true, "debRow": "row 12279, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 row 2258", "syllabus": []},
+    {"name": "Economics", "onPortal": false, "onOurSite": false, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List", "debOnline": true, "debRow": "row 12280, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS); 2025-26 row 3374", "syllabus": []},
+    {"name": "English", "onPortal": false, "onOurSite": false, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List", "debOnline": true, "debRow": "row 12281, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 3148", "syllabus": []},
+    {"name": "Human Resource Management", "onPortal": false, "onOurSite": false, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List", "debOnline": true, "debRow": "row 12282, 2026-27 July Online(OL) MASTER OF ARTS (HUMAN RESOURCE MANAGEMENT); 2025-26 row 3375", "syllabus": []},
+    {"name": "Journalism & Mass Communication", "onPortal": false, "onOurSite": false, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List", "debOnline": true, "debRow": "row 12283, 2026-27 July Online(OL) MASTER OF ARTS (JOURNALISM & MASS COMMUNICATION); 2025-26 row 1580", "syllabus": []}
+  ],
+  "learning": {
+    "items": ["Online learning through the university LMS", "Live interactive classes", "Lecture recordings for revision", "Online study materials (notes, readings, presentations)", "Assignments and assessments"],
+    "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"
+  },
+  "examMode": {"value": "Online, proctored examinations; MA Sociology pass needs internal 9, external 21, aggregate 40", "source": "https://onlineausde.andhrauniversity.edu.in/examination-guidelines"},
+  "support": {"items": ["Admissions helpline and email", "Student support helpline and email", "MOOCs support email"], "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"},
+  "naac": {"value": "A++", "source": "https://naac.gov.in (accredited institutions xlsx as on 14-08-2025, read 2026-11-28)", "note": "cycle 4, CGPA 3.74, declared 09-11-2023; site lib/data.ts:4973 'A++' MATCH"},
+  "notes": [
+    "MAJOR: fee differs (university-published Total ₹57,500 vs site '₹30,000 total'). Note only; no change proposed.",
+    "Five more MA subjects hold 2026-27 DEB online rows, but the portal offers only Sociology (decision: do not add).",
+    "Semester 2-4 course lists are tabs with no text in the fetched page (decision: semester 1 only).",
+    "lib/data.ts:5009 internshipType 'Dissertation Project (Semester 4)' is not in the page text (decision: drop).",
+    "lib/data.ts:5010 careerOutcome cites NIRF #23; nirfindia.org is blocked, not checked here."
+  ]
+}

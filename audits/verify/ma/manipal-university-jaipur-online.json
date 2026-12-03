@@ -1,0 +1,95 @@
+{
+  "id": "manipal-university-jaipur-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "offersOnlineMa": true,
+  "pageUrl": null,
+  "otherOfficialUrls": [
+    "https://jaipur.manipal.edu/"
+  ],
+  "blocked": [
+    {
+      "url": "https://www.onlinemanipal.com/master-of-arts-economics",
+      "why": "onlinemanipal.com is Cloudflare-blocked; treated as blocked per brief, not fetched"
+    },
+    {
+      "url": "https://www.onlinemanipal.com/master-of-arts-in-journalism-mass-communication/",
+      "why": "same"
+    },
+    {
+      "url": "https://muj.onlinemanipal.com",
+      "why": "onlinemanipal.com subdomain; treated as blocked"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "perPeriod": null,
+    "source": null,
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:1706 code comment '//   MA JMC, MA Economics 80,000 each (sem 20,000)' (from the 2026-10-07 panel); not rendered, no programDetails MA block",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": null,
+    "max": null,
+    "source": null
+  },
+  "eligibility": {
+    "value": null,
+    "source": null,
+    "siteNow": "profile `:537` \"Bachelor's degree (summary tile)\"",
+    "verdict": "NOT PUBLISHED"
+  },
+  "subjects": [
+    {
+      "name": "Journalism & Mass Communication",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://jaipur.manipal.edu/",
+      "debOnline": true,
+      "debRow": "row 11362, 2026-27 July Online(OL) Manipal University (Rajasthan), MASTER OF ARTS (JOURNALISM & MASS COMMUNICATION); 2025-26 Online(OL) row 580",
+      "syllabus": []
+    },
+    {
+      "name": "Economics",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://jaipur.manipal.edu/",
+      "debOnline": true,
+      "debRow": "row 11364, 2026-27 July Online(OL) Manipal University (Rajasthan), MASTER OF ARTS (ECONOMICS); 2025-26 Online(OL) row 2156",
+      "syllabus": []
+    },
+    {
+      "name": "International Relations",
+      "onPortal": false,
+      "onOurSite": true,
+      "source": null,
+      "debOnline": false,
+      "debRow": "no online row for Manipal University (Rajasthan) in 2025-26 or 2026-27",
+      "syllabus": []
+    }
+  ],
+  "learning": {
+    "items": [],
+    "source": null
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": [],
+    "source": null
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked today; lib/data.ts:1749 shows 'A+'."
+  },
+  "notes": [
+    "MAJOR: note only. No reachable official page prints the online MA fee today (onlinemanipal.com blocked). The jaipur.manipal.edu/foa/ma-economics.php page is the on-campus MA, not the online one; not used. The code comment at :1706 stays as Rishi's figure; nothing renders it.",
+    "DEB lists the institution as 'Manipal University', Rajasthan.",
+    "Fee, duration, eligibility, syllabus, learning method, exam mode and support are only on onlinemanipal.com, which is blocked: NOT PUBLISHED on a reachable official page (decision: drop new lines; do not add any).",
+    "profile pageUrl `:527` points to onlinemanipal.com; could not re-verify today."
+  ]
+}

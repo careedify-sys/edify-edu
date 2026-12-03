@@ -1,0 +1,88 @@
+{
+  "id": "pp-savani-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+  "otherOfficialUrls": [
+    "https://www.ppsu.ac.in/downloads/CDOE_Brochure(1).pdf",
+    "https://www.ppsu.ac.in/pp-savani-university-fees-structure-2026-2027"
+  ],
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "403 (per brief); not fetched"
+    }
+  ],
+  "fee": {
+    "printed": "MA (English): ₹20,000 Fee per Semester; One-Time Fee ₹75,000. MA (French): ₹15,000 Fee per Semester; One-Time Fee ₹50,000",
+    "perPeriod": "semester (one-time fee printed separately)",
+    "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:3950-3951 feeMin 60000 / feeMax 200000 (university-wide, not MA); profile MA has no fee",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "2 years",
+    "max": null,
+    "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+  },
+  "eligibility": {
+    "value": "General PG rule: \"Graduation in a relevant discipline from a recognised university\"; subject-wise rule said to be in the brochure, but the July 2025 CDOE brochure covers only MBA and M.Sc. Data Science",
+    "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+    "siteNow": "profile :249 same wording; lib/data.ts:3953 'Graduation with 50% marks' (university-wide)",
+    "verdict": "MATCH (profile); lib/data.ts 50% line DIFFERS for MA"
+  },
+  "subjects": [
+    {
+      "name": "English",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+      "debOnline": true,
+      "debRow": "row 11555, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); no 2025-26 online row",
+      "syllabus": null,
+      "syllabusNote": "NOT PUBLISHED (decision: drop the line)"
+    },
+    {
+      "name": "French",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
+      "debOnline": true,
+      "debRow": "row 11547, 2026-27 July Online(OL) MASTER OF ARTS (FRENCH); 2025-26 row 5981",
+      "syllabus": null,
+      "syllabusNote": "NOT PUBLISHED (decision: drop the line)"
+    }
+  ],
+  "learning": {
+    "items": [
+      "Delivered through an LMS on desktop and mobile",
+      "Video lectures, e-books, quizzes, practice exercises",
+      "Assignment submission with feedback; discussion forums",
+      "Live classes and expert webinars (for online mode)"
+    ],
+    "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": [
+      "Admissions helpline and email"
+    ],
+    "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in today; site shows A+ at lib/data.ts:3944. Out of MA scope; carried unchanged."
+  },
+  "notes": [
+    "Profile curriculum claim (profile :244-246) says only MA (French) is in the online programme list. Today the page lists both MA (English) and MA (French) under 'List of UGC - Entitled Programmes' (OL Mode) with fees, and DEB 2026-27 has both. Decision: profile claim is stale, FIX.",
+    "The 2026-27 university fee-structure page has no MA rows; the CDOE page is the only fee source.",
+    "CDOE page states 'We do not provide any kind of refund.'",
+    "No MA block in lib/data.ts, so the placeholder-cluster ranges do not apply."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "university-of-calicut-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://cdoe.uoc.ac.in/programmes/",
+  "otherOfficialUrls": [
+    "https://cdoe.uoc.ac.in/ma-history/",
+    "https://cdoe.uoc.ac.in/ma-sociology/",
+    "https://cdoe.uoc.ac.in/ma-political-science/",
+    "https://cdoe.uoc.ac.in/ma-economics/",
+    "https://cdoe.uoc.ac.in/m-a-arabic-language-and-literature",
+    "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf",
+    "https://cdoe.uoc.ac.in/wp-content/uploads/2026/09/Fee_Structure-August2026.pdf"
+  ],
+  "blocked": [
+    {"url": "https://www.nirfindia.org", "why": "returns 403 (per brief); not attempted"}
+  ],
+  "fee": {
+    "printed": "Per semester, components only, no programme total printed. Scheme B (fully online): 1st semester Rs 8,400 + Registration Fee (Admission 1,050, SLM 1,575, Tuition 3,675, Caution Deposit 2,100); 2nd semester onwards Rs 5,250 (SLM 1,575, Tuition 3,675); exam fee Rs 525 per course. Scheme A (online classes, offline exams): 1st semester Rs 7,350 + Registration Fee; 2nd semester onwards Rs 4,200; exam fee Rs 265 per course. Registration Fee Rs 630 (Rs 265 SC/ST). Foreign (Scheme B only): 1st sem $850, 2nd sem onwards $530, exam $45 per course. Fee PDF: all fees subject to a 5% annual increase. Same for all five MA subjects.",
+    "perPeriod": "semester",
+    "source": "https://cdoe.uoc.ac.in/ma-history/ ; https://cdoe.uoc.ac.in/wp-content/uploads/2026/09/Fee_Structure-August2026.pdf",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10643 'Not published' (MA block); feeMin/feeMax 0 at :10610-10611",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "4 semesters spread over two years",
+    "max": null,
+    "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf (2.4: maximum duration 'as specified by the UGC', no number printed)"
+  },
+  "eligibility": {
+    "value": "Per subject. History and Sociology: any UG degree (10+2+3 or more) with at least 50% aggregate or equivalent CGPA. Political Science: any degree (10+2+3 or more) recognised by University of Calicut, 50%. Economics: BA with Economics/Foreign Trade/Development Economics/Economics with Islamic Finance/Econometrics and Data Management (core/main) with 50%, OR B.Sc. with Statistics/Mathematics/Computer Science (core/main) with 70%, OR B.Com with 60%. Arabic: BA Arabic/Afsal-ul-ulama/Double Main with Arabic/BA Functional Arabic, or BA/BSc with Arabic as Common Course (Part II), 50%. All: OBC/OEC relaxation up to 5%; SC/ST/PwD need only a pass.",
+    "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf (3.2, pp.12-14)",
+    "siteNow": "lib/data.ts:10613 top-level MBA text 'Bachelor's degree with not less than 50% ... CAT, CMAT, KMAT'; MA block :10641 has no own eligibility; profile data/university-profiles/university-of-calicut-online.json:105 eligibility null",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "Political Science", "onPortal": true, "onOurSite": true, "source": "https://cdoe.uoc.ac.in/ma-political-science/",
+     "debOnline": true, "debRow": "row 11596, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Modern Political Analysis and Political Sociology", "Modern Indian Social and Political Thought", "Indian Government and Politics", "Theories and Concepts of Public Administration", "Ability Enhancement Course: Basics of Computer"], "source": "https://cdoe.uoc.ac.in/ma-political-science/"},
+       {"semester": 2, "subjects": ["Comparative Politics", "Political Theory: Liberal Tradition", "Issues in Indian Politics", "Theories and Concepts of International Politics", "Professional Competency Course: Field Survey and Data Analysis"], "source": "https://cdoe.uoc.ac.in/ma-political-science/"},
+       {"semester": 3, "subjects": ["Research Methodology", "Political Theory: Marxian Tradition", "Issues in International Politics", "Elective: Human Rights in India", "Elective: Indian Administration"], "source": "https://cdoe.uoc.ac.in/ma-political-science/"},
+       {"semester": 4, "subjects": ["State and Society in Kerala", "India's Foreign Policy", "Elective: Environment, Development and Politics", "Elective: Development Administration", "Ancient and Medieval Political Thought (in lieu of dissertation)", "Comprehensive Viva Voce"], "source": "https://cdoe.uoc.ac.in/ma-political-science/"}
+     ]},
+    {"name": "Economics", "onPortal": true, "onOurSite": true, "source": "https://cdoe.uoc.ac.in/ma-economics/",
+     "debOnline": true, "debRow": "row 11597, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Microeconomics: Theory and Applications I", "Macroeconomics: Theories and Policies I", "Indian Economy: Problems and Policies I", "Quantitative Methods for Economic Analysis I", "Ability Enhancement Course (community linkage programme)"], "source": "https://cdoe.uoc.ac.in/ma-economics/"},
+       {"semester": 2, "subjects": ["Microeconomics: Theory and Applications II", "Macroeconomics: Theories and Policies II", "Public Finance: Theory and Practice II", "Quantitative Methods for Economic Analysis II", "Professional Competency Course"], "source": "https://cdoe.uoc.ac.in/ma-economics/"},
+       {"semester": 3, "subjects": ["International Trade", "Growth and Development", "Basic Econometrics", "Elective: Industrial Economics"], "source": "https://cdoe.uoc.ac.in/ma-economics/"},
+       {"semester": 4, "subjects": ["International Finance", "Financial Markets", "Elective: Agricultural Economics", "Elective: Environmental Economics", "Research Methodology and Computer Applications (in lieu of dissertation)", "Comprehensive Viva Voce"], "source": "https://cdoe.uoc.ac.in/ma-economics/"}
+     ]},
+    {"name": "History", "onPortal": true, "onOurSite": true, "source": "https://cdoe.uoc.ac.in/ma-history/",
+     "debOnline": true, "debRow": "row 11598, 2026-27 July Online(OL) MASTER OF ARTS (HISTORY)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Method of Historical Research", "Pre-Modern Kerala: Problems and Perspectives", "Problems, Perspectives and Debates in Early Indian History", "Early Bronze and Iron Age Civilisations", "Ability Enhancement Course (audit)"], "source": "https://cdoe.uoc.ac.in/ma-history/"},
+       {"semester": 2, "subjects": ["History and Theory", "History of Modern Kerala: Problems and Perspectives", "State and Society in Medieval India", "Selected Problems of Medieval and Modern World History", "Professional Competency Course (audit)"], "source": "https://cdoe.uoc.ac.in/ma-history/"},
+       {"semester": 3, "subjects": ["Perspectives on Colonialism in India", "Discourses on Indian Nationalism", "Elective: Selected Themes in Economic History of Medieval India", "Elective: Recent Perspectives on Social History of Medieval Kerala"], "source": "https://cdoe.uoc.ac.in/ma-history/"},
+       {"semester": 4, "subjects": ["Problems and Debates in Contemporary India", "Selected Themes in Pre-modern South India", "Digital History (in lieu of project)", "Elective: Human Geography", "Elective: Indian Literature in Historical Perspectives", "Viva Voce"], "source": "https://cdoe.uoc.ac.in/ma-history/"}
+     ]},
+    {"name": "Sociology", "onPortal": true, "onOurSite": true, "source": "https://cdoe.uoc.ac.in/ma-sociology/",
+     "debOnline": true, "debRow": "row 11599, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Foundations of Sociological Theory", "Research Methodology in Sociology", "Sociology of Indian Society", "Rural and Tribal Societies in India", "Ability Enhancement Programme (audit)"], "source": "https://cdoe.uoc.ac.in/ma-sociology/"},
+       {"semester": 2, "subjects": ["Schools of Sociological Theory I", "Research Methodology II", "Urban Sociology", "Gender Studies", "Skill Development Programme (audit)"], "source": "https://cdoe.uoc.ac.in/ma-sociology/"},
+       {"semester": 3, "subjects": ["Schools of Sociological Theory II", "Sociology of Development: Themes and Perspectives", "Elective: Environmental Sociology", "Elective: Sociology of Migration and Diaspora"], "source": "https://cdoe.uoc.ac.in/ma-sociology/"},
+       {"semester": 4, "subjects": ["Current Debates in Social Theory", "Economic Sociology", "Contemporary Kerala: Discussions and Debates", "Elective: Sociology of Media and Communication", "Comprehensive External Viva Voce"], "source": "https://cdoe.uoc.ac.in/ma-sociology/"}
+     ]},
+    {"name": "Arabic Language and Literature", "onPortal": true, "onOurSite": true, "source": "https://cdoe.uoc.ac.in/m-a-arabic-language-and-literature",
+     "debOnline": true, "debRow": "row 13650, 2026-27 July Online(OL) MASTER OF ARTS (ARABIC LANGUAGE AND LITERATURE)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Advanced Arabic Structure", "Modern and Contemporary Arabic Poetry", "Linguistics, Rhetoric and Prosody", "Classical Arabic Literature", "Book Review and Presentation (audit)"], "source": "https://cdoe.uoc.ac.in/m-a-arabic-language-and-literature"},
+       {"semester": 2, "subjects": ["Modern Arabic Fiction", "History of Contemporary Arab World", "Medieval Arabic Literature", "Arabic Enabled ICT in Academic Writing", "Translation of Literary Works (audit)"], "source": "https://cdoe.uoc.ac.in/m-a-arabic-language-and-literature"},
+       {"semester": 3, "subjects": ["Literary Criticism: Theory and Practice", "Creative Writing for Media", "Elective: Arabic Literature in India", "Elective: Women's Writing in Arabic", "Elective: Research Methodology", "Elective: Development of Thafseer Literature"], "source": "https://cdoe.uoc.ac.in/m-a-arabic-language-and-literature"},
+       {"semester": 4, "subjects": ["Drama and Interaction Skills", "Advanced Translation and Simultaneous Interpretation", "Special Authors: General Study", "Elective: Islamic Literature in Arabic", "Elective: Modern Essay, Biography and Travelogue", "Elective: Classical Works in Arabic", "Elective: Modern Arabic Literature in the Magrib", "Viva voce"], "source": "https://cdoe.uoc.ac.in/m-a-arabic-language-and-literature"}
+     ]}
+  ],
+  "learning": {
+    "items": [
+      "Classes are attended online under both schemes",
+      "Scheme B is the fully online programme: classes and all examinations online",
+      "Self-Learning Material (SLM) charged per semester",
+      "Scheme B needs a desktop or laptop with webcam and microphone and a stable connection"
+    ],
+    "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf (section 4, pp.14-15)"
+  },
+  "examMode": {
+    "value": "Learner chooses at registration. Scheme A: continuous and end-semester exams offline in affiliated colleges or CDOE Learning Support Centres, exam centres only in Wayanad, Kozhikode, Malappuram, Palakkad and Thrissur districts. Scheme B: all exams online. Blind students Scheme A only; foreign students Scheme B only.",
+    "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf (section 4)"
+  },
+  "support": {
+    "items": ["SUVEGA Student Help Desk (support.uoc.ac.in)", "CDOE contact cdoeonline@uoc.ac.in, phone lines listed on programme pages"],
+    "source": "https://cdoe.uoc.ac.in/ma-history/"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in today. The PG prospectus (p.5) self-reports A+ with CGPA 3.45, valid 21 Sep 2022 to 20 Sep 2027; our site shows A+ at lib/data.ts:10603."
+  },
+  "notes": [
+    "All five subjects on our site match the portal and each has a 2026-27 Online(OL) DEB row. No ODL-only subject is listed on our site.",
+    "No programme total is printed anywhere. Record per-semester components only; do not add them up.",
+    "Scheme A is blended (online classes, offline exams). Any 'online' copy should name Scheme B for fully online study.",
+    "Not in the placeholder cluster: lib/data.ts carries 'Not published', not a templated range.",
+    "Fee PDF: all fees rise 5% a year as applicable, so the semester figures are for the August 2026 intake."
+  ]
+}

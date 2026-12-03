@@ -1,0 +1,95 @@
+{
+  "id": "lovely-professional-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "offersOnlineMa": true,
+  "pageUrl": "https://www.lpuonline.com/ma-english-course-online",
+  "otherOfficialUrls": [
+    "https://www.lpuonline.com/ma-history-course-online",
+    "https://www.lpuonline.com/ma-political-science-course-online",
+    "https://www.lpuonline.com/ma-sociology-course-online",
+    "https://www.lpuonline.com/"
+  ],
+  "blocked": [
+    {"url": "https://www.nirfindia.org", "why": "returns 403 (per brief); not attempted"}
+  ],
+  "fee": {
+    "printed": "Same on all four MA pages: 'Actual Fee: Rs. 20,000'; 'Applicable Fee: Rs. 16,400 per sem' (student grant valid until 5 Dec '26). Fee includes an examination fee of Rs 2,000 per semester and excludes the initial non-refundable registration fee of Rs 1,000. Applies to applicants from India, Sri Lanka, Bhutan, Nepal, Bangladesh and Afghanistan.",
+    "perPeriod": "semester",
+    "source": "https://www.lpuonline.com/ma-english-course-online (same text on history, political-science, sociology pages)",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:770 programs lists 'MA' but there is no programDetails.MA block and no programFees.ma (programFees at :729 has bca/mca/bba/mcom only); profile data/university-profiles/lovely-professional-university-online.json:397 has no fee",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "2 Years, total of 4 semesters",
+    "max": null,
+    "source": "https://www.lpuonline.com/ma-english-course-online"
+  },
+  "eligibility": {
+    "value": "Graduation in any discipline or equivalent.",
+    "source": "https://www.lpuonline.com/ma-english-course-online (FAQ JSON-LD; same on all four MA pages)",
+    "siteNow": "lib/data.ts:763 top-level MBA text (bachelor's or CS/CA/CMA); no MA-specific line; profile data/university-profiles/lovely-professional-university-online.json:397 'Graduation in any discipline or equivalent'",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "English", "onPortal": true, "onOurSite": false, "source": "https://www.lpuonline.com/ma-english-course-online",
+     "debOnline": true, "debRow": "row 12338, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["British Poetry", "British Drama", "Academic English", "Fundamentals of Research", "Fundamentals of Information Technology"], "source": "https://www.lpuonline.com/ma-english-course-online"},
+       {"semester": 2, "subjects": ["British Fiction", "Literary Criticism", "Introduction to the Study of Language", "Generic Elective I", "Teaching Aptitude"], "source": "https://www.lpuonline.com/ma-english-course-online"},
+       {"semester": 3, "subjects": ["Discursive Prose", "Post-Independence Indian Literature", "Literary Theory Post World War II", "Generic Elective II", "Term Paper (or one course from GE Basket 1)"], "source": "https://www.lpuonline.com/ma-english-course-online"},
+       {"semester": 4, "subjects": ["Postcolonial Literatures and Cultural Studies", "Generic Elective III", "Generic Elective IV", "Dissertation (or next two courses from GE baskets 2 and 3)"], "source": "https://www.lpuonline.com/ma-english-course-online"}
+     ]},
+    {"name": "History", "onPortal": true, "onOurSite": false, "source": "https://www.lpuonline.com/ma-history-course-online",
+     "debOnline": true, "debRow": "row 12314, 2026-27 July Online(OL) MASTER OF ARTS (HISTORY)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["History of India from 1757 AD to 1857 AD", "Polity and Economy of India from 1200 AD to 1750 AD", "History of India upto AD 650", "Fundamentals of Research", "Fundamentals of Information Technology"], "source": "https://www.lpuonline.com/ma-history-course-online"},
+       {"semester": 2, "subjects": ["Society and Culture of India 1200 AD-1750 AD", "History of India from 650-1200 AD", "History of India 1858-1964 AD", "Generic Elective I", "Teaching Aptitude"], "source": "https://www.lpuonline.com/ma-history-course-online"},
+       {"semester": 3, "subjects": ["Women in Indian History", "Economic History of India from 1757 AD to 1947 AD", "History of Modern Europe from 1795 AD to 1870 AD", "Term Paper (or Historiography Concepts, Methods and Tools)"], "source": "https://www.lpuonline.com/ma-history-course-online"},
+       {"semester": 4, "subjects": ["Twentieth Century World", "Generic Elective III", "Generic Elective IV", "Dissertation (or Principles and Methods of Archeology; History of Ideas in Colonial India)"], "source": "https://www.lpuonline.com/ma-history-course-online"}
+     ]},
+    {"name": "Political Science", "onPortal": true, "onOurSite": false, "source": "https://www.lpuonline.com/ma-political-science-course-online",
+     "debOnline": true, "debRow": "row 12315, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["International Relations-Theory and Practice", "Political Theory", "Political Institutions in India", "Fundamentals of Research", "Fundamentals of Information Technology"], "source": "https://www.lpuonline.com/ma-political-science-course-online"},
+       {"semester": 2, "subjects": ["Indian Political Thought", "Public Policy and Governance in India", "Diplomacy in Modern World", "Generic Elective I", "Teaching Aptitude"], "source": "https://www.lpuonline.com/ma-political-science-course-online"},
+       {"semester": 3, "subjects": ["Comparative Political Analysis", "Peace and Conflict Resolution", "Generic Elective II", "Term Paper (or Introduction to Geopolitics; India's Foreign Policy)"], "source": "https://www.lpuonline.com/ma-political-science-course-online"},
+       {"semester": 4, "subjects": ["Political Processes in India", "Generic Elective III", "Generic Elective IV", "Dissertation (or International Security; Introduction to Public Administration)"], "source": "https://www.lpuonline.com/ma-political-science-course-online"}
+     ]},
+    {"name": "Sociology", "onPortal": true, "onOurSite": false, "source": "https://www.lpuonline.com/ma-sociology-course-online",
+     "debOnline": true, "debRow": "row 12316, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Classical Sociological Tradition", "Fundamentals of Sociology", "Science, Technology and Society", "Fundamentals of Research", "Fundamentals of Information Technology"], "source": "https://www.lpuonline.com/ma-sociology-course-online"},
+       {"semester": 2, "subjects": ["Globalization and Society", "Methodology of Social Research", "Criminal Justice and Correctional Management", "Generic Elective I", "Teaching Aptitude"], "source": "https://www.lpuonline.com/ma-sociology-course-online"},
+       {"semester": 3, "subjects": ["Gender and Society", "Sociology of Kinship Family and Marriage", "Sociology of Demography", "Generic Elective II", "Term Paper (or Environment and Society)"], "source": "https://www.lpuonline.com/ma-sociology-course-online"},
+       {"semester": 4, "subjects": ["Sociology of Health", "Generic Elective III", "Generic Elective IV", "Dissertation (or Sociology of Mass Media and Popular Culture; Political Sociology)"], "source": "https://www.lpuonline.com/ma-sociology-course-online"}
+     ]},
+    {"name": "Economics", "onPortal": false, "onOurSite": false, "source": null,
+     "debOnline": false, "debRow": "latest Online row 9737, 2023-24 Online (Entitled) MASTER OF ARTS (ECONOMICS); no 2025-26 or 2026-27 online row", "syllabus": null}
+  ],
+  "learning": {
+    "items": ["Weekend LIVE lectures by faculty", "LIVE + Recorded video lectures", "LMS with mobile app", "Master classes and guest lectures by industry experts", "Recommended commitment 8-10 hours/week"],
+    "source": "https://www.lpuonline.com/ma-english-course-online"
+  },
+  "examMode": {
+    "value": "Online; FAQ: 'Exams for Online mode Programs are conducted Online. There are no Offline Exams.' End-term exam 70%, continuous assessment 30%.",
+    "source": "https://www.lpuonline.com/ma-english-course-online (FAQ JSON-LD; same on history and sociology pages)"
+  },
+  "support": {
+    "items": ["Placement assistance and other career support (as stated, no figures)", "Master classes and guest lectures"],
+    "source": "https://www.lpuonline.com/ma-english-course-online"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in; MA pages self-report NAAC A++ with score 3.68; our site A++ at lib/data.ts:752."
+  },
+  "notes": [
+    "MAJOR university: fee recorded as a difference only; do not change fees.",
+    "Four online MA subjects on the portal (English, History, Political Science, Sociology), each with a 2026-27 Online(OL) DEB row. Our lib/data.ts names no subject; the profile highlight names all four.",
+    "MA Economics was DEB online-entitled through 2023-24 only and is not on the portal. Do not list it.",
+    "The Rs 16,400 per-semester figure carries a deadline (5 Dec '26). The marketed grant percentage is not recorded. Never multiply the semester fee into a total.",
+    "Not in the placeholder cluster (no MA fee string on our site)."
+  ]
+}

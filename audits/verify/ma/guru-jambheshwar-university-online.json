@@ -1,0 +1,61 @@
+{
+  "id": "guru-jambheshwar-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://ddegjust.ac.in/Page/Index_Programmes/Online%20Post%20graduate%28PG%29/909",
+  "otherOfficialUrls": [
+    "https://ddegjust.ac.in/Portal/Upload/Fee_Structure_page-0002_30July2026_17-23-54-47.pdf",
+    "https://ddegjust.ac.in/Page/Index_Admission/Online%20Mode%20Admission/982",
+    "https://www.ddegjust.ac.in/Page/Index_Programmes/Eligibility/908"
+  ],
+  "blocked": [
+    {"url": "https://www.gjust.ac.in/", "why": "robots.txt disallows ClaudeBot (recorded 2026-11-28 in guru-jambheshwar-university-online-mba-2026-11-28.md); not refetched"},
+    {"url": "http://ddegjust.ac.in/Page/Index_2/Prospectus/917", "why": "timed out on 2026-11-28; not retried"},
+    {"url": "https://www.nirfindia.org/", "why": "returns HTTP 403 (per brief)"}
+  ],
+  "fee": {
+    "printed": "Fee Structure July 2026, 'ONLINE MODE PROGRAMMES', p.3: M.A. (MASS COMMUNICATION), M.A. (ENGLISH) and M.A. (HINDI) each 1st to 4th installment: Tuition 8500/-, Exam 1400/-, Registration/Continuation 100/-, 'Grand Total' 10000/- per installment. M.A. (Mass Communication) Lateral Entry: 1st and 2nd installment, 10000/- each. No programme total printed.",
+    "perPeriod": null,
+    "source": "https://ddegjust.ac.in/Portal/Upload/Fee_Structure_page-0002_30July2026_17-23-54-47.pdf",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:9759 '₹39K – ₹97K'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {"value": "2 years", "max": null, "source": "https://ddegjust.ac.in/Page/Index_Programmes/Online%20Post%20graduate%28PG%29/909"},
+  "eligibility": {
+    "value": "M.A. (Mass Communication): graduate in any discipline with at least 50% marks (pass marks for Haryana SC candidates). M.A. English and M.A. Hindi: NOT PUBLISHED on the online pages read (decision: drop the line).",
+    "source": "https://ddegjust.ac.in/Page/Index_Programmes/Online%20Post%20graduate%28PG%29/909",
+    "siteNow": "lib/data.ts:9740 '50% in graduation' (top-level)",
+    "verdict": "MATCH"
+  },
+  "subjects": [
+    {"name": "Mass Communication", "onPortal": true, "onOurSite": false, "source": "https://ddegjust.ac.in/Page/Index_Programmes/Online%20Post%20graduate%28PG%29/909",
+     "debOnline": true, "debRow": "row 12332, 2026-27 July Online(OL) MASTER OF ARTS (MASS COMMUNICATION) (register spells 'Guru Jambeshwar'); 2025-26 row 45 Online(OL)",
+     "syllabus": []},
+    {"name": "English", "onPortal": true, "onOurSite": true, "source": "https://ddegjust.ac.in/Portal/Upload/Fee_Structure_page-0002_30July2026_17-23-54-47.pdf",
+     "debOnline": true, "debRow": "row 29, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 3395 Online(OL)",
+     "syllabus": []},
+    {"name": "Hindi", "onPortal": true, "onOurSite": false, "source": "https://ddegjust.ac.in/Portal/Upload/Fee_Structure_page-0002_30July2026_17-23-54-47.pdf",
+     "debOnline": true, "debRow": "row 28, 2026-27 July Online(OL) MASTER OF ARTS (HINDI); 2025-26 row 1378 Online(OL)",
+     "syllabus": []},
+    {"name": "Political Science", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Sociology", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Psychology", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Economics", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "History", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Public Administration", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []}
+  ],
+  "learning": {"items": [], "source": null},
+  "examMode": {"value": null, "source": null},
+  "support": {"items": ["Student Login, SLM, Assignments, Grievances/Redressal and CDOE contact persons listed as links (not described)"], "source": "https://ddegjust.ac.in/Page/Index_Admission/Online%20Mode%20Admission/982"},
+  "naac": {"value": "A+", "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx", "note": "Not re-fetched today. Per audits/naac-audit-2026-11-19.md row 116: r128, U-0162, A+, cycle 4, CGPA 3.38, declared 18-10-2022. Site lib/data.ts:9724 'A+' matches."},
+  "notes": [
+    "TEMPLATED BLOCK: lib/data.ts:9757-9766 lists 7 MA specs and '₹39K – ₹97K'. Only English is backed (fee PDF + DEB). Mass Communication and Hindi run online but are missing from our specs. The other 6 template subjects have no online row.",
+    "The CDOE 'Online Post graduate (PG)' page names only M.A. (Mass Communication); the July 2026 fee PDF also lists online M.A. (English) and M.A. (Hindi), and DEB has online rows for all three in 2025-26 and 2026-27.",
+    "lib/data/valid-urls.json lists /universities/guru-jambheshwar-university-online/ma/psychology and /ma/public-administration: neither is offered online.",
+    "Register spelling trap: DEB 2025-26 and 2026-27 rows say 'Guru Jambeshwar' (no h); the ma CSV grep on 'Jambheshwar' finds only the 2024-25 row 5120.",
+    "The fee PDF calls each row an 'installment' and does not say semester; perPeriod left null because the PDF says installment, not semester. Grand Total is per installment, not a programme total. Do not multiply.",
+    "Learning method and exam mode for online programmes: NOT PUBLISHED on the pages read (decision: drop the lines). Semester course lists: NOT PUBLISHED (prospectus page timed out on 2026-11-28)."
+  ]
+}

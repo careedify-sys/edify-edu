@@ -1,0 +1,46 @@
+{
+  "id": "deen-dayal-upadhyay-gorakhpur-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": null,
+  "otherOfficialUrls": [],
+  "blocked": [{"url": "https://ddugu.ac.in/", "why": "robots.txt (re-read 2026-12-03) disallows ClaudeBot, Claude-Web and anthropic-ai site-wide; nothing fetched"}],
+  "fee": {
+    "printed": null,
+    "perPeriod": null,
+    "source": null,
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:9665 '₹30,500' (comment :9662-9664: founder-confirmed 2026-08-23)",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {"value": null, "max": null, "source": null},
+  "eligibility": {
+    "value": null,
+    "source": null,
+    "siteNow": "lib/data.ts:9626 '50% in graduation' (top-level); MA block has none",
+    "verdict": "NOT PUBLISHED"
+  },
+  "subjects": [
+    {"name": "Sociology", "onPortal": null, "onOurSite": true, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List", "debOnline": true, "debRow": "row 11493, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY)", "syllabus": []},
+    {"name": "Political Science", "onPortal": null, "onOurSite": true, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List", "debOnline": true, "debRow": "row 11494, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE)", "syllabus": []},
+    {"name": "Education", "onPortal": null, "onOurSite": false, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List", "debOnline": true, "debRow": "row 11495, 2026-27 July Online(OL) MASTER OF ARTS (EDUCATION)", "syllabus": []},
+    {"name": "Economics", "onPortal": null, "onOurSite": true, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List", "debOnline": true, "debRow": "row 11496, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS)", "syllabus": []},
+    {"name": "English", "onPortal": null, "onOurSite": true, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List", "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Psychology", "onPortal": null, "onOurSite": true, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List", "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "History", "onPortal": null, "onOurSite": true, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List", "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Public Administration", "onPortal": null, "onOurSite": true, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List", "debOnline": false, "debRow": null, "syllabus": []}
+  ],
+  "learning": {"items": [], "source": null},
+  "examMode": {"value": null, "source": null},
+  "support": {"items": [], "source": null},
+  "naac": {"value": "A++", "source": "https://naac.gov.in (accredited institutions xlsx as on 14-08-2025, read 2026-11-28)", "note": "cycle 2, CGPA 3.78, declared 17-01-2023; site lib/data.ts:9617 'A++' MATCH"},
+  "notes": [
+    "Placeholder cluster: the 7-subject list at lib/data.ts:9661 is identical to guru-jambheshwar-university-online lib/data.ts:9758, which carries '₹39K – ₹97K'. DDU's fee was replaced 2026-08-23 but the subject list is still the template; DEB backs 3 of 7 (Sociology, Political Science, Economics) and adds Education.",
+    "No 2025-26 online MA row for DDU; first online MA rows are 2026-27 July.",
+    "Fee ₹30,500 is founder-confirmed per code comment; no official page could be read (UNCLEAR, logged as MA-C1-Q1).",
+    "Duration and eligibility could not be read (UNCLEAR, MA-C1-Q2 and Q3).",
+    "lib/data.ts:9670 internshipType 'Research or media project' and :9669 topCompanies have no source (decision: drop internshipType).",
+    "No data/university-profiles file exists for this id."
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "central-university-himachal-pradesh-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-economics-programme",
+  "otherOfficialUrls": [
+    "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-history-programme",
+    "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-political-science-programme",
+    "https://cdoe.cuhimachal.ac.in/fees-structure",
+    "https://cdoe.cuhimachal.ac.in/faqs",
+    "https://cdoe.cuhimachal.ac.in/documents/book.pdf"
+  ],
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "403 (per brief); not fetched"
+    }
+  ],
+  "fee": {
+    "printed": "History: 8,550 / 5,050 / 7,300 / 4,300, Total Fees ₹25,200. Economics: 8,800 / 5,050 / 7,300 / 4,800, Total Fees ₹25,950. Political Science: 8,550 / 5,050 / 7,300 / 4,550, Total Fees ₹25,450. Fee page notes: July 2025 session; Semester I excludes ₹2,000 registration on Samarth; NRI/international pay double",
+    "perPeriod": "total",
+    "source": "https://cdoe.cuhimachal.ac.in/fees-structure ; https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-economics-programme ; https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-history-programme ; https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-political-science-programme",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:5144-5147 programFees MBA 96800, feeMin/feeMax 96800 (MBA only); no MA fee",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "2 Years (4 Semesters)",
+    "max": null,
+    "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-economics-programme"
+  },
+  "eligibility": {
+    "value": "Three-year Bachelor/Undergraduate degree from a recognised university, or equivalent with minimum 120 credits; \"no entrance test for admission to any MA Programme\"",
+    "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-economics-programme ; https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-history-programme ; https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-political-science-programme",
+    "siteNow": "profile :207 same; lib/data.ts:5151 'Graduation in any stream from a UGC or AICTE recognised institution' (MBA line)",
+    "verdict": "MATCH (profile)"
+  },
+  "subjects": [
+    {
+      "name": "Economics",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-economics-programme",
+      "debOnline": true,
+      "debRow": "row 11527, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS); 2025-26 row 2719",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Microeconomic Theory",
+            "Mathematics for Economists",
+            "Contemporary Issues in Indian Economy-I",
+            "Statistical Methods",
+            "Basics of Macro Economics",
+            "Indian Knowledge System",
+            "Foundation of Indian Culture (IDC)"
+          ],
+          "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-economics-programme"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Macroeconomic Theory",
+            "Development Economics",
+            "International Economics",
+            "Introductory Econometrics",
+            "Indian Economic Thought (IKS)",
+            "Contemporary Issues in Indian Economy-II",
+            "Cultural Heritage of Bharat (IDC)"
+          ],
+          "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-economics-programme"
+        }
+      ],
+      "syllabusNote": "Semesters 3-4 not listed on the page."
+    },
+    {
+      "name": "History",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-history-programme",
+      "debOnline": true,
+      "debRow": "row 11526, 2026-27 July Online(OL) MASTER OF ARTS (HISTORY); 2025-26 row 3170",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Political and Economic History of India up to 8th CE",
+            "Political and Economic History of India 8th to 16th c. CE",
+            "Society, Culture and Dharma in India up to early medieval period",
+            "Outline of Historical Tourism",
+            "Indian Knowledge System",
+            "Ancient Indian Political Institutions"
+          ],
+          "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-history-programme"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Political and Economic History of India during 16th-17th Centuries",
+            "National Movement of India-I: 1757 to 1857",
+            "National Movement of India-II: 1858 to 1947",
+            "Understanding Archaeology",
+            "Science and Technology in Ancient India (IKS)",
+            "Contemporary Issues in Indian Economy-II",
+            "Society, Culture and Dharma in India during the Medieval Times"
+          ],
+          "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-history-programme"
+        }
+      ],
+      "syllabusNote": "Semesters 3-4 not listed on the page."
+    },
+    {
+      "name": "Political Science",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-political-science-programme",
+      "debOnline": true,
+      "debRow": "row 11525, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 row 2063",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "POL-421 (name not printed)",
+            "Comparative Politics",
+            "Public Administration",
+            "Western Political Thought",
+            "Indian Knowledge System",
+            "Foundation of Indian Culture (IDC)"
+          ],
+          "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-political-science-programme"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Political Theory",
+            "Indian Political Thought",
+            "International Relations",
+            "Federalism in India",
+            "Political Sociology",
+            "Ancient Indian Political Institutions",
+            "Cultural Heritage of Bharat (IDC)"
+          ],
+          "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-political-science-programme"
+        }
+      ],
+      "syllabusNote": "Semesters 3-4 not listed on the page."
+    }
+  ],
+  "learning": {
+    "items": [
+      "Courses run on SWAYAM as the LMS",
+      "Recorded lectures among SWAYAM content",
+      "Periodic live discussion sessions per course; weekend live classes mentioned"
+    ],
+    "source": "https://cdoe.cuhimachal.ac.in/faqs"
+  },
+  "examMode": {
+    "value": "\"Proctored examinations will be conducted\"; modes listed as physical/online/proctored/technology-enabled online tests",
+    "source": "https://cdoe.cuhimachal.ac.in/faqs"
+  },
+  "support": {
+    "items": [
+      "Helpdesk-cum-Learner Support Services cell",
+      "Periodic SWAYAM orientation sessions",
+      "Learner support and grievance guidelines published"
+    ],
+    "source": "https://cdoe.cuhimachal.ac.in/faqs"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in today; site shows A+ at lib/data.ts:5135. Out of MA scope; carried unchanged."
+  },
+  "notes": [
+    "The fee page labels its figures as the July 2025 session while the header refers to July 2026; recorded as printed with that caveat.",
+    "The university prints its own totals; copy exactly. The ₹2,000 Samarth registration fee is excluded from Semester I and is not to be added.",
+    "No MA block in lib/data.ts, so the placeholder-cluster ranges do not apply."
+  ]
+}

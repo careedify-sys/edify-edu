@@ -1,0 +1,334 @@
+{
+  "id": "integral-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://iulonline.in/ma",
+  "otherOfficialUrls": [
+    "https://iulonline.in/master-of-arts-english",
+    "https://iulonline.in/master-of-arts-economics",
+    "https://iulonline.in/master-of-arts-history",
+    "https://iulonline.in/master-of-arts-political-science",
+    "https://iulonline.in/master-of-arts-sociology",
+    "https://www.iul.ac.in/"
+  ],
+  "blocked": [],
+  "fee": {
+    "printed": "Semester Fee ₹9000; Total Fee ₹35500 (all inclusive)",
+    "perPeriod": "total",
+    "source": "https://iulonline.in/ma ; https://iulonline.in/master-of-arts-history ; https://iulonline.in/master-of-arts-political-science ; https://iulonline.in/master-of-arts-sociology",
+    "accessed": "2026-12-03",
+    "siteNow": "no MA fee: no programDetails MA block (feeMin/feeMax :3179-3180 ₹67,500 are MBA); no profile",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": "2 Years Program (4 semesters)",
+    "max": null,
+    "source": "https://iulonline.in/master-of-arts-english"
+  },
+  "eligibility": {
+    "value": "Bachelor's Degree from a recognized University or equivalent (all five subjects)",
+    "source": "https://iulonline.in/master-of-arts-english",
+    "siteNow": "none",
+    "verdict": "NOT PUBLISHED"
+  },
+  "subjects": [
+    {
+      "name": "English",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://iulonline.in/master-of-arts-english",
+      "debOnline": true,
+      "debRow": "row 11299, 2026-27 July Online(OL) Integral University, MASTER OF ARTS (ENGLISH); 2025-26 Online(OL) row 4983",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "English Literature (From Chaucer to the Elizabethan Age)",
+            "English Literature of 17th and 18th Centuries",
+            "English Literature of the 19th Century",
+            "English Language and Linguistics",
+            "Communication Skills"
+          ],
+          "source": "https://iulonline.in/master-of-arts-english"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "20th Century British Literature",
+            "Literary Criticism",
+            "English Language Teaching",
+            "Literature and Gender",
+            "Information Technology"
+          ],
+          "source": "https://iulonline.in/master-of-arts-english"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Contemporary Literary Theories",
+            "Indian Writing in English",
+            "American Literature",
+            "Human Resource Development"
+          ],
+          "source": "https://iulonline.in/master-of-arts-english"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Literatures and Films",
+            "New Literature in English",
+            "Feminist Literary Theory and Criticism",
+            "Literatures in English Translation",
+            "Managerial Effectiveness & Development"
+          ],
+          "source": "https://iulonline.in/master-of-arts-english"
+        }
+      ]
+    },
+    {
+      "name": "Economics",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://iulonline.in/master-of-arts-economics",
+      "debOnline": true,
+      "debRow": "row 11298, 2026-27 July Online(OL) Integral University, MASTER OF ARTS (ECONOMICS); 2025-26 Online(OL) row 5951",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Microeconomics",
+            "International Economics",
+            "Monetary Economics",
+            "Concept of Applied Statistics",
+            "Communication Skills"
+          ],
+          "source": "https://iulonline.in/master-of-arts-economics"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Macroeconomics",
+            "Labour Economics",
+            "Computer Application in Economics",
+            "Indian Economy",
+            "Information Technology"
+          ],
+          "source": "https://iulonline.in/master-of-arts-economics"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Public Finance",
+            "Development Economics",
+            "Economics of Education and Health",
+            "Population Theory and Demographic Analysis",
+            "Human Resource Development"
+          ],
+          "source": "https://iulonline.in/master-of-arts-economics"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Theories of Economic Growth",
+            "Quantitative Methods for Economics",
+            "Industrial Economics",
+            "Economics of Infrastructure",
+            "Managerial Effectiveness & Development"
+          ],
+          "source": "https://iulonline.in/master-of-arts-economics"
+        }
+      ]
+    },
+    {
+      "name": "History",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://iulonline.in/master-of-arts-history",
+      "debOnline": true,
+      "debRow": "row 11300, 2026-27 July Online(OL) Integral University, MASTER OF ARTS (HISTORY); 2025-26 Online(OL) row 8060",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Ancient India",
+            "Delhi Sultanate (1206-1526)",
+            "National Movement (1885-1919)",
+            "Modern World-I",
+            "Communication Skills"
+          ],
+          "source": "https://iulonline.in/master-of-arts-history"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "National Movement (1920-1947)",
+            "Modern World-II",
+            "Gupta Empire: Golden Age of Ancient India",
+            "Economic History of India (1550-1750)",
+            "Information Technology"
+          ],
+          "source": "https://iulonline.in/master-of-arts-history"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "The Later Mughals (18th Century India)",
+            "Rise and Growth of Sufism in Islamic Societies",
+            "Women in Modern India",
+            "Modern Asia (1919-1991)",
+            "Human Resource Development"
+          ],
+          "source": "https://iulonline.in/master-of-arts-history"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Contemporary History of India (1947-2000)",
+            "Development of Art and Architecture in Ancient India",
+            "Modern India Political Thought & Prominent Thinkers",
+            "Communalism in South Asia (1947-2000)",
+            "Managerial Effectiveness & Development"
+          ],
+          "source": "https://iulonline.in/master-of-arts-history"
+        }
+      ]
+    },
+    {
+      "name": "Political Science",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://iulonline.in/master-of-arts-political-science",
+      "debOnline": true,
+      "debRow": "row 11301, 2026-27 July Online(OL) Integral University, MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 Online(OL) row 7135",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Comparative Politics",
+            "International Relations: Theories & Concepts",
+            "Western Political Thought - I",
+            "Introduction to Political Theory",
+            "Communication Skills"
+          ],
+          "source": "https://iulonline.in/master-of-arts-political-science"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Global Politics",
+            "Western Political Thought - II",
+            "Indian Administration",
+            "Making and Understanding of Constitution of India",
+            "Information Technology"
+          ],
+          "source": "https://iulonline.in/master-of-arts-political-science"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Indian Political Thought",
+            "Contemporary Issues in Indian Politics",
+            "International Organization",
+            "Modern Political Systems",
+            "Human Resource Development"
+          ],
+          "source": "https://iulonline.in/master-of-arts-political-science"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "India's Foreign Policy",
+            "Public Policy in India",
+            "Electoral Politics in India",
+            "Regional Politics in West Asia",
+            "Managerial Effectiveness & Development"
+          ],
+          "source": "https://iulonline.in/master-of-arts-political-science"
+        }
+      ]
+    },
+    {
+      "name": "Sociology",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://iulonline.in/master-of-arts-sociology",
+      "debOnline": true,
+      "debRow": "row 11302, 2026-27 July Online(OL) Integral University, MASTER OF ARTS (SOCIOLOGY); 2025-26 Online(OL) row 4071",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Sociological Theories-I",
+            "Sociology of India-I",
+            "Research Methodology",
+            "Religion and Society",
+            "Communication Skills"
+          ],
+          "source": "https://iulonline.in/master-of-arts-sociology"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Sociology of India-II",
+            "Sociological Theories-II",
+            "Modern Sociological Thinkers",
+            "Social Movements in India",
+            "Information Technology"
+          ],
+          "source": "https://iulonline.in/master-of-arts-sociology"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Social Problems in India-I",
+            "Indian Sociological Thinkers",
+            "Gender and Society",
+            "Sociology of Development-II",
+            "Human Resource Development"
+          ],
+          "source": "https://iulonline.in/master-of-arts-sociology"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Social Problems in India-II",
+            "Urban Sociology",
+            "Rural Sociology",
+            "Crime and Society",
+            "Managerial Effectiveness & Development"
+          ],
+          "source": "https://iulonline.in/master-of-arts-sociology"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "items": [
+      "Live interactive sessions",
+      "Recorded video resources",
+      "Student portal and learning management platform"
+    ],
+    "source": "https://iulonline.in/master-of-arts-english"
+  },
+  "examMode": {
+    "value": "Examinations will be conducted through the online mode",
+    "source": "https://iulonline.in/master-of-arts-english"
+  },
+  "support": {
+    "items": [
+      "Career counselling and placement guidance",
+      "Employment-readiness webinars and career counselling from the start of the final semester"
+    ],
+    "source": "https://iulonline.in/master-of-arts-english"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked today; lib/data.ts:3170 shows 'A+'."
+  },
+  "notes": [
+    "The university publishes its own all-in total, ₹35,500, on the MA listing and the History, Political Science and Sociology pages; the English and Economics pages print only the ₹9,000 semester fee. Copy ₹35,500 as the total; never multiply the semester fee.",
+    "Course titles normalised from upper case; spelling errors on the page ('INDISTRIAL', 'TRASLATION') corrected in this record."
+  ]
+}

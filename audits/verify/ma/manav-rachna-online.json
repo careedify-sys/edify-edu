@@ -1,0 +1,116 @@
+{
+  "id": "manav-rachna-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "offersOnlineMa": true,
+  "pageUrl": "https://manavrachnaonline.com/online-ma-english/",
+  "otherOfficialUrls": [
+    "https://manavrachna.edu.in/"
+  ],
+  "blocked": [],
+  "fee": {
+    "printed": "Domestic: Per Semester ₹27,000; Per Year ₹50,000; Pay Lumpsum Fee (One Time Payment) ₹98,240. EMI from ₹5,458 per month (18 months). International: $500 per semester; $1,000 per year; $1,900 lumpsum",
+    "perPeriod": "semester",
+    "source": "https://manavrachnaonline.com/online-ma-english/",
+    "accessed": "2026-12-03",
+    "siteNow": "no MA fee: no programDetails MA block (top-level feeMin/feeMax :3270-3271 '60000-200000' are not MA); profile MA block has no fee",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": "2 years (4 semesters)",
+    "max": null,
+    "source": "https://manavrachnaonline.com/online-ma-english/"
+  },
+  "eligibility": {
+    "value": "Indian students: Bachelor's degree (preferably in English or related disciplines) from a recognized university. International: equivalent Bachelor's plus AIU equivalence certificate",
+    "source": "https://manavrachnaonline.com/online-ma-english/",
+    "siteNow": "profile `:519` \"Bachelor's degree (preferably English or related disciplines) from a recognised university.\"",
+    "verdict": "MATCH"
+  },
+  "subjects": [
+    {
+      "name": "English",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://manavrachnaonline.com/online-ma-english/",
+      "debOnline": true,
+      "debRow": "row 12372, 2026-27 July Online(OL) ManavRachna International Institute of Research & Studies, MASTER OF ARTS (ENGLISH); 2025-26 Online(OL) row 2868",
+      "syllabus": [
+        {
+          "semester": null,
+          "subjects": [
+            "English Literature: From Chaucer to Marvell",
+            "Shakespearean Drama",
+            "English Novel",
+            "English Literature down the Ages",
+            "Postcolonial Literature",
+            "Literary Theory",
+            "Research Methodology",
+            "South Asian Literature in English",
+            "Translation Studies",
+            "Cultural Studies",
+            "Indian English Poetry",
+            "Dissertation and Seminar (optional route, 12 credits)",
+            "Eighteenth Century Literature",
+            "English Romantic Poetry",
+            "American Literature II",
+            "Modern Critical Theory",
+            "World Literature",
+            "Victorian Novel",
+            "Electives incl. Continental Literature, Literature and Society, Language and Linguistics, Classical Western Theatre, Dalit Writing, Oral History, Gender and Literary Adaptations"
+          ],
+          "source": "https://manavrachnaonline.com/online-ma-english/ (page tabs Semester 1-4 do not render a semester-to-course mapping in text; course list recorded unmapped)"
+        }
+      ]
+    },
+    {
+      "name": "Economics",
+      "onPortal": false,
+      "onOurSite": false,
+      "source": null,
+      "debOnline": true,
+      "debRow": "row 12371, 2026-27 July Online(OL) ManavRachna International Institute of Research & Studies, MASTER OF ARTS (ECONOMICS); 2025-26 Online(OL) row 1100",
+      "syllabus": []
+    },
+    {
+      "name": "Media and Communication",
+      "onPortal": false,
+      "onOurSite": false,
+      "source": null,
+      "debOnline": true,
+      "debRow": "row 13500, 2026-27 July Online(OL) ManavRachna International Institute of Research & Studies, MASTER OF ARTS (MEDIA AND COMMUNICATION); no 2025-26 online row",
+      "syllabus": []
+    }
+  ],
+  "learning": {
+    "items": [
+      "Live lectures on Saturday and Sunday",
+      "Recorded lectures",
+      "24/7 LMS access with e-resources and discussion forums",
+      "Faculty mentorship"
+    ],
+    "source": "https://manavrachnaonline.com/online-ma-english/"
+  },
+  "examMode": {
+    "value": "Online technology-enabled proctored exams; 30% internal (assignments), 70% end-term",
+    "source": "https://manavrachnaonline.com/online-ma-english/"
+  },
+  "support": {
+    "items": [
+      "Resume preparation, interview preparation, placement assistance",
+      "Virtual and offline placement drives"
+    ],
+    "source": "https://manavrachnaonline.com/online-ma-english/"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in today; portal says MRIIRS holds NAAC A++; lib/data.ts:3264 shows 'A++'."
+  },
+  "notes": [
+    "MAJOR: note only. The three domestic figures do not reconcile with each other (a year is cheaper than two semesters; the lumpsum is higher than two years); recorded exactly as printed, not summed or corrected.",
+    "The degree-awarding body in DEB is ManavRachna International Institute of Research & Studies (MRIIRS), Haryana, a deemed university.",
+    "The 'Overview & Structure' block wrongly describes 'Master of Administration ... Business Administration'; a page template error, ignored.",
+    "Page names KPMG, EY, Infosys as associations; employer names not recorded per brief."
+  ]
+}

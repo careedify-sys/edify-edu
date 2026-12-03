@@ -1,0 +1,234 @@
+{
+  "id": "guru-ghasidas-vishwavidyalaya-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://www.ggu.ac.in/cdoe-programs",
+  "otherOfficialUrls": [
+    "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf",
+    "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MA-POLITICAL-SCIENCE.pdf",
+    "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-M.A._in_JMC.pdf",
+    "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MAHistory.pdf",
+    "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-ECONOMICS.pdf"
+  ],
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "403 (per brief); not fetched"
+    }
+  ],
+  "fee": {
+    "printed": "Total Tuition Fees ₹55200.00 per MA subject (English Literature, JMC, History, Economics); Political Science printed as ₹55200.01. Semester fees on the web page: 16700 / 12500 / 13500 / 12500. Brochure July 2025: I Semester 15700 + 1000 Reg., then 12500 / 13500 / 12500, TOTAL (in Rs) 55,200",
+    "perPeriod": "total",
+    "source": "https://www.ggu.ac.in/cdoe-programs ; https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:3630-3631 feeMin 60000 / feeMax 200000 (university-wide, not an MA fee); no MA fee anywhere",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "Four Semester (2 Years) (printed under 'Minimum Duration')",
+    "max": null,
+    "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf"
+  },
+  "eligibility": {
+    "value": "MA English Literature: B.A. (Hons)/B.A. (10+2+3) with minimum 50% aggregate or equivalent, English as one subject. MA JMC, Economics, History, Political Science: any graduate (10+2+3 or 10+2+4) with minimum 50% aggregate or equivalent. No upper age limit; SC/ST/PWD admitted on a pass regardless of percentage",
+    "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf",
+    "siteNow": "lib/data.ts:3633 'Graduation with 50% marks from recognized university' (university-wide line)",
+    "verdict": "MATCH (50% floor) but English Literature's English-as-a-subject rule is missing"
+  },
+  "subjects": [
+    {
+      "name": "English Literature",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://www.ggu.ac.in/cdoe-programs",
+      "debOnline": true,
+      "debRow": "row 1, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH LITERATURE); 2025-26 row 4447",
+      "syllabus": null,
+      "syllabusNote": "No syllabus PDF linked for MA English Literature on the CDOE page (only a coordinator PDF). NOT PUBLISHED (decision: drop the line)"
+    },
+    {
+      "name": "Journalism & Mass Communication",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://www.ggu.ac.in/cdoe-programs",
+      "debOnline": true,
+      "debRow": "row 9905, 2026-27 July Online(OL) MASTER OF ARTS (JOURNALISM & MASS COMMUNICATION); 2025-26 row 862",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "History of Journalism",
+            "Theories of Mass Communication",
+            "Media Writing",
+            "Print Media I (Reporting)",
+            "Print Media II (Editing)"
+          ],
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-M.A._in_JMC.pdf"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Media Laws & Ethics",
+            "Mass Communication Research",
+            "Radio Communication",
+            "TV Communication",
+            "Internet Journalism"
+          ],
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-M.A._in_JMC.pdf"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Advertising & Public Relations",
+            "Internship",
+            "Core electives (any 2): Women, Children and Media; Human Rights & Media; Film Studies; Folk Media & Community Media",
+            "CBCT (any one): Citizen Journalism; Visual Communication and Photography"
+          ],
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-M.A._in_JMC.pdf"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Development Communication",
+            "Global Communication",
+            "Dissertation",
+            "Core electives (any 2): Community Radio; Documentary Production; Corporate Communication"
+          ],
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-M.A._in_JMC.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Economics",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://www.ggu.ac.in/cdoe-programs",
+      "debOnline": true,
+      "debRow": "row 9903, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS); 2025-26 row 609",
+      "syllabus": null,
+      "syllabusNote": "Syllabus PDF is a scanned image with no text layer; not transcribed (decision: drop the line)"
+    },
+    {
+      "name": "History",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://www.ggu.ac.in/cdoe-programs",
+      "debOnline": true,
+      "debRow": "row 9904, 2026-27 July Online(OL) MASTER OF ARTS (HISTORY); 2025-26 row 1284",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "History: Its Theory & Application",
+            "Constitutional History of India (1773-1947 AD)",
+            "Rise & Growth of Nationalism in India",
+            "Modern History of Chhattisgarh",
+            "Open elective: Religious Beliefs & Thought in India"
+          ],
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MAHistory.pdf"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Contemporary India (1950-1991 AD)",
+            "Contemporary World (1945-2003 AD)",
+            "Social Formation & Movements in India",
+            "DSE-1 (one of): Historiography in Ancient / Medieval / Modern India"
+          ],
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MAHistory.pdf"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "DSE (one group A/B/C): Political Thoughts & Thinkers; Social & Cultural History; Economic History (Ancient / Medieval / Modern India)",
+            "Basics of Research Methodology in History"
+          ],
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MAHistory.pdf"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "DSE-5 (one of): Major Regional Powers of Ancient India; Major Regional Powers of Medieval India; History of Maratha Power",
+            "Dissertation & Viva-Voce"
+          ],
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MAHistory.pdf"
+        }
+      ]
+    },
+    {
+      "name": "Political Science",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://www.ggu.ac.in/cdoe-programs",
+      "debOnline": true,
+      "debRow": "row 9902, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 row 863",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Political Theory: Concepts and Debates",
+            "Comparative Politics: Concepts and Models",
+            "International Relations: Theory and Major Concepts",
+            "Theory of Public Administration: Concepts and Issues",
+            "Indian Constitution: Theory and Practice"
+          ],
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MA-POLITICAL-SCIENCE.pdf"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Contemporary Political Theory",
+            "Comparative Political Processes",
+            "Government and Politics of States in India",
+            "Two discipline-specific electives"
+          ],
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MA-POLITICAL-SCIENCE.pdf"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Applied Social Science: Research Method in Social Sciences",
+            "Two discipline-specific electives",
+            "Open elective"
+          ],
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MA-POLITICAL-SCIENCE.pdf"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Two discipline-specific electives",
+            "Dissertation",
+            "Seminar/Viva-Voce based on dissertation"
+          ],
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MA-POLITICAL-SCIENCE.pdf"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "items": [
+      "Programmes delivered through the SWAYAM platform"
+    ],
+    "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf"
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": [],
+    "source": null
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in today. The university's own brochure prints NAAC A++; site shows A++ at lib/data.ts:3623. Out of MA scope; carried unchanged."
+  },
+  "notes": [
+    "Our site lists 'MA' in programs (lib/data.ts:3639) but has no MA programDetails block and no profile file, so subjects, fee, duration and eligibility for MA are all missing.",
+    "The syllabus PDFs are campus (department) syllabi from 2018-19 and 2021-22 that the CDOE page links for its online MA. Recorded as linked; not proof the online cohort runs every elective.",
+    "Brochure is for the July 2025 admission cycle (session 2025-26); the web page carries the same 55,200 total.",
+    "The placeholder-cluster ranges (48K-117K, 58K-130K, 39K-97K) do not apply: no MA block exists for this university."
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "id": "ignou-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+  "otherOfficialUrls": [
+    "https://ignouiop.samarth.edu.in/index.php/site/faq",
+    "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=cbf38dcedb2f969db724665f111b4cbd1a20163e0dc253dd73661b8aa76de0931680",
+    "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=1e0a63178f6ab25fa5930db3cbd81762398a2650c011d8d6ad883e62687941571188",
+    "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=becd4b1ff8c512c794ae977491de6b76ea2dec39e8446990875c5324bb95beda1791",
+    "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=edf53780f12871758bad82cccf253b62eb5c11ef5d3345350cc1fcfb6bb27a161673",
+    "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=51aba24d2679915b78a9057c38d7e5c65bd8e133d63ecdafe091677985afc7b61867",
+    "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=75bf4b96ff2ebb7a6e1c6a74d65de189f081f1f93286099d1dec1763c2fd62661705",
+    "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=c1f1e27a16c873e6c15f6a1c94a38aa0579914321e83e7905d19c9de179a51a31607",
+    "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=baae623797669b8781713b353fa819fd744a9535b2f2e201db240d2214c8e2381672",
+    "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=adefd73f8dd3e43dacef83c0fa6b6a9808e737154b1c95f35b52d0ec10abe4481755",
+    "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=720ee963682a33446795c242e36a43c1071d204487ec5b4e08195c39d360b9061611"
+  ],
+  "blocked": [],
+  "fee": {
+    "printed": "Per year, plus Registration Fee & Development Fee as applicable: English Rs.8200; Hindi Rs.8200; Sanskrit Rs.8000; Journalism and Mass Communication Rs.13500; Journalism and Digital Media ₹10,000; Distance Education Rs.7500; Gandhi and Peace Studies Rs.7500; Rural Development Rs.8000; Sustainability Science Rs.8200 (Indian); Translation Studies Rs 7500",
+    "perPeriod": "year",
+    "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes (each programme-detail page)",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10388 '₹18,000'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "2 Years (every online MA)",
+    "max": null,
+    "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes"
+  },
+  "eligibility": {
+    "value": "English, Hindi, Rural Development: Bachelor's degree or a higher degree from a recognised university. Gandhi and Peace Studies: Bachelor's or higher degree in any discipline. Sanskrit: Bachelor degree in any discipline. Distance Education, Journalism and Digital Media, Sustainability Science: graduate in any discipline. Translation Studies: graduate in any discipline with adequate knowledge of Hindi and English. Journalism and Mass Communication: bachelor's degree in any discipline, plus computer and internet access and basic word-processing skills",
+    "source": "programme-detail pages listed in otherOfficialUrls",
+    "siteNow": "lib/data.ts:10327 'Bachelor's degree of minimum 3 years with at least 50% marks (45% for reserved category)' (top-level, MBAOL rule); MA block has none; data/university-profiles/ignou-online.json:342 MA English only",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {
+      "name": "English (MEGOL)",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=cbf38dcedb2f969db724665f111b4cbd1a20163e0dc253dd73661b8aa76de0931680",
+      "debOnline": true,
+      "debRow": "row 13875, 2026-27 July Online(OL) Master of Arts(English); 2025-26 row 3544",
+      "syllabus": [
+        {
+          "year": 1,
+          "subjects": [
+            "MEG-1 British Poetry",
+            "MEG-2 British Drama",
+            "MEG-3 British Novel",
+            "MEG-5 Literary Criticism and Theory"
+          ],
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=cbf38dcedb2f969db724665f111b4cbd1a20163e0dc253dd73661b8aa76de0931680"
+        },
+        {
+          "year": 2,
+          "subjects": [
+            "MEG-6 American Literature",
+            "MEG-7 Indian English Literature",
+            "MEG-14 Contemporary Indian Literature in English Translation",
+            "MEG-15 Comparative Literature: Theory and Practice"
+          ],
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=cbf38dcedb2f969db724665f111b4cbd1a20163e0dc253dd73661b8aa76de0931680"
+        }
+      ]
+    },
+    {
+      "name": "Hindi (MHDOL)",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=1e0a63178f6ab25fa5930db3cbd81762398a2650c011d8d6ad883e62687941571188",
+      "debOnline": true,
+      "debRow": "row 13966, 2026-27 July Online(OL) MASTER OF ARTS (HINDI); 2025-26 row 2850",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "आधुनिक हिन्दी कविता",
+            "उपन्यास एवं कहानी"
+          ],
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=1e0a63178f6ab25fa5930db3cbd81762398a2650c011d8d6ad883e62687941571188"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "नाटक और अन्य गद्य विधाएँ",
+            "हिन्दी भाषा और साहित्य का इतिहास"
+          ],
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=1e0a63178f6ab25fa5930db3cbd81762398a2650c011d8d6ad883e62687941571188"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "आदिकालीन एवं मध्यकालीन हिन्दी काव्य",
+            "साहित्य सिद्धान्त और समालोचना",
+            "भाषा विज्ञान और हिन्दी भाषा"
+          ],
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=1e0a63178f6ab25fa5930db3cbd81762398a2650c011d8d6ad883e62687941571188"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "उपन्यास : स्वरूप और विकास",
+            "हिन्दी उपन्यास -1 (प्रेमचंद विशेष)",
+            "हिन्दी उपन्यास -2",
+            "भारतीय उपन्यास"
+          ],
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=1e0a63178f6ab25fa5930db3cbd81762398a2650c011d8d6ad883e62687941571188"
+        }
+      ]
+    },
+    {
+      "name": "Sanskrit (MSKOL)",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=becd4b1ff8c512c794ae977491de6b76ea2dec39e8446990875c5324bb95beda1791",
+      "debOnline": true,
+      "debRow": "row 13967, 2026-27 July Online(OL) Master of Arts(Sanskrit); 2025-26 row 4448",
+      "syllabus": [
+        {
+          "year": 1,
+          "subjects": [
+            "MSK 001 संस्कृत साहित्य शास्त्र एवं साहित्य",
+            "MSK 002 व्याकरण",
+            "MSK 003 दर्शन : न्याय- वैशेषिक, वेदान्त, सांख्य और मीमांसा",
+            "MSK 005 वैदिक वाङ्मय एवं भारतीय संस्कृति और सभ्यता"
+          ],
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=becd4b1ff8c512c794ae977491de6b76ea2dec39e8446990875c5324bb95beda1791"
+        },
+        {
+          "year": 2,
+          "subjects": [
+            "MSK 004 आधुनिक संस्कृत साहित्य और साहित्य शास्त्र",
+            "MSK 006 भाषा विज्ञान, अनुवाद एवं निबंध लेखन",
+            "MSK 007 साहित्य शास्त्र : काव्यप्रकाश, ध्वन्यालोक और दशरूपक",
+            "MSK 008 संस्कृत साहित्य : गद्य, पद्य एवं नाटक"
+          ],
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=becd4b1ff8c512c794ae977491de6b76ea2dec39e8446990875c5324bb95beda1791"
+        }
+      ]
+    },
+    {
+      "name": "Journalism and Mass Communication (MAJMCOL)",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=edf53780f12871758bad82cccf253b62eb5c11ef5d3345350cc1fcfb6bb27a161673",
+      "debOnline": true,
+      "debRow": "row 13868, 2026-27 July Online(OL) Master of Arts (Journalism and Mass Communication); 2025-26 row 3310",
+      "syllabus": [
+        {
+          "year": 1,
+          "subjects": [
+            "MJM 120 Introduction to Journalism and Mass Communication",
+            "MJM 021 Reporting Techniques",
+            "MJM 022 Writing and Editing for Print Media",
+            "MJM 023 Broadcast and Online Journalism",
+            "MJM 124 Media and Society",
+            "MJM 025 Media Ethics and Laws",
+            "Any two practicals: MJML 220 Print, MJML 221 Audiovisual, MJML 023 Digital Media"
+          ],
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=edf53780f12871758bad82cccf253b62eb5c11ef5d3345350cc1fcfb6bb27a161673"
+        },
+        {
+          "year": 2,
+          "subjects": [
+            "MJM 126 Print Media",
+            "MJM 027 Electronic Media",
+            "MJM 028 Digital Media",
+            "MJM 029 Advertising and Public Relations",
+            "MJM 130 Media and Communication Theories",
+            "MJM 031 Communication Research Methods",
+            "One of: MJML 222 Practical: Research Methodology or MJMT 021 Internship",
+            "One of: MJMP 120 Major Project Work (Dissertation) or MJMP 022 Research Portfolio"
+          ],
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=edf53780f12871758bad82cccf253b62eb5c11ef5d3345350cc1fcfb6bb27a161673"
+        }
+      ]
+    },
+    {
+      "name": "Journalism and Digital Media (MAJDMOL)",
+      "onPortal": true,
+      "onOurSite": false,
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=51aba24d2679915b78a9057c38d7e5c65bd8e133d63ecdafe091677985afc7b61867",
+      "debOnline": true,
+      "debRow": "row 13867, 2026-27 July Online(OL) Master of Arts(Journalism and Digital Media); 2025-26 row 1730",
+      "syllabus": []
+    },
+    {
+      "name": "Distance Education (MADEOL)",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=75bf4b96ff2ebb7a6e1c6a74d65de189f081f1f93286099d1dec1763c2fd62661705",
+      "debOnline": true,
+      "debRow": "row 13866, 2026-27 July Online(OL) Master of Arts(Distance Education ); 2025-26 row 3543",
+      "syllabus": []
+    },
+    {
+      "name": "Gandhi and Peace Studies (MGPSOL)",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=c1f1e27a16c873e6c15f6a1c94a38aa0579914321e83e7905d19c9de179a51a31607",
+      "debOnline": true,
+      "debRow": "row 13965, 2026-27 July Online(OL) Master of Arts (Gandhi and Peace Studies); 2025-26 row 1285",
+      "syllabus": [
+        {
+          "year": 1,
+          "subjects": [
+            "MGP-001 Gandhi: The Man and His Times",
+            "MGP-002 Philosophy of Gandhi",
+            "MGP-003 Gandhi's Social Thought",
+            "MGP-004 Gandhi's Political Thought",
+            "Electives: MGP-006 Gandhi's Economic Thought; MGP-007 Non-Violent Movements after Gandhi; MGP-009 Gandhi in the 21st Century; MGPE-014 Gandhi, Ecology and Sustainable Development"
+          ],
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=c1f1e27a16c873e6c15f6a1c94a38aa0579914321e83e7905d19c9de179a51a31607"
+        },
+        {
+          "year": 2,
+          "subjects": [
+            "MGP-005 Introduction to Peace and Conflict Resolution",
+            "MGPE-008 Gandhian Approach to Peace and Conflict Resolution",
+            "Electives: MGPE-010 Conflict Management, Transformation and Peace Building; MGPE-011 Human Security; MGPE-012 Women and Peace; MGPE-013 Civil Society, Political Regimes and Conflict; MGPE-015 Introduction to Research Methods; MGPE-016 Human Rights: Indian Perspective",
+            "MGPE-017 Project Work"
+          ],
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=c1f1e27a16c873e6c15f6a1c94a38aa0579914321e83e7905d19c9de179a51a31607"
+        }
+      ]
+    },
+    {
+      "name": "Rural Development (MARDOL)",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=baae623797669b8781713b353fa819fd744a9535b2f2e201db240d2214c8e2381672",
+      "debOnline": true,
+      "debRow": "row 13869, 2026-27 July Online(OL) Master of Arts(Rural Development); 2025-26 row 864",
+      "syllabus": []
+    },
+    {
+      "name": "Sustainability Science (MASSOL)",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=adefd73f8dd3e43dacef83c0fa6b6a9808e737154b1c95f35b52d0ec10abe4481755",
+      "debOnline": true,
+      "debRow": "row 13870, 2026-27 July Online(OL) Master of Arts(Sustainability Science); 2025-26 row 611",
+      "syllabus": []
+    },
+    {
+      "name": "Translation Studies (MATSOL)",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=720ee963682a33446795c242e36a43c1071d204487ec5b4e08195c39d360b9061611",
+      "debOnline": true,
+      "debRow": "row 13871, 2026-27 July Online(OL) Master of Arts(Translation Studies); 2025-26 row 4449",
+      "syllabus": [
+        {
+          "year": 1,
+          "subjects": [
+            "MTT 10 Anuvad Sidhhant",
+            "MTT 11 Anuvad : Itihas aur Parampara",
+            "MTT 12 Anuvad aur Bhashavigyan",
+            "MTT 13 Anuvad ke Kshetra",
+            "MTT 14 Anuvad Evam Bhartiya Bhashayen",
+            "MTT 15 Anuvad aur Sahitya",
+            "MTT 16 Anuvad aur Jansanchar",
+            "MTT 17 Koshvigyan, Paribhashik Shabdavali aur Anuvad"
+          ],
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=720ee963682a33446795c242e36a43c1071d204487ec5b4e08195c39d360b9061611"
+        },
+        {
+          "year": 2,
+          "subjects": [
+            "MTT 18 Anuvad Evam Antarsanskritik Adhyayan",
+            "MTT 19 Anuvad ki Rajniti",
+            "MTT 20 Anuvad Prakriya",
+            "MTT 21 Anuvad Prashikshan",
+            "MTT 22 Pariyojana (Pariyojana Karya aur Maukhiki)"
+          ],
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=720ee963682a33446795c242e36a43c1071d204487ec5b4e08195c39d360b9061611"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "items": [
+      "Print material, audio and video",
+      "Counselling sessions and teleconference",
+      "Tutor-marked assignments (university-wide FAQ, not MA-specific)"
+    ],
+    "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+  },
+  "examMode": {
+    "value": "Assignments plus term-end examination for each course (university-wide FAQ); online or centre-based not stated",
+    "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+  },
+  "support": {
+    "items": [],
+    "source": null
+  },
+  "naac": {
+    "value": "A++",
+    "source": "https://naac.gov.in (accredited institutions xlsx as on 14-08-2025, read 2026-11-28)",
+    "note": "cycle 1, CGPA 3.56, declared 08-01-2021 (over 5 years ago, see Q47 in QUESTIONS-FOR-RISHI); site lib/data.ts:10316 'A++'"
+  },
+  "notes": [
+    "Our site lists 23 'specs' at lib/data.ts:10387. They look like split fragments of programme descriptions (Open Learning, Educational Technology, Peace Studies, Conflict Resolution, Media, Communication Industry, Environmental Studies, Human-Environment Systems, Multilingual Communication, etc.). Several are not MA programmes at all: Social Work and Community Development belong to MSWOL, and Rural Management and Development Studies have no online MA. The portal runs 10 online MAs. Decision: replace with the 10 official names.",
+    "Journalism and Digital Media (MAJDMOL) is on the portal and DEB but not on our site.",
+    "Fee: no MA prints ₹18,000. Per-year fees run from Rs.7500 to Rs.13500 per subject, plus registration and development fees as applicable. No total is published, so none is derived. Decision: show the per-year fee per subject.",
+    "Course lists are not published for Distance Education, Journalism and Digital Media, Rural Development or Sustainability Science.",
+    "The MA English page allows exit with a PG Diploma in English after 32 credits.",
+    "The Gandhi and Peace Studies page says the programme is offered through ODL mode, though it sits on the online portal as MGPSOL and DEB lists it Online(OL).",
+    "lib/data.ts:10394 careerOutcome claims validity for government jobs and lectureship; no MA page states this (decision: drop or soften)."
+  ]
+}

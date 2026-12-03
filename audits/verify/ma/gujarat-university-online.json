@@ -1,0 +1,125 @@
+{
+  "id": "gujarat-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English",
+  "otherOfficialUrls": [
+    "https://online.gujaratuniversity.ac.in/"
+  ],
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "403 (per brief); not fetched"
+    }
+  ],
+  "fee": {
+    "printed": "Yearly: Indian ₹6,000; other than Indian ₹52,800. No semester or total figure printed",
+    "perPeriod": "year",
+    "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:4211-4212 feeMin 60000 / feeMax 200000 (university-wide, not MA); profile MA has no fee",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "2 Years (96 credits)",
+    "max": null,
+    "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
+  },
+  "eligibility": {
+    "value": "UG/Bachelor's Degree/UG Honours from any stream from a UGC-recognised university/institution; same for international applicants",
+    "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English",
+    "siteNow": "profile :348 same; lib/data.ts:4214 'Graduation with 50% marks' (university-wide)",
+    "verdict": "MATCH (profile); lib/data.ts 50% line DIFFERS for MA"
+  },
+  "subjects": [
+    {
+      "name": "English",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English",
+      "debOnline": true,
+      "debRow": "row 12327, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 274",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "ENG 401 History of English Literature 1500-1660",
+            "ENG 402 History of English Literature 1660-1798",
+            "ENG 403 Indian Writing in English",
+            "ENG 404 Women's Writing",
+            "ENG 405 Communicative English I",
+            "ENG 406S Seminar"
+          ],
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "ENG 407 History of English Literature 1798-1914",
+            "ENG 408 History of English Literature 1914-2000",
+            "ENG 409 Communicative English II",
+            "ENG 410 EB Indian Literature in English Translation",
+            "ENG 411 EA World Classics in English Translation",
+            "ENG 412S Seminar"
+          ],
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "ENG 501 World Drama",
+            "ENG 502 Research Methodology",
+            "ENG 503 Literary Criticism",
+            "ENG 504 EA Comparative Literature",
+            "ENG 505 EB Communicative English III",
+            "ENG 506S Seminar"
+          ],
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "ENG 507 Special Author",
+            "ENG 508 EB Introduction to Film Studies",
+            "ENG 509 EB Contemporary Theories (1960 Onwards)",
+            "ENG 510 Literature & Performing Fine Arts",
+            "ENG 511 EC Professional Skill",
+            "ENG 512S Seminar"
+          ],
+          "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "items": [
+      "Fully online, English medium",
+      "LMS login and E-Library",
+      "Links to open educational resources (SWAYAM, NPTEL, e-PG Pathshala)"
+    ],
+    "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": [
+      "Student grievance redressal and inquiry form",
+      "Named programme coordinators",
+      "CDOE phone and email"
+    ],
+    "source": "https://online.gujaratuniversity.ac.in/Home/CourseDetails?slug=M.A.%20English"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in today; site shows A+ at lib/data.ts:4204. Out of MA scope; carried unchanged."
+  },
+  "notes": [
+    "Profile examMode (profile :356) says examinations are completely online, sourced to the portal homepage. Neither the MA page nor the homepage states this today (only an 'External Exam Timetable' notice). Decision: drop the line, FIX.",
+    "The ₹6,000 is labelled yearly on the MA page and shown as 'MA-English (₹6,000)' on the homepage card.",
+    "No MA block in lib/data.ts, so the placeholder-cluster ranges do not apply."
+  ]
+}

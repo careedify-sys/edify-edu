@@ -1,0 +1,73 @@
+{
+  "id": "central-university-tamil-nadu-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://www.cutnonline.in/online-ma-english",
+  "otherOfficialUrls": [
+    "https://www.cutnonline.in/online-ma-hindi"
+  ],
+  "blocked": [
+    {"url": "https://www.nirfindia.org", "why": "returns 403 (per brief); not attempted"}
+  ],
+  "fee": {
+    "printed": "Same table on MA English and MA Hindi (Indian fees). Total Fee Rs 56,406. Per semester as printed: Sem I Rs 18,542; Sem II Rs 13,288; Sem III Rs 13,288; Sem IV Rs 11,288; Annual Fee (Year 1) Rs 31,830. Rows: Tuition Rs 11,288 per sem (total 45,152), Admission Rs 4,754 (Sem I), Study Material Rs 2,000 (Sem I-III, total 6,000), Alumni Rs 500 (Sem I). Examination Fee: 'To be announced during the examination registration process'.",
+    "perPeriod": "total",
+    "source": "https://www.cutnonline.in/online-ma-english ; https://www.cutnonline.in/online-ma-hindi",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:11104 'Not published' (MA block)",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "2 Years (PG Diploma exit option after year 1)",
+    "max": null,
+    "source": "https://www.cutnonline.in/online-ma-english"
+  },
+  "eligibility": {
+    "value": "Bachelor's degree from a recognised university; minimum 55% General, 50% OBC/EWS (Non-Creamy Layer), 45% SC/ST/PWD. English: English as major or one of the major subjects. Hindi: Hindi studied as Optional, Elective or Compulsory language; otherwise an Oriental B.A. in Hindi recognised by Central or State Government with at least 50%.",
+    "source": "https://www.cutnonline.in/online-ma-english ; https://www.cutnonline.in/online-ma-hindi",
+    "siteNow": "lib/data.ts:11074 top-level '... at least 50% marks (45% for OBC-NCL and EWS, 40% for SC, ST and PwD)' (MBA rule); MA block :11102 has none; profile data/university-profiles/central-university-tamil-nadu-online.json:167 '55% General, 50% OBC/EWS' (omits SC/ST 45% and subject rules)",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "Hindi", "onPortal": true, "onOurSite": true, "source": "https://www.cutnonline.in/online-ma-hindi",
+     "debOnline": true, "debRow": "row 11602, 2026-27 July Online(OL) MASTERS OF ARTS (HINDI)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["History of Hindi Literature - I (Ancient and Medieval Period)", "Linguistics Structure and history of Hindi language", "Medieval Hindi poetry", "Translation: Theory and Usage", "Hindi Cinema Studies"], "source": "https://www.cutnonline.in/online-ma-hindi"},
+       {"semester": 2, "subjects": ["Functional Hindi", "History of Hindi Literature - II (Modern Period)", "Modern Hindi prose-I (Drama, Essay, Travelogue, Autobiography, Biography)", "Environmental Science"], "source": "https://www.cutnonline.in/online-ma-hindi (page data for the Semester 2 tab)"},
+       {"semester": 3, "subjects": ["Modern Hindi prose-II (Novel and short stories)", "Modern Hindi Poetry", "Indian poetic thought", "Western Poetic thought", "DSE - Indian Literature", "Hindi and computer skills"], "source": "https://www.cutnonline.in/online-ma-hindi (page data for the Semester 3 tab)"},
+       {"semester": 4, "subjects": ["DSE - Romanticism/Text Analysis, Academic Writing and communication", "DSE - Bhakti Literature", "World Literature/Modern Discourses and Hindi Literature", "DSE - Ecological Discourse and Hindi Literature/Hindi Language teaching"], "source": "https://www.cutnonline.in/online-ma-hindi (page data for the Semester 4 tab)"}
+     ]},
+    {"name": "English", "onPortal": true, "onOurSite": true, "source": "https://www.cutnonline.in/online-ma-english",
+     "debOnline": true, "debRow": "row 11604, 2026-27 July Online(OL) MASTERS OF ARTS (ENGLISH)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["American Literature", "British Literature I (From the Old English Period to the Elizabethan Age)", "Indian Literatures in English Translation", "English Language Teaching", "Indian English Literature", "Activity-based Teaching of Literature", "Graphic Narratives"], "source": "https://www.cutnonline.in/online-ma-english"},
+       {"semester": 2, "subjects": ["Literary Criticism", "Research Methodology", "Literature and Translation", "Critical Reading and Academic Writing", "Tools and Techniques for Translation", "Internship/Field Visit/Training", "Open Elective X - OE/GE", "Green Literature"], "source": "https://www.cutnonline.in/online-ma-english (page data for the Semester 2 tab)"},
+       {"semester": 3, "subjects": ["British Literature III", "Theories of Literature", "Postcolonial Studies", "Cultural Studies", "Practicing Theory", "Reporting Skills and Techniques", "DSE Elective X", "DSE Elective Y", "Public Speaking"], "source": "https://www.cutnonline.in/online-ma-english (page data for the Semester 3 tab)"},
+       {"semester": 4, "subjects": ["Research Project", "DSE - Elective X", "DSE - Elective Y", "DSE - Elective Z"], "source": "https://www.cutnonline.in/online-ma-english (page data for the Semester 4 tab)"}
+     ]}
+  ],
+  "learning": {
+    "items": ["Online platform with recorded content, study materials and academic support (FAQ answer)", "CBCS credit system with core and elective courses"],
+    "source": "https://www.cutnonline.in/online-ma-english (FAQPage JSON-LD 'How are classes conducted?')"
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": ["Academic support (FAQ answer, no detail)"],
+    "source": "https://www.cutnonline.in/online-ma-english"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in; the MA page self-reports NAAC A+ and an uncategorised 'Ranked 83rd in NIRF' (not recorded); our site A+ at lib/data.ts:11064."
+  },
+  "notes": [
+    "Both subjects on our site (Hindi, English) match the portal and DEB 2026-27 Online(OL).",
+    "The university publishes its own total Rs 56,406; copy it exactly. Exam fee is outside it and 'to be announced'; say so rather than add anything.",
+    "Semester 2-4 course lists come from the page's own embedded data for the semester tabs (the rendered text shows Semester 1 only).",
+    "Not in the placeholder cluster."
+  ]
+}

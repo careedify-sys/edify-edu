@@ -1,0 +1,58 @@
+{
+  "id": "mahatma-jyotiba-phule-rohilkhand-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://mjpru.ac.in/CODEPFeeStructure.aspx",
+  "otherOfficialUrls": [
+    "https://mjpru.ac.in/CODEProgrammsOffered.aspx",
+    "https://mjpru.ac.in/pdf/2025/EligibilityCriteria15092025.pdf",
+    "https://mjpru.ac.in/CODEAbout.aspx",
+    "https://mjpru.ac.in/pdf/2025/DistanceOnlineEducataionAdmissionProcess16092025.pdf"
+  ],
+  "blocked": [
+    {"url": "https://www.nirfindia.org/", "why": "returns HTTP 403 (per brief)"}
+  ],
+  "fee": {
+    "printed": "CDOE fee structure, Distance P.G. Programs table, each of M.A (English), M.A (Hindi), M.A (History), M.A (Economics), M.A (Education), mode 'Online (OL)': Registration Fee 150, Programme Fee 8000, Exam Fee 2000, 'Total Annual Fee' 10000, Degree Fee 1000, Total Seats 60. Page notes: examination fee additional as announced; learning material/technology charges may be separate.",
+    "perPeriod": "year",
+    "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:9890 '₹48K – ₹117K'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {"value": "All P.G. Course 02 Year (04 Semester)", "max": null, "source": "https://mjpru.ac.in/CODEProgrammsOffered.aspx"},
+  "eligibility": {
+    "value": "M.A. (Hindi/English/History): BA or BSc or BCom, minimum 45% marks; SC/ST 5% relaxation, minimum 40%. M.A. Economics and M.A. Education: NOT PUBLISHED in the eligibility PDF (decision: drop the line).",
+    "source": "https://mjpru.ac.in/pdf/2025/EligibilityCriteria15092025.pdf",
+    "siteNow": "lib/data.ts:9870 '50% in graduation' (top-level); profile data/university-profiles/mahatma-jyotiba-phule-rohilkhand-university-online.json:104 'NOT FOUND'",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "English", "onPortal": true, "onOurSite": true, "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx",
+     "debOnline": true, "debRow": "row 6373, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 7960 Online(OL)", "syllabus": []},
+    {"name": "Hindi", "onPortal": true, "onOurSite": false, "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx",
+     "debOnline": true, "debRow": "row 6374, 2026-27 July Online(OL) MASTER OF ARTS (HINDI); 2025-26 row 4873 Online(OL)", "syllabus": []},
+    {"name": "History", "onPortal": true, "onOurSite": true, "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx",
+     "debOnline": true, "debRow": "row 11328, 2026-27 July Online(OL) MASTER OF ARTS (HISTORY); 2025-26 row 9180 Online(OL)", "syllabus": []},
+    {"name": "Economics", "onPortal": true, "onOurSite": true, "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx",
+     "debOnline": true, "debRow": "row 11332, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS); 2025-26 row 8860 Online(OL)", "syllabus": []},
+    {"name": "Education", "onPortal": true, "onOurSite": false, "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx",
+     "debOnline": true, "debRow": "row 11331, 2026-27 July Online(OL) MASTER OF ARTS (EDUCATION); 2025-26 row 8640 Online(OL)", "syllabus": []},
+    {"name": "Political Science", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Sociology", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Psychology", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Public Administration", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []}
+  ],
+  "learning": {"items": ["Study materials, online resources and guidance from faculty", "Study at own pace"], "source": "https://mjpru.ac.in/CODEAbout.aspx"},
+  "examMode": {"value": null, "source": null},
+  "support": {"items": [], "source": null},
+  "naac": {"value": "A++", "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx", "note": "Not re-fetched today. Per audits/naac-audit-2026-11-19.md row 118: r436, U-0525, A++, cycle 3, CGPA 3.6, declared 24-06-2023. Site lib/data.ts:9861 'A++' matches."},
+  "notes": [
+    "TEMPLATED BLOCK: lib/data.ts:9888-9897 lists 7 MA specs and '₹48K – ₹117K'. Backed: English, Economics, History (3 of 7). Political Science, Sociology, Psychology and Public Administration have no online row. Hindi and Education run online but are missing from our specs. Fee range not backed: portal prints Total Annual Fee 10000 per online M.A.",
+    "lib/data/valid-urls.json lists /ma/political-science, /ma/psychology, /ma/public-administration and /ma/sociology for this university: none is offered online. /ma/history is backed.",
+    "The Programs Offered page links per-subject syllabus PDFs without stating mode (one Economics syllabus is labelled ODL). Semester-wise online course lists were not extracted: NOT PUBLISHED as an online-mode list (decision: drop the line).",
+    "Degree fee 1000 is a separate column; do not add it to the annual total. Programme total not printed.",
+    "Exam mode and student support for online programmes: NOT PUBLISHED on the pages read (decision: drop the lines)."
+  ]
+}

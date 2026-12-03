@@ -1,0 +1,76 @@
+{
+  "id": "sri-venkateswara-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://www.svuonline.in/online-ma-english",
+  "otherOfficialUrls": [
+    "https://www.svuonline.in/online-ma-economics"
+  ],
+  "blocked": [
+    {"url": "https://www.nirfindia.org", "why": "returns 403 (per brief); not attempted"}
+  ],
+  "fee": {
+    "printed": "Both MA English and MA Economics: Semester Fee Rs 11,500; Annual Fee Rs 23,000; Total Fee Rs 46,000, labelled 'total Fee is including the exam fees'. MA Economics page also prints Rs 60,000 total for international students and a Rs 1,000 registration fee (Economics page only).",
+    "perPeriod": "total",
+    "source": "https://www.svuonline.in/online-ma-english ; https://www.svuonline.in/online-ma-economics",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10921 'Not published' (MA block)",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "2 years, 4 semesters",
+    "max": null,
+    "source": "https://www.svuonline.in/online-ma-english"
+  },
+  "eligibility": {
+    "value": "English: bachelor's degree of minimum three years from a recognised university or equivalent; any discipline; prior English at UG not required. Economics: same degree rule, and Economics must have been studied at UG; candidates without Economics are not eligible. No minimum percentage printed.",
+    "source": "https://www.svuonline.in/online-ma-english ; https://www.svuonline.in/online-ma-economics",
+    "siteNow": "lib/data.ts:10881 top-level 'Graduation in any discipline'; MA block :10919 has no own eligibility; profile data/university-profiles/sri-venkateswara-university-online.json:185 states both rules",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "English", "onPortal": true, "onOurSite": true, "source": "https://www.svuonline.in/online-ma-english",
+     "debOnline": true, "debRow": "row 12022, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Poetry-I (Chaucer to Browning)", "Drama (Marlowe to Beckett)", "Fiction-I (Fielding to Dickens)", "Prose (Bacon to Woolf)", "Generic Elective-I", "Generic Elective-II", "Human Values and Professional Ethics-I (audit)"], "source": "https://www.svuonline.in/online-ma-english"},
+       {"semester": 2, "subjects": ["Poetry-II (Classical & 20th Century)", "Shakespearean Studies", "Fiction-II (20th Century)", "Literary Masterpieces", "Generic Elective", "Human Values and Professional Ethics-II (audit)"], "source": "https://www.svuonline.in/online-ma-english"},
+       {"semester": 3, "subjects": ["Indian Writings in English-I", "Literary Criticism", "Generic Elective", "Communication, Soft Skills & Etiquette", "Skill-oriented Course", "Open Elective"], "source": "https://www.svuonline.in/online-ma-english"},
+       {"semester": 4, "subjects": ["Indian Writing in English-II", "Literary Criticism & Theory", "Generic Elective", "India & Literary Creativity", "Multidisciplinary Course", "Open Elective"], "source": "https://www.svuonline.in/online-ma-english"}
+     ]},
+    {"name": "Economics", "onPortal": true, "onOurSite": true, "source": "https://www.svuonline.in/online-ma-economics",
+     "debOnline": true, "debRow": "row 12021, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS)",
+     "syllabus": [
+       {"semester": 1, "subjects": ["Micro-Economic Analysis-I", "Macro-Economic Analysis-I", "Public Economics-I", "Mathematical Methods in Economics", "Generic Elective-I", "Generic Elective-II", "Human Values and Professional Ethics-I (audit)"], "source": "https://www.svuonline.in/online-ma-economics"},
+       {"semester": 2, "subjects": ["Micro-Economic Analysis-II", "Macro-Economic Analysis-II", "Federal Finance", "Statistical Methods in Economics", "Generic Elective-I", "Generic Elective-II", "Human Values and Professional Ethics-II (audit)"], "source": "https://www.svuonline.in/online-ma-economics"},
+       {"semester": 3, "subjects": ["Economics of Growth and Development", "Indian Economy", "Communication and Soft Skills", "Generic Elective-I", "Generic Elective-II"], "source": "https://www.svuonline.in/online-ma-economics"},
+       {"semester": 4, "subjects": ["Rural Development", "Financial Institutions and Markets", "Human Resource and Sustainable Development", "Generic Elective-I", "Generic Elective-II"], "source": "https://www.svuonline.in/online-ma-economics"}
+     ]}
+  ],
+  "learning": {
+    "items": [
+      "Economics: LMS on web and mobile; live sessions and recorded content; e-books and e-journals; assignments and continuous assessment",
+      "English: LMS and ICT-based teaching, virtual classrooms; the English page itself says it found no official source for recorded lectures"
+    ],
+    "source": "https://www.svuonline.in/online-ma-economics ; https://www.svuonline.in/online-ma-english"
+  },
+  "examMode": {
+    "value": "Economics: remote-proctored online exams, slot booked by the student. English: end-semester examinations as per university regulations plus internal tests (mode not stated).",
+    "source": "https://www.svuonline.in/online-ma-economics ; https://www.svuonline.in/online-ma-english"
+  },
+  "support": {
+    "items": ["LMS login credentials typically within 48 hours of enrolment (Economics page)", "Academic support for course queries (Economics page)", "CDOE help desk (English page)"],
+    "source": "https://www.svuonline.in/online-ma-economics ; https://www.svuonline.in/online-ma-english"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in; Economics page self-reports NAAC A+; our site A+ at lib/data.ts:10871."
+  },
+  "notes": [
+    "Both subjects on our site (Economics, English) match the portal and both have 2026-27 Online(OL) DEB rows.",
+    "The university publishes its own total Rs 46,000 (including exam fees); copy it exactly. The Rs 1,000 registration fee appears on the Economics page only and is outside that total; do not add it.",
+    "The Economics page carries salary figures sourced from third-party sites and an uncategorised 'NIRF 2024 87th' claim; neither is recorded.",
+    "Not in the placeholder cluster."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "pt-sundarlal-sharma-open-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://www.pssou.ac.in/academic-programs",
+  "otherOfficialUrls": [
+    "https://www.pssou.ac.in/program/OL_MAENG",
+    "https://www.pssou.ac.in/program/OL_MAHIN",
+    "https://www.pssou.ac.in/program/OL_MASAN",
+    "https://www.pssou.ac.in/program/OL_MAEDU",
+    "https://www.pssou.ac.in/program/OL_MAPOL",
+    "https://www.pssou.ac.in/program/OL_MASOC"
+  ],
+  "blocked": [],
+  "fee": {
+    "printed": "Fee (OL) per year, M.A. (Previous) / M.A. (Final): English ₹12,820.00 / ₹13,720.00; Hindi ₹13,600.00 / ₹12,700.00; Sanskrit ₹13,720.00 / ₹12,820.00; Education ₹13,720.00 / ₹12,820.00; Political Science ₹13,720.00 / ₹12,820.00; Sociology ₹29,930.00 / ₹13,720.00",
+    "perPeriod": "year",
+    "source": "https://www.pssou.ac.in/program/OL_MAENG (and the other five OL_ MA pages)",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10550 'Not published'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {"value": "Two yearly parts: M.A. (Previous) and M.A. (Final); admission on yearly basis", "max": null, "source": "https://www.pssou.ac.in/program/OL_MAENG"},
+  "eligibility": {
+    "value": "English and Hindi: Graduate from recognized Board/University in any stream. Education, Political Science, Sanskrit, Sociology: not printed",
+    "source": "https://www.pssou.ac.in/program/OL_MAENG ; https://www.pssou.ac.in/program/OL_MAHIN",
+    "siteNow": "lib/data.ts:10530 \"Bachelor's degree with 50% marks\" (top-level); data/university-profiles/pt-sundarlal-sharma-open-university-online.json:156 English rule",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "English", "onPortal": true, "onOurSite": true, "source": "https://www.pssou.ac.in/program/OL_MAENG", "debOnline": true, "debRow": "row 11577, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH)",
+      "syllabus": [
+        {"year": 1, "subjects": ["From Midd. Plantagenet to Carolino Age (1350-1660 A.D.)", "From Restoration to Midd. Georgian Age (1660-1798 A.D.)", "From Later Georgian to Victorian Age (1798-1914 A.D.)", "The Present Age (1914-2000 A.D.)"], "source": "https://www.pssou.ac.in/program/OL_MAENG"},
+        {"year": 2, "subjects": ["A Study of Fiction", "Literary Theory", "Going Through Shakespeare", "English Language A Study"], "source": "https://www.pssou.ac.in/program/OL_MAENG"}
+      ]},
+    {"name": "Hindi", "onPortal": true, "onOurSite": true, "source": "https://www.pssou.ac.in/program/OL_MAHIN", "debOnline": true, "debRow": "row 11579, 2026-27 July Online(OL) MASTER OF ARTS (HINDI)",
+      "syllabus": [
+        {"year": 1, "subjects": ["Aadi Avam Madhyakalin Kavya", "Adhunik Kavya", "Hindi Sahitya Ka Itihas", "Kavya Shastra Avam Samalochana"], "source": "https://www.pssou.ac.in/program/OL_MAHIN"},
+        {"year": 2, "subjects": ["Natak Avam Kavyetar Gadya", "Katha Sahitya", "Bhasha Vigyan", "Adhunik Hindi Kavita Avam Geet Parampara"], "source": "https://www.pssou.ac.in/program/OL_MAHIN"}
+      ]},
+    {"name": "Sanskrit", "onPortal": true, "onOurSite": true, "source": "https://www.pssou.ac.in/program/OL_MASAN", "debOnline": true, "debRow": "row 11580, 2026-27 July Online(OL) MASTER OF ARTS (SANSKRIT)",
+      "syllabus": [
+        {"year": 1, "subjects": ["Ved Nirukt Evam Vaidik Sahitya", "Pali Prakrit Evam Bhasha Vigyan", "Vyakaran Evam Nibandh", "Bhartiya Darshan"], "source": "https://www.pssou.ac.in/program/OL_MASAN"},
+        {"year": 2, "subjects": ["Kavya", "Sahitya Shastra", "Natak Tatha Natya Shastra", "Bhartiya Samaj Evam Paryavaran"], "source": "https://www.pssou.ac.in/program/OL_MASAN"}
+      ]},
+    {"name": "Education", "onPortal": true, "onOurSite": true, "source": "https://www.pssou.ac.in/program/OL_MAEDU", "debOnline": true, "debRow": "row 11581, 2026-27 July Online(OL) MASTER OF ARTS (EDUCATION)",
+      "syllabus": [
+        {"year": 1, "subjects": ["Philosophical and Social Basis of Education", "Psychological Basis of Education", "Research Methods in Education", "Educational Technology"], "source": "https://www.pssou.ac.in/program/OL_MAEDU"},
+        {"year": 2, "subjects": ["Educational Management", "Guidance and Counseling", "Curriculum Development", "One from group 1: Women Education or Teacher Education"], "source": "https://www.pssou.ac.in/program/OL_MAEDU"}
+      ]},
+    {"name": "Political Science", "onPortal": true, "onOurSite": true, "source": "https://www.pssou.ac.in/program/OL_MAPOL", "debOnline": true, "debRow": "row 13457, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE)",
+      "syllabus": [
+        {"year": 1, "subjects": ["Political Theory", "Indian Political Thought", "Constitution and Politics in India", "International Relations"], "source": "https://www.pssou.ac.in/program/OL_MAPOL"},
+        {"year": 2, "subjects": ["Principles of Developed Politics", "Indian Politics-II", "Comperative Foreign Policy Study with reference to India (as printed)", "Public Policy"], "source": "https://www.pssou.ac.in/program/OL_MAPOL"}
+      ]},
+    {"name": "Sociology", "onPortal": true, "onOurSite": true, "source": "https://www.pssou.ac.in/program/OL_MASOC", "debOnline": true, "debRow": "row 11578, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY)",
+      "syllabus": [
+        {"year": 1, "subjects": ["Basic Elements of Sociology", "Methodology of Social Research", "Indian Social System", "Rural Sociology"], "source": "https://www.pssou.ac.in/program/OL_MASOC"},
+        {"year": 2, "subjects": ["Principles Comteporary Sociology (as printed)", "Sociological Thinker", "Development of Sociology in India", "Criminology"], "source": "https://www.pssou.ac.in/program/OL_MASOC"}
+      ]}
+  ],
+  "learning": {
+    "items": ["Admissions conducted through online mode", "e-SLM (self-learning material) access", "Learner counselling by department faculty"],
+    "source": "https://www.pssou.ac.in/program/OL_MAENG"
+  },
+  "examMode": {"value": "Continuous Assessment through Assignments (TMA), Term End Examination (TEE), Project/Viva-Voce if applicable; online or centre not stated", "source": "https://www.pssou.ac.in/program/OL_MAENG"},
+  "support": {"items": [], "source": null},
+  "naac": {"value": "A+", "source": "https://naac.gov.in (accredited institutions xlsx as on 14-08-2025, read 2026-11-28)", "note": "cycle 1, CGPA 3.28, declared 21-04-2023; site lib/data.ts:10520 'A+' MATCH"},
+  "notes": [
+    "OL_ pages carry an 'Open and Distance Learning' heading and a 'Fee (ODL) ₹0.00' line beside 'Fee (OL)'; only the OL figure is recorded.",
+    "Sociology M.A. (Previous) Fee (OL) ₹29,930.00 is more than double every other MA year; recorded as printed.",
+    "No total fee is published; years are not summed.",
+    "Eligibility for Education, Political Science, Sanskrit, Sociology is blank on the page (NOT PUBLISHED, decision: drop the line).",
+    "No 2025-26 online MA DEB rows; online MA rows start 2026-27 July.",
+    "Paper credits print as 0 and e-SLM/syllabus links read 'Not Available'; paper titles only recorded (Hindi and Sanskrit titles are printed in Latin script on the page)."
+  ]
+}

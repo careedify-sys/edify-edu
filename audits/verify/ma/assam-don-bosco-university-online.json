@@ -1,0 +1,131 @@
+{
+  "id": "assam-don-bosco-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa",
+  "otherOfficialUrls": [
+    "https://dbuniversity.ac.in/dbucdoe/"
+  ],
+  "blocked": [
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "403 (per brief); not fetched"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "perPeriod": null,
+    "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:5938-5939 feeMin/feeMax 96000 (MBA-level, not MA)",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": "2-year postgraduate programme, 4 semesters",
+    "max": null,
+    "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
+  },
+  "eligibility": {
+    "value": "Indian students: \"A Bachelor's degree or equivalent qualification from a recognized university or institution.\" International: bachelor's in any stream or 15 years of education",
+    "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa",
+    "siteNow": "profile :289 'Bachelor's Degree from a recognized university'; lib/data.ts:5942 'A graduate in any stream from a recognised university (no minimum percentage published)'",
+    "verdict": "MATCH"
+  },
+  "subjects": [
+    {
+      "name": "Public Administration",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa",
+      "debOnline": true,
+      "debRow": "row 11564, 2026-27 July Online(OL) MASTER OF ARTS (PUBLIC ADMINISTRATION); no 2025-26 online row",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "State and its Elements",
+            "Introduction to Public Administration",
+            "Comparative and Development Administration",
+            "Public Policy",
+            "Elective I: Engaged Policy and Governance",
+            "Elective II: Policy Formulation - Structures and Processes"
+          ],
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Administrative Theory and Principles",
+            "Indian Administration",
+            "Public Personnel Administration",
+            "Research Methodology",
+            "Elective I: Policy Implementation",
+            "Elective II: Organizational Behaviour",
+            "Internship"
+          ],
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Budget and Financial Administration in India",
+            "Social Welfare Administration",
+            "Environmental Governance",
+            "Citizens and Administration",
+            "Elective I: Policy Analysis",
+            "Dissertation - Phase I",
+            "Data Management and Visualization",
+            "Innovation in Governance",
+            "Service Learning (Community Engagement)"
+          ],
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Decentralization and Local Governance",
+            "E-Governance",
+            "Elective I: Policy Implementation (PP)",
+            "Tribal Development Policy in North East India",
+            "Dissertation - Phase II",
+            "Service-Learning Project"
+          ],
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "items": [
+      "Online LMS",
+      "Live and recorded lectures",
+      "Digital study material, assignments and quizzes",
+      "Case studies, projects, discussion forums, faculty guidance"
+    ],
+    "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
+  },
+  "examMode": {
+    "value": "Online examinations through the LMS at a slot of the student's choosing, with live video proctoring, facial recognition and AI-based monitoring",
+    "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
+  },
+  "support": {
+    "items": [
+      "Academic guidance and faculty support",
+      "LMS technical assistance and student helpdesk",
+      "Examination and administrative support"
+    ],
+    "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in today; site shows A at lib/data.ts:5931. Out of MA scope; carried unchanged."
+  },
+  "notes": [
+    "Fee is behind a 'Get Fee Details' form; no rupee figure in the page HTML. Scholarship percentages printed; not recorded. Decision: fee NOT PUBLISHED, show none for MA.",
+    "Page header says 'Admissions Open 2026'; the CDOE homepage says 2027. Recorded only.",
+    "Profile examMode (profile :297) says NOT FOUND on the MA page; today the page states online proctored exams. FIX.",
+    "No MA block in lib/data.ts, so the placeholder-cluster ranges do not apply."
+  ]
+}

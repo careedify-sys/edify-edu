@@ -1,0 +1,62 @@
+{
+  "id": "meenakshi-academy-higher-education-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://online.maher.ac.in/",
+  "otherOfficialUrls": [
+    "https://drive.google.com/file/d/1XHKp-5r6-FZ2BKQjGFFxGnEaoEaYrUYP/view?usp=drive_link",
+    "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf",
+    "https://online.maher.ac.in/courses-page/master-of-arts-english-semester-ii/",
+    "https://online.maher.ac.in/courses-page/master-of-arts-english-semester-iii/",
+    "https://online.maher.ac.in/courses-page/master-of-arts-english-semester-iv/"
+  ],
+  "blocked": [
+    {"url": "https://www.nirfindia.org/", "why": "returns HTTP 403 (per brief)"}
+  ],
+  "fee": {
+    "printed": "Registrar circular MAHER/REG/390/2026 dated 13.08.2026, AY 2026-2027: MA (English) 'Program Fee per annum' Rs.12,000/- (Twelve Thousand). Annual fee inclusive of Tuition Fee, Examination Fee and Degree/Provisional Certificate Fee. (Circular linked as 'Fee Structure' from online.maher.ac.in, hosted on Google Drive.)",
+    "perPeriod": "year",
+    "source": "https://drive.google.com/file/d/1XHKp-5r6-FZ2BKQjGFFxGnEaoEaYrUYP/view?usp=drive_link",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10056 '₹48K – ₹117K'",
+    "verdict": "DIFFERS"
+  },
+  "duration": {"value": "Normal Duration 2 years (4 semesters)", "max": "4 years", "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf"},
+  "eligibility": {
+    "value": "BA English or any degree from a recognised University/Institution with minimum 50% in English language (as Foundation Course) or as English minor (45% for SC/ST).",
+    "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf",
+    "siteNow": "lib/data.ts:10026 '50% in graduation' (top-level); profile data/university-profiles/meenakshi-academy-higher-education-online.json:152 matches the official rule",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "English", "onPortal": true, "onOurSite": true, "source": "https://online.maher.ac.in/",
+     "debOnline": true, "debRow": "row 6352, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 4522 Online(OL)",
+     "syllabus": [
+       {"semester": 2, "subjects": ["American Literature", "Poetry - II Eighteenth to Nineteenth Century", "Drama-II Restoration to Twentieth Century", "Fiction-II Nineteenth to Twentieth Century", "Media Study", "English for Professional Communication"], "source": "https://online.maher.ac.in/courses-page/master-of-arts-english-semester-ii/"},
+       {"semester": 3, "subjects": ["Shakespeare Studies", "English Language and Linguistics", "Literary Criticism and Literary Theory", "Public Relations", "Literature, Analysis, Approaches and Copy Editing", "Essentials of Language and Communication Skills- Advanced"], "source": "https://online.maher.ac.in/courses-page/master-of-arts-english-semester-iii/"},
+       {"semester": 4, "subjects": ["Twentieth Century Poetry", "Writings by and on Women", "Research Methodology and Project Writing", "Project", "Gender and Literature", "Film Studies", "Advanced Soft Skills"], "source": "https://online.maher.ac.in/courses-page/master-of-arts-english-semester-iv/"}
+     ]},
+    {"name": "Political Science", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Sociology", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Psychology", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Economics", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "History", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []},
+    {"name": "Public Administration", "onPortal": false, "onOurSite": true, "source": null, "debOnline": false, "debRow": null, "syllabus": []}
+  ],
+  "learning": {
+    "items": ["Interactive audiovisual learning materials (asynchronous)", "Self-learning textual materials, case studies, OER", "Live interactive sessions (synchronous)", "LMS ('MAHER online learning platform'), UGC four-quadrant approach", "Recorded lectures and interactive forums (portal home page)"],
+    "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf"
+  },
+  "examMode": {"value": "End-semester examinations conducted in a proctored manner; 75% participation in online activities required to sit the end-term exam; ESE 75 marks", "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf"},
+  "support": {"items": ["Technical help, academic advising, support team (as listed on the portal home page)"], "source": "https://online.maher.ac.in/"},
+  "naac": {"value": "A+", "source": "https://www.naac.gov.in/images/docs/ACCREDITATION_STATUS/Institutions_accredited_by_NAAC_having_valid_accreditation-as_on_14082025_1.xlsx", "note": "Not re-fetched today. Per audits/naac-audit-2026-11-19.md row 120: r385, U-0465, A+, cycle 2, CGPA 3.5, declared 23-11-2023. Site lib/data.ts:10017 'A+' matches."},
+  "notes": [
+    "TEMPLATED BLOCK: lib/data.ts:10054-10063 lists 7 MA specs and '₹48K – ₹117K'. Only English is backed (portal + DEB). The other 6 subjects are not offered online. Fee range not backed: Rs.12,000/- per annum (AY 2026-27).",
+    "lib/data/valid-urls.json lists /universities/meenakshi-academy-higher-education-online/ma/sociology: not offered online.",
+    "Programme structure: 92 credits (16 core incl. project, 4 electives, 2 extra-disciplinary, 4 soft-skill, 1 internship) per the PG regulation PDF.",
+    "Semester I course list: NOT PUBLISHED (the guessed semester-i URL returns the Semester II list; decision: drop the line).",
+    "Portal course cards show 'Free' per semester listing; that is the LMS course card, not the programme fee. Use the registrar circular.",
+    "Programme total not printed; do not double the per-annum figure."
+  ]
+}

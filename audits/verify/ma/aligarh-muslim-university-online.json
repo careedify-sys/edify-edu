@@ -1,0 +1,130 @@
+{
+  "id": "aligarh-muslim-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": null,
+  "otherOfficialUrls": [
+    "https://amu.ac.in/amucentres/amu-murshidabad-centre/regional-centre-of-centre-for-distance-and-online-education"
+  ],
+  "blocked": [
+    {
+      "url": "https://amuonline.ac.in/",
+      "why": "HTTP 500 Server Error on 2026-12-03 (also /programs, /courses)"
+    },
+    {
+      "url": "https://cdeamu.ac.in/",
+      "why": "DNS lookup failed (EAI_AGAIN / no connection) on 2026-12-03"
+    },
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "403 (per brief); not fetched"
+    }
+  ],
+  "fee": {
+    "printed": null,
+    "perPeriod": null,
+    "source": null,
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:4141-4142 feeMin 60000 / feeMax 200000 (university-wide, not MA)",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": null,
+    "max": null,
+    "source": null
+  },
+  "eligibility": {
+    "value": null,
+    "source": null,
+    "siteNow": "lib/data.ts:4144 'Graduation with 50% marks from recognized university' (university-wide)",
+    "verdict": "NOT PUBLISHED"
+  },
+  "subjects": [
+    {
+      "name": "Economics",
+      "onPortal": null,
+      "onOurSite": false,
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "debOnline": true,
+      "debRow": "row 11271, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS); 2025-26 row 3481",
+      "syllabus": null
+    },
+    {
+      "name": "History",
+      "onPortal": null,
+      "onOurSite": false,
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "debOnline": true,
+      "debRow": "row 11272, 2026-27 July Online(OL) MASTER OF ARTS (HISTORY); 2025-26 row 1667",
+      "syllabus": null
+    },
+    {
+      "name": "Political Science",
+      "onPortal": null,
+      "onOurSite": false,
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "debOnline": true,
+      "debRow": "row 11273, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 row 2134",
+      "syllabus": null
+    },
+    {
+      "name": "English",
+      "onPortal": null,
+      "onOurSite": false,
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "debOnline": true,
+      "debRow": "row 11274, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 3675",
+      "syllabus": null
+    },
+    {
+      "name": "Urdu",
+      "onPortal": null,
+      "onOurSite": false,
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "debOnline": true,
+      "debRow": "row 11275, 2026-27 July Online(OL) MASTER OF ARTS (URDU); 2025-26 row 1668",
+      "syllabus": null
+    },
+    {
+      "name": "Hindi",
+      "onPortal": null,
+      "onOurSite": false,
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "debOnline": true,
+      "debRow": "row 11276, 2026-27 July Online(OL) MASTER OF ARTS (HINDI); 2025-26 row 125",
+      "syllabus": null
+    },
+    {
+      "name": "Public Administration",
+      "onPortal": null,
+      "onOurSite": false,
+      "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+      "debOnline": true,
+      "debRow": "row 13508, 2026-27 July Online(OL) MASTER OF ARTS (PUBLIC ADMINISTRATION) – 02 YEARS; no 2025-26 online row",
+      "syllabus": null
+    }
+  ],
+  "learning": {
+    "items": [],
+    "source": null
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": [],
+    "source": null
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in today; site shows A+ at lib/data.ts:4135. Out of MA scope; carried unchanged."
+  },
+  "notes": [
+    "offersOnlineMa is true on the DEB register alone (seven online MA subjects in 2026-27). The university's online portal could not be read today, so fee, duration, eligibility, syllabus, learning and exam mode are NOT PUBLISHED (decision: drop the lines; add only the DEB-backed subject list).",
+    "Search results carried MA fee figures from aggregators only; none used.",
+    "Re-try amuonline.ac.in in a later pass; it served HTTP 500 rather than a bot block."
+  ]
+}

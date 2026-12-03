@@ -1,0 +1,90 @@
+{
+  "id": "choudhary-charan-singh-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://www.ccsuniversitycdoe.com/online-programs.html",
+  "otherOfficialUrls": [
+    "https://www.ccsuniversitycdoe.com/masters-history-ol.html",
+    "https://www.ccsuniversitycdoe.com/masters-economics-ol.html",
+    "https://www.ccsuniversitycdoe.com/masters-english-ol.html",
+    "https://www.ccsuniversitycdoe.com/masters-in-education-ol.html",
+    "https://www.ccsuniversitycdoe.com/masters-political-science-ol.html",
+    "https://www.ccsuniversitycdoe.com/masters-sociology-ol.html",
+    "https://www.ccsuniversitycdoe.com/faqs.html"
+  ],
+  "blocked": [],
+  "fee": {
+    "printed": "Every online MA: 1st Year Registration ₹ 200/-, Exam Fee ₹ 3,000/-, Course Fee ₹ 11,000/-; 2nd Year Exam Fee ₹ 3,000/-, Course Fee ₹ 11,000/-; Total Fees ₹ 28,200/-",
+    "perPeriod": "total",
+    "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html (identical on the other five MA pages)",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10495 '₹28,200'",
+    "verdict": "MATCH"
+  },
+  "duration": {"value": "2 Years", "max": null, "source": "https://www.ccsuniversitycdoe.com/online-programs.html"},
+  "eligibility": {
+    "value": "History: bachelor's in any faculty with 50% aggregate and History as main subject, OR 45% in the subject concerned, OR a master's with 50%. English: same pattern with English as main subject. Political Science and Sociology: bachelor's in any faculty with 50% aggregate, OR 45% in the subject concerned, OR a master's with 50%. Economics: graduate in Economics or allied disciplines with 50%; also B.A./B.Sc. with Mathematics at UG or 10+2, or B.B.A./B.Com./B.C.A. Education: minimum 50% in B.Ed./B.A.-B.Ed./B.Sc.-B.Ed./B.El.Ed./D.El.Ed. with an undergraduate degree (50% each). 5% relaxation for SC/ST",
+    "source": "the six MA pages in otherOfficialUrls",
+    "siteNow": "lib/data.ts:10433 'Bachelor's or master's degree in any discipline with 45% aggregate (5% relaxation for SC/ST)' (top-level); data/university-profiles/choudhary-charan-singh-university-online.json:330 History only",
+    "verdict": "DIFFERS"
+  },
+  "subjects": [
+    {"name": "History", "onPortal": true, "onOurSite": true, "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html", "debOnline": true, "debRow": "row 13654, 2026-27 July Online(OL) MASTER OF ARTS (HISTORY)",
+      "syllabus": [
+        {"semester": 1, "subjects": ["Historiography: Concepts, Methods, Approaches and Tools", "Research Methodology", "Elective: History of Modern Europe (1789-1919) or History of Indian Cinema", "Elective: Historical Tourism in India or Legendary and Religious sites of Uttar Pradesh", "Research Project"], "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html"},
+        {"semester": 2, "subjects": ["Elective: History of Ancient India (Earliest Times to Post Harappan Settlement) or Ancient Indian Epigraphy and Numismatics", "History of Ancient India (Vedic Age to Mauryan Empire)", "History of Ancient India (Shunga Dynasty to Rajput Era)", "Elective: History of Journalism in India or Socio, Economy and Cultural History and Ancient India", "Research Project"], "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html"},
+        {"semester": 3, "subjects": ["Elective: History of South India (Sangam Age to Vijay Nagar Empire) or Bhakti Movement in India", "History of Medieval India (1206-1526 A.D.)", "History of Medieval India (1526-1707 A.D.)", "Political and Cultural History of Western Uttar Pradesh", "Research Project"], "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html"},
+        {"semester": 4, "subjects": ["Elective: History of Modern India (1707-1885 A.D.) or Economic History of British India (1757-1950 A.D.)", "Elective: History of Modern India (1885-1950 A.D.), Heritage and Tourism, or Vanvasi: Their History and Culture", "Elective: Socio-Cultural History of Modern India (1757-1947) or Women through Ages", "Elective: History of Modern World (1920-1960 A.D.) or Important Personalities of India", "Research Project"], "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html"}
+      ]},
+    {"name": "Economics", "onPortal": true, "onOurSite": true, "source": "https://www.ccsuniversitycdoe.com/masters-economics-ol.html", "debOnline": true, "debRow": "row 13658, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS)",
+      "syllabus": [
+        {"semester": 1, "subjects": ["Micro Economics", "Macro Economics", "Indian Economy", "Elective: Mathematical Economics / Labour Economics / History of Economic Thought", "Industrial Visit", "Minor elective (other faculty): Basic Economics"], "source": "https://www.ccsuniversitycdoe.com/masters-economics-ol.html"},
+        {"semester": 2, "subjects": ["Advance Economic Theory", "Statistical Methods for Economic Analysis", "Development Economics", "Elective: Computer Application in Economics / Indian Economic Thoughts / Economy of Uttar Pradesh", "Summer Internship (4 Weeks)"], "source": "https://www.ccsuniversitycdoe.com/masters-economics-ol.html"},
+        {"semester": 3, "subjects": ["Public Finance", "Research Methodology", "Elective: Economics of Infrastructure / Econometrics / Agricultural Economics", "Elective: Rural Development / Demography / Industrial Economics", "Field Survey"], "source": "https://www.ccsuniversitycdoe.com/masters-economics-ol.html"},
+        {"semester": 4, "subjects": ["International Economics", "Elective: Indian Public Finance / Institutional Economics / Public Policy", "Elective: Economics of Education / Applied Econometrics / Economics of Health", "Elective: Environmental Economics / Gender Economics / Economics of Insurance", "Research Project"], "source": "https://www.ccsuniversitycdoe.com/masters-economics-ol.html"}
+      ]},
+    {"name": "English", "onPortal": true, "onOurSite": true, "source": "https://www.ccsuniversitycdoe.com/masters-english-ol.html", "debOnline": true, "debRow": "row 13655, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH)",
+      "syllabus": [
+        {"semester": 1, "subjects": ["Chaucer to Milton", "Restoration to 1798", "Shakespeare", "Fundamentals of Literary Criticism"], "source": "https://www.ccsuniversitycdoe.com/masters-english-ol.html"},
+        {"semester": 2, "subjects": ["English Linguistics and Phonetics", "Romantic Literature", "Victorian Poetry", "American Literature"], "source": "https://www.ccsuniversitycdoe.com/masters-english-ol.html"},
+        {"semester": 3, "subjects": ["Victorian Fiction and Prose", "Twentieth Century British Poetry", "Twentieth Century British Fiction and Drama", "Research Methodology"], "source": "https://www.ccsuniversitycdoe.com/masters-english-ol.html"},
+        {"semester": 4, "subjects": ["Indian Aesthetics", "Indian Writing in English", "New Literatures in English", "World Literature in Translation or Literary Theories (Application)", "Term Paper (Internal Assessment)"], "source": "https://www.ccsuniversitycdoe.com/masters-english-ol.html"}
+      ]},
+    {"name": "Education", "onPortal": true, "onOurSite": true, "source": "https://www.ccsuniversitycdoe.com/masters-in-education-ol.html", "debOnline": true, "debRow": "row 13657, 2026-27 July Online(OL) MASTER OF ARTS (EDUCATION)",
+      "syllabus": [
+        {"semester": 1, "subjects": ["Philosophical Foundations of Education", "Psychology of Learning and Development", "Sociological Foundations of Education", "History of Indian Education and Economic Issues", "Reading and Review of four Classic Books on Education", "Seminar Presentations on Philosophical and Psycho-social issues of Education"], "source": "https://www.ccsuniversitycdoe.com/masters-in-education-ol.html"},
+        {"semester": 2, "subjects": ["Educational Studies and System", "Fundamental of Research Methodology", "Perspective, Research and Issues in Teacher Education", "Education Technology and ICT", "Business Environment (BBA-205, as printed)", "School Observation (10 days)", "Submission and Presentation of Research Proposal for Dissertation"], "source": "https://www.ccsuniversitycdoe.com/masters-in-education-ol.html"},
+        {"semester": 3, "subjects": ["Research Designs, Statistics and Report Writing", "Testing, Measurement and Evaluation in Education", "Specialisation group: Elementary Education or Secondary and Senior Secondary Education (two papers each)", "Reading and Review of two research papers", "Internship in a Teacher Education Institute (20 days)"], "source": "https://www.ccsuniversitycdoe.com/masters-in-education-ol.html"},
+        {"semester": 4, "subjects": ["Curriculum Development", "Educational Management, Administration and Leadership", "Any two optional: Pre-Service and In-Service Teacher Education; Comparative Education; Guidance and Counselling; Academic Writing; Yoga and Health Education; Self Development and Communication Skills", "Dissertation"], "source": "https://www.ccsuniversitycdoe.com/masters-in-education-ol.html"}
+      ]},
+    {"name": "Political Science", "onPortal": true, "onOurSite": true, "source": "https://www.ccsuniversitycdoe.com/masters-political-science-ol.html", "debOnline": true, "debRow": "row 13656, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE)",
+      "syllabus": [
+        {"semester": 1, "subjects": ["Traditions of Political Thinking", "Comparative Politics", "Indian Political System", "International Relations"], "source": "https://www.ccsuniversitycdoe.com/masters-political-science-ol.html"},
+        {"semester": 2, "subjects": ["Administrative Theory", "Ancient Indian Political Thought", "Contemporary Political Theory", "Research Methodology", "Core elective: Indian Political Economy or Social Science: Bharatiya Vision", "Minor elective (other faculty): Constitution of India or Democracy in India", "Dissertation and Viva-Voce"], "source": "https://www.ccsuniversitycdoe.com/masters-political-science-ol.html"},
+        {"semester": 3, "subjects": ["Western Political Thought", "Indian Administration", "Core elective: Modern Indian Political Thought or Modern Western Political Theory", "Indian Tradition of Political Thinking or Indian Public Governance"], "source": "https://www.ccsuniversitycdoe.com/masters-political-science-ol.html"},
+        {"semester": 4, "subjects": ["State Politics in India", "Foundations of Indian Political Theory", "Political Sociology", "Core elective: Political Leadership in India or Contemporary Political Issues", "Indian Democracy or Local Governance in India", "Dissertation and Viva-Voce"], "source": "https://www.ccsuniversitycdoe.com/masters-political-science-ol.html"}
+      ]},
+    {"name": "Sociology", "onPortal": true, "onOurSite": true, "source": "https://www.ccsuniversitycdoe.com/masters-sociology-ol.html", "debOnline": true, "debRow": "row 13653, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY)",
+      "syllabus": [
+        {"semester": 1, "subjects": ["Sociological Concepts", "Classical Sociological Thinkers", "Methodology of Social Research", "Rural Sociology", "Research Project / Dissertation", "Minor (other department): Social Problems in India"], "source": "https://www.ccsuniversitycdoe.com/masters-sociology-ol.html"},
+        {"semester": 2, "subjects": ["Neo-Classical Theories", "Basic Statistics in Social Research", "Society in India", "Explanation in Social Science", "Research Project / Dissertation", "Minor (other department): Society and Culture in India"], "source": "https://www.ccsuniversitycdoe.com/masters-sociology-ol.html"},
+        {"semester": 3, "subjects": ["Modern Sociological Theories", "Rural Studies", "Social Change: Concepts and Theories", "Core optional: Environmental Sociology or Political Sociology", "Research Project / Dissertation"], "source": "https://www.ccsuniversitycdoe.com/masters-sociology-ol.html"},
+        {"semester": 4, "subjects": ["Social Change in India", "Perspectives on Indian Society", "Classifications in Sociology", "Sociology of Marginalized Groups", "Research Project / Dissertation"], "source": "https://www.ccsuniversitycdoe.com/masters-sociology-ol.html"}
+      ]}
+  ],
+  "learning": {
+    "items": ["Lectures, study materials and assessments delivered through a digital platform", "Mode of Learning: Online"],
+    "source": "https://www.ccsuniversitycdoe.com/online-programs.html"
+  },
+  "examMode": {"value": null, "source": null},
+  "support": {"items": [], "source": null},
+  "naac": {"value": "A++", "source": "https://naac.gov.in (accredited institutions xlsx as on 14-08-2025, read 2026-11-28)", "note": "Chaudhary Charan Singh University, Meerut: cycle 3, CGPA 3.66, declared 10-03-2023; site lib/data.ts:10422 'A++' MATCH"},
+  "notes": [
+    "Profile data/university-profiles/choudhary-charan-singh-university-online.json:330 says History is the only online MA; the CDOE site now lists six online MAs, all with 2026-27 DEB Online(OL) rows. Decision: update.",
+    "No 2025-26 online MA DEB rows for CCSU; online MA rows start 2026-27 July.",
+    "Exam mode for online programmes is not stated. faqs.html says ODL exams are held offline at exam centres, which applies to ODL only (decision: drop the line for online MA).",
+    "Education page HTML has a commented-out note (not displayed) that exam fees are billed per semester; not recorded.",
+    "The Education semester 2 list prints 'BBA-205 Business Environment' as a course; recorded as printed, likely a site error."
+  ]
+}

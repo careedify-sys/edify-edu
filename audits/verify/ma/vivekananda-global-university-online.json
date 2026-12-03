@@ -1,0 +1,148 @@
+{
+  "id": "vivekananda-global-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "offersOnlineMa": true,
+  "pageUrl": "https://onlinevgu.com/programs/online-ma",
+  "otherOfficialUrls": [
+    "https://onlinevgu.com/programs/online-majmc"
+  ],
+  "blocked": [
+    {
+      "url": "https://onlinevgu.com/programs/online-ma",
+      "why": "WebFetch ECONNREFUSED; read via agent-reach instead (no bot check involved)"
+    },
+    {
+      "url": "https://www.nirfindia.org/",
+      "why": "403 (per brief); not fetched"
+    }
+  ],
+  "fee": {
+    "printed": "MA English: '₹18,000 per semester'; 'Total program cost: ₹72,000' (list price, Indian nationals; foreign ₹1,44,000); per year ₹32,400; one instalment ₹61,200; registration ₹1,000 once; examination fee ₹1,500/semester; '₹36,000/yr' also printed beside the total. MAJMC: ₹18,000 per semester; 'Total program cost: ₹72,000'; '₹36,000/yr'",
+    "perPeriod": "total",
+    "source": "https://onlinevgu.com/programs/online-ma ; https://onlinevgu.com/programs/online-majmc",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:4655-4656 feeMin 60000 / feeMax 200000 (university-wide, not MA); profile MA has no fee",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "2 Years, 4 semesters",
+    "max": null,
+    "source": "https://onlinevgu.com/programs/online-ma"
+  },
+  "eligibility": {
+    "value": "Any bachelor's degree, any discipline, from any recognised university; no entrance exam, no age limit",
+    "source": "https://onlinevgu.com/programs/online-ma ; https://onlinevgu.com/programs/online-majmc",
+    "siteNow": "lib/data.ts:4660 'Any bachelor's degree in any discipline from a recognised university (no minimum percentage published)'; profile :341 same",
+    "verdict": "MATCH"
+  },
+  "subjects": [
+    {
+      "name": "English",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://onlinevgu.com/programs/online-ma",
+      "debOnline": true,
+      "debRow": "row 11735, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 1251",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Language and Communication Skills I",
+            "Chaucer and Sixteenth Century Literature",
+            "Eighteenth and Nineteenth Century Literature",
+            "Nineteenth Century Literature I",
+            "Language and Linguistics I",
+            "American Literature I"
+          ],
+          "source": "https://onlinevgu.com/programs/online-ma"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Language and Communication Skills II",
+            "Seventeenth Century Literature",
+            "Eighteenth Century Literature II",
+            "Nineteenth Century Literature II",
+            "American Literature II",
+            "Language and Linguistics II"
+          ],
+          "source": "https://onlinevgu.com/programs/online-ma"
+        }
+      ],
+      "syllabusNote": "Year 2 (semesters 3-4) is behind a tab and not in the page text; NOT PUBLISHED in readable form (decision: drop)."
+    },
+    {
+      "name": "Journalism & Mass Communication (MAJMC)",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://onlinevgu.com/programs/online-majmc",
+      "debOnline": true,
+      "debRow": "row 11940, 2026-27 July Online(OL) MASTER OF ARTS (JOURNALISM & MASS COMMUNICATION); 2025-26 row 1483 (row 13939 is ODL, not online)",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Communication Theory",
+            "Journalism: Concepts & Principles",
+            "Print Media: Production Tools & Techniques",
+            "Media Laws & Ethics",
+            "Media Management",
+            "Writing for Media"
+          ],
+          "source": "https://onlinevgu.com/programs/online-majmc"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Radio: Concepts & Principles",
+            "Advertising: Concepts & Principles",
+            "New Media",
+            "Media & Communication Research",
+            "TV & Film Appreciation",
+            "Business Journalism"
+          ],
+          "source": "https://onlinevgu.com/programs/online-majmc"
+        }
+      ],
+      "syllabusNote": "Year 2 not in the page text (decision: drop)."
+    }
+  ],
+  "learning": {
+    "items": [
+      "Live sessions late evening and extended weekend; every session recorded and kept in the LMS",
+      "Self-paced LMS, 8-10 hours weekly, mobile and desktop",
+      "Cohort of 110-140 learners; monthly 1-on-1 with a programme mentor",
+      "Multilingual AI lectures; faculty interaction"
+    ],
+    "source": "https://onlinevgu.com/programs/online-ma"
+  },
+  "examMode": {
+    "value": "Online and proctored, no campus attendance required; internal assessment 30%, end-term 70%; proctoring described as on-campus human proctors combined with AI-enabled remote proctoring",
+    "source": "https://onlinevgu.com/programs/online-ma ; https://onlinevgu.com/programs/online-majmc"
+  },
+  "support": {
+    "items": [
+      "Interview preparation with mock rounds",
+      "Resume writing workshop",
+      "Soft skills training",
+      "Opportunity to appear for internships and campus placement drives (page says placement is not guaranteed)",
+      "Six-month Coursera or LinkedIn Learning access",
+      "Three VGU certificates: Communication, Personality Development, AI Skills",
+      "Academic and tech support; exam support team"
+    ],
+    "source": "https://onlinevgu.com/programs/online-ma"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked on naac.gov.in today; site shows A+ at lib/data.ts:4648 and the page prints NAAC A+. Out of MA scope; carried unchanged."
+  },
+  "notes": [
+    "University publishes its own total (₹72,000); copy it exactly. Registration (₹1,000) and exam fee (₹1,500/semester) are printed separately; do not add them in.",
+    "Two per-year figures are printed (₹36,000/yr next to the total; ₹32,400 under 'Per year' plans). Record both as printed; do not reconcile.",
+    "No-cost EMI 'from ₹3,000/month' is printed; scholarship percentages ignored per rules.",
+    "Proctoring line mixes 'attending campus is not required' with 'on-campus human proctors'; recorded as printed.",
+    "No MA block in lib/data.ts, so the placeholder-cluster ranges do not apply."
+  ]
+}

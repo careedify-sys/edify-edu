@@ -1,0 +1,170 @@
+{
+  "id": "shoolini-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "offersOnlineMa": true,
+  "pageUrl": "https://shoolini.online/ma_eng.php",
+  "otherOfficialUrls": [
+    "https://shoolini.online/majmc.php",
+    "https://shooliniuniversity.com/"
+  ],
+  "blocked": [],
+  "fee": {
+    "printed": "MA English Literature: regular ₹84,000; fee after scholarship ₹60,000; ₹15,000 per semester (x 4); application ₹500. MA JMC: regular ₹1,33,333; fee after scholarship ₹80,000; ₹20,000 per semester (x 4); application ₹500",
+    "perPeriod": "semester",
+    "source": "https://shoolini.online/ma_eng.php ; https://shoolini.online/majmc.php",
+    "accessed": "2026-12-03",
+    "siteNow": "no MA fee anywhere: lib/data.ts has no programDetails MA block (top-level feeMin/feeMax :1554-1555 are MBA); profile MA block has no fee",
+    "verdict": "NOT PUBLISHED"
+  },
+  "duration": {
+    "value": "2 years, 4 semesters",
+    "max": null,
+    "source": "https://shoolini.online/ma_eng.php"
+  },
+  "eligibility": {
+    "value": "English: Bachelor's degree with any discipline with minimum of 40% marks; 60% for international students. JMC: Graduation in any discipline with minimum 40% marks",
+    "source": "https://shoolini.online/ma_eng.php ; https://shoolini.online/majmc.php",
+    "siteNow": "profile `:416` \"Bachelor's degree in any discipline with minimum 40% marks (60% international)\"",
+    "verdict": "MATCH"
+  },
+  "subjects": [
+    {
+      "name": "English Literature",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://shoolini.online/ma_eng.php",
+      "debOnline": true,
+      "debRow": "row 12375, 2026-27 July Online(OL) Shoolini University of Biotechnology and Management Sciences, MASTER OF ARTS (ENGLISH LITERATURE); 2025-26 Online(OL) row 428",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Approaches to Literature 1",
+            "British Literature up to 1900 (Drama, Poetry, Fiction)",
+            "Open elective: Principles of Management or Digital and Technological Solutions"
+          ],
+          "source": "https://shoolini.online/ma_eng.php"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Indian Writing in English",
+            "British Literature After 1900 (Drama, Poetry, Fiction)",
+            "Open elective: Saying it with Presentations or Human Resource Management"
+          ],
+          "source": "https://shoolini.online/ma_eng.php"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "World Literature",
+            "American Literature",
+            "Indian Writing in English-2",
+            "Approaches to Literature-2",
+            "Open elective: Acing the Interviews through AI or Critical Thinking and Problem Solving"
+          ],
+          "source": "https://shoolini.online/ma_eng.php"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Linguistics",
+            "Contemporary Literary Theory",
+            "New Literatures",
+            "Research Project",
+            "Open elective: Advertising or Effective Negotiations"
+          ],
+          "source": "https://shoolini.online/ma_eng.php"
+        }
+      ]
+    },
+    {
+      "name": "Journalism & Mass Communication",
+      "onPortal": true,
+      "onOurSite": true,
+      "source": "https://shoolini.online/majmc.php",
+      "debOnline": true,
+      "debRow": "row 10132, 2026-27 July Online(OL) Shoolini University of Biotechnology and Management Sciences, MASTER OF ARTS (JOURNALISM & MASS COMMUNICATION); 2025-26 Online(OL) row 1104",
+      "syllabus": [
+        {
+          "semester": 1,
+          "subjects": [
+            "Introduction to News Reporting",
+            "Fundamentals of Journalism and Mass Communication",
+            "Growth and Development of Media",
+            "Editing and Editorial Writing",
+            "Open elective: Principles of Management or Digital and Technological Solutions"
+          ],
+          "source": "https://shoolini.online/majmc.php"
+        },
+        {
+          "semester": 2,
+          "subjects": [
+            "Advertising & Public Relations",
+            "Mass Communication Theories",
+            "Radio and TV Production",
+            "Digital Marketing for Practitioners",
+            "Open elective: Saying it with Presentations or Human Resource Management"
+          ],
+          "source": "https://shoolini.online/majmc.php"
+        },
+        {
+          "semester": 3,
+          "subjects": [
+            "Approaches to Corporate Communication",
+            "Advanced Electronic Media",
+            "Film Appreciation",
+            "Media Laws",
+            "Open elective: Principles of Economics or Critical Thinking and Problem Solving"
+          ],
+          "source": "https://shoolini.online/majmc.php"
+        },
+        {
+          "semester": 4,
+          "subjects": [
+            "Development Communication",
+            "New Media: Advanced Approaches",
+            "Event Management",
+            "Introduction to Research",
+            "Dissertation",
+            "Open elective: Acing the Interviews through AI"
+          ],
+          "source": "https://shoolini.online/majmc.php"
+        }
+      ]
+    }
+  ],
+  "learning": {
+    "items": [
+      "Live sessions",
+      "LMS discussion forum/chat for faculty interaction",
+      "Self-learning material on the LMS",
+      "Calendar of due dates on the LMS"
+    ],
+    "source": "https://shoolini.online/ma_eng.php"
+  },
+  "examMode": {
+    "value": null,
+    "source": null
+  },
+  "support": {
+    "items": [
+      "Choice of one free add-on: interview-prep platform access, study-abroad pathway support, or government-exam prep/upskilling courses",
+      "Admissions counsellor contact"
+    ],
+    "source": "https://shoolini.online/ma_eng.php"
+  },
+  "naac": {
+    "value": null,
+    "source": null,
+    "note": "Not checked today; lib/data.ts:1548 shows 'A+'."
+  },
+  "notes": [
+    "MAJOR: note only. Portal prints per-semester and after-scholarship totals; our site prints no MA fee. Marketed 'You save' percentages not recorded.",
+    "The DEB register also lists Shoolini MA English Literature in ODL mode (row 12988, 2026-27); that is distance, not online.",
+    "Both pages show 'August 2026' start and an expired 'January 2027 session' banner; intake not recorded.",
+    "Pages claim '250+ hiring partners' and a 'Pay-after-Placement' link with no terms; not recorded as facts (no employer names, no placement figures).",
+    "Exam mode is not stated on either MA page (decision: drop the line)."
+  ]
+}
