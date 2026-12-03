@@ -91,3 +91,14 @@
   - data/ma-guides/university-of-calicut-online.json:96: missing space in "50%.Economics".
   - data/ma-guides/bangalore-university-online.json:7: "at weekends", where the source says Friday to Sunday.
   - data/ma-guides/jamia-hamdard-online.json:146: "few online lists carry" is an unsourced comparison.
+
+## Re-verify of a53693ce (F1 to F4). PASS
+
+- **Method:** generateMetadata was called for every university and programme hub plus every spec path: 2,171 paths, 7f33ed04 against a53693ce. Each tree had 11 errors, and they were identical in both. A second run of 7f33ed04 gave 0 diffs, so the output is deterministic.
+- **F1: PASS.** MA titles differ on exactly 21 paths, all of them IGNOU. 111 gated MA paths were checked and none gained "UGC-DEB Approved". The 5 IGNOU gated pages now read "IGNOU MA {Subject} 2026 | edifyedu.in".
+  - The 16 gated titles that still say "UGC-DEB Approved" (JNU, KIIT, GGSIPU, MDU, MJPRU and MAHER subject pages) are unchanged from 7f33ed04. They are frozen pre-existing titles, not new claims.
+- **F2: PASS.** Across the 111 gated MA hub and subject paths, 0 descriptions contain a ₹ figure. Robots changed on exactly 50 paths.
+- **Non-MA heads: PASS.** The generic [program] route shows 5 non-MA diffs: arka-jain /mba plus 3 specs, and CSJMU /mba. These are artefacts of the harness, not changes on the site. Production serves /mba, /bba, /bca and /mca from their own routes (app/universities/[id]/mba etc.), and at 7f33ed04 those routes already applied the C04 description pins that now show through the generic route. No BBA, MCA, B.Com, M.Com, BA, MSc or BSc head changed.
+- **F3: PASS.** The guides entry sits at the top of audits/FIX-LOG.md. It gives the WHY and the editorial choices: CCSU BBA-205 and "A.D.", Calicut, the PSSOU syllabus, and the MAHER source.
+- **F4: PASS.** Three changes are in: Calicut spacing, Bangalore now says "from Friday to Sunday", and the Jamia comparison is removed. check-ma-guides: 25 files clean.
+- **Overall: PASS** for merge, subject to the build and pre-commit gates.
