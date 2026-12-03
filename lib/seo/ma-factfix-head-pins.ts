@@ -101,4 +101,21 @@ export const MA_FACTFIX_HEAD_PINS: Readonly<Record<string, HeadPin>> = {
   "/universities/dr-br-ambedkar-open-university-online/ma/telugu": {
     title: "BRAOU MA Telugu 2026: UGC-DEB Approved | edifyedu.in",
   },
+  // MA content QA F1 (3 Dec 2026): these 5 IGNOU pages are gated (no online DEB row), so the
+  // no-fee fallback "UGC-DEB Approved" would be a false claim. Neutral titles instead.
+  "/universities/ignou-online/ma/open-learning": {
+    title: "IGNOU MA Open Learning 2026 | edifyedu.in",
+  },
+  "/universities/ignou-online/ma/peace-studies": {
+    title: "IGNOU MA Peace Studies 2026 | edifyedu.in",
+  },
+  "/universities/ignou-online/ma/media": {
+    title: "IGNOU MA Media 2026 | edifyedu.in",
+  },
+  "/universities/ignou-online/ma/social-work": {
+    title: "IGNOU MA Social Work 2026 | edifyedu.in",
+  },
+  "/universities/ignou-online/ma/social-welfare": {
+    title: "IGNOU MA Social Welfare 2026 | edifyedu.in",
+  },
 }

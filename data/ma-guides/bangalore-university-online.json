@@ -4,7 +4,7 @@
   "verifySheet": "audits/verify/bangalore-university-online-online-ma-2026-12.md",
   "sections": {
     "overview": {
-      "text": "Bangalore University teaches seven MA subjects online: English, Economics, History, Sociology, Political Science, Hindi and Kannada. Every subject has its own page with an entry rule, and six of the seven print a semester-wise course list. Teaching happens on a learning platform at weekends, and exams are held online.",
+      "text": "Bangalore University teaches seven MA subjects online: English, Economics, History, Sociology, Political Science, Hindi and Kannada. Every subject has its own page with an entry rule, and six of the seven print a semester-wise course list. Teaching happens on a learning platform from Friday to Sunday, and exams are held online.",
       "sources": ["https://www.ddebubonline.in/index.html", "https://www.ddebubonline.in/faq.html"]
     },
     "structure": {
