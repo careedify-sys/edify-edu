@@ -1,0 +1,111 @@
+{
+  "id": "pt-sundarlal-sharma-open-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/pt-sundarlal-sharma-open-university-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "At Pandit Sundarlal Sharma (Open) University, Chhattisgarh, six MA subjects run online: English, Hindi, Sanskrit, Education, Political Science and Sociology. Each one is split into two yearly parts, called Previous and Final, and admission happens once a year. The UGC-DEB register lists all six in online mode from the 2026-27 July session, with no online MA rows in 2025-26.",
+      "sources": [
+        "https://www.pssou.ac.in/academic-programs",
+        "https://www.pssou.ac.in/program/OL_MAENG",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "structure": {
+      "text": "Each subject prints four papers for the Previous year and four for the Final year.",
+      "items": [
+        { "label": "Structure", "value": "Two yearly parts: Previous and Final", "source": "https://www.pssou.ac.in/program/OL_MAENG" },
+        { "label": "Admission", "value": "On a yearly basis", "source": "https://www.pssou.ac.in/program/OL_MAENG" }
+      ],
+      "sources": [
+        "https://www.pssou.ac.in/program/OL_MAENG",
+        "https://www.pssou.ac.in/program/OL_MAHIN",
+        "https://www.pssou.ac.in/program/OL_MASAN",
+        "https://www.pssou.ac.in/program/OL_MAEDU",
+        "https://www.pssou.ac.in/program/OL_MAPOL",
+        "https://www.pssou.ac.in/program/OL_MASOC"
+      ]
+    },
+    "learning": {
+      "items": [
+        { "text": "Admission takes place online.", "source": "https://www.pssou.ac.in/program/OL_MAENG" },
+        { "text": "Learners get access to e-SLM, the university's self-learning material.", "source": "https://www.pssou.ac.in/program/OL_MAENG" },
+        { "text": "Department faculty guide learners through counselling.", "source": "https://www.pssou.ac.in/program/OL_MAENG" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "English",
+        "specSlug": "english",
+        "text": "The Previous year traces English literature in four periods from 1350 to 2000. The Final year covers fiction, literary theory, Shakespeare and the English language.",
+        "source": "https://www.pssou.ac.in/program/OL_MAENG",
+        "deb": { "online": true, "row": "Row 11577: 2026-27, July, Online(OL), MASTER OF ARTS (ENGLISH); no 2025-26 online MA row", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Hindi",
+        "specSlug": "hindi",
+        "text": "Paper titles print in Latin script, such as Hindi Sahitya Ka Itihas, Katha Sahitya and Bhasha Vigyan. Entry needs graduation in any stream from a recognised board or university.",
+        "source": "https://www.pssou.ac.in/program/OL_MAHIN",
+        "deb": { "online": true, "row": "Row 11579: 2026-27, July, Online(OL), MASTER OF ARTS (HINDI); no 2025-26 online MA row", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Sanskrit",
+        "specSlug": "sanskrit",
+        "text": "Previous-year papers include Ved Nirukt Evam Vaidik Sahitya, Vyakaran Evam Nibandh and Bhartiya Darshan. The Final year includes Kavya, Sahitya Shastra and Natak Tatha Natya Shastra.",
+        "source": "https://www.pssou.ac.in/program/OL_MASAN",
+        "deb": { "online": true, "row": "Row 11580: 2026-27, July, Online(OL), MASTER OF ARTS (SANSKRIT); no 2025-26 online MA row", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Education",
+        "specSlug": "education",
+        "text": "The Previous year covers the philosophical, social and psychological bases of education, research methods and educational technology. The Final year adds management, guidance and counselling, curriculum development, and one optional paper from Women Education or Teacher Education.",
+        "source": "https://www.pssou.ac.in/program/OL_MAEDU",
+        "deb": { "online": true, "row": "Row 11581: 2026-27, July, Online(OL), MASTER OF ARTS (EDUCATION); no 2025-26 online MA row", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Political Science",
+        "specSlug": "political-science",
+        "text": "Previous-year papers are Political Theory, Indian Political Thought, Constitution and Politics in India, and International Relations. The Final year includes Public Policy and a paper on comparative foreign policy with reference to India.",
+        "source": "https://www.pssou.ac.in/program/OL_MAPOL",
+        "deb": { "online": true, "row": "Row 13457: 2026-27, July, Online(OL), MASTER OF ARTS (POLITICAL SCIENCE); no 2025-26 online MA row", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Sociology",
+        "specSlug": "sociology",
+        "text": "Previous-year papers are Basic Elements of Sociology, Methodology of Social Research, Indian Social System and Rural Sociology. The Final year includes Development of Sociology in India and Criminology.",
+        "source": "https://www.pssou.ac.in/program/OL_MASOC",
+        "deb": { "online": true, "row": "Row 11578: 2026-27, July, Online(OL), MASTER OF ARTS (SOCIOLOGY); no 2025-26 online MA row", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      }
+    ],
+    "eligibility": {
+      "text": "For the MA in English, a graduate degree in any stream from a recognised board or university. The page prints no minimum percentage.",
+      "source": "https://www.pssou.ac.in/program/OL_MAENG"
+    },
+    "examMode": {
+      "value": "Assignments (TMA), a term-end examination (TEE) and a project or viva-voce where applicable",
+      "source": "https://www.pssou.ac.in/program/OL_MAENG"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You want an MA in Hindi, Sanskrit or Education, not only the usual English and social science options.", "basis": "subjects" },
+        { "text": "You learn well on your own from self-learning material, with faculty counselling to fall back on.", "basis": "learning" }
+      ],
+      "skip": [
+        { "text": "You prefer shorter semester blocks. This MA runs in two yearly parts.", "basis": "structure" },
+        { "text": "You need to know the exam venue now. The pages do not say whether term-end exams are online or at a centre.", "basis": "examMode" }
+      ]
+    },
+    "careers": {
+      "text": "Language and social science postgraduates typically look at teaching, translation, writing and research roles.",
+      "roles": ["Teacher", "Translator", "Content writer", "Research assistant"],
+      "sources": ["https://www.pssou.ac.in/academic-programs"]
+    },
+    "faqs": [
+      { "q": "Which MA subjects does PSSOU offer online?", "a": "Six: English, Hindi, Sanskrit, Education, Political Science and Sociology.", "source": "https://www.pssou.ac.in/academic-programs" },
+      { "q": "Is the PSSOU online MA split into semesters?", "a": "No. It runs in two yearly parts, Previous and Final, and admission happens on a yearly basis.", "source": "https://www.pssou.ac.in/program/OL_MAENG" },
+      { "q": "How is the online MA assessed?", "a": "Through assignments (TMA), a term-end examination (TEE), and a project or viva-voce where applicable. The page does not say whether the exam is online or at a centre.", "source": "https://www.pssou.ac.in/program/OL_MAENG" },
+      { "q": "What do I need to join the MA in English?", "a": "A graduate degree in any stream from a recognised board or university. No minimum percentage is printed.", "source": "https://www.pssou.ac.in/program/OL_MAENG" },
+      { "q": "Are these MAs in the UGC-DEB register as online?", "a": "Yes. All six have online rows from the 2026-27 July session, and none appear as online in 2025-26.", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+    ]
+  }
+}

@@ -120,6 +120,7 @@ function selfTest() {
 
   const S = 'sections'
   const SUB = 'sections.subjects'
+  const EMP = /employer/
   const cases = [
     // sources
     ['bad source domain', p => { p[S].overview.sources = ['https://www.examplecolleges.com/calicut-ma'] }, 'sections.overview.sources[0]'],
@@ -189,12 +190,27 @@ function selfTest() {
     ['bad checkedOn', p => { p.checkedOn = '3 Dec 2026' }, 'checkedOn'],
     ['BCA specialisations section', p => { p[S].specialisations = [] }, 'sections.specialisations'],
     ['exam mode with no source', p => { p[S].examMode.source = null }, 'sections.examMode'],
+    // employer names outside careers (QA F1, 3 Dec 2026): every rendered string
+    ['employer in overview', p => { p[S].overview.text = 'Alumni work at Infosys and TCS.' }, 'sections.overview.text', EMP],
+    ['employer in structure text', p => { p[S].structure.text = 'Fixture structure lead with a Deloitte case module.' }, 'sections.structure.text', EMP],
+    ['employer in a structure item', p => { p[S].structure.items[2].value = 'Dissertation with Wipro' }, 'sections.structure.items[2]', EMP],
+    ['employer in a syllabus course', p => { p[S].subjects[0].syllabus[0].subjects[0] = 'Fixture course: Wipro case studies' }, `${SUB}[0].syllabus[0].subjects[0]`, EMP],
+    ['employer in subject text', p => { p[S].subjects[0].text = 'Learners are hired by Deloitte.' }, `${SUB}[0].text`, EMP],
+    ['employer in a subject name', p => { p[S].subjects[3].name = 'Infosys Studies' }, `${SUB}[3]`, EMP],
+    ['employer in learning text', p => { p[S].learning.text = 'Amazon managers design the course.' }, 'sections.learning.text', EMP],
+    ['employer in a learning item', p => { p[S].learning.items[0].text = 'Amazon managers teach the sessions.' }, 'sections.learning.items[0]', EMP],
+    ['employer in eligibility', p => { p[S].eligibility.text = "A bachelor's degree; TCS employees get a reserved seat." }, 'sections.eligibility.text', EMP],
+    ['employer in exam mode', p => { p[S].examMode.value = 'Proctored exams at Infosys centres' }, 'sections.examMode.value', EMP],
+    ['employer in a fit bullet', p => { p[S].fit.suits[0].text = 'Fixture fit line: you want to join Accenture.' }, 'sections.fit.suits[0]', EMP],
+    ['recruiter list in careers support', p => { p[S].careers.support[0].text = 'Recruiters such as banks visit the campus.' }, 'sections.careers.support[0]', EMP],
+    ['employer in a FAQ question', p => { p[S].faqs[0].q = 'Do graduates join Wipro?' }, 'sections.faqs[0].q', EMP],
+    ['employer in a FAQ answer', p => { p[S].faqs[0].a = 'Past students joined Wipro.' }, 'sections.faqs[0].a', EMP],
   ]
-  for (const [name, mutate, expectPath] of cases) {
+  for (const [name, mutate, expectPath, expectReason] of cases) {
     const p = clone()
     mutate(p)
     const { problems } = run(p)
-    if (!problems.some(x => x.path === expectPath)) {
+    if (!problems.some(x => x.path === expectPath && (!expectReason || expectReason.test(x.reason)))) {
       console.error(`  MISSED ${name}: expected a problem at ${expectPath}, got ${JSON.stringify(problems)}`)
       failed++
     }
@@ -231,6 +247,10 @@ function selfTest() {
     ['spec matched by slugified name', p => { p[S].subjects[1].specSlug = 'history' }],
     ['Google Scholar in a role is a tool, not an employer', p => { p[S].careers.roles[0] = 'Research assistant using Google Scholar' }],
     ['deb subdomain path', p => { p[S].subjects[0].deb.source = 'https://deb.ugc.ac.in/Home/HEI_Prog_List?year=2026-27' }],
+    // employer rule controls: tool names in course titles and text stay legal
+    ['Microsoft Excel in a syllabus course', p => { p[S].subjects[0].syllabus[0].subjects[0] = 'Fixture course: Microsoft Excel for research' }],
+    ['Google Scholar and Microsoft Excel in overview', p => { p[S].overview.text = 'Learners use Google Scholar and Microsoft Excel in research methods.' }],
+    ['corporate communication in a FAQ', p => { p[S].faqs[1].q = 'Does the fixture MA cover corporate communication?' }],
   ]
   for (const [name, mutate] of controls) {
     const p = clone()

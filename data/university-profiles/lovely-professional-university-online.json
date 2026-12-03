@@ -396,21 +396,53 @@
     },
     "MA": {
       "pageUrl": "https://www.lpuonline.com/ma-english-course-online",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
-          "claim": "Page read is MA English; the portal also lists MA History, Political Science and Sociology.",
-          "excerpt": "Master of Arts (English)",
+          "claim": "The portal lists four online MAs: English, History, Political Science and Sociology.",
           "source": "https://www.lpuonline.com/"
+        },
+        {
+          "claim": "Faculty teach live lectures on weekends, with recorded lectures and an LMS mobile app.",
+          "source": "https://www.lpuonline.com/ma-english-course-online"
         }
       ],
       "curriculum": [
         {
-          "claim": "Sem 1 includes British Poetry, British Drama, Academic English.",
+          "claim": "MA English, Semester 1: British Poetry, British Drama, Academic English, Fundamentals of Research, Fundamentals of Information Technology.",
           "source": "https://www.lpuonline.com/ma-english-course-online"
+        },
+        {
+          "claim": "MA English, Semester 2: British Fiction, Literary Criticism, Introduction to the Study of Language, Generic Elective I, Teaching Aptitude.",
+          "source": "https://www.lpuonline.com/ma-english-course-online"
+        },
+        {
+          "claim": "MA History, Semester 1: History of India from 1757 AD to 1857 AD, Polity and Economy of India from 1200 AD to 1750 AD, History of India upto AD 650, Fundamentals of Research, Fundamentals of Information Technology.",
+          "source": "https://www.lpuonline.com/ma-history-course-online"
+        },
+        {
+          "claim": "MA History, Semester 2: Society and Culture of India 1200 AD-1750 AD, History of India from 650-1200 AD, History of India 1858-1964 AD, Generic Elective I, Teaching Aptitude.",
+          "source": "https://www.lpuonline.com/ma-history-course-online"
+        },
+        {
+          "claim": "MA Political Science, Semester 1: International Relations-Theory and Practice, Political Theory, Political Institutions in India, Fundamentals of Research, Fundamentals of Information Technology.",
+          "source": "https://www.lpuonline.com/ma-political-science-course-online"
+        },
+        {
+          "claim": "MA Political Science, Semester 2: Indian Political Thought, Public Policy and Governance in India, Diplomacy in Modern World, Generic Elective I, Teaching Aptitude.",
+          "source": "https://www.lpuonline.com/ma-political-science-course-online"
+        },
+        {
+          "claim": "MA Sociology, Semester 1: Classical Sociological Tradition, Fundamentals of Sociology, Science, Technology and Society, Fundamentals of Research, Fundamentals of Information Technology.",
+          "source": "https://www.lpuonline.com/ma-sociology-course-online"
+        },
+        {
+          "claim": "MA Sociology, Semester 2: Globalization and Society, Methodology of Social Research, Criminal Justice and Correctional Management, Generic Elective I, Teaching Aptitude.",
+          "source": "https://www.lpuonline.com/ma-sociology-course-online"
         }
       ],
       "eligibility": {
-        "value": "Graduation in any discipline or equivalent",
+        "value": "Graduation in any discipline or equivalent.",
         "source": "https://www.lpuonline.com/ma-english-course-online"
       },
       "duration": {
@@ -418,11 +450,16 @@
         "source": "https://www.lpuonline.com/ma-english-course-online"
       },
       "examMode": {
-        "value": "Online (portal FAQ: no offline exams for online-mode programmes)",
-        "source": "https://www.lpuonline.com/online-mba-course"
+        "value": "Online; exams for online mode programmes are conducted online, with no offline exams",
+        "source": "https://www.lpuonline.com/ma-english-course-online"
       },
-      "careerSupport": [],
-      "copy": "The online MA English opens with British Poetry, British Drama and Academic English. LPU also lists MA History, Political Science and Sociology."
+      "careerSupport": [
+        {
+          "claim": "The MA pages state placement assistance and other career support.",
+          "source": "https://www.lpuonline.com/ma-english-course-online"
+        }
+      ],
+      "copy": "LPU's online MA runs in English, History, Political Science and Sociology. Faculty teach live on weekends, and the recordings are on the LMS. Exams are online, with no offline papers."
     }
   },
   "blocked": [],

@@ -33,9 +33,31 @@
 // No imports: client components may need the gate.
 
 export const MA_SUBJECT_NOT_DEB_ONLINE: Readonly<Record<string, readonly string[]>> = {
+  'jawaharlal-nehru-university-online': ['english', 'political-science', 'sociology', 'psychology', 'economics', 'history', 'public-administration'],
+  'jamia-hamdard-online': ['english', 'sociology', 'psychology', 'economics', 'history', 'public-administration'],
+  'kalinga-institute-industrial-technology-online': ['political-science', 'psychology', 'history', 'public-administration'],
+  'devi-ahilya-vishwavidyalaya-online': ['english', 'political-science', 'psychology', 'history', 'public-administration'],
+  'madurai-kamaraj-university-online': ['sociology', 'psychology', 'economics', 'history', 'public-administration'],
+  'university-of-mumbai-online': ['english', 'political-science', 'psychology', 'economics', 'history', 'public-administration'],
+  'university-of-jammu-online': ['political-science', 'sociology', 'psychology', 'economics', 'history', 'public-administration'],
+  'banasthali-vidyapith-online': ['psychology', 'public-administration'],
+  'guru-gobind-singh-indraprastha-university-online': ['english', 'political-science', 'sociology', 'psychology', 'economics', 'history', 'public-administration'],
+  'bangalore-university-online': ['psychology', 'public-administration'],
+  'dayalbagh-educational-institute-online': ['english', 'political-science', 'sociology', 'psychology', 'economics', 'history', 'public-administration'],
+  'deen-dayal-upadhyay-gorakhpur-university-online': ['english', 'psychology', 'history', 'public-administration'],
+  'guru-jambheshwar-university-online': ['political-science', 'sociology', 'psychology', 'economics', 'history', 'public-administration'],
+  'maharshi-dayanand-university-online': ['english', 'sociology', 'psychology'],
+  'mahatma-jyotiba-phule-rohilkhand-university-online': ['political-science', 'sociology', 'psychology', 'public-administration'],
+  'meenakshi-academy-higher-education-online': ['political-science', 'sociology', 'psychology', 'economics', 'history', 'public-administration'],
+  'mody-university-online': ['english', 'political-science', 'sociology', 'psychology', 'economics', 'history', 'public-administration'],
+  'sage-university-online': ['political-science', 'sociology', 'psychology', 'history', 'public-administration'],
+  'ignou-online': ['open-learning', 'educational-technology', 'peace-studies', 'conflict-resolution', 'media', 'communication-industry', 'rural-management', 'development-studies', 'social-work', 'community-development', 'social-welfare', 'environmental-studies', 'human-environment-systems', 'multilingual-communication'],
 }
 
 export const MA_NO_ONLINE_MA: readonly string[] = [
+  'jawaharlal-nehru-university-online',
+  'devi-ahilya-vishwavidyalaya-online',
+  'guru-gobind-singh-indraprastha-university-online',
 ]
 
 /** True when the MA subject page /universities/{uniId}/ma/{specSlug} has no online DEB row. */

@@ -1,0 +1,72 @@
+{
+  "id": "dr-br-ambedkar-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/dr-br-ambedkar-university-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Dr. Bhimrao Ambedkar University, Agra offers one online MA, in Sociology, through its CDOE. The programme lasts 2 years across four semesters and carries 80 credits. Its UGC-DEB register entry is an online row for the 2026-27 July session.",
+      "sources": [
+        "https://www.dbrauagracdoe.com/online-ma-sociology.html",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "structure": {
+      "text": "The course list covers all four semesters. Semester 4 closes with research project work.",
+      "items": [
+        { "label": "Duration", "value": "2 years, 4 semesters", "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html" },
+        { "label": "Credits", "value": "80", "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html" }
+      ],
+      "sources": ["https://www.dbrauagracdoe.com/online-ma-sociology.html"]
+    },
+    "learning": {
+      "items": [
+        { "text": "The programme is 100% online.", "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html" },
+        { "text": "Learning management system access opens once payment is made.", "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "Sociology",
+        "specSlug": "sociology",
+        "text": "The only MA on the university's online programmes list. Theory and research methods come first. Later semesters add urban, political and industrial sociology, and semester 4 ends with a research project.",
+        "source": "https://www.dbrauagracdoe.com/online-programs.html",
+        "deb": { "online": true, "row": "Row 13779: 2026-27, July, Online(OL), DR. B.R. AMBEDKAR UNIVERSITY, MASTER OF ARTS (SOCIOLOGY)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Introduction to Sociology", "Classical Sociological Thinkers", "Research Methods and Techniques - I", "Social Anthropology", "Social Processes and Social Change", "Contemporary Sociological Theories"], "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html" },
+          { "semester": 2, "subjects": ["Classical Sociological Theories", "Indian Society: Structure and Change", "Research Methods & Techniques - II", "Social Stratification and Social Mobility", "Sociology of Development", "Globalization and Society"], "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html" },
+          { "semester": 3, "subjects": ["Urban Sociology", "Political Sociology", "Sociology of Kinship, Marriage & Family", "Sociology of Population Studies", "Agrarian Society and Emerging Issues in India", "Social Demography"], "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html" },
+          { "semester": 4, "subjects": ["Sociology of Deviance & Crime", "Industrial Sociology", "Social Problems in India", "Research Project Work"], "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "text": "Graduation from a recognised university. The page prints no minimum percentage.",
+      "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You hold a degree in any subject and want an MA with no published minimum marks.", "basis": "eligibility" },
+        { "text": "You like to see the whole course before you commit. All four semesters are printed.", "basis": "syllabus" }
+      ],
+      "skip": [
+        { "text": "You want an MA in a subject other than Sociology. The university lists no other online MA.", "basis": "subjects" },
+        { "text": "You would rather not take on research work. Semester 4 includes a research project.", "basis": "syllabus" }
+      ]
+    },
+    "careers": {
+      "text": "Sociology postgraduates often work in research, community programmes and social sector administration.",
+      "roles": ["Research assistant", "Survey investigator", "Community programme coordinator", "Content writer"],
+      "support": [
+        { "text": "An admission helpline and email, plus a form to talk to a programme expert.", "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html" }
+      ],
+      "sources": ["https://www.dbrauagracdoe.com/online-ma-sociology.html"]
+    },
+    "faqs": [
+      { "q": "Which MA subjects can I study online at Dr. Bhimrao Ambedkar University, Agra?", "a": "Only Sociology. It is the one MA on the university's online programmes list.", "source": "https://www.dbrauagracdoe.com/online-programs.html" },
+      { "q": "How long is the online MA Sociology?", "a": "2 years over 4 semesters, carrying 80 credits.", "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html" },
+      { "q": "Is there a minimum percentage for admission?", "a": "No percentage is printed. The page asks for graduation from a recognised university.", "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html" },
+      { "q": "How are exams held for this MA?", "a": "The MA page does not state the exam format. Confirm it with the university before you enrol.", "source": "https://www.dbrauagracdoe.com/online-ma-sociology.html" },
+      { "q": "Is the online MA Sociology in the UGC-DEB register?", "a": "Yes. The register has an online row for it in the 2026-27 July session.", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+    ]
+  }
+}

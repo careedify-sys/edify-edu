@@ -1,0 +1,79 @@
+{
+  "id": "mahatma-jyotiba-phule-rohilkhand-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/mahatma-jyotiba-phule-rohilkhand-university-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "MJP Rohilkhand University, Bareilly, marks five MA subjects as online in its distance and online education programme table: English, Hindi, History, Economics and Education. Each subject has 60 seats. The university publishes an entry rule for three of the five, and it does not describe the exam mode for online learners.",
+      "sources": ["https://mjpru.ac.in/CODEPFeeStructure.aspx"]
+    },
+    "structure": {
+      "items": [
+        { "label": "Duration", "value": "2 years (4 semesters)", "source": "https://mjpru.ac.in/CODEProgrammsOffered.aspx" },
+        { "label": "Seats", "value": "60 per subject", "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx" }
+      ]
+    },
+    "learning": {
+      "items": [
+        { "text": "Learners receive study materials, online resources and guidance from faculty.", "source": "https://mjpru.ac.in/CODEAbout.aspx" },
+        { "text": "Learners study at their own pace.", "source": "https://mjpru.ac.in/CODEAbout.aspx" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "English", "specSlug": "english",
+        "text": "English is one of the three online subjects with a published entry rule. A BA, BSc or BCom with 45% marks qualifies.",
+        "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx",
+        "deb": { "online": true, "row": "row 6373, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 7960 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Hindi", "specSlug": null, "notOnSite": true,
+        "text": "Hindi follows the same entry rule as English and History, so graduates from science and commerce can apply too.",
+        "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx",
+        "deb": { "online": true, "row": "row 6374, 2026-27 July Online(OL) MASTER OF ARTS (HINDI); 2025-26 row 4873 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "History", "specSlug": "history",
+        "text": "History is marked Online (OL) in the programme table. The university's syllabus links do not state a mode, so no online course list is shown.",
+        "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx",
+        "deb": { "online": true, "row": "row 11328, 2026-27 July Online(OL) MASTER OF ARTS (HISTORY); 2025-26 row 9180 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Economics", "specSlug": "economics",
+        "text": "Economics runs online, but the eligibility document does not print a rule for it. Ask the university before you apply.",
+        "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx",
+        "deb": { "online": true, "row": "row 11332, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS); 2025-26 row 8860 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Education", "specSlug": null, "notOnSite": true,
+        "text": "Education is the one online MA here outside languages, history and economics. Like Economics, it has no entry rule in the eligibility document.",
+        "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx",
+        "deb": { "online": true, "row": "row 11331, 2026-27 July Online(OL) MASTER OF ARTS (EDUCATION); 2025-26 row 8640 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      { "name": "Political Science", "specSlug": "political-science", "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not marked online on the fee page", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Sociology", "specSlug": "sociology", "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not marked online on the fee page", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Psychology", "specSlug": "psychology", "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not marked online on the fee page", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Public Administration", "specSlug": "public-administration", "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not marked online on the fee page", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } }
+    ],
+    "eligibility": {
+      "text": "For Hindi, English and History, you need a BA, BSc or BCom degree with at least 45% marks. SC and ST candidates get a 5% relaxation, down to a minimum of 40%. The eligibility document does not print a rule for Economics or Education.",
+      "source": "https://mjpru.ac.in/pdf/2025/EligibilityCriteria15092025.pdf"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You want an online MA in Education, which runs here alongside four humanities subjects.", "basis": "subjects" },
+        { "text": "You hold a BSc or BCom with 45% marks and want an MA in English, Hindi or History. All three streams qualify.", "basis": "eligibility" }
+      ],
+      "skip": [
+        { "text": "You want Economics or Education and need the entry rule in writing now. The eligibility document leaves both out.", "basis": "eligibility" },
+        { "text": "You want Political Science, Sociology, Psychology or Public Administration online. None runs online here.", "basis": "subjects" }
+      ]
+    },
+    "faqs": [
+      { "q": "Which MA subjects does MJP Rohilkhand University offer online?", "a": "English, Hindi, History, Economics and Education. The university marks each of these rows Online (OL) in its programme table.", "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx" },
+      { "q": "How long is the MJPRU online MA?", "a": "It takes 2 years, over 4 semesters.", "source": "https://mjpru.ac.in/CODEProgrammsOffered.aspx" },
+      { "q": "What is the eligibility for the MJPRU online MA in English, Hindi or History?", "a": "A BA, BSc or BCom with at least 45% marks. SC and ST candidates need at least 40%.", "source": "https://mjpru.ac.in/pdf/2025/EligibilityCriteria15092025.pdf" },
+      { "q": "How many seats does each MJPRU online MA have?", "a": "The university lists 60 seats for each online MA subject.", "source": "https://mjpru.ac.in/CODEPFeeStructure.aspx" }
+    ]
+  }
+}

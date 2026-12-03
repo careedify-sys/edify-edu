@@ -69,7 +69,9 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
 
   // A8: a university not on the UGC-DEB register shows its recorded UGC basis.
   // C03 QA F2: an MBA DEB-gated page prints the gap, never "UGC DEB approved".
-  const basis = bodyDebBasis(u.id, program)
+  // MA QA F2 (3 Dec 2026): specSlug lets an MA subject with no online register
+  // row print its register line, not "UGC DEB approved". No effect off MA.
+  const basis = bodyDebBasis(u.id, program, specSlug)
   // MBA sweep (2026-11-28): no 2026-27 UGC-DEB online MBA entitlement found. See lib/seo/mba-deb-gate.ts.
   const debGap = mbaDebGap(u.id, program)
   // integ QA 2026-12-02: a programme in lib/data/mode-unverified-programmes.json
@@ -97,6 +99,13 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
     ? `edifyedu.in cannot confirm that ${cleanName} holds UGC-DEB entitlement for this ${program} this session. ${doubt.register} Check deb.ugc.ac.in and contact the university directly.`
     : spec
     ? `${program} with ${spec} specialisation from ${cleanName}. ${basis ? basis.metaSentence : 'UGC DEB approved.'}${naacAccreditedFor(u.id, u.naac)}`
+    // MA inventory P0 #10 (3 Dec 2026): every MA careerOutcome string is
+    // unsourced ("ideal for civil services, research and education careers" on
+    // 18 hubs, "recognised for corporate hiring", "valid for NET eligibility",
+    // a fee, a university-level DEB claim). MA hubs print a neutral line, the
+    // wording SectionAbout uses; the data strings stay for other surfaces.
+    : program === 'MA'
+    ? `${cleanName} lists an Online MA. Confirm the subject list and study mode with the university.`
     // BCA (P0 and fact fixes E, 2 Dec 2026): bcaCareerOutcome drops the
     // unsourced outcome clauses on the BCA careerOutcome strings.
     : ((program === 'BCA' ? bcaCareerOutcome(pd.careerOutcome || '') : cleanCareerOutcome(pd.careerOutcome || '')) || `Advance your career with an Online ${program} from ${cleanName}. ${showSpecCount ? `Choose from ${official?.length ?? specs.length}+ industry-relevant specialisations. ` : ''}Study while working.`)

@@ -102,27 +102,19 @@
     },
     "MA": {
       "pageUrl": "https://mzu.edu.in/cdoe/",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
-          "claim": "CDOE lists M.A Education (and a PG Psychology syllabus).",
-          "excerpt": "M.A Education",
+          "claim": "CDOE lists online MAs in Education, Sociology, Economics and Political Science.",
           "source": "https://mzu.edu.in/cdoe/"
         }
       ],
       "curriculum": [],
-      "eligibility": {
-        "value": "NOT FOUND",
-        "source": null
-      },
-      "duration": {
-        "value": "NOT FOUND",
-        "source": null
-      },
-      "examMode": {
-        "value": "NOT FOUND",
-        "source": null
-      },
-      "careerSupport": []
+      "eligibility": null,
+      "duration": null,
+      "examMode": null,
+      "careerSupport": [],
+      "copy": "Mizoram University's CDOE lists online MAs in Education, Sociology, Economics and Political Science."
     }
   },
   "blocked": [],

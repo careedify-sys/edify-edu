@@ -8238,7 +8238,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programDetails: {
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b958K \u2013 \u20b9130K',
+        fees: 'Not published',
         duration: '2 Years',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
@@ -8319,8 +8319,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b948K \u2013 \u20b9117K',
-        duration: '2 Years',
+        fees: 'Not published',
+        duration: '2 Years (4 Semesters)',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
         topCompanies: ['Government Departments','NGOs','Think Tanks','Media Houses','Ed-tech firms'],
@@ -8407,7 +8407,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b958K \u2013 \u20b9130K',
+        fees: 'Not published',
         duration: '2 Years',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
@@ -8776,7 +8776,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programDetails: {
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b948K \u2013 \u20b9117K',
+        fees: 'Not published',
         duration: '2 Years',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
@@ -8856,7 +8856,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b948K \u2013 \u20b9117K',
+        fees: 'Not published',
         duration: '2 Years',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
@@ -8907,8 +8907,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programDetails: {
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b958K \u2013 \u20b9130K',
-        duration: '2 Years',
+        fees: 'Not published',
+        duration: '2 Years (4 Semesters)',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
         topCompanies: ['Government Departments','NGOs','Think Tanks','Media Houses','Ed-tech firms'],
@@ -8935,6 +8935,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { ma: { list: 20140, modes: [{ amount: 20140, label: 'per year (Semesters I and II), MA English, tuition and examination fee' }], source: 'https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf, read 2026-12-03' } },
     feeMin: 75000,
     feeMax: 180000,
     emiFrom: 0,
@@ -8948,8 +8949,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     programDetails: {
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b948K \u2013 \u20b9117K',
-        duration: '2 Years',
+        fees: 'Not published',
+        duration: '2 Years (4 Semesters, 104 credits)',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
         topCompanies: ['Government Departments','NGOs','Think Tanks','Media Houses','Ed-tech firms'],
@@ -9053,6 +9054,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { ma: { list: 48000, modes: [{ amount: 48000, label: 'per year, plus a one-time course admission fee' }], source: 'http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html, read 2026-12-03' } },
     // C04 (2026-11-28, audits/verify/banasthali-vidyapith-online-mba-2026-11-28.md):
     // banasthali.org prints the online MBA at "Rs. 1,39,000/- per annum and one
     // time course admission fee of Rs. 10,000/-", no programme total, so the
@@ -9092,7 +9094,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b958K \u2013 \u20b9130K',
+        fees: 'Not published',
         duration: '2 Years',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
@@ -9184,7 +9186,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b958K \u2013 \u20b9130K',
+        fees: 'Not published',
         duration: '2 Years',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
@@ -9213,6 +9215,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { ma: { list: 17800, modes: [{ amount: 17800, label: 'per year in the first year (Semesters I and II), Indian students' }, { amount: 17200, label: 'per year in the second year (Semesters III and IV), Indian students' }], source: 'https://www.ddebubonline.in/master-of-arts-english.html, read 2026-12-03' } },
     feeMin: 60000,
     feeMax: 150000,
     emiFrom: 0,
@@ -9236,7 +9239,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b939K \u2013 \u20b997K',
+        fees: 'Not published',
         duration: '2 Years',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
@@ -9357,8 +9360,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b948K \u2013 \u20b9117K',
-        duration: '2 Years',
+        fees: 'Not published',
+        duration: '2 Years (76 credits)',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
         topCompanies: ['Government Departments','NGOs','Think Tanks','Media Houses','Ed-tech firms'],
@@ -9756,7 +9759,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'B.Com from Guru Jambheshwar University of Science and Technology is valid for banking, finance and government roles.'},
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b939K \u2013 \u20b997K',
+        fees: 'Not published',
         duration: '2 Years',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
@@ -9804,6 +9807,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { ma: { list: 28451, modes: [{ amount: 28451, label: 'per year, Indian students, alumni membership fee included' }], source: 'https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Aug/4_08-07-2026_14-30-05_CDOE%20Prospectus%202026-27.pdf, read 2026-12-03' } },
     feeMin: 75000,
     feeMax: 180000,
     emiFrom: 0,
@@ -9827,7 +9831,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b948K \u2013 \u20b9117K',
+        fees: 'Not published',
         duration: '2 Years',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
@@ -9864,6 +9868,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { ma: { list: 10000, modes: [{ amount: 10000, label: 'per year (total annual fee), degree fee charged separately' }], source: 'https://mjpru.ac.in/CODEPFeeStructure.aspx, read 2026-12-03' } },
     feeMin: 75000,
     feeMax: 180000,
     emiFrom: 0,
@@ -9887,8 +9892,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b948K \u2013 \u20b9117K',
-        duration: '2 Years',
+        fees: 'Not published',
+        duration: '2 Years (4 Semesters)',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
         topCompanies: ['Government Departments','NGOs','Think Tanks','Media Houses','Ed-tech firms'],
@@ -10020,6 +10025,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { ma: { list: 12000, modes: [{ amount: 12000, label: 'per year, tuition, examination and certificate fees included' }], source: 'https://drive.google.com/file/d/1XHKp-5r6-FZ2BKQjGFFxGnEaoEaYrUYP/view (MAHER registrar circular MAHER/REG/390/2026, linked from online.maher.ac.in), read 2026-12-03' } },
     feeMin: 75000,
     feeMax: 180000,
     emiFrom: 0,
@@ -10053,8 +10059,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b948K \u2013 \u20b9117K',
-        duration: '2 Years',
+        fees: 'Not published',
+        duration: '2 Years (4 Semesters), maximum 4 years',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
         topCompanies: ['Government Departments','NGOs','Think Tanks','Media Houses','Ed-tech firms'],
@@ -10080,6 +10086,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { ma: { list: 70000, listLabel: 'full programme fee, MA (Journalism)', source: 'https://onlinemodyuniversity.ac.in/admission/program-fee/, read 2026-12-03' } },
     feeMin: 75000,
     feeMax: 180000,
     emiFrom: 0,
@@ -10123,8 +10130,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b948K \u2013 \u20b9117K',
-        duration: '2 Years',
+        fees: 'Not published',
+        duration: '2 Years (minimum), maximum 5 years',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
         topCompanies: ['Government Departments','NGOs','Think Tanks','Media Houses','Ed-tech firms'],
@@ -10216,7 +10223,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ['English','Political Science','Sociology','Psychology','Economics','History','Public Administration'],
-        fees: '\u20b939K \u2013 \u20b997K',
+        fees: 'Not published',
         duration: '2 Years',
         roles: ['Research Analyst','Civil Services Officer (path)','Journalist','HR Executive','Educator','Policy Researcher'],
         avgSalary: '',
@@ -10320,6 +10327,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { ma: { list: 8200, modes: [{ amount: 8200, label: 'per year, MA English (fee varies by subject)' }], source: 'https://ignouiop.samarth.edu.in/index.php/site/programmes, read 2026-12-03' } },
     feeMin: 66000,
     feeMax: 66000,
     emiFrom: 0,
@@ -10385,7 +10393,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ["Distance Education", "Open Learning", "Educational Technology", "English Literature & Language", "Gandhian Studies", "Peace Studies", "Conflict Resolution", "Hindi Literature & Language", "Journalism & Mass Communication", "Media", "Communication Industry", "Rural Development", "Rural Management", "Development Studies", "Sanskrit Language & Indian Knowledge Traditions", "Social Work", "Community Development", "Social Welfare", "Sustainability Science", "Environmental Studies", "Human-Environment Systems", "Translation Theory & Practice", "Multilingual Communication"],
-        fees: '\u20b918,000',
+        fees: '₹8,200 per year (MA English)',
         duration: '2 Yrs',
         roles: ['Research Fellow', 'Lecturer', 'Journalist', 'Public Policy Analyst', 'Content Strategist'],
         avgSalary: '',
@@ -10524,6 +10532,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { ma: { list: 12820, modes: [{ amount: 12820, label: 'per year, MA English, Previous year (fee varies by subject)' }, { amount: 13720, label: 'per year, MA English, Final year' }], source: 'https://www.pssou.ac.in/program/OL_MAENG, read 2026-12-03' } },
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
@@ -10548,7 +10557,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       'MA': {
         specs: ['English', 'Sociology', 'Hindi', 'Sanskrit', 'Education', 'Political Science'],
         fees: 'Not published',
-        duration: '2 Years',
+        duration: '2 Years (M.A. Previous and M.A. Final)',
         roles: ['Teacher', 'Civil Services Aspirant', 'Research Assistant', 'Content Writer'],
         avgSalary: '',
         topCompanies: [],
@@ -10607,6 +10616,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { ma: { list: 8400, modes: [{ amount: 8400, label: 'per semester in the first semester, fully online scheme, registration and examination fees extra' }, { amount: 5250, label: 'per semester from the second semester, fully online scheme' }], source: 'https://cdoe.uoc.ac.in/ma-history/ and https://cdoe.uoc.ac.in/wp-content/uploads/2026/09/Fee_Structure-August2026.pdf, read 2026-12-03' } },
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
@@ -10641,7 +10651,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       'MA': {
         specs: ['Political Science', 'Economics', 'History', 'Sociology', 'Arabic Language and Literature'],
         fees: 'Not published',
-        duration: '2 Years',
+        duration: '2 Years (4 Semesters)',
         roles: ['Teacher', 'Civil Services Aspirant', 'Research Assistant', 'Translator'],
         avgSalary: '',
         topCompanies: [],
@@ -10671,6 +10681,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeVerifiedOn: '2026-11-28',
     programFees: { mba: { fee: 48500 } },
     feeBreakdown: {
+      ma: { list: 24500, listLabel: 'total programme fee, tuition, examination and registration included', source: 'https://www.dbrauagracdoe.com/online-ma-sociology.html, read 2026-12-03' },
       mba: { list: 48500, listLabel: 'total programme fee, tuition, examination and registration included', source: 'https://www.dbrauagracdoe.com/online-mba.html, read 2026-11-28' },
       bca: { list: 63500, listLabel: 'total fee, tuition, examination and registration included', source: 'https://www.dbrauagracdoe.com/online-bca.html, read 2026-12-02' },
     },
@@ -10761,8 +10772,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ['Sociology'],
-        fees: 'Not published',
-        duration: '2 Years',
+        fees: '₹24,500',
+        duration: '2 Years (4 Semesters, 80 credits)',
         roles: ['Teacher', 'Civil Services Aspirant', 'Research Assistant', 'Social Sector Associate'],
         avgSalary: '',
         topCompanies: [],
@@ -10875,6 +10886,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { ma: { list: 46000, listLabel: 'total fee, examination fees included', source: 'https://www.svuonline.in/online-ma-english and https://www.svuonline.in/online-ma-economics, read 2026-12-03' } },
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
@@ -10918,8 +10930,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ['Economics', 'English'],
-        fees: 'Not published',
-        duration: '2 Years',
+        fees: '₹46,000',
+        duration: '2 Years (4 Semesters)',
         roles: ['Teacher', 'Civil Services Aspirant', 'Research Assistant', 'Content Writer'],
         avgSalary: '',
         topCompanies: [],
@@ -11052,6 +11064,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     feeVerifiedOn: '2026-11-28',
     programFees: { mba: { fee: 81454 } },
     feeBreakdown: {
+      ma: { list: 56406, listLabel: 'total fee, Indian students; the examination fee is announced at exam registration', source: 'https://www.cutnonline.in/online-ma-english and https://www.cutnonline.in/online-ma-hindi, read 2026-12-03' },
       mba: { list: 81454, listLabel: 'total programme fee, Indian students; the exam fee is announced at registration', source: 'https://www.cutnonline.in/online-mba, read 2026-11-28' },
     },
     logo: '/logos/university_logos/central-university-tamil-nadu-online.webp',
@@ -11101,8 +11114,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         specs: ['Hindi', 'English'],
-        fees: 'Not published',
-        duration: '2 Years',
+        fees: '₹56,406',
+        duration: '2 Years (PG Diploma exit after year 1)',
         roles: ['Teacher', 'Civil Services Aspirant', 'Translator', 'Research Assistant'],
         avgSalary: '',
         topCompanies: [],
@@ -11198,6 +11211,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     examMode: 'Online',
     govtRecognised: true,
     psuEligible: true,
+    feeBreakdown: { ma: { list: 30300, listLabel: 'total fee, registration included', source: 'https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf (Admission Notification for Online Programmes 2026-27), read 2026-12-03' } },
     feeMin: 0,
     feeMax: 0,
     emiFrom: 0,
@@ -11223,10 +11237,10 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
       },
       'MA': {
         // B3 batch 2: the record-level eligibility, copied verbatim; it names this programme.
-        eligibility: 'Graduation in any discipline for PG programmes, 10+2 for UG programmes',
+        eligibility: 'Bachelor\'s degree with Telugu as second language or as an optional subject; or Telugu examinations recognised as equivalent to B.A.; or a BRAOU bachelor\'s degree with Telugu as a Foundation Course',
         specs: ['Telugu'],
-        fees: 'Not published',
-        duration: '2 Years',
+        fees: '₹30,300',
+        duration: '2 Years (4 Semesters), maximum 4 years',
         roles: ['Teacher', 'Translator', 'Content Writer', 'Civil Services Aspirant'],
         avgSalary: '',
         topCompanies: [],

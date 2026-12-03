@@ -8,6 +8,8 @@ import { isExamCentre, isExamFromHome } from '@/lib/exam-mode'
 import { naacDatedGrade } from '@/lib/seo/naac-dated'
 import { isSourcedOnlyProgramme } from '@/lib/sourced-only'
 import { officialSpecNames } from '@/lib/seo/spec-count-floor'
+import { hasNoOnlineMa } from '@/lib/seo/ma-deb-subjects'
+import { MA_NO_ONLINE_MA_LINE } from '@/lib/seo/ma-deb-lines'
 
 interface Props {
   u: University
@@ -89,11 +91,22 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
           {cleanName} {program}{spec ? ` in ${spec}` : ''}: What We Can Confirm
         </h2>
         <div className="space-y-3 text-[15px] text-slate-600 leading-relaxed">
+          {/* MA QA F2 (3 Dec 2026): an MA in MA_NO_ONLINE_MA reaches this branch
+              through lib/seo/deb-basis.ts maDebBasis. No status note renders
+              above it, so it states the register reading itself. */}
+          {program === 'MA' && hasNoOnlineMa(u.id) ? (
+            <p>
+              {MA_NO_ONLINE_MA_LINE} edifyedu.in cannot confirm that {cleanName} runs
+              this {program} online, so this section does not describe its delivery,
+              approval or study format.
+            </p>
+          ) : (
           <p>
             edifyedu.in cannot confirm that {cleanName} runs this {program} online, so this
             section does not describe its delivery, approval or study format. The note above
             sets out what edifyedu.in found.
           </p>
+          )}
           <p>
             {u.naac ? `The university holds NAAC ${u.naac} accreditation. ` : ''}Confirm the
             delivery mode and the UGC-DEB entitlement for your admission year in writing before
@@ -112,6 +125,11 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
   const basis = debBasis(u.id)
   // C03 QA F2: an MBA DEB-gated page drops the approval clause and states the gap.
   const debGap = mbaDebGap(u.id, program)
+  // MA QA F2 (3 Dec 2026): no university-level DEB claim on an MA hub whose
+  // university has no online MA row. bodyDebBasis already returns early above
+  // for these (deliveryUnconfirmed); this keeps the clauses below safe if the
+  // order of the gates ever changes.
+  const maNoOnline = program === 'MA' && hasNoOnlineMa(u.id)
 
   const isPostgrad = ['MBA', 'MCA', 'M.Com', 'MA', 'MSc'].includes(program)
   const isIT       = ['MCA', 'BCA'].includes(program)
@@ -155,7 +173,9 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
             ) : program === 'MA' ? (
               // [MA page rules] 2026-12-03: no MBA career phrase and no live and recorded sessions claim.
               <p>
-                {cleanName} runs an Online {program} program{debGap ? '' : ` ${basis ? 'under UGC approval as an Institution of Eminence' : 'recognised by UGC DEB'}`}. The {yearsText} programme is studied online. Confirm the class schedule and study mode with the university.
+                {maNoOnline
+                  ? `${cleanName} lists an Online ${program}. ${MA_NO_ONLINE_MA_LINE} Confirm the study mode with the university.`
+                  : <>{cleanName} runs an Online {program} program{debGap ? '' : ` ${basis ? 'under UGC approval as an Institution of Eminence' : 'recognised by UGC DEB'}`}. The {yearsText} programme is studied online. Confirm the class schedule and study mode with the university.</>}
               </p>
             ) : program === 'BCA' ? (
               // BCA fact fixes E (2 Dec 2026): no source for live and recorded sessions on a BCA.
@@ -171,9 +191,10 @@ export default function SectionAbout({ u, program, pd, cleanName, spec, customIn
             {/* [MA page rules] MA takes the BCA form (no "strong institutional credibility" clause). */}
             {isSourcedOnlyProgramme(program) ? (
               <p>
-                {u.naac ? (naacDatedGrade(u.id, u.naac) ? `The university was graded NAAC ${naacDatedGrade(u.id, u.naac)}` : `The university holds NAAC ${u.naac} accreditation`) : debGap ? 'The university has no NAAC grade on record here' : 'The university is UGC-DEB entitled for online delivery'}
+                {u.naac ? (naacDatedGrade(u.id, u.naac) ? `The university was graded NAAC ${naacDatedGrade(u.id, u.naac)}` : `The university holds NAAC ${u.naac} accreditation`) : debGap || maNoOnline ? 'The university has no NAAC grade on record here' : 'The university is UGC-DEB entitled for online delivery'}
                 {(() => { const r = formatRank(u, preferForProgram(program)); return r.rank !== null ? `${u.naac && naacDatedGrade(u.id, u.naac) ? '. It holds' : ' and'} a ${r.label} rank` : '' })()}.
-                {u.psuEligible ? ' The degree is also eligible for PSU recruitment portals.' : ''}
+                {/* MA QA N1 (3 Dec 2026): u.psuEligible is a university flag with no MA source. BCA unchanged. */}
+                {u.psuEligible && program !== 'MA' ? ' The degree is also eligible for PSU recruitment portals.' : ''}
               </p>
             ) : (
               <p>

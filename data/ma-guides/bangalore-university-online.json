@@ -1,0 +1,134 @@
+{
+  "id": "bangalore-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/bangalore-university-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Bangalore University teaches seven MA subjects online: English, Economics, History, Sociology, Political Science, Hindi and Kannada. Every subject has its own page with an entry rule, and six of the seven print a semester-wise course list. Teaching happens on a learning platform at weekends, and exams are held online.",
+      "sources": ["https://www.ddebubonline.in/index.html", "https://www.ddebubonline.in/faq.html"]
+    },
+    "structure": {
+      "text": "Each online MA subject takes 2 years. The FAQ page does not give a maximum period.",
+      "items": [
+        { "label": "Duration", "value": "2 years", "source": "https://www.ddebubonline.in/faq.html" }
+      ],
+      "sources": ["https://www.ddebubonline.in/faq.html"]
+    },
+    "learning": {
+      "items": [
+        { "text": "Lectures and course material come through a learning management system.", "source": "https://www.ddebubonline.in/faq.html" },
+        { "text": "Classes run three days a week, Friday to Sunday.", "source": "https://www.ddebubonline.in/faq.html" },
+        { "text": "Recordings cover any lecture a learner misses.", "source": "https://www.ddebubonline.in/faq.html" },
+        { "text": "Learners use a Student Portal and the Digivarsity app.", "source": "https://www.ddebubonline.in/faq.html" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "English", "specSlug": "english",
+        "text": "Year one covers British, Indian and American literature, gender studies and European classics. Year two moves to critical theory, postcolonial studies, linguistics and teaching English, and Semester 4 ends in project work. You need a three-year B.A, B.Sc or B.Com with at least 50% in English as a language, or a PG Diploma in English.",
+        "source": "https://www.ddebubonline.in/master-of-arts-english.html",
+        "deb": { "online": true, "row": "row 10137, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 2279 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["British Literature Part 1", "Literary Criticism & Critical Reading Part 1", "Gender Studies Part 1", "Indian Literatures in English Part 1", "Communicative English Part 1", "European Classics Revisited Part 1", "American Literature/World Literatures in English Part 1"], "source": "https://www.ddebubonline.in/master-of-arts-english.html" },
+          { "semester": 2, "subjects": ["British Literature Part 2", "Literary Criticism and Critical Reading Part 2", "Gender Studies Part 2", "Indian Literatures in English Part 2", "European Classics Revisited Part 2", "American Literature/World Literatures in English Part 2"], "source": "https://www.ddebubonline.in/master-of-arts-english.html" },
+          { "semester": 3, "subjects": ["Critical Theory Part 1", "Post Colonial Studies Part 1", "Literary and Cultural Studies Part 1", "Modern Linguistics Part 1", "Teaching English Language and Literature Part 1", "Popular Literature/Write it Right (open elective)"], "source": "https://www.ddebubonline.in/master-of-arts-english.html" },
+          { "semester": 4, "subjects": ["Critical Theory Part 2", "Postcolonial Studies Part 2", "Literary and Cultural Studies Part 2", "Modern Linguistics Part 2", "Project Work"], "source": "https://www.ddebubonline.in/master-of-arts-english.html" }
+        ]
+      },
+      {
+        "name": "Economics", "specSlug": "economics",
+        "text": "Economics covers micro and macro analysis, quantitative methods, public and agricultural economics, and Indian economic policy. The subject page repeats the same titles for Semesters 1 and 2, and again for 3 and 4, so only one list from each pair appears here.",
+        "source": "https://www.ddebubonline.in/master-of-arts-economics.html",
+        "deb": { "online": true, "row": "row 10136, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS); 2025-26 row 2067 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Micro Economic Analysis", "Quantitative Methods", "Public Economics", "Agricultural Economics", "Financial Institutions and Markets"], "source": "https://www.ddebubonline.in/master-of-arts-economics.html" },
+          { "semester": 3, "subjects": ["Macroeconomics", "Development Economics", "Indian Economic Policy", "International Economics", "Human Resource Development"], "source": "https://www.ddebubonline.in/master-of-arts-economics.html" }
+        ]
+      },
+      {
+        "name": "History", "specSlug": "history",
+        "text": "History stays close to India and Karnataka: cultural heritage, colonialism, historiography and India since independence. The page prints matching titles for paired semesters, so one list from each pair is shown.",
+        "source": "https://www.ddebubonline.in/master-of-arts-history.html",
+        "deb": { "online": true, "row": "row 10138, 2026-27 July Online(OL) MASTER OF ARTS (HISTORY); 2025-26 row 3406 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Cultural Heritage of India", "Political Ideas and Administrative Institutions of India to 1800 A.D", "Colonialism and Nationalism in India", "Economic History of Modern India", "History of Karnataka Since 1761 A.D"], "source": "https://www.ddebubonline.in/master-of-arts-history.html" },
+          { "semester": 4, "subjects": ["Historical Method and Historiography", "Twentieth Century World", "Select Debates in Indian History", "History of Emancipatory Politics with Special Reference to Dr.B.R.Ambedkar", "India Since Independence"], "source": "https://www.ddebubonline.in/master-of-arts-history.html" }
+        ]
+      },
+      {
+        "name": "Sociology", "specSlug": "sociology",
+        "text": "Sociology has the longest course list here, with seven or eight papers a term. Social thought and research statistics sit beside papers on gender, crime, the environment and the Indian diaspora.",
+        "source": "https://www.ddebubonline.in/master-of-arts-sociology.html",
+        "deb": { "online": true, "row": "row 10139, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY); 2025-26 row 2721 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Foundations of Social Thought I", "Statistics of Social Research", "Structure and Change in Indian Society", "Rural Society in India", "Stratification and Social mobility", "Social Demography", "Sociology of Family", "Disaster Management & Rehabilitation"], "source": "https://www.ddebubonline.in/master-of-arts-sociology.html" },
+          { "semester": 2, "subjects": ["Social Thought II", "Social History", "Sociology of Health & Happiness", "Labour an Interdisciplinary Perspectives", "Education and Society in India", "Sociology of Marginalized & Weaker Sections", "Sociology of Law"], "source": "https://www.ddebubonline.in/master-of-arts-sociology.html" },
+          { "semester": 3, "subjects": ["Sociological Theories", "Qualitative Social Research", "Urban Society in India", "Politics and Society in India", "Sociology of Gender and Gender issues in India", "Government, Civil Society & NGO's", "Sociology of Crime & Deviance"], "source": "https://www.ddebubonline.in/master-of-arts-sociology.html" },
+          { "semester": 4, "subjects": ["Post-Modern Sociological Theories", "Environmental Sociology", "Science, Technology and Society", "Corporate Social Responsibility", "Globalization, Society and Culture in India", "Indian Diaspora", "Issues of Urbanisation: Case Studies"], "source": "https://www.ddebubonline.in/master-of-arts-sociology.html" }
+        ]
+      },
+      {
+        "name": "Political Science", "specSlug": "political-science",
+        "text": "Political theory and international relations sit next to Indian politics, public policy and governance in Karnataka. Besides B.A. graduates who meet the common rule, the page admits Public Administration graduates with 50% and BA LLB graduates who studied Political Science.",
+        "source": "https://www.ddebubonline.in/master-of-arts-political-science.html",
+        "deb": { "online": true, "row": "row 10373, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE); 2025-26 row 2068 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Political and Constitutional Developments in Modern India", "Public Administration: Foundations", "Indian Politics: Institutional Dynamics", "International Relations: Theories and Concepts", "Debates in Contemporary Political Theory", "Political Analysis: Concepts and Theories"], "source": "https://www.ddebubonline.in/master-of-arts-political-science.html" },
+          { "semester": 2, "subjects": ["Modern India Political Thought", "Horizons of Public Administration", "Indian Political Process", "Contemporary Issues in World Politics", "New Political Theories", "India and the International System", "Research Method in Social Science"], "source": "https://www.ddebubonline.in/master-of-arts-political-science.html" },
+          { "semester": 3, "subjects": ["Major Traditions in Political Thought", "Public Policy Studies", "Rural Governance in India", "Development Debates in Karnataka", "Open Elective"], "source": "https://www.ddebubonline.in/master-of-arts-political-science.html" },
+          { "semester": 4, "subjects": ["Major Schools of Political Thought", "Government and Political in Karnataka", "Urban Governance in India", "Indian Administration", "Politics of Development", "Managing Global Challenges or Peace Studies (elective)"], "source": "https://www.ddebubonline.in/master-of-arts-political-science.html" }
+        ]
+      },
+      {
+        "name": "Hindi", "specSlug": null, "notOnSite": true,
+        "text": "The Hindi page shows placeholder dots where the course list should be. You need a three-year B.A, B.Sc or B.Com with Hindi as a language and at least 50%, or Hindi as an optional or major subject, or a Rashtrabhasha Vidwan, Rashtrabhasha Prakash or Hindi Ratna.",
+        "source": "https://www.ddebubonline.in/master-of-arts-hindi.html",
+        "deb": { "online": true, "row": "row 10374, 2026-27 July Online(OL) MASTER OF ARTS (HINDI); 2025-26 row 55 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Kannada", "specSlug": null, "notOnSite": true,
+        "text": "Kannada covers classical and modern Kannada literature, criticism, folklore and cultural studies. Holders of a Post-PUC Diploma in Kannada can apply as well as B.A. graduates.",
+        "source": "https://www.ddebubonline.in/master-of-arts-kannada.html",
+        "deb": { "online": true, "row": "row 10377, 2026-27 July Online(OL) MASTER OF ARTS (KANNADA); 2025-26 row 2720 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Pracheena Matthu Madhyayakalina Kannada Sahithya", "Vishesha Kavi Raghavanka", "Kannada Sahithyaddyayanada Sadhana Samagrigalu", "Adhunika Sahithya: Bhaga - 1", "Kannada Sahithya Vimarshe"], "source": "https://www.ddebubonline.in/master-of-arts-kannada.html" },
+          { "semester": 3, "subjects": ["Adhunika Kannada Sahithya: Bhaga - 2", "Thoulanika Kavya Meemamse Matthu Adhunika Shithya Vimarshe Moolathattvagalu", "Janapada matthu Sahithyada Adhyayana", "Samskruti Adhyayana", "Kannada Samskruthika Pattyagalu"], "source": "https://www.ddebubonline.in/master-of-arts-kannada.html" }
+        ]
+      },
+      { "name": "Psychology", "specSlug": "psychology", "source": "https://www.ddebubonline.in/index.html", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not on the university's online list", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Public Administration", "specSlug": "public-administration", "source": "https://www.ddebubonline.in/index.html", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not on the university's online list", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } }
+    ],
+    "eligibility": {
+      "text": "For Economics, History, Sociology, Kannada and Political Science, you need a B.A. degree pass with at least 40% in the aggregate of optional subjects and 50% in the relevant cognate subject. English and Hindi use language-based rules instead, listed with each subject.",
+      "source": "https://www.ddebubonline.in/master-of-arts-economics.html"
+    },
+    "examMode": {
+      "value": "Online examinations with multiple-choice, case-study and descriptive questions",
+      "source": "https://www.ddebubonline.in/faq.html"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You work on weekdays. Classes run Friday to Sunday and missed lectures are recorded.", "basis": "learning" },
+        { "text": "You want an MA in Hindi or Kannada, and both run online here.", "basis": "subjects" },
+        { "text": "You would rather sit exams from home than travel to a centre.", "basis": "examMode" }
+      ],
+      "skip": [
+        { "text": "You want Psychology or Public Administration, which are not on the online list.", "basis": "subjects" },
+        { "text": "You want a clean four-semester course list for Economics, History or Kannada. Those pages repeat titles across paired semesters.", "basis": "syllabus" }
+      ]
+    },
+    "careers": {
+      "text": "With a language or social science MA, people tend to find work in research support, writing, translation or editing.",
+      "roles": ["Research assistant", "Content writer", "Translator", "Editorial assistant"],
+      "support": [
+        { "text": "A phone and email helpdesk answers learner queries.", "source": "https://www.ddebubonline.in/faq.html" }
+      ]
+    },
+    "faqs": [
+      { "q": "Which MA subjects can I study online at Bangalore University?", "a": "There are seven: English, Economics, History, Sociology, Political Science, Hindi and Kannada. Psychology and Public Administration are not on the online list.", "source": "https://www.ddebubonline.in/index.html" },
+      { "q": "How are Bangalore University online MA exams held?", "a": "Exams are online, with multiple-choice, case-study and descriptive questions.", "source": "https://www.ddebubonline.in/faq.html" },
+      { "q": "When do Bangalore University online MA classes run?", "a": "Three days a week, Friday to Sunday. If you miss a lecture, you can watch the recording.", "source": "https://www.ddebubonline.in/faq.html" },
+      { "q": "How long does the Bangalore University online MA take?", "a": "It takes 2 years. The FAQ page gives no maximum period.", "source": "https://www.ddebubonline.in/faq.html" }
+    ]
+  }
+}

@@ -397,16 +397,54 @@
     },
     "MA": {
       "pageUrl": "https://ssodl.edu.in/master-of-arts",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "MA (Mass Communication); an MA (International Studies) page also exists.",
           "excerpt": "Master of Arts (Mass Communication)",
           "source": "https://ssodl.edu.in/master-of-arts"
+        },
+        {
+          "claim": "Study is 100% online, with live lectures, recorded sessions and LMS access at any hour.",
+          "source": "https://ssodl.edu.in/master-of-arts"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "MA Mass Communication, Semester 1: Mass Communication Theory, Perspective on Indian Media, Introduction to Advertising Industry and Advertising Management, Introduction to Audio-Visual Communication, Introduction to Public Relation Industry, Creative Writing.",
+          "source": "https://ssodl.edu.in/master-of-arts"
+        },
+        {
+          "claim": "MA Mass Communication, Semester 2: News Reporting and Editing, TV News Production, Keys Concepts in India Film Studies, Development Communication and Development Journalism, Fundamentals of Advertising Creative and Copywriting, Project-I.",
+          "source": "https://ssodl.edu.in/master-of-arts"
+        },
+        {
+          "claim": "MA Mass Communication, Semester 3: Online Journalism, Media Laws, Ethics & Policies, Advertising and Society, Advanced Research Methodology, Project II, Health and Wellness (non-credit).",
+          "source": "https://ssodl.edu.in/master-of-arts"
+        },
+        {
+          "claim": "MA Mass Communication, Semester 4: Social Media and AI Applications for Journalists, Digital Humanities: Media and Communication in the Digital Era, Film Appreciation, Dissertation, Business Communication - I.",
+          "source": "https://ssodl.edu.in/master-of-arts"
+        },
+        {
+          "claim": "MA International Studies, Semester 1: International Communication, International Organizations, International Relations: An Overview, Research Methodology, Introduction to Global Political Economy, Vasudhaiva Kutumbakam (non-credit).",
+          "source": "https://ssodl.edu.in/master_of_arts_international_studies"
+        },
+        {
+          "claim": "MA International Studies, Semester 2: Diplomacy and International Governance, International Security, Advanced Research Methods, Global Political Economy: international trade and development, Elective: Area Studies - Asia I or Europe and U.S.A I, Elective: Arabic I, Chinese I, French I or Spanish I.",
+          "source": "https://ssodl.edu.in/master_of_arts_international_studies"
+        },
+        {
+          "claim": "MA International Studies, Semester 3: Internship, International Negotiations and Conflict Resolution, International Law: An Overview, Health and Wellness (non-credit), Elective: Area Studies - Asia II or Europe and U.S.A II, Elective: Arabic II, French II, Chinese II or Spanish II.",
+          "source": "https://ssodl.edu.in/master_of_arts_international_studies"
+        },
+        {
+          "claim": "MA International Studies, Semester 4: Global Common Goods, Human Rights and Peace Studies, Geopolitics and Risk Analysis, AI Ethics, Elective: Dissertation or Project.",
+          "source": "https://ssodl.edu.in/master_of_arts_international_studies"
+        }
+      ],
       "eligibility": {
-        "value": "Graduate from any recognised university / INI with minimum 50% (45% SC/ST)",
+        "value": "Mass Communication: graduate from any recognised University/INI with minimum 50% (45% SC/ST); International Studies: graduate with minimum 50%, reservation not applicable",
         "source": "https://ssodl.edu.in/master-of-arts"
       },
       "duration": {
@@ -414,11 +452,11 @@
         "source": "https://ssodl.edu.in/master-of-arts"
       },
       "examMode": {
-        "value": "30% internal / 70% external university examination",
+        "value": "Online assessments as per UGC Guidelines; 30% internal and 70% external (University) examination per course",
         "source": "https://ssodl.edu.in/master-of-arts"
       },
       "careerSupport": [],
-      "copy": null
+      "copy": "Symbiosis offers online MAs in Mass Communication and International Studies. Both are 100% online, with live lectures and recorded sessions. Each course is 30% internal marks and 70% external exam."
     }
   },
   "blocked": [],

@@ -236,28 +236,34 @@
       "careerSupport": []
     },
     "MA": {
-      "pageUrl": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf",
+      "pageUrl": "https://www.dei.ac.in/dei/distanceEducation/index.php/2014-05-03-05-27-40",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "Online MA is in Theology, 76 credits.",
           "excerpt": "M.A. (Theology)",
           "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+        },
+        {
+          "claim": "Videos and e-content sit on the DEI portal for study at your own pace, following the SWAYAM four-quadrant approach.",
+          "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
         }
       ],
       "curriculum": [],
       "eligibility": {
-        "value": "Graduate with Honours, or Graduate with at least 55% marks or CGPA 5.5/10",
+        "value": "Graduate with Honours, or Graduate with at least 55% marks or CGPA of 5.5/10",
         "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
       },
       "duration": {
-        "value": "2 years",
+        "value": "2 years (76 credits)",
         "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
       },
       "examMode": {
-        "value": "Proctored conventional pen-paper examinations at designated centres",
+        "value": "Proctored examination (conventional pen-paper based); no computer-based online exam",
         "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Dayalbagh Educational Institute runs one online MA, in Theology, worth 76 credits. Study material is on the DEI portal, and you work through it at your own pace. Exams are proctored and written on paper."
     },
     "M.Com": {
       "pageUrl": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf",

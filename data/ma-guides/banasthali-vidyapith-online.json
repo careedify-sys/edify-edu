@@ -1,0 +1,45 @@
+{
+  "id": "banasthali-vidyapith-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/banasthali-vidyapith-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Banasthali Vidyapith's online education page lists five MA subjects: English, Economics, History, Political Science and Sociology. A single duration and eligibility rule covers all five. The page says nothing about the exam format, the teaching method or the semester-wise syllabus, so ask the university about those before you apply.",
+      "sources": ["http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"]
+    },
+    "structure": {
+      "items": [
+        { "label": "Duration", "value": "2 years", "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html" }
+      ]
+    },
+    "subjects": [
+      { "name": "English", "specSlug": "english", "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html", "deb": { "online": true, "row": "row 12357, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Economics", "specSlug": "economics", "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html", "deb": { "online": true, "row": "row 11308, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "History", "specSlug": "history", "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html", "deb": { "online": true, "row": "row 12358, 2026-27 July Online(OL) MASTER OF ARTS (HISTORY)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Political Science", "specSlug": "political-science", "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html", "deb": { "online": true, "row": "row 12359, 2026-27 July Online(OL) MASTER OF ARTS (POLITICAL SCIENCE)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Sociology", "specSlug": "sociology", "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html", "deb": { "online": true, "row": "row 11307, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Psychology", "specSlug": "psychology", "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html", "deb": { "online": false, "row": "no online row in any year; not on the university's online list", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Public Administration", "specSlug": "public-administration", "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html", "deb": { "online": false, "row": "no online row in any year; not on the university's online list", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } }
+    ],
+    "eligibility": {
+      "text": "A bachelor's degree from Banasthali Vidyapith, or from a university that Banasthali recognises as equivalent. The page sets no minimum percentage for the MA.",
+      "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You want to pick from five humanities and social science subjects at one university.", "basis": "subjects" },
+        { "text": "Your graduation marks are modest. The online page sets no percentage floor for the MA.", "basis": "eligibility" }
+      ],
+      "skip": [
+        { "text": "You want Psychology or Public Administration. Neither runs online here.", "basis": "subjects" },
+        { "text": "You want to read the course list and exam rules before you commit. The online page gives only the duration.", "basis": "structure" }
+      ]
+    },
+    "faqs": [
+      { "q": "Which MA subjects does Banasthali Vidyapith offer online?", "a": "English, Economics, History, Political Science and Sociology.", "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html" },
+      { "q": "Is there a minimum percentage for the Banasthali online MA?", "a": "The online page sets none. It asks for a bachelor's degree from Banasthali or from a university it recognises as equivalent.", "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html" },
+      { "q": "How long is the Banasthali online MA?", "a": "It takes 2 years. The page does not state a maximum period.", "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html" },
+      { "q": "Does Banasthali publish the exam format for the online MA?", "a": "Not on its online education page. That page covers subjects, duration and eligibility only, so ask the university how exams run.", "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html" }
+    ]
+  }
+}

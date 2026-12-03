@@ -134,34 +134,51 @@
       "careerSupport": []
     },
     "MA": {
-      "pageUrl": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025.pdf",
+      "pageUrl": "https://online.maher.ac.in/",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "M.A. English; 92 credits including core, elective, extra-disciplinary, soft-skill courses and an internship.",
           "excerpt": "Total- 92 credits",
-          "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025.pdf"
+          "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf"
+        },
+        {
+          "claim": "Learning combines audiovisual material, self-learning text, case studies and live interactive sessions on the MAHER online learning platform.",
+          "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf"
         }
       ],
       "curriculum": [
         {
           "claim": "16 core courses including project, 4 electives, 2 extra-disciplinary and 4 soft-skill courses.",
-          "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025.pdf"
+          "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf"
+        },
+        {
+          "claim": "Semester 2: American Literature, Poetry - II Eighteenth to Nineteenth Century, Drama-II Restoration to Twentieth Century, Fiction-II Nineteenth to Twentieth Century, Media Study, English for Professional Communication.",
+          "source": "https://online.maher.ac.in/courses-page/master-of-arts-english-semester-ii/"
+        },
+        {
+          "claim": "Semester 3: Shakespeare Studies, English Language and Linguistics, Literary Criticism and Literary Theory, Public Relations, Literature, Analysis, Approaches and Copy Editing, Essentials of Language and Communication Skills- Advanced.",
+          "source": "https://online.maher.ac.in/courses-page/master-of-arts-english-semester-iii/"
+        },
+        {
+          "claim": "Semester 4: Twentieth Century Poetry, Writings by and on Women, Research Methodology and Project Writing, Project, Gender and Literature, Film Studies.",
+          "source": "https://online.maher.ac.in/courses-page/master-of-arts-english-semester-iv/"
         }
       ],
       "eligibility": {
-        "value": "BA English or any degree from a recognised university with minimum 50% in English (Foundation Course or English minor); 45% for SC/ST.",
-        "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025.pdf"
+        "value": "BA English or any degree from a recognised University/Institution with minimum 50% in English language (as Foundation Course) or as English minor (45% for SC/ST).",
+        "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf"
       },
       "duration": {
         "value": "Normal 2 years (4 semesters); maximum 4 years",
-        "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025.pdf"
+        "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf"
       },
       "examMode": {
-        "value": "Proctored end-semester examinations",
-        "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025.pdf"
+        "value": "End-semester examinations conducted in a proctored manner; 75% participation in online activities is required to sit the end-term exam",
+        "source": "https://online.maher.ac.in/storage/2025/08/ONLINE-PG-REG-NEW-16.04.2025-1.pdf"
       },
       "careerSupport": [],
-      "copy": "The online M.A. English carries 92 credits across core, elective, extra-disciplinary and soft-skill courses, plus an internship. It has 16 core courses including a project, and four electives. The normal length is two years, with up to four allowed."
+      "copy": "The online M.A. English carries 92 credits across core, elective, extra-disciplinary and soft-skill courses, plus an internship. It has 16 core courses including a project, and four electives. It normally takes two years, and you get up to four."
     }
   },
   "blocked": [],

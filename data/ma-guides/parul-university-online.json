@@ -1,0 +1,74 @@
+{
+  "id": "parul-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/parul-university-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Parul University offers two subjects in its online MA: English Language Teaching, and Journalism and Mass Communication. Both take 2 years, taught through live and recorded sessions. The UGC-DEB register lists each subject in online mode for the 2026-27 July session.",
+      "sources": [
+        "https://paruluniversity.online/postgraduate/online-ma-program/",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "structure": {
+      "text": "The MA page gives a 2-year length. It prints no maximum duration and no semester-wise course plan.",
+      "items": [
+        { "label": "Duration", "value": "2 years", "source": "https://paruluniversity.online/postgraduate/online-ma-program/" }
+      ],
+      "sources": ["https://paruluniversity.online/postgraduate/online-ma-program/"]
+    },
+    "learning": {
+      "text": "Classes come as a mix of live and recorded sessions.",
+      "items": [
+        { "text": "A learning management system with live lectures, recorded sessions, discussion forums and digital resources.", "source": "https://paruluniversity.online/postgraduate/online-ma-program/" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "English Language Teaching",
+        "specSlug": "english-language-teaching",
+        "text": "One of the two subjects on the online MA page. The page does not publish its course list.",
+        "source": "https://paruluniversity.online/postgraduate/online-ma-program/",
+        "deb": { "online": true, "row": "Row 11462: 2026-27, July, Online(OL), Parul University, MASTER OF ARTS (ENGLISH LANGUAGE TEACHING); 2025-26 Online row 2609", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Journalism and Mass Communication",
+        "specSlug": "journalism-mass-communication",
+        "text": "The second online MA subject. The page calls it Journalism and Modern Media in one place, but the register and the rest of the page use Journalism and Mass Communication.",
+        "source": "https://paruluniversity.online/postgraduate/online-ma-program/",
+        "deb": { "online": true, "row": "Row 11459: 2026-27, July, Online(OL), MASTER OF ARTS (JOURNALISM & MASS COMMUNICATION); 2025-26 Online row 3498", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      }
+    ],
+    "eligibility": {
+      "text": "A bachelor's degree in any subject from a recognised university, with at least 50% marks for General candidates and 45% for reserved categories. There is no age limit.",
+      "source": "https://paruluniversity.online/postgraduate/online-ma-program/"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You plan to teach English or work in media, and one of these two subjects lines up with that plan.", "basis": "subjects" },
+        { "text": "You like attending live lectures but want recordings to fall back on when work runs late.", "basis": "learning" }
+      ],
+      "skip": [
+        { "text": "You want an MA in literature, economics or a social science. Parul runs only these two subjects online.", "basis": "subjects" },
+        { "text": "You want to read the semester course list before you apply. The MA page does not print one.", "basis": "structure" }
+      ]
+    },
+    "careers": {
+      "text": "An MA in English Language Teaching or in Journalism and Mass Communication usually leads to teaching, writing or media work.",
+      "roles": ["English teacher", "Content writer", "Copy editor", "Reporter", "Communications executive"],
+      "support": [
+        { "text": "Placement assistance, with no employer named on the MA page.", "source": "https://paruluniversity.online/postgraduate/online-ma-program/" },
+        { "text": "Faculty mentorship and sessions with entrepreneurs.", "source": "https://paruluniversity.online/postgraduate/online-ma-program/" },
+        { "text": "Free add-on certificate courses in ChatGPT and in Excel for beginners.", "source": "https://paruluniversity.online/postgraduate/online-ma-program/" }
+      ],
+      "sources": ["https://paruluniversity.online/postgraduate/online-ma-program/"]
+    },
+    "faqs": [
+      { "q": "Which subjects does the Parul University online MA offer?", "a": "Two: English Language Teaching, and Journalism and Mass Communication.", "source": "https://paruluniversity.online/postgraduate/online-ma-program/" },
+      { "q": "How long is the Parul online MA?", "a": "The MA page gives 2 years and prints no maximum duration.", "source": "https://paruluniversity.online/postgraduate/online-ma-program/" },
+      { "q": "What marks do I need to apply?", "a": "A bachelor's degree from a recognised university with at least 50% marks, or 45% for reserved categories. The page sets no age limit.", "source": "https://paruluniversity.online/postgraduate/online-ma-program/" },
+      { "q": "How are the exams held?", "a": "The online MA page does not say. Ask the university about the exam format before you enrol.", "source": "https://paruluniversity.online/postgraduate/online-ma-program/" },
+      { "q": "Does the UGC-DEB register list both subjects as online?", "a": "Yes. Each subject has an online row in the register for the 2026-27 July session.", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+    ]
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "id": "kalinga-institute-industrial-technology-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/kalinga-institute-industrial-technology-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "KIIT's 2026 online education regulation names four MA subjects it may run online: Economics, Sociology, Journalism & Mass Communication, and Tribal Studies. On the UGC-DEB register, the first three hold 2026-27 online rows, and Tribal Studies has a 2025-26 row only. Duration, eligibility and semester course lists for the online MA are not in any official document that could be read.",
+      "sources": [
+        "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "structure": {
+      "items": [
+        {
+          "label": "End-semester exam",
+          "value": "Online, 2 hours, booked by slot, 70% weightage",
+          "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
+        },
+        {
+          "label": "Assignments",
+          "value": "2 MCQ assignments per subject, 30% weightage",
+          "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
+        }
+      ]
+    },
+    "learning": {
+      "text": "Course material sits on an LMS, arranged by semester.",
+      "items": [
+        {
+          "text": "E-books (self-learning material), PPT study guides and tutorial videos.",
+          "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
+        },
+        {
+          "text": "Live interactive online sessions.",
+          "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
+        },
+        {
+          "text": "FAQs, web resources, online discussion forums, practice assignments, gamified tests and case studies.",
+          "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
+        }
+      ],
+      "sources": [
+        "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
+      ]
+    },
+    "subjects": [
+      {
+        "name": "Economics",
+        "specSlug": "economics",
+        "text": "Economics is on KIIT's 2026 list of permitted online MA subjects.",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+        "deb": {
+          "online": true,
+          "row": "row 12394, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS); 2025-26 row 972 Online(OL)",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Sociology",
+        "specSlug": "sociology",
+        "text": "Sociology is on KIIT's 2026 list of permitted online MA subjects.",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+        "deb": {
+          "online": true,
+          "row": "row 12393, 2026-27 July Online(OL) MASTER OF ARTS (SOCIOLOGY); 2025-26 row 4332 Online(OL)",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Journalism & Mass Communication",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Journalism & Mass Communication is on KIIT's 2026 list of permitted online MA subjects.",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+        "deb": {
+          "online": true,
+          "row": "row 12392, 2026-27 July Online(OL) MASTER OF ARTS (JOURNALISM & MASS COMMUNICATION); 2025-26 row 2529 Online(OL)",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Tribal Studies",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Tribal Studies is on KIIT's 2026 list of permitted online MA subjects. Its online register row is for 2025-26; the register shows none for 2026-27.",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+        "deb": {
+          "online": true,
+          "row": "row 3637, 2025-26 Online(OL) MASTER OF ARTS (TRIBAL STUDIES); no 2026-27 row",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "English",
+        "specSlug": "english",
+        "text": "English holds a new 2026-27 online row on the register, but KIIT's own 2026 regulation does not list it among its online MA subjects. Treat it as unconfirmed until the university lists it.",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+        "deb": {
+          "online": true,
+          "row": "row 13762, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); new in 2026-27; not in KIIT's 2026 regulation list",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Political Science",
+        "specSlug": "political-science",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+        "deb": {
+          "online": false,
+          "row": "no online row in any year",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Psychology",
+        "specSlug": "psychology",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+        "deb": {
+          "online": false,
+          "row": "no online row in any year",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "History",
+        "specSlug": "history",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+        "deb": {
+          "online": false,
+          "row": "no online row in any year",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Public Administration",
+        "specSlug": "public-administration",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+        "deb": {
+          "online": false,
+          "row": "no online row in any year",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      }
+    ],
+    "examMode": {
+      "value": "Online end-semester exams of 2 hours, booked by slot, plus MCQ assignments",
+      "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want online exams you book by slot, with assignments making up 30% of the marks.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You learn well from a mix of live sessions, e-books and short tutorial videos.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want Political Science, Psychology, History or Public Administration. The register has no online row for these at KIIT.",
+          "basis": "subjects"
+        },
+        {
+          "text": "You have your heart set on MA English. KIIT's own 2026 regulation does not list it.",
+          "basis": "subjects"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Graduates in Economics, Sociology or journalism often look at research, reporting and social sector work. These roles are general, not outcomes the university reports.",
+      "roles": [
+        "Research assistant",
+        "Field researcher",
+        "Reporter",
+        "Content writer",
+        "Programme associate"
+      ],
+      "support": [
+        {
+          "text": "A student support and escalation matrix for learner issues.",
+          "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
+        },
+        {
+          "text": "An online counsellor at the first step of admission.",
+          "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
+        }
+      ],
+      "sources": [
+        "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Which MA subjects can KIIT run online?",
+        "a": "Its 2026 online education regulation names Economics, Sociology, Journalism & Mass Communication, and Tribal Studies.",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
+      },
+      {
+        "q": "How are KIIT online MA exams marked?",
+        "a": "An online end-semester exam of 2 hours, booked by slot, carries 70% of the marks. Two MCQ assignments per subject carry the other 30%.",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
+      },
+      {
+        "q": "Is the online MA English at KIIT confirmed?",
+        "a": "Not by the university. The UGC-DEB register added a 2026-27 online row for MA English, but KIIT's own 2026 regulation does not list it.",
+        "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      },
+      {
+        "q": "Does the register still list MA Tribal Studies online?",
+        "a": "It shows an online row for 2025-26 and none for 2026-27.",
+        "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      }
+    ]
+  }
+}

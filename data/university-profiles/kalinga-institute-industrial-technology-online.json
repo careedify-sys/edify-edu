@@ -123,28 +123,28 @@
       "copy": "KIIT's online B.Com is a three-year, 142-credit degree with specialisations in Marketing & Human Resource Management, Accounting & Finance, and Banking & Insurance. Papers include Financial Accounting, Business Law, Direct-tax Law and Practice, and GST and Customs Law."
     },
     "MA": {
-      "pageUrl": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf",
+      "pageUrl": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "The PPR lists an online MA in Economics.",
           "excerpt": "online MA (Economics) program",
           "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+        },
+        {
+          "claim": "The LMS carries e-books, study guides, tutorial videos and live interactive online sessions.",
+          "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
         }
       ],
       "curriculum": [],
-      "eligibility": {
-        "value": "Any graduate from a recognised university",
-        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
-      },
-      "duration": {
-        "value": "2 years (4 semesters), maximum 4 years, 104 credits",
-        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
-      },
+      "eligibility": null,
+      "duration": null,
       "examMode": {
-        "value": "Online proctored end-term examination (per PPR assessment scheme)",
-        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf"
+        "value": "Online end-semester exams (2 hours, slot booking, 70% weightage) plus 2 MCQ assignments per subject (30%)",
+        "source": "https://kiit.ac.in/wp-content/uploads/2026/08/7.Online-Education-Regulation.pdf"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "KIIT's programme project report covers an online MA in Economics. Study runs on an LMS with e-books, tutorial videos and live online sessions. End-semester exams are online, and you book your own slot."
     },
     "M.Com": {
       "pageUrl": "https://kiit.ac.in/wp-content/uploads/2026/08/5.Index-PPR.pdf",

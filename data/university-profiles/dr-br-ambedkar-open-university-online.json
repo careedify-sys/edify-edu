@@ -202,25 +202,26 @@
       "careerSupport": []
     },
     "MA": {
-      "pageUrl": "https://digital.braou.ac.in/viewOnlineProgram?id=2",
+      "pageUrl": "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
-          "claim": "The online MA listed is M.A. Telugu.",
-          "excerpt": "2. M.A., Telugu",
-          "source": "https://digital.braou.ac.in/viewOnlineProgram?id=2"
+          "claim": "The online MA is M.A. Telugu, taught in Telugu medium.",
+          "source": "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf"
         }
       ],
       "curriculum": [],
       "eligibility": {
-        "value": "Bachelor's degree with Telugu as second language or an optional subject, or an equivalent Telugu qualification, or a BRAOU degree with Telugu as a foundation course",
-        "source": "https://digital.braou.ac.in/viewOnlineProgram?id=2"
+        "value": "Bachelor's degree with Telugu as Second Language or as one of the optional subjects; or Telugu examinations recognised as equivalent to B.A. (e.g. BOL + English single paper, B.A.L.); or a BRAOU bachelor's degree with Telugu as a Foundation Course",
+        "source": "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf"
       },
       "duration": {
         "value": "Minimum 2 years (4 semesters), maximum 4 years",
-        "source": "https://digital.braou.ac.in/viewOnlineProgram?id=2"
+        "source": "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf"
       },
       "examMode": null,
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Dr. B.R. Ambedkar Open University offers an online M.A. in Telugu, taught in Telugu. It takes two years at minimum and four at most. You need a bachelor's degree with Telugu as a language or optional subject, or a recognised Telugu equivalent."
     },
     "B.Com": {
       "pageUrl": "https://digital.braou.ac.in/viewOnlineProgram?id=12",

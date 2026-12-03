@@ -1,0 +1,407 @@
+{
+  "id": "ignou-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/ignou-online-online-ma-2026-12.md",
+  "officialDomains": [
+    "ignouiop.samarth.edu.in"
+  ],
+  "sections": {
+    "overview": {
+      "text": "IGNOU runs ten MA programmes online: English, Hindi, Sanskrit, Journalism and Mass Communication, Journalism and Digital Media, Distance Education, Gandhi and Peace Studies, Rural Development, Sustainability Science and Translation Studies. Every one of them lasts 2 years. The UGC-DEB register lists all ten in online mode for the 2026-27 July session, and each also held a 2025-26 online row.",
+      "sources": [
+        "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "structure": {
+      "text": "Each online MA page gives a 2-year duration and no maximum. Six of the ten pages publish a course list, mostly year by year rather than by semester.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes"
+        }
+      ],
+      "sources": [
+        "https://ignouiop.samarth.edu.in/index.php/site/programmes"
+      ]
+    },
+    "learning": {
+      "text": "The university-wide FAQ, which covers every IGNOU programme rather than the MA alone, describes the teaching model.",
+      "items": [
+        {
+          "text": "Printed study material, supported by audio and video.",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+        },
+        {
+          "text": "Counselling sessions and teleconferences.",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+        },
+        {
+          "text": "Tutor-marked assignments.",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+        }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "English",
+        "specSlug": "english-literature-language",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=cbf38dcedb2f969db724665f111b4cbd1a20163e0dc253dd73661b8aa76de0931680",
+        "text": "Year 1 covers British poetry, drama and the novel with literary criticism, and year 2 turns to American, Indian English and comparative literature. The page allows an exit with a PG Diploma in English after 32 credits.",
+        "deb": {
+          "online": true,
+          "row": "Row 13875: 2026-27, July, Online(OL), Master of Arts(English); 2025-26 Online row 3544",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Hindi",
+        "specSlug": "hindi-literature-language",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=1e0a63178f6ab25fa5930db3cbd81762398a2650c011d8d6ad883e62687941571188",
+        "text": "Course titles are printed in Hindi. The first two semesters cover modern poetry, fiction, drama and the history of Hindi literature, and semester 4 centres on the novel, with a paper on Premchand.",
+        "deb": {
+          "online": true,
+          "row": "Row 13966: 2026-27, July, Online(OL), MASTER OF ARTS (HINDI); 2025-26 Online row 2850",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        },
+        "syllabus": [
+          {
+            "semester": 1,
+            "subjects": [
+              "आधुनिक हिन्दी कविता",
+              "उपन्यास एवं कहानी"
+            ],
+            "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=1e0a63178f6ab25fa5930db3cbd81762398a2650c011d8d6ad883e62687941571188"
+          },
+          {
+            "semester": 2,
+            "subjects": [
+              "नाटक और अन्य गद्य विधाएँ",
+              "हिन्दी भाषा और साहित्य का इतिहास"
+            ],
+            "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=1e0a63178f6ab25fa5930db3cbd81762398a2650c011d8d6ad883e62687941571188"
+          },
+          {
+            "semester": 3,
+            "subjects": [
+              "आदिकालीन एवं मध्यकालीन हिन्दी काव्य",
+              "साहित्य सिद्धान्त और समालोचना",
+              "भाषा विज्ञान और हिन्दी भाषा"
+            ],
+            "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=1e0a63178f6ab25fa5930db3cbd81762398a2650c011d8d6ad883e62687941571188"
+          },
+          {
+            "semester": 4,
+            "subjects": [
+              "उपन्यास : स्वरूप और विकास",
+              "हिन्दी उपन्यास -1 (प्रेमचंद विशेष)",
+              "हिन्दी उपन्यास -2",
+              "भारतीय उपन्यास"
+            ],
+            "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=1e0a63178f6ab25fa5930db3cbd81762398a2650c011d8d6ad883e62687941571188"
+          }
+        ]
+      },
+      {
+        "name": "Sanskrit",
+        "specSlug": "sanskrit-language-indian-knowledge-traditions",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=becd4b1ff8c512c794ae977491de6b76ea2dec39e8446990875c5324bb95beda1791",
+        "text": "Course titles are printed in Devanagari. Year 1 covers poetics, grammar, Indian philosophy and Vedic literature, and year 2 covers modern Sanskrit literature, linguistics, translation and essay writing, and classical texts.",
+        "deb": {
+          "online": true,
+          "row": "Row 13967: 2026-27, July, Online(OL), Master of Arts(Sanskrit); 2025-26 Online row 4448",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Journalism and Mass Communication",
+        "specSlug": "journalism-mass-communication",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=edf53780f12871758bad82cccf253b62eb5c11ef5d3345350cc1fcfb6bb27a161673",
+        "text": "Year 1 covers reporting, writing for print, broadcast and online journalism, and media ethics and law, with two practicals. Year 2 covers print, electronic and digital media, advertising and PR, and research methods, with an internship or research practical and a dissertation or research portfolio. Applicants also need computer and internet access and basic word-processing skills.",
+        "deb": {
+          "online": true,
+          "row": "Row 13868: 2026-27, July, Online(OL), Master of Arts (Journalism and Mass Communication); 2025-26 Online row 3310",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Journalism and Digital Media",
+        "specSlug": null,
+        "notOnSite": true,
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=51aba24d2679915b78a9057c38d7e5c65bd8e133d63ecdafe091677985afc7b61867",
+        "text": "Listed on the online portal for graduates in any discipline. The page publishes no course list.",
+        "deb": {
+          "online": true,
+          "row": "Row 13867: 2026-27, July, Online(OL), Master of Arts(Journalism and Digital Media); 2025-26 Online row 1730",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Distance Education",
+        "specSlug": "distance-education",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=75bf4b96ff2ebb7a6e1c6a74d65de189f081f1f93286099d1dec1763c2fd62661705",
+        "text": "Open to graduates in any discipline. The page publishes no course list.",
+        "deb": {
+          "online": true,
+          "row": "Row 13866: 2026-27, July, Online(OL), Master of Arts(Distance Education); 2025-26 Online row 3543",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Gandhi and Peace Studies",
+        "specSlug": "gandhian-studies",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=c1f1e27a16c873e6c15f6a1c94a38aa0579914321e83e7905d19c9de179a51a31607",
+        "text": "Year 1 covers Gandhi's life, philosophy, and social and political thought, and year 2 turns to peace and conflict resolution, ending with project work. The page text mentions ODL mode, though the programme sits on the online portal and the register lists it as online.",
+        "deb": {
+          "online": true,
+          "row": "Row 13965: 2026-27, July, Online(OL), Master of Arts (Gandhi and Peace Studies); 2025-26 Online row 1285",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Rural Development",
+        "specSlug": "rural-development",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=baae623797669b8781713b353fa819fd744a9535b2f2e201db240d2214c8e2381672",
+        "text": "Open to holders of a bachelor's or higher degree from a recognised university. The page publishes no course list.",
+        "deb": {
+          "online": true,
+          "row": "Row 13869: 2026-27, July, Online(OL), Master of Arts(Rural Development); 2025-26 Online row 864",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Sustainability Science",
+        "specSlug": "sustainability-science",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=adefd73f8dd3e43dacef83c0fa6b6a9808e737154b1c95f35b52d0ec10abe4481755",
+        "text": "Open to graduates in any discipline. The page publishes no course list.",
+        "deb": {
+          "online": true,
+          "row": "Row 13870: 2026-27, July, Online(OL), Master of Arts(Sustainability Science); 2025-26 Online row 611",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Translation Studies",
+        "specSlug": "translation-theory-practice",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=720ee963682a33446795c242e36a43c1071d204487ec5b4e08195c39d360b9061611",
+        "text": "Course titles are printed in Hindi in Latin script and cover translation theory, history, linguistics and practice over two years, ending with a project and viva. Applicants need adequate knowledge of both Hindi and English.",
+        "deb": {
+          "online": true,
+          "row": "Row 13871: 2026-27, July, Online(OL), Master of Arts(Translation Studies); 2025-26 Online row 4449",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Open Learning",
+        "specSlug": "open-learning",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+        "deb": {
+          "online": false,
+          "row": "No online MA row under this name in 2025-26 or 2026-27. IGNOU online MA rows for 2026-27 are 13866-13871, 13875 and 13965-13967 (verify sheet 3 Dec 2026)",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Educational Technology",
+        "specSlug": "educational-technology",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+        "deb": {
+          "online": false,
+          "row": "No online MA row under this name in 2025-26 or 2026-27. IGNOU online MA rows for 2026-27 are 13866-13871, 13875 and 13965-13967 (verify sheet 3 Dec 2026)",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Peace Studies",
+        "specSlug": "peace-studies",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+        "deb": {
+          "online": false,
+          "row": "No online MA row under this name in 2025-26 or 2026-27. IGNOU online MA rows for 2026-27 are 13866-13871, 13875 and 13965-13967 (verify sheet 3 Dec 2026); the online MA is Gandhi and Peace Studies (row 13965)",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Conflict Resolution",
+        "specSlug": "conflict-resolution",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+        "deb": {
+          "online": false,
+          "row": "No online MA row under this name in 2025-26 or 2026-27. IGNOU online MA rows for 2026-27 are 13866-13871, 13875 and 13965-13967 (verify sheet 3 Dec 2026)",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Media",
+        "specSlug": "media",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+        "deb": {
+          "online": false,
+          "row": "No online MA row under this name in 2025-26 or 2026-27. IGNOU online MA rows for 2026-27 are 13866-13871, 13875 and 13965-13967 (verify sheet 3 Dec 2026)",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Communication Industry",
+        "specSlug": "communication-industry",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+        "deb": {
+          "online": false,
+          "row": "No online MA row under this name in 2025-26 or 2026-27. IGNOU online MA rows for 2026-27 are 13866-13871, 13875 and 13965-13967 (verify sheet 3 Dec 2026)",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Rural Management",
+        "specSlug": "rural-management",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+        "deb": {
+          "online": false,
+          "row": "No online MA row under this name in 2025-26 or 2026-27. IGNOU online MA rows for 2026-27 are 13866-13871, 13875 and 13965-13967 (verify sheet 3 Dec 2026); sheet: no online MA in Rural Management",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Development Studies",
+        "specSlug": "development-studies",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+        "deb": {
+          "online": false,
+          "row": "No online MA row under this name in 2025-26 or 2026-27. IGNOU online MA rows for 2026-27 are 13866-13871, 13875 and 13965-13967 (verify sheet 3 Dec 2026); sheet: no online MA in Development Studies",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Social Work",
+        "specSlug": "social-work",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+        "deb": {
+          "online": false,
+          "row": "No online MA row under this name in 2025-26 or 2026-27. IGNOU online MA rows for 2026-27 are 13866-13871, 13875 and 13965-13967 (verify sheet 3 Dec 2026); sheet: Social Work belongs to MSWOL, a Master of Social Work, not an MA",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Community Development",
+        "specSlug": "community-development",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+        "deb": {
+          "online": false,
+          "row": "No online MA row under this name in 2025-26 or 2026-27. IGNOU online MA rows for 2026-27 are 13866-13871, 13875 and 13965-13967 (verify sheet 3 Dec 2026); sheet: belongs to MSWOL, not an MA",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Social Welfare",
+        "specSlug": "social-welfare",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+        "deb": {
+          "online": false,
+          "row": "No online MA row under this name in 2025-26 or 2026-27. IGNOU online MA rows for 2026-27 are 13866-13871, 13875 and 13965-13967 (verify sheet 3 Dec 2026)",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Environmental Studies",
+        "specSlug": "environmental-studies",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+        "deb": {
+          "online": false,
+          "row": "No online MA row under this name in 2025-26 or 2026-27. IGNOU online MA rows for 2026-27 are 13866-13871, 13875 and 13965-13967 (verify sheet 3 Dec 2026)",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Human-Environment Systems",
+        "specSlug": "human-environment-systems",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+        "deb": {
+          "online": false,
+          "row": "No online MA row under this name in 2025-26 or 2026-27. IGNOU online MA rows for 2026-27 are 13866-13871, 13875 and 13965-13967 (verify sheet 3 Dec 2026)",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      },
+      {
+        "name": "Multilingual Communication",
+        "specSlug": "multilingual-communication",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes",
+        "deb": {
+          "online": false,
+          "row": "No online MA row under this name in 2025-26 or 2026-27. IGNOU online MA rows for 2026-27 are 13866-13871, 13875 and 13965-13967 (verify sheet 3 Dec 2026)",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      }
+    ],
+    "eligibility": {
+      "text": "Each MA asks for a bachelor's degree from a recognised university, and most accept any discipline. No page prints a minimum percentage. Translation Studies also needs adequate knowledge of Hindi and English, and Journalism and Mass Communication needs computer and internet access with basic word-processing skills.",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes"
+    },
+    "examMode": {
+      "value": "Assignments plus a term-end examination for each course; the FAQ does not say whether exams are online or at a centre",
+      "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want a less common MA subject such as Gandhi and Peace Studies, Sustainability Science or Translation Studies.",
+          "basis": "subjects"
+        },
+        {
+          "text": "You learn well from printed, audio and video material, with counselling sessions for support.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a published course list before you apply. Four of the ten MA pages print none.",
+          "basis": "subjects"
+        },
+        {
+          "text": "You need to know now whether exams are online. The university does not say.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Depending on the subject, these MAs usually lead to writing, media, translation, teaching support or development sector roles.",
+      "roles": [
+        "Content writer",
+        "Translator",
+        "Reporter",
+        "Research assistant",
+        "Rural development programme assistant"
+      ],
+      "sources": [
+        "https://ignouiop.samarth.edu.in/index.php/site/programmes"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Which MA subjects does IGNOU offer online?",
+        "a": "Ten: English, Hindi, Sanskrit, Journalism and Mass Communication, Journalism and Digital Media, Distance Education, Gandhi and Peace Studies, Rural Development, Sustainability Science and Translation Studies.",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes"
+      },
+      {
+        "q": "How long does an IGNOU online MA take?",
+        "a": "Every online MA page gives 2 years and prints no maximum duration.",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes"
+      },
+      {
+        "q": "Is there a minimum percentage for admission?",
+        "a": "No page prints one. Each MA asks for a bachelor's degree, and Translation Studies and Journalism and Mass Communication add their own extra conditions.",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programmes"
+      },
+      {
+        "q": "How are IGNOU online MA courses assessed?",
+        "a": "Through assignments plus a term-end examination for each course. The FAQ does not state whether the exam is online or at a centre.",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/faq"
+      },
+      {
+        "q": "Can I leave the MA English early with a diploma?",
+        "a": "Yes. The MA English page allows an exit with a PG Diploma in English after 32 credits.",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=cbf38dcedb2f969db724665f111b4cbd1a20163e0dc253dd73661b8aa76de0931680"
+      }
+    ]
+  }
+}

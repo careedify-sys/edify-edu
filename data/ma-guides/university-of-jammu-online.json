@@ -1,0 +1,72 @@
+{
+  "id": "university-of-jammu-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/university-of-jammu-online-online-ma-2026-12.md",
+  "officialDomains": ["distanceeducationju.in"],
+  "sections": {
+    "overview": {
+      "text": "The University of Jammu has one online MA, in English. Its 2026 brochure names M.A. English and M.Com as the two online postgraduate programmes. History, Economics, Sociology and its other MA subjects run in distance (ODL) mode instead.",
+      "sources": ["https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf"]
+    },
+    "structure": {
+      "text": "The MA in English runs over four semesters and carries 104 credits. The brochure does not give a maximum completion period.",
+      "items": [
+        { "label": "Duration", "value": "Four semesters (Semester I to IV)", "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf" },
+        { "label": "Credits", "value": "104", "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf" }
+      ],
+      "sources": ["https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf"]
+    },
+    "learning": {
+      "items": [
+        { "text": "The programme runs fully in online, digital mode under the UGC-DEB Regulations, 2020.", "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "English", "specSlug": "english",
+        "text": "The first year works through drama, poetry and the novel, with literary criticism and professional writing. The second year turns to literary theory, American and European literature, translation studies, Dalit studies and gender. Semesters 3 and 4 each include one course taken from Swayam or another MOOC.",
+        "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf",
+        "deb": { "online": true, "row": "row 10133, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); 2025-26 row 280 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Drama-I", "Poetry-I", "Novel-I", "Literary Criticism"], "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf" },
+          { "semester": 2, "subjects": ["Drama-II", "Poetry-II", "Novel-II", "Literature & Ecology", "Classical Greek and Roman Literature", "Professional Writing Skills"], "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf" },
+          { "semester": 3, "subjects": ["Literary Theory-I", "American Literature-I", "Indian Writing in English", "European Literature", "Translation Studies", "Dalit Studies", "Communication Skills", "Course from Swayam/MOOC"], "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf" },
+          { "semester": 4, "subjects": ["Literary Theory-II", "Poetry-III", "American Literature-II", "Colonial & Post Colonial Literature", "South Asian Diaspora Writing", "Indian Writing in English Translation", "Gender and Literature", "Gender & Popular Media", "Gender and Art", "Course from Swayam/MOOC"], "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf" }
+        ]
+      },
+      { "name": "Political Science", "specSlug": "political-science", "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf", "deb": { "online": false, "row": "no online row in any year (ODL only at the university)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Sociology", "specSlug": "sociology", "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf", "deb": { "online": false, "row": "no online row in any year (ODL only at the university)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Psychology", "specSlug": "psychology", "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf", "deb": { "online": false, "row": "no online row in any year (not offered by the university)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Economics", "specSlug": "economics", "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf", "deb": { "online": false, "row": "no online row in any year (ODL only at the university)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "History", "specSlug": "history", "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf", "deb": { "online": false, "row": "no online row in any year (ODL only at the university)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Public Administration", "specSlug": "public-administration", "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf", "deb": { "online": false, "row": "no online row in any year (not offered by the university)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } }
+    ],
+    "eligibility": {
+      "text": "You need a B.A. (Honours) in English, or a bachelor's degree with English Literature as a main, elective or additional subject for at least 4 semesters. A bachelor's degree in any other discipline also qualifies if you scored 60% marks.",
+      "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You want a literature-heavy MA. Drama, poetry and the novel come first, then translation studies, Dalit studies and gender.", "basis": "syllabus" },
+        { "text": "You studied English Literature for at least four semesters of your degree, which meets the subject route in.", "basis": "eligibility" }
+      ],
+      "skip": [
+        { "text": "You want History, Economics, Sociology or Political Science online. The university runs those in distance mode only.", "basis": "subjects" },
+        { "text": "Your degree has no English Literature and you scored below 60%. That route needs 60% marks.", "basis": "eligibility" }
+      ]
+    },
+    "careers": {
+      "text": "Graduates of an English MA often go into writing, editing or translation, and some take research support jobs.",
+      "roles": ["Content writer", "Copy editor", "Translator", "Research assistant"],
+      "support": [
+        { "text": "Learner support covers a library of over 37,742 books, UGC-Infonet e-resources, an online catalogue (OPAC) and smart classrooms.", "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf" }
+      ]
+    },
+    "faqs": [
+      { "q": "Which MA subjects does the University of Jammu offer online?", "a": "Only English. The 2026 brochure names M.A. English and M.Com as its two online postgraduate programmes, and the other MA subjects run in distance mode.", "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf" },
+      { "q": "How long is the University of Jammu online MA in English?", "a": "It runs over four semesters and carries 104 credits. The brochure gives no maximum completion period.", "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf" },
+      { "q": "Who can apply for the online MA in English at Jammu?", "a": "Graduates with a B.A. (Honours) in English, or with English Literature studied for at least 4 semesters, can apply. A bachelor's degree in any discipline also qualifies with 60% marks.", "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf" },
+      { "q": "Does the Jammu online MA include MOOC courses?", "a": "Yes. Semesters 3 and 4 each list one course taken from Swayam or another MOOC.", "source": "https://distanceeducationju.in/storage/recruitment_rules/Brochure_2026.pdf" }
+    ]
+  }
+}

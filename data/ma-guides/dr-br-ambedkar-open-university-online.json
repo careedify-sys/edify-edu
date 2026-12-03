@@ -1,0 +1,114 @@
+{
+  "id": "dr-br-ambedkar-open-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/dr-br-ambedkar-open-university-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Telugu is the only MA that Dr. B.R. Ambedkar Open University runs online, and it is taught in Telugu medium. The 2026-27 admission notification for online programmes sets it out over two years. The university's other MA subjects sit on the UGC-DEB register in distance mode, not online.",
+      "sources": [
+        "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "structure": {
+      "text": "The MA runs for 2 years. The notification allows a maximum of 4 years to finish a PG programme.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years",
+          "source": "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "4 years",
+          "source": "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf"
+        },
+        {
+          "label": "Medium",
+          "value": "Telugu",
+          "source": "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf"
+        }
+      ],
+      "sources": [
+        "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf"
+      ]
+    },
+    "subjects": [
+      {
+        "name": "Telugu",
+        "specSlug": "telugu",
+        "text": "Telugu is the single online MA subject, and the medium of instruction is Telugu as well.",
+        "source": "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf",
+        "deb": {
+          "online": true,
+          "row": "row 13921, 2026-27 July Online(OL) Master of Arts - Telugu",
+          "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+        }
+      }
+    ],
+    "eligibility": {
+      "text": "A bachelor's degree with Telugu as the second language or as one of the optional subjects. Telugu examinations recognised as equivalent to a B.A. (for example BOL with an English single paper, or B.A.L.) also qualify. So does a BRAOU bachelor's degree with Telugu as a Foundation Course.",
+      "source": "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You studied Telugu as a second language or optional at UG and want to take it further.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You would rather read and write your MA in Telugu than in English.",
+          "basis": "structure"
+        },
+        {
+          "text": "Your schedule is unpredictable. You get up to 4 years to finish.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You never studied Telugu at UG and hold no recognised Telugu equivalent.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want an MA in any other subject online from this university.",
+          "basis": "subjects"
+        }
+      ]
+    },
+    "careers": {
+      "text": "An MA in Telugu often leads to language, teaching and writing work. These roles are general, not outcomes the university reports.",
+      "roles": [
+        "Telugu teacher",
+        "Translator",
+        "Content writer",
+        "Proofreader"
+      ],
+      "sources": [
+        "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Which MA can I study online at BRAOU?",
+        "a": "Only Telugu, taught in Telugu medium.",
+        "source": "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf"
+      },
+      {
+        "q": "How long can I take to finish the online MA Telugu?",
+        "a": "The programme runs for 2 years. The admission notification allows up to 4 years for a PG programme.",
+        "source": "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf"
+      },
+      {
+        "q": "Who is eligible for the online MA Telugu?",
+        "a": "A graduate who studied Telugu as a second language or optional subject, or who holds a recognised Telugu equivalent of a B.A. A BRAOU bachelor's degree with Telugu as a Foundation Course also counts.",
+        "source": "https://online.braou.ac.in/preview/Uploads/BRAOU//olp_PG_FirstYear_Images/PrHwyz8mUgJ2tuOq_30Sep2026135427GMT_1790776467150.pdf"
+      },
+      {
+        "q": "Are the university's other MA subjects available online?",
+        "a": "No. The UGC-DEB register lists a 2026-27 July online row for MA Telugu only; its other MA rows are distance mode.",
+        "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      }
+    ]
+  }
+}

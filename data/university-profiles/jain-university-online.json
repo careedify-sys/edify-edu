@@ -284,27 +284,52 @@
     },
     "MA": {
       "pageUrl": "https://onlinejain.com/online-ma",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "One concentration offered: Jainology, Comparative Religion and Philosophy. Year 1 covers Jain philosophy, Prakrit and Sanskrit and comparative method.",
           "excerpt": "a foundation in Jain philosophy, Prakrit and Sanskrit, and comparative method",
           "source": "https://onlinejain.com/online-ma"
+        },
+        {
+          "claim": "Classes are live and recorded, with live classes on weekends, discussion forums and 1:1 mentorship.",
+          "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "Semester 1: Jain History and Art, Tattvarth Sutra Part-1, Introduction to Canonical Literature and its Commentaries, Introduction to Prakrit Language and Literature, Jain Ethics and Culture.",
+          "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy"
+        },
+        {
+          "claim": "Semester 2: Jain Metaphysics, Tattvarth Sutra Part-2, Jain Meditation and Yoga, Science of Living (Jeevan Vigyan) and Preksha Meditation (LS), Theory of Karma.",
+          "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy"
+        },
+        {
+          "claim": "Semester 3: Jain Epistemology, Samayasara and Acharanga, Jainism and Comparative Philosophy (Indian and Western), Jain Logic, Research Methodology.",
+          "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy"
+        },
+        {
+          "claim": "Semester 4: Anekantvaad, Syadvaad aur Saptbhangi, Study of Religion, Manuscript Science, Jain Management and Science, Jain Archaeology.",
+          "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy"
+        }
+      ],
       "eligibility": {
-        "value": null,
-        "source": null
+        "value": "Pass in a Bachelor programme of minimum three years in any stream from a UGC-recognised university. Final-semester students may apply.",
+        "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy"
       },
       "duration": {
         "value": "2 years",
         "source": "https://onlinejain.com/online-ma"
       },
-      "examMode": {
-        "value": null,
-        "source": null
-      },
-      "careerSupport": []
+      "examMode": null,
+      "careerSupport": [
+        {
+          "claim": "A Career Readiness Program covers resume building, LinkedIn profile optimisation and interview preparation.",
+          "source": "https://onlinejain.com/online-ma/jainology-comparative-religions-philosophy"
+        }
+      ],
+      "copy": "JAIN Online offers one online MA, in Jainology, Comparative Religion and Philosophy. Year one covers Jain philosophy, Prakrit and Sanskrit, and comparative method. Live classes are on weekends, with recordings to fall back on."
     }
   },
   "blocked": [],

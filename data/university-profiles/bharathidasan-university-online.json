@@ -214,25 +214,46 @@
     },
     "MA": {
       "pageUrl": "https://www.bduedu.in/online-ma/economics",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "Online MA in Economics, Political Science, History, Public Administration and English.",
           "excerpt": "Master of Arts in Political Science",
           "source": "https://www.bduedu.in/"
+        },
+        {
+          "claim": "Live interactive sessions run online, every lecture is recorded, and each subject has its own discussion forum.",
+          "source": "https://www.bduedu.in/online-ma/economics"
         }
       ],
       "curriculum": [
         {
-          "claim": "MA Economics covers Macro and Monetary Economics, Fiscal Economics, Indian Economic Development and Policy, Micro Economic Analysis, Mathematical and Statistical Methods.",
+          "claim": "MA Economics courses include: Macro and Monetary Economics, Fiscal Economics, Indian Economic Development and Policy, Micro Economic Analysis, Mathematical and Statistical Methods.",
           "source": "https://www.bduedu.in/online-ma/economics"
+        },
+        {
+          "claim": "MA English courses include: Restoration and Eighteenth-Century English Literature, Nineteenth Century English Literature, Indian and Other Commonwealth Writers in English, History of the English Language and Structure of Modern English, Modern Literature I (English Literature from 1400 to 1660).",
+          "source": "https://www.bduedu.in/online-ma/english"
+        },
+        {
+          "claim": "MA Political Science courses include: Western Political Thought, Indian Constitution, International Relations, Modern Governments (UK, USA, Switzerland, Japan & China), Contemporary Political Theory.",
+          "source": "https://www.bduedu.in/online-ma/political-science"
+        },
+        {
+          "claim": "MA History courses include: History of India from Pre-History to 1206 A.D, History of India from 1206 to 1707 A.D., Colonialism and Independent India, Historiography, History of Tamil Nadu from Sangam Epoch to Present Day.",
+          "source": "https://www.bduedu.in/online-ma/history"
+        },
+        {
+          "claim": "MA Public Administration courses include: Theories of Administration, Financial Administration, Personnel Administration, Principles of Public Administration, Indian Administration.",
+          "source": "https://www.bduedu.in/online-ma/public-administration"
         }
       ],
       "eligibility": {
-        "value": "MA Economics: B.A. Economics / Econometrics (other MA subjects not read)",
+        "value": "Economics: B.A. Economics / Econometrics; English: passed B.A. in English Literature; Political Science, History and Public Administration: Any UG Degree",
         "source": "https://www.bduedu.in/online-ma/economics"
       },
       "duration": {
-        "value": "2 years",
+        "value": "2 Years (4 semesters), with an extension of up to two years beyond the two-year duration",
         "source": "https://www.bduedu.in/online-ma/economics"
       },
       "examMode": {
@@ -240,7 +261,7 @@
         "source": "https://www.bduedu.in/examination-guidelines"
       },
       "careerSupport": [],
-      "copy": "You can take the two-year online MA in Economics, Political Science, History, Public Administration or English. MA Economics covers Fiscal Economics, Indian Economic Development and Policy, and Micro Economic Analysis."
+      "copy": "Bharathidasan University offers the two-year online MA in Economics, English, Political Science, History and Public Administration. Sessions are live, and every lecture is recorded. Exams are online, so you do not travel to a centre."
     }
   },
   "blocked": [

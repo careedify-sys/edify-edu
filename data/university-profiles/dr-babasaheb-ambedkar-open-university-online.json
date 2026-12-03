@@ -218,30 +218,59 @@
     },
     "MA": {
       "pageUrl": "https://baouonline.edu.in/index.php/meg",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "Online MA is offered in English, Gujarati and Sociology, plus an MA in Journalism and Mass Communication.",
           "excerpt": "Master of Arts (English) / Master of Arts (Gujarati) / Master of Arts (Sociology)",
           "source": "https://baouonline.edu.in/"
+        },
+        {
+          "claim": "Each unit comes with self-learning material in PDF and a video lecture.",
+          "source": "https://baouonline.edu.in/index.php/meg"
         }
       ],
       "curriculum": [
         {
-          "claim": "MA English Sem 1: Indian Writing in English, History of English Literature (1550-1660), Western Literary Criticism, Translation Studies.",
+          "claim": "MA English, Semester 1: MEG-101 Indian Writing in English, MEG-102 History of English Literature (1550-1660), MEG-103 Western Literary Criticism, MEG-104 Translation Studies, MEG-105 Film Studies, MEG-106 Research Methodology.",
           "source": "https://baouonline.edu.in/index.php/meg"
+        },
+        {
+          "claim": "MA Gujarati, Year 1: MGT-101 Study of Author: Umashankar Joshi, MGT-102 Gujarati Language: Introduction and Study, MGT-103 Study of Classical Prose Work, MGT-104 Literary Essays and Writing Skills.",
+          "source": "https://baouonline.edu.in/index.php/mgt"
+        },
+        {
+          "claim": "MA Gujarati, Year 2: MGT-205 Study of Literary Form: Novel, MGT-206 Representative Gujarati Poetry, MGT-207 Literary Criticism/Theory, MGT-208 Indian and World Literature: Introduction to Works.",
+          "source": "https://baouonline.edu.in/index.php/mgt"
+        },
+        {
+          "claim": "MA Sociology, Year 1: MSO-01 Principles (Theory) of Sociology 1, MSO-02 Research Methods in Sociology, MSO-03 Indian Sociology, MSO-04 Gender and Society.",
+          "source": "https://baouonline.edu.in/index.php/mso"
+        },
+        {
+          "claim": "MA Sociology, Year 2: MSO-05 Principles of Sociology Part-2, MSO-06 Urban Sociology, MSO-07 Environmental Sociology, MSO-08 Regional Sociology.",
+          "source": "https://baouonline.edu.in/index.php/mso"
+        },
+        {
+          "claim": "MA Journalism and Mass Communication, Semester 1: Basic English Language Skills for Mass Media-1, Understanding Media, Mass Comm & Journalism, Media Occupations and Functions, Understanding the Society and Issues.",
+          "source": "https://baouonline.edu.in/index.php/majmc"
+        },
+        {
+          "claim": "MA Journalism and Mass Communication, Semester 2: Basic English Language Skills for Mass Media-2, Digital Media, Social Media, Immersive Media, Reporting Skills - Print, Radio, TV and Digital, Types of Professional Writing.",
+          "source": "https://baouonline.edu.in/index.php/majmc"
         }
       ],
       "eligibility": {
-        "value": "Bachelor's degree of any recognised university or a professional degree (MA English)",
+        "value": "English, Gujarati and Sociology: Bachelors degree of any recognized university or professional degree; MA Journalism and Mass Communication: graduates of any faculty of any statutory university",
         "source": "https://baouonline.edu.in/index.php/meg"
       },
       "duration": null,
       "examMode": {
-        "value": "Assignments plus term-end evaluation (70% weightage)",
+        "value": "Continuous evaluation through assignments (30%) plus term-end evaluation (70%), with term-end exams in July and January",
         "source": "https://baouonline.edu.in/index.php/meg"
       },
       "careerSupport": [],
-      "copy": "Online MA options are English, Gujarati and Sociology, plus an MA in Journalism and Mass Communication. MA English opens with Indian Writing in English, Western Literary Criticism and Translation Studies."
+      "copy": "Dr. Babasaheb Ambedkar Open University offers online MAs in English, Gujarati and Sociology, plus an MA in Journalism and Mass Communication. Each unit has a self-learning PDF and a video lecture. Assignments count for 30% and the term-end exam for 70%."
     }
   },
   "blocked": [],

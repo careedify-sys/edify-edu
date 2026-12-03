@@ -278,27 +278,50 @@
     },
     "MA": {
       "pageUrl": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "Online MA is in Public Administration, pitched at civil service aspirants.",
           "excerpt": "Ideal for Civil Service Aspirants",
           "source": "https://dbuniversity.ac.in/dbucdoe/"
+        },
+        {
+          "claim": "Lectures are live and recorded on an online LMS, with digital study material, assignments, quizzes and discussion forums.",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "Semester 1: State and its Elements, Introduction to Public Administration, Comparative and Development Administration, Public Policy, Elective I: Engaged Policy and Governance, Elective II: Policy Formulation - Structures and Processes.",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
+        },
+        {
+          "claim": "Semester 2: Administrative Theory and Principles, Indian Administration, Public Personnel Administration, Research Methodology, Elective I: Policy Implementation, Elective II: Organizational Behaviour.",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
+        },
+        {
+          "claim": "Semester 3: Budget and Financial Administration in India, Social Welfare Administration, Environmental Governance, Citizens and Administration, Elective I: Policy Analysis, Dissertation - Phase I.",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
+        },
+        {
+          "claim": "Semester 4: Decentralization and Local Governance, E-Governance, Elective I: Policy Implementation (PP), Tribal Development Policy in North East India, Dissertation - Phase II, Service-Learning Project.",
+          "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
+        }
+      ],
       "eligibility": {
-        "value": "Bachelor's Degree from a recognized university",
+        "value": "A Bachelor's degree or equivalent qualification from a recognized university or institution.",
         "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
       },
       "duration": {
-        "value": "2 Years",
-        "source": "https://dbuniversity.ac.in/dbucdoe/"
-      },
-      "examMode": {
-        "value": "NOT FOUND on the MA page",
+        "value": "2-year postgraduate programme, 4 semesters",
         "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
       },
-      "careerSupport": []
+      "examMode": {
+        "value": "Online examinations through the LMS, with live video proctoring, facial recognition and AI-based monitoring",
+        "source": "https://dbuniversity.ac.in/dbucdoe/online-ma-in-pa"
+      },
+      "careerSupport": [],
+      "copy": "Assam Don Bosco University offers its online MA in Public Administration and aims it at civil service aspirants. Lectures are live and recorded on an LMS. Exams are online through the LMS, with live video proctoring."
     }
   },
   "blocked": [],

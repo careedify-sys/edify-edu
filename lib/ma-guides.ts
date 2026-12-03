@@ -136,7 +136,9 @@ export type MaProblem = { path: string; reason: string }
 // ── Fixed lines ───────────────────────────────────────────────────────────────
 
 /** Printed for a subject with deb.online false, and nothing else is printed for it. */
-export const MA_SUBJECT_NOT_DEB_ONLINE_LINE = 'The UGC-DEB register shows no online entry for this MA subject in 2025-26 or 2026-27.'
+// The words live in lib/seo/ma-deb-lines.ts (import-free) so the DEB basis on
+// hero, badges and schema prints the same line (QA F2, 3 Dec 2026).
+export { MA_SUBJECT_NOT_DEB_ONLINE_LINE, MA_NO_ONLINE_MA_LINE, MA_GATED_VALIDITY_ANSWER } from './seo/ma-deb-lines'
 /** Printed for a subject with deb.online true. States the register reading only, never an approval year. */
 export const MA_SUBJECT_DEB_ONLINE_LINE = 'The UGC-DEB register lists an online entry for this MA subject.'
 export const MA_DEB_SOURCE_DOMAIN = 'deb.ugc.ac.in'
@@ -275,7 +277,7 @@ export function validateMaGuide(raw: unknown, expectedId: string, ctx: MaGuideCo
     if (v != null && typeof v !== 'string') { problems.push({ path: at, reason: 'not a string' }); return null }
     const t = clean(v)
     if (!t) return null
-    const bad = maTextProblem(t, max, claimTagged)
+    const bad = maTextProblem(t, max, claimTagged) ?? (employerProblem(t) ? EMPLOYER_HINT : null)
     if (bad) { problems.push({ path: at, reason: bad }); return null }
     return t
   }
@@ -307,7 +309,7 @@ export function validateMaGuide(raw: unknown, expectedId: string, ctx: MaGuideCo
       const subjects: string[] = []
       it.subjects.forEach((s, j) => {
         const t = clean(s)
-        const bad = t ? maTextProblem(t, 1) : 'empty subject'
+        const bad = t ? (maTextProblem(t, 1) ?? (employerProblem(t) ? EMPLOYER_HINT : null)) : 'empty subject'
         if (bad) problems.push({ path: `${p}.subjects[${j}]`, reason: bad })
         else subjects.push(t!)
       })
@@ -344,7 +346,7 @@ export function validateMaGuide(raw: unknown, expectedId: string, ctx: MaGuideCo
       if (!label || !value) { problems.push({ path: p, reason: 'empty label or value' }); return }
       const sp = sourceProblem(it?.source)
       if (sp) { problems.push({ path: p, reason: sp }); return }
-      const bad = maTextProblem(label, 1) ?? maTextProblem(value, 2)
+      const bad = maTextProblem(label, 1) ?? maTextProblem(value, 2) ?? (employerProblem(`${label} ${value}`) ? EMPLOYER_HINT : null)
       if (bad) { problems.push({ path: p, reason: bad }); return }
       if (/duration|length/i.test(label) && !DURATION_LIMIT_RE.test(label) && !DURATION_LIMIT_RE.test(value) && ctx.duration) {
         const gy = yearsIn(value), ly = yearsIn(ctx.duration)
@@ -420,7 +422,7 @@ export function validateMaGuide(raw: unknown, expectedId: string, ctx: MaGuideCo
         if (seenNames.has(normaliseSpecName(name))) { problems.push({ path: p, reason: `subject "${name}" listed twice` }); return }
         const sp = sourceProblem(it?.source)
         if (sp) { problems.push({ path: p, reason: sp }); return }
-        const nameBad = maTextProblem(name, 1)
+        const nameBad = maTextProblem(name, 1) ?? (employerProblem(name) ? EMPLOYER_HINT : null)
         if (nameBad) { problems.push({ path: p, reason: nameBad }); return }
         // The register reading. Its source must be the register itself.
         const deb = it?.deb
@@ -482,13 +484,12 @@ export function validateMaGuide(raw: unknown, expectedId: string, ctx: MaGuideCo
   }
 
   // careers
-  const EMPLOYER_HINT = 'names an employer or a hiring-partner list (careers text states roles, not companies)'
   let careers: ResolvedMaGuide['careers'] = null
   if (sec.careers != null) {
     const c = sec.careers
     const srcs = sourceList(c.sources, 'sections.careers.sources')
-    let t = text(c.text, 'sections.careers.text')
-    if (t && employerProblem(t)) { problems.push({ path: 'sections.careers.text', reason: EMPLOYER_HINT }); t = null }
+    // text() refuses employer names in every guide string (QA F1, 3 Dec 2026).
+    const t = text(c.text, 'sections.careers.text')
     const roles: string[] = []
     if (c.roles != null && !Array.isArray(c.roles)) problems.push({ path: 'sections.careers.roles', reason: 'not an array' })
     ;(Array.isArray(c.roles) ? c.roles : []).forEach((ro, i) => {
@@ -611,6 +612,14 @@ export function validateMaGuide(raw: unknown, expectedId: string, ctx: MaGuideCo
  */
 const EMPLOYER_RE = /\b(?:TCS|Tata Consultancy|Infosys|Wipro|HCL(?:Tech)?|Tech Mahindra|Accenture|Cognizant|Capgemini|Deloitte|KPMG|Ernst & Young|PwC|Genpact|Mphasis|LTIMindtree|Larsen & Toubro|Mindtree|Hexaware|Zoho|Flipkart|Paytm|Byju'?s|HDFC Bank|ICICI Bank|Axis Bank|Kotak|Reliance|Persistent Systems|Cyient|Mu Sigma|Concentrix|Teleperformance|Sutherland|Amazon|Google|Microsoft|IBM|Times of India|Hindustan Times|NDTV|India Today|The Hindu|Penguin|HarperCollins|Oxford University Press|EY|McKinsey|BCG|Bain)(?!\s*(?:Azure|Cloud|Web Services|Workspace|Office|Excel|Power|SQL|Dynamics|Ads|Analytics|Firebase|Watson|Db2|certified|certification|Scholar|Classroom))\b|\b(?:[Hh]iring|[Rr]ecruit(?:ing|ment)|[Pp]lacement|[Cc]orporate)\s+partners?\b|\b(?:[Rr]ecruiters|[Ee]mployers|[Cc]ompanies|[Ff]irms|[Oo]rganisations|[Oo]rganizations)\s+(?:such\s+as|like|include|including)\b|\b(?:[Pp]laced|[Hh]ired)\s+(?:at|with|by)\s+[A-Z][A-Za-z&]+/
 function employerProblem(t: string): boolean { return EMPLOYER_RE.test(t) }
+/**
+ * Applied to EVERY rendered MA guide string (overview, structure, subjects,
+ * syllabus courses, learning, eligibility, examMode, fit, careers, FAQ q/a),
+ * not careers only: an employer name in a FAQ answer reaches FAQPage JSON-LD
+ * (QA F1, 3 Dec 2026). The lookahead in EMPLOYER_RE keeps tool names such as
+ * "Microsoft Excel" and "Google Scholar" legal in course titles.
+ */
+const EMPLOYER_HINT = 'names an employer or a hiring-partner list (guide text states the programme, not companies)'
 
 // ── Context from lib/data.ts and the profile file ─────────────────────────────
 

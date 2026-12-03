@@ -502,16 +502,21 @@
     },
     "MA": {
       "pageUrl": "https://manavrachnaonline.com/online-ma-english/",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "MA English can be taken with or without a dissertation; live sessions, recorded lectures and faculty mentorship.",
           "excerpt": "complete M.A. English with or without Dissertation",
           "source": "https://manavrachnaonline.com/online-ma-english/"
+        },
+        {
+          "claim": "Live lectures run on Saturday and Sunday, with recorded lectures and LMS access at any hour.",
+          "source": "https://manavrachnaonline.com/online-ma-english/"
         }
       ],
       "curriculum": [
         {
-          "claim": "Electives include Continental Literature; dissertation and seminar carry 12 credits.",
+          "claim": "Courses include: English Literature: From Chaucer to Marvell, Shakespearean Drama, English Novel, English Literature down the Ages, Postcolonial Literature, Literary Theory.",
           "source": "https://manavrachnaonline.com/online-ma-english/"
         }
       ],
@@ -524,17 +529,16 @@
         "source": "https://manavrachnaonline.com/online-ma-english/"
       },
       "examMode": {
-        "value": null,
-        "source": null
+        "value": "Online technology-enabled proctored exams; 30% internal (assignments), 70% end-term",
+        "source": "https://manavrachnaonline.com/online-ma-english/"
       },
       "careerSupport": [
         {
-          "claim": "Resume and interview preparation; placement opportunities in academia, publishing and media.",
-          "excerpt": "resume preparation, interview preparation, and placement opportunities",
+          "claim": "The page lists resume preparation, interview preparation, placement assistance, and virtual and offline placement drives.",
           "source": "https://manavrachnaonline.com/online-ma-english/"
         }
       ],
-      "copy": "The online MA English can be taken with or without a dissertation. Live sessions, recorded lectures and faculty mentorship support it, and electives include Continental Literature."
+      "copy": "Manav Rachna's online MA English comes with or without a dissertation. Live lectures are on weekends, and recordings stay on the LMS. Exams are online and proctored."
     }
   },
   "blocked": [],

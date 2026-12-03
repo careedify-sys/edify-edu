@@ -184,28 +184,63 @@
     },
     "MA": {
       "pageUrl": "https://www.svuonline.in/online-ma-english",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "MA English open to graduates of any discipline; MA Economics (separate page) requires Economics at degree level.",
           "excerpt": "prior study of English at the undergraduate level is not required",
           "source": "https://www.svuonline.in/online-ma-english"
+        },
+        {
+          "claim": "MA Economics runs on an LMS with live sessions, recorded content, e-books and e-journals.",
+          "source": "https://www.svuonline.in/online-ma-economics"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "MA English, Semester 1: Poetry-I (Chaucer to Browning), Drama (Marlowe to Beckett), Fiction-I (Fielding to Dickens), Prose (Bacon to Woolf), Generic Elective-I, Generic Elective-II.",
+          "source": "https://www.svuonline.in/online-ma-english"
+        },
+        {
+          "claim": "MA English, Semester 2: Poetry-II (Classical & 20th Century), Shakespearean Studies, Fiction-II (20th Century), Literary Masterpieces, Generic Elective, Human Values and Professional Ethics-II (audit).",
+          "source": "https://www.svuonline.in/online-ma-english"
+        },
+        {
+          "claim": "MA English, Semester 3: Indian Writings in English-I, Literary Criticism, Generic Elective, Communication, Soft Skills & Etiquette, Skill-oriented Course, Open Elective.",
+          "source": "https://www.svuonline.in/online-ma-english"
+        },
+        {
+          "claim": "MA English, Semester 4: Indian Writing in English-II, Literary Criticism & Theory, Generic Elective, India & Literary Creativity, Multidisciplinary Course, Open Elective.",
+          "source": "https://www.svuonline.in/online-ma-english"
+        },
+        {
+          "claim": "MA Economics, Semester 1: Micro-Economic Analysis-I, Macro-Economic Analysis-I, Public Economics-I, Mathematical Methods in Economics, Generic Elective-I, Generic Elective-II.",
+          "source": "https://www.svuonline.in/online-ma-economics"
+        },
+        {
+          "claim": "MA Economics, Semester 2: Micro-Economic Analysis-II, Macro-Economic Analysis-II, Federal Finance, Statistical Methods in Economics, Generic Elective-I, Generic Elective-II.",
+          "source": "https://www.svuonline.in/online-ma-economics"
+        },
+        {
+          "claim": "MA Economics, Semester 3: Economics of Growth and Development, Indian Economy, Communication and Soft Skills, Generic Elective-I, Generic Elective-II.",
+          "source": "https://www.svuonline.in/online-ma-economics"
+        },
+        {
+          "claim": "MA Economics, Semester 4: Rural Development, Financial Institutions and Markets, Human Resource and Sustainable Development, Generic Elective-I, Generic Elective-II.",
+          "source": "https://www.svuonline.in/online-ma-economics"
+        }
+      ],
       "eligibility": {
-        "value": "Bachelor's degree of minimum three years from a recognised university (MA English); MA Economics needs Economics at UG level",
+        "value": "English: bachelor's degree of minimum three years from a recognised university or equivalent, in any discipline, with no prior English at UG required; Economics: the same degree rule, and Economics must have been studied at UG",
         "source": "https://www.svuonline.in/online-ma-english"
       },
-      "duration": {
-        "value": null,
-        "source": null
-      },
+      "duration": null,
       "examMode": {
-        "value": "End-semester examinations as per university regulations (MA English); MA Economics: online examinations/assessments as prescribed",
-        "source": "https://www.svuonline.in/online-ma-english"
+        "value": "Economics: remote-proctored online exams, slot booked by the student; English: end-semester examinations as per university regulations plus internal tests",
+        "source": "https://www.svuonline.in/online-ma-economics"
       },
       "careerSupport": [],
-      "copy": null
+      "copy": "Sri Venkateswara University offers online MAs in English and Economics. MA English is open to graduates of any discipline, while MA Economics needs Economics at degree level. MA Economics exams are remote-proctored, and you book your own slot."
     }
   },
   "blocked": [],

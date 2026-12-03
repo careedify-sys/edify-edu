@@ -1,0 +1,137 @@
+{
+  "id": "choudhary-charan-singh-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/choudhary-charan-singh-university-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Six MA subjects run online at Choudhary Charan Singh University, Meerut: Education, Economics, English, History, Political Science and Sociology. Each lasts 2 years, with lectures, study material and assessments delivered through a digital platform. All six gained UGC-DEB online rows in the 2026-27 July session, and the register shows no online MA rows for 2025-26.",
+      "sources": [
+        "https://www.ccsuniversitycdoe.com/online-programs.html",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "structure": {
+      "text": "Every subject prints a four-semester course list of its own. Some add practical work: History has a research project each semester, Economics adds an industrial visit, a 4-week summer internship and a field survey, and Education includes 10 days of school observation and a 20-day internship.",
+      "items": [
+        { "label": "Duration", "value": "2 years", "source": "https://www.ccsuniversitycdoe.com/online-programs.html" }
+      ],
+      "sources": [
+        "https://www.ccsuniversitycdoe.com/masters-history-ol.html",
+        "https://www.ccsuniversitycdoe.com/masters-economics-ol.html",
+        "https://www.ccsuniversitycdoe.com/masters-in-education-ol.html"
+      ]
+    },
+    "learning": {
+      "text": "The mode of learning is online.",
+      "items": [
+        { "text": "Lectures, study materials and assessments come through a digital platform.", "source": "https://www.ccsuniversitycdoe.com/online-programs.html" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "History",
+        "specSlug": "history",
+        "text": "Entry needs a bachelor's degree with 50% aggregate and History as a main subject, or 45% in History, or a master's degree with 50%. The course runs from historiography through ancient and medieval India to modern India, with a research project in every semester.",
+        "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html",
+        "deb": { "online": true, "row": "Row 13654: 2026-27, July, Online(OL), Choudhary Charan Singh University, MASTER OF ARTS (HISTORY); no 2025-26 online MA row", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Historiography: Concepts, Methods, Approaches and Tools", "Research Methodology", "Elective: History of Modern Europe (1789-1919) or History of Indian Cinema", "Elective: Historical Tourism in India or Legendary and Religious sites of Uttar Pradesh", "Research Project"], "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html" },
+          { "semester": 2, "subjects": ["Elective: History of Ancient India (Earliest Times to Post Harappan Settlement) or Ancient Indian Epigraphy and Numismatics", "History of Ancient India (Vedic Age to Mauryan Empire)", "History of Ancient India (Shunga Dynasty to Rajput Era)", "Elective: History of Journalism in India or Socio, Economy and Cultural History and Ancient India", "Research Project"], "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html" },
+          { "semester": 3, "subjects": ["Elective: History of South India (Sangam Age to Vijay Nagar Empire) or Bhakti Movement in India", "History of Medieval India (1206-1526)", "History of Medieval India (1526-1707)", "Political and Cultural History of Western Uttar Pradesh", "Research Project"], "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html" },
+          { "semester": 4, "subjects": ["Elective: History of Modern India (1707-1885) or Economic History of British India (1757-1950)", "Elective: History of Modern India (1885-1950), Heritage and Tourism, or Vanvasi: Their History and Culture", "Elective: Socio-Cultural History of Modern India (1757-1947) or Women through Ages", "Elective: History of Modern World (1920-1960) or Important Personalities of India", "Research Project"], "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html" }
+        ]
+      },
+      {
+        "name": "Economics",
+        "specSlug": "economics",
+        "text": "Entry needs graduation in Economics or an allied discipline with 50%, and the page also accepts a BA or BSc with Mathematics at UG or 10+2 level, or a BBA, BCom or BCA. Core papers cover micro and macro theory, public finance and international economics, and every semester carries electives.",
+        "source": "https://www.ccsuniversitycdoe.com/masters-economics-ol.html",
+        "deb": { "online": true, "row": "Row 13658: 2026-27, July, Online(OL), Choudhary Charan Singh University, MASTER OF ARTS (ECONOMICS); no 2025-26 online MA row", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Micro Economics", "Macro Economics", "Indian Economy", "Elective: Mathematical Economics / Labour Economics / History of Economic Thought", "Industrial Visit", "Minor elective (other faculty): Basic Economics"], "source": "https://www.ccsuniversitycdoe.com/masters-economics-ol.html" },
+          { "semester": 2, "subjects": ["Advance Economic Theory", "Statistical Methods for Economic Analysis", "Development Economics", "Elective: Computer Application in Economics / Indian Economic Thoughts / Economy of Uttar Pradesh", "Summer Internship (4 Weeks)"], "source": "https://www.ccsuniversitycdoe.com/masters-economics-ol.html" },
+          { "semester": 3, "subjects": ["Public Finance", "Research Methodology", "Elective: Economics of Infrastructure / Econometrics / Agricultural Economics", "Elective: Rural Development / Demography / Industrial Economics", "Field Survey"], "source": "https://www.ccsuniversitycdoe.com/masters-economics-ol.html" },
+          { "semester": 4, "subjects": ["International Economics", "Elective: Indian Public Finance / Institutional Economics / Public Policy", "Elective: Economics of Education / Applied Econometrics / Economics of Health", "Elective: Environmental Economics / Gender Economics / Economics of Insurance", "Research Project"], "source": "https://www.ccsuniversitycdoe.com/masters-economics-ol.html" }
+        ]
+      },
+      {
+        "name": "English",
+        "specSlug": "english",
+        "text": "Entry needs a bachelor's degree with 50% aggregate and English as a main subject, or 45% in English, or a master's degree with 50%. Courses run from Chaucer and Shakespeare to Indian writing in English, and semester 4 includes a term paper.",
+        "source": "https://www.ccsuniversitycdoe.com/masters-english-ol.html",
+        "deb": { "online": true, "row": "Row 13655: 2026-27, July, Online(OL), Choudhary Charan Singh University, MASTER OF ARTS (ENGLISH); no 2025-26 online MA row", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Chaucer to Milton", "Restoration to 1798", "Shakespeare", "Fundamentals of Literary Criticism"], "source": "https://www.ccsuniversitycdoe.com/masters-english-ol.html" },
+          { "semester": 2, "subjects": ["English Linguistics and Phonetics", "Romantic Literature", "Victorian Poetry", "American Literature"], "source": "https://www.ccsuniversitycdoe.com/masters-english-ol.html" },
+          { "semester": 3, "subjects": ["Victorian Fiction and Prose", "Twentieth Century British Poetry", "Twentieth Century British Fiction and Drama", "Research Methodology"], "source": "https://www.ccsuniversitycdoe.com/masters-english-ol.html" },
+          { "semester": 4, "subjects": ["Indian Aesthetics", "Indian Writing in English", "New Literatures in English", "World Literature in Translation or Literary Theories (Application)", "Term Paper (Internal Assessment)"], "source": "https://www.ccsuniversitycdoe.com/masters-english-ol.html" }
+        ]
+      },
+      {
+        "name": "Education",
+        "specSlug": "education",
+        "text": "Entry needs at least 50% in a BEd, BA-BEd, BSc-BEd, BElEd or DElEd, together with an undergraduate degree at 50%. The course includes 10 days of school observation, a 20-day internship in a teacher education institute and a dissertation.",
+        "source": "https://www.ccsuniversitycdoe.com/masters-in-education-ol.html",
+        "deb": { "online": true, "row": "Row 13657: 2026-27, July, Online(OL), Choudhary Charan Singh University, MASTER OF ARTS (EDUCATION); no 2025-26 online MA row", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Philosophical Foundations of Education", "Psychology of Learning and Development", "Sociological Foundations of Education", "History of Indian Education and Economic Issues", "Reading and Review of four Classic Books on Education", "Seminar Presentations on Philosophical and Psycho-social issues of Education"], "source": "https://www.ccsuniversitycdoe.com/masters-in-education-ol.html" },
+          { "semester": 2, "subjects": ["Educational Studies and System", "Fundamental of Research Methodology", "Perspective, Research and Issues in Teacher Education", "Education Technology and ICT", "School Observation (10 days)", "Submission and Presentation of Research Proposal for Dissertation"], "source": "https://www.ccsuniversitycdoe.com/masters-in-education-ol.html" },
+          { "semester": 3, "subjects": ["Research Designs, Statistics and Report Writing", "Testing, Measurement and Evaluation in Education", "Specialisation group: Elementary Education or Secondary and Senior Secondary Education (two papers each)", "Reading and Review of two research papers", "Internship in a Teacher Education Institute (20 days)"], "source": "https://www.ccsuniversitycdoe.com/masters-in-education-ol.html" },
+          { "semester": 4, "subjects": ["Curriculum Development", "Educational Management, Administration and Leadership", "Any two optional: Pre-Service and In-Service Teacher Education; Comparative Education; Guidance and Counselling; Academic Writing; Yoga and Health Education; Self Development and Communication Skills", "Dissertation"], "source": "https://www.ccsuniversitycdoe.com/masters-in-education-ol.html" }
+        ]
+      },
+      {
+        "name": "Political Science",
+        "specSlug": "political-science",
+        "text": "Entry needs a bachelor's degree in any faculty with 50% aggregate, or 45% in Political Science, or a master's degree with 50%. The course pairs Indian and Western political thought with administration and comparative politics, and a dissertation with viva-voce appears in semesters 2 and 4.",
+        "source": "https://www.ccsuniversitycdoe.com/masters-political-science-ol.html",
+        "deb": { "online": true, "row": "Row 13656: 2026-27, July, Online(OL), Choudhary Charan Singh University, MASTER OF ARTS (POLITICAL SCIENCE); no 2025-26 online MA row", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Traditions of Political Thinking", "Comparative Politics", "Indian Political System", "International Relations"], "source": "https://www.ccsuniversitycdoe.com/masters-political-science-ol.html" },
+          { "semester": 2, "subjects": ["Administrative Theory", "Ancient Indian Political Thought", "Contemporary Political Theory", "Research Methodology", "Core elective: Indian Political Economy or Social Science: Bharatiya Vision", "Minor elective (other faculty): Constitution of India or Democracy in India", "Dissertation and Viva-Voce"], "source": "https://www.ccsuniversitycdoe.com/masters-political-science-ol.html" },
+          { "semester": 3, "subjects": ["Western Political Thought", "Indian Administration", "Core elective: Modern Indian Political Thought or Modern Western Political Theory", "Indian Tradition of Political Thinking or Indian Public Governance"], "source": "https://www.ccsuniversitycdoe.com/masters-political-science-ol.html" },
+          { "semester": 4, "subjects": ["State Politics in India", "Foundations of Indian Political Theory", "Political Sociology", "Core elective: Political Leadership in India or Contemporary Political Issues", "Indian Democracy or Local Governance in India", "Dissertation and Viva-Voce"], "source": "https://www.ccsuniversitycdoe.com/masters-political-science-ol.html" }
+        ]
+      },
+      {
+        "name": "Sociology",
+        "specSlug": "sociology",
+        "text": "Entry needs a bachelor's degree in any faculty with 50% aggregate, or 45% in Sociology, or a master's degree with 50%. A research project or dissertation runs through all four semesters, next to theory, rural studies and social change.",
+        "source": "https://www.ccsuniversitycdoe.com/masters-sociology-ol.html",
+        "deb": { "online": true, "row": "Row 13653: 2026-27, July, Online(OL), Choudhary Charan Singh University, MASTER OF ARTS (SOCIOLOGY); no 2025-26 online MA row", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Sociological Concepts", "Classical Sociological Thinkers", "Methodology of Social Research", "Rural Sociology", "Research Project / Dissertation", "Minor (other department): Social Problems in India"], "source": "https://www.ccsuniversitycdoe.com/masters-sociology-ol.html" },
+          { "semester": 2, "subjects": ["Neo-Classical Theories", "Basic Statistics in Social Research", "Society in India", "Explanation in Social Science", "Research Project / Dissertation", "Minor (other department): Society and Culture in India"], "source": "https://www.ccsuniversitycdoe.com/masters-sociology-ol.html" },
+          { "semester": 3, "subjects": ["Modern Sociological Theories", "Rural Studies", "Social Change: Concepts and Theories", "Core optional: Environmental Sociology or Political Sociology", "Research Project / Dissertation"], "source": "https://www.ccsuniversitycdoe.com/masters-sociology-ol.html" },
+          { "semester": 4, "subjects": ["Social Change in India", "Perspectives on Indian Society", "Classifications in Sociology", "Sociology of Marginalized Groups", "Research Project / Dissertation"], "source": "https://www.ccsuniversitycdoe.com/masters-sociology-ol.html" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "text": "Each subject sets its own graduation rule, listed under that subject. SC/ST candidates get a 5% relaxation in the minimum marks.",
+      "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You want a classic arts or education subject and like having six to choose from under one structure.", "basis": "subjects" },
+        { "text": "You want hands-on work built in, such as the Economics summer internship or the school observation in Education.", "basis": "syllabus" }
+      ],
+      "skip": [
+        { "text": "Your degree is outside the subject and below 50% aggregate. Most subjects ask for 50%, or 45% in the subject itself.", "basis": "subjects" },
+        { "text": "You want the MA in Education but hold no BEd or similar teacher qualification. The page requires one.", "basis": "subjects" }
+      ]
+    },
+    "careers": {
+      "text": "Graduates of these MA subjects usually look at teaching, research and writing roles that suit their subject.",
+      "roles": ["School teacher", "Research assistant", "Content writer", "Survey and data assistant", "Policy research assistant"],
+      "sources": ["https://www.ccsuniversitycdoe.com/online-programs.html"]
+    },
+    "faqs": [
+      { "q": "Which MA subjects does CCS University offer online?", "a": "Six: Education, Economics, English, History, Political Science and Sociology.", "source": "https://www.ccsuniversitycdoe.com/online-programs.html" },
+      { "q": "How long is the CCSU online MA?", "a": "2 years for every subject. The pages print no maximum duration.", "source": "https://www.ccsuniversitycdoe.com/online-programs.html" },
+      { "q": "Is there a relaxation in marks for SC/ST candidates?", "a": "Yes. SC/ST candidates get a 5% relaxation in the minimum marks.", "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html" },
+      { "q": "How are exams held for the online MA?", "a": "The university does not state the exam format for its online programmes. Its FAQ describes centre-based exams for distance (ODL) learners only, so confirm the online format before you enrol.", "source": "https://www.ccsuniversitycdoe.com/faqs.html" },
+      { "q": "When did the UGC-DEB register first list these MAs as online?", "a": "All six have online rows from the 2026-27 July session. The register shows no online MA rows for the university in 2025-26.", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+    ]
+  }
+}

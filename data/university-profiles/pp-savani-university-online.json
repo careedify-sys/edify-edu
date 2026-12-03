@@ -239,13 +239,18 @@
     },
     "MA": {
       "pageUrl": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",
-      "highlights": [],
-      "curriculum": [
+      "checkedOn": "2026-12-03",
+      "highlights": [
         {
-          "claim": "MA (English) and MA (French) listed as OL-mode entitled programmes; only MA (French) appears in the 'List of the Programme (Online Mode)'",
+          "claim": "Online MAs are offered in English and French.",
+          "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
+        },
+        {
+          "claim": "Courses run on an LMS with video lectures, e-books, quizzes, discussion forums and live classes.",
           "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
         }
       ],
+      "curriculum": [],
       "eligibility": {
         "value": "Graduation in a relevant discipline from a recognised university",
         "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
@@ -254,11 +259,9 @@
         "value": "2 years",
         "source": "https://www.ppsu.ac.in/centre-for-distance-and-online-education"
       },
-      "examMode": {
-        "value": null,
-        "source": null
-      },
-      "careerSupport": []
+      "examMode": null,
+      "careerSupport": [],
+      "copy": "P P Savani University offers online MAs in English and French. Courses run on an LMS with video lectures, e-books, quizzes and live classes."
     },
     "MSc": {
       "pageUrl": "https://www.ppsu.ac.in/centre-for-distance-and-online-education",

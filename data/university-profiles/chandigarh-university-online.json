@@ -106,6 +106,62 @@
         }
       ],
       "copy": "Chandigarh University's online MBA takes two years over four semesters and carries 92 credits. It comes in two variants. One bundles certificates from Harvard Business Publishing, PMI and PwC, and PwC experts co-teach two finance subjects in it; the other has a single value-added certificate. Students can choose a dual specialisation, sit exams online through the learning management system, and use career services such as resume workshops and mock interviews."
+    },
+    "MA": {
+      "pageUrl": "https://www.onlinecu.in/ma-english.php",
+      "checkedOn": "2026-12-03",
+      "highlights": [
+        {
+          "claim": "Online MAs in English, Economics, and Journalism and Mass Communication.",
+          "source": "https://www.onlinecu.in/ma-english.php"
+        },
+        {
+          "claim": "Course material on the LMS includes e-books, webinars and recorded video lectures.",
+          "source": "https://www.onlinecu.in/ma-economics.php"
+        }
+      ],
+      "curriculum": [
+        {
+          "claim": "MA English, Semester 1: Literary Criticism and Critical Approaches- I, British Poetry Till 17th Century, British Drama - I, Early British Fiction, English Language.",
+          "source": "https://www.onlinecu.in/ma-english.php"
+        },
+        {
+          "claim": "MA English, Semester 2: Literary Criticism and Critical Approaches- II, British Poetry of 19th and 20th Century, British Drama - II (19th and 20th Century), British Novel of 19th and 20th Century, Indian Writing in English.",
+          "source": "https://www.onlinecu.in/ma-english.php"
+        },
+        {
+          "claim": "MA Economics, Semester 1: Micro Economic Analysis, Macro Economic Analysis, Mathematics for Economics, Indian Economy, Professional Business Communication.",
+          "source": "https://www.onlinecu.in/ma-economics.php"
+        },
+        {
+          "claim": "MA Economics, Semester 2: Advanced Micro Economic Analysis, Advanced Macro Economic Analysis, Statistics for Economics, Agriculture Economics, Economics of Growth and Development.",
+          "source": "https://www.onlinecu.in/ma-economics.php"
+        },
+        {
+          "claim": "MA Journalism and Mass Communication, Semester 1: Print Journalism: Reporting and Editing, Communication Theories & Models, Professional Business Communication, National & International Issues & Affairs, Mass Media : History and Contemporary Scenario.",
+          "source": "https://www.onlinecu.in/ma-journalism-and-mass-communication.php"
+        },
+        {
+          "claim": "MA Journalism and Mass Communication, Semester 2: Media Literacy & Critical Thinking, Television Journalism, Radio Journalism, Media Laws and Ethics, Introduction to Film Studies.",
+          "source": "https://www.onlinecu.in/ma-journalism-and-mass-communication.php"
+        }
+      ],
+      "eligibility": {
+        "value": "English: graduation in any discipline, preferably with English as a subject, or BA (Hons.) English; Economics: Bachelor's Degree with Economics as a compulsory subject at graduation; JMC: Bachelor's Degree or equivalent from a recognized Board/University",
+        "source": "https://www.onlinecu.in/ma-english.php"
+      },
+      "duration": null,
+      "examMode": {
+        "value": "Online through the LMS; on-demand examination the student schedules",
+        "source": "https://www.onlinecu.in/ma-english.php"
+      },
+      "careerSupport": [
+        {
+          "claim": "The page lists a free career counselling session and job portal access.",
+          "source": "https://www.onlinecu.in/ma-english.php"
+        }
+      ],
+      "copy": "Chandigarh University offers online MAs in English, Economics, and Journalism and Mass Communication. Exams are online through the LMS, on a date you schedule. Course material includes e-books, webinars and recorded lectures."
     }
   },
   "notes": "Programme-only profile created 2026-12-02 from audits/verify/programmes-approved-2026-12-02/chandigarh-university-online.json. No university-level sections: the university profile page renders nothing from this file."

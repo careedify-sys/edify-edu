@@ -196,27 +196,58 @@
     },
     "MA": {
       "pageUrl": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-economics-programme",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "Online MA in Economics, History and Political Science.",
           "excerpt": "Two Years Online Master of Arts (Political Science) Programme",
           "source": "https://cdoe.cuhimachal.ac.in/"
+        },
+        {
+          "claim": "Courses run on SWAYAM as the LMS, with recorded lectures and periodic live discussion sessions for each course.",
+          "source": "https://cdoe.cuhimachal.ac.in/faqs"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "MA Economics, Semester 1: Microeconomic Theory, Mathematics for Economists, Contemporary Issues in Indian Economy-I, Statistical Methods, Basics of Macro Economics, Indian Knowledge System.",
+          "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-economics-programme"
+        },
+        {
+          "claim": "MA Economics, Semester 2: Macroeconomic Theory, Development Economics, International Economics, Introductory Econometrics, Indian Economic Thought (IKS), Contemporary Issues in Indian Economy-II.",
+          "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-economics-programme"
+        },
+        {
+          "claim": "MA History, Semester 1: Political and Economic History of India up to 8th CE, Political and Economic History of India 8th to 16th c. CE, Society, Culture and Dharma in India up to early medieval period, Outline of Historical Tourism, Indian Knowledge System, Ancient Indian Political Institutions.",
+          "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-history-programme"
+        },
+        {
+          "claim": "MA History, Semester 2: Political and Economic History of India during 16th-17th Centuries, National Movement of India-I: 1757 to 1857, National Movement of India-II: 1858 to 1947, Understanding Archaeology, Science and Technology in Ancient India (IKS), Contemporary Issues in Indian Economy-II.",
+          "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-history-programme"
+        },
+        {
+          "claim": "MA Political Science, Semester 1: POL-421 (name not printed), Comparative Politics, Public Administration, Western Political Thought, Indian Knowledge System, Foundation of Indian Culture (IDC).",
+          "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-political-science-programme"
+        },
+        {
+          "claim": "MA Political Science, Semester 2: Political Theory, Indian Political Thought, International Relations, Federalism in India, Political Sociology, Ancient Indian Political Institutions.",
+          "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-political-science-programme"
+        }
+      ],
       "eligibility": {
-        "value": "Three-year bachelor's degree from a recognised university with minimum 120 credits; no entrance test",
+        "value": "Three-year Bachelor/Undergraduate degree from a recognised university, or equivalent with minimum 120 credits; no entrance test for admission to any MA Programme",
         "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-economics-programme"
       },
       "duration": {
-        "value": "Two years",
-        "source": "https://cdoe.cuhimachal.ac.in/"
+        "value": "2 Years (4 Semesters)",
+        "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-arts-economics-programme"
       },
       "examMode": {
-        "value": "Proctored exams",
+        "value": "Proctored examinations",
         "source": "https://cdoe.cuhimachal.ac.in/faqs"
       },
-      "careerSupport": []
+      "careerSupport": [],
+      "copy": "Central University of Himachal Pradesh offers online MAs in Economics, History and Political Science. Courses run on SWAYAM, with recorded lectures and a live discussion session now and then. There is no entrance test."
     },
     "MCA": {
       "pageUrl": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-computer-applications-mca-programme",

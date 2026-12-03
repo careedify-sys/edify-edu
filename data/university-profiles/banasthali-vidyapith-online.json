@@ -92,6 +92,7 @@
     },
     "MA": {
       "pageUrl": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "Online MA in English, Economics, History, Political Science and Sociology.",
@@ -101,18 +102,16 @@
       ],
       "curriculum": [],
       "eligibility": {
-        "value": "Bachelor's degree from Banasthali Vidyapith or a university it recognises as equivalent (MA English row)",
+        "value": "Bachelor's Degree from Banasthali Vidyapith or from a university recognized by Banasthali Vidyapith as equivalent there to",
         "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"
       },
       "duration": {
-        "value": "NOT FOUND per programme",
-        "source": null
+        "value": "2 Years",
+        "source": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html"
       },
-      "examMode": {
-        "value": "NOT FOUND",
-        "source": null
-      },
-      "careerSupport": []
+      "examMode": null,
+      "careerSupport": [],
+      "copy": "Banasthali Vidyapith lists five online MAs: English, Economics, History, Political Science and Sociology. Each one takes two years."
     },
     "BA": {
       "pageUrl": "http://banasthali.org/banasthali/wcms/en/home/admissions/highereducation/Online-Education.html",

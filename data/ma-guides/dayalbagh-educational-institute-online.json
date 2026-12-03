@@ -1,0 +1,69 @@
+{
+  "id": "dayalbagh-educational-institute-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/dayalbagh-educational-institute-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "At Dayalbagh Educational Institute (DEI), the only online MA is in Theology. It sits on a short online list of five programmes, with BBA, B.Com (Hons), BA (Hons) and an M.Com in International Business. No other MA subject appears on that list.",
+      "sources": ["https://www.dei.ac.in/dei/distanceEducation/index.php/2014-05-03-05-27-40"]
+    },
+    "structure": {
+      "items": [
+        { "label": "Duration", "value": "2 years", "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf" },
+        { "label": "Credits", "value": "76", "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf" }
+      ]
+    },
+    "learning": {
+      "items": [
+        { "text": "Learners work through videos and e-content on the DEI portal at their own pace and time.", "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf" },
+        { "text": "The e-content follows the SWAYAM four-quadrant approach.", "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "Theology", "specSlug": null, "notOnSite": true,
+        "text": "Theology is DEI's one online MA. The pages checked do not publish a semester-wise course list for it.",
+        "source": "https://www.dei.ac.in/dei/distanceEducation/index.php/2014-05-03-05-27-40",
+        "deb": { "online": true, "row": "row 11286, 2026-27 July Online(OL) MASTER OF ARTS (THEOLOGY); 2025-26 row 3489 Online(OL)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      { "name": "English", "specSlug": "english", "source": "https://www.dei.ac.in/dei/distanceEducation/index.php/2014-05-03-05-27-40", "deb": { "online": false, "row": "no Online(OL) row; Theology is DEI's only MA row in the register", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Political Science", "specSlug": "political-science", "source": "https://www.dei.ac.in/dei/distanceEducation/index.php/2014-05-03-05-27-40", "deb": { "online": false, "row": "no Online(OL) row; Theology is DEI's only MA row in the register", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Sociology", "specSlug": "sociology", "source": "https://www.dei.ac.in/dei/distanceEducation/index.php/2014-05-03-05-27-40", "deb": { "online": false, "row": "no Online(OL) row; Theology is DEI's only MA row in the register", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Psychology", "specSlug": "psychology", "source": "https://www.dei.ac.in/dei/distanceEducation/index.php/2014-05-03-05-27-40", "deb": { "online": false, "row": "no Online(OL) row; Theology is DEI's only MA row in the register", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Economics", "specSlug": "economics", "source": "https://www.dei.ac.in/dei/distanceEducation/index.php/2014-05-03-05-27-40", "deb": { "online": false, "row": "no Online(OL) row; Theology is DEI's only MA row in the register", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "History", "specSlug": "history", "source": "https://www.dei.ac.in/dei/distanceEducation/index.php/2014-05-03-05-27-40", "deb": { "online": false, "row": "no Online(OL) row; Theology is DEI's only MA row in the register", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Public Administration", "specSlug": "public-administration", "source": "https://www.dei.ac.in/dei/distanceEducation/index.php/2014-05-03-05-27-40", "deb": { "online": false, "row": "no Online(OL) row; Theology is DEI's only MA row in the register", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } }
+    ],
+    "eligibility": {
+      "text": "You need to be a graduate with Honours, or a graduate with at least 55% marks or a CGPA of 5.5 out of 10.",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    "examMode": {
+      "value": "Proctored pen-and-paper examinations, with no computer-based online exam and no remote proctoring",
+      "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You want to study Theology, which is the only MA DEI runs online.", "basis": "subjects" },
+        { "text": "You prefer recorded videos and e-content that you can work through on your own schedule.", "basis": "learning" }
+      ],
+      "skip": [
+        { "text": "You want to sit exams from home. DEI holds proctored pen-and-paper exams.", "basis": "examMode" },
+        { "text": "You want English, Economics or another common MA subject online. DEI offers none of them in online mode.", "basis": "subjects" }
+      ]
+    },
+    "careers": {
+      "text": "Theology graduates commonly move into research support, writing or editorial jobs.",
+      "roles": ["Research assistant", "Content writer", "Editorial assistant"],
+      "support": [
+        { "text": "In the online programmes, each mentor counsels fewer than 50 learners.", "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf" }
+      ]
+    },
+    "faqs": [
+      { "q": "Which MA can I study online at Dayalbagh Educational Institute?", "a": "Only Theology. It is one of five programmes on DEI's online list.", "source": "https://www.dei.ac.in/dei/distanceEducation/index.php/2014-05-03-05-27-40" },
+      { "q": "How are exams held for the DEI online MA?", "a": "DEI uses proctored pen-and-paper exams. There is no computer-based online exam and no remote proctoring.", "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf" },
+      { "q": "What do I need to apply for the DEI online MA in Theology?", "a": "An honours degree, or a degree with at least 55% marks or a CGPA of 5.5 out of 10.", "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf" },
+      { "q": "How long is the DEI online MA in Theology?", "a": "It takes 2 years and carries 76 credits.", "source": "https://www.dei.ac.in/dei/distanceEducation/files/CIQA%202025-26/CIQA%202025-26.pdf" }
+    ]
+  }
+}

@@ -342,7 +342,8 @@ export default function UniProgramBody({ u, program, programSlug, pd, customH1, 
     { q: `What placement support does ${cleanName} provide?`,
       a: `Our counsellor can confirm the current placement support offered by ${cleanName} for this programme.` },
     { q: `What is the EMI for ${cleanName} ${program}?`,
-      a: `${emiSentence(programmeEmiFrom(u, program), program === 'MBA' ? undefined : NO_PROGRAMME_EMI)} Our counsellor can confirm the current EMI tenure options and lender panel.` },
+      // MA QA N5 (3 Dec 2026): no "lender panel" on MA; FeeBreakdown names no lender for MA either.
+      a: `${emiSentence(programmeEmiFrom(u, program), program === 'MBA' ? undefined : NO_PROGRAMME_EMI)} Our counsellor can confirm the current EMI tenure options${isMa ? '' : ' and lender panel'}.` },
   ]
 
   // Mode-unverified universities: the template set above asserts a valid online

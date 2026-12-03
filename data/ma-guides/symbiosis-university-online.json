@@ -1,0 +1,97 @@
+{
+  "id": "symbiosis-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/symbiosis-university-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "SSODL, the online school of Symbiosis International, runs two MA subjects: Mass Communication and International Studies. Each takes 24 months over four semesters, and no campus visit is required. Both appear in the UGC-DEB register in online mode for the 2026-27 July session.",
+      "sources": [
+        "https://ssodl.edu.in/",
+        "https://ssodl.edu.in/master-of-arts",
+        "https://ssodl.edu.in/master_of_arts_international_studies",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "structure": {
+      "text": "Both subjects follow a semester pattern. Semester 4 ends with a dissertation in Mass Communication and a dissertation or project in International Studies.",
+      "items": [
+        { "label": "Duration", "value": "24 months, 4 semesters", "source": "https://ssodl.edu.in/master-of-arts" }
+      ],
+      "sources": [
+        "https://ssodl.edu.in/master-of-arts",
+        "https://ssodl.edu.in/master_of_arts_international_studies"
+      ]
+    },
+    "learning": {
+      "text": "The programme is fully online, with no campus visit.",
+      "items": [
+        { "text": "Recorded sessions you can watch later.", "source": "https://ssodl.edu.in/master-of-arts" },
+        { "text": "Live lectures with teacher and student interaction.", "source": "https://ssodl.edu.in/master-of-arts" },
+        { "text": "Peer sessions for sharing and solving doubts.", "source": "https://ssodl.edu.in/master-of-arts" },
+        { "text": "Access to the learning management system at any hour.", "source": "https://ssodl.edu.in/master-of-arts" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "Mass Communication",
+        "specSlug": "mass-communication",
+        "text": "Courses span media theory, advertising, public relations, news reporting and film studies. Projects run in semesters 2 and 3, and a dissertation follows in semester 4.",
+        "source": "https://ssodl.edu.in/master-of-arts",
+        "deb": { "online": true, "row": "Row 6364: 2026-27, July, Online(OL), SYMBIOSIS International, MASTER OF ARTS (MASS COMMUNICATION); 2025-26 Online row 302", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Mass Communication Theory", "Perspective on Indian Media", "Introduction to Advertising Industry and Advertising Management", "Introduction to Audio-Visual Communication", "Introduction to Public Relation Industry", "Creative Writing", "Media Research Methods", "Vasudhaiva Kutumbakam (non-credit)"], "source": "https://ssodl.edu.in/master-of-arts" },
+          { "semester": 2, "subjects": ["News Reporting and Editing", "TV News Production", "Keys Concepts in India Film Studies", "Development Communication and Development Journalism", "Fundamentals of Advertising Creative and Copywriting", "Project-I"], "source": "https://ssodl.edu.in/master-of-arts" },
+          { "semester": 3, "subjects": ["Online Journalism", "Media Laws, Ethics & Policies", "Advertising and Society", "Advanced Research Methodology", "Project II", "Health and Wellness (non-credit)", "Generic elective: Corporate Communication or Radio Production"], "source": "https://ssodl.edu.in/master-of-arts" },
+          { "semester": 4, "subjects": ["Social Media and AI Applications for Journalists", "Digital Humanities: Media and Communication in the Digital Era", "Film Appreciation", "Dissertation", "Business Communication - I"], "source": "https://ssodl.edu.in/master-of-arts" }
+        ]
+      },
+      {
+        "name": "International Studies",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Covers international relations, diplomacy, security, global political economy and international law, with an internship in semester 3. Electives include area studies and a foreign language: Arabic, Chinese, French or Spanish. Entry needs a graduate degree with at least 50% marks, and the page states that reservation does not apply.",
+        "source": "https://ssodl.edu.in/master_of_arts_international_studies",
+        "deb": { "online": true, "row": "Row 6363: 2026-27, July, Online(OL), MASTER OF ARTS (INTERNATIONAL STUDIES); 2025-26 Online row 301", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["International Communication", "International Organizations", "International Relations: An Overview", "Research Methodology", "Introduction to Global Political Economy", "Vasudhaiva Kutumbakam (non-credit)"], "source": "https://ssodl.edu.in/master_of_arts_international_studies" },
+          { "semester": 2, "subjects": ["Diplomacy and International Governance", "International Security", "Advanced Research Methods", "Global Political Economy: international trade and development", "Elective: Area Studies - Asia I or Europe and U.S.A I", "Elective: Arabic I, Chinese I, French I or Spanish I"], "source": "https://ssodl.edu.in/master_of_arts_international_studies" },
+          { "semester": 3, "subjects": ["Internship", "International Negotiations and Conflict Resolution", "International Law: An Overview", "Health and Wellness (non-credit)", "Elective: Area Studies - Asia II or Europe and U.S.A II", "Elective: Arabic II, French II, Chinese II or Spanish II", "Elective: Evolution of the Indian Strategic Thought or Narratives In International Relations"], "source": "https://ssodl.edu.in/master_of_arts_international_studies" },
+          { "semester": 4, "subjects": ["Global Common Goods", "Human Rights and Peace Studies", "Geopolitics and Risk Analysis", "AI Ethics", "Elective: Dissertation or Project"], "source": "https://ssodl.edu.in/master_of_arts_international_studies" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "text": "For Mass Communication: graduation from a recognised university or institute of national importance with at least 50% marks, or 45% for SC/ST candidates. International Studies has its own rule, given under that subject.",
+      "source": "https://ssodl.edu.in/master-of-arts"
+    },
+    "examMode": {
+      "value": "Online assessments as per UGC guidelines, with 30% internal and 70% external marks in each course",
+      "source": "https://ssodl.edu.in/master-of-arts"
+    },
+    "fit": {
+      "suits": [
+        { "text": "Travel is hard for you. Classes and assessments are online, and the programme needs no campus visit.", "basis": "learning" },
+        { "text": "You want a foreign language next to international relations. International Studies offers Arabic, Chinese, French or Spanish electives.", "basis": "syllabus" }
+      ],
+      "skip": [
+        { "text": "You want an MA in literature, economics or history. Symbiosis runs only these two subjects online.", "basis": "subjects" },
+        { "text": "You would rather be judged on one final exam. Internal assessment carries 30% of every course mark.", "basis": "examMode" }
+      ]
+    },
+    "careers": {
+      "text": "Mass Communication graduates tend to move into media and communication work. International Studies points more toward research and policy support.",
+      "roles": ["Content writer", "Reporter", "Public relations executive", "Research assistant", "Policy research associate"],
+      "support": [
+        { "text": "A Student Buddy service, a grievance redressal channel and an alumni network.", "source": "https://ssodl.edu.in/master-of-arts" }
+      ],
+      "sources": ["https://ssodl.edu.in/master-of-arts"]
+    },
+    "faqs": [
+      { "q": "Which MA subjects can I study online at Symbiosis?", "a": "Two: Mass Communication and International Studies. Each has its own programme page and course list.", "source": "https://ssodl.edu.in/" },
+      { "q": "How long does the Symbiosis online MA take?", "a": "24 months, split into four semesters.", "source": "https://ssodl.edu.in/master-of-arts" },
+      { "q": "How is the MA assessed?", "a": "Assessments are online as per UGC guidelines. Each course splits its marks into 30% internal and 70% external.", "source": "https://ssodl.edu.in/master-of-arts" },
+      { "q": "Is there a reserved-category relaxation for International Studies?", "a": "No. The International Studies page asks for a graduate degree with at least 50% marks and states that reservation does not apply.", "source": "https://ssodl.edu.in/master_of_arts_international_studies" },
+      { "q": "Does the UGC-DEB register list both MA subjects as online?", "a": "Yes. Mass Communication and International Studies each have an online row for the 2026-27 July session.", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+    ]
+  }
+}

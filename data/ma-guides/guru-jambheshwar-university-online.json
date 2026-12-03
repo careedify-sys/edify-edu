@@ -1,0 +1,62 @@
+{
+  "id": "guru-jambheshwar-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/guru-jambheshwar-university-online-online-ma-2026-12.md",
+  "officialDomains": ["ddegjust.ac.in"],
+  "sections": {
+    "overview": {
+      "text": "Guru Jambheshwar University of Science and Technology runs three MAs online: Mass Communication, English and Hindi. Its online postgraduate page names only Mass Communication, but a July 2026 university document lists all three under online mode programmes. Teaching method, exam mode and course lists are not on the online pages.",
+      "sources": ["https://ddegjust.ac.in/Page/Index_Programmes/Online%20Post%20graduate%28PG%29/909", "https://ddegjust.ac.in/Portal/Upload/Fee_Structure_page-0002_30July2026_17-23-54-47.pdf"]
+    },
+    "structure": {
+      "items": [
+        { "label": "Duration", "value": "2 years", "source": "https://ddegjust.ac.in/Page/Index_Programmes/Online%20Post%20graduate%28PG%29/909" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "Mass Communication", "specSlug": null, "notOnSite": true,
+        "text": "Mass Communication is the MA the university's online postgraduate page names. Any graduate with 50% marks can apply, and Haryana SC candidates need pass marks.",
+        "source": "https://ddegjust.ac.in/Page/Index_Programmes/Online%20Post%20graduate%28PG%29/909",
+        "deb": { "online": true, "row": "row 12332, 2026-27 July Online(OL) MASTER OF ARTS (MASS COMMUNICATION); register spells the name 'Guru Jambeshwar'", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "English", "specSlug": "english",
+        "text": "English appears under online mode programmes in the university's July 2026 programme list. The online pages do not print its entry rule, so confirm it with the university.",
+        "source": "https://ddegjust.ac.in/Portal/Upload/Fee_Structure_page-0002_30July2026_17-23-54-47.pdf",
+        "deb": { "online": true, "row": "row 29, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH); register spells the name 'Guru Jambeshwar'", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      {
+        "name": "Hindi", "specSlug": null, "notOnSite": true,
+        "text": "Hindi sits next to English in the same July 2026 list of online mode programmes. As with English, the entry rule is not printed on the online pages.",
+        "source": "https://ddegjust.ac.in/Portal/Upload/Fee_Structure_page-0002_30July2026_17-23-54-47.pdf",
+        "deb": { "online": true, "row": "row 28, 2026-27 July Online(OL) MASTER OF ARTS (HINDI); register spells the name 'Guru Jambeshwar'", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+      },
+      { "name": "Political Science", "specSlug": "political-science", "source": "https://ddegjust.ac.in/Portal/Upload/Fee_Structure_page-0002_30July2026_17-23-54-47.pdf", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not in the online mode fee list", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Sociology", "specSlug": "sociology", "source": "https://ddegjust.ac.in/Portal/Upload/Fee_Structure_page-0002_30July2026_17-23-54-47.pdf", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not in the online mode fee list", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Psychology", "specSlug": "psychology", "source": "https://ddegjust.ac.in/Portal/Upload/Fee_Structure_page-0002_30July2026_17-23-54-47.pdf", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not in the online mode fee list", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Economics", "specSlug": "economics", "source": "https://ddegjust.ac.in/Portal/Upload/Fee_Structure_page-0002_30July2026_17-23-54-47.pdf", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not in the online mode fee list", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "History", "specSlug": "history", "source": "https://ddegjust.ac.in/Portal/Upload/Fee_Structure_page-0002_30July2026_17-23-54-47.pdf", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not in the online mode fee list", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } },
+      { "name": "Public Administration", "specSlug": "public-administration", "source": "https://ddegjust.ac.in/Portal/Upload/Fee_Structure_page-0002_30July2026_17-23-54-47.pdf", "deb": { "online": false, "row": "no Online(OL) row in 2025-26 or 2026-27; not in the online mode fee list", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" } }
+    ],
+    "eligibility": {
+      "text": "For the MA in Mass Communication, you need to be a graduate in any discipline with at least 50% marks, or with pass marks if you are a Haryana SC candidate. The online pages do not print the rule for English or Hindi.",
+      "source": "https://ddegjust.ac.in/Page/Index_Programmes/Online%20Post%20graduate%28PG%29/909"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You want an online MA in Mass Communication, the programme the university's online page puts first.", "basis": "subjects" },
+        { "text": "You graduated in any discipline with 50% marks and want a media subject.", "basis": "eligibility" }
+      ],
+      "skip": [
+        { "text": "You want the English or Hindi entry rule in writing before you apply. The online pages leave it out.", "basis": "eligibility" },
+        { "text": "You want History, Economics or another common MA subject online. None runs online here.", "basis": "subjects" }
+      ]
+    },
+    "faqs": [
+      { "q": "Which MA subjects does Guru Jambheshwar University offer online?", "a": "Mass Communication, English and Hindi. The university's July 2026 list of online mode programmes names all three.", "source": "https://ddegjust.ac.in/Portal/Upload/Fee_Structure_page-0002_30July2026_17-23-54-47.pdf" },
+      { "q": "What is the eligibility for the GJU online MA in Mass Communication?", "a": "A graduate in any discipline with at least 50% marks qualifies. Haryana SC candidates need pass marks.", "source": "https://ddegjust.ac.in/Page/Index_Programmes/Online%20Post%20graduate%28PG%29/909" },
+      { "q": "How long is the GJU online MA?", "a": "It takes 2 years.", "source": "https://ddegjust.ac.in/Page/Index_Programmes/Online%20Post%20graduate%28PG%29/909" }
+    ]
+  }
+}

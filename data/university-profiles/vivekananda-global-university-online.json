@@ -330,25 +330,55 @@
     },
     "MA": {
       "pageUrl": "https://onlinevgu.com/programs/online-ma",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
           "claim": "MA English; a separate MA in Journalism and Mass Communication (MAJMC) also exists.",
           "excerpt": "Master of Arts in English",
           "source": "https://onlinevgu.com/"
+        },
+        {
+          "claim": "Live sessions run late in the evening and on extended weekends, and every session is recorded on the LMS.",
+          "source": "https://onlinevgu.com/programs/online-ma"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "MA English, Semester 1: Language and Communication Skills I, Chaucer and Sixteenth Century Literature, Eighteenth and Nineteenth Century Literature, Nineteenth Century Literature I, Language and Linguistics I, American Literature I.",
+          "source": "https://onlinevgu.com/programs/online-ma"
+        },
+        {
+          "claim": "MA English, Semester 2: Language and Communication Skills II, Seventeenth Century Literature, Eighteenth Century Literature II, Nineteenth Century Literature II, American Literature II, Language and Linguistics II.",
+          "source": "https://onlinevgu.com/programs/online-ma"
+        },
+        {
+          "claim": "MA Journalism and Mass Communication, Semester 1: Communication Theory, Journalism: Concepts & Principles, Print Media: Production Tools & Techniques, Media Laws & Ethics, Media Management, Writing for Media.",
+          "source": "https://onlinevgu.com/programs/online-majmc"
+        },
+        {
+          "claim": "MA Journalism and Mass Communication, Semester 2: Radio: Concepts & Principles, Advertising: Concepts & Principles, New Media, Media & Communication Research, TV & Film Appreciation, Business Journalism.",
+          "source": "https://onlinevgu.com/programs/online-majmc"
+        }
+      ],
       "eligibility": {
-        "value": "Any bachelor's degree, any discipline, from any recognised university",
+        "value": "Any bachelor's degree, any discipline, from any recognised university; no entrance exam, no age limit",
         "source": "https://onlinevgu.com/programs/online-ma"
       },
       "duration": {
         "value": "2 years",
         "source": "https://onlinevgu.com/programs/online-ma"
       },
-      "examMode": null,
-      "careerSupport": [],
-      "copy": null
+      "examMode": {
+        "value": "Online and proctored, no campus attendance required; internal assessment 30%, end-term 70%",
+        "source": "https://onlinevgu.com/programs/online-ma"
+      },
+      "careerSupport": [
+        {
+          "claim": "The page lists interview preparation with mock rounds, a resume writing workshop and soft skills training, and says placement is not guaranteed.",
+          "source": "https://onlinevgu.com/programs/online-ma"
+        }
+      ],
+      "copy": "Vivekananda Global University offers online MAs in English and in Journalism and Mass Communication. Live sessions are in the evenings and on weekends, and each one is recorded. Exams are online and proctored."
     }
   },
   "blocked": [

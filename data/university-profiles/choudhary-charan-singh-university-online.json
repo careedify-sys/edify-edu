@@ -328,28 +328,55 @@
       "careerSupport": []
     },
     "MA": {
-      "pageUrl": "https://www.ccsuniversitycdoe.com/masters-history-ol.html",
+      "pageUrl": "https://www.ccsuniversitycdoe.com/online-programs.html",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
-          "claim": "The only MA listed under Online Programs is MA (History); other MA subjects are listed under ODL only.",
-          "excerpt": "Master of Arts (History)",
-          "source": "https://www.ccsuniversitycdoe.com/"
+          "claim": "Six online MAs are listed: Education, Economics, Sociology, Political Science, English and History.",
+          "source": "https://www.ccsuniversitycdoe.com/online-programs.html"
+        },
+        {
+          "claim": "Lectures, study materials and assessments are delivered through a digital platform.",
+          "source": "https://www.ccsuniversitycdoe.com/online-programs.html"
         }
       ],
-      "curriculum": [],
+      "curriculum": [
+        {
+          "claim": "MA History, Semester 1: Historiography: Concepts, Methods, Approaches and Tools, Research Methodology, Elective: History of Modern Europe (1789-1919) or History of Indian Cinema, Elective: Historical Tourism in India or Legendary and Religious sites of Uttar Pradesh, Research Project.",
+          "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html"
+        },
+        {
+          "claim": "MA Economics, Semester 1: Micro Economics, Macro Economics, Indian Economy, Elective: Mathematical Economics / Labour Economics / History of Economic Thought, Industrial Visit, Minor elective (other faculty): Basic Economics.",
+          "source": "https://www.ccsuniversitycdoe.com/masters-economics-ol.html"
+        },
+        {
+          "claim": "MA English, Semester 1: Chaucer to Milton, Restoration to 1798, Shakespeare, Fundamentals of Literary Criticism.",
+          "source": "https://www.ccsuniversitycdoe.com/masters-english-ol.html"
+        },
+        {
+          "claim": "MA Education, Semester 1: Philosophical Foundations of Education, Psychology of Learning and Development, Sociological Foundations of Education, History of Indian Education and Economic Issues, Reading and Review of four Classic Books on Education, Seminar Presentations on Philosophical and Psycho-social issues of Education.",
+          "source": "https://www.ccsuniversitycdoe.com/masters-in-education-ol.html"
+        },
+        {
+          "claim": "MA Political Science, Semester 1: Traditions of Political Thinking, Comparative Politics, Indian Political System, International Relations.",
+          "source": "https://www.ccsuniversitycdoe.com/masters-political-science-ol.html"
+        },
+        {
+          "claim": "MA Sociology, Semester 1: Sociological Concepts, Classical Sociological Thinkers, Methodology of Social Research, Rural Sociology, Research Project / Dissertation, Minor (other department): Social Problems in India.",
+          "source": "https://www.ccsuniversitycdoe.com/masters-sociology-ol.html"
+        }
+      ],
       "eligibility": {
-        "value": "Bachelor's degree with 50% aggregate and History as a main subject, or 45% in the subject concerned, or a Master's degree (as printed; text partly truncated)",
+        "value": "History and English: bachelor's in any faculty with 50% aggregate and the subject as a main subject, or 45% in the subject concerned, or a master's with 50%; Political Science and Sociology: bachelor's in any faculty with 50% aggregate, or 45% in the subject concerned, or a master's with 50%; Economics: graduate in Economics or allied disciplines with 50%, also B.A./B.Sc. with Mathematics at UG or 10+2, or B.B.A./B.Com./B.C.A.; Education: minimum 50% in B.Ed./B.A.-B.Ed./B.Sc.-B.Ed./B.El.Ed./D.El.Ed. with an undergraduate degree (50% each); 5% relaxation for SC/ST",
         "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html"
       },
       "duration": {
-        "value": "2 years",
-        "source": "https://www.ccsuniversitycdoe.com/masters-history-ol.html"
+        "value": "2 Years",
+        "source": "https://www.ccsuniversitycdoe.com/online-programs.html"
       },
-      "examMode": {
-        "value": "NOT FOUND",
-        "source": null
-      },
-      "careerSupport": []
+      "examMode": null,
+      "careerSupport": [],
+      "copy": "Chaudhary Charan Singh University lists six online MAs: Education, Economics, Sociology, Political Science, English and History. Each takes two years. Lectures, study material and assessments come through a digital platform."
     }
   },
   "blocked": [],

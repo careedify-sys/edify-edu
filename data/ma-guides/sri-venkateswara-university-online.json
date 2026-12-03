@@ -1,0 +1,98 @@
+{
+  "id": "sri-venkateswara-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/sri-venkateswara-university-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Sri Venkateswara University offers two online MA subjects through its CDOE: English and Economics. Each has its own programme page and its own semester-by-semester course list. The UGC-DEB register shows a 2026-27 July online row for both.",
+      "sources": [
+        "https://www.svuonline.in/online-ma-english",
+        "https://www.svuonline.in/online-ma-economics",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "structure": {
+      "text": "Both subjects take 2 years, split into 4 semesters. The university does not print a maximum duration.",
+      "items": [
+        { "label": "Duration", "value": "2 years, 4 semesters", "source": "https://www.svuonline.in/online-ma-english" }
+      ],
+      "sources": ["https://www.svuonline.in/online-ma-english"]
+    },
+    "learning": {
+      "text": "Teaching for both subjects runs on the university's learning management system.",
+      "items": [
+        { "text": "MA Economics: live and recorded classes on a web and mobile LMS, with e-books and e-journals.", "source": "https://www.svuonline.in/online-ma-economics" },
+        { "text": "MA Economics: assignments and continuous assessment through each semester.", "source": "https://www.svuonline.in/online-ma-economics" },
+        { "text": "MA English: ICT-based teaching and virtual classrooms on the LMS.", "source": "https://www.svuonline.in/online-ma-english" }
+      ],
+      "sources": [
+        "https://www.svuonline.in/online-ma-english",
+        "https://www.svuonline.in/online-ma-economics"
+      ]
+    },
+    "subjects": [
+      {
+        "name": "English",
+        "specSlug": "english",
+        "text": "The English course starts with Chaucer, Marlowe and the novel from Fielding to Dickens. By semester 4 it reaches Indian Writing in English and literary theory. You do not need English at UG to apply.",
+        "source": "https://www.svuonline.in/online-ma-english",
+        "deb": { "online": true, "row": "row 12022, 2026-27 July Online(OL) MASTER OF ARTS (ENGLISH)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Poetry-I (Chaucer to Browning)", "Drama (Marlowe to Beckett)", "Fiction-I (Fielding to Dickens)", "Prose (Bacon to Woolf)", "Generic Elective-I", "Generic Elective-II", "Human Values and Professional Ethics-I (audit)"], "source": "https://www.svuonline.in/online-ma-english" },
+          { "semester": 2, "subjects": ["Poetry-II (Classical & 20th Century)", "Shakespearean Studies", "Fiction-II (20th Century)", "Literary Masterpieces", "Generic Elective", "Human Values and Professional Ethics-II (audit)"], "source": "https://www.svuonline.in/online-ma-english" },
+          { "semester": 3, "subjects": ["Indian Writings in English-I", "Literary Criticism", "Generic Elective", "Communication, Soft Skills & Etiquette", "Skill-oriented Course", "Open Elective"], "source": "https://www.svuonline.in/online-ma-english" },
+          { "semester": 4, "subjects": ["Indian Writing in English-II", "Literary Criticism & Theory", "Generic Elective", "India & Literary Creativity", "Multidisciplinary Course", "Open Elective"], "source": "https://www.svuonline.in/online-ma-english" }
+        ]
+      },
+      {
+        "name": "Economics",
+        "specSlug": "economics",
+        "text": "Year one is micro and macro analysis, public economics and the maths and statistics behind them. Year two moves to growth, the Indian economy, rural development and financial markets. Applicants must have studied Economics at UG.",
+        "source": "https://www.svuonline.in/online-ma-economics",
+        "deb": { "online": true, "row": "row 12021, 2026-27 July Online(OL) MASTER OF ARTS (ECONOMICS)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Micro-Economic Analysis-I", "Macro-Economic Analysis-I", "Public Economics-I", "Mathematical Methods in Economics", "Generic Elective-I", "Generic Elective-II", "Human Values and Professional Ethics-I (audit)"], "source": "https://www.svuonline.in/online-ma-economics" },
+          { "semester": 2, "subjects": ["Micro-Economic Analysis-II", "Macro-Economic Analysis-II", "Federal Finance", "Statistical Methods in Economics", "Generic Elective-I", "Generic Elective-II", "Human Values and Professional Ethics-II (audit)"], "source": "https://www.svuonline.in/online-ma-economics" },
+          { "semester": 3, "subjects": ["Economics of Growth and Development", "Indian Economy", "Communication and Soft Skills", "Generic Elective-I", "Generic Elective-II"], "source": "https://www.svuonline.in/online-ma-economics" },
+          { "semester": 4, "subjects": ["Rural Development", "Financial Institutions and Markets", "Human Resource and Sustainable Development", "Generic Elective-I", "Generic Elective-II"], "source": "https://www.svuonline.in/online-ma-economics" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "text": "A bachelor's degree of at least three years from a recognised university, or an equivalent, in any discipline. MA Economics adds one condition: you must have studied Economics at UG, and graduates without it are not eligible. The university prints no minimum percentage.",
+      "source": "https://www.svuonline.in/online-ma-economics"
+    },
+    "examMode": {
+      "value": "Remote-proctored online exams (MA Economics; the English page does not state a mode)",
+      "source": "https://www.svuonline.in/online-ma-economics"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You hold a degree in any subject and want an MA in English. The English page asks for no English background at UG.", "basis": "subjects" },
+        { "text": "You studied Economics at UG and are happy to sit remote-proctored online exams.", "basis": "examMode" },
+        { "text": "You like to see every semester's papers before you commit. Both subjects publish all four.", "basis": "syllabus" }
+      ],
+      "skip": [
+        { "text": "You want MA Economics but did not study Economics at UG. The university will not admit you.", "basis": "eligibility" },
+        { "text": "You want a subject other than English or Economics. Those are the only two online.", "basis": "subjects" }
+      ]
+    },
+    "careers": {
+      "text": "These are roles MA English and MA Economics graduates commonly apply for. They are not outcomes the university reports.",
+      "roles": ["Content writer", "Copy editor", "Research assistant", "Economics tutor", "Policy research associate"],
+      "support": [
+        { "text": "LMS login details usually arrive within 48 hours of enrolment.", "source": "https://www.svuonline.in/online-ma-economics" },
+        { "text": "An academic support team answers course queries.", "source": "https://www.svuonline.in/online-ma-economics" },
+        { "text": "A CDOE help desk takes learner queries.", "source": "https://www.svuonline.in/online-ma-english" }
+      ],
+      "sources": ["https://www.svuonline.in/online-ma-english", "https://www.svuonline.in/online-ma-economics"]
+    },
+    "faqs": [
+      { "q": "Which MA subjects does Sri Venkateswara University offer online?", "a": "Two: English and Economics. Each has its own programme page and a published course list for every semester.", "source": "https://www.svuonline.in/online-ma-english" },
+      { "q": "Do I need Economics at UG for the online MA Economics?", "a": "Yes. The university requires Economics at UG, and graduates without it are not eligible for MA Economics.", "source": "https://www.svuonline.in/online-ma-economics" },
+      { "q": "How are MA Economics exams held?", "a": "The university states that MA Economics learners take remote-proctored online exams. The MA English page names no exam mode.", "source": "https://www.svuonline.in/online-ma-economics" },
+      { "q": "How long does the online MA take?", "a": "2 years across 4 semesters, for both subjects. No maximum duration is printed.", "source": "https://www.svuonline.in/online-ma-english" },
+      { "q": "Does the UGC-DEB register list both subjects as online?", "a": "Yes. The register shows a 2026-27 July online row for MA English and for MA Economics.", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+    ]
+  }
+}

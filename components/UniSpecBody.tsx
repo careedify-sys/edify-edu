@@ -64,7 +64,8 @@ import { isExamCentre, EXAM_CENTRE_LINE, isExamModeUnknown, examUnknownLine, isE
 import { getBcaGuide, appendBcaGuideFaqs, bcaGuideSpecFor, bcaGuideFaqsForSpec, getBcaProfileEligibility, bcaExamLine, bcaGuideBacksLiveSessions } from '@/lib/bca-guides'
 import BcaGuideSections, { bcaPartsHaveData, BcaEligibilityBlock, type BcaGuidePart } from './BcaGuideSections'
 // [MA guide slot] MA guide (2026-12-03): data/ma-guides/<id>.json, MA subject pages only.
-import { getMaGuide, appendMaGuideFaqs, maGuideSubjectFor, maGuideFaqsForSubject, getMaProfileEligibility, maExamLine, maGuideBacksLiveSessions, maSubjectSyllabusAnswer } from '@/lib/ma-guides'
+import { getMaGuide, appendMaGuideFaqs, maGuideSubjectFor, maGuideFaqsForSubject, getMaProfileEligibility, maExamLine, maGuideBacksLiveSessions, maSubjectSyllabusAnswer, MA_GATED_VALIDITY_ANSWER } from '@/lib/ma-guides'
+import { hasNoOnlineMa, isMaSubjectNotDebOnline } from '@/lib/seo/ma-deb-subjects'
 import MaGuideSections, { maPartsHaveData, MaEligibilityBlock, type MaGuidePart } from './MaGuideSections'
 
 // ── Inline bold renderer: converts **text** → <strong> at render time ─────────
@@ -365,6 +366,11 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
   const isMa = program === 'MA'
   const maExam = isMa ? maExamLine(u, maGuide) : undefined
   const maSubjectEntry = maGuideSubjectFor(maGuide, specSlug, spec)
+  // MA QA F2 (3 Dec 2026): a subject with no online register row, or a
+  // university with no online MA row, never answers "Yes. {uni} is UGC DEB
+  // approved" (visible FAQ and FAQPage JSON-LD). It prints the per-subject
+  // register line MaGuideSections prints on the same page.
+  const maDebGated = isMa && (hasNoOnlineMa(u.id) || isMaSubjectNotDebOnline(u.id, specSlug))
 
   // Exact rupees via getExactFee; this FAQ printed raw pd.fees ("₹1.61L–₹2.00L")
   // or a "₹{feeMin/1000}K+" built from the MBA-led feeMin.
@@ -382,12 +388,16 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
     ? `Total fee is ${specFeeText}.`
     : feeAnswerSentences(getExactFee(u, program as Program), { u, program: program as Program })
   const templateFaqs: { q: string; a: string }[] = [
-    { q: `Is ${cleanName} Online ${program} in ${spec} valid for jobs?`, a: bodyDebBasis(u.id, program) ? `${bodyDebBasis(u.id, program)!.sentence}${u.naac ? ` It is NAAC ${u.naac} accredited.` : ''} Confirm in writing that the degree meets the recognition your employer asks for.` : `Yes. ${cleanName} is UGC DEB approved${u.naac ? ` and NAAC ${u.naac} accredited` : ''}.${isBca || isMa ? ' Confirm in writing that the degree meets the recognition your employer asks for.' : ' The degree is identical to an on-campus degree.'}` },
+    { q: `Is ${cleanName} Online ${program} in ${spec} valid for jobs?`, a: maDebGated ? MA_GATED_VALIDITY_ANSWER : bodyDebBasis(u.id, program) ? `${bodyDebBasis(u.id, program)!.sentence}${u.naac ? ` It is NAAC ${u.naac} accredited.` : ''} Confirm in writing that the degree meets the recognition your employer asks for.` : `Yes. ${cleanName} is UGC DEB approved${u.naac ? ` and NAAC ${u.naac} accredited` : ''}.${isBca || isMa ? ' Confirm in writing that the degree meets the recognition your employer asks for.' : ' The degree is identical to an on-campus degree.'}` },
     { q: `What is the fee for ${program} ${spec} at ${cleanName}?`, a: `${specFeeAnswer ?? 'The fee for the current intake is not published on this page yet.'} ${emiSentence(ownPlan?.rows.find(r => /emi/i.test(r.mode))?.instalment ?? programmeEmiFrom(u, program), program === 'MBA' ? undefined : NO_PROGRAMME_EMI)}` },
     // integ QA 2026-12-02: no live-session claim where the online mode is not confirmed.
     { q: `Can I work while doing ${program} in ${spec} from ${cleanName}?`, a: isBca || isMa ? `Our counsellor can confirm the current class schedule and attendance policy for this programme. ${bcaExam ?? maExam}` : `${bodyDebBasis(u.id, program)?.deliveryUnconfirmed ? 'Our counsellor can confirm the current class schedule and attendance policy for this programme.' : 'Yes. Live sessions on weekends, recordings available 24/7.'} ${isExamModeUnknown(u) ? examUnknownLine(u) : isExamCentre(u) ? EXAM_CENTRE_LINE : isExamFromHome(u) ? `${u.examMode} assessments. No campus visits required.` : `${u.examMode} assessments.`}` },
-    { q: `What career opportunities does ${spec} specialisation offer?`, a: specContent?.careerBeginner?.length ? `${specContent.careerBeginner[0]?.title} and other roles.` : pd.avgSalary ? `Graduates typically enter ${spec}-related roles with salary ranges of ${pd.avgSalary} depending on experience.` : `Graduates typically enter ${spec}-related roles.` },
-    { q: `What syllabus is covered in ${spec} specialisation?`, a: isBca ? `Ask ${cleanName} for the current semester-wise course list for the ${spec} specialisation.` : isMa ? maSubjectSyllabusAnswer(cleanName, spec, maSubjectEntry) : specContent?.skills?.length ? `Key areas include: ${specContent.skills.slice(0, 5).join(', ')}.` : `The specialisation covers core ${spec} subjects along with project work and industry case studies.` },
+    // MA QA N4 (3 Dec 2026): an MA subject is not a specialisation, and "Graduates
+    // typically enter {spec}-related roles" had no source. MA asks the university.
+    isMa
+      ? { q: `What career options does an MA in ${spec} from ${cleanName} lead to?`, a: `edifyedu.in has no checked list of career outcomes for the MA in ${spec}. Ask ${cleanName} which career services it offers on this subject.` }
+      : { q: `What career opportunities does ${spec} specialisation offer?`, a: specContent?.careerBeginner?.length ? `${specContent.careerBeginner[0]?.title} and other roles.` : pd.avgSalary ? `Graduates typically enter ${spec}-related roles with salary ranges of ${pd.avgSalary} depending on experience.` : `Graduates typically enter ${spec}-related roles.` },
+    { q: isMa ? `What syllabus is covered in the MA in ${spec}?` : `What syllabus is covered in ${spec} specialisation?`, a: isBca ? `Ask ${cleanName} for the current semester-wise course list for the ${spec} specialisation.` : isMa ? maSubjectSyllabusAnswer(cleanName, spec, maSubjectEntry) : specContent?.skills?.length ? `Key areas include: ${specContent.skills.slice(0, 5).join(', ')}.` : `The specialisation covers core ${spec} subjects along with project work and industry case studies.` },
     { q: `Is ${cleanName} NAAC accredited?`, a: (() => { const r = formatRank(u, preferForProgram(program)); return u.naac ? `Yes. ${cleanName} is NAAC ${u.naac} accredited${r.rank !== null ? ` with a ${r.label} rank` : ''}.` : `No NAAC grade is published on this page yet. Check the current grade at naac.gov.in.` })() },
     { q: `What is the exam mode for ${cleanName} ${program}?`, a: bcaExam ?? maExam ?? (isExamModeUnknown(u) ? examUnknownLine(u) : isExamCentre(u) ? EXAM_CENTRE_LINE : `${u.examMode} assessments.`) },
     { q: `How long is the ${program} ${spec} program at ${cleanName}?`, a: `${pd.duration || '2 years'}.` },
@@ -550,7 +560,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                   {/* Approvals */}
                   <div className="rounded-xl border border-slate-200 bg-white p-5">
                     <ApprovalBadges
-                      approvals={u.approvals} universityId={u.id} program={program} debUnconfirmed={!!progDoubt}
+                      approvals={u.approvals} universityId={u.id} program={program} specSlug={isMa ? specSlug : undefined} debUnconfirmed={!!progDoubt}
                       naac={u.naac}
                       nirf={u.nirf}
                       nirfMgt={u.nirfMgt}
@@ -714,7 +724,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
                 <>
                   <div className="rounded-xl border border-slate-200 bg-white p-5">
                     <ApprovalBadges
-                      approvals={u.approvals} universityId={u.id} program={program} debUnconfirmed={!!progDoubt}
+                      approvals={u.approvals} universityId={u.id} program={program} specSlug={isMa ? specSlug : undefined} debUnconfirmed={!!progDoubt}
                       naac={u.naac}
                       nirf={u.nirf}
                       nirfMgt={u.nirfMgt}
@@ -835,7 +845,7 @@ export default function UniSpecBody({ u, program, programSlug, spec, specSlug, p
               <div className="sticky top-4 space-y-4">
                 <StickyLeadCard universityName={u.name} universityId={u.id} defaultProgram={program} />
                 {coupon && <CouponCard coupon={coupon} universityId={u.id} program={program} universityName={cleanName} />}
-                <QuickFactsCard u={u} pd={pd} program={program} examValue={isBca ? (bcaGuide?.examMode?.value ?? null) : isMa ? (maGuide?.examMode?.value ?? null) : undefined} />
+                <QuickFactsCard u={u} pd={pd} program={program} specSlug={isMa ? specSlug : undefined} examValue={isBca ? (bcaGuide?.examMode?.value ?? null) : isMa ? (maGuide?.examMode?.value ?? null) : undefined} />
               </div>
             </aside>
           </div>

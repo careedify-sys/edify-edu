@@ -1,0 +1,130 @@
+{
+  "id": "university-of-calicut-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/university-of-calicut-online-online-ma-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Through its CDOE, the University of Calicut teaches five MA subjects online: Political Science, Economics, History, Sociology, and Arabic Language and Literature. Classes are online for everyone, but each learner picks a scheme that decides how exams are taken. The UGC-DEB register lists all five in online mode for the 2026-27 July session.",
+      "sources": [
+        "https://cdoe.uoc.ac.in/programmes/",
+        "https://deb.ugc.ac.in/Home/HEI_Prog_List"
+      ]
+    },
+    "structure": {
+      "text": "The MA spreads 4 semesters over 2 years. For the maximum duration, the prospectus points to the UGC rule and prints no number.",
+      "items": [
+        { "label": "Duration", "value": "4 semesters over 2 years", "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf" }
+      ],
+      "sources": ["https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf"]
+    },
+    "learning": {
+      "items": [
+        { "text": "Classes are held online under both schemes.", "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf" },
+        { "text": "Scheme B is the fully online programme, with classes and all exams online.", "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf" },
+        { "text": "Self-learning material comes with each semester.", "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf" },
+        { "text": "Scheme B needs a desktop or laptop with a webcam, a microphone and a stable connection.", "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf" }
+      ]
+    },
+    "subjects": [
+      {
+        "name": "Political Science",
+        "specSlug": "political-science",
+        "text": "Covers political theory, Indian and international politics, and public administration. In semester 4, a paper on ancient and medieval political thought takes the place of a dissertation, followed by a viva voce.",
+        "source": "https://cdoe.uoc.ac.in/ma-political-science/",
+        "deb": { "online": true, "row": "Row 11596: 2026-27, July, Online(OL), MASTER OF ARTS (POLITICAL SCIENCE)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Modern Political Analysis and Political Sociology", "Modern Indian Social and Political Thought", "Indian Government and Politics", "Theories and Concepts of Public Administration", "Ability Enhancement Course: Basics of Computer"], "source": "https://cdoe.uoc.ac.in/ma-political-science/" },
+          { "semester": 2, "subjects": ["Comparative Politics", "Political Theory: Liberal Tradition", "Issues in Indian Politics", "Theories and Concepts of International Politics", "Professional Competency Course: Field Survey and Data Analysis"], "source": "https://cdoe.uoc.ac.in/ma-political-science/" },
+          { "semester": 3, "subjects": ["Research Methodology", "Political Theory: Marxian Tradition", "Issues in International Politics", "Elective: Human Rights in India", "Elective: Indian Administration"], "source": "https://cdoe.uoc.ac.in/ma-political-science/" },
+          { "semester": 4, "subjects": ["State and Society in Kerala", "India's Foreign Policy", "Elective: Environment, Development and Politics", "Elective: Development Administration", "Ancient and Medieval Political Thought (in lieu of dissertation)", "Viva Voce"], "source": "https://cdoe.uoc.ac.in/ma-political-science/" }
+        ]
+      },
+      {
+        "name": "Economics",
+        "specSlug": "economics",
+        "text": "Builds micro and macro theory, quantitative methods and econometrics over four semesters. Semester 4 has a research methodology and computer applications paper in place of a dissertation.",
+        "source": "https://cdoe.uoc.ac.in/ma-economics/",
+        "deb": { "online": true, "row": "Row 11597: 2026-27, July, Online(OL), MASTER OF ARTS (ECONOMICS)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Microeconomics: Theory and Applications I", "Macroeconomics: Theories and Policies I", "Indian Economy: Problems and Policies I", "Quantitative Methods for Economic Analysis I", "Ability Enhancement Course (community linkage programme)"], "source": "https://cdoe.uoc.ac.in/ma-economics/" },
+          { "semester": 2, "subjects": ["Microeconomics: Theory and Applications II", "Macroeconomics: Theories and Policies II", "Public Finance: Theory and Practice II", "Quantitative Methods for Economic Analysis II", "Professional Competency Course"], "source": "https://cdoe.uoc.ac.in/ma-economics/" },
+          { "semester": 3, "subjects": ["International Trade", "Growth and Development", "Basic Econometrics", "Elective: Industrial Economics"], "source": "https://cdoe.uoc.ac.in/ma-economics/" },
+          { "semester": 4, "subjects": ["International Finance", "Financial Markets", "Elective: Agricultural Economics", "Elective: Environmental Economics", "Research Methodology and Computer Applications (in lieu of dissertation)", "Viva Voce"], "source": "https://cdoe.uoc.ac.in/ma-economics/" }
+        ]
+      },
+      {
+        "name": "History",
+        "specSlug": "history",
+        "text": "Mixes Kerala history with Indian and world history and historical method. A Digital History paper replaces the project in semester 4.",
+        "source": "https://cdoe.uoc.ac.in/ma-history/",
+        "deb": { "online": true, "row": "Row 11598: 2026-27, July, Online(OL), MASTER OF ARTS (HISTORY)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Method of Historical Research", "Pre-Modern Kerala: Problems and Perspectives", "Problems, Perspectives and Debates in Early Indian History", "Early Bronze and Iron Age Civilisations", "Ability Enhancement Course (audit)"], "source": "https://cdoe.uoc.ac.in/ma-history/" },
+          { "semester": 2, "subjects": ["History and Theory", "History of Modern Kerala: Problems and Perspectives", "State and Society in Medieval India", "Selected Problems of Medieval and Modern World History", "Professional Competency Course (audit)"], "source": "https://cdoe.uoc.ac.in/ma-history/" },
+          { "semester": 3, "subjects": ["Perspectives on Colonialism in India", "Discourses on Indian Nationalism", "Elective: Selected Themes in Economic History of Medieval India", "Elective: Recent Perspectives on Social History of Medieval Kerala"], "source": "https://cdoe.uoc.ac.in/ma-history/" },
+          { "semester": 4, "subjects": ["Problems and Debates in Contemporary India", "Selected Themes in Pre-modern South India", "Digital History (in lieu of project)", "Elective: Human Geography", "Elective: Indian Literature in Historical Perspectives", "Viva Voce"], "source": "https://cdoe.uoc.ac.in/ma-history/" }
+        ]
+      },
+      {
+        "name": "Sociology",
+        "specSlug": "sociology",
+        "text": "Covers sociological theory, research methods, Indian society and current Kerala debates, with electives in semesters 3 and 4. The course ends with an external viva voce.",
+        "source": "https://cdoe.uoc.ac.in/ma-sociology/",
+        "deb": { "online": true, "row": "Row 11599: 2026-27, July, Online(OL), MASTER OF ARTS (SOCIOLOGY)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Foundations of Sociological Theory", "Research Methodology in Sociology", "Sociology of Indian Society", "Rural and Tribal Societies in India", "Ability Enhancement Programme (audit)"], "source": "https://cdoe.uoc.ac.in/ma-sociology/" },
+          { "semester": 2, "subjects": ["Schools of Sociological Theory I", "Research Methodology II", "Urban Sociology", "Gender Studies", "Skill Development Programme (audit)"], "source": "https://cdoe.uoc.ac.in/ma-sociology/" },
+          { "semester": 3, "subjects": ["Schools of Sociological Theory II", "Sociology of Development: Themes and Perspectives", "Elective: Environmental Sociology", "Elective: Sociology of Migration and Diaspora"], "source": "https://cdoe.uoc.ac.in/ma-sociology/" },
+          { "semester": 4, "subjects": ["Current Debates in Social Theory", "Economic Sociology", "Contemporary Kerala: Discussions and Debates", "Elective: Sociology of Media and Communication", "External Viva Voce"], "source": "https://cdoe.uoc.ac.in/ma-sociology/" }
+        ]
+      },
+      {
+        "name": "Arabic Language and Literature",
+        "specSlug": "arabic-language-and-literature",
+        "text": "Covers Arabic structure, poetry, fiction, criticism and translation, building up to simultaneous interpretation in semester 4. Semesters 3 and 4 offer a wide choice of electives.",
+        "source": "https://cdoe.uoc.ac.in/m-a-arabic-language-and-literature",
+        "deb": { "online": true, "row": "Row 13650: 2026-27, July, Online(OL), MASTER OF ARTS (ARABIC LANGUAGE AND LITERATURE)", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" },
+        "syllabus": [
+          { "semester": 1, "subjects": ["Advanced Arabic Structure", "Modern and Contemporary Arabic Poetry", "Linguistics, Rhetoric and Prosody", "Classical Arabic Literature", "Book Review and Presentation (audit)"], "source": "https://cdoe.uoc.ac.in/m-a-arabic-language-and-literature" },
+          { "semester": 2, "subjects": ["Modern Arabic Fiction", "History of Contemporary Arab World", "Medieval Arabic Literature", "Arabic Enabled ICT in Academic Writing", "Translation of Literary Works (audit)"], "source": "https://cdoe.uoc.ac.in/m-a-arabic-language-and-literature" },
+          { "semester": 3, "subjects": ["Literary Criticism: Theory and Practice", "Creative Writing for Media", "Elective: Arabic Literature in India", "Elective: Women's Writing in Arabic", "Elective: Research Methodology", "Elective: Development of Thafseer Literature"], "source": "https://cdoe.uoc.ac.in/m-a-arabic-language-and-literature" },
+          { "semester": 4, "subjects": ["Drama and Interaction Skills", "Advanced Translation and Simultaneous Interpretation", "Special Authors: General Study", "Elective: Islamic Literature in Arabic", "Elective: Modern Essay, Biography and Travelogue", "Elective: Classical Works in Arabic", "Elective: Modern Arabic Literature in the Magrib", "Viva voce"], "source": "https://cdoe.uoc.ac.in/m-a-arabic-language-and-literature" }
+        ]
+      }
+    ],
+    "eligibility": {
+      "text": "History and Sociology need any degree (10+2+3 or longer) with at least 50% aggregate, and Political Science needs such a degree recognised by the university, also at 50%.Economics needs a BA with Economics or a related core subject at 50%, a BSc in Statistics, Mathematics or Computer Science at 70%, or a BCom at 60%. Arabic needs a BA in Arabic (including Afsal-ul-ulama, Double Main or Functional Arabic), or a BA or BSc with Arabic as a common course, at 50%. OBC and OEC candidates get up to 5% relaxation, and SC, ST and PwD candidates need only a pass.",
+      "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf"
+    },
+    "examMode": {
+      "value": "Your choice at registration: all exams online (Scheme B) or offline exams in five Kerala districts (Scheme A)",
+      "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf"
+    },
+    "fit": {
+      "suits": [
+        { "text": "You live in or near Wayanad, Kozhikode, Malappuram, Palakkad or Thrissur and want to sit exams in person under Scheme A.", "basis": "examMode" },
+        { "text": "You live elsewhere and need a fully online route. Scheme B holds every exam online.", "basis": "examMode" },
+        { "text": "You want Kerala history and society in the course itself, which the History, Sociology and Political Science lists include.", "basis": "syllabus" }
+      ],
+      "skip": [
+        { "text": "Your degree marks fall short of the subject rule, for example under 70% in a BSc for Economics.", "basis": "eligibility" },
+        { "text": "You have no desktop or laptop with a webcam and microphone, which Scheme B requires.", "basis": "learning" }
+      ]
+    },
+    "careers": {
+      "text": "An MA in these subjects commonly leads to teaching, research, translation and writing work.",
+      "roles": ["Research assistant", "Arabic translator", "Content writer", "Policy research assistant", "Teacher"],
+      "support": [
+        { "text": "The SUVEGA student help desk, plus CDOE email and phone lines.", "source": "https://cdoe.uoc.ac.in/ma-history/" }
+      ],
+      "sources": ["https://cdoe.uoc.ac.in/programmes/"]
+    },
+    "faqs": [
+      { "q": "Which MA subjects does the University of Calicut offer online?", "a": "Five: Political Science, Economics, History, Sociology, and Arabic Language and Literature.", "source": "https://cdoe.uoc.ac.in/programmes/" },
+      { "q": "Are the exams online or at a centre?", "a": "You choose at registration. Scheme B holds all exams online, while Scheme A holds them offline in affiliated colleges or learning support centres in five Kerala districts.", "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf" },
+      { "q": "How long is the Calicut online MA?", "a": "4 semesters spread over 2 years.", "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf" },
+      { "q": "What marks do I need for the MA in Economics?", "a": "50% in a BA with Economics or a related core subject, 70% in a BSc in Statistics, Mathematics or Computer Science, or 60% in a BCom.", "source": "https://cdoe.uoc.ac.in/wp-content/uploads/2026/07/PG-Prospectus-2026-August-FINAL-4.pdf" },
+      { "q": "Does the UGC-DEB register list all five subjects as online?", "a": "Yes. Each of the five has an online row for the 2026-27 July session.", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+    ]
+  }
+}

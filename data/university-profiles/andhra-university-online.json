@@ -168,33 +168,37 @@
     },
     "MA": {
       "pageUrl": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology",
+      "checkedOn": "2026-12-03",
       "highlights": [
         {
-          "claim": "Online MA is offered in Sociology only, combining sociological theory with professional and research skills.",
-          "excerpt": "combines an in-depth study of sociological theory with the acquisition of professional and research skills",
+          "claim": "The portal lists one online MA, in Sociology. It pairs sociological theory with professional and research skills.",
+          "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"
+        },
+        {
+          "claim": "Study runs on the university LMS with live interactive classes, lecture recordings for revision and online study material.",
           "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"
         }
       ],
       "curriculum": [
         {
-          "claim": "Course structure includes Classical Sociological Theories.",
+          "claim": "Semester 1: Sociological Concepts, Research Methodology, Classical Sociological Theories, Indian Society.",
           "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"
         }
       ],
       "eligibility": {
-        "value": "Any bachelor's degree with 10+2 (APOSS, NIOS and ITI mentioned; full text truncated in page)",
+        "value": "Any Bachelor Degree with 10+2 [APOSS, NIOS & ITI (2 years) are eligible]",
         "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"
       },
       "duration": {
-        "value": "NOT FOUND (FAQ answer not printed in page text)",
+        "value": "2 years (4 semesters)",
         "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/ma-sociology"
       },
       "examMode": {
-        "value": "Online, proctored semester-end exams (portal exam guidelines; MA pass needs combined 40)",
+        "value": "Online, proctored examinations",
         "source": "https://onlineausde.andhrauniversity.edu.in/examination-guidelines"
       },
       "careerSupport": [],
-      "copy": "Andhra's online MA is offered in Sociology only. It combines sociological theory with professional and research skills, and the course structure includes Classical Sociological Theories."
+      "copy": "Andhra University's online MA is in Sociology only. It pairs sociological theory with professional and research skills. Classes are live on the university LMS, and the recordings stay up for revision."
     },
     "MCA": {
       "pageUrl": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca",
