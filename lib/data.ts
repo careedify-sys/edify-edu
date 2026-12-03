@@ -11756,7 +11756,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         specs: ['General'],
         fees: 'Not published',
         duration: '2 Years',
-        roles: ['Software Developer', 'Systems Analyst', 'Application Developer', 'IT Consultant'],
+        // MCA final QA R3-F1 2026-12-03: roles as listed on https://www.ssaheonline.com/mca.html
+        // (audits/verify/sri-siddhartha-academy-online-online-mca-2026-12.md row 10); the old list was the site template.
+        roles: ['Software Developer', 'Database Administrator', 'System Analyst', 'IT Project Manager', 'Data Scientist', 'Cloud Solutions Architect'],
         avgSalary: '',
         topCompanies: [],
         internshipType: 'Not published',

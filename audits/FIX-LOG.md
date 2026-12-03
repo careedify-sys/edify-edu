@@ -1,5 +1,11 @@
 # Fix log
 
+## 2026-12-03 · MCA final pre-merge QA round 3, R3-F1 and R3-F2 (branch claude/mca-enrichment-54b5d0, local only, not pushed)
+
+- **R3-F1, Sri Siddhartha MCA roles (lib/data.ts programDetails.MCA.roles).** The profile FAQPage answer listed "Application Developer" and "IT Consultant", which came from the 4-role site template, not the university. The list is now the one the university prints on https://www.ssaheonline.com/mca.html (verify sheet row 10, checked 2026-12-03): Software Developer, Database Administrator, System Analyst, IT Project Manager, Data Scientist, Cloud Solutions Architect. Why: every fact on a mode-gated profile must trace to a FOUND row, the same class as round-1 F5 (Galgotias, GLS, Guru Kashi, Silver Oak). The other records that carry the template list are outside this fix and unchanged.
+- **R3-F2, Shobhit MBA and BCA verify rows.** audits/verify/shobhit-university-online-mba-2026-11-28.md row 7 and audits/verify/shobhit-university-online-online-bca-2026-12.md row 12 now cite the register rows the pages print since ce0be107: MBA Sr No 6409 and BCA Sr No 4996, both 2025-26 Online(OL), listed as "Shobit Institute of Engineering & Technology", with the 2026-27 rows ODL only (13255, 13256, 13675, 13676, 13856). Re-read from https://deb.ugc.ac.in/Home/HEI_Prog_List (fetched 2026-12-03). Why: the branch changed the printed fact, so its source row ships with it; the first readings missed the "Shobit" spelling. Audit files only, no page output change.
+- Not changed (QA info items, from before this branch): the site-wide template FAQ answers on the Sri Siddhartha profile (entrance exam, end-semester exams, "strong choice"), the default AICTE chip on its /universities card, and the Shobhit profile and BBA "UGC DEB approved" lines (integ scope). Listed as follow-ups.
+
 ## 2026-12-03 · MCA final pre-merge QA round 2, R2-F1 and R2-F2 (branch claude/mca-enrichment-54b5d0, local only, not pushed)
 
 - **Why:** audits/qa/2026-12-03-mca-final-premerge-r2.md failed acceptance item 2 on two Medium findings. R2-F1: the indexed Sri Siddhartha profile and its /universities card still called the gated MCA UGC-DEB entitled. R2-F2: the Shobhit MCA status line said the register had no 2025-26 online MCA row, when Sr No 4078 is one (spelled "Shobit").
