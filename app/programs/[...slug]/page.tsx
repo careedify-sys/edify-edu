@@ -13,7 +13,7 @@ import { formatFeeSlim, UNIS_SLIM, nirfForProgramme } from '@/lib/data-slim'
 import { getSpecFAQs } from '@/lib/specFaqs'
 import { getCanonicalSpec } from '@/lib/specMapping'
 import { getMbaSpecHubUniIds, mbaSpecVariants, specNameMatches } from '@/lib/seo/mba-spec-hub-unis'
-import { shouldIndexProgramsPath, shouldIndexProgrammeHub } from '@/lib/seo/should-index'
+import { shouldIndexProgramsPath, shouldIndexProgrammeHub, shouldIndexProgramme } from '@/lib/seo/should-index'
 import { MBA_SPEC_SEO_OVERRIDES } from '@/lib/mba-spec-seo-overrides'
 import { getProgramHubSeo } from '@/lib/program-hub-seo'
 import { SPEC_HUB_EDITORIAL } from '@/lib/data/spec-hub-editorial'
@@ -23,7 +23,7 @@ import MBAHubClient, { type MbaHubFees } from '@/components/MBAHubClient'
 import MbaHubAnswers from '@/components/MbaHubAnswers'
 import MBASpecHubClient from '@/components/MBASpecHubClient'
 import ProgramHubClient from '@/components/ProgramHubClient'
-import { getExactFee, exactFeeBounds, formatExactFee, formatExactFeeShort } from '@/lib/fees'
+import { getExactFee, exactFeeBounds, formatExactFee, formatExactFeeShort, isPerPeriodFee } from '@/lib/fees'
 import { formatINR } from '@/lib/format'
 import { resolveSpecHref, hubResolves, isLinkable } from '@/lib/seo/safe-internal-links'
 
@@ -138,8 +138,25 @@ const SPEC_SLUG_MAP: Record<string, { display: string; contentKey: string; keywo
 // no MCA hub (Anna, Andhra and Mumbai were in the ItemList and 404). On the MCA
 // hub and spec hubs only universities with an MCA page are counted or listed.
 // undefined for every other programme, which renders exactly as before.
+// MCA fact-fix QA F2 (3 Dec 2026): a university whose MCA is mode-unverified
+// (lib/data/mode-unverified-programmes.json, Shobhit and Sri Siddhartha) has a
+// noindexed hub with no approval claim, so it must not be listed, counted or
+// badged "UGC-DEB entitled" on /programs/mca or its specialisation pages either.
 function mcaPageIds(program: string): string[] | undefined {
-  return program === 'MCA' ? UNIVERSITIES.filter(u => u.programs.includes('MCA') && !!u.programDetails?.MCA).map(u => u.id) : undefined
+  return program === 'MCA' ? UNIVERSITIES.filter(u => u.programs.includes('MCA') && !!u.programDetails?.MCA && shouldIndexProgramme(u.id, 'MCA')).map(u => u.id) : undefined
+}
+
+// Specialisation names this /programs page can resolve. On MCA only the
+// universities mcaPageIds lists count, so a track offered only by a
+// mode-unverified university (Shobhit's "AI & Machine Learning") stops
+// resolving (the route redirects to /programs/mca, like devops) and drops out
+// of the spec filter chips, which would otherwise match no listed university
+// (QA F2, 3 Dec 2026).
+function programSpecs(program: Program): string[] {
+  const ids = mcaPageIds(program)
+  if (!ids) return getAllSpecs(program)
+  const listed = UNIVERSITIES.filter(u => ids.includes(u.id))
+  return getAllSpecs(program).filter(name => listed.some(u => u.programDetails[program]?.specs?.some(sp => getSpecName(sp) === name)))
 }
 
 function findUniId(slug: string) {
@@ -174,7 +191,7 @@ export async function generateMetadata(
   }
 
   // Check if subSlug is a specialization
-  const allSpecs = getAllSpecs(program)
+  const allSpecs = programSpecs(program)
   const { activeSpec, specEntry } = resolveSpec(subSlug, allSpecs)
 
   const year = new Date().getFullYear()
@@ -195,8 +212,11 @@ export async function generateMetadata(
   // when it names this programme and has no em dash; otherwise build from data.
   const programRe = new RegExp(`\\b${program.replace('.', '\\.?')}\\b`, 'i')
   const fitsProgram = (s?: string) => !!s && programRe.test(s) && !s.includes('\u2014')
+  // MCA: count only the universities the page lists (mcaPageIds), so the
+  // title never counts a mode-unverified university (QA F2, decision M15).
+  const metaMcaIds = mcaPageIds(program)
   const specUniCount = activeSpec
-    ? allUnis.filter(u => u.programDetails[program]?.specs?.some(s => getSpecName(s) === activeSpec)).length
+    ? allUnis.filter(u => !metaMcaIds || metaMcaIds.includes(u.id)).filter(u => u.programDetails[program]?.specs?.some(s => getSpecName(s) === activeSpec)).length
     : 0
   const specTitle = fitsProgram(specContent?.metaTitle)
     ? specContent!.metaTitle
@@ -347,7 +367,7 @@ export default async function CatchAllProgramPage(
   }
 
   // Check if subSlug is a specialization
-  const allSpecs = getAllSpecs(program)
+  const allSpecs = programSpecs(program)
   const { activeSpec, specEntry } = resolveSpec(subSlug, allSpecs)
 
   const meta = PROGRAM_META[program]
@@ -365,6 +385,10 @@ export default async function CatchAllProgramPage(
   for (const u of universities) {
     programFees[u.id] = formatExactFee(getExactFee(u, program as Program))
   }
+  // MCA fact-fix QA F1 (3 Dec 2026): a per-semester or per-year fee is not a
+  // programme total. The hub cards, FAQ and fee table read this list so they
+  // never print one under a "total" label. Empty for MBA and BBA.
+  const perPeriodIds = universities.filter(u => isPerPeriodFee(getExactFee(u, program as Program))).map(u => u.id)
   
   const feeMin = universities.length ? Math.min(...universities.map(u => u.feeMin)) : 0
   // List-price bounds from getExactFee: a labelled discount never sets the floor.
@@ -710,7 +734,7 @@ export default async function CatchAllProgramPage(
                   </section>
                 )}
 
-                <ProgramPageClient program={program} programSlug={programSlug} universities={universities} allSpecs={allSpecs} initialSpec={activeSpec ?? undefined} programFees={programFees} />
+                <ProgramPageClient program={program} programSlug={programSlug} universities={universities} allSpecs={allSpecs} initialSpec={activeSpec ?? undefined} programFees={programFees} perPeriodIds={perPeriodIds} />
               </div>
             </div>
           </div>
@@ -829,7 +853,7 @@ export default async function CatchAllProgramPage(
             </Link>
           </div>
         </div>
-        <ProgramHubClient program={program} programFees={programFees} onlyIds={hubIds} />
+        <ProgramHubClient program={program} programFees={programFees} onlyIds={hubIds} perPeriodIds={perPeriodIds} />
         <div className="max-w-7xl mx-auto px-4 pb-10">
           <ProgrammeComparisonTable program={program} programSlug={programSlug} />
         </div>
@@ -1089,6 +1113,7 @@ export default async function CatchAllProgramPage(
               allSpecs={allSpecs}
               initialSpec={activeSpec ?? undefined}
               programFees={programFees}
+              perPeriodIds={perPeriodIds}
             />
 
             {/* Related Programs — internal linking for SEO */}

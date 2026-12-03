@@ -23,6 +23,7 @@ import Link from 'next/link'
 import { getUniversitiesByProgram, getSpecs, type Program, type University } from '@/lib/data'
 import { getExactFee, formatExactFee } from '@/lib/fees'
 import { hubResolves, isLinkable } from '@/lib/seo/safe-internal-links'
+import { shouldIndexProgramme } from '@/lib/seo/mode-unverified'
 import naacSnapshot from '@/data/naac-verified.json'
 import { isPartialMbaSpecList } from '@/lib/seo/meta-freeze'
 import verifySlugMap from '@/lib/data/verify-slug-map.json'
@@ -57,8 +58,10 @@ export default function ProgrammeComparisonTable({
   const asOf = today.toISOString().slice(0, 10)
 
   // MCA P0 (3 Dec 2026): only universities with an MCA page (programDetails.MCA).
+  // QA F2: and not a mode-unverified MCA (Shobhit, Sri Siddhartha), which this
+  // table would otherwise count as "UGC-DEB entitled".
   const rows = (getUniversitiesByProgram(program) as University[])
-    .filter(u => program !== 'MCA' || !!u.programDetails?.MCA)
+    .filter(u => program !== 'MCA' || (!!u.programDetails?.MCA && shouldIndexProgramme(u.id, 'MCA')))
     .map(u => {
       const naac = verifiedNaac(u.id, today)
       const nirf = nirfCell(u)

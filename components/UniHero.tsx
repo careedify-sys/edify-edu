@@ -110,7 +110,11 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
     // unsourced outcome clauses on the BCA careerOutcome strings.
     // MCA (P0, 3 Dec 2026): the MCA careerOutcome strings ("recognised for corporate
     // hiring") have no source, so MCA takes the neutral line below.
-    : ((program === 'MCA' ? '' : program === 'BCA' ? bcaCareerOutcome(pd.careerOutcome || '') : cleanCareerOutcome(pd.careerOutcome || '')) || `Advance your career with an Online ${program} from ${cleanName}. ${showSpecCount ? `Choose from ${official?.length ?? specs.length}+ industry-relevant specialisations. ` : ''}Study while working.`)
+    : ((program === 'MCA' ? '' : program === 'BCA' ? bcaCareerOutcome(pd.careerOutcome || '') : cleanCareerOutcome(pd.careerOutcome || '')) || `Advance your career with an Online ${program} from ${cleanName}. ${showSpecCount ? (program === 'MCA'
+      // MCA fact-fix QA F6 (3 Dec 2026): the exact count, as the MCA meta
+      // description prints it. "1+ specialisations" read as more than one.
+      ? ((official?.length ?? specs.length) === 1 ? 'It offers 1 specialisation. ' : `Choose from ${official?.length ?? specs.length} specialisations. `)
+      : `Choose from ${official?.length ?? specs.length}+ industry-relevant specialisations. `) : ''}Study while working.`)
 
   // MBA reads u.eligibility, the string the body and FAQ print, so the tile
   // cannot disagree with them (Amity said "Grad + 50%" here and 40% below).

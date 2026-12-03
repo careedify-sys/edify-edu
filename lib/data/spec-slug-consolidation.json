@@ -135,6 +135,7 @@
     "vignan-university-online|mca": ["artificial-intelligence-machine-learning"],
     "vit-university-online|mca": ["data-science", "internet-of-things-iot", "full-stack-development", "cloud-computing", "blockchain-technology", "data-analytics", "software-engineering", "game-development", "blockchain-technologies"],
     "manipal-academy-higher-education-online|mca": ["data-science"],
-    "marwadi-university-online|mca": ["software-engineering", "web-and-mobile"]
+    "marwadi-university-online|mca": ["software-engineering", "web-and-mobile"],
+    "sgt-university-online|mca": ["data-analytics"]
   }
 }

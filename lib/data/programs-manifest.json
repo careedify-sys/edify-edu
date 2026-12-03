@@ -5228,12 +5228,6 @@
   {
     "university_slug": "sgt-university-online",
     "program": "mca",
-    "spec_slug": "data-analytics",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "sgt-university-online",
-    "program": "mca",
     "spec_slug": "data-science",
     "spec_name": ""
   },

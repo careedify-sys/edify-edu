@@ -3071,6 +3071,11 @@
       "permanent": true
     },
     {
+      "source": "/universities/sgt-university-online/mca/data-analytics",
+      "destination": "/universities/sgt-university-online/mca",
+      "permanent": true
+    },
+    {
       "source": "/universities/shoolini-university-online/mca/cyber-security",
       "destination": "/universities/shoolini-university-online/mca",
       "permanent": true

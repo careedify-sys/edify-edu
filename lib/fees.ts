@@ -506,12 +506,20 @@ const PERIOD_LABEL_RE = /\b(per (?:semester|year|annum)|first year|a year)\b/i
  * publishes no programme total, so no "Total Fee" slot, total-fee count or
  * cheapest-first sort may use it. Returns the first mode, which is the figure
  * the record leads with, and its period as a phrase. null for every other fee.
- * At 2026-12-03 only eight BCA records match; no MBA, BBA or MCA fee does.
+ * At 2026-12-03 eight BCA, eight MCA and nine MA records match; no MBA or BBA
+ * fee does. Run a per-programme count before quoting these numbers again.
+ *
+ * MCA QA F6 (2026-12-03): where the first mode names one semester ("per
+ * semester, Semester 1, ...") the fee differs by semester, so the phrase names
+ * that semester, "(Semester 1)", and the short token never implies that every
+ * semester costs the same (Guru Ghasidas: Semester 1 ₹34,700, the rest less).
  */
 export function perPeriodFee(e: ExactFee): { amount: number; phrase: string } | null {
   if (e.kind !== 'labelled') return null
   const modes = e.breakdown.modes
   if (!modes?.length || !modes.every(m => PERIOD_LABEL_RE.test(m.label))) return null
+  const named = /\bSemester\s+(\d+|[IVX]+)\b/.exec(modes[0].label)
+  if (named) return { amount: modes[0].amount, phrase: `(Semester ${named[1]})` }
   const m = PERIOD_LABEL_RE.exec(modes[0].label)![1].toLowerCase()
   const phrase = m === 'per semester' ? 'per semester'
     : m === 'first year' ? 'for the first year'
