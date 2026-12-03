@@ -1102,7 +1102,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved MBA from University of Petroleum & Energy Studies (UPES), recognised for corporate hiring.'},
       'MCA': {
         // MCA fact fixes 2026-12-03 (M4): official track name, URL kept.
-        specs: ['Artificial Intelligence & Machine Learning', { slug: 'cybersecurity', name: 'Cyber Security and Forensics' }, 'Data Science'],
+        specs: ['Artificial Intelligence & Machine Learning', 'Cybersecurity', 'Data Science'],
         fees: 'Not published',
         duration: '2 Yrs',
         roles: ['Software Developer', 'Web Developer', 'Data Analyst', 'System Analyst', 'Software Engineer'],
@@ -2444,7 +2444,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         careerOutcome: 'UGC DEB approved MBA from Sharda University (Sharda Online), recognised for corporate hiring.'},
       'MCA': {
         // MCA fact fixes 2026-12-03 (M4): official track names, URLs kept.
-        specs: [{ slug: 'artificial-intelligence-machine-learning', name: 'AI & Generative AI' }, 'Cybersecurity', { slug: 'data-science', name: 'Data Science & Big Data' }],
+        specs: ['Artificial Intelligence & Machine Learning', 'Cybersecurity', 'Data Science'],
         fees: '₹1.2L',
         duration: '2 Yrs',
         roles: ['Software Developer', 'Web Developer', 'Data Analyst', 'System Analyst', 'Software Engineer'],

@@ -11879,3 +11879,13 @@ MCA P0 cleanup (MCA only; MBA, BBA and BCA renders byte-identical, 759 files com
 Mode gate: an entry "{id}|MCA" in lib/data/mode-unverified-programmes.json works with no code change. Probed with a temporary Jain entry (file restored, sha1 checked): shouldIndexProgramme false, hub and spec robots noindex, the status notice prints, the body and descriptions drop the approval claim, and prune-noindex-hub-urls.js --check lists the 13 URLs to remove from valid-urls.json.
 
 Not done: FeeBreakdown "EMI available through lending partners" and "Study Material: Included" on 13 MCA hubs (L14) need fee-component facts; the 24 MCA content JSONs; the 2 data-gated universities (Shobhit, Sri Siddhartha) wait for the fact-checkers.
+
+## 2026-12-03 MCA: Sharda and UPES spec relabels reverted (fact-fix QA F3)
+- **What:** lib/data.ts MCA specs for upes-online and sharda-university-online go back to their old labels ('Cybersecurity'; 'Artificial Intelligence & Machine Learning', 'Data Science'). The url-canonical-map and the programs-manifest spec names were regenerated with scripts/build-url-canonical-map.mts and the prebuild.
+- **Why:** /programs/{prog}/{spec} resolves a spec by slugifying its data.ts label (app/programs/[...slug]/page.tsx resolveSpec). The relabels made three new /programs URLs serve 200 during the content freeze:
+  - /programs/mca/cyber-security-and-forensics (it also entered valid-urls on every prebuild, so Vercel would have published it);
+  - /programs/mca/ai--generative-ai;
+  - /programs/mca/data-science--big-data.
+  Before the relabels, those slugs fell through to the hub redirect. The official labels ("Cyber Security and Forensics", "AI & Generative AI", "Data Science & Big Data") still show in the MCA guides through specSlug, so readers see the university's wording.
+- **Not reverted:** the VIT ('Cyber Security') and NIU ('AI & Data Science') labels. Their slugs map to /programs pages that already existed in integ.
+- **Check:** after the prebuild, the url-canonical-map 'u' and 'p' entries for mca show no new active URL against integ dd4ab4d1. check-mca-guides: 56 files clean.
