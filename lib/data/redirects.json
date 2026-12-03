@@ -3021,6 +3021,16 @@
       "permanent": true
     },
     {
+      "source": "/universities/jain-university-online/mca/data-analytics",
+      "destination": "/universities/jain-university-online/mca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/jain-university-online/mca/natural-language-processing-large-language-models-development",
+      "destination": "/universities/jain-university-online/mca",
+      "permanent": true
+    },
+    {
       "source": "/universities/lovely-professional-university-online/mca/cloud-computing",
       "destination": "/universities/lovely-professional-university-online/mca",
       "permanent": true
@@ -3222,6 +3232,46 @@
     },
     {
       "source": "/universities/vit-university-online/mca/internet-of-things-iot",
+      "destination": "/universities/vit-university-online/mca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vit-university-online/mca/big-data-analytics",
+      "destination": "/universities/vit-university-online/mca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vit-university-online/mca/computer-architecture",
+      "destination": "/universities/vit-university-online/mca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vit-university-online/mca/cyber-forensics",
+      "destination": "/universities/vit-university-online/mca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vit-university-online/mca/data-mining-techniques",
+      "destination": "/universities/vit-university-online/mca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vit-university-online/mca/machine-learning",
+      "destination": "/universities/vit-university-online/mca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vit-university-online/mca/mobile-application-development",
+      "destination": "/universities/vit-university-online/mca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vit-university-online/mca/software-quality-assurance-and-reliability",
+      "destination": "/universities/vit-university-online/mca",
+      "permanent": true
+    },
+    {
+      "source": "/universities/vit-university-online/mca/virtual-and-augmented-reality",
       "destination": "/universities/vit-university-online/mca",
       "permanent": true
     },

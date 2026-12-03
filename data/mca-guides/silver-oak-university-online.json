@@ -122,11 +122,11 @@
       "text": "Silver Oak's MCA page names roles but no placement service. The Laravel or WordPress and React Native or Flutter practicals give the course a web and mobile focus.",
       "roles": [
         "Software developer",
-        "Web developer",
-        "Mobile app developer",
-        "Systems analyst",
-        "Database administrator"
+        "Application programmer",
+        "System analyst",
+        "Database executive"
       ],
+      "rolesFromUniversity": true,
       "sources": [
         "https://ol.silveroakuni.ac.in/mca"
       ]

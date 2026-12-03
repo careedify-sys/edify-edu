@@ -32,3 +32,6 @@
 - Credit total: the PDF's 89 and its semester totals (87) disagree. Do not print a programme total.
 - Exam mode, internship, employer list: NOT PUBLISHED. Drop the lines.
 - No rows added to audits/QUESTIONS-FOR-RISHI.md.
+
+## Role list re-check (final pre-merge QA F5, 2026-12-03)
+- Re-fetched https://gkuonline.in/Master-of-Computer-Application.php on 2026-12-03. About Course names software developer/programmer, system analyst/IT consultant, database administrator, cybersecurity specialist, AI/data scientist and cloud & network engineer. The guide roles match; careers.rolesFromUniversity set.

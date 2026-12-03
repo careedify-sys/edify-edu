@@ -178,7 +178,7 @@ export default function McaGuideSections({ guide: g, parts, cleanName, specLinks
                 <h2 className={HUB_H2} style={H2_STYLE}>Careers after the {cleanName} MCA</h2>
                 {/* QA 2026-12-02 F2: text and roles are general MCA roles, not outcomes the university claims or promises. */}
                 {(g.careers.text || g.careers.roles.length > 0) && (
-                  <p className="text-xs text-slate-500 mb-2">Roles MCA graduates commonly apply for. They are not placement results or promises.</p>
+                  <p className="text-xs text-slate-500 mb-2">{g.careers.rolesFromUniversity ? `Roles ${cleanName} lists for MCA graduates, as stated by the university. They are not placement results or promises.` : 'Roles MCA graduates commonly apply for. They are not placement results or promises.'}</p>
                 )}
                 {g.careers.text ? <p className={P}>{g.careers.text}</p> : null}
                 {g.careers.roles.length > 0 && (
@@ -188,7 +188,8 @@ export default function McaGuideSections({ guide: g, parts, cleanName, specLinks
                     ))}
                   </div>
                 )}
-                {g.careers.roles.length > 0 && (
+                {/* MCA final pre-merge QA F5: the flag (validated in lib/mca-guides.ts) marks the university's own role list. */}
+                {g.careers.roles.length > 0 && !g.careers.rolesFromUniversity && (
                   <p className="text-xs text-slate-500 -mt-2 mb-4">Roles are general MCA roles, not taken from the university.</p>
                 )}
                 {g.careers.support.length > 0 && (

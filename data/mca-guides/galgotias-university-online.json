@@ -131,10 +131,11 @@
         "Software developer",
         "Machine learning engineer",
         "Cloud engineer",
-        "DevOps engineer",
-        "Cybersecurity analyst",
-        "Data analyst"
+        "Information security analyst",
+        "Data analyst",
+        "Database administrator"
       ],
+      "rolesFromUniversity": true,
       "support": [
         {
           "text": "Career and placement assistance: career guidance, workshops on resumes, interviews and LinkedIn, and mentoring.",

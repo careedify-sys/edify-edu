@@ -392,7 +392,9 @@ export default async function CatchAllProgramPage(
   
   const feeMin = universities.length ? Math.min(...universities.map(u => u.feeMin)) : 0
   // List-price bounds from getExactFee: a labelled discount never sets the floor.
-  const schemaFeeVals = universities.map(u => exactFeeBounds(getExactFee(u, program as Program))).filter((b): b is { min: number; max: number } => !!b)
+  // MCA final pre-merge QA F2 (3 Dec 2026): a per-period fee is not a programme
+  // price, so it never sets the AggregateOffer lowPrice or highPrice.
+  const schemaFeeVals = universities.filter(u => !perPeriodIds.includes(u.id)).map(u => exactFeeBounds(getExactFee(u, program as Program))).filter((b): b is { min: number; max: number } => !!b)
   const schemaFeeBounds = schemaFeeVals.length
     ? { min: Math.min(...schemaFeeVals.map(b => b.min)), max: Math.max(...schemaFeeVals.map(b => b.max)) }
     : null

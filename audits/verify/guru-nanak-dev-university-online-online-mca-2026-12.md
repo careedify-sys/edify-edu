@@ -15,7 +15,7 @@
 | 6 | Curriculum / credits | Semester 1-4 lists; "Total Credit 96" | same | 2026-12-03 | FOUND | none | MISSING ON OUR SITE |
 | 7 | Project / internship | Sem 4 "Major Project/Industrial Training/Dissertation" | same | 2026-12-03 | FOUND | `:6491` 'Industry project and virtual internship' | DIFFERS (FIX: use official wording) |
 | 8 | Learning method | eVo LMS: live video classes, recorded lectures, study material, forums, progress tracking | same | 2026-12-03 | FOUND | none | MISSING ON OUR SITE |
-| 9 | Exam mode | End-term exams 70% "AI-proctored online examinations"; internal 30% | same | 2026-12-03 | FOUND | `:6460` 'Online'; profile same | MATCH |
+| 9 | Exam mode | End-term exams 70% "AI-proctored online examinations"; internal 30%. Re-fetched 2026-12-03 (final QA F4): the page FAQ also says exams run "via online proctored mode or at designated centers" | same | 2026-12-03 | FOUND | `:6460` 'Online'; profile same | MATCH |
 | 10 | Career support | Roles only (software developer, system analyst, IT manager). "85% Placement Rate" counter not recorded | same | 2026-12-03 | FOUND | `:6490` topCompanies list | NOT PUBLISHED for employers (FIX: drop) |
 | 11 | UGC-DEB 2026-27 | Row 11374: 2026-27, July, Online(OL), MCA. Also ODL 11756; 2025-26 OL 3433 | https://deb.ugc.ac.in/Home/HEI_Prog_List | 2026-12-03 | FOUND | approvals UGC DEB | MATCH |
 

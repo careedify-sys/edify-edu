@@ -3116,12 +3116,6 @@
   {
     "university_slug": "jain-university-online",
     "program": "mca",
-    "spec_slug": "data-analytics",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "jain-university-online",
-    "program": "mca",
     "spec_slug": "data-science",
     "spec_name": ""
   },
@@ -3129,12 +3123,6 @@
     "university_slug": "jain-university-online",
     "program": "mca",
     "spec_slug": "devops",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "jain-university-online",
-    "program": "mca",
-    "spec_slug": "natural-language-processing-large-language-models-development",
     "spec_name": ""
   },
   {
@@ -6260,55 +6248,7 @@
   {
     "university_slug": "vit-university-online",
     "program": "mca",
-    "spec_slug": "big-data-analytics",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "computer-architecture",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "cyber-forensics",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
     "spec_slug": "cyber-security",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "data-mining-techniques",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "machine-learning",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "mobile-application-development",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "software-quality-assurance-and-reliability",
-    "spec_name": ""
-  },
-  {
-    "university_slug": "vit-university-online",
-    "program": "mca",
-    "spec_slug": "virtual-and-augmented-reality",
     "spec_name": ""
   },
   {

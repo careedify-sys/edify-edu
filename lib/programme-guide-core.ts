@@ -75,7 +75,8 @@ export interface ResolvedProgrammeGuide {
   eligibility: { text: string; domains: string[] } | null
   examMode: { value: string; domains: string[] } | null
   fit: { suits: string[]; skip: string[]; domains: string[] } | null
-  careers: { text: string | null; roles: string[]; support: string[]; domains: string[] } | null
+  /** rolesFromUniversity: MCA only (lib/mca-guides.ts), the roles are the university's own list. */
+  careers: { text: string | null; roles: string[]; support: string[]; domains: string[]; rolesFromUniversity?: true } | null
   faqs: { items: { q: string; a: string; source: string }[]; domains: string[] } | null
 }
 

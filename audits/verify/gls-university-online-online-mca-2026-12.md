@@ -34,3 +34,6 @@
 - Do not gate the MCA hub (DEB row 10848 is 2026-27 Online(OL)).
 - Guide-ready: yes.
 - No rows were added to audits/QUESTIONS-FOR-RISHI.md; every unclear item above is decided here.
+
+## Role list re-check (final pre-merge QA F5, 2026-12-03)
+- Re-fetched https://onlineglsuniversity.ac.in/master-of-computer-applications/ on 2026-12-03. Listed roles include Junior Software Developer, System Analyst, Web Developer, Network Administrator (entry), Database Administrator and IT Consultant (mid). The guide prints only these six and sets careers.rolesFromUniversity. Site never linked (M14).

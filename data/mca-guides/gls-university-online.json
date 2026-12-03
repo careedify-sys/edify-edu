@@ -128,12 +128,14 @@
     "careers": {
       "text": "The GLS MCA page lists potential job roles at entry, mid and advanced level, and it does not describe a placement service. Python runs from semester 1, and the data science, machine learning, mobile and DevOps papers each open a direction.",
       "roles": [
-        "Software developer",
-        "Data analyst",
-        "Machine learning engineer",
-        "Mobile app developer",
-        "DevOps engineer"
+        "Junior software developer",
+        "System analyst",
+        "Web developer",
+        "Network administrator",
+        "Database administrator",
+        "IT consultant"
       ],
+      "rolesFromUniversity": true,
       "sources": [
         "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
       ]

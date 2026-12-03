@@ -35,3 +35,6 @@
 - Internship, employer list, "recognised for corporate hiring": hide (R5).
 - Guide-ready: yes.
 - No rows were added to audits/QUESTIONS-FOR-RISHI.md; every unclear item above is decided here.
+
+## Role list re-check (final pre-merge QA F5, 2026-12-03)
+- Re-fetched https://galgotiasonline.edu.in/online-mca-programs-india.php on 2026-12-03. The "Potential Job Roles" list (52 roles) includes Software Developer, Machine Learning Engineer, Cloud Engineer, Information Security Analyst, Data Analyst and Database Administrator (DBA). The guide prints only these six and sets careers.rolesFromUniversity.

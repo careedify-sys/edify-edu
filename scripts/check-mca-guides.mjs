@@ -200,6 +200,23 @@ function selfTest() {
     const r = run(p)
     if (!r.warnings.some(x => x.path === 'sections.careers.support[0]') || r.guide?.careers?.support.some(t => /as stated by the university/i.test(t))) { console.error('  MISSED trailing "as stated by the university"'); failed++ }
   }
+  // MCA final pre-merge QA F5: careers.rolesFromUniversity (the university's own role list).
+  {
+    const flagged = (mutate) => { const p = clone(); p[S].careers.rolesFromUniversity = true; p[S].careers.sources = [SRC]; mutate(p); return run(p) }
+    const RFU = 'sections.careers.rolesFromUniversity'
+    const defects = [
+      ['rolesFromUniversity not true', p => { p[S].careers.rolesFromUniversity = 'yes' }],
+      ['rolesFromUniversity with no careers.sources', p => { delete p[S].careers.sources }],
+      ['rolesFromUniversity with a non-official source', p => { p[S].careers.sources = ['https://www.examplecolleges.com/jain-mca'] }],
+      ['rolesFromUniversity with no roles', p => { p[S].careers.roles = [] }],
+    ]
+    for (const [name, mutate] of defects) {
+      if (!flagged(mutate).problems.some(x => x.path === RFU)) { console.error(`  MISSED ${name}`); failed++ } else extraCaught++
+    }
+    const ok = flagged(() => {})
+    if (ok.problems.length || ok.guide?.careers?.rolesFromUniversity !== true || !ok.guide.careers.domains.includes('onlinejain.com')) { console.error('  FALSE POSITIVE rolesFromUniversity with an official source:', ok.problems, ok.guide?.careers); failed++ }
+    if (run(clone()).guide?.careers?.rolesFromUniversity !== undefined) { console.error('  rolesFromUniversity set on a guide without the flag'); failed++ }
+  }
   // Soft warnings.
   let warned = 0
   const warn = (name, p, c, path) => { if (!run(p, c).warnings.some(x => x.path === path)) { console.error(`  MISSED warning: ${name}`); failed++ } else warned++ }

@@ -104,7 +104,7 @@
       ]
     },
     "examMode": {
-      "value": "End-term exams are AI-proctored online examinations you take from home",
+      "value": "End-term exams run AI-proctored online or at designated centres, as stated by the university",
       "source": "https://gndu-online.in/online-mca-degree-program"
     },
     "eligibility": {
@@ -122,7 +122,7 @@
           "basis": "syllabus"
         },
         {
-          "text": "You would rather sit exams from home than travel to a centre.",
+          "text": "You want end-term exams you can take in online proctored mode, with designated centres as the other option the university names.",
           "basis": "examMode"
         }
       ],
@@ -148,8 +148,8 @@
     },
     "faqs": [
       {
-        "q": "Are the GNDU online MCA exams held online?",
-        "a": "Yes. End-term exams are AI-proctored online exams you take from home, and they carry 70% of the marks. Internal assessment carries the other 30%.",
+        "q": "How are the GNDU online MCA exams held?",
+        "a": "The university describes its end-term exams as AI-proctored online exams, and its FAQ says exams run in online proctored mode or at designated centres. End-term exams carry 70% of the marks and internal assessment the other 30%.",
         "source": "https://gndu-online.in/online-mca-degree-program"
       },
       {

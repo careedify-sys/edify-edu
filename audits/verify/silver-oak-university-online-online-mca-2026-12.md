@@ -33,3 +33,6 @@
 - Content JSON: keep entitlement; prefer the register row (2026-27, July, Online) over the addendum session sentence.
 - Guide ready: yes.
 - No rows added to audits/QUESTIONS-FOR-RISHI.md.
+
+## Role list re-check (final pre-merge QA F5, 2026-12-03)
+- Re-fetched https://ol.silveroakuni.ac.in/mca (raw HTML) on 2026-12-03: roles "software developer, application programmer, system analyst, database executive and IT professional". The guide prints the first four and sets careers.rolesFromUniversity.

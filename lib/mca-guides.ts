@@ -31,7 +31,7 @@ import type { ResolvedProgramme } from './university-profiles'
 import {
   validateProgrammeGuide, guideHasContent, guideTextProblem, officialDomainsFor, yearsIn, semestersIn,
   foldProfileForGuide, appendGuideFaqs, guideSpecFor, guideFaqsForSpec, guideBacksLiveSessions,
-  validateProfileEligibility, readProfileEligibility,
+  validateProfileEligibility, readProfileEligibility, domainsOf,
 } from './programme-guide-core'
 import type { GuideSpec, ResolvedProgrammeGuide, GuideProblem, ProfileEligibility, GuideProgrammeConfig, ProgrammeGuideContext } from './programme-guide-core'
 
@@ -112,7 +112,32 @@ const MCA_CONFIG: GuideProgrammeConfig = {
  * dropped), every blocking problem, and soft warnings. expectedId is the file name.
  */
 export function validateMcaGuide(raw: unknown, expectedId: string, ctx: McaGuideContext): { guide: ResolvedMcaGuide | null; problems: McaProblem[]; warnings: McaProblem[]; notOnSite: string[] } {
-  return validateProgrammeGuide(raw, expectedId, ctx, MCA_CONFIG)
+  const out = validateProgrammeGuide(raw, expectedId, ctx, MCA_CONFIG)
+  applyRolesFromUniversity(raw, ctx, out)
+  return out
+}
+
+/**
+ * MCA final pre-merge QA F5 (3 Dec 2026). careers.rolesFromUniversity: true says
+ * the roles are the university's own list (Galgotias, GLS, Guru Kashi, Silver
+ * Oak, each checked against its official MCA page). The section then names its
+ * source, and the page says the university lists the roles instead of "general
+ * MCA roles". Anything but true is refused, and so is the flag with no roles or
+ * no careers.sources URL on an official domain.
+ */
+function applyRolesFromUniversity(raw: unknown, ctx: McaGuideContext, out: { guide: ResolvedMcaGuide | null; problems: McaProblem[] }): void {
+  const c = (raw as { sections?: { careers?: { rolesFromUniversity?: unknown; sources?: unknown } | null } } | null)?.sections?.careers
+  if (!c || c.rolesFromUniversity === undefined) return
+  const path = 'sections.careers.rolesFromUniversity'
+  if (c.rolesFromUniversity !== true) { out.problems.push({ path, reason: 'must be true when present' }); return }
+  const srcs = Array.isArray(c.sources) ? c.sources.filter((x): x is string => typeof x === 'string' && x.trim() !== '').map(x => x.trim()) : []
+  const domains = domainsOf(srcs)
+  const official = domains.filter(d => ctx.allowedDomains.some(a => d === a || d.endsWith(`.${a}`)))
+  if (!official.length) { out.problems.push({ path, reason: 'needs a careers.sources URL on an official university domain' }); return }
+  const careers = out.guide?.careers
+  if (!careers || !careers.roles.length) { out.problems.push({ path, reason: 'set, but the guide prints no careers roles' }); return }
+  careers.rolesFromUniversity = true
+  careers.domains = Array.from(new Set([...careers.domains, ...official]))
 }
 
 export function mcaGuideContext(id: string): McaGuideContext {

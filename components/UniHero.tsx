@@ -187,7 +187,13 @@ export default function UniHero({ u, program, pd, cleanName, spec, specSlug, cus
   const stats = [
     { label: !specOneTime && isLabelledFee(exactFee) ? 'Programme fee' : 'Total Fees', value: feeValue, highlight: true, sub: feeDetail, checked: feeChecked },
     { label: 'Duration',   value: pd.duration || '2 Years',       highlight: false },
-    ...(eligibilityLabel ? [{ label: 'Eligibility', value: eligibilityLabel, highlight: false, sub: eligibilityNote }] : []),
+    // MCA final pre-merge QA F6 (3 Dec 2026): the tile read lib/data.ts pd.eligibility
+    // ("Grad + 50%" on Sri Siddhartha) and dropped the maths or BCA rule that the
+    // sourced eligibility block on the same page prints. Every MCA hero now shows a
+    // neutral short form and leaves the rule itself to that block.
+    ...(eligibilityLabel ? [program === 'MCA'
+      ? { label: 'Eligibility', value: "Bachelor's degree", highlight: false, sub: 'Check the subject and marks rules' }
+      : { label: 'Eligibility', value: eligibilityLabel, highlight: false, sub: eligibilityNote }] : []),
     // Hub facts 2026-12-02: a dated grade carries its cycle and declaration date (lib/seo/naac-dated.ts).
     { label: 'NAAC',       value: u.naac,                         highlight: false, ...(naacDatedNote(u.id, u.naac) ? { sub: naacDatedNote(u.id, u.naac)! } : {}) },
     ...((u as any).nirfMgt && (u as any).nirfMgt < 200
