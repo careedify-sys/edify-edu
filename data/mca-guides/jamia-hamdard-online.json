@@ -1,0 +1,144 @@
+{
+  "id": "jamia-hamdard-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/jamia-hamdard-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Jamia Hamdard's online MCA puts its weight on the last semester. Semester 4 is a single dissertation or industrial project worth 18 credits. Before that, three semesters cover programming, databases, networks and operating systems, then machine learning and data mining, with electives in web technology, data science, cloud computing and IoT.",
+      "sources": [
+        "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      ]
+    },
+    "structure": {
+      "text": "The MCA runs over four semesters and 100 credits. Each paper is marked 30 internal and 70 at the semester exam.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "4 semesters",
+          "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+        },
+        {
+          "label": "Credits",
+          "value": "100 (26, 28, 28 and 18 by semester)",
+          "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Dissertation/Industrial Project in semester 4 (18 credits)",
+          "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+        },
+        {
+          "label": "Assessment",
+          "value": "30 internal and 70 semester-exam marks per paper",
+          "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+        }
+      ],
+      "sources": [
+        "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Object oriented programming",
+          "Computer Organization and Architecture",
+          "Database Management Systems",
+          "Software Engineering",
+          "Data Communication and Computer Networks",
+          "Communication Skills",
+          "OO Programming Lab",
+          "Database Management Systems Lab"
+        ],
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Mathematical Foundations for Computer Applications",
+          "Data Structures and Algorithms",
+          "Java Programming",
+          "Operating Systems",
+          "Web Technology (programme elective)",
+          "Data Science and Analytics (programme elective)",
+          "Data Structures Lab",
+          "Java Programming Lab"
+        ],
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Formal Languages and Compiler Design",
+          "Machine Learning",
+          "Data Warehousing and Data Mining",
+          "Cloud Computing (programme elective)",
+          "Linux and Unix Programming (skill enhancement elective)",
+          "Cyber Physical System and IoT (open elective)",
+          "Machine Learning Lab",
+          "Linux and Unix Programming Lab"
+        ],
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Dissertation/Industrial Project"
+        ],
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      }
+    ],
+    "examMode": {
+      "value": "Proctored online exams through the LMS on the Qurio portal, three hours each",
+      "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You are comfortable with proctored online exams through the LMS. The exam portal stays open from 8.30 a.m. to 8.30 p.m.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You would like to finish on one long piece of work. Semester 4 is a single dissertation or industrial project.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a specialisation title. Jamia Hamdard's electives, such as web technology and cloud computing, sit inside one course list.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The prospectus describes no career service for the online MCA. Java, databases and machine learning in the core, plus electives in data science and cloud computing, suit developer, data and database work.",
+      "roles": [
+        "Software developer",
+        "Java developer",
+        "Database administrator",
+        "Data analyst",
+        "Machine learning engineer"
+      ],
+      "sources": [
+        "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Are the Jamia Hamdard online MCA exams held online?",
+        "a": "Yes. Exams are proctored online through the LMS on the Qurio portal, and each one lasts three hours.",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      {
+        "q": "How many credits is the Jamia Hamdard online MCA?",
+        "a": "100 credits over four semesters: 26, 28, 28 and 18.",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      },
+      {
+        "q": "Is there a project in the Jamia Hamdard online MCA?",
+        "a": "Yes. Semester 4 is a dissertation or industrial project worth 18 credits.",
+        "source": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf"
+      }
+    ]
+  }
+}

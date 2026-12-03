@@ -1,0 +1,206 @@
+{
+  "id": "upes-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/upes-online-online-mca-2026-12.md",
+  "officialDomains": [
+    "upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net"
+  ],
+  "sections": {
+    "overview": {
+      "text": "UPES offers its online MCA in three specialisations: AI and Machine Learning, Cyber Security and Forensics, and Data Science. Each one has its own programme page, and its courses start in semester 1, so the choice comes early. All three share a core of Python, C++, Java, algorithms, web, Android and AR/VR development, and end with a Project Dissertation.",
+      "sources": [
+        "https://upesonline.ac.in/online-mca-courses",
+        "https://upesonline.ac.in/online-mca-data-science"
+      ]
+    },
+    "structure": {
+      "text": "Each semester pairs the shared core with one or two courses from your specialisation. The list below shows the shared core; the specialisation courses appear under each programme.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "24 months, 4 semesters",
+          "source": "https://upesonline.ac.in/online-mca-data-science"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "4 years",
+          "source": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/upesonline/assets/pdf/UPES-Online-Student-Handbook-2026-27.pdf"
+        },
+        {
+          "label": "Assessment",
+          "value": "Two assignments worth 15% each, and an end-semester exam worth 70%",
+          "source": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/upesonline/assets/pdf/UPES-Online-Student-Handbook-2026-27.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Project Dissertation in semester 4",
+          "source": "https://upesonline.ac.in/online-mca-data-science"
+        }
+      ],
+      "sources": [
+        "https://upesonline.ac.in/online-mca-data-science",
+        "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/upesonline/assets/pdf/UPES-Online-Student-Handbook-2026-27.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Advance Python Programming",
+          "Data Base Management Systems",
+          "Discrete Mathematics",
+          "Object Oriented Programming using C++",
+          "Advance Data Structures"
+        ],
+        "source": "https://upesonline.ac.in/online-mca-data-science"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Web Technologies",
+          "Operating Systems",
+          "Design and Analysis of Algorithm",
+          "Java Programming",
+          "Computer Graphics"
+        ],
+        "source": "https://upesonline.ac.in/online-mca-data-science"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Object-Oriented Analysis and Design Using UML",
+          "Computer Networks",
+          "Advanced Java Programming",
+          "Software Engineering and Project Mgmt",
+          "AR/VR Development"
+        ],
+        "source": "https://upesonline.ac.in/online-mca-data-science"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Project Dissertation",
+          "Android Application Development"
+        ],
+        "source": "https://upesonline.ac.in/online-mca-data-science"
+      }
+    ],
+    "learning": {
+      "text": "Classes run on the learning management system, with live sessions at weekends.",
+      "items": [
+        {
+          "text": "Live weekend classes, webinars, pre-recorded videos, readings, quizzes and assignments, all tracked on the LMS.",
+          "source": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/upesonline/assets/pdf/UPES-Online-Student-Handbook-2026-27.pdf"
+        },
+        {
+          "text": "You need 75% engagement on the LMS to sit the term-end exams.",
+          "source": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/upesonline/assets/pdf/UPES-Online-Student-Handbook-2026-27.pdf"
+        },
+        {
+          "text": "Pre-semester courses, workshops and masterclasses, which the university lists on the programme page.",
+          "source": "https://upesonline.ac.in/online-mca-data-science"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "specSlug": "artificial-intelligence-machine-learning",
+        "text": "Adds AI for everyone in semester 1, Applied Machine Learning in semester 2 and Deep Learning in semester 3. Semester 4 brings Pattern and Visual Recognition, and Computational Linguistics and Natural Language Processing.",
+        "source": "https://upesonline.ac.in/online-mca-artificial-intelligence-and-machine-learning"
+      },
+      {
+        "name": "Cyber Security and Forensics",
+        "specSlug": "cybersecurity",
+        "text": "Adds Information Technology and Cyber Security in semester 1, Crytography & Network Security in semester 2 and Digital Forensics- I in semester 3. Semester 4 brings Digital Forensics- II and Ethical Hacking & Penetration Testing.",
+        "source": "https://upesonline.ac.in/online-mca-cyber-security-and-forensics"
+      },
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "text": "Adds Fundamentals of Data Science in semester 1, Data Visualization and Interpretation in semester 2 and Machine Learning and Deep Learning in semester 3. Semester 4 brings Cloud Computing for Data Science and Generative Artificial Intelligence.",
+        "source": "https://upesonline.ac.in/online-mca-data-science"
+      }
+    ],
+    "examMode": {
+      "value": "Online exams, booked by slot on an online examination platform",
+      "source": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/upesonline/assets/pdf/UPES-Online-Student-Handbook-2026-27.pdf"
+    },
+    "eligibility": {
+      "text": "Any graduation degree (B.E., B.Tech., B.Sc., B.Com., B.A., B.Voc. or BCA), preferably with Mathematics at 10+2 or graduation level, with at least 50% marks. Candidates without Mathematics, IT or Computer Science in Class 12 or graduation must complete a Basic Mathematics / Basic Computer Information Systems course within 6 weeks of provisional admission. With at least 2 years of work experience, a bachelor's in any discipline with at least 45% also qualifies.",
+      "source": "https://upesonline.ac.in/online-mca-data-science"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You know which field you want from day one. Your specialisation starts in semester 1.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You have 2 or more years of work experience and your degree marks fall between 45% and 50%.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want app-building in the core, with Android and AR/VR development.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You cannot log in regularly. The university requires 75% LMS engagement before term-end exams.",
+          "basis": "learning"
+        },
+        {
+          "text": "You would rather take your exams at a centre. UPES runs them on an online examination platform.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The shared core supports software and app development roles, and each specialisation adds its own field: machine learning, security and forensics, or data science.",
+      "roles": [
+        "Software developer",
+        "Android developer",
+        "Machine learning engineer",
+        "Cybersecurity analyst",
+        "Digital forensics analyst",
+        "Data scientist"
+      ],
+      "support": [
+        {
+          "text": "Career assistance covering resume building, email etiquette, interview preparation and networking.",
+          "source": "https://upesonline.ac.in/online-mca-data-science"
+        },
+        {
+          "text": "Career orientation sessions, LinkedIn profile help and monthly job-opening updates.",
+          "source": "https://upesonline.ac.in/online-mca-data-science"
+        }
+      ],
+      "sources": [
+        "https://upesonline.ac.in/online-mca-data-science"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Is maths compulsory for the UPES online MCA?",
+        "a": "No. UPES asks for maths preferably, not as a must. Candidates without Mathematics, IT or Computer Science complete a Basic Mathematics / Basic Computer Information Systems course after provisional admission.",
+        "source": "https://upesonline.ac.in/online-mca-data-science"
+      },
+      {
+        "q": "Can I join the UPES online MCA with less than 50% in graduation?",
+        "a": "Yes, if you have at least 2 years of work experience. Then a bachelor's in any discipline with at least 45% qualifies.",
+        "source": "https://upesonline.ac.in/online-mca-data-science"
+      },
+      {
+        "q": "How are exams held in the UPES online MCA?",
+        "a": "Online. You book a slot on an online examination platform, and the university trains you on it first.",
+        "source": "https://upeswebsitecdn-prod-hphqfhc0b8h2ffhf.a02.azurefd.net/upesonline/assets/pdf/UPES-Online-Student-Handbook-2026-27.pdf"
+      },
+      {
+        "q": "When do I choose my specialisation in the UPES online MCA?",
+        "a": "At the start. Each specialisation has its own programme page, and its first course runs in semester 1.",
+        "source": "https://upesonline.ac.in/online-mca-courses"
+      }
+    ]
+  }
+}

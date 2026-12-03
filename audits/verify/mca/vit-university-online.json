@@ -1,0 +1,101 @@
+{
+  "id": "vit-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://programmes.vitonline.in/master-of-computer-application",
+  "otherPages": [
+    "https://vitonline.in/mca/",
+    "https://vitonline.in/elective-baskets-mca/",
+    "https://vitonline.in/wp-content/uploads/2026/08/AC_27.11.24_Online_MCA_One_Page_Curriculum.pdf"
+  ],
+  "brochureUrl": null,
+  "blocked": [
+    {"url": "Get Your Brochure (programmes.vitonline.in)", "why": "behind a lead form with OTP; not submitted"}
+  ],
+  "fee": {
+    "printed": "PROGRAMME FEE ₹1,60,000; Application Fee ₹1,200; '₹10,000 payable at the time of registration'",
+    "variants": [
+      "Same page, 'Flexible Payment Options' table: PROGRAMME FEE ₹1,40,000; pay in full ₹1,40,000; 2 instalments of ₹70,000; 4 instalments of ₹35,000, with instalment dates in Aug 2025 to Aug 2026",
+      "Scholarships for defence personnel and VIT alumni (percentages not recorded)"
+    ],
+    "source": "https://programmes.vitonline.in/master-of-computer-application",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:5295 MCA.fees '₹1.6L'; feeMin/feeMax 160000 (:5262-5263). MAJOR: DO NOT CHANGE",
+    "verdict": "MATCH (headline) with a conflicting second figure on the same page",
+    "conflict": true,
+    "note": "MAJOR: note only, no change"
+  },
+  "duration": {"value": "24 Months, Mixed Mode (Recorded + Live Sessions)", "max": null, "source": "https://programmes.vitonline.in/master-of-computer-application", "accessed": "2026-12-03"},
+  "eligibility": {
+    "value": "Passed BCA / B.Sc (Computer Science/IT) / bachelor's in Computer Science and Engineering/IT or equivalent with at least 50% (45% SC/ST); OR any bachelor's of at least three years (B.E./B.Tech./B.Sc./B.Com./B.A./B.Voc.) with at least 50% (45% SC/ST) and Mathematics as a subject at 10+2 or graduation level",
+    "headline": "Graduate with 50%; mathematics subject in 12th standard (10+2)",
+    "mathsRequired": true,
+    "minPercent": "50",
+    "relaxation": "45% SC/ST",
+    "workExperience": "No minimum work experience (FAQ)",
+    "source": "https://programmes.vitonline.in/master-of-computer-application",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": ["Artificial Intelligence and Machine Learning", "Cyber Security"],
+    "general": true,
+    "rule": "Curriculum PDF: to specialise in AI and ML or Cyber Security, earn at least 20 credits from that Discipline Elective basket. A General elective basket also exists",
+    "siteNow": "lib/data.ts:5294 ['Artificial Intelligence and Machine Learning','Cybersecurity','Data Science','Internet of Things (IoT)','Full Stack Development','Cloud Computing','Blockchain Technology','Data Analytics','Software Engineering','Game Development','General']",
+    "notOffered": ["Data Science", "Internet of Things (IoT)", "Full Stack Development", "Cloud Computing", "Blockchain Technology", "Data Analytics", "Software Engineering", "Game Development"],
+    "notOfferedNote": "Some of these are single elective courses (Full Stack Web Development, Blockchain Technologies), not specialisations. Data Science is VIT Online's separate M.Sc programme",
+    "renamed": {"Cybersecurity": "Cyber Security"},
+    "missing": [],
+    "source": "https://vitonline.in/wp-content/uploads/2026/08/AC_27.11.24_Online_MCA_One_Page_Curriculum.pdf ; https://vitonline.in/elective-baskets-mca/",
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": "Total graded credit requirement 80: Discipline Core 40, Discipline Elective 28, Project 12; plus a 2-credit non-graded bridge course (OLMCA500 Foundations of Mathematics)",
+    "project": "OLMCA699 Project, 12 credits; landing page Semester IV: Seminar and Project Work",
+    "internship": "not stated",
+    "source": "https://vitonline.in/wp-content/uploads/2026/08/AC_27.11.24_Online_MCA_One_Page_Curriculum.pdf"
+  },
+  "curriculum": [
+    {"group": "Discipline Core (4 credits each)", "subjects": ["OLMCA501 Discrete Mathematical Structures", "OLMCA502 Python Programming", "OLMCA503 Data Structures and Algorithms", "OLMCA504 Operating Systems", "OLMCA505 Database Systems", "OLMCA506 Statistics For Data Science", "OLMCA507 Computer Networks", "OLMCA508 Software Engineering", "OLMCA509 Programming In Java", "OLMCAXXX Computer Organization"]},
+    {"group": "Discipline Elective: General", "subjects": ["Software Quality Assurance and Reliability", "Virtual And Augmented Reality", "Mobile Application Development", "Data Mining Techniques", "Cyber Security", "Computer Vision", "Full Stack Web Development", "Software Project Management"]},
+    {"group": "Discipline Elective: Artificial Intelligence and Machine Learning", "subjects": ["Artificial Intelligence", "Big Data Analytics", "Machine Learning", "Exploratory Data Analysis", "Foundations of Deep Learning", "Data Visualization", "Natural Language Processing", "Web and Social Media Analytics"]},
+    {"group": "Discipline Elective: Cyber Security", "subjects": ["Blockchain Technologies", "Cyber Forensics", "Cryptography and Network Security", "Information Security", "Penetration Testing", "Malware Analysis", "Web Security", "Data Privacy and Preservation"]},
+    {"group": "Project and bridge", "subjects": ["OLMCA699 Project (12 credits)", "OLMCA500 Foundations of Mathematics (bridge, 2 non-graded credits)"]}
+  ],
+  "curriculumSource": "https://vitonline.in/wp-content/uploads/2026/08/AC_27.11.24_Online_MCA_One_Page_Curriculum.pdf",
+  "curriculumNote": "The landing page also prints a semester-wise structure 'Subject to Change' (Sem I: Discrete Mathematical Structures, Python Programming, Data Structure and Algorithms, Operating Systems, Database Systems; Sem II: Statistics for Data Science, Software Engineering, Computer Networks, Programming in Java, Elective-I Artificial Intelligence; Sem III: Electives Two to Six; Sem IV: Elective Seven, Seminar, Project Work). It omits Computer Organization, which the curriculum PDF lists as core. Semester placement is therefore not printed; use the PDF's course groups",
+  "learning": [
+    {"item": "Mixed mode: recorded plus live sessions; live session 1 hour a week per subject", "source": "https://programmes.vitonline.in/master-of-computer-application"},
+    {"item": "Weekday and weekend batch options", "source": "https://programmes.vitonline.in/master-of-computer-application"},
+    {"item": "V-PROPEL virtual programming lab that auto-validates code in 25+ languages", "source": "https://programmes.vitonline.in/master-of-computer-application"},
+    {"item": "Internal assessment: weekly quiz, continuous assessment test, digital assignment", "source": "https://programmes.vitonline.in/master-of-computer-application"}
+  ],
+  "examMode": {"value": "Final Assessment Test (end-term exam) 'conducted in centres in offline mode'; 20 centres across India; internal 30%, end-term 70%; at least 50% overall per course", "source": "https://programmes.vitonline.in/master-of-computer-application", "accessed": "2026-12-03"},
+  "careerSupport": [
+    {"item": "Recorded sessions on LinkedIn profile, interview preparation, job search and resume building; interview guidebooks. Offered by Emeritus; VIT states it makes no job commitment", "source": "https://programmes.vitonline.in/master-of-computer-application"},
+    {"item": "VIT alumni status and alumni network access", "source": "https://programmes.vitonline.in/master-of-computer-application"}
+  ],
+  "deb": {
+    "rows": [
+      {"srNo": 11266, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Vellore Institute of Technology", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 2352, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Vellore Institute of Technology", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 10079, "year": "2024-25", "session": "", "mode": "Online (Entitled)", "name": "VELLORE INSTITUTE OF TECHNOLOGY", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 9829, "year": "2023-24", "session": "", "mode": "Online (Entitled)", "name": "VELLORE INSTITUTE OF TECHNOLOGY", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 794, "year": "2022-23", "session": "", "mode": "Online (Entitled)", "name": "VELLORE INSTITUTE OF TECHNOLOGY", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 10610, "year": "2021-22", "session": "", "mode": "Online (Entitled)", "name": "Vellore Institute of Technology", "program": "MASTER OF COMPUTER APPLICATIONS"}
+    ],
+    "onlineEntitled2026_27": true,
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (MAJOR): note only. Headline ₹1,60,000 matches the site; the same page's payment table prints ₹1,40,000 with past instalment dates. FIX-LOG note, no change; new MCA copy should not add a fee claim beyond the existing field.",
+    "Eligibility: 'Graduation with 50% marks' (lib/data.ts:5265) omits the maths rule. Give MCA pages the printed two-route rule (50%, 45% SC/ST, maths at 10+2 or graduation for non-computing degrees).",
+    "Specs: keep 'Artificial Intelligence and Machine Learning', 'Cybersecurity' (relabel 'Cyber Security', keep URL) and 'General'. Remove Data Science, IoT, Full Stack Development, Cloud Computing, Blockchain Technology, Data Analytics, Software Engineering, Game Development and 301 each spec URL to the MCA hub.",
+    "Semester placement: landing page and curriculum PDF disagree on the core list. Print course groups from the PDF, not a semester-by-semester list.",
+    "Exam mode 'Exam Centre': stated (offline at centres). Keep.",
+    "Internship and employer list (lib/data.ts:5299-5300): reword to 'Project (12 credits) and Seminar'; drop employers.",
+    "Guide-ready: yes."
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": "christ-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/christ-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "CHRIST runs its online MCA through the School of Sciences, with live and recorded classes. There is no specialisation. You shape the degree through elective slots in semesters 3 and 4, with options such as AI for healthcare, quantum computing and generative AI. One multi-disciplinary slot covers subjects such as econometrics and cognitive psychology.",
+      "sources": [
+        "https://online.christuniversity.in/courses/Ng=="
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 and 2 are fixed core papers. Semester 3 has three elective slots and semester 4 has four, and the programme ends with a major project.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://online.christuniversity.in/courses/Ng=="
+        },
+        {
+          "label": "Mode",
+          "value": "Online, live and recorded",
+          "source": "https://online.christuniversity.in/courses/Ng=="
+        },
+        {
+          "label": "Project",
+          "value": "Major project in semester 4",
+          "source": "https://online.christuniversity.in/courses/Ng=="
+        },
+        {
+          "label": "Assessment",
+          "value": "Continuous internal assessment 30% and end-semester examination 70%, with a 40% minimum in each subject",
+          "source": "https://online.christuniversity.in/examination"
+        }
+      ],
+      "sources": [
+        "https://online.christuniversity.in/courses/Ng=="
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Mathematics for Computer Science",
+          "Computer Organization and Architecture",
+          "Problem Solving Techniques using C",
+          "Advanced Operating System",
+          "Advanced Database Management Systems"
+        ],
+        "source": "https://online.christuniversity.in/courses/Ng=="
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Data Communication and Computer Networks",
+          "Java Programming",
+          "Data Structures and Algorithms",
+          "Python Programming (Swayam Course)",
+          "Full Stack Development",
+          "Artificial Intelligence and Machine Learning"
+        ],
+        "source": "https://online.christuniversity.in/courses/Ng=="
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Cloud Computing",
+          "Software Engineering",
+          "Research Methodology",
+          "Elective 1: AI for Healthcare or AI for Security or Quantum Computing",
+          "Elective 2: Applied Statistics using R or Digital Forensics or Game Programming",
+          "Elective 3: Business Intelligence or Network Security and Cryptography or Robotics Process Automation"
+        ],
+        "source": "https://online.christuniversity.in/courses/Ng=="
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Internet of Things",
+          "Software Project Management",
+          "Elective 1: Natural Language Processing or Blockchain Technology or Augmented and Virtual Reality",
+          "Elective 2: Neural Networks and Deep Learning or Cyber Security and Incident Response Management or Industrial IoT",
+          "Elective 3: Big Data Analytics or Predictive Analytics or Generative AI",
+          "Elective 4 (Multi-Disciplinary): Accounting and Finance Management or Econometrics or Computational Social Science or Cognitive Psychology",
+          "Major Project"
+        ],
+        "source": "https://online.christuniversity.in/courses/Ng=="
+      }
+    ],
+    "learning": {
+      "text": "Classes run live and are recorded, on a learning management system that also holds study material.",
+      "items": [
+        {
+          "text": "Online mode with live and recorded sessions.",
+          "source": "https://online.christuniversity.in/courses/Ng=="
+        },
+        {
+          "text": "Academic mentors, counselling, self-learning material and e-content on the LMS, plus live doubt-clearing sessions with faculty.",
+          "source": "https://online.christuniversity.in/courses/Ng=="
+        },
+        {
+          "text": "The LMS carries recorded lectures, assignments, discussions, the timetable, grades and exam information.",
+          "source": "https://online.christuniversity.in/examination"
+        },
+        {
+          "text": "Selection includes an online interview over Zoom, with no entrance test.",
+          "source": "https://online.christuniversity.in/courses/Ng=="
+        }
+      ]
+    },
+    "examMode": {
+      "value": "Online proctored end-semester examinations taken through the LMS",
+      "source": "https://online.christuniversity.in/examination"
+    },
+    "eligibility": {
+      "text": "An undergraduate degree with at least 50% aggregate from a UGC or AIU recognised university. Applicants without a Computer Science degree must have studied Mathematics, Computer Science or Business Mathematics at Pre-University or degree level. Final-year students may apply.",
+      "source": "https://online.christuniversity.in/courses/Ng=="
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You have a commerce degree with Business Mathematics. CHRIST accepts it for non-CS applicants.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want wide elective choice. Semester 4 alone offers four elective slots, one of them outside computing.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want live classes you can replay later.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You never studied Mathematics, Computer Science or Business Mathematics at PU or degree level.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want to write exams on paper at a centre. CHRIST runs proctored exams through its LMS.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The MCA page has a placement support section and lists career prospects by role, without naming employers. Full stack development and AI and machine learning in semester 2, then cloud computing in semester 3, lead toward developer and cloud jobs.",
+      "roles": [
+        "Software developer",
+        "Full-stack developer",
+        "Systems analyst",
+        "Database administrator",
+        "Cloud engineer"
+      ],
+      "support": [
+        {
+          "text": "A placement support section for MCA learners.",
+          "source": "https://online.christuniversity.in/courses/Ng=="
+        },
+        {
+          "text": "Opportunities for internships and industry collaborations.",
+          "source": "https://online.christuniversity.in/courses/Ng=="
+        }
+      ],
+      "sources": [
+        "https://online.christuniversity.in/courses/Ng=="
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the CHRIST online MCA without a computer science degree?",
+        "a": "Yes, if you studied Mathematics, Computer Science or Business Mathematics at Pre-University or degree level. You also need at least 50% aggregate in your undergraduate degree.",
+        "source": "https://online.christuniversity.in/courses/Ng=="
+      },
+      {
+        "q": "Is there an entrance test for the CHRIST online MCA?",
+        "a": "No. Selection includes an online interview over Zoom.",
+        "source": "https://online.christuniversity.in/courses/Ng=="
+      },
+      {
+        "q": "How are CHRIST online MCA exams conducted?",
+        "a": "End-semester exams are online and proctored, taken through the LMS. Internal assessment counts for 30% and the end-semester exam for 70%.",
+        "source": "https://online.christuniversity.in/examination"
+      },
+      {
+        "q": "Does the CHRIST online MCA have a project?",
+        "a": "Yes. A major project sits in semester 4.",
+        "source": "https://online.christuniversity.in/courses/Ng=="
+      }
+    ]
+  }
+}

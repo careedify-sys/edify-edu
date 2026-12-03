@@ -1,0 +1,275 @@
+{
+  "id": "manipal-university-jaipur-online",
+  "name": "Manipal University Jaipur (MUJ)",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "chunk": "m03",
+  "pageUrl": "https://www.onlinemanipal.com/online-mca-degree-muj",
+  "brochureUrl": null,
+  "sourcesRead": "https://www.onlinemanipal.com/online-mca-degree-muj, plain GET with an honest UA after robots.txt (allows all). HTTP 200 today; nothing bypassed. Elective-to-track mapping confirmed from the page's HTML ids.",
+  "fee": {
+    "printed": "Full Fee Payment INR 1,64,000; INR 1,47,600 with 10% discount",
+    "variants": [
+      "Annual Fee Payment INR 82,000 (INR 73,800 with 10% discount)",
+      "Semester Fee Payment INR 41,000 (INR 36,900 with 10% discount)",
+      "No-cost EMI starting INR 6,150/month (18/12/6-month tenure)",
+      "Non-refundable application fee INR 500",
+      "NRI: Full USD 2,432 (2,189); Foreign nationals: Full USD 2,836 (2,552)"
+    ],
+    "source": "https://www.onlinemanipal.com/online-mca-degree-muj",
+    "verdict": "MATCH",
+    "note": "MAJOR: note only, no change",
+    "siteNow": "lib/data.ts:1710, :1729, :1794",
+    "accessed": "2026-12-03"
+  },
+  "duration": {
+    "value": "24 months, 4 semesters, 85 credits",
+    "max": "4 years",
+    "source": "https://www.onlinemanipal.com/online-mca-degree-muj",
+    "accessed": "2026-12-03"
+  },
+  "eligibility": {
+    "value": "10+2+3-year bachelor's degree in Computer Applications / Computer Science / IT (or AIU equivalent), minimum 50% aggregate (45% reserved categories). Graduates of other streams (Science, Business, Arts, Commerce etc.) are eligible but must complete a compulsory bridge course in computer and IT fundamentals in Sem 1; candidates without mathematics at 10+2 or bachelor's must complete a compulsory mathematics bridge course.",
+    "mathsRequired": "bridge course if absent",
+    "minPercent": 50,
+    "reservedRelaxation": "45%",
+    "source": "https://www.onlinemanipal.com/online-mca-degree-muj",
+    "siteNow": "lib/data.ts:1758 top-level MBA rule",
+    "verdict": "DIFFERS",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": [
+      "AI & Data Science",
+      "Generative AI & Agentic Systems",
+      "Cloud Computing",
+      "Cyber Security",
+      "AI & ML",
+      "Next-Gen Technologies & Digital Intelligence",
+      "Business Analysis, ERP & Digital Transformation"
+    ],
+    "general": false,
+    "source": "https://www.onlinemanipal.com/online-mca-degree-muj",
+    "siteNow": "lib/data.ts:1793 same seven",
+    "verdict": "MATCH",
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": 85,
+    "project": "Sem 4 Project Work (real-world capstone)",
+    "internship": null,
+    "source": "https://www.onlinemanipal.com/online-mca-degree-muj",
+    "accessed": "2026-12-03"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "track": "all",
+      "subjects": [
+        "Fundamentals of Computers and IT",
+        "Fundamentals of Mathematics",
+        "Discrete Mathematics and Graph Theory",
+        "Python Programming",
+        "Programming and Problem Solving in C",
+        "Relational Database Management System",
+        "Data Visualisation",
+        "Relational Database Management Systems - Lab",
+        "Programming and Problem Solving in C - Lab",
+        "Python Programming - Lab"
+      ]
+    },
+    {
+      "semester": 2,
+      "track": "all",
+      "subjects": [
+        "Computer Networks and Protocols",
+        "Object Oriented Programming using Java",
+        "Operating System",
+        "Data Structure and Algorithms",
+        "Computer Architecture",
+        "Object Oriented Programming using Java - Lab",
+        "Data Structure and Algorithms - Lab",
+        "Elective-I"
+      ]
+    },
+    {
+      "semester": 3,
+      "track": "all",
+      "subjects": [
+        "Unix and Shell Programming",
+        "Web Technology",
+        "Software Engineering and Project Management",
+        "Unix and Shell Programming - Lab",
+        "Web Technology - Lab",
+        "Elective-II",
+        "Elective-III"
+      ]
+    },
+    {
+      "semester": 4,
+      "track": "all",
+      "subjects": [
+        "Mobile Application Development",
+        "Project Work",
+        "Elective-IV"
+      ]
+    }
+  ],
+  "electivesByTrack": {
+    "AI & Data Science": {
+      "Sem 2": [
+        "Artificial Intelligence"
+      ],
+      "Sem 3": [
+        "Categorical Data Analysis and Generalized Linear Models",
+        "Deep Learning and Text Mining"
+      ],
+      "Sem 4": [
+        "Applied Data Analytics"
+      ]
+    },
+    "Cloud Computing": {
+      "Sem 2": [
+        "Fundamentals of Cloud Computing"
+      ],
+      "Sem 3": [
+        "Cloud Architecture and Services",
+        "Google Cloud Essentials"
+      ],
+      "Sem 4": [
+        "Cloud Application Development"
+      ]
+    },
+    "Cyber Security": {
+      "Sem 2": [
+        "Cybersecurity Essentials"
+      ],
+      "Sem 3": [
+        "Cyber Law and Ethics",
+        "Ethical Hacking"
+      ],
+      "Sem 4": [
+        "Cryptography and Network Security"
+      ]
+    },
+    "Next-Gen Technologies & Digital Intelligence": {
+      "Sem 2": [
+        "IoT & Smart Connected Systems"
+      ],
+      "Sem 3": [
+        "Data Mining and Advanced Analytics",
+        "Blockchain & Decentralized Technologies"
+      ],
+      "Sem 4": [
+        "Big Data Analytics and Business Intelligence"
+      ]
+    },
+    "AI & ML": {
+      "Sem 2": [
+        "Fundamentals of Artificial Intelligence and Problem Solving"
+      ],
+      "Sem 3": [
+        "Introduction to Machine Learning",
+        "Fundamentals of Unsupervised Learning"
+      ],
+      "Sem 4": [
+        "AI in Project Management"
+      ]
+    },
+    "Generative AI & Agentic Systems": {
+      "Sem 2": [
+        "Foundations of Generative AI"
+      ],
+      "Sem 3": [
+        "Large Language Models and Prompt Engineering",
+        "Retrieval-Augmented Generation and Agentic Systems"
+      ],
+      "Sem 4": [
+        "Applied Generative AI: Deployment, Evaluation and Governance"
+      ]
+    },
+    "Business Analysis, ERP & Digital Transformation": {
+      "Sem 2": [
+        "Business Analysis & Requirements Engineering"
+      ],
+      "Sem 3": [
+        "ERP Systems & Enterprise Applications",
+        "Business Process Management, Automation & Process Mining"
+      ],
+      "Sem 4": [
+        "Digital Transformation & Enterprise Systems Integration"
+      ]
+    }
+  },
+  "learning": [
+    "15 to 20 hours of study per week",
+    "Advanced virtual programming lab",
+    "Extensive e-libraries",
+    "Industry expert sessions",
+    "Learners in India can add Coursera paid programmes and a Microsoft badge",
+    "Dedicated course mentors and 24x7 student support"
+  ],
+  "examMode": {
+    "value": "Term-end examinations computer-based and online proctored; Windows desktop or laptop with Chrome and Safe Exam Browser",
+    "source": "https://www.onlinemanipal.com/online-mca-degree-muj",
+    "accessed": "2026-12-03"
+  },
+  "careerSupport": [
+    "Live industry interaction sessions",
+    "Recorded modules on communication, resume writing and professional etiquette",
+    "AI-powered placement portal with unlimited mock interviews",
+    "Placement drives and job fairs"
+  ],
+  "deb": {
+    "register": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      {
+        "srNo": "11945",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "3691",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "11916",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      },
+      {
+        "srNo": "11687",
+        "year": "2023-24",
+        "session": "",
+        "mode": "Online (Entitled)"
+      },
+      {
+        "srNo": "374",
+        "year": "2022-23",
+        "session": "",
+        "mode": "Online (Entitled)"
+      },
+      {
+        "srNo": "11254",
+        "year": "2021-22",
+        "session": "",
+        "mode": "Online (Entitled)"
+      }
+    ],
+    "online2026_27": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (MAJOR): matches the 26 Oct entry. Note only.",
+    "Eligibility: MCA pages print the CA/CS/IT rule, 50% (45% reserved) and the two bridge-course conditions, sourced. The top-level MBA rule must not reach MCA pages.",
+    "Specs: no change.",
+    "Exam mode \"Online\" is sourced; keep.",
+    "Guide-ready: yes."
+  ]
+}

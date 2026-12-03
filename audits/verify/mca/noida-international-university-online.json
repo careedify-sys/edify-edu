@@ -1,0 +1,170 @@
+{
+  "id": "noida-international-university-online",
+  "name": "Noida International University (NIU)",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "chunk": "m03",
+  "pageUrl": "https://niuonline.edu.in/programme-detail/mca/",
+  "brochureUrl": "https://niuonline.edu.in/wp-content/uploads/2025/06/NIU-Online-All-Prospectus-2025.pdf",
+  "sourcesRead": "https://niuonline.edu.in/programme-detail/mca/ (plain GET, robots checked), https://niuonline.edu.in/assessments/, prospectus https://niuonline.edu.in/wp-content/uploads/2025/06/NIU-Online-All-Prospectus-2025.pdf",
+  "fee": {
+    "printed": "Total Fee: 118000 (INR)",
+    "variants": [
+      "Sem 1 to Sem 4: 29500 each",
+      "Year 1 and Year 2: 59000 each",
+      "Fees USD 1,800",
+      "Non-Refundable Application Fees of Rs. 1100 at online registration"
+    ],
+    "source": "https://niuonline.edu.in/programme-detail/mca/",
+    "verdict": "MATCH",
+    "siteNow": "lib/data.ts:6991, :7043",
+    "accessed": "2026-12-03"
+  },
+  "duration": {
+    "value": "2 years, 4 semesters",
+    "max": null,
+    "source": "https://niuonline.edu.in/wp-content/uploads/2025/06/NIU-Online-All-Prospectus-2025.pdf",
+    "accessed": "2026-12-03"
+  },
+  "eligibility": {
+    "value": "BCA or B.Sc. (Computer Science) or B.Sc. (Information Technology) or any graduation with Computer Science as a subject for three years, or with Mathematics / Statistics / Business Maths / Business Statistics at graduation or 10+2, or equivalent; or a Bachelor's degree (any discipline) or equivalent",
+    "mathsRequired": false,
+    "minPercent": null,
+    "source": "https://niuonline.edu.in/programme-detail/mca/ ; https://niuonline.edu.in/wp-content/uploads/2025/06/NIU-Online-All-Prospectus-2025.pdf",
+    "siteNow": "lib/data.ts:7022",
+    "verdict": "MATCH",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": [
+      "AI & Data Science",
+      "Cyber Security",
+      "AI & ML"
+    ],
+    "general": false,
+    "source": "https://niuonline.edu.in/programme-detail/mca/",
+    "siteNow": "lib/data.ts:7042",
+    "verdict": "DIFFERS",
+    "rename": {
+      "Data Science": "AI & Data Science (keep slug data-science)"
+    },
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "project": "Sem 4 Project Work",
+    "internship": null,
+    "source": "https://niuonline.edu.in/programme-detail/mca/",
+    "accessed": "2026-12-03"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "track": "all",
+      "subjects": [
+        "Fundamental of Computers & Emerging Technologies",
+        "Problem Solving using C",
+        "Principles of Management & Communication",
+        "Discrete Mathematics",
+        "Computer Organization & Architecture",
+        "Problem Solving using C Lab",
+        "Computer Organization & Architecture Lab",
+        "Professional Communication Lab"
+      ]
+    },
+    {
+      "semester": 2,
+      "track": "all",
+      "subjects": [
+        "Web Technologies",
+        "Object Oriented Programming Using Java",
+        "Data Structures and Algorithms",
+        "Data Base Management System",
+        "Web Technologies Lab",
+        "Object Oriented Programming Using Java Lab",
+        "Data Structures and Algorithms Lab",
+        "DBMS Lab",
+        "Track Paper 1"
+      ]
+    },
+    {
+      "semester": 3,
+      "track": "all",
+      "subjects": [
+        "Unix & Shell Programming",
+        "Computer Network & Protocols",
+        "Software Engineering & Project Management",
+        "Unix & Shell Programming lab",
+        "Software Engineering Lab",
+        "Track Papers 2 and 3"
+      ]
+    },
+    {
+      "semester": 4,
+      "track": "all",
+      "subjects": [
+        "Banking and Insurance Management",
+        "Project Work",
+        "Track Paper 4"
+      ]
+    }
+  ],
+  "trackPapers": {
+    "AI & Data Science": [
+      "Paper 1 - Introduction to Artificial Intelligence (Sem 2)",
+      "Paper 2 - Categorical Data Analysis and Generalized Linear Models (Sem 3)",
+      "Paper 3 - Deep Learning and Text Mining (Sem 3)",
+      "Paper 4 - Applied Data Analytics (Sem 4)"
+    ],
+    "Cyber Security": [
+      "Paper 1 - Cyber Security Essentials (Sem 2)",
+      "Paper 2 - Cyber Law & Ethics (Sem 3)",
+      "Paper 3 - Ethical Hacking (Sem 3)",
+      "Paper 4 - Cryptography and Network Security (Sem 4)"
+    ],
+    "AI & ML": [
+      "Paper 1 - Fundamental of AI and Problem Solving (Sem 2)",
+      "Paper 2 - Introduction to Machine Learning (Sem 3)",
+      "Paper 3 - Fundamentals of Unsupervised Learning (Sem 3)",
+      "Paper 4 - Artificial Intelligence in Project Management (Sem 4)"
+    ]
+  },
+  "learning": [
+    "Interactive live lectures",
+    "Learning Management System access from enrolment"
+  ],
+  "examMode": {
+    "value": "Term-end online examinations, slot booked by the student; 70% weight; 2.5 hours, 49 objective + 3 subjective questions. Prospectus 2025: AI-enabled remote proctoring with on-campus human proctors",
+    "source": "https://niuonline.edu.in/assessments/ ; https://niuonline.edu.in/wp-content/uploads/2025/06/NIU-Online-All-Prospectus-2025.pdf",
+    "accessed": "2026-12-03"
+  },
+  "careerSupport": [],
+  "deb": {
+    "register": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      {
+        "srNo": "11569",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "2362",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      }
+    ],
+    "online2026_27": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (small uni): keep ₹1,18,000, the university's printed total; per-semester ₹29,500 may be shown as a per-period line.",
+    "Eligibility: keep the any-discipline rule; the guide can add the computing/maths route as printed.",
+    "Specs: rename the display name \"Data Science\" to \"AI & Data Science\" keeping the existing slug (object form {slug, name}, as MUJ does) so no URL changes.",
+    "Exam mode \"Online\" is sourced; keep.",
+    "Guide-ready: yes."
+  ]
+}

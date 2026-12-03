@@ -1,0 +1,43 @@
+{
+  "id": "karnataka-state-open-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": null,
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://www.ksoumysuru.ac.in/robots.txt", "why": "robots.txt: 'User-agent: ClaudeBot / Disallow: /' (re-read 2026-12-03). Not fetched" },
+    { "url": "https://onlineprogramme.ksoumysuru.ac.in/robots.txt", "why": "same ClaudeBot disallow (re-read 2026-12-03). Not fetched" }
+  ],
+  "fee": { "printed": null, "source": null, "accessed": "2026-12-03", "siteNow": "no programDetails.MCA (lib/data.ts:3359-3451); programs :3382 lists MCA; top-level feeMin/feeMax 60000-200000 placeholder", "verdict": "NOT PUBLISHED (blocked)" },
+  "duration": { "value": null, "note": "blocked" },
+  "eligibility": { "value": null, "note": "blocked; top-level lib/data.ts:3376 'Graduation with 50% marks' is the MBA-style template" },
+  "specialisations": { "list": [], "note": "blocked" },
+  "structure": null,
+  "curriculum": [],
+  "learning": [],
+  "examMode": { "value": null, "note": "blocked; lib/data.ts:3370 'Online' has no source" },
+  "careerSupport": [],
+  "deb": {
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "searchNote": "Full deb.csv searched by 'Karnataka State Open' and 'COMPUTER APPLICATION': ODL rows only, no Online row in any year",
+    "rows": [
+      { "sr": "13180", "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "1310", "year": "2025-26", "session": "", "mode": "Open and Distance Learning (ODL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "8237", "year": "2024-25", "session": "", "mode": "ODL (Recognised)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "10413", "year": "2023-24", "session": "", "mode": "ODL (Recognised)", "programme": "MASTER OF COMPUTER APPLICATIONS (COMPUTER APPLICATIONS)" }
+    ],
+    "onlineEntitled2026_27": false,
+    "status": "ODL only"
+  },
+  "naac": "not checked",
+  "conflictsWithOurSite": [
+    { "field": "online status", "siteNow": "MCA listed among online programmes (:3382); approvals 'UGC DEB'", "official": "Register lists the KSOU MCA in ODL mode only, every year", "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List" }
+  ],
+  "questions": [],
+  "decisions": [
+    "Gate the MCA hub and any MCA spec pages as mode-unverified (R6 pattern): noindex, no approval claim, status line 'the UGC-DEB register lists no online MCA for 2026-27'",
+    "No guide (R9: official site blocked by robots)",
+    "Unsourced values (exam mode 'Online', MBA-style eligibility, placeholder fee) must not print on MCA pages"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "id": "central-university-himachal-pradesh-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-computer-applications-mca-programme",
+  "brochureUrl": null,
+  "programmeGuideUrl": "https://cdoe.cuhimachal.ac.in/storage/programmes/guide/two-years-online-master-of-computer-applications-mca-programme-guide-1754128134.pdf",
+  "syllabusUrl": "https://cdoe.cuhimachal.ac.in/storage/programmes/syllabuses/two-years-online-master-of-computer-applications-mca-programme-syllabus-1754027208.pdf",
+  "blocked": [
+    { "url": "https://cdoe.cuhimachal.ac.in/documents/book.pdf", "why": "Admission Prospectus July-2026 is image-only (no text layer); not read" }
+  ],
+  "fee": {
+    "printed": "Total Fees 70,200 INR (Sem 1 ₹20,950; Sem 2 ₹15,400; Sem 3 ₹19,350; Sem 4 ₹14,500)",
+    "variants": [
+      "Excludes Rs. 2,000 registration/admission/application fee (non-refundable), payable on the Samarth portal",
+      "Fee page: 'only for July 2025 session' and subject to change",
+      "Bridge-course e-Suvidha fee charged separately",
+      "International students and NRIs: double the fee, in USD",
+      "Programme Guide (Aug 2025): Total Rs. 65,000 'Excluding e-Suvidha fee' (Sem 1 Rs. 21,150; Sem 2 Rs. 13,000; Sem 3 Rs. 17,850; Sem 4 Rs. 13,000): different scope, not printed"
+    ],
+    "total": { "amount": 70200, "label": "Total Fees", "session": "July 2025" },
+    "source": "https://cdoe.cuhimachal.ac.in/fees-structure",
+    "alsoSource": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-computer-applications-mca-programme",
+    "accessed": "2026-12-03",
+    "siteNow": "no MCA fee on record; lib/data.ts:5146-5147 feeMin/feeMax 96800 (MBA)",
+    "verdict": "FIX",
+    "note": "Small uni: print the university's own total as published"
+  },
+  "duration": { "value": "2 years (4 semesters)", "max": null, "maxNote": "Guide: per UGC guidelines, no number printed", "source": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-computer-applications-mca-programme", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Passed BCA / Bachelor Degree in Computer Science and Engineering or equivalent degree; OR passed a bachelor's degree in any discipline with Mathematics at 10+2 level or at graduation level, with a 4-credit bridge course in the first semester (PGDCA holders exempt). Admission on merit in the qualifying examination, through the Samarth portal; reservation as per GoI rules; no maximum age limit",
+    "mathsRequired": true,
+    "minPercent": null,
+    "source": "https://cdoe.cuhimachal.ac.in/storage/programmes/guide/two-years-online-master-of-computer-applications-mca-programme-guide-1754128134.pdf",
+    "alsoSource": "https://cdoe.cuhimachal.ac.in/programme-details/two-years-online-master-of-computer-applications-mca-programme",
+    "accessed": "2026-12-03",
+    "siteNow": "profile matches; top-level lib/data.ts:5151 is the MBA rule",
+    "verdict": "MATCH (profile)"
+  },
+  "specialisations": { "list": [], "general": true, "ourSpecs": [], "notOffered": [], "officialMissingOnSite": [] },
+  "structure": {
+    "semesters": 4,
+    "credits": 80,
+    "creditsNote": "80 credits for three-year UG entrants; 40 credits for four-year UG (Honours / Honours with Research) entrants",
+    "project": "Semester 3 Literature Review and Research Proposal; Semester 4 Research Paper Publication and Dissertation (8 credits)",
+    "internship": "NOT PUBLISHED",
+    "source": "https://cdoe.cuhimachal.ac.in/storage/programmes/guide/two-years-online-master-of-computer-applications-mca-programme-guide-1754128134.pdf"
+  },
+  "curriculum": [
+    { "semester": 1, "track": "all", "subjects": ["MCA-501 Data Structures (4)", "MCA-502 Data Structures-Lab (2)", "MCA-503 Operating System (4)", "MCA-521 Software Engineering (2)", "MCA-534 Object Oriented Programming (4)", "MCA IKS Indian Knowledge System (2)", "MGT-528 Business Communication Skills (2)", "MCA-403 Fundamentals of Computer & Programming in C (Bridge Course) (4)"] },
+    { "semester": 2, "track": "all", "subjects": ["MCA-504 Theory of Computation (4)", "MCA-505 Database Management System (4)", "MCA-506 Database Management System Lab (2)", "MCA-507 Design & Analysis of algorithms (2)", "MCA-522 Software Testing (2)", "MCA-527 Python Programming (2)", "MCA-551 IT Tools for IKS (2)", "HIS-473 Cultural Heritage of Bharat (2)"] },
+    { "semester": 3, "track": "all", "subjects": ["MCA-533 Cyber Security (4)", "MCA-601 Research Methodology (4)", "MCA-516 Web Programming (4)", "MCA-604 Literature Review (4)", "MCA-605 Research Proposal (4)"] },
+    { "semester": 4, "track": "all", "subjects": ["MCA-519 Computer Networks (4)", "MCA-602 Academic writing (2)", "MCA-603 Research Paper Publication (2)", "MCA-536 Java Programming (4)", "MCA-606 Dissertation (8)"] }
+  ],
+  "curriculumSource": "https://cdoe.cuhimachal.ac.in/storage/programmes/guide/two-years-online-master-of-computer-applications-mca-programme-guide-1754128134.pdf",
+  "curriculumNote": "Semesters 1-2 also on the programme page (course coordinator table), same courses",
+  "learning": {
+    "items": ["SWAYAM four-quadrant approach", "e-SLM study material in English", "e-tutorials (video lectures), discussion forum and live sessions in Hindi and English", "Minimum 75% participation in online activities before end-semester exams"],
+    "source": "https://cdoe.cuhimachal.ac.in/faqs",
+    "accessed": "2026-12-03"
+  },
+  "examMode": {
+    "value": null,
+    "printed": "Proctored examinations will be conducted; CIA and ESE through physical/online/proctored mode or any other mode as decided by the university",
+    "source": "https://cdoe.cuhimachal.ac.in/faqs",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:5138 'Online'",
+    "verdict": "FIX (R1 neutral line; 'proctored examinations' may be quoted)"
+  },
+  "careerSupport": { "items": [], "note": "NOT PUBLISHED" },
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 11523, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Central University of Himachal Pradesh", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 3615, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Central University of Himachal Pradesh", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "guideReady": true
+}

@@ -1,0 +1,72 @@
+{
+  "id": "uttaranchal-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://www.onlineuu.in/mca.php",
+  "brochureUrl": "https://www.onlineuu.in/downloads/brochure-mca.pdf",
+  "blocked": [
+    {"url": "https://www.onlineuu.in/downloads/brochure-mca.pdf", "why": "Fetched; image-only PDF with no extractable text; not OCRed"}
+  ],
+  "fee": {
+    "printed": "Program Fee: Total Program Fee INR 1,20,000 / INR 1,02,000 (after the early-bird scholarship); One Time Fee INR 1,16,000 / INR 98,000; Annual Fee INR 58,000 / INR 49,000; Semester Fee INR 30,000 / INR 25,500. 'Above fees include the examination fee of Rs. 2500/- per semester.'",
+    "variants": [
+      "No-Cost EMI starting at INR 3,667",
+      "One-time and annual figures carry an additional concession (₹4,000 and ₹2,000) printed beside them"
+    ],
+    "source": "https://www.onlineuu.in/mca.php",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:4842 programFees.mca {fee 102000, feeMax 120000}; :4848 feePlans.mca list 120000, net 98000-102000, perSemester 25,500; :4909 MCA.fees '₹1,02,000–₹1,20,000'. MAJOR: DO NOT CHANGE",
+    "verdict": "MATCH",
+    "note": "MAJOR: note only. Figures agree with the Jan 2027 chart already on the site"
+  },
+  "duration": {"value": "2 Years, total of 4 semesters", "max": null, "commitment": "8-10 hours/week recommended", "source": "https://www.onlineuu.in/mca.php", "accessed": "2026-12-03"},
+  "eligibility": {
+    "value": "Passed BCA / B.Sc. (Computer Science) / B.Sc. (IT) / B.E. or B.Tech. (CSE or IT) or equivalent; OR any graduation degree (B.E./B.Tech./B.Sc/B.Com./B.A./B.Voc.) preferably with Mathematics at 10+2 or graduation level. At least 50% marks (45% for reserved category) in the qualifying examination. No Mathematics background: compulsory bridge course, plus computer bridge courses as per university norms. Working professionals with 2 years' experience: contact admissions",
+    "mathsRequired": false,
+    "minPercent": "50",
+    "relaxation": "45% reserved category",
+    "source": "https://www.onlineuu.in/mca.php",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {"list": [], "general": true, "siteNow": "lib/data.ts:4908 ['General']", "notOffered": [], "missing": [], "source": "https://www.onlineuu.in/mca.php", "note": "No specialisations printed"},
+  "structure": {"semesters": 4, "credits": 80, "project": "Semester 4 OMCA-241 Capstone Project, 20 credits", "internship": "not stated", "source": "https://www.onlineuu.in/mca.php"},
+  "curriculum": [
+    {"semester": 1, "track": "all", "credits": 20, "subjects": ["OMCA-111 OOPS using C++ (4)", "OMCA-112 Operating System (4)", "OMCA-113 Computer Organization and Architecture (4)", "OMCA-114 Discrete Mathematics (4)", "OMCA-115 Financial Accounting (4)"]},
+    {"semester": 2, "track": "all", "credits": 20, "subjects": ["OMCA-121 Python Programming (4)", "OMCA-122 Data Structure (4)", "OMCA-123 Software Engineering (4)", "OMCA-124 Data Communication and Networking (4)", "OMCA-125 Theory of Computation (4)"]},
+    {"semester": 3, "track": "all", "credits": 20, "subjects": ["OMCA-231 Database Management System (4)", "OMCA-232 Web Technology (4)", "OMCA-233 Information Security (4)", "OMCA-234 Artificial Intelligence (4)", "OMCA-235 Soft Computing (4)"]},
+    {"semester": 4, "track": "all", "credits": 20, "subjects": ["OMCA-241 Capstone Project (20)"]}
+  ],
+  "curriculumSource": "https://www.onlineuu.in/mca.php",
+  "learning": [
+    {"item": "Live + Recorded; 60+ live sessions, 120+ TA sessions, 30+ case studies and projects", "source": "https://www.onlineuu.in/mca.php"},
+    {"item": "1-on-1 mentorship: a dedicated mentor for each student", "source": "https://www.onlineuu.in/mca.php"},
+    {"item": "Integrated LMS and e-library, 24x7", "source": "https://www.onlineuu.in/mca.php"},
+    {"item": "eSLM self-learning materials; live and recorded video lectures", "source": "https://www.onlineuu.in/faqs.php"}
+  ],
+  "examMode": {"value": "Online proctored: 'Examination will be conducted through online proctored mode.' From anywhere with good internet; mock test offered", "source": "https://www.onlineuu.in/faqs.php", "accessed": "2026-12-03"},
+  "careerSupport": [
+    {"item": "Job assistance / placement assistance (as stated)", "source": "https://www.onlineuu.in/mca.php"},
+    {"item": "Career assistance and virtual job fairs", "source": "https://www.onlineuu.in/mca.php"}
+  ],
+  "notRecorded": ["Recruiter logos, testimonial employers, BLS/NASSCOM job-growth figures"],
+  "deb": {
+    "rows": [
+      {"srNo": 11369, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Uttaranchal University", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 5016, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Uttaranchal University", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 8697, "year": "2024-25", "session": "", "mode": "Online (Entitled)", "name": "UTTARANCHAL UNIVERSITY", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 10369, "year": "2023-24", "session": "", "mode": "Online (Entitled)", "name": "UTTARANCHAL UNIVERSITY", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 8095, "year": "2022-23", "session": "", "mode": "Online (Entitled)", "name": "UTTARANCHAL UNIVERSITY", "program": "MASTER OF COMPUTER APPLICATIONS"}
+    ],
+    "onlineEntitled2026_27": true,
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (MAJOR): matches the site. No change.",
+    "Eligibility: u.eligibility (lib/data.ts:4888) 'Graduation with 50% marks' is MBA-style. Give MCA pages the printed rule (computing degree, or any graduation preferably with maths; 50%, 45% reserved; bridge course without maths).",
+    "Exam mode 'Online': stated as online proctored. Keep.",
+    "Internship and employer list (lib/data.ts:4913-4914): reword to 'Capstone Project in Semester 4'; drop employers.",
+    "Guide-ready: yes."
+  ]
+}

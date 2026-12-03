@@ -1,0 +1,172 @@
+{
+  "id": "guru-nanak-dev-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/guru-nanak-dev-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "GNDU's online MCA reads like a systems course. The first three semesters cover system software, distributed systems, microprocessors and computer architecture, with secure software and cloud native development along the way. Semester 4 is given over to one piece of work: a major project, industrial training or a dissertation.",
+      "sources": [
+        "https://gndu-online.in/online-mca-degree-program"
+      ]
+    },
+    "structure": {
+      "text": "The MCA runs for 2 years in four semesters, with a programming lab in each of the first three.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://gndu-online.in/online-mca-degree-program"
+        },
+        {
+          "label": "Credits",
+          "value": "96",
+          "source": "https://gndu-online.in/online-mca-degree-program"
+        },
+        {
+          "label": "Assessment",
+          "value": "Internal assessment 30% (assignments, quizzes, project work), end-term exams 70%",
+          "source": "https://gndu-online.in/online-mca-degree-program"
+        },
+        {
+          "label": "Project",
+          "value": "Major Project, Industrial Training or Dissertation in semester 4",
+          "source": "https://gndu-online.in/online-mca-degree-program"
+        }
+      ],
+      "sources": [
+        "https://gndu-online.in/online-mca-degree-program"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "System Software",
+          "Design And Analysis Of Algorithms",
+          "System Simulation",
+          "Design of Programming Languages",
+          "Programming Laboratory - I",
+          "Secure Software Development"
+        ],
+        "source": "https://gndu-online.in/online-mca-degree-program"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Open Source Software",
+          "Distributed Systems",
+          "Web Technologies",
+          "Microprocessor & It's Applications",
+          "Programming Laboratory - II",
+          "Information Systems and Security"
+        ],
+        "source": "https://gndu-online.in/online-mca-degree-program"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Advanced Software Engineering",
+          "Soft Computing",
+          "Data Warehousing and Data Mining",
+          "Advanced Computer Architecture",
+          "Programming Laboratory - III",
+          "Cloud Native Application development"
+        ],
+        "source": "https://gndu-online.in/online-mca-degree-program"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Major Project/Industrial Training/Dissertation"
+        ],
+        "source": "https://gndu-online.in/online-mca-degree-program"
+      }
+    ],
+    "learning": {
+      "text": "Teaching runs on the university's eVo learning platform.",
+      "items": [
+        {
+          "text": "Live video classes with faculty.",
+          "source": "https://gndu-online.in/online-mca-degree-program"
+        },
+        {
+          "text": "Recorded lectures you can watch on demand.",
+          "source": "https://gndu-online.in/online-mca-degree-program"
+        },
+        {
+          "text": "Digital study material: e-books, notes and PDFs.",
+          "source": "https://gndu-online.in/online-mca-degree-program"
+        },
+        {
+          "text": "Discussion forums for peer learning and doubt-clearing, plus progress tracking reports.",
+          "source": "https://gndu-online.in/online-mca-degree-program"
+        }
+      ]
+    },
+    "examMode": {
+      "value": "End-term exams are AI-proctored online examinations you take from home",
+      "source": "https://gndu-online.in/online-mca-degree-program"
+    },
+    "eligibility": {
+      "text": "Either a BBA, B.Com or B.Sc (Regular or Hons.) Economics, or a graduate degree in any stream with Mathematics, Statistics, Computer Sciences, Applications, IT, Computer Maintenance or Quantitative Techniques as an elective subject, with 50% marks in aggregate (45% for SC/ST). Or a bachelor's degree in any stream with 50% marks (45% for SC/ST) and Mathematics as an elective subject at +2 level. Foreign students need 15 years of formal schooling.",
+      "source": "https://gndu-online.in/online-mca-degree-program"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want live classes with faculty as well as recorded lectures.",
+          "basis": "learning"
+        },
+        {
+          "text": "You like how computers work underneath: system software, microprocessors and computer architecture.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You would rather sit exams from home than travel to a centre.",
+          "basis": "examMode"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You have no maths, statistics or computing subject in your degree and no maths at +2. Neither route fits you then.",
+          "basis": "eligibility"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The university names software developer, system analyst, IT manager and IT consultant as roles for this MCA, and describes no placement service on its page. Information security analyst and cloud application developer are added here because the course covers secure software and cloud native development.",
+      "roles": [
+        "Software developer",
+        "Systems analyst",
+        "IT consultant",
+        "Information security analyst",
+        "Cloud application developer"
+      ],
+      "sources": [
+        "https://gndu-online.in/online-mca-degree-program"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Are the GNDU online MCA exams held online?",
+        "a": "Yes. End-term exams are AI-proctored online exams you take from home, and they carry 70% of the marks. Internal assessment carries the other 30%.",
+        "source": "https://gndu-online.in/online-mca-degree-program"
+      },
+      {
+        "q": "Can I join the GNDU online MCA without maths in my degree?",
+        "a": "Yes, if you studied Mathematics as an elective at +2 level and scored 50% in your bachelor's (45% for SC/ST).",
+        "source": "https://gndu-online.in/online-mca-degree-program"
+      },
+      {
+        "q": "Does the GNDU online MCA have specialisations?",
+        "a": "No. Every learner follows the same four-semester course list.",
+        "source": "https://gndu-online.in/online-mca-degree-program"
+      },
+      {
+        "q": "What does semester 4 of the GNDU online MCA involve?",
+        "a": "One of three options: a major project, industrial training or a dissertation.",
+        "source": "https://gndu-online.in/online-mca-degree-program"
+      }
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "amity-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://amityonline.com/master-of-computer-applications-online",
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://amityonline.com/master-of-computer-applications-online (Download Brochure)", "why": "button has no URL; brochure behind a lead form" }
+  ],
+  "fee": {
+    "printed": "One-Time Payment ₹1,83,080 (struck list ₹1,99,000); Annual Fee ₹94,530 (struck ₹99,500); Per Semester Fee ₹49,800 with 'Effective fee of Rs. 1,99,000'",
+    "variants": [
+      "One-time: ₹1,83,080, list ₹1,99,000",
+      "Annual: ₹94,530 per year, list ₹99,500; 'Effective fee of Rs. 1,89,050'",
+      "Per semester: ₹49,800; 'Effective fee of Rs. 1,99,000'",
+      "24 months no-cost EMI: ₹7,877/month (struck ₹8,292); 'Effective fee of Rs. 1,89,050'"
+    ],
+    "source": "https://amityonline.com/master-of-computer-applications-online",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:564 programFees.mca 199000; :670 MCA.fees '₹1.99L'; data/per-semester-fees.json MCA ₹49,800",
+    "verdict": "MATCH",
+    "note": "MAJOR: note only, no change"
+  },
+  "duration": { "value": "2 years", "max": null, "source": "https://amityonline.com/master-of-computer-applications-online", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Bachelor's degree (BCA or equivalent preferred) or a bachelor's in Science, Commerce or Arts with Mathematics at 10+2; candidates without Mathematics can apply after completing the bridge course",
+    "mathsRequired": true,
+    "mathsNote": "Mathematics at 10+2, or the bridge course without it",
+    "minPercent": null,
+    "source": "https://amityonline.com/master-of-computer-applications-online",
+    "accessed": "2026-12-03",
+    "siteNow": "no MCA eligibility in lib/data.ts; profile programmes.MCA.eligibility 'NOT FOUND in page text'",
+    "verdict": "FIX"
+  },
+  "specialisations": {
+    "list": ["Blockchain", "ML & AI", "Machine Learning & Artificial Intelligence", "Fintech & AI", "Cyber Security", "Software Engineering", "MCA with PMI Certification Pathways"],
+    "general": true,
+    "generalNote": "Core MCA curriculum printed without a track; General kept",
+    "ourSpecs": ["General", "Artificial Intelligence and Machine Learning", "Financial Technology and AI", "Cyber Security", "Software Engineering", "Blockchain Technology"],
+    "notOffered": [],
+    "officialMissingOnSite": ["MCA with PMI Certification Pathways"],
+    "source": "https://amityonline.com/master-of-computer-applications-online",
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "project": "Semester 4 Major Project; page also cites live industry projects",
+    "internship": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://amityonline.com/master-of-computer-applications-online"
+  },
+  "curriculum": [
+    { "semester": 1, "track": "all", "subjects": ["Data Structures using Python Programming", "Advanced Database Management Systems", "Core Java", "Advanced Software Engineering Principles", "Professional Communication"] },
+    { "semester": 2, "track": "all", "subjects": ["TCP and Advanced Computer Networks", "Network Security and Cryptography", "Research Methodology"],
+      "electivesChooseAny": 2,
+      "electives": ["Artificial Intelligence and Robotics", "Image Processing Techniques", "Introduction to Data Analytics", "Routing and Switching Essentials", "Statistics Using R", "Principles of Machine Learning", "Data Warehousing and Data Mining", "Cognitive Analytics and Social Skills for Professional"] },
+    { "semester": 3, "track": "all", "subjects": ["Unix /Linux Programming", "Professional Ethics and Social Responsibility for Sustainability", "Quantitative Aptitude", "Seminar (Evalutaion)", "Cloud Infrastructure and Services"],
+      "electivesChooseAny": 2,
+      "electives": ["Advanced Web Technologies", "Internet of Everything", "Machine Learning using Python", "Software Testing and Reliability", "Natural Language Processing and Understanding", "Deep Learning"] },
+    { "semester": 4, "track": "all", "subjects": ["Major Project"] }
+  ],
+  "curriculumSource": "https://amityonline.com/master-of-computer-applications-online",
+  "learning": {
+    "items": [
+      "Engaging video lessons, learn at your own pace",
+      "Live classes through the Amigo app",
+      "Live sessions with mentors and faculty",
+      "Virtual lab environments",
+      "AI tutor Prof. Ami"
+    ],
+    "source": "https://amityonline.com/master-of-computer-applications-online",
+    "accessed": "2026-12-03"
+  },
+  "examMode": {
+    "value": "Online proctored exams; semester exams through remote-proctored examinations",
+    "source": "https://amityonline.com/noida/mca",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:623 'Online'",
+    "verdict": "MATCH"
+  },
+  "careerSupport": {
+    "items": [
+      "Personalized career coaching and counselling",
+      "Profile to job match aligned to skills and goals",
+      "Interview preparation and support",
+      "Placement assistance services"
+    ],
+    "source": "https://amityonline.com/master-of-computer-applications-online",
+    "accessed": "2026-12-03",
+    "notRecorded": "placement and hiring-partner counts"
+  },
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 11479, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Amity University (Uttar Pradesh)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 564, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Amity University (Uttar Pradesh)", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "note": "Rows 12351 and 7863 are Amity University Rajasthan, a different entity",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "guideReady": true
+}

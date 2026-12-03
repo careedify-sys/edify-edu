@@ -1,0 +1,198 @@
+{
+  "id": "desh-bhagat-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/desh-bhagat-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Desh Bhagat University's online MCA offers two specialisations: Cyber Security & Forensics, and AI & Data Science. The course list is practical, with a capstone project in each of the first three semesters. Semester 4 is given over to industrial training.",
+      "sources": [
+        "https://dbuonline.in/program/master-of-computer-applications-2/",
+        "https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf"
+      ]
+    },
+    "structure": {
+      "text": "Most theory papers come with a matching lab, such as C# programming, algorithms, Java, Python and cloud computing. You choose one elective in semester 2 and one in semester 3.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+        },
+        {
+          "label": "Projects",
+          "value": "Capstone project in semesters 1, 2 and 3",
+          "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+        },
+        {
+          "label": "Semester 4",
+          "value": "Industrial training",
+          "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+        }
+      ],
+      "sources": [
+        "https://dbuonline.in/program/master-of-computer-applications-2/"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Emerging Technologies",
+          "Emerging Technologies - Lab",
+          "Relational Database Management System",
+          "Relational Database Management System - Lab",
+          "Computer Oriented Numerical and Statistical Methods",
+          "Software Engineering",
+          "Capstone Project"
+        ],
+        "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "C# Programming",
+          "C# Programming - Lab",
+          "Design and Analysis Of Algorithm",
+          "Design and Analysis Of Algorithm - Lab",
+          "Artificial Intelligence",
+          "Digital Marketing",
+          "Capstone Project",
+          "Elective-I: Data Warehousing and Data Mining"
+        ],
+        "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Java Programming",
+          "Java Programming - Lab",
+          "Python",
+          "Python - Lab",
+          "Big Data Analytics",
+          "Cloud Computing",
+          "Cloud Computing - Lab",
+          "Capstone Project",
+          "Elective-II (choose one): Internet of Things or Machine Learning"
+        ],
+        "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Industrial Training"
+        ],
+        "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+      }
+    ],
+    "learning": {
+      "text": "Learning runs on an LMS that mixes self-paced content with weekly live classes.",
+      "items": [
+        {
+          "text": "Partial self-paced content on the LMS: weekly modules, a video repository, e-books and the university digital library, and weekly case study discussions.",
+          "source": "https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf"
+        },
+        {
+          "text": "Weekly live interactive sessions by subject experts, and live doubt-clearing sessions.",
+          "source": "https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf"
+        },
+        {
+          "text": "Continuous handholding by mentors and round-the-clock student support.",
+          "source": "https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Cyber Security & Forensics",
+        "specSlug": "cyber-security",
+        "text": null,
+        "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+      },
+      {
+        "name": "AI & Data Science",
+        "specSlug": "ai-and-data-science",
+        "text": null,
+        "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+      }
+    ],
+    "examMode": {
+      "value": "Online exams, with a flexible exam slot booking system",
+      "source": "https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf"
+    },
+    "eligibility": {
+      "text": "A BCA, or a bachelor's degree in Computer Science or Engineering or equivalent. A B.Sc., B.A., B.Com or BBA graduate also qualifies with Mathematics at 10+2 or graduation level, plus a bridge course as per university norms.",
+      "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You learn by doing. There is a capstone project in each of the first three semesters.",
+          "basis": "structure"
+        },
+        {
+          "text": "You want to specialise in cyber security and forensics, or in AI and data science.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You need to choose your own exam slot around work.",
+          "basis": "examMode"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You hold a B.Com or BBA without Mathematics at 10+2 or in your degree.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want a long list of electives. Each of semesters 2 and 3 has one elective slot.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The brochure describes placement assistance and career support, and names no employers for the MCA. Cyber Security & Forensics leads toward security jobs, and AI & Data Science toward data jobs.",
+      "roles": [
+        "Software developer",
+        "Cybersecurity analyst",
+        "Data analyst",
+        "Cloud engineer",
+        "Database administrator"
+      ],
+      "support": [
+        {
+          "text": "Placement assistance and student career support.",
+          "source": "https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf"
+        },
+        {
+          "text": "Resume enrichment through project-based learning.",
+          "source": "https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf"
+        }
+      ],
+      "sources": [
+        "https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can a BBA or B.Com graduate join the Desh Bhagat online MCA?",
+        "a": "Yes, with Mathematics at 10+2 or graduation level. You also take a bridge course as per university norms.",
+        "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+      },
+      {
+        "q": "What specialisations does the Desh Bhagat online MCA offer?",
+        "a": "Two: Cyber Security & Forensics, and AI & Data Science.",
+        "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+      },
+      {
+        "q": "Is there an internship in the Desh Bhagat online MCA?",
+        "a": "Semester 4 is industrial training. Semesters 1, 2 and 3 each include a capstone project.",
+        "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+      },
+      {
+        "q": "How are Desh Bhagat online MCA exams held?",
+        "a": "Online. The brochure lists online exams and a flexible exam slot booking system.",
+        "source": "https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf"
+      }
+    ]
+  }
+}

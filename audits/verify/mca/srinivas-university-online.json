@@ -1,0 +1,30 @@
+{
+  "id": "srinivas-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": null,
+  "brochureUrl": null,
+  "blocked": [ { "url": "https://srinivasuniversity.edu.in/robots.txt", "why": "User-agent: ClaudeBot / Disallow: / (also anthropic-ai, Claude-Web). Honoured; no page fetched." } ],
+  "fee": { "printed": null, "variants": [], "source": null, "accessed": "2026-12-03", "siteNow": "lib/data.ts:11381 'Not published'", "verdict": "MATCH (nothing printed)", "note": "Blocked" },
+  "duration": { "value": null, "status": "BLOCKED", "siteNow": "lib/data.ts:11382 '2 Years'; JSON FAQ '2 Years.'", "decision": "drop (no readable official source)" },
+  "eligibility": { "value": null, "status": "BLOCKED", "siteNow": "lib/data.ts:11361 fallback 'Graduation in any discipline for PG programmes, 10+2 for UG programmes'", "verdict": "NOT PUBLISHED (suppress on MCA pages)" },
+  "specialisations": { "list": [], "general": true, "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List", "accessed": "2026-12-03", "siteNow": "lib/data.ts:11380 ['General']", "verdict": "MATCH (register only)" },
+  "structure": null,
+  "curriculum": [],
+  "learning": [],
+  "examMode": { "value": null, "status": "BLOCKED", "siteNow": "lib/data.ts:11355 'Online'", "decision": "drop on MCA pages" },
+  "careerSupport": [],
+  "deb": {
+    "online2026_27": true,
+    "rows": [ { "srNo": 13468, "year": "2026-27", "session": "July", "mode": "Online(OL)", "program": "Master of Computer Applications" } ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": { "status": "not checked" },
+  "guideReady": false,
+  "decisions": [
+    "R9: no guide (site blocked by robots).",
+    "Eligibility, exam mode and duration lines: unsourced; suppress on MCA pages.",
+    "Fee: Not published (unchanged). No mode gate: register confirms 2026-27 Online(OL)."
+  ]
+}

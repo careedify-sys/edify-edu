@@ -1,0 +1,169 @@
+{
+  "id": "guru-ghasidas-vishwavidyalaya-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/guru-ghasidas-vishwavidyalaya-online-online-mca-2026-12.md",
+  "officialDomains": [
+    "ggu.ac.in"
+  ],
+  "sections": {
+    "overview": {
+      "text": "Guru Ghasidas Vishwavidyalaya in Bilaspur offers this MCA through its CDOE. The syllabus it publishes for the online MCA dates from the 2020-21 session. It gives you six elective slots across three semesters, including image processing, deep learning and compiler design, and semester 4 is a single 22-credit major project.",
+      "sources": [
+        "https://www.ggu.ac.in/cdoe-programs",
+        "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf"
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 to 3 each carry 26 credits, with two elective slots and a lab. Semesters 2 and 3 each include a minor project.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://www.ggu.ac.in/cdoe-programs"
+        },
+        {
+          "label": "Credits",
+          "value": "100 in total: 26, 26, 26 and 22 by semester",
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf"
+        },
+        {
+          "label": "Projects",
+          "value": "Minor project in semesters 2 and 3 (3 credits each), major project in semester 4 (22 credits)",
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf"
+        },
+        {
+          "label": "Bridge course",
+          "value": "Non-credit bridge course in Fundamentals of Computer Science and C programming",
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf"
+        },
+        {
+          "label": "Assessment",
+          "value": "Internal 30 marks and external 70 marks per theory course",
+          "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf"
+        }
+      ],
+      "sources": [
+        "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Operating System",
+          "Artificial Intelligence",
+          "Relational Data Base Management Systems",
+          "Elective I: Advanced JAVA Programming / Probability and Statistics / Linux Operating System and Shell Programming",
+          "Elective II: Computer Network / Mobile Application Programming / V.B.Net Programming",
+          "RDBMS LAB",
+          "LAB based on Elective I / II"
+        ],
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Design and Analysis of Algorithm",
+          "Software Engineering",
+          "Optimization Techniques",
+          "Elective III: E-Commerce / Cloud Computing / Neural networks and Deep Learning",
+          "Elective IV: Web Technology / Image Processing / Pattern Recognition",
+          "LAB based on III / IV",
+          "Minor Project"
+        ],
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Machine Learning",
+          "Computer Graphics and Multimedia",
+          "Data Mining and Data Warehousing",
+          "Elective V: Big Data Analytics / Advanced Operating System / Data Science using Python",
+          "Elective VI: Compiler Design / Network Security / Parallel Processing",
+          "Lab based on V / VI",
+          "Minor Project"
+        ],
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Major Project"
+        ],
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf"
+      }
+    ],
+    "learning": {
+      "text": "The university delivers its online programmes through SWAYAM.",
+      "items": [
+        {
+          "text": "CDOE programmes are delivered through the SWAYAM platform.",
+          "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A bachelor's degree with at least 50% aggregate; SC, ST and PwD candidates who passed the qualifying exam are eligible. The programme page and the admission brochure state different subject and age rules, so confirm them with the university before you apply.",
+      "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf",
+      "anyDisciplineAsPrinted": true
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want a classic computer science MCA with compiler design, optimisation and computer graphics on the list.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You are new to programming. A non-credit bridge course covers computer science basics and C.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want regular live classes. Delivery runs through the SWAYAM platform.",
+          "basis": "learning"
+        },
+        {
+          "text": "You want a syllabus written in the last two years. The published one dates from 2020-21.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The admission brochure mentions a university-wide training and placement cell, not a service for the online MCA. With RDBMS, machine learning and data mining in the core, database and data work fit well, alongside software roles.",
+      "roles": [
+        "Software developer",
+        "Database administrator",
+        "Data analyst",
+        "Systems analyst",
+        "Network administrator"
+      ],
+      "sources": [
+        "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What marks do I need for the Guru Ghasidas online MCA?",
+        "a": "A bachelor's degree with at least 50% aggregate. SC, ST and PwD candidates need a pass in the qualifying exam.",
+        "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf"
+      },
+      {
+        "q": "Does the Guru Ghasidas online MCA have a project?",
+        "a": "Yes. Semesters 2 and 3 each have a 3-credit minor project, and semester 4 is a 22-credit major project.",
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf"
+      },
+      {
+        "q": "How many credits is the Guru Ghasidas online MCA?",
+        "a": "The syllabus lists 100 credits in total.",
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf"
+      },
+      {
+        "q": "How is the Guru Ghasidas online MCA assessed?",
+        "a": "Each theory course has 30 internal marks and 70 external marks. The university's documents do not state the exam mode.",
+        "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf"
+      }
+    ]
+  }
+}

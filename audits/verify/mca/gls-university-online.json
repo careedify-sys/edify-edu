@@ -1,0 +1,157 @@
+{
+  "id": "gls-university-online",
+  "name": "GLS University Online",
+  "checkedOn": "2026-12-03",
+  "checker": "fact-checker (MCA chunk m01)",
+  "major": false,
+  "pageUrl": "https://onlineglsuniversity.ac.in/master-of-computer-applications/",
+  "brochureUrl": "https://onlineglsuniversity.ac.in/wp-content/uploads/2025/08/Online-MCA-Brochures.pdf",
+  "blocked": [],
+  "siteRecord": "lib/data.ts:4351-4442 (MCA block :4384-4393; examMode :4369; eligibility :4375). No profile JSON. No hub content JSON.",
+  "fee": {
+    "printed": "₹ 40,000 / Sem",
+    "variants": [],
+    "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/",
+    "siteNow": "lib/data.ts:4386 \"₹1,60,000\"",
+    "verdict": "DIFFERS",
+    "note": "Per-semester; never label as total"
+  },
+  "duration": {
+    "value": "2 years, 4 semesters; 10-12 hours per week recommended",
+    "max": null,
+    "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+  },
+  "eligibility": {
+    "value": "Completed 10+2; graduation degree from a recognised university/institution with minimum 50% (45% for SC/ST/OBC); equivalent qualifications accepted",
+    "mathsRequired": false,
+    "minPercent": 50,
+    "relaxation": "45% SC/ST/OBC",
+    "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/ ; https://onlineglsuniversity.ac.in/wp-content/uploads/2025/08/Online-MCA-Brochures.pdf",
+    "siteNow": "lib/data.ts:4375 \"Graduation with 50% marks from recognized university\"",
+    "verdict": "MATCH"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "note": "Specialisations \"in collaboration with TCS\" mentioned without names",
+    "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/",
+    "siteNow": [
+      "General"
+    ],
+    "remove": [],
+    "officialMissing": []
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "project": "Semester 4 Dissertation Project, 24 credits",
+    "internship": "NOT PUBLISHED",
+    "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Problem Solving using Python (4)",
+        "Techniques Object Oriented (4)",
+        "Practicals based on Python (4)",
+        "Computer Networks Virtualization (4)",
+        "Analysis and Design using UML (4)",
+        "MOOC - Web Technologies (HTML, CSS, PHP) (4)"
+      ],
+      "note": "credits in brackets; semester from the page tab order; titles as printed (Sem 1 titles appear truncated on the page)",
+      "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Artificial Intelligence (4)",
+        "Data Science (4)",
+        "Practicals based on Data Science using Python (4)",
+        "Block Chain Technology (4)",
+        "Elective - I: Unstructured Database / Big Data Technologies (4)",
+        "MOOC - Web Development using Python Framework (4)"
+      ],
+      "note": "credits in brackets; semester from the page tab order; titles as printed (Sem 1 titles appear truncated on the page)",
+      "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Machine Learning (4)",
+        "Elective - II: Distributed Database Systems / Image Processing (4)",
+        "Mobile Application Development (4)",
+        "Software Engineering with DevOps (4)",
+        "Practicals based on Machine Learning using Python (4)",
+        "MOOC - Cyber Security (4)"
+      ],
+      "note": "credits in brackets; semester from the page tab order; titles as printed (Sem 1 titles appear truncated on the page)",
+      "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Dissertation Project (24)"
+      ],
+      "note": "credits in brackets; semester from the page tab order; titles as printed (Sem 1 titles appear truncated on the page)",
+      "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "350+ hours of recorded lectures by faculty",
+      "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+    },
+    {
+      "claim": "LMS gives access to live sessions, study materials and assignments, 24x7",
+      "source": "https://onlineglsuniversity.ac.in/faq/"
+    },
+    {
+      "claim": "Video lectures, virtual classroom, eText, interactive material, virtual simulation, discussion forums",
+      "source": "https://onlineglsuniversity.ac.in/wp-content/uploads/2025/08/Online-MCA-Brochures.pdf"
+    }
+  ],
+  "examMode": {
+    "value": "Semester-end examinations computer-based and online proctored, taken from home with a webcam-equipped computer",
+    "source": "https://onlineglsuniversity.ac.in/wp-content/uploads/2025/08/Online-MCA-Brochures.pdf ; https://onlineglsuniversity.ac.in/faq/",
+    "siteNow": "lib/data.ts:4369 \"Online\"",
+    "verdict": "MATCH"
+  },
+  "careerSupport": [
+    {
+      "claim": "Potential job roles listed at entry, mid and advanced level; no placement service described",
+      "source": "https://onlineglsuniversity.ac.in/master-of-computer-applications/"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "10848",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "programme": "MASTER OF COMPUTER APPLICATIONS (GENERAL)"
+      },
+      {
+        "sr": "5979",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      }
+    ],
+    "online202627": true,
+    "note": "Not in deb-mca-2026-12-03.csv; found in deb.csv"
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (small university): print ₹40,000 per semester as per-semester; remove ₹1,60,000, a sum we made (R2, never sum).",
+    "Eligibility: GLS prints a 50% graduation rule with no maths requirement, so the line is correct for GLS; add the 45% SC/ST/OBC relaxation and the 10+2 line.",
+    "Exam mode: remote online proctored, sourced. Keep \"Online\".",
+    "Do not gate the MCA hub (DEB row 10848 is 2026-27 Online(OL)).",
+    "Guide-ready: yes."
+  ]
+}

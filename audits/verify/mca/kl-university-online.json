@@ -1,0 +1,88 @@
+{
+  "id": "kl-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://kluonline.edu.in/online-mca",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "Total Fee ₹73,500",
+    "variants": [
+      "Fee table row 'MCA PG 2': App fee ₹500; Admission fee ₹1,000; No of sems 4; Total tuition fee per programme ₹64,000; Examination fee ₹2,000 (₹500 per sem); LMS fee ₹6,000 (₹1,500 per sem); Total Fee ₹73,500"
+    ],
+    "total": 73500,
+    "totalNote": "University's own total; copy as printed",
+    "source": "https://kluonline.edu.in/online-mca",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:2920 MCA.fees '₹65.5K'",
+    "verdict": "DIFFERS",
+    "note": "MAJOR: note only, no change"
+  },
+  "duration": { "value": "2 Years (4 Semesters)", "max": null, "source": "https://kluonline.edu.in/online-mca", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": null,
+    "conflict": [
+      { "value": "15/16 years of education or Bachelor's degree or equivalent board", "source": "https://kluonline.edu.in/online-mca (Eligibility Criteria box)" },
+      { "value": "a BCA degree or a graduation degree in computer science engineering or information technology, or 15/16 years of education", "source": "https://kluonline.edu.in/online-mca (FAQ 4)" }
+    ],
+    "accessed": "2026-12-03",
+    "note": "Same page, two different rules. Not printed."
+  },
+  "specialisations": {
+    "list": ["Artificial Intelligence", "Data Science", "Cloud Technology", "Cybersecurity"],
+    "general": false,
+    "electivesByGroup": {
+      "Artificial Intelligence": ["Applied Machine Learning", "Pattern Recognition", "Computer Vision", "Applied Deep Learning", "Applications of Natural Language Processing"],
+      "Data Science": ["Hadoop and Bigdata", "Data Visualization Techniques", "Statistics for Data Science", "Graph and Web Analytics"],
+      "Cloud Technology": ["Cloud Computing", "Cloud Information Security", "Cloud Architectures", "Cloud and Serverless Computing", "Cloud Web Services"],
+      "Cybersecurity": ["Cyber Security and Ethical Hacking", "Cyber Forensics", "Malware Analysis", "Security Governance and Management", "Cloud Security"]
+    },
+    "openElectives": { "Open Electives I": ["Disaster Management", "Robotics"], "Open Electives II": ["Operations Research", "E-Commerce"] },
+    "source": "https://kluonline.edu.in/online-mca",
+    "accessed": "2026-12-03"
+  },
+  "structure": { "semesters": 4, "credits": null, "project": "Semester 4 Project; semester 3 Term Paper", "internship": "Semester 3 'Internship'", "source": "https://kluonline.edu.in/online-mca" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Professional Communication Skills", "Computer Networks and Communications", "Data Structures and Algorithms", "Operating Systems Concepts", "Database Systems"], "source": "https://kluonline.edu.in/online-mca", "accessed": "2026-12-03" },
+    { "semester": 2, "subjects": ["Object-Oriented Programming", "Data Analytics", "Comprehensive Software Engineering", "PE 1", "PE 2"], "source": "https://kluonline.edu.in/online-mca", "accessed": "2026-12-03" },
+    { "semester": 3, "subjects": ["Internship", "Web Technologies", "Essentials of Research Design", "PE 3", "PE 4", "PE 5", "Term Paper"], "source": "https://kluonline.edu.in/online-mca", "accessed": "2026-12-03" },
+    { "semester": 4, "subjects": ["OE 1", "OE 2", "Project"], "source": "https://kluonline.edu.in/online-mca", "accessed": "2026-12-03" }
+  ],
+  "learning": [
+    { "item": "Live weekend classes", "source": "https://kluonline.edu.in/online-mca" },
+    { "item": "Unlimited course material access; LMS platform", "source": "https://kluonline.edu.in/online-mca" },
+    { "item": "Onboard session, academic calendar, weekly schedule of learning", "source": "https://kluonline.edu.in/online-mca" },
+    { "item": "Faculty and mentor connect; examination review and preparation guidance", "source": "https://kluonline.edu.in/online-mca" },
+    { "item": "Virtual labs, case studies, projects and assignments (FAQ)", "source": "https://kluonline.edu.in/online-mca" },
+    { "item": "Dual degree opportunities (highlight; no detail)", "source": "https://kluonline.edu.in/online-mca" }
+  ],
+  "examMode": { "value": "Online: overview says learners 'attend examinations online'", "source": "https://kluonline.edu.in/online-mca", "accessed": "2026-12-03" },
+  "careerSupport": [],
+  "careerRoles": { "value": "Software developer, database administrator, IT consultant, systems analyst, network administrator (as stated by the university)", "source": "https://kluonline.edu.in/online-mca" },
+  "deb": {
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      { "sr": "9892", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "3600", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "3862", "year": "2024-25", "session": "", "mode": "Online (Entitled)", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true,
+    "note": "Listed as Koneru Lakshmaiah Education Foundation"
+  },
+  "naac": "not checked",
+  "conflictsWithOurSite": [
+    { "field": "fee", "siteNow": "lib/data.ts:2920 '₹65.5K'", "official": "Total Fee ₹73,500 (tuition ₹64,000)", "source": "https://kluonline.edu.in/online-mca" },
+    { "field": "eligibility", "siteNow": "profile programmes.MCA.eligibility prints the box version only; lib/data.ts:2901 top-level MBA rule (not used on MCA)", "official": "box and FAQ disagree", "source": "https://kluonline.edu.in/online-mca" },
+    { "field": "topCompanies/internshipType", "siteNow": "lib/data.ts:2924-2925 'Industry project and virtual internship'", "official": "employers NOT PUBLISHED; semester 3 Internship and semester 4 Project are printed ('virtual' is not)", "source": "https://kluonline.edu.in/online-mca" }
+  ],
+  "questions": [],
+  "decisions": [
+    "Fee (MAJOR): note only. Portal Total Fee ₹73,500 vs our ₹65.5K",
+    "Specs: our four match the official four groups; no change",
+    "Eligibility: two rules on one page. Not printed on MCA pages (drop the profile MCA eligibility from MCA display)",
+    "Exam mode FOUND (online): keep",
+    "Internship line: replace template with official wording (semester 3 Internship, semester 4 Project); employer list dropped",
+    "Guide-ready: yes (no eligibility line)"
+  ]
+}

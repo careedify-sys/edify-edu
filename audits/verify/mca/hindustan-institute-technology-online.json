@@ -1,0 +1,79 @@
+{
+  "id": "hindustan-institute-technology-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://code.hindustanuniv.ac.in/mca/",
+  "brochureUrl": "https://code.hindustanuniv.ac.in/pdf/mca-curriculum-syllabus.pdf",
+  "blocked": [],
+  "fee": {
+    "printed": "MCA by OL: I Year Rs. 50,000; II Year Rs. 50,000",
+    "variants": [
+      "Semester-wise plan: I Sem Rs 25,000; II Sem Rs 25,000; III Sem Rs 25,000; IV Sem Rs 25,000",
+      "Application fee INR Rs.1000 + applicable bank charges",
+      "Examination fees of INR Rs.3000/- will be charged annually"
+    ],
+    "total": null,
+    "totalNote": "No programme total is printed. Do not add the years.",
+    "source": "https://code.hindustanuniv.ac.in/mca/",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:3587 MCA.fees 'Not published'; content JSON 'does not publish a single confirmed fee'",
+    "verdict": "DIFFERS"
+  },
+  "duration": { "value": "2 years (4 semesters)", "max": "Registration valid for 4 academic years; degree within 2 to 4 years for PG programmes", "source": "https://code.hindustanuniv.ac.in/mca/ ; https://code.hindustanuniv.ac.in/evaluation/", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Passed BCA / Bachelor Degree in Computer Science Engineering or equivalent, or passed B.Sc./B.Com./B.A. with Mathematics at 10+2 level or at graduation level (with additional bridge courses as per norms). At least 50% marks (45% for reserved category) in the qualifying examination.",
+    "mathsRequired": true,
+    "minPercent": 50,
+    "reservedPercent": 45,
+    "source": "https://code.hindustanuniv.ac.in/mca/",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": { "list": ["Data Science", "Computer Science and IT", "Cyber Security and Cloud Computing"], "general": false, "note": "Specialisation descriptions printed; one programme structure table (headed 'MCA – COMPUTER APPLICATIONS') with four elective slots", "source": "https://code.hindustanuniv.ac.in/mca/", "accessed": "2026-12-03" },
+  "structure": { "semesters": 4, "credits": 80, "creditsBySemester": { "1": 22, "2": 21, "3": 19, "4": 18 }, "project": "Software Design Project (sem 1-2 practical); Project Phase-I (sem 3); Project Work Phase-II (sem 4)", "internship": "NOT PUBLISHED (decision: drop the line)", "source": "https://code.hindustanuniv.ac.in/mca/" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Advanced Data Structures & Algorithms using Python", "Statistics for Computer Science", "Database Technology", "Object Oriented Programming Using JAVA", "Computer Networks", "Practical: Software Design Project"], "source": "https://code.hindustanuniv.ac.in/mca/", "accessed": "2026-12-03" },
+    { "semester": 2, "subjects": ["Web Design and Development", "Data Warehousing and Data Mining", "Machine Learning", "Software Engineering", "Elective-1", "Practical: Software Design Project", "Practical: Web Programming Lab"], "source": "https://code.hindustanuniv.ac.in/mca/", "accessed": "2026-12-03" },
+    { "semester": 3, "subjects": ["Software Testing and Quality Assurance", "DevOps", "MOOC (Electives)", "Elective-2", "Elective-3", "Practical: Presentation Skills and Academic writing", "Project: Project Phase-I"], "source": "https://code.hindustanuniv.ac.in/mca/", "accessed": "2026-12-03" },
+    { "semester": 4, "subjects": ["Elective-4", "Personality Development", "Project: Project Work Phase-II"], "source": "https://code.hindustanuniv.ac.in/mca/", "accessed": "2026-12-03" }
+  ],
+  "electives": {
+    "Elective I": ["Web analytics", "Big Data Analytics"],
+    "Elective II": ["R Programming", "Big Data Analytics"],
+    "Elective III": ["Semantic Web", "Data Visualization Techniques and Tools"],
+    "Elective IV": ["Data Classification Methods and Evaluation", "Principles of Deep Learning"],
+    "note": "Big Data Analytics is printed under both Elective I and Elective II. Learners can earn additional credits through MOOC / Coursera.",
+    "source": "https://code.hindustanuniv.ac.in/mca/"
+  },
+  "learning": [],
+  "learningNote": "NOT PUBLISHED on the MCA page.",
+  "assessment": { "value": "Continuous Internal Assessment by online assignments, quizzes and assessments; end semester exam of 2/3 hours per course; PG pass mark 50/100 (CIA + ESE); repeat exam fee INR 500", "source": "https://code.hindustanuniv.ac.in/evaluation/", "accessed": "2026-12-03" },
+  "examMode": { "value": null, "note": "NOT PUBLISHED for the online MCA. Evaluation page: ODL MBA and MCA end-semester exams are in person at HITS campus; online UG programmes (BBA, B.Com, BCA) use online proctored exams. Online MCA is not named.", "source": "https://code.hindustanuniv.ac.in/evaluation/", "accessed": "2026-12-03" },
+  "careerSupport": [],
+  "careerRoles": { "value": "Software Engineer, Data Scientist, Web Designer, Game Programmer, Business Analyst (FAQ, as stated by the university)", "source": "https://code.hindustanuniv.ac.in/mca/" },
+  "deb": {
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      { "sr": "12464", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "13479", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "13784", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "1434", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS (GENERAL)" }
+    ],
+    "onlineEntitled2026_27": true
+  },
+  "naac": "not checked",
+  "conflictsWithOurSite": [
+    { "field": "fee", "siteNow": "lib/data.ts:3587 'Not published'", "official": "Rs 50,000 per year (or Rs 25,000 per semester); Rs 3,000 exam fee annually; Rs 1,000 application", "source": "https://code.hindustanuniv.ac.in/mca/" },
+    { "field": "eligibility", "siteNow": "content JSON FAQ omits the 50% floor; lib/data.ts:3566 MBA-style top-level", "official": "see eligibility.value", "source": "https://code.hindustanuniv.ac.in/mca/" },
+    { "field": "examMode", "siteNow": "lib/data.ts:3559 'Online'", "official": "NOT PUBLISHED for online MCA (decision: drop the line)", "source": "https://code.hindustanuniv.ac.in/evaluation/" },
+    { "field": "topCompanies/internshipType", "siteNow": "lib/data.ts:3591-3592", "official": "NOT PUBLISHED (decision: drop the lines)", "source": "https://code.hindustanuniv.ac.in/mca/" }
+  ],
+  "questions": [],
+  "decisions": [
+    "Fee: print Rs 50,000 per year (per-period, as printed; R11 pattern); never a total",
+    "Exam fee line: MCA page prints only 'Rs.3000/- will be charged annually' (no conflict here, unlike the BCA page); may be printed as an extra",
+    "Exam mode NOT PUBLISHED for online MCA: drop 'Online'",
+    "Specs: our 3 match the official 3; no change",
+    "Guide-ready: yes"
+  ]
+}

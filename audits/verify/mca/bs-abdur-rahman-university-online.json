@@ -1,0 +1,37 @@
+{
+  "id": "bs-abdur-rahman-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://online.crescent-institute.edu.in/mca",
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://online.crescent-institute.edu.in/ (all paths incl. /mca, /mba, /faq, /mca-eligiblity, /mca-syllabus)", "why": "HTTP 500 server error on every request, 2026-12-03 (three attempts)" }
+  ],
+  "fee": { "printed": null, "siteNow": "lib/data.ts:7501 'Not published'", "verdict": "BLOCKED; nothing printed on site, keep it so" },
+  "duration": { "value": null, "siteNow": "lib/data.ts:7502 '2 Yrs'", "note": "not readable today; no change proposed" },
+  "eligibility": {
+    "value": null,
+    "siteNow": "hub JSON faqs[1] template rule; profile :186 earlier capture (not re-verified)",
+    "verdict": "FIX: remove the hub JSON template rule"
+  },
+  "specialisations": { "list": [], "general": true, "ourSpecs": ["General"], "notOffered": [], "note": "DEB 2021-22 to 2023-24 Online rows name the programme 'MASTER OF COMPUTER APPLICATIONS (GENERAL)'" },
+  "structure": null,
+  "curriculum": [],
+  "curriculumNote": "lib/content.ts:4137 syllabus cannot be verified today: suppress",
+  "learning": null,
+  "examMode": { "value": null, "siteNow": "lib/data.ts:7474 'Online'", "verdict": "FIX (R1 neutral line)" },
+  "careerSupport": null,
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 11353, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "B.S. Abdur Rahman Crescent Institute of Science and Technology", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 12550, "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "name": "B.S. Abdur Rahman Crescent Institute of Science and Technology", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 3650, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "B.S. Abdur Rahman Crescent Institute of Science and Technology", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "hubJsonDefects": ["University name truncated to 'B.S. Abdur Rahman Crescent Institute of Science and' throughout", "faqs[1] template eligibility rule with no source"],
+  "naac": "not checked",
+  "guideReady": false
+}

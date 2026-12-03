@@ -1,0 +1,272 @@
+{
+  "id": "dayananda-sagar-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/dayananda-sagar-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Dayananda Sagar University's online MCA ends with two specialisations, a major and a minor, picked from 15 electives. The list leans hard toward new computing areas, with a quantum option in four elective slots next to AI, data science and blockchain. Cyber security and full stack development are core papers for everyone.",
+      "sources": [
+        "https://dsuonline.com/online-mca/"
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 and 2 carry the core programming, algorithms and database papers. Elective slots run from semester 2 to semester 4, and the programme closes with a mini project and then a final project.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://dsuonline.com/online-mca/"
+        },
+        {
+          "label": "Specialisation",
+          "value": "One major and one minor, from 15 electives",
+          "source": "https://dsuonline.com/online-mca/"
+        },
+        {
+          "label": "Project",
+          "value": "Mini project in semester 3 (4 credits) and project in semester 4 (6 credits)",
+          "source": "https://dsuonline.com/online-mca/"
+        }
+      ],
+      "sources": [
+        "https://dsuonline.com/online-mca/"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Advanced Data Structures and Algorithms",
+          "Advanced Python Programming",
+          "Advanced Operating Systems",
+          "Relational Database Management Systems",
+          "Mathematical Methods",
+          "Advanced Data Structures and Algorithms Lab",
+          "Advanced Python Programming Lab",
+          "RDBMS Lab"
+        ],
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Machine Learning with Python",
+          "Advanced Java Programming",
+          "Design and Analysis of Algorithms",
+          "Full Stack Development",
+          "Computer Communication Network",
+          "Advanced Java Programming Lab",
+          "Machine Learning with Python Lab",
+          "Full Stack Development Lab",
+          "Elective I: Cloud Computing Technologies / Big Data Analytics / Data Science / Quantum Algorithms / Blockchain Technologies"
+        ],
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Cyber Security",
+          "Embedded Systems and Internet of Things",
+          "Elective II: Cloud Security & Infrastructure / Data Analytics & Visualization / Artificial Intelligence / Quantum Information / Research Methodology & IPR",
+          "Elective III: IoT / Data Mining / Deep Learning / Quantum Error Correction / Mobile Application Development Techniques",
+          "Elective IV: Industrial IoT and Automation / Business Intelligence Technology / Natural Language Processing / Quantum Machine Learning / Software Project Management",
+          "Design and Analysis of Algorithms Lab",
+          "Mini Project"
+        ],
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "General Elective: Business Data Analytics / Industrial Safety / Operations Research",
+          "Project"
+        ],
+        "source": "https://dsuonline.com/online-mca/"
+      }
+    ],
+    "learning": {
+      "text": "Teaching combines live online sessions with recorded content.",
+      "items": [
+        {
+          "text": "Live and recorded lectures by faculty and industry professionals.",
+          "source": "https://dsuonline.com/online-mca/"
+        },
+        {
+          "text": "E-tutorials, e-content, web resources and assessment on the learning platform.",
+          "source": "https://dsuonline.com/online-mca/"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Artificial Intelligence",
+        "specSlug": "artificial-intelligence-machine-learning",
+        "text": null,
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "text": null,
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "name": "Cloud Computing Technologies",
+        "specSlug": "cloud-computing",
+        "text": null,
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "name": "Blockchain Technologies",
+        "specSlug": "blockchain-technology",
+        "text": null,
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "name": "Internet of Things (IoT)",
+        "specSlug": "internet-of-things-iot",
+        "text": null,
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "name": "Business Data Analytics",
+        "specSlug": "business-analytics",
+        "text": null,
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "name": "Quantum Computing",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "name": "Deep Learning",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "name": "Big Data Analytics",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "name": "Natural Language Processing",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "name": "Mobile Application Development",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "name": "Data Analytics & Visualization",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "name": "Industrial IoT & Automation",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "name": "Business Intelligence Technology",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "name": "Quantum Machine Learning",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": null,
+        "source": "https://dsuonline.com/online-mca/"
+      }
+    ],
+    "examMode": {
+      "value": "Online examination",
+      "source": "https://dsuonline.com/online-mca/"
+    },
+    "eligibility": {
+      "text": "A graduation degree such as B.E., B.Tech., B.Sc., B.Com., B.A., B.Voc. or BCA, with at least 50% in the qualifying exam (45% for reserved categories). Mathematics at 10+2 or degree level is preferred. Without it, you take a mandatory bridge course.",
+      "source": "https://dsuonline.com/online-mca/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want two specialisations on one degree rather than a single track.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You did not study maths after Class 10. DSU admits you through a bridge course.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You are curious about quantum computing. Four elective slots include a quantum option.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a general MCA with no specialisation. DSU requires a major and a minor.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You want exams at a centre. DSU runs them online.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "DSU's MCA page describes career paths by role and by hiring industry, and it names no employers. Full stack development and machine learning are core papers for everyone, and your major and minor decide whether cloud, data or security comes next.",
+      "roles": [
+        "Full-stack developer",
+        "Software engineer",
+        "Systems analyst",
+        "Data scientist",
+        "Cloud developer",
+        "Cybersecurity analyst"
+      ],
+      "sources": [
+        "https://dsuonline.com/online-mca/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I take a general MCA at Dayananda Sagar University online?",
+        "a": "No. DSU asks every learner to choose a major and a minor specialisation from its 15 electives.",
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "q": "Can I join the DSU online MCA without maths in Class 12?",
+        "a": "Yes. Maths at 10+2 or degree level is preferred, and without it you take a mandatory bridge course. You still need at least 50% in your degree, or 45% in a reserved category.",
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "q": "Is there a project in the DSU online MCA?",
+        "a": "Yes. A mini project in semester 3 carries 4 credits, and a project in semester 4 carries 6 credits.",
+        "source": "https://dsuonline.com/online-mca/"
+      },
+      {
+        "q": "How are DSU online MCA exams held?",
+        "a": "Online. DSU describes an online examination format for the MCA.",
+        "source": "https://dsuonline.com/online-mca/"
+      }
+    ]
+  }
+}

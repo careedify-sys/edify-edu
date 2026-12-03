@@ -1,0 +1,56 @@
+{
+  "id": "silver-oak-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://ol.silveroakuni.ac.in/mca",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": null,
+    "variants": [],
+    "source": "https://ol.silveroakuni.ac.in/mca",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:11291 'Not published'",
+    "verdict": "MATCH",
+    "note": "No fee on the MCA page or semester pages; no fee page in the portal sitemap (BCA sheet 2026-12-02)"
+  },
+  "duration": { "value": "2 years", "max": null, "source": "https://ol.silveroakuni.ac.in/mca", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "A bachelor's degree from a recognised university in any discipline, preferably with a background in Computer Science, Information Technology or related fields; applicants from other streams may be considered on merit or relevant experience; minimum 50% aggregate at undergraduate level.",
+    "mathsRequired": false,
+    "minPercent": 50,
+    "relaxation": null,
+    "source": "https://ol.silveroakuni.ac.in/mca",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:11271 'Graduation in any discipline for PG programmes, 10+2 for UG programmes' (fallback)",
+    "verdict": "DIFFERS (50% floor missing)"
+  },
+  "specialisations": { "list": [], "general": true, "source": "https://ol.silveroakuni.ac.in/mca", "accessed": "2026-12-03", "siteNow": "lib/data.ts:11290 ['General']", "verdict": "MATCH" },
+  "structure": { "semesters": 4, "credits": null, "project": "Sem 2 Software Project -I; Sem 3 Software Project -II; Sem 4 Major project /Training", "internship": "Sem 4 'Major project /Training' (as printed)", "source": "https://ol.silveroakuni.ac.in/mca/sem4" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Core Java (OLCAM5001)", "Database Management System (OLCAM5011)", "Computer Network (OLCAM5021)", "Practical 1 - Core Java (OLCAM5031)", "Practical 2 - Data Management System (OLCAM5041)", "Foundation of Mathematics (OLMDC5001)"], "source": "https://ol.silveroakuni.ac.in/mca/sem1" },
+    { "semester": 2, "subjects": ["Software Engineering (OLCAM5022)", "Python Programming (OLCAM5002)", "Advance Web Design (OLCAM5012)", "Practical-3 Python Programming (OLCAM5032)", "Practical-4 Advance Web Design (OLCAM5042)", "Practical-5 PHP with Laravel (OLCAE5002) or Web Application Development using Wordpress (OLCAE5012)", "Software Project -I (OLCAM5052)"], "source": "https://ol.silveroakuni.ac.in/mca/sem2" },
+    { "semester": 3, "subjects": ["Research Methodology (OLCAM6023)", "Machine Learning (OLCAM6003)", "Cloud Computing (OLCAM6013)", "Practical 1 - Machine Learning (OLCAM6033)", "Practical 2 - Cloud Computing (OLCAM6043)", "Practical 3 - Mobile Application Development Using React Native (OLCAE6003) or Using Flutter (OLCAE6013)", "Software Project -II (OLCAM6053)"], "source": "https://ol.silveroakuni.ac.in/mca/sem3" },
+    { "semester": 4, "subjects": ["Digital Marketing and Content Writing (OLCAE6004) or E-Commerce (OLCAE6014)", "Information Security (OLCAM6004)", "Practicals 1 - Information Security (OLCAM6014)", "Major project /Training (OLCAM6024)"], "source": "https://ol.silveroakuni.ac.in/mca/sem4", "note": "OLCAE codes read as elective alternatives; the page lists them without saying 'or'" }
+  ],
+  "learning": [
+    { "item": "Self-paced learning system; online portal gives access to digital lectures and e-resources", "source": "https://ol.silveroakuni.ac.in/mca" },
+    { "item": "Practical learning through projects, case studies and application-based assignments", "source": "https://ol.silveroakuni.ac.in/mca" }
+  ],
+  "examMode": { "value": null, "status": "NOT PUBLISHED", "source": "https://ol.silveroakuni.ac.in/mca" },
+  "careerSupport": [ { "item": "Career roles listed only: software developer, application programmer, system analyst, database executive, IT professional", "source": "https://ol.silveroakuni.ac.in/mca" } ],
+  "deb": {
+    "online2026_27": true,
+    "rows": [ { "srNo": 12016, "year": "2026-27", "session": "July", "mode": "Online(OL)", "program": "MASTER OF COMPUTER APPLICATIONS (GENERAL)" } ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": { "status": "not checked" },
+  "guideReady": true,
+  "decisions": [
+    "Fee: Not published (MATCH).",
+    "Eligibility: add MCA-specific printed rule with 50% floor.",
+    "Exam mode: drop.",
+    "Content JSON: cite the register row (2026-27, July, Online) rather than the addendum session wording."
+  ]
+}

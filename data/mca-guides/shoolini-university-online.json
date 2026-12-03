@@ -1,0 +1,201 @@
+{
+  "id": "shoolini-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/shoolini-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Shoolini's online MCA takes 2 years over four semesters and is open to graduates of any discipline. If you did not study maths at +2 or in your degree, a bridge course is compulsory. You specialise in AI, data science or full stack, and an open elective runs in every semester.",
+      "sources": [
+        "https://shoolini.online/mca.php"
+      ]
+    },
+    "structure": {
+      "text": "The first two semesters build programming, databases and web skills. Two specialisation courses sit in each of semesters 3 and 4, and semester 4 also carries Project Work.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://shoolini.online/mca.php"
+        },
+        {
+          "label": "Specialisation courses",
+          "value": "Two in semester 3 and two in semester 4",
+          "source": "https://shoolini.online/mca.php"
+        },
+        {
+          "label": "Project",
+          "value": "Project Work in semester 4",
+          "source": "https://shoolini.online/mca.php"
+        },
+        {
+          "label": "Open electives",
+          "value": "One in each semester",
+          "source": "https://shoolini.online/mca.php"
+        }
+      ],
+      "sources": [
+        "https://shoolini.online/mca.php"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Functional English-1",
+          "Problem Solving with C",
+          "Computational Mathematics",
+          "Applied Database Management System",
+          "Open Elective",
+          "Saying it with presentations",
+          "Principles of Management"
+        ],
+        "source": "https://shoolini.online/mca.php"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Web Technology",
+          "Functional English-2",
+          "Data Structure and algorithm (C)",
+          "Python Application Programming",
+          "Open Elective",
+          "Digital Marketing for Practitioners",
+          "Entrepreneurship"
+        ],
+        "source": "https://shoolini.online/mca.php"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Java Programming",
+          "Object-Oriented Programming with C++",
+          "Operating System Concepts",
+          "Open Elective",
+          "Specialisation (AI/ DS/ FS)",
+          "Specialisation (AI/ DS/ FS)"
+        ],
+        "source": "https://shoolini.online/mca.php"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Project Work",
+          "Computer Networking",
+          "Open Elective",
+          "Specialisation (AI/ DS/ FS)",
+          "Specialisation (AI/ DS/ FS)"
+        ],
+        "source": "https://shoolini.online/mca.php"
+      }
+    ],
+    "learning": {
+      "text": "Teaching combines live sessions with self-study on the learning management system.",
+      "items": [
+        {
+          "text": "Live sessions, plus a discussion forum and chat with faculty on the LMS.",
+          "source": "https://shoolini.online/mca.php"
+        },
+        {
+          "text": "Self-Learning Material and a calendar of due dates on the LMS.",
+          "source": "https://shoolini.online/mca.php"
+        },
+        {
+          "text": "The university lists masterclasses with industry leaders.",
+          "source": "https://shoolini.online/mca.php"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Artificial Intelligence",
+        "specSlug": "artificial-intelligence-machine-learning",
+        "text": "The four courses are AI, Generative AI-1, ML in Python and Generative AI-2.",
+        "source": "https://shoolini.online/mca.php"
+      },
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "text": "The four courses are Data Analytics use in Python, Data Science, Digital Media Analytics and IOT and Data Science.",
+        "source": "https://shoolini.online/mca.php"
+      },
+      {
+        "name": "Full Stack",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "The four courses are UXUI, Devops, Software Architecture and Prototyping.",
+        "source": "https://shoolini.online/mca.php"
+      }
+    ],
+    "eligibility": {
+      "text": "A bachelor's degree in any discipline with at least 50% marks (60% for international students). Students without Mathematics at +2 or undergraduate level must take a compulsory bridge course.",
+      "source": "https://shoolini.online/mca.php"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You come from commerce or arts without maths. Shoolini accepts you and sets a compulsory bridge course.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want generative AI courses inside the AI specialisation.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You like some management and communication work alongside the coding.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a cyber security specialisation. Shoolini lists only AI, data science and full stack.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You want a pure computing syllabus. The first year includes English, management, digital marketing and entrepreneurship.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The core covers C, Python, Java, C++, databases and networking, which fits developer roles. AI, analytics or full stack work depends on the specialisation you choose.",
+      "roles": [
+        "Software developer",
+        "Machine learning engineer",
+        "Data analyst",
+        "Full stack developer",
+        "DevOps engineer"
+      ],
+      "support": [
+        {
+          "text": "One free value add-on, with Career Tigers Premium Access among the options: AI-based interview prep, mock interviews, certifications and job matching.",
+          "source": "https://shoolini.online/mca.php"
+        }
+      ],
+      "sources": [
+        "https://shoolini.online/mca.php"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths to join the Shoolini online MCA?",
+        "a": "No, but students without Mathematics at +2 or undergraduate level must take a compulsory bridge course.",
+        "source": "https://shoolini.online/mca.php"
+      },
+      {
+        "q": "What minimum marks does the Shoolini online MCA ask for?",
+        "a": "At least 50% in your bachelor's degree, or 60% for international students.",
+        "source": "https://shoolini.online/mca.php"
+      },
+      {
+        "q": "Which specialisations does the Shoolini online MCA offer?",
+        "a": "Artificial Intelligence, Data Science and Full Stack. Each one has four courses, two in semester 3 and two in semester 4.",
+        "source": "https://shoolini.online/mca.php"
+      },
+      {
+        "q": "Is there a project in the Shoolini online MCA?",
+        "a": "Yes. Project Work sits in semester 4.",
+        "source": "https://shoolini.online/mca.php"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "centurion-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://cutmonline.in/programme-detail/centurion-university/mca.html",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "The total course fee including registration is Rs. 1,01,000/-",
+    "variants": [
+      "Registration fee Rs. 1,000 (non-refundable), Semester 1",
+      "Tuition fees Rs. 25,000 per semester; tuition total Rs. 1,00,000",
+      "Total semester-wise: Sem 1 Rs. 26,000; Sem 2 Rs. 25,000; Sem 3 Rs. 25,000; Sem 4 Rs. 25,000; Total Rs. 1,01,000"
+    ],
+    "total": { "amount": 101000, "label": "total course fee including registration" },
+    "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:7352 MCA.fees 'Not published'; hub JSON says not published; lib/content.ts:4148 metaDesc 'Rs. 120K total'",
+    "verdict": "FIX",
+    "note": "Small uni: print the university's own total"
+  },
+  "duration": { "value": "2 years (4 semesters)", "max": null, "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": null,
+    "searched": ["https://cutmonline.in/programme-detail/centurion-university/mca.html", "https://cutmonline.in/admission-policy.html"],
+    "siteNow": "hub JSON faqs[1] template rule; top-level lib/data.ts:7331 'Graduation with 50% marks'",
+    "verdict": "FIX (NOT PUBLISHED: remove template rule)",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": { "list": [], "general": true, "ourSpecs": ["General"], "notOffered": [], "officialMissingOnSite": [] },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "creditsBySemester": { "1": 27, "2": 26, "3": 18, "4": 12 },
+    "creditsNote": "Semester totals printed; no programme total printed (do not sum)",
+    "project": "Semester IV Project (6 credits); coding assignments, mini-projects and a major project",
+    "internship": "NOT PUBLISHED (decision: drop the line)",
+    "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html"
+  },
+  "curriculum": [
+    { "semester": 1, "track": "all", "subjects": ["Software Engineering (Core, 3)", "Programming in C (Core, 6)", "Data Analysis and Visualization using Python (Core, 4)", "Relational and Distributed Databases (Core, 4)", "Customer Experience Design and Programming (Core, 4)", "Job Readiness (Skill, 6)"] },
+    { "semester": 2, "track": "all", "subjects": ["Machine Learning using Python (Core, 4)", "Cloud Practitioner (AWS) (Core, 2)", "Cloud Fundamentals (Azure) (Core, 2)", "Java Programming (Core, 6)", "Data Structures with Competitive Coding (Core, 6)", "Information Security (CISCO) (Core, 3)", "System Administrator (RedHat) (Core, 3)"] },
+    { "semester": 3, "track": "all", "subjects": ["Design and Analysis of Algorithms (Domain, 6)", "Machine Learning for Predictive Analytics (Domain, 4)", "Deep Learning for Image Analytics (Domain, 4)", "Data Analytics using Tableau (Domain, 4)"] },
+    { "semester": 4, "track": "all", "subjects": ["Project (Domain, 6)", "Android Development with Kotlin (Domain, 6)"] }
+  ],
+  "curriculumSource": "https://cutmonline.in/programme-detail/centurion-university/mca.html",
+  "learning": {
+    "items": ["All academic activity on the university LMS, access within a week of provisional registration", "Live interactive online sessions with faculty", "Recorded tutorial videos on demand", "Quick Learning Book", "Curated web resources", "Online discussion forums", "Practice assignments and quizzes"],
+    "source": "https://cutmonline.in/online-conduction.html",
+    "accessed": "2026-12-03"
+  },
+  "examMode": {
+    "value": "Continuous internal assessment online (two objective assignments of 15 questions each, 30% weightage); term-end exams conducted online via a secure proctored examination platform, January and July cycles, student-booked slots, 2 hours per subject",
+    "source": "https://cutmonline.in/assessment.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:7320 'Online'",
+    "verdict": "MATCH"
+  },
+  "careerSupport": {
+    "items": ["Soft skills training", "Resume workshops and resume reviews", "Interview preparation", "Placement assistance"],
+    "source": "https://cutmonline.in/programme-detail/centurion-university/mca.html",
+    "accessed": "2026-12-03"
+  },
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 12390, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Centurion University of Technology and Management", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 653, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Centurion University of Technology and Management", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "guideReady": true
+}

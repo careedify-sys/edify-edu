@@ -1,0 +1,179 @@
+{
+  "id": "uttaranchal-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/uttaranchal-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Uttaranchal University's online MCA is a single programme with no specialisations. It runs for 2 years over four semesters, with five taught courses in each of the first three. The whole of semester 4 is one Capstone Project worth 20 credits.",
+      "sources": [
+        "https://www.onlineuu.in/mca.php"
+      ]
+    },
+    "structure": {
+      "text": "Each semester carries 20 credits. Semesters 1 to 3 hold five courses of 4 credits each, and semester 4 is the capstone.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://www.onlineuu.in/mca.php"
+        },
+        {
+          "label": "Credits",
+          "value": "80 in total, 20 per semester",
+          "source": "https://www.onlineuu.in/mca.php"
+        },
+        {
+          "label": "Project",
+          "value": "Capstone Project in semester 4, 20 credits",
+          "source": "https://www.onlineuu.in/mca.php"
+        },
+        {
+          "label": "Study time",
+          "value": "8 to 10 hours a week recommended",
+          "source": "https://www.onlineuu.in/mca.php"
+        }
+      ],
+      "sources": [
+        "https://www.onlineuu.in/mca.php"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "OOPS using C++",
+          "Operating System",
+          "Computer Organization and Architecture",
+          "Discrete Mathematics",
+          "Financial Accounting"
+        ],
+        "source": "https://www.onlineuu.in/mca.php"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Python Programming",
+          "Data Structure",
+          "Software Engineering",
+          "Data Communication and Networking",
+          "Theory of Computation"
+        ],
+        "source": "https://www.onlineuu.in/mca.php"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Database Management System",
+          "Web Technology",
+          "Information Security",
+          "Artificial Intelligence",
+          "Soft Computing"
+        ],
+        "source": "https://www.onlineuu.in/mca.php"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Capstone Project"
+        ],
+        "source": "https://www.onlineuu.in/mca.php"
+      }
+    ],
+    "learning": {
+      "text": "Teaching is a mix of live and recorded sessions, with a mentor for each student.",
+      "items": [
+        {
+          "text": "Live and recorded sessions: 60+ live sessions, 120+ TA sessions, and 30+ case studies and projects, as the university lists them.",
+          "source": "https://www.onlineuu.in/mca.php"
+        },
+        {
+          "text": "A dedicated mentor for each student.",
+          "source": "https://www.onlineuu.in/mca.php"
+        },
+        {
+          "text": "An LMS and e-library open 24x7.",
+          "source": "https://www.onlineuu.in/mca.php"
+        },
+        {
+          "text": "Self-learning materials, with live and recorded video lectures.",
+          "source": "https://www.onlineuu.in/faqs.php"
+        }
+      ]
+    },
+    "examMode": {
+      "value": "Online proctored exams, which you can take from anywhere with a good internet connection",
+      "source": "https://www.onlineuu.in/faqs.php"
+    },
+    "eligibility": {
+      "text": "A BCA, B.Sc (Computer Science), B.Sc (IT), B.E or B.Tech (CSE or IT) or equivalent; or any graduation degree (B.E, B.Tech, B.Sc, B.Com, B.A or B.Voc), preferably with Mathematics at 10+2 or graduation level. You need at least 50% marks (45% for reserved categories). Without a Mathematics background, you take a compulsory bridge course, plus computer bridge courses as per university norms.",
+      "source": "https://www.onlineuu.in/mca.php"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You studied commerce or arts. Any graduation qualifies, with a bridge course if you lack maths.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want a full final semester for one large project.",
+          "basis": "structure"
+        },
+        {
+          "text": "You like having a named mentor to go to.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want to specialise in data science, cloud or another field. This MCA has no specialisations.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "Your internet connection is unreliable. Uttaranchal's exams are proctored online and need a good connection.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The course list covers C++, Python, databases, web, networking, information security and AI, which suits general software and IT roles. With no specialisation, you pick your direction after the degree.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Database administrator",
+        "Network administrator",
+        "Information security analyst"
+      ],
+      "support": [
+        {
+          "text": "Placement assistance, career assistance and virtual job fairs, as the university lists them.",
+          "source": "https://www.onlineuu.in/mca.php"
+        }
+      ],
+      "sources": [
+        "https://www.onlineuu.in/mca.php"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the Uttaranchal online MCA after a B.Com or B.A.?",
+        "a": "Yes. Any graduation qualifies with at least 50% marks, or 45% for reserved categories. If you have no Mathematics background, you take a compulsory bridge course.",
+        "source": "https://www.onlineuu.in/mca.php"
+      },
+      {
+        "q": "Does the Uttaranchal online MCA have specialisations?",
+        "a": "No. Every learner follows the same course list.",
+        "source": "https://www.onlineuu.in/mca.php"
+      },
+      {
+        "q": "How are exams held in the Uttaranchal online MCA?",
+        "a": "Online, in proctored mode. You can take them from anywhere with a good internet connection.",
+        "source": "https://www.onlineuu.in/faqs.php"
+      },
+      {
+        "q": "How much time does the Uttaranchal online MCA need each week?",
+        "a": "The university recommends 8 to 10 hours a week.",
+        "source": "https://www.onlineuu.in/mca.php"
+      }
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "sgt-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://sgtonline.in/mca",
+  "brochureUrl": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf",
+  "blocked": [],
+  "fee": {
+    "printed": "Brochure fee table (India and SAARC, INR): MCA, 4 semesters, Program Total 1,41,000; Reg Fee one time 1000; Course Fee sem-wise 35,000",
+    "variants": [
+      "MCA page hero: 'Fees ₹ 35,000 Per semester'",
+      "International (USD): Program Total 2,120; Reg Fee one time 20; Course Fee sem-wise 525",
+      "Scholarships page: category scholarships apply to tuition fee only (percentages not recorded)"
+    ],
+    "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:5063 MCA.fees '₹98,000'; no feePlans.mca or programFees.mca",
+    "verdict": "DIFFERS",
+    "note": "Small university: fix allowed. Copy the brochure's own 'Program Total' ₹1,41,000; per-semester ₹35,000 is never labelled Total"
+  },
+  "duration": {
+    "value": "2 years (4 semesters)",
+    "max": null,
+    "source": "https://sgtonline.in/mca",
+    "accessed": "2026-12-03"
+  },
+  "eligibility": {
+    "value": "Any Graduation",
+    "mathsRequired": false,
+    "minPercent": null,
+    "relaxation": null,
+    "bridge": "Semester I lists 'Bridge Course (Only for Non-Computer Background), Programming in C'",
+    "source": "https://sgtonline.in/mca",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": ["Artificial Intelligence & Machine Learning", "Data Science", "Cyber Security", "Blockchain Technology"],
+    "general": false,
+    "selection": "Brochure: 1st semester common for all; specialisation selection in 2nd semester. 'TOTAL SPECIALIZATIONS ON OFFER: 04'",
+    "siteNow": "lib/data.ts:5062 ['Artificial Intelligence & Machine Learning','Data Science','Cyber Security','Blockchain Technology']",
+    "notOffered": [],
+    "missing": [],
+    "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf",
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": 96,
+    "assessment": "Total marks per course 100: 30 formative + 70 summative (brochure)",
+    "project": "Semester IV Project (brochure: Capstone Project)",
+    "internship": "Semester III lists 'Internship' as a course; virtual internship not stated",
+    "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"
+  },
+  "curriculum": [
+    {"semester": 1, "track": "all", "subjects": ["Operating System", "Python Programming", "Advanced Database Management System", "Fundamentals of Artificial Intelligence and Machine Learning", "Mathematical & Statistical Foundations", "Operating System Lab", "Python Programming Lab", "Advanced Database Management System Lab", "Fundamentals of Artificial Intelligence and Machine Learning Lab", "Professional Communication", "Bridge Course (Only for Non-Computer Background), Programming in C"], "source": "https://sgtonline.in/mca"},
+    {"semester": 2, "track": "all", "subjects": ["Cloud Computing", "Advanced Data Structures", "Object-Oriented Programming with Java", "Software Engineering and Project Management", "Data Warehousing and Data Mining", "Cloud Computing Lab", "Advanced Data Structures Lab", "Object-Oriented Programming with Java Lab", "Data Warehousing and Data Mining Lab", "As per specialization DSE-I", "As per specialization DSE-I Lab", "Critical Reasoning And Systems Thinking"], "source": "https://sgtonline.in/mca"},
+    {"semester": 3, "track": "all", "subjects": ["Full Stack Development", "Design and Analysis of Algorithms", "Distributive Systems", "Generative AI", "Full Stack Development Lab", "Design and Analysis of Algorithms Lab", "Distributive Systems Lab", "As per specialization DSE-II", "As per specialization DSE-II Lab", "Internship"], "source": "https://sgtonline.in/mca"},
+    {"semester": 4, "track": "all", "subjects": ["Mobile Application Development", "Research Methodology and Academic Writing", "Mobile Application Development Lab", "As per specialization DSE-III", "As per specialization DSE-IV", "As per specialization DSE-III Lab", "As per specialization DSE-IV Lab", "Project"], "source": "https://sgtonline.in/mca"},
+    {"semester": "2-4 (DSE)", "track": "Artificial Intelligence & Machine Learning", "subjects": ["Applied AI", "Fundamentals of Deep Learning", "Ethical AI & Responsible Computing", "Natural Language Processing"], "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"},
+    {"semester": "2-4 (DSE)", "track": "Data Science", "subjects": ["Probability & Statistics", "Data Exploration & Preparation", "Data Visualization", "Big Data"], "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"},
+    {"semester": "2-4 (DSE)", "track": "Cyber Security", "subjects": ["Fundamentals of Cyber Security", "Cryptography & Network Security", "Cyber Forensics", "Vulnerability Assessment & Penetration Testing"], "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"},
+    {"semester": "2-4 (DSE)", "track": "Blockchain Technology", "subjects": ["Introduction to Blockchain", "Web Development for Blockchain Application", "Smart Contract and Solidity Programming", "Cyber Security with Blockchain"], "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"}
+  ],
+  "curriculumNote": "The MCA web page's specialisation cards list different topic names (for example 'Deep Learning with TensorFlow', 'Ethical Hacking'). The brochure's four-course DSE lists above are the course lists; the card topics are not printed as courses.",
+  "learning": [
+    {"item": "Weekend live classes; virtual lab access", "source": "https://sgtonline.in/mca"},
+    {"item": "Blend of live sessions and recorded content", "source": "https://sgtonline.in/mca"},
+    {"item": "24x7 learning resources, recorded lectures and podcasts; mobile app access", "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"},
+    {"item": "Discussion forums, progress dashboard, student support", "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"},
+    {"item": "Personalised mentorship for skill development and career guidance", "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"},
+    {"item": "Coding in Python, Java, SQL and C++ with live projects", "source": "https://sgtonline.in/mca"}
+  ],
+  "examMode": {
+    "value": "Online proctored exams from home ('complete proctored exams from anywhere'; brochure 'Online Exams - Secure exams from home')",
+    "source": "https://sgtonline.in/mca",
+    "accessed": "2026-12-03"
+  },
+  "careerSupport": [
+    {"item": "Center for Career Advancement: campus recruitment drives, career guidance from the first year, industry-led training, communication/GD/mock-interview workshops", "source": "https://sgtonline.in/mca"},
+    {"item": "Resume and LinkedIn optimisation, career workshops, mock interviews, placement drives (brochure)", "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"}
+  ],
+  "notRecorded": ["Recruiter names, success-story employers, highest package and alumni counts (employer/salary figures are not printed)"],
+  "deb": {
+    "rows": [
+      {"srNo": 11522, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Shree Guru Gobind Singh Tricentenary University", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 4407, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Shree Guru Gobind Singh Tricentenary University", "program": "MASTER OF COMPUTER APPLICATIONS"}
+    ],
+    "onlineEntitled2026_27": true,
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (small uni): replace '₹98,000' (no source) with a feePlans.mca mirroring the MBA plan: Program total fees ₹1,41,000 (as printed); course fee ₹35,000 per semester; registration ₹1,000 one-time.",
+    "Specialisations: all four match the brochure. No change.",
+    "Exam mode 'Online' is stated (proctored, from home). Keep.",
+    "Internship line: the official structure lists 'Internship' in Semester III and 'Project' in Semester IV; 'virtual internship' is not stated. Reword to the official items.",
+    "topCompanies list (lib/data.ts:5067): no official employer list used. Drop the line.",
+    "Guide-ready: yes."
+  ]
+}

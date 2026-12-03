@@ -1,0 +1,71 @@
+{
+  "id": "jamia-hamdard-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://www.jamiahamdardonline.ac.in/programs",
+  "prospectusUrl": "https://www.jamiahamdard.ac.in/uploads/files/Prospectus_FINAL_Version_1st_September_2026_(Digital).pdf",
+  "otherSources": [
+    "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf",
+    "https://www.jamiahamdardonline.ac.in/eligibility-criteria"
+  ],
+  "blocked": [
+    { "url": "https://www.jamiahamdardonline.ac.in/programme/master-in-computer-application-mca-online-mode", "why": "HTTP 200 with an empty body (headless browser, plain HTTP and Agent Reach all returned no text)" }
+  ],
+  "fee": {
+    "printed": null,
+    "conflict": [
+      { "value": "MCA (667), Per Semester fees ₹22,500; footnote: Rs. 500 admission fee (one time) and Rs. 2000 exam fee included", "source": "Prospectus 2026-27 printed p.21 (PDF p.26)" },
+      { "value": "MCA (667), 'Total Fee with Registration' ₹21,750", "source": "https://www.jamiahamdard.ac.in/uploads/files/Details_of_ODL_and_Online_Programmes_of_CDOE,_JH_2026.pdf" }
+    ],
+    "otherFees": "Prospectus p.22: re-appear/backlog exam ₹500 per paper; issue of degree ₹1,500; migration certificate ₹500 (ODL/online)",
+    "source": "Prospectus 2026-27 p.21; Details PDF",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:8342 MCA.fees '₹87.5K' (no source found)",
+    "verdict": "DIFFERS (two official figures conflict: not printed)"
+  },
+  "duration": { "value": "Four semesters (programme code 667)", "max": null, "source": "Prospectus 2026-27 p.21", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": null,
+    "conflict": [
+      { "value": "Bachelor's Degree in any Discipline", "source": "Prospectus 2026-27 p.21 and the Details PDF" },
+      { "value": "Bachelor's degree (B.Tech, BCA, B.Sc) with Mathematics at 10+2 or graduation level, at least 50% marks; bridge courses for non-IT backgrounds", "source": "https://www.jamiahamdardonline.ac.in/eligibility-criteria" }
+    ],
+    "accessed": "2026-12-03",
+    "note": "Two official sources state different rules. Not printed."
+  },
+  "specialisations": { "list": [], "general": true, "note": "No named specialisations; programme electives in the structure", "source": "Prospectus 2026-27 pp.57-60", "accessed": "2026-12-03" },
+  "structure": { "semesters": 4, "credits": 100, "creditsBySemester": { "1": 26, "2": 28, "3": 28, "4": 18 }, "project": "Semester 4: MCA 401 Dissertation/Industrial Project (18 credits)", "internship": "NOT PUBLISHED as a separate item (decision: drop the internship line)", "marks": "Each paper 30 internal / 70 semester; dissertation 300 internal / 200 semester", "source": "Prospectus 2026-27 pp.57-60" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Object oriented programming", "Computer Organization and Architecture", "Database Management Systems", "Software Engineering", "Data Communication and Computer Networks", "Communication Skills", "OO Programming Lab", "Database Management Systems Lab"], "source": "Prospectus 2026-27 p.58", "accessed": "2026-12-03" },
+    { "semester": 2, "subjects": ["Mathematical Foundations for Computer Applications", "Data Structures and Algorithms", "Java Programming", "Operating Systems", "Web Technology (programme elective)", "Data Science and Analytics (programme elective)", "Data Structures Lab", "Java Programming Lab"], "source": "Prospectus 2026-27 p.59", "accessed": "2026-12-03" },
+    { "semester": 3, "subjects": ["Formal Languages and Compiler Design", "Machine Learning", "Data Warehousing and Data Mining", "Cloud Computing (programme elective)", "Linux and Unix Programming (skill enhancement elective)", "Cyber Physical System and IoT (open elective)", "Machine Learning Lab", "Linux and Unix Programming Lab"], "source": "Prospectus 2026-27 p.60", "accessed": "2026-12-03" },
+    { "semester": 4, "subjects": ["Dissertation/Industrial Project"], "source": "Prospectus 2026-27 p.60", "accessed": "2026-12-03" }
+  ],
+  "learning": [],
+  "learningNote": "NOT PUBLISHED for the online MCA (the LSC counselling text on p.16 is for ODL students).",
+  "examMode": { "value": "Proctored online examinations through the LMS on the Qurio portal; exam portal open 8.30 a.m. to 8.30 p.m.; three hours per exam; backlog fee Rs. 500 per paper", "source": "Prospectus 2026-27 printed p.70 (PDF p.75), 'For Online Programmes'", "accessed": "2026-12-03" },
+  "careerSupport": [],
+  "deb": {
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      { "sr": "12305", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "2489", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "3926", "year": "2024-25", "session": "", "mode": "Online (Entitled)", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true
+  },
+  "naac": "not checked (prospectus letterhead says 'NAAC Accredited A+')",
+  "conflictsWithOurSite": [
+    { "field": "fee", "siteNow": "lib/data.ts:8342 '₹87.5K'", "official": "conflict: ₹22,500 per semester (prospectus) vs ₹21,750 (CDOE details sheet); no total printed anywhere", "source": "Prospectus 2026-27 p.21; Details PDF" },
+    { "field": "eligibility", "siteNow": "lib/data.ts:8345 programDetails.MCA.eligibility (portal rule)", "official": "conflict between prospectus ('any discipline') and portal (maths, 50%)", "source": "Prospectus p.21; https://www.jamiahamdardonline.ac.in/eligibility-criteria" },
+    { "field": "topCompanies/internshipType", "siteNow": "lib/data.ts:8348-8349", "official": "NOT PUBLISHED (decision: drop the lines)", "source": "Prospectus 2026-27" }
+  ],
+  "questions": [],
+  "decisions": [
+    "Fee: two official figures conflict (₹22,500 vs ₹21,750). Not printed. '₹87.5K' has no source: suppress through the existing path (counsellor line)",
+    "Eligibility: prospectus and portal conflict. Not printed: remove programDetails.MCA.eligibility (:8345) from MCA display",
+    "Exam mode FOUND (proctored online via Qurio): keep 'Online' and print the prospectus detail in the guide",
+    "Guide-ready: yes (curriculum, credits, exam mode; no fee, no eligibility)"
+  ]
+}

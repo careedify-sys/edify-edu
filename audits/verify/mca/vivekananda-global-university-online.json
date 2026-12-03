@@ -1,0 +1,88 @@
+{
+  "id": "vivekananda-global-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": null,
+  "pprUrl": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf",
+  "blocked": [
+    {"url": "https://onlinevgu.com/programs/online-mca ; https://onlinevgu.com/mca.php", "why": "Host unreachable (connection fails, HTTP 000) and robots.txt unreachable, treated as disallow (2026-12-03). Same result as the BCA check on 2026-12-02"}
+  ],
+  "sourceNote": "Facts below come from the Online (OL) MCA Programme Project Report published under 'Disclosure Related to OL' on https://vgu.ac.in/resources/mandatory-disclosure-for-cdoe/ (fetched 2026-12-03). The PPR's fee section is for the session beginning July 2023",
+  "fee": {
+    "printed": "PPR 6.3 (Academic Session beginning July 2023): MCA Academic Fees per Year (INR) 65,000; Foreign Nationals $1400",
+    "variants": ["Other fees on demand (bonafide, transcripts, specialisation change, degree application etc.)"],
+    "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:4687 MCA.fees 'Not published'; page-content JSON :23 and :63 say not published",
+    "verdict": "MATCH (not published for the current intake)",
+    "note": "Small university, but the only official figure is for the 2023 session. Not printed as a current fee"
+  },
+  "duration": {"value": "2 years (4 semesters)", "max": "4 years", "source": "PPR 5.3", "accessed": "2026-12-03"},
+  "eligibility": {
+    "value": "Passed any graduation degree (B.E./B.Tech./B.Sc/B.Com./B.A./B.Voc./BCA etc.) preferably with Mathematics at 10+2 or graduation level, or an AIU-recognised equivalent. Learners with no Mathematics background must complete the university's bridge courses in computer and mathematics subjects",
+    "mathsRequired": false,
+    "minPercent": null,
+    "relaxation": null,
+    "source": "PPR 6.2",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": ["AI - Artificial Intelligence", "CTIS - Cloud Technology & Information Security"],
+    "general": false,
+    "siteNow": "lib/data.ts:4686 ['Artificial Intelligence','Cloud Technology & Information Security']; page-content JSON :5",
+    "notOffered": [],
+    "missing": [],
+    "source": "PPR 5.2",
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": 90,
+    "assessment": "Continuous internal assessment 30%; end-term examination 70%",
+    "project": "Semester IV Major Project (research project / industrial project / internship), 16 credits; trans-disciplinary project each semester",
+    "internship": "Semester III 'Summer Internship', 2 credits",
+    "source": "PPR 5.2, 5.3, 6.5"
+  },
+  "curriculum": [
+    {"semester": 1, "track": "all", "subjects": ["Mathematical Foundation for Computer Application", "Fundamental of Computer and Programming in C", "Operating Systems", "Database Management System", "Software Engineering and Project Management", "Virtualization and Cloud Technology", "Web Technology Lab", "Trans-Disciplinary Project"]},
+    {"semester": 2, "track": "all", "subjects": ["Object Oriented Programming using Java", "Data Structures and Algorithms Using C", "Computer Networks", "Machine Learning with Python", "Program Elective I", "Linux and Shell Programming", "Trans-Disciplinary Project"]},
+    {"semester": 2, "track": "AI: Program Elective I options", "subjects": ["Introduction to Data Science", "Data Mining & Warehousing", "Data Visualization"]},
+    {"semester": 2, "track": "CTIS: Program Elective I options", "subjects": ["Cloud Architectural Patterns", "Cyber Crime and IT Law", "Data Visualization"]},
+    {"semester": 3, "track": "AI", "subjects": ["Design & Analysis of Algorithm", "Deep Learning", "Natural Language Processing", "Program Elective II", "Artificial Intelligence and Intelligent Agents", "Seminar", "Summer Internship", "Trans-Disciplinary Project"]},
+    {"semester": 3, "track": "AI: Program Elective II options", "subjects": ["Big Data Analytics", "Knowledge Engineering & Expert Systems", "Pattern Recognition", "Blockchain"]},
+    {"semester": 3, "track": "CTIS", "subjects": ["Design & Analysis of Algorithm", "Storage and Data Center", "Cloud Web Services", "Program Elective II", "Cryptography and Network Security", "Seminar", "Summer Internship", "Trans-Disciplinary Project"]},
+    {"semester": 3, "track": "CTIS: Program Elective II options", "subjects": ["Cyber Forensics", "Ethical Hacking", "Blockchain", "Security Architecture"]},
+    {"semester": 4, "track": "all", "subjects": ["Major Project: Research Project / Industrial Project / Industry Internship / Project in an academic institute or lab of national importance (16 credits)", "Trans-Disciplinary Project"]}
+  ],
+  "curriculumSource": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf",
+  "learning": [],
+  "learningNote": "Learning-method details are on onlinevgu.com, which is unreachable. Not recorded",
+  "examMode": {"value": "Online proctored: end-term examination 'held with proctored examination tool technology'; students book an online exam slot; 2-hour online exam", "source": "PPR 6.5", "accessed": "2026-12-03"},
+  "careerSupport": [],
+  "careerNote": "Not recorded (portal unreachable; the main vgu.ac.in placement figures are campus figures)",
+  "deb": {
+    "rows": [
+      {"srNo": 11939, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Vivekananda Global University", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 12579, "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "name": "Vivekananda Global University", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 2376, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Vivekananda Global University", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 2153, "year": "2025-26", "session": "", "mode": "Open and Distance Learning (ODL)", "name": "Vivekananda Global University", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 2606, "year": "2024-25", "session": "", "mode": "Online (Entitled)", "name": "VIVEKANANDA GLOBAL UNIVERSITY", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 1482, "year": "2024-25", "session": "", "mode": "ODL (Recognised)", "name": "VIVEKANANDA GLOBAL UNIVERSITY", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 2812, "year": "2023-24", "session": "", "mode": "Online (Entitled)", "name": "VIVEKANANDA GLOBAL UNIVERSITY", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 1481, "year": "2023-24", "session": "", "mode": "ODL (Recognised)", "name": "VIVEKANANDA GLOBAL UNIVERSITY", "program": "MASTER OF COMPUTER APPLICATIONS"}
+    ],
+    "onlineEntitled2026_27": true,
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Online portal unreachable. Use the OL PPR disclosed on vgu.ac.in for curriculum, structure, eligibility and exam mode, labelled 'as stated by the university'.",
+    "Fee: the only official figure (₹65,000 a year) is for the July 2023 session. Keep 'Not published'; do not print a stale fee.",
+    "Eligibility: u.eligibility (lib/data.ts:4660) omits the bridge-course rule. Page-content JSON :47 says maths or CS is needed; the PPR says 'preferably' with a bridge course otherwise. Replace both with the PPR rule.",
+    "Specs: match the PPR. No change.",
+    "Exam mode 'Online': stated (proctored online). Keep.",
+    "Internship line (lib/data.ts:4692): the PPR has a Semester III summer internship and a Semester IV major project; 'virtual' is not stated. Reword. Employer list (:4691): drop.",
+    "Guide-ready: yes, limited (PPR only: curriculum, structure, eligibility, exam; no learning or career items)."
+  ]
+}

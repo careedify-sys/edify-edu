@@ -1,0 +1,231 @@
+{
+  "id": "dayananda-sagar-university-online",
+  "name": "Dayananda Sagar University (DSU) Online",
+  "checkedOn": "2026-12-03",
+  "checker": "fact-checker (MCA chunk m01)",
+  "major": false,
+  "pageUrl": "https://dsuonline.com/online-mca/",
+  "brochureUrl": null,
+  "blocked": [
+    {
+      "url": "Download Brochure",
+      "why": "select-and-download form; not fetched"
+    }
+  ],
+  "siteRecord": "lib/data.ts:863-978 (MCA block :931-940; examMode :905; eligibility :912); data/university-profiles/dayananda-sagar-university-online.json:93 programmes.MCA. No hub content JSON.",
+  "fee": {
+    "printed": "Total fees INR 1,30,000",
+    "variants": [
+      "Sem 1: processing 500 + exam 1,875 + tuition 30,500 = INR 32,875 (as printed)",
+      "Sem 2, 3, 4: exam 1,875 + tuition 30,500 = INR 32,375 each (as printed)",
+      "Year 1 INR 65,250; Year 2 INR 64,750 (as printed)",
+      "Application fee Rs 1,000 one-time, non-refundable"
+    ],
+    "source": "https://dsuonline.com/online-mca/",
+    "siteNow": "lib/data.ts:933 \"₹1.3L\"",
+    "verdict": "MATCH"
+  },
+  "duration": {
+    "value": "2 years (4 semesters)",
+    "max": null,
+    "source": "https://dsuonline.com/online-mca/"
+  },
+  "eligibility": {
+    "value": "Graduation degree such as B.E., B.Tech., B.Sc., B.Com., B.A., B.Voc. or BCA; Mathematics at 10+2 or degree level preferable, otherwise a mandatory bridge course; minimum 50% in the qualifying examination (45% reserved categories)",
+    "mathsRequired": "preferred; bridge course if absent",
+    "minPercent": 50,
+    "relaxation": "45% reserved categories",
+    "source": "https://dsuonline.com/online-mca/",
+    "siteNow": "lib/data.ts:912 \"Graduation with 50% marks from recognized university\"",
+    "verdict": "DIFFERS"
+  },
+  "specialisations": {
+    "list": [
+      "Cloud Computing Technologies",
+      "Data Science",
+      "Blockchain Technologies",
+      "Quantum Computing",
+      "Artificial Intelligence",
+      "Deep Learning",
+      "Big Data Analytics",
+      "Internet of Things (IoT)",
+      "Natural Language Processing",
+      "Mobile Application Development",
+      "Data Analytics & Visualization",
+      "Industrial IoT & Automation",
+      "Business Intelligence Technology",
+      "Business Data Analytics",
+      "Quantum Machine Learning"
+    ],
+    "general": false,
+    "dual": "Major and Minor specialisation from the 15 electives",
+    "source": "https://dsuonline.com/online-mca/",
+    "siteNow": [
+      "Artificial Intelligence & Machine Learning",
+      "Data Science",
+      "Cybersecurity",
+      "Internet of Things (IoT)",
+      "Cloud Computing",
+      "Full Stack Development",
+      "Blockchain Technology",
+      "Business Analytics",
+      "Data Engineering",
+      "DevOps",
+      "Digital Marketing Technology",
+      "Game Development",
+      "UI/UX Design",
+      "General"
+    ],
+    "remove": [
+      "Cybersecurity",
+      "Full Stack Development",
+      "Data Engineering",
+      "DevOps",
+      "Digital Marketing Technology",
+      "Game Development",
+      "UI/UX Design"
+    ],
+    "nameMap": {
+      "Artificial Intelligence & Machine Learning": "Artificial Intelligence",
+      "Cloud Computing": "Cloud Computing Technologies",
+      "Blockchain Technology": "Blockchain Technologies",
+      "Business Analytics": "Business Data Analytics"
+    },
+    "officialMissing": [
+      "Quantum Computing",
+      "Deep Learning",
+      "Big Data Analytics",
+      "Natural Language Processing",
+      "Mobile Application Development",
+      "Data Analytics & Visualization",
+      "Industrial IoT & Automation",
+      "Business Intelligence Technology",
+      "Quantum Machine Learning"
+    ]
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": "NOT PRINTED (84 in curriculum vs 102 in FAQ, same page)",
+    "semesterCredits": {
+      "1": 23,
+      "2": 26,
+      "3": 25,
+      "4": 10
+    },
+    "project": "Sem III Mini Project (4 credits); Sem IV Project (6 credits)",
+    "internship": "NOT PUBLISHED",
+    "source": "https://dsuonline.com/online-mca/"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "MCAOL101 Advanced Data Structures and Algorithms (3)",
+        "MCAOL102 Advanced Python Programming (3)",
+        "MCAOL103 Advanced Operating Systems (4)",
+        "MCAOL104 Relational Database Management Systems (3)",
+        "MCAOL105 Mathematical Methods (4)",
+        "MCAOL106 Advanced Data Structures and Algorithms Lab (2)",
+        "MCAOL107 Advanced Python Programming Lab (2)",
+        "MCAOL108 RDBMS Lab (2)"
+      ],
+      "note": "credits in brackets; titles case-normalised from the page capitals",
+      "source": "https://dsuonline.com/online-mca/",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "MCAOL201 Machine Learning with Python (3)",
+        "MCAOL202 Advanced Java Programming (3)",
+        "MCAOL203 Design and Analysis of Algorithms (4)",
+        "MCAOL204 Full Stack Development (3)",
+        "MCAOL205 Computer Communication Network (3)",
+        "MCAOL206 Advanced Java Programming Lab (2)",
+        "MCAOL207 Machine Learning with Python Lab (2)",
+        "MCAOL208 Full Stack Development Lab (2)",
+        "MCAOL209X Elective I (4): Cloud Computing Technologies / Big Data Analytics / Data Science / Quantum Algorithms / Blockchain Technologies"
+      ],
+      "note": "credits in brackets; titles case-normalised from the page capitals",
+      "source": "https://dsuonline.com/online-mca/",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "MCAOL301 Cyber Security (4)",
+        "MCAOL302 Embedded Systems and Internet of Things (3)",
+        "MCAOL303X Elective II (4): Cloud Security & Infrastructure / Data Analytics & Visualization / Artificial Intelligence / Quantum Information / Research Methodology & IPR",
+        "MCAOL304X Elective III (4): IoT / Data Mining / Deep Learning / Quantum Error Correction / Mobile Application Development Techniques",
+        "MCAOL305X Elective IV (4): Industrial IoT and Automation / Business Intelligence Technology / Natural Language Processing / Quantum Machine Learning / Software Project Management",
+        "MCAOL306 Design and Analysis of Algorithms Lab (2)",
+        "MCAOL307 Mini Project (4)"
+      ],
+      "note": "credits in brackets; titles case-normalised from the page capitals",
+      "source": "https://dsuonline.com/online-mca/",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "MCAOL401X General Elective (4): Business Data Analytics / Industrial Safety / Operations Research",
+        "MCAOL402 Project (6)"
+      ],
+      "note": "credits in brackets; titles case-normalised from the page capitals",
+      "source": "https://dsuonline.com/online-mca/",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Live online sessions and recorded content (\"Live + Recorded\")",
+      "source": "https://dsuonline.com/online-mca/"
+    },
+    {
+      "claim": "e-Tutorials, e-Content, web resources and assessment; live and recorded lectures by faculty and industry professionals",
+      "source": "https://dsuonline.com/online-mca/"
+    }
+  ],
+  "examMode": {
+    "value": "Online examination",
+    "source": "https://dsuonline.com/online-mca/",
+    "siteNow": "lib/data.ts:905 \"Online\"",
+    "verdict": "MATCH"
+  },
+  "careerSupport": [
+    {
+      "claim": "Career paths described by role (full stack developer, mobile app developer, DevOps engineer, systems analyst, AI/ML engineer, technical project manager, software engineer, data scientist, cloud developer, cybersecurity analyst) with hiring industries",
+      "source": "https://dsuonline.com/online-mca/"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11612",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)",
+        "name": "Dayanand Sagar University"
+      },
+      {
+        "sr": "2819",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      }
+    ],
+    "online202627": true,
+    "note": "Not in deb-mca-2026-12-03.csv; found in deb.csv"
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee: DSU publishes its own total INR 1,30,000 (all-in per the semester table). Keep ₹1.3L.",
+    "Specs to remove (not offered; R4, 301 to /universities/dayananda-sagar-university-online/mca): Cybersecurity (cybersecurity), Full Stack Development (full-stack-development), Data Engineering (data-engineering), DevOps (devops), Digital Marketing Technology (digital-marketing-technology), Game Development (game-development), UI/UX Design (ui-ux-design). Cyber Security and Full Stack Development are core subjects, not electives.",
+    "Specs kept as near matches; show the official name in guide text: Artificial Intelligence & Machine Learning -> \"Artificial Intelligence\"; Cloud Computing -> \"Cloud Computing Technologies\"; Blockchain Technology -> \"Blockchain Technologies\"; Business Analytics -> \"Business Data Analytics\"; Data Science and Internet of Things (IoT) match.",
+    "General: DSU requires two specialisations, so a \"General\" MCA is not offered. House rule (feedback_general_spec) keeps General in specs arrays; keep it, but guide copy must not say a general MCA is available.",
+    "Official specs we lack (guide text only, no new URLs): Quantum Computing, Deep Learning, Big Data Analytics, Natural Language Processing, Mobile Application Development, Data Analytics & Visualization, Industrial IoT & Automation, Business Intelligence Technology, Quantum Machine Learning.",
+    "Credits: 84 vs 102 on the same page. Not printed.",
+    "Eligibility: data.ts top-level rule must not reach MCA pages; print the official rule (profile already has it).",
+    "Guide-ready: yes."
+  ]
+}

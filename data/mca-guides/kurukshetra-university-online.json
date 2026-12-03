@@ -1,0 +1,138 @@
+{
+  "id": "kurukshetra-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/kurukshetra-university-online-online-mca-2026-12.md",
+  "officialDomains": [
+    "kukonline.ac.in"
+  ],
+  "sections": {
+    "overview": {
+      "text": "Kurukshetra's online MCA starts with five programming and systems subjects at once: C, Java, data structures, operating systems with Linux, and client-side web technology. Three practicals and a seminar sit alongside them in semester 1. It runs as one MCA with no specialisation, and exams take place online.",
+      "sources": [
+        "https://www.kukonline.ac.in/online-mca"
+      ]
+    },
+    "structure": {
+      "text": "Of the four semesters, only semester 1 has its subjects listed below.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://www.kukonline.ac.in/online-mca"
+        },
+        {
+          "label": "Specialisations",
+          "value": "None",
+          "source": "https://www.kukonline.ac.in/online-mca"
+        }
+      ],
+      "sources": [
+        "https://www.kukonline.ac.in/online-mca"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Operating System & Linux",
+          "Data Structures",
+          "Client Side Web Technology",
+          "Programming in Java",
+          "Computer Fundamentals and Problem Solving Through C",
+          "Practical-1",
+          "Practical-2",
+          "Practical-3",
+          "Seminar"
+        ],
+        "source": "https://www.kukonline.ac.in/online-mca"
+      }
+    ],
+    "learning": {
+      "text": "Lectures come live and recorded through the learning platform.",
+      "items": [
+        {
+          "text": "Live and recorded video lectures through an LMS.",
+          "source": "https://www.kukonline.ac.in/online-mca"
+        },
+        {
+          "text": "Industry masterclasses.",
+          "source": "https://www.kukonline.ac.in/online-mca"
+        },
+        {
+          "text": "Discussion forums, e-books and digital study material.",
+          "source": "https://www.kukonline.ac.in/online-mca"
+        },
+        {
+          "text": "Mentorship from professionals and former students.",
+          "source": "https://www.kukonline.ac.in/online-mca"
+        }
+      ]
+    },
+    "examMode": {
+      "value": "Exams and assessments run online through the LMS",
+      "source": "https://www.kukonline.ac.in/online-mca"
+    },
+    "eligibility": {
+      "text": "Graduation with at least 50% marks, or 47.5% for SC, ST and differently abled candidates.",
+      "source": "https://www.kukonline.ac.in/online-mca",
+      "anyDisciplineAsPrinted": true
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your degree is not in computing or maths. The university's rule names no subject, only 50% marks.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You are fine with exams and assessments held online through the LMS.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You want to write code from semester 1, in C and Java.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a specialisation. Kurukshetra runs one MCA, and every learner follows it.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Semester 1 alone covers C, Java, operating systems with Linux and client-side web technology, which suits development, web and Linux administration roles.",
+      "roles": [
+        "Software developer",
+        "Java developer",
+        "Web developer",
+        "Linux system administrator"
+      ],
+      "support": [
+        {
+          "text": "Resume-building guidance, interview preparation, job portal access, and placement drives where the university offers them.",
+          "source": "https://www.kukonline.ac.in/online-mca"
+        }
+      ],
+      "sources": [
+        "https://www.kukonline.ac.in/online-mca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What marks do I need for the Kurukshetra online MCA?",
+        "a": "Graduation with at least 50% marks, or 47.5% for SC, ST and differently abled candidates.",
+        "source": "https://www.kukonline.ac.in/online-mca"
+      },
+      {
+        "q": "Are the Kurukshetra online MCA exams held online?",
+        "a": "Yes. Exams and assessments run online through the LMS.",
+        "source": "https://www.kukonline.ac.in/online-mca"
+      },
+      {
+        "q": "Does the Kurukshetra online MCA have specialisations?",
+        "a": "No. Every learner follows the same MCA.",
+        "source": "https://www.kukonline.ac.in/online-mca"
+      }
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "id": "vivekananda-global-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/vivekananda-global-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "VGU's online MCA runs for 2 years over four semesters, with two tracks: Artificial Intelligence, and Cloud Technology & Information Security. A summer internship sits in semester 3, and semester 4 is given to a major project. Every semester also includes a trans-disciplinary project.",
+      "sources": [
+        "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+      ]
+    },
+    "structure": {
+      "text": "These details come from the university's Programme Project Report for the online MCA. Semesters 1 and 2 are mostly common, and the two tracks split in semester 3.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "4 years",
+          "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+        },
+        {
+          "label": "Credits",
+          "value": "90",
+          "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+        },
+        {
+          "label": "Internship",
+          "value": "Summer Internship in semester 3, 2 credits",
+          "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Major Project in semester 4, 16 credits: a research project, industrial project, industry internship, or a project at an academic institute or lab of national importance",
+          "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+        },
+        {
+          "label": "Assessment",
+          "value": "Continuous internal assessment 30%, end-term exam 70%",
+          "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+        }
+      ],
+      "sources": [
+        "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Mathematical Foundation for Computer Application",
+          "Fundamental of Computer and Programming in C",
+          "Operating Systems",
+          "Database Management System",
+          "Software Engineering and Project Management",
+          "Virtualization and Cloud Technology",
+          "Web Technology Lab",
+          "Trans-Disciplinary Project"
+        ],
+        "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Object Oriented Programming using Java",
+          "Data Structures and Algorithms Using C",
+          "Computer Networks",
+          "Machine Learning with Python",
+          "Program Elective I",
+          "Linux and Shell Programming",
+          "Trans-Disciplinary Project"
+        ],
+        "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Design & Analysis of Algorithm",
+          "Program Elective II",
+          "Seminar",
+          "Summer Internship",
+          "Trans-Disciplinary Project"
+        ],
+        "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Major Project: Research Project / Industrial Project / Industry Internship / Project in an academic institute or lab of national importance",
+          "Trans-Disciplinary Project"
+        ],
+        "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+      }
+    ],
+    "specialisations": [
+      {
+        "name": "Artificial Intelligence",
+        "specSlug": "artificial-intelligence",
+        "text": "Semester 3 adds Deep Learning, Natural Language Processing and Artificial Intelligence and Intelligent Agents. The elective options include Introduction to Data Science, Data Mining & Warehousing, Big Data Analytics, Pattern Recognition and Blockchain.",
+        "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+      },
+      {
+        "name": "Cloud Technology & Information Security",
+        "specSlug": "cloud-technology-information-security",
+        "text": "Semester 3 adds Storage and Data Center, Cloud Web Services and Cryptography and Network Security. The elective options include Cloud Architectural Patterns, Cyber Crime and IT Law, Cyber Forensics, Ethical Hacking and Security Architecture.",
+        "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+      }
+    ],
+    "examMode": {
+      "value": "Online proctored end-term exams, booked by slot",
+      "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+    },
+    "eligibility": {
+      "text": "Any graduation degree (B.E., B.Tech., B.Sc., B.Com., B.A., B.Voc., BCA or similar), preferably with Mathematics at 10+2 or graduation level, or an AIU-recognised equivalent. Learners with no Mathematics background must complete the university's bridge courses in computer and mathematics subjects. The report prints no minimum percentage.",
+      "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You come from commerce or arts. Maths is preferred, not required, and bridge courses fill the gap.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want both an internship and a major project inside the degree.",
+          "basis": "structure"
+        },
+        {
+          "text": "You want cloud and security together in one track.",
+          "basis": "specialisations"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You would rather write exams in a hall. VGU's end-term exams are proctored online, and you book a slot for each.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The common core covers C, Java, Linux, databases, networks and machine learning, which suits developer and systems roles. After that, the AI track suits machine learning work and the cloud track suits cloud and security jobs.",
+      "roles": [
+        "Software developer",
+        "Machine learning engineer",
+        "Cloud engineer",
+        "Information security analyst",
+        "Linux system administrator"
+      ],
+      "sources": [
+        "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths for the VGU online MCA?",
+        "a": "Maths is preferred, not required. Learners with no Mathematics background must complete the university's bridge courses in computer and mathematics subjects.",
+        "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+      },
+      {
+        "q": "Does the VGU online MCA include an internship?",
+        "a": "Yes. Semester 3 has a Summer Internship, and the semester 4 Major Project can also be done as an industry internship.",
+        "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+      },
+      {
+        "q": "How are exams held in the VGU online MCA?",
+        "a": "Online and proctored. You book a slot for each end-term exam.",
+        "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+      },
+      {
+        "q": "How long can I take to finish the VGU online MCA?",
+        "a": "Up to 4 years. The standard length is 2 years.",
+        "source": "https://vgu.ac.in/assets/documents/resources/mandatory-disclosure/disclosure-ol/PPR%20MCA.pdf"
+      }
+    ]
+  }
+}

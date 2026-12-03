@@ -1,0 +1,71 @@
+{
+  "id": "jaipur-national-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://online.jnujaipur.ac.in/online-mca",
+  "secondaryUrl": "https://www.jnujaipur.ac.in/programmes/online-learning",
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://www.jnujaipur.ac.in/ (headless browser)", "why": "Cloudflare 'Just a moment...' challenge to the headless browser; not bypassed. The online-learning page was read with the toolkit's polite_get (HTTP 200, honest UA, robots allow)" },
+    { "url": "https://www.jnujaipur.ac.in/pdf/jnu-jaipur-admission-brochure-new.pdf", "why": "image-only PDF (campus admissions); no text read" }
+  ],
+  "fee": {
+    "printed": "India: Sem 1 ₹26,600; Sem 2 ₹26,600; Sem 3 ₹26,600; Sem 4 ₹26,600; Total ₹1,06,400",
+    "variants": [
+      "SAARC: $302 per semester, Total $1,209",
+      "African Nations: $378 per semester, Total $1,511",
+      "Other Nations: $453 per semester, Total $1,814"
+    ],
+    "total": 106400,
+    "totalNote": "The university prints its own total ('Total (₹) 106,400'). Copy it exactly.",
+    "source": "https://online.jnujaipur.ac.in/online-mca",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:7434 MCA.fees 'Not published'; content JSON says no confirmed fee",
+    "verdict": "DIFFERS"
+  },
+  "duration": { "value": "2 years (4 semesters)", "max": null, "source": "https://online.jnujaipur.ac.in/online-mca ; https://www.jnujaipur.ac.in/programmes/online-learning", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Bachelor's degree of minimum 3 years from a recognised university in any stream, per UGC norms, with at least 40% marks in the qualifying examination and Mathematics as a subject. Candidates who have not studied Maths at graduation level must complete a Bridge Program.",
+    "mathsRequired": "yes, or Bridge Program",
+    "minPercent": 40,
+    "source": "https://online.jnujaipur.ac.in/online-mca (same text on https://www.jnujaipur.ac.in/programmes/online-learning)",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": { "list": [], "general": true, "note": "Online-learning page prints 'Specialization / Combinations / Electives: NA' for the MCA", "source": "https://www.jnujaipur.ac.in/programmes/online-learning", "accessed": "2026-12-03" },
+  "structure": { "semesters": 4, "credits": null, "project": "Semester 4: Industrial Training (20 credits) and Research Paper Publication (5 credits); semester 3 Summer Training Presentation", "internship": "Semester 4 'Industrial Training' (course category INT)", "source": "https://online.jnujaipur.ac.in/online-mca" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Object Oriented Programming with C++", "Database Management System", "Computer Graphics", "Information and Network Security", "Management Process and Organizational behavior with Environmental Ethics", "Advance Data Structure and Algorithm Analysis", "Generic Elective (one of: Understanding Prescription, Doses and doses forms; Dining etiquettes; Basics of Photography; Crime and society; Industrial Mathematics)", "Object Oriented Programming with C++ an Java Lab", "Database Management System (lab)", "Computer Graphics Lab", "Advance Data Structure and Algorithm Analysis Lab"], "source": "https://online.jnujaipur.ac.in/online-mca", "accessed": "2026-12-03" },
+    { "semester": 2, "subjects": ["Theory of Computation", "Software Engineering", "Web Technology", "Computer Based Optimization Techniques", "Microprocessor & Assembly Language Programming", "E-Commerce and Digital Marketing", "Generic Elective (one of: Introduction to Epidemiology; Basics of Baking; Videography; Sociology of Health; Nanotechnology)", "Software Engineering Lab", "Web Technology Lab", "Microprocessor Lab", "Seminar"], "source": "https://online.jnujaipur.ac.in/online-mca", "accessed": "2026-12-03" },
+    { "semester": 3, "subjects": ["Compiler Design", "Discipline Specific Elective (one of: Advanced Database Concepts; Internet of Things; Android Programming) with its lab", ".NET Framework and ASP.NET", "Introduction to Artificial Intelligence and Machine Learning", "Discipline Specific Elective (one of: Big Data Analytics; Mobile Computing; Cloud Computing; Human Computer Interaction)", "Generic Elective (one of: Public Health Pharmacy; Rajasthan and Punjabi cuisine; Script writing for film; Sociology of Media; Research Methodology)", ".NET Lab", "Artificial Intelligence Lab using Python Lab", "Communication & Soft Skills", "Summer Training Presentation"], "source": "https://online.jnujaipur.ac.in/online-mca", "accessed": "2026-12-03" },
+    { "semester": 4, "subjects": ["Industrial Training", "Research Paper Publication"], "source": "https://online.jnujaipur.ac.in/online-mca", "accessed": "2026-12-03" }
+  ],
+  "curriculumNote": "The page's course table also lists five OMSM-coded M.Sc. Mathematics courses after semester 4 (Calculus of variation, Differential Equations, Real Analysis, C Programming, C Programming Lab). They carry M.Sc. codes and are excluded. Semester grouping follows the course codes (101-110, 201-210, 301-311, 401-402).",
+  "learning": [],
+  "learningNote": "NOT PUBLISHED on the MCA page.",
+  "examMode": { "value": null, "note": "NOT PUBLISHED", "source": "https://online.jnujaipur.ac.in/online-mca", "accessed": "2026-12-03" },
+  "careerSupport": [],
+  "deb": {
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      { "sr": "11486", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "13185", "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "programme": "MASTER OF COMPUTER APPLICATIONS (GENERAL)" },
+      { "sr": "239", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true
+  },
+  "naac": "not checked (page says only 'Recognised & accredited'; our content JSON prints NAAC A+)",
+  "conflictsWithOurSite": [
+    { "field": "fee", "siteNow": "lib/data.ts:7434 'Not published'", "official": "₹1,06,400 total (₹26,600 per semester)", "source": "https://online.jnujaipur.ac.in/online-mca" },
+    { "field": "eligibility", "siteNow": "content JSON FAQ omits the 40% floor and the Bridge Program; lib/data.ts:7424 'Graduation with 50% marks' (top-level, wrong floor)", "official": "any stream, 40%, Maths as a subject or Bridge Program", "source": "https://online.jnujaipur.ac.in/online-mca" },
+    { "field": "examMode", "siteNow": "lib/data.ts:7418 'Online'", "official": "NOT PUBLISHED (decision: drop the line)", "source": "https://online.jnujaipur.ac.in/online-mca" },
+    { "field": "topCompanies/internshipType", "siteNow": "lib/data.ts:7438-7439", "official": "employers NOT PUBLISHED; semester 4 is Industrial Training", "source": "https://online.jnujaipur.ac.in/online-mca" }
+  ],
+  "questions": [],
+  "decisions": [
+    "Fee: print ₹1,06,400 as the university's own total, with ₹26,600 per semester",
+    "Content JSON: replace the 'does not publish a single confirmed fee' flag and the fee FAQ; correct the eligibility FAQ to 40% with Maths or Bridge Program",
+    "Exam mode NOT PUBLISHED: drop 'Online'",
+    "Guide-ready: yes"
+  ]
+}

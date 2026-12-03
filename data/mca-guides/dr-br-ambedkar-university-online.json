@@ -1,0 +1,161 @@
+{
+  "id": "dr-br-ambedkar-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/dr-br-ambedkar-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Dr. Bhimrao Ambedkar University, Agra, runs its online MCA fully online. Its entry rule is broad: any graduate with 45% may apply, and applicants without a maths or computer science background need a year of prior IT exposure instead. Project work appears in three of the four semesters, starting with summer training in semester 2.",
+      "sources": [
+        "https://www.dbrauagracdoe.com/online-mca.html"
+      ]
+    },
+    "structure": {
+      "text": "Five open electives are spread across semesters 2, 3 and 4, and the page does not name them. Each semester from 2 onward has a practical paper.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://www.dbrauagracdoe.com/online-mca.html"
+        },
+        {
+          "label": "Projects",
+          "value": "Project (summer training) in semester 2, mini project in semester 3, project in semester 4",
+          "source": "https://www.dbrauagracdoe.com/online-mca.html"
+        },
+        {
+          "label": "Electives",
+          "value": "Open Electives 1 to 5, not named on the page",
+          "source": "https://www.dbrauagracdoe.com/online-mca.html"
+        }
+      ],
+      "sources": [
+        "https://www.dbrauagracdoe.com/online-mca.html"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Computer Organization and Architecture (COA)",
+          "C Programming and Data Structure",
+          "Human Values, Professional Ethics and Soft Skills",
+          "Software Engineering",
+          "Operating System Concepts",
+          "Discrete Mathematics",
+          "Lab Based on C and Data Structure"
+        ],
+        "source": "https://www.dbrauagracdoe.com/online-mca.html"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Computer Communication Network",
+          "OOPS Concepts",
+          "Artificial Intelligence",
+          "Theory of Computation",
+          "Open Elective-1",
+          "Database Management System (DBMS)",
+          "Project (Summer Training)",
+          "Practical"
+        ],
+        "source": "https://www.dbrauagracdoe.com/online-mca.html"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Computer Graphics & Image Processing",
+          "Open Elective-2",
+          "Open Elective-3",
+          "Data Warehousing & Data Mining",
+          "Design and Analysis of Algorithm",
+          "Optimization Techniques",
+          "Mini Project",
+          "Practical"
+        ],
+        "source": "https://www.dbrauagracdoe.com/online-mca.html"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Soft Computing",
+          "Compiler Design",
+          "Open Elective-4",
+          "Mobile Computing",
+          "Open Elective-5",
+          "Practical",
+          "Project"
+        ],
+        "source": "https://www.dbrauagracdoe.com/online-mca.html"
+      }
+    ],
+    "learning": {
+      "text": "The programme is delivered fully online through an LMS.",
+      "items": [
+        {
+          "text": "Learning mode: 100% online.",
+          "source": "https://www.dbrauagracdoe.com/online-mca.html"
+        },
+        {
+          "text": "LMS access opens after the academic payment is made.",
+          "source": "https://www.dbrauagracdoe.com/online-mca.html"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A graduate from any stream with at least 45% aggregate marks. Candidates without a Mathematics or Computer Science background should have at least one year of prior exposure to relevant IT skills.",
+      "source": "https://www.dbrauagracdoe.com/online-mca.html"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You have 45% in your degree and some IT work experience, but no maths background.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want project work through the degree. It starts with summer training in semester 2, and semester 4 has a project.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You have no maths, no computer science and no IT experience. DBRAU asks for at least one year of IT exposure.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want to know your electives before you enrol. The page lists five open electives without names.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "DBRAU's MCA page names career roles but no placement service. The DBMS and data warehousing papers suit database and analyst work, and the C and OOPS papers suit software roles.",
+      "roles": [
+        "Software engineer",
+        "DevOps engineer",
+        "Data analyst",
+        "Systems analyst",
+        "Database administrator"
+      ],
+      "sources": [
+        "https://www.dbrauagracdoe.com/online-mca.html"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the DBRAU online MCA without maths?",
+        "a": "Yes, if you have at least 45% in any graduation stream. Without a Mathematics or Computer Science background, you need at least one year of prior exposure to IT skills.",
+        "source": "https://www.dbrauagracdoe.com/online-mca.html"
+      },
+      {
+        "q": "Is there an internship in the DBRAU online MCA?",
+        "a": "Semester 2 includes a project done as summer training. A mini project follows in semester 3 and a project in semester 4.",
+        "source": "https://www.dbrauagracdoe.com/online-mca.html"
+      },
+      {
+        "q": "Does the DBRAU online MCA have specialisations?",
+        "a": "No. You take five open electives, which the MCA page does not name.",
+        "source": "https://www.dbrauagracdoe.com/online-mca.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "id": "bharati-vidyapeeth-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/bharati-vidyapeeth-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Bharati Vidyapeeth's online MCA carries 114 credits, two minor projects and a Major Internship Project in semester 4. It offers 12 elective groups of two courses each, including Linux, Dot Net, IoT and data management. A MOOC course runs in each of the first three semesters.",
+      "sources": [
+        "https://bharatividyapeethonline.com/courses/mca/"
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 to 3 each pair core subjects with a lab, a MOOC and an open course. Elective group courses sit in semesters 3 and 4.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "24 months (4 semesters)",
+          "source": "https://bharatividyapeethonline.com/courses/mca/"
+        },
+        {
+          "label": "Credits",
+          "value": "114 (32, 32, 30 and 20 by semester)",
+          "source": "https://bharatividyapeethonline.com/courses/mca/"
+        },
+        {
+          "label": "Courses",
+          "value": "28 courses and 3 projects",
+          "source": "https://bharatividyapeethonline.com/courses/mca/"
+        },
+        {
+          "label": "Projects",
+          "value": "Minor Project 1 in semester 2, Minor Project 2 in semester 3 and a Major Internship Project in semester 4",
+          "source": "https://bharatividyapeethonline.com/courses/mca/"
+        },
+        {
+          "label": "Assessment",
+          "value": "Internal assessment 30% and end-of-semester examination 70%",
+          "source": "https://bharatividyapeethonline.com/courses/mca/"
+        }
+      ],
+      "sources": [
+        "https://bharatividyapeethonline.com/courses/mca/"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Applied Database Management Systems",
+          "Computer Networks",
+          "Java Programming",
+          "Computational Statistics",
+          "Management Concepts and Applications",
+          "Lab on Applied Database Management Systems",
+          "Lab on Java Programming",
+          "MOOCS-I",
+          "Open Course-I: Universal Human Values (UHV) / Cyber Security / Soft Skills"
+        ],
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Object Oriented Software Engineering",
+          "Cloud Computing Concepts",
+          "Data structures using Python",
+          "Data Warehousing and Data Mining",
+          "Web Supporting Technologies",
+          "Lab on Data Structures using Python",
+          "Minor Project 1",
+          "MOOCS-II",
+          "Open Course-II: Foreign Language / Digital Technology / Human Psychology at Workplace"
+        ],
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Software Design Patterns",
+          "Artificial Intelligence",
+          "Information Security",
+          "EL-GRP-1 (A)",
+          "EL-GRP-2 (A)",
+          "Lab on Software Testing",
+          "Minor Project 2",
+          "MOOCS-III",
+          "Open Course-III: Social Change in Technology / Water Management / Economics for IT Industry"
+        ],
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Seminar on Recent Trends in IT",
+          "EL-GRP-1 (B)",
+          "EL-GRP-2 (B)",
+          "Major Internship Project"
+        ],
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      }
+    ],
+    "learning": {
+      "text": "Lectures sit on the LMS and come in both live and self-paced forms.",
+      "items": [
+        {
+          "text": "LMS lectures by academicians and industry experts.",
+          "source": "https://bharatividyapeethonline.com/courses/mca/"
+        },
+        {
+          "text": "Synchronous and asynchronous lectures.",
+          "source": "https://bharatividyapeethonline.com/courses/mca/"
+        },
+        {
+          "text": "Discussion forums, hands-on practicals and assignments.",
+          "source": "https://bharatividyapeethonline.com/courses/mca/"
+        },
+        {
+          "text": "One MOOC course in each of semesters 1 to 3.",
+          "source": "https://bharatividyapeethonline.com/courses/mca/"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Cloud Computing",
+        "specSlug": "cloud-computing",
+        "text": "Two courses: Virtualization and AWS.",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "text": "Two courses: Statistical Programming in R and Introduction to Data Science.",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "name": "Linux",
+        "specSlug": "linux",
+        "text": "Two courses: Linux Desktop Environment, Shell Programming and System Administration, then Linux Internals and Network Administration.",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "name": "Open-Source Technologies",
+        "specSlug": "open-source-technologies",
+        "text": "Two courses: Perl Scripting and Ruby.",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "name": "Mobile Computing",
+        "specSlug": "mobile-computing",
+        "text": "Two courses: Java Script and Android.",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "name": "Dot Net Technologies",
+        "specSlug": "dot-net-technologies",
+        "text": "Two courses: C# Programming and Applications, and ASP Dot Net with MVC.",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "name": "Net Centric Technologies",
+        "specSlug": "net-centric-technologies",
+        "text": "Two courses: HTML 5 and AJAX Programming.",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "name": "Information Systems",
+        "specSlug": "information-systems",
+        "text": "Two courses: Recommender System and Knowledge Management.",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "name": "Big Data",
+        "specSlug": "big-data",
+        "text": "Two courses: Introduction to Big Data, and Business Intelligence Tools With Hadoop.",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "name": "IOT",
+        "specSlug": "iot",
+        "text": "Two courses: IoT architecture, sensors and fundamentals with a hands-on lab, then sensing and actuator devices with a smart city use case.",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "name": "Cyber Security",
+        "specSlug": "cyber-security",
+        "text": "Two courses: Introduction to Information Security, and Information Security Threats and Mitigation Strategies.",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "name": "Data Management",
+        "specSlug": "data-management",
+        "text": "Two courses: Data Management Environment, and Industrial Data Management and Security.",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      }
+    ],
+    "eligibility": {
+      "text": "A bachelor's degree (10+2+3) from a recognised university: BCA, computer science, engineering or equivalent; B.Sc, B.Com or B.A with additional bridge courses; or any degree, preferably with mathematics at 10+2 or graduation level. You need at least 50% aggregate at graduation (45% for SC/ST). A bridge course is compulsory without a maths background, and a computer bridge course is compulsory without an IT background. Final-year students may apply provisionally, and admission is on merit in the Bharati Vidyapeeth All India Entrance Test.",
+      "source": "https://bharatividyapeethonline.com/courses/mca/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You hold a B.Sc, B.Com or B.A and are ready to take bridge courses.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want a narrow technical elective, such as Linux, Dot Net or IoT, rather than a broad track.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You want project work spread over the programme, starting in semester 2.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want admission without an entrance test. Bharati Vidyapeeth admits on merit in its All India Entrance Test.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "Your graduation aggregate is under 50%, or under 45% for SC/ST candidates.",
+          "basis": "eligibility"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The university offers placement assistance and says its distance education centre does not itself place students. Java, Python, cloud computing and information security papers suit developer, cloud and security work.",
+      "roles": [
+        "Software developer",
+        "Database administrator",
+        "Cloud engineer",
+        "Systems administrator",
+        "Information security analyst"
+      ],
+      "support": [
+        {
+          "text": "Career counselling and career guidance.",
+          "source": "https://bharatividyapeethonline.com/placement-2/"
+        },
+        {
+          "text": "Placement training and grooming sessions on resume writing and interview preparation.",
+          "source": "https://bharatividyapeethonline.com/placement-2/"
+        },
+        {
+          "text": "Online mock tests, mock online interviews and virtual placement drives that cost nothing to join.",
+          "source": "https://bharatividyapeethonline.com/placement-2/"
+        },
+        {
+          "text": "Personality and soft-skill development.",
+          "source": "https://bharatividyapeethonline.com/placement-2/"
+        }
+      ],
+      "sources": [
+        "https://bharatividyapeethonline.com/placement-2/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the Bharati Vidyapeeth online MCA without maths?",
+        "a": "Yes, with a compulsory bridge course. Without an IT background you also take a computer bridge course.",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "q": "Is there an entrance test for the Bharati Vidyapeeth online MCA?",
+        "a": "Yes. Admission is on merit in the Bharati Vidyapeeth All India Entrance Test.",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "q": "How do the electives work in the Bharati Vidyapeeth online MCA?",
+        "a": "The university lists 12 elective groups of two courses each. Two elective slots appear in semester 3 as part A and again in semester 4 as part B.",
+        "source": "https://bharatividyapeethonline.com/courses/mca/"
+      },
+      {
+        "q": "Does Bharati Vidyapeeth place online MCA students?",
+        "a": "The university says its distance education centre does not provide placement. It offers assistance instead, such as placement training, mock interviews and virtual placement drives.",
+        "source": "https://bharatividyapeethonline.com/placement-2/"
+      }
+    ]
+  }
+}

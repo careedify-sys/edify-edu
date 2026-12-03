@@ -1,0 +1,145 @@
+{
+  "id": "sri-siddhartha-academy-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/sri-siddhartha-academy-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Sri Siddhartha Academy of Higher Education in Tumakuru gives its online MCA four professional elective slots in semesters 2 and 3. The options include machine learning, big data, deep learning, C#, R and DevOps. Semester 4 pairs an industry internship with a 15-credit project.",
+      "sources": [
+        "https://www.ssaheonline.com/mca.html"
+      ]
+    },
+    "structure": {
+      "text": "Semester 1 covers databases, data structures, web programming and Unix, along with research methodology. Semester 3 adds mobile applications, IoT and cyber security, plus a technical seminar.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://www.ssaheonline.com/mca.html"
+        },
+        {
+          "label": "Electives",
+          "value": "Professional Electives I to IV, four options each, in semesters 2 and 3",
+          "source": "https://www.ssaheonline.com/mca.html"
+        },
+        {
+          "label": "Semester 4",
+          "value": "Industry internship (2 credits) and project work (15 credits)",
+          "source": "https://www.ssaheonline.com/mca.html"
+        }
+      ],
+      "sources": [
+        "https://www.ssaheonline.com/mca.html"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Database Management System",
+          "Data Structures and Algorithms",
+          "Advanced Web Programming",
+          "Mathematical Foundation for Computer Applications",
+          "Unix and Shell Programming",
+          "Research Methodology and IPR"
+        ],
+        "source": "https://www.ssaheonline.com/mca.html"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Advanced Java Programming",
+          "Data Analytics using Python",
+          "Computer Networks",
+          "Software Engineering",
+          "Professional Elective - I: Artificial Intelligence / Soft Computing / Augmented Reality & Virtual Reality / Digital Marketing",
+          "Professional Elective - II: Machine Learning / Big Data / Cloud Computing / Software Testing"
+        ],
+        "source": "https://www.ssaheonline.com/mca.html"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Mobile Applications",
+          "Internet of Things",
+          "Cyber Security",
+          "Professional Elective - III: Deep Learning / Natural Language Processing / Enterprise Resource planning / Block Chain Technology",
+          "Professional Elective - IV: Object Oriented Programming using C# / Object Oriented Modeling and Design / R Programming / DevOps",
+          "Technical Seminar - I"
+        ],
+        "source": "https://www.ssaheonline.com/mca.html"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Professional Communication and Ethics",
+          "Societal Activity",
+          "Industry Internship",
+          "Project Work"
+        ],
+        "source": "https://www.ssaheonline.com/mca.html"
+      }
+    ],
+    "learning": {
+      "text": "The MCA is taught fully online.",
+      "items": [
+        {
+          "text": "100% online learning with complete flexibility.",
+          "source": "https://www.ssaheonline.com/mca.html"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A recognised BCA or a bachelor's degree in Computer Science Engineering or equivalent, or a B.Sc., B.Com or B.A. with Mathematics at 10+2 or graduation level, with bridge courses as per university norms. You need at least 50% aggregate in all years of the degree, or 45% for SC, ST and Category I candidates.",
+      "source": "https://www.ssaheonline.com/mca.html"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want an internship inside the degree. Semester 4 includes an industry internship.",
+          "basis": "structure"
+        },
+        {
+          "text": "You want wide elective choice. Each of the four elective slots offers four options.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You did not study Mathematics at 10+2 or in your degree and do not hold a BCA or computer science degree.",
+          "basis": "eligibility"
+        }
+      ]
+    },
+    "careers": {
+      "text": "SSAHE gives career roles for the MCA, not a placement service. Data analytics using Python in semester 2 and cyber security in semester 3 suit analyst and systems work, and cloud computing is one elective option.",
+      "roles": [
+        "Software developer",
+        "Database administrator",
+        "Systems analyst",
+        "Data analyst",
+        "Cloud engineer"
+      ],
+      "sources": [
+        "https://www.ssaheonline.com/mca.html"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can a B.Com graduate join the SSAHE online MCA?",
+        "a": "Yes, with Mathematics at 10+2 or graduation level and bridge courses as per university norms. You need at least 50% aggregate in all years, or 45% for SC, ST and Category I candidates.",
+        "source": "https://www.ssaheonline.com/mca.html"
+      },
+      {
+        "q": "Is there an internship in the SSAHE online MCA?",
+        "a": "Yes. Semester 4 has an industry internship worth 2 credits, alongside project work worth 15 credits.",
+        "source": "https://www.ssaheonline.com/mca.html"
+      },
+      {
+        "q": "What electives does the SSAHE online MCA offer?",
+        "a": "Four professional elective slots in semesters 2 and 3, each with four options, including machine learning, cloud computing, deep learning, blockchain and DevOps.",
+        "source": "https://www.ssaheonline.com/mca.html"
+      }
+    ]
+  }
+}

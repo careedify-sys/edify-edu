@@ -1,0 +1,233 @@
+{
+  "id": "manav-rachna-online",
+  "name": "Manav Rachna International Institute of Research and Studies (MRIIRS)",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "chunk": "m03",
+  "pageUrl": "https://manavrachnaonline.com/online-mca/",
+  "brochureUrl": "https://manavrachnaonline.com/wp-content/uploads/2026/04/Online-MCA-Brochure_JULY-2026-2027.pdf",
+  "sourcesRead": "https://manavrachnaonline.com/online-mca/ (plain GET, robots allows), the July 2026-27 MCA brochure https://manavrachnaonline.com/wp-content/uploads/2026/04/Online-MCA-Brochure_JULY-2026-2027.pdf, the scheme \"CDOE MCA SCHEME (JULY 2026 ONWARDS)\" https://manavrachnaonline.com/filedocs/MCA/CDOE_MCASYLLABUS2026.pdf, and the spec page https://manavrachnaonline.com/online-mca/mca-in-cloud-computing-and-internet-of-things/",
+  "fee": {
+    "printed": "Pay Lumpsum Fee (One Time Payment) ₹1,20,000 /-; brochure labels it Total Fee",
+    "variants": [
+      "Per Semester ₹35,000",
+      "Per Year ₹65,000",
+      "EMI: 24 months ₹5,000; 18 months ₹6,667; 12 months ₹10,000 (brochure)",
+      "International: $500 per semester, $1,000 per year, $1,900 lump sum (page)"
+    ],
+    "source": "https://manavrachnaonline.com/online-mca/",
+    "verdict": "DIFFERS",
+    "note": "MAJOR: note only, no change",
+    "siteNow": "lib/data.ts:3294 fees \"₹1.1L\"",
+    "accessed": "2026-12-03"
+  },
+  "duration": {
+    "value": "2 years (4 semesters); minimum 80 credits",
+    "max": null,
+    "source": "https://manavrachnaonline.com/online-mca/ ; https://manavrachnaonline.com/filedocs/MCA/CDOE_MCASYLLABUS2026.pdf",
+    "accessed": "2026-12-03"
+  },
+  "eligibility": {
+    "value": "Passed BCA / Bachelor Degree in Computer Science Engineering or equivalent; or passed B.Sc. / B.Com. / B.A. with Mathematics at 10+2 level or at graduation level (with additional bridge courses as per university norms). International students need an AIU equivalence certificate.",
+    "mathsRequired": true,
+    "minPercent": null,
+    "source": "https://manavrachnaonline.com/online-mca/",
+    "siteNow": "lib/data.ts:3274 top-level; profile :307 matches page",
+    "verdict": "DIFFERS",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": [
+      "General",
+      "Artificial Intelligence & Data Science",
+      "Cyber Security & Block Chain",
+      "Full Stack Development & DevOps",
+      "Cloud Computing & Internet of Things"
+    ],
+    "general": true,
+    "source": "https://manavrachnaonline.com/wp-content/uploads/2026/04/Online-MCA-Brochure_JULY-2026-2027.pdf ; https://manavrachnaonline.com/online-mca/mca-in-cloud-computing-and-internet-of-things/",
+    "siteNow": "lib/data.ts:3293 (same five)",
+    "verdict": "MATCH",
+    "note": "Cloud Computing & IoT is absent from the brochure list but has its own live official page",
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": "minimum 80 (64 compulsory + 16 elective with Major Project, or 60 + 20 with the semester option)",
+    "project": "Sem 4 Project, or Internship II (20-22 week industrial training)",
+    "internship": "Sem 3 Internship I",
+    "source": "https://manavrachnaonline.com/filedocs/MCA/CDOE_MCASYLLABUS2026.pdf",
+    "accessed": "2026-12-03"
+  },
+  "curriculum": [],
+  "curriculumConflict": {
+    "pageAndBrochure": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Research Innovation Catalyst-I",
+          "Linear Algebra & Statistical Techniques",
+          "Data Structures",
+          "Object oriented programming in Java",
+          "Python Programming",
+          "Data Structures Lab",
+          "Object oriented programming in Java Lab",
+          "Python Programming Lab",
+          "Placement Competency Enhancement-I",
+          "Fundamentals of Computer Programming",
+          "Elements of Mathematics"
+        ]
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Research Innovation Catalyst-II",
+          "Data Communications",
+          "Analysis & Design of Algorithm",
+          "Introduction to Artificial Intelligence",
+          "Vocational Training/ Project",
+          "R Programming Lab",
+          "Android Application Development Lab",
+          "Placement Competency Enhancement-II"
+        ]
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Research Innovation Catalyst-III",
+          "Data Mining and warehousing",
+          "Software Engineering & Testing",
+          "Operations Research",
+          "Big Data Analytics"
+        ]
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Introduction to .NET",
+          "Advanced Java",
+          "Introduction to .NET Lab",
+          "Advanced Java Lab"
+        ]
+      }
+    ],
+    "schemeJuly2026": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Mathematics for Computing",
+          "Data Structures & Algorithms",
+          "Advanced Operating Systems",
+          "Advanced DBMS",
+          "Python Programming for Intelligent Systems",
+          "Research Innovation Catalyst-I",
+          "Placement Competency Enhancement-I",
+          "Audit (no maths/programming background only): Fundamentals of Computer Systems; Elements of Mathematics",
+          "Domain Elective I; Generic Elective II"
+        ]
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Design & Analysis of Algorithms",
+          "Object-Oriented Programming using Java",
+          "Advanced Computer Networks",
+          "Artificial Intelligence",
+          "Full Stack Development",
+          "Research Innovation Catalyst-II",
+          "Placement Competency-II",
+          "Domain Elective III; Elective IV (Global Certification-I) or V"
+        ],
+        "caution": "table garbled in text extraction"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Applied Machine Learning",
+          "Data Engineering & Data Warehousing",
+          "Software Engineering and Agile Practices",
+          "Cloud Computing Technologies",
+          "Innovation, Startup & IPR",
+          "Internship I",
+          "Domain Elective VI; Elective VII (Global Certification-II) or VIII"
+        ]
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Cloud Native Application Development",
+          "DevOps & MLOps",
+          "Large Language Models",
+          "Project",
+          "OR Internship II: 20-22 Week Industrial Training"
+        ]
+      }
+    ],
+    "decision": "R8: two official versions conflict; print no semester lists"
+  },
+  "learning": [
+    "Live lectures on Saturday and Sunday",
+    "Live and recorded lectures",
+    "24/7 LMS access",
+    "Microsoft is the knowledge partner; Microsoft certification and cloud subscription",
+    "Certificate programmes bundled with the MCA: Data Intelligence, Cyber Security"
+  ],
+  "examMode": {
+    "value": "Online Technology Enabled Proctored format; 30% internal (assignments), 70% end-term",
+    "source": "https://manavrachnaonline.com/online-mca/",
+    "accessed": "2026-12-03"
+  },
+  "careerSupport": [
+    "Online mock interview sessions",
+    "Aptitude training through live classes",
+    "Resume building inputs",
+    "Help finding training and internship opportunities"
+  ],
+  "deb": {
+    "register": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      {
+        "srNo": "12370",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "3563",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "8234",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      },
+      {
+        "srNo": "6579",
+        "year": "2023-24",
+        "session": "",
+        "mode": "Online (Entitled)"
+      },
+      {
+        "srNo": "7499",
+        "year": "2021-22",
+        "session": "",
+        "mode": "Online (Recognised)"
+      }
+    ],
+    "online2026_27": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (MAJOR): note only for FIX-LOG. Portal prints ₹1,20,000 lump sum (also ₹35,000 a semester, ₹65,000 a year); we show ₹1.1L. No change.",
+    "Eligibility: MCA pages print the page's Indian-student rule (BCA/CSE or equivalent, or B.Sc./B.Com./B.A. with maths at 10+2 or graduation plus bridge courses). The FAQ's generic \"Bachelor's degree\" line is less specific, not contradictory.",
+    "Specs: keep all five. General is in the brochure. Cloud Computing & IoT has a live official programme page, which is positive evidence; the 3-count is an omission, not a denial.",
+    "Curriculum: two official versions conflict, so no semester lists are printed (R8). The guide may print the 80-credit minimum and the Sem 4 project-or-internship choice (scheme only, no conflict).",
+    "Exam mode \"Online\" is sourced; keep.",
+    "R5 template lines hidden on MCA pages.",
+    "Guide-ready: yes, without semester subject lists."
+  ]
+}

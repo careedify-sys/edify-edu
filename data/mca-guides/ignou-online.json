@@ -1,0 +1,188 @@
+{
+  "id": "ignou-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/ignou-online-online-mca-2026-12.md",
+  "officialDomains": [
+    "ignouiop.samarth.edu.in"
+  ],
+  "sections": {
+    "overview": {
+      "text": "IGNOU's online MCA carries the code MCAOL and runs in online mode only, separate from its distance MCA. The maths rule is strict: without Mathematics at 10+2 or graduation you are not eligible. Non-computing graduates who do have maths join with two bridge courses, in C and Python programming and in data structures and algorithms.",
+      "sources": [
+        "https://www.ignou.ac.in/schools/programme/MCAOL",
+        "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670"
+      ]
+    },
+    "structure": {
+      "text": "Semester 3 mixes AI, data science and cloud with a paper on accountancy and financial management. Semester 4 has two papers and the 12-credit project. Course codes below are IGNOU's own.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "24 months, 4 semesters",
+          "source": "https://www.ignou.ac.in/schools/programme/MCAOL"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "48 months",
+          "source": "https://www.ignou.ac.in/schools/programme/MCAOL"
+        },
+        {
+          "label": "Credits",
+          "value": "80 credits across 22 courses",
+          "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/MCAOL-July-2024.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "MCSP-232 Project in semester 4, 12 credits",
+          "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/MCAOL-July-2024.pdf"
+        },
+        {
+          "label": "Assessment",
+          "value": "Assignments 30% (viva-voce compulsory) and term-end examination 70%",
+          "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/MCAOL-July-2024.pdf"
+        }
+      ],
+      "sources": [
+        "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/MCAOL-July-2024.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "MCS-211 Design and Analysis of Algorithms",
+          "MCS-212 Discrete Mathematics",
+          "MCS-213 Software Engineering",
+          "MCS-214 Professional Skills and Ethics",
+          "MCS-215 Security and Cyber Laws",
+          "MCSL-216 DAA and Web Design Lab",
+          "MCSL-217 Software Engineering Lab"
+        ],
+        "source": "https://www.ignou.ac.in/schools/programme/MCAOL"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "MCS-218 Data Communication and Computer Networks",
+          "MCS-219 Object Oriented Analysis and Design",
+          "MCS-220 Web Technologies",
+          "MCS-221 Data Warehousing and Data Mining",
+          "MCSL-222 OOAD and Web Technologies Lab",
+          "MCSL-223 Computer Network and Data Mining Lab"
+        ],
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "MCS-224 Artificial Intelligence and Machine Learning",
+          "MCS-225 Accountancy and Financial Management",
+          "MCS-226 Data Science and Big Data",
+          "MCS-227 Cloud Computing and IoT",
+          "MCSL-228 AI and Machine Learning Lab",
+          "MCSL-229 Cloud and Data Science Lab"
+        ],
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "MCS-230 Digital Image Processing and Computer Vision",
+          "MCS-231 Mobile Computing",
+          "MCSP-232 Project"
+        ],
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670"
+      }
+    ],
+    "learning": {
+      "text": "MCAOL is taught through online counselling, both theory and practical.",
+      "items": [
+        {
+          "text": "MCAOL is delivered in online mode only.",
+          "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670"
+        },
+        {
+          "text": "Online theory counselling, with recorded video of the counselling sessions.",
+          "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/MCAOL-July-2024.pdf"
+        },
+        {
+          "text": "Online practical counselling sessions are compulsory.",
+          "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/MCAOL-July-2024.pdf"
+        },
+        {
+          "text": "Medium of instruction is English.",
+          "source": "https://www.ignou.ac.in/schools/programme/MCAOL"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Computer Applications",
+        "specSlug": "computer-applications",
+        "text": "IGNOU's admission portal lists Computer Applications as the specialisation, which is the MCA itself. There are no other tracks.",
+        "source": "https://ignouiop.samarth.edu.in/index.php/site/programme-detail?id=b26308ec9b66530c44665ba28494b6ccd636c063cb7a42ce648141a5d768d3d51670"
+      }
+    ],
+    "eligibility": {
+      "text": "A BCA or a bachelor's degree in Computer Science Engineering or equivalent. Or a B.Sc., B.Com. or B.A. with Mathematics at 10+2 or graduation level, plus bridge courses MCS-201 (Programming in C and Python) and MCS-208 (Data Structures and Algorithms). Students without Mathematics at 10+2 or graduation are not eligible.",
+      "source": "https://www.ignou.ac.in/schools/programme/MCAOL"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You hold a B.Com or B.A. and studied Mathematics at 10+2. IGNOU admits you with two bridge courses.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You need time. IGNOU allows up to 48 months to finish.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You did not study Mathematics at 10+2 or in your degree. IGNOU will not admit you.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want a specialisation track such as data science or cyber security. IGNOU's MCAOL has none.",
+          "basis": "specialisations"
+        }
+      ]
+    },
+    "careers": {
+      "text": "IGNOU's MCAOL page lists career options by role and does not describe a placement service. Its papers on networks, data warehousing, and security and cyber laws suit administrator and security roles as well as programming.",
+      "roles": [
+        "Software developer",
+        "Programmer analyst",
+        "Database administrator",
+        "Network administrator",
+        "Cybersecurity analyst"
+      ],
+      "sources": [
+        "https://www.ignou.ac.in/schools/programme/MCAOL"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join IGNOU's online MCA without Mathematics?",
+        "a": "No. IGNOU states that students without Mathematics at 10+2 or graduation level are not eligible.",
+        "source": "https://www.ignou.ac.in/schools/programme/MCAOL"
+      },
+      {
+        "q": "Which bridge courses does IGNOU's online MCA need?",
+        "a": "B.Sc., B.Com. and B.A. graduates with Mathematics take MCS-201 (Programming in C and Python) and MCS-208 (Data Structures and Algorithms).",
+        "source": "https://www.ignou.ac.in/schools/programme/MCAOL"
+      },
+      {
+        "q": "How long do I get to complete IGNOU's online MCA?",
+        "a": "The minimum is 24 months and the maximum is 48 months.",
+        "source": "https://www.ignou.ac.in/schools/programme/MCAOL"
+      },
+      {
+        "q": "How is IGNOU's online MCA assessed?",
+        "a": "Assignments count for 30%, with a compulsory viva-voce, and the term-end examination counts for 70%. The programme guide does not state whether the term-end exam is online.",
+        "source": "https://www.ignou.ac.in/viewFile/SOCIS/programmeguide/MCAOL-July-2024.pdf"
+      }
+    ]
+  }
+}

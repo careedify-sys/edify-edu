@@ -1,0 +1,181 @@
+{
+  "id": "dr-babasaheb-ambedkar-open-university-online",
+  "name": "Dr. Babasaheb Ambedkar Open University (BAOU) Online",
+  "checkedOn": "2026-12-03",
+  "checker": "fact-checker (MCA chunk m01)",
+  "major": false,
+  "pageUrl": "https://baouonline.edu.in/index.php/mca",
+  "brochureUrl": null,
+  "blocked": [],
+  "siteRecord": "lib/data.ts:3699-3792 (MCA block :3745-3754; examMode :3716; eligibility :3723); data/university-profiles/dr-babasaheb-ambedkar-open-university-online.json:38 programmes.MCA. No hub content JSON.",
+  "fee": {
+    "printed": "₹ 12500/- Per Semester",
+    "variants": [
+      "Registration fee (one-time application processing) ₹1,000",
+      "Exam fee ₹100 per course/subject",
+      "Dissertation/Project fee ₹1,500 per dissertation/project",
+      "International (non-SAARC) $1,000 per semester"
+    ],
+    "source": "https://baouonline.edu.in/index.php/fees-structure",
+    "siteNow": "lib/data.ts:3747 \"₹50K\"",
+    "verdict": "DIFFERS",
+    "note": "Per-semester; never label as total"
+  },
+  "duration": {
+    "value": "4 semesters",
+    "max": null,
+    "source": "https://baouonline.edu.in/index.php/mca"
+  },
+  "eligibility": {
+    "value": "Passed BCA / B.Sc. (Computer Science) / B.Sc. (IT) / B.E. (CSE) / B.Tech. (CSE) / B.E. (IT) / B.Tech. (IT) or equivalent; or any graduation (e.g. B.E./B.Tech./B.Sc./B.Com./B.A./B.Voc.) preferably with Mathematics at 10+2 or graduation level; at least 50% (45% reserved); no Mathematics background means a compulsory bridge course",
+    "mathsRequired": "preferred; bridge course if absent",
+    "minPercent": 50,
+    "relaxation": "45% reserved category",
+    "source": "https://baouonline.edu.in/index.php/mca",
+    "siteNow": "lib/data.ts:3723 \"Graduation with 50% marks from recognized university\"",
+    "verdict": "DIFFERS"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://baouonline.edu.in/index.php/mca",
+    "siteNow": [
+      "General"
+    ],
+    "remove": [],
+    "officialMissing": []
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "semesterCredits": {
+      "1": "6 courses x 4",
+      "2": "6 courses x 4",
+      "3": "6 courses x 4",
+      "4": 24
+    },
+    "project": "Sem 4 Internship cum Industrial Project MCAOL-401, 24 credits",
+    "internship": "Sem 4 Internship cum Industrial Project",
+    "source": "https://baouonline.edu.in/index.php/mca"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "MCAOL-101 Data Structure and Algorithms (4)",
+        "MCAOL-102 Relational Database Management System (4)",
+        "MCAOL-103 Web Development Technologies (4)",
+        "MCAOL-104 Operating Systems (4)",
+        "MCAOL-105 Software Engineering and Software Project Management (4)",
+        "MCAOL-106 Programming Skills - I (4)"
+      ],
+      "note": "credits in brackets",
+      "source": "https://baouonline.edu.in/index.php/mca",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "MCAOL-201 Object Oriented Concepts and Programming (4)",
+        "MCAOL-202 Web Application Development using PHP (4)",
+        "MCAOL-203 Web Development Technologies with ASP.Net (4)",
+        "MCAOL-204 Computer Networking (4)",
+        "Elective-I (4), one of: Cloud Infrastructure and Services / Data Analytics using \"R\" / Big Data / Mobile Operating Systems / Applications and Network Security",
+        "MCAOL-206 Programming Skills - II (4)"
+      ],
+      "note": "credits in brackets",
+      "source": "https://baouonline.edu.in/index.php/mca",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "MCAOL-301 Object Oriented Unified Modeling (4)",
+        "MCAOL-302 Problem Solving using Python (4)",
+        "MCAOL-303 Cross Platform Mobile Application Development (4)",
+        "MCAOL-304 Internet Programming with Java (4)",
+        "Elective-II (4), one of: Principles of Cyber Security / Artificial Intelligence and Machine Learning / Components and Applications of Internet of Things / Digital Records and Cyber Forensics / Intellectual Property Rights in Cyberspace",
+        "MCAOL-306 Programming Skills - III (4)"
+      ],
+      "note": "credits in brackets",
+      "source": "https://baouonline.edu.in/index.php/mca",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "MCAOL-401 Internship cum Industrial Project (24)"
+      ],
+      "note": "credits in brackets",
+      "source": "https://baouonline.edu.in/index.php/mca",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Self-learning material (SLM) and syllabus published per subject",
+      "source": "https://baouonline.edu.in/index.php/mca"
+    },
+    {
+      "claim": "Recorded video lectures per subject (Swadhyay TV links; some marked Coming Soon)",
+      "source": "https://baouonline.edu.in/index.php/mca"
+    },
+    {
+      "claim": "Online counselling sessions on a published schedule",
+      "source": "https://baouonline.edu.in/index.php/mca"
+    },
+    {
+      "claim": "Instructors reachable through discussion groups, bulletin boards, chat rooms, email or telephone",
+      "source": "https://baouonline.edu.in/index.php/faqs"
+    }
+  ],
+  "examMode": {
+    "value": "NOT PUBLISHED (decision: drop the line). Evaluation: continuous evaluation 30% through assignments; term-end evaluation 70%",
+    "source": "https://baouonline.edu.in/index.php/mca",
+    "searched": [
+      "https://baouonline.edu.in/index.php/mca",
+      "https://baouonline.edu.in/index.php/faqs",
+      "https://baouonline.edu.in/index.php/fees-structure"
+    ],
+    "siteNow": "lib/data.ts:3716 \"Online\"",
+    "verdict": "NOT PUBLISHED"
+  },
+  "careerSupport": [],
+  "deb": {
+    "rows": [
+      {
+        "sr": "12323",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "12681",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Open and Distance Learning (ODL)"
+      },
+      {
+        "sr": "2203",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "2430",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Open and Distance Learning (ODL)"
+      }
+    ],
+    "online202627": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (small university): print Rs 12,500 per semester as per-semester, never a total. Replace ₹50K, which is 4 x 12,500 that we worked out (R2, never sum). Same fix as BAOU BCA.",
+    "Exam mode: not published. Drop \"Online\"; print the neutral exam line (R1). The 30/70 weighting may be printed.",
+    "Duration: print 4 semesters; \"2 years\" is the plain reading of 4 semesters and matches the DEB PG listing, keep \"2 Yrs\".",
+    "Internship: print \"Internship cum Industrial Project (Semester 4)\" as stated; drop \"virtual internship\".",
+    "Guide-ready: yes."
+  ]
+}

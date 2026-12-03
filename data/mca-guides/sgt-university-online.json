@@ -1,0 +1,242 @@
+{
+  "id": "sgt-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/sgt-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "SGT University's online MCA runs for 2 years over four semesters, and the university calls this its first online MCA batch. You pick one of four specialisations in semester 2: AI and machine learning, data science, cyber security or blockchain. Every learner also studies generative AI, full stack development and mobile app development in the core.",
+      "sources": [
+        "https://sgtonline.in/mca",
+        "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"
+      ]
+    },
+    "structure": {
+      "text": "Semester 1 is common to everyone. From semester 2 to 4 you add four specialisation courses (DSE I to IV) alongside the shared core.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://sgtonline.in/mca"
+        },
+        {
+          "label": "Credits",
+          "value": "96 in total",
+          "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"
+        },
+        {
+          "label": "Internship and project",
+          "value": "Internship in semester 3, Project in semester 4",
+          "source": "https://sgtonline.in/mca"
+        },
+        {
+          "label": "Assessment",
+          "value": "Each course is marked out of 100: 30 formative and 70 summative",
+          "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"
+        },
+        {
+          "label": "Bridge course",
+          "value": "Programming in C in semester 1, only for learners from a non-computer background",
+          "source": "https://sgtonline.in/mca"
+        }
+      ],
+      "sources": [
+        "https://sgtonline.in/mca",
+        "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Operating System",
+          "Python Programming",
+          "Advanced Database Management System",
+          "Fundamentals of Artificial Intelligence and Machine Learning",
+          "Mathematical & Statistical Foundations",
+          "Operating System Lab",
+          "Python Programming Lab",
+          "Advanced Database Management System Lab",
+          "Fundamentals of Artificial Intelligence and Machine Learning Lab",
+          "Professional Communication",
+          "Bridge Course (Only for Non-Computer Background), Programming in C"
+        ],
+        "source": "https://sgtonline.in/mca"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Cloud Computing",
+          "Advanced Data Structures",
+          "Object-Oriented Programming with Java",
+          "Software Engineering and Project Management",
+          "Data Warehousing and Data Mining",
+          "Cloud Computing Lab",
+          "Advanced Data Structures Lab",
+          "Object-Oriented Programming with Java Lab",
+          "Data Warehousing and Data Mining Lab",
+          "As per specialization DSE-I",
+          "As per specialization DSE-I Lab",
+          "Critical Reasoning And Systems Thinking"
+        ],
+        "source": "https://sgtonline.in/mca"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Full Stack Development",
+          "Design and Analysis of Algorithms",
+          "Distributive Systems",
+          "Generative AI",
+          "Full Stack Development Lab",
+          "Design and Analysis of Algorithms Lab",
+          "Distributive Systems Lab",
+          "As per specialization DSE-II",
+          "As per specialization DSE-II Lab",
+          "Internship"
+        ],
+        "source": "https://sgtonline.in/mca"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Mobile Application Development",
+          "Research Methodology and Academic Writing",
+          "Mobile Application Development Lab",
+          "As per specialization DSE-III",
+          "As per specialization DSE-IV",
+          "As per specialization DSE-III Lab",
+          "As per specialization DSE-IV Lab",
+          "Project"
+        ],
+        "source": "https://sgtonline.in/mca"
+      }
+    ],
+    "learning": {
+      "text": "Classes mix live sessions and recorded content, with the live classes at weekends.",
+      "items": [
+        {
+          "text": "Weekend live classes, plus access to a virtual lab.",
+          "source": "https://sgtonline.in/mca"
+        },
+        {
+          "text": "Recorded lectures, podcasts and learning resources you can open at any hour, including on a mobile app.",
+          "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"
+        },
+        {
+          "text": "Discussion forums, a progress dashboard and student support.",
+          "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"
+        },
+        {
+          "text": "Personal mentorship for skill development and career guidance.",
+          "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Artificial Intelligence & Machine Learning",
+        "specSlug": "artificial-intelligence-machine-learning",
+        "text": "The four DSE courses are Applied AI, Fundamentals of Deep Learning, Ethical AI & Responsible Computing and Natural Language Processing.",
+        "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"
+      },
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "text": "The four DSE courses are Probability & Statistics, Data Exploration & Preparation, Data Visualization and Big Data.",
+        "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"
+      },
+      {
+        "name": "Cyber Security",
+        "specSlug": "cyber-security",
+        "text": "The four DSE courses are Fundamentals of Cyber Security, Cryptography & Network Security, Cyber Forensics and Vulnerability Assessment & Penetration Testing.",
+        "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"
+      },
+      {
+        "name": "Blockchain Technology",
+        "specSlug": "blockchain-technology",
+        "text": "The four DSE courses are Introduction to Blockchain, Web Development for Blockchain Application, Smart Contract and Solidity Programming and Cyber Security with Blockchain.",
+        "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"
+      }
+    ],
+    "examMode": {
+      "value": "Online proctored exams that you take from home",
+      "source": "https://sgtonline.in/mca"
+    },
+    "eligibility": {
+      "text": "Any graduation. Learners from a non-computer background take a bridge course in Programming in C in semester 1. The university prints no minimum percentage and no maths requirement.",
+      "source": "https://sgtonline.in/mca"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You come from a non-computer background. SGT accepts any graduation and adds a Programming in C bridge course in semester 1.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want generative AI and full stack work in the core, whatever specialisation you choose.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "Your weekends are free for live classes.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You prefer an invigilated hall to a setup at home. SGT's exams are proctored online and taken from home.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You want a cloud or full stack specialisation. SGT lists only AI and ML, data science, cyber security and blockchain.",
+          "basis": "specialisations"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The core covers Python, Java, databases, cloud and mobile apps, so development roles are open whatever you pick. The specialisation adds depth in AI, data, security or blockchain.",
+      "roles": [
+        "Software developer",
+        "Full stack developer",
+        "Machine learning engineer",
+        "Data analyst",
+        "Cybersecurity analyst",
+        "Blockchain developer"
+      ],
+      "support": [
+        {
+          "text": "A Center for Career Advancement that runs recruitment drives, career guidance from the first year, and workshops on communication, group discussion and mock interviews.",
+          "source": "https://sgtonline.in/mca"
+        },
+        {
+          "text": "Help with resumes and LinkedIn profiles, plus career workshops.",
+          "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"
+        }
+      ],
+      "sources": [
+        "https://sgtonline.in/mca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the SGT online MCA without a computer science degree?",
+        "a": "Yes. SGT asks for any graduation, and learners from a non-computer background take a bridge course in Programming in C in semester 1.",
+        "source": "https://sgtonline.in/mca"
+      },
+      {
+        "q": "When do I choose my specialisation in the SGT online MCA?",
+        "a": "In semester 2. Semester 1 is common to all learners, and the specialisation courses carry on to the final semester.",
+        "source": "https://sgtonline.in/assets/files/online-mca-brochure-2026-july.pdf"
+      },
+      {
+        "q": "Does the SGT online MCA include an internship?",
+        "a": "Yes. Semester 3 lists an Internship, and semester 4 ends with a Project.",
+        "source": "https://sgtonline.in/mca"
+      },
+      {
+        "q": "How are exams held in the SGT online MCA?",
+        "a": "Online and proctored. You can take them from home.",
+        "source": "https://sgtonline.in/mca"
+      }
+    ]
+  }
+}

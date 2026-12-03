@@ -1,0 +1,37 @@
+{
+  "id": "shobhit-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": null,
+  "brochureUrl": null,
+  "blocked": [
+    {"url": "https://shobhit.online/robots.txt", "why": "robots.txt disallows ClaudeBot, anthropic-ai and Claude-Web site-wide; no page fetched from shobhit.online (checked 2026-12-03)"},
+    {"url": "https://www.shobhituniversity.ac.in/programmes/engineering/mca.php", "why": "Allowed, but it is the regular on-campus MCA, not the online programme; not used"}
+  ],
+  "fee": {"printed": null, "source": null, "accessed": "2026-12-03", "siteNow": "lib/data.ts:5760 MCA.fees '₹70K'", "verdict": "NOT PUBLISHED (no reachable official source)", "note": "Small university: suppress the unsourced figure"},
+  "duration": {"value": null, "source": null, "siteNow": "lib/data.ts:5761 '2 Yrs'"},
+  "eligibility": {"value": null, "source": null, "siteNow": "lib/data.ts:5740 'Graduation with 50% marks from recognized university' (MBA-style, no maths rule)"},
+  "specialisations": {"list": null, "source": null, "siteNow": "lib/data.ts:5759 ['Cloud Computing','AI & Machine Learning','Full Stack Development','Cyber Security','Data Science']"},
+  "structure": null,
+  "curriculum": [],
+  "learning": [],
+  "examMode": {"value": null, "source": null, "siteNow": "lib/data.ts:5725 'Online'"},
+  "careerSupport": [],
+  "deb": {
+    "rows": [
+      {"srNo": 7334, "year": "2024-25", "session": "", "mode": "Online (Recognised)", "name": "SHOBHIT INSTITUTE OF ENGINEERING", "program": "MASTER OF COMPUTER APPLICATIONS"}
+    ],
+    "onlineEntitled2026_27": false,
+    "latestOnline": "2024-25 (row 7334)",
+    "note": "No Shobhit row of any kind for 2025-26. The only 2026-27 Shobhit row is 13856, ODL, 'Shobhit University', BA (Yoga).",
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Official site blocked to this agent by robots.txt; the campus site has no online MCA page. No guide.",
+    "No Online(OL) MCA row for 2026-27 or 2025-26 (non-major): gate the MCA hub and its spec pages as mode-unverified.",
+    "Fee '₹70K', specs, eligibility and exam mode have no reachable official source: suppress (fee to 'Not published'; drop the MBA-style eligibility, exam-mode and employer lines on MCA pages).",
+    "Guide-ready: no."
+  ]
+}

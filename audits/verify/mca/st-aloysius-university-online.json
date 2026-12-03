@@ -1,0 +1,67 @@
+{
+  "id": "st-aloysius-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://staloysiusonline.com/programmes/mca",
+  "specPageUrls": {
+    "Computer Science & IT": "https://staloysiusonline.com/programmes/mca/mca-computer-science-it",
+    "Artificial Intelligence & Machine Learning": "https://staloysiusonline.com/programmes/mca/mca-artificial-intelligence-machine-learning"
+  },
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "Per specialisation: with Applied AI Total Fee ₹1,20,000; without AI Total Fee ₹80,000",
+    "variants": [
+      "With Applied AI: Total Fee ₹1,20,000; Semester Fee ₹33,000",
+      "Without AI: Total Fee ₹80,000; Semester Fee ₹22,000",
+      "Same figures on both specialisation pages (CS & IT; AI & ML)"
+    ],
+    "source": "https://staloysiusonline.com/programmes/mca/mca-computer-science-it",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:11461 'Not published'; :11438-11439 feeMin/feeMax 0; page-content JSON redFlags[0] and fee FAQ say not published",
+    "verdict": "MISSING ON OUR SITE",
+    "note": "Small university: print the printed totals by variant; semester x 4 does not equal either total, so never derive"
+  },
+  "duration": { "value": "4 semesters", "max": null, "source": "https://staloysiusonline.com/programmes/mca", "accessed": "2026-12-03" },
+  "eligibility": { "value": null, "status": "NOT PUBLISHED", "printed": "As per University admission criteria", "source": "https://staloysiusonline.com/programmes/mca", "accessed": "2026-12-03", "siteNow": "lib/data.ts:11441 'Graduation in any discipline' (fallback)", "verdict": "NOT PUBLISHED (suppress on MCA pages)" },
+  "specialisations": {
+    "list": ["Computer Science & IT", "Artificial Intelligence & Machine Learning"],
+    "variants": ["with Applied AI (Centre of Excellence courses)", "without AI"],
+    "general": false,
+    "source": "https://staloysiusonline.com/programmes/mca",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:11460 ['General']; JSON says no named specialisation",
+    "verdict": "DIFFERS",
+    "decision": "Keep General (house rule, content freeze); show the two official specialisations as guide text only"
+  },
+  "structure": { "semesters": 4, "credits": 92, "project": "Final Semester: Project Work, 16 credits", "internship": null, "source": "https://staloysiusonline.com/programmes/mca/mca-computer-science-it" },
+  "curriculum": [],
+  "keyLearningAreas": {
+    "Computer Science & IT": ["Advanced Algorithms and Data Structures", "Java and Python Programming", "Database Systems", "Full-Stack Development", "Cloud Computing", "Artificial Intelligence and Machine Learning", "Software Engineering and Testing", "Final Semester: Project Work (16 credits)"],
+    "Artificial Intelligence & Machine Learning": ["Advanced Data Structures and Algorithms", "Java and Python Programming", "Database Technologies", "Artificial Intelligence and Machine Learning", "Cloud Computing", "Full-Stack Development", "Agentic AI", "Final Semester: Project Work (16 credits)"],
+    "note": "No semester-wise list is printed",
+    "source": "https://staloysiusonline.com/programmes/mca/mca-artificial-intelligence-machine-learning"
+  },
+  "learning": [
+    { "item": "Mode: Online", "source": "https://staloysiusonline.com/programmes/mca" },
+    { "item": "Applied AI variant: University-approved AI-integrated courses carry academic credits and appear on the transcript; supplementary Centre of Excellence in AI & Applied Learning experiences (as stated by the university)", "source": "https://staloysiusonline.com/programmes/mca/mca-computer-science-it" },
+    { "item": "Applied AI flagship challenge: CS & IT builds a production-ready AI application prototype; AI & ML develops an agentic AI application", "source": "https://staloysiusonline.com/programmes/mca/mca-artificial-intelligence-machine-learning" }
+  ],
+  "examMode": { "value": null, "status": "NOT PUBLISHED", "source": "https://staloysiusonline.com/programmes/mca" },
+  "careerSupport": [ { "item": "Career pathways listed only (CS & IT: Software Development, Full-Stack Development, Cloud Computing, AI Application Development, IT Consulting; AI & ML: AI Engineering, Machine Learning Engineering, Data Science, Software Development)", "source": "https://staloysiusonline.com/programmes/mca/mca-computer-science-it" } ],
+  "deb": {
+    "online2026_27": true,
+    "rows": [ { "srNo": 13460, "year": "2026-27", "session": "July", "mode": "Online(OL)", "program": "MASTER OF COMPUTER APPLICATIONS" } ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": { "status": "not checked" },
+  "guideReady": true,
+  "decisions": [
+    "Fee: print the printed totals by variant (₹80,000 without AI; ₹1,20,000 with Applied AI); range form if one field only; fix JSON red flag and fee FAQ.",
+    "Specs: keep General; two official specialisations in guide text; fix JSON 'no named specialisation'.",
+    "Eligibility: not published; suppress fallback.",
+    "Exam mode: drop.",
+    "Add officialUrl/profile pageUrl https://staloysiusonline.com/programmes/mca."
+  ]
+}

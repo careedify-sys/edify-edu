@@ -1,0 +1,168 @@
+{
+  "id": "chhatrapati-shahu-ji-maharaj-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/chhatrapati-shahu-ji-maharaj-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "CSJMU Kanpur runs its online MCA from a Programme Project Report, and the degree has no specialisation. Instead you pick one paper from each of five elective pairs in semesters 3 and 4, such as cloud computing or data mining, and machine learning or quantum computing. It runs in online mode, but the end-semester exams are offline.",
+      "sources": [
+        "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+      ]
+    },
+    "structure": {
+      "text": "Semester 4 is mostly project work. The major project carries 15 credits and sits beside three elective papers, and semester 3 adds a 4-credit mini project.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        },
+        {
+          "label": "Electives",
+          "value": "Five elective pairs, one paper chosen from each, in semesters 3 and 4",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Mini project in semester 3 (4 credits) and major project in semester 4 (15 credits)",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        }
+      ],
+      "sources": [
+        "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Fundamental of Computers & Emerging Technologies",
+          "Problem Solving using C",
+          "Principles of Management & Communication",
+          "Discrete Mathematics",
+          "Computer Organization & Architecture",
+          "Principles of Programming Using C Lab",
+          "Professional Communication Lab"
+        ],
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Theory of Automata & Formal Languages",
+          "Object Oriented Programming",
+          "Operating Systems",
+          "Database Management Systems",
+          "Data Structures & Analysis of Algorithms",
+          "DBMS Lab",
+          "Object oriented and data structure lab"
+        ],
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Computer Network",
+          "Artificial Intelligence",
+          "Software Engineering",
+          "Elective 1: Data Warehousing & Data Mining or Cloud Computing",
+          "Elective 2: Big Data or Digital Image Processing",
+          "Software Engineering Lab",
+          "Mini Project (AI / ISCL)"
+        ],
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Elective 3: Soft Computing or Software Quality Engineering",
+          "Elective 4: Neural Network or Internet of Things",
+          "Elective 5: Machine Learning or Quantum Computing",
+          "Major Project"
+        ],
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+      }
+    ],
+    "learning": {
+      "text": "Study rests on self-learning material, backed by audio-visual content and named coordinators.",
+      "items": [
+        {
+          "text": "Self-learning material in print, supplemented by audio-visual material based on the curriculum.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        },
+        {
+          "text": "One programme coordinator, one course coordinator and one course mentor for each batch of 50 students.",
+          "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+        }
+      ],
+      "sources": [
+        "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+      ]
+    },
+    "examMode": {
+      "value": "Offline end-semester examinations, plus continuous internal assessment through projects and assignments",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+    },
+    "eligibility": {
+      "text": "A relevant undergraduate degree from a recognised university, with Mathematics passed at 10+2 level, graduation level or both. No pass percentage is stated.",
+      "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You passed Mathematics at 10+2 or in your degree. CSJMU asks for it.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You like long projects. Semester 4 gives 15 credits to one major project.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want to take every exam from home. The end-semester exams are offline.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You want a specialisation printed on your degree. CSJMU has none, and you choose one paper from each of five elective pairs instead.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The Programme Project Report describes no career service for this MCA. Its database, networking and AI papers, plus electives such as cloud computing and machine learning, suit developer, analyst and administrator roles.",
+      "roles": [
+        "Software developer",
+        "Database administrator",
+        "Systems analyst",
+        "Data analyst",
+        "Network administrator"
+      ],
+      "sources": [
+        "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need Mathematics for the CSJMU online MCA?",
+        "a": "Yes. You need a relevant undergraduate degree and a pass in Mathematics at 10+2 level, graduation level or both.",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+      },
+      {
+        "q": "Are the CSJMU online MCA exams held online?",
+        "a": "No. Continuous assessment runs through projects and assignments, and the end-semester exams are offline.",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+      },
+      {
+        "q": "Is there a project in the CSJMU online MCA?",
+        "a": "Yes, two. The mini project in semester 3 carries 4 credits and the major project in semester 4 carries 15 credits.",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+      },
+      {
+        "q": "Does the CSJMU online MCA have specialisations?",
+        "a": "No. You choose one paper from each of five elective pairs across semesters 3 and 4.",
+        "source": "https://csjmu.ac.in/dcode/letter/pprol/PPR%20MCA%20OL.pdf"
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": "integral-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://iulonline.in/master-of-computer-application",
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://www.iul.ac.in/", "why": "robots.txt disallows ClaudeBot (per 28 Nov MBA sheet); not fetched" }
+  ],
+  "fee": {
+    "printed": "Total Program Fees : ₹ 67500/ (all inclusive)",
+    "variants": ["Semester Fee : ₹ 17000/"],
+    "total": 67500,
+    "totalNote": "The university publishes its own all-inclusive total. Copy it exactly. Do not reconcile it with the semester figure.",
+    "source": "https://iulonline.in/master-of-computer-application",
+    "accessed": "2026-12-03",
+    "siteNow": "No programDetails.MCA block (lib/data.ts:3162-3256; programs :3189 lists MCA). Top-level feeMin/feeMax 67500 (:3179) are the MBA fee",
+    "verdict": "MISSING ON OUR SITE"
+  },
+  "duration": { "value": "2 years (4 semesters, 24 months)", "max": null, "source": "https://iulonline.in/master-of-computer-application", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Passed BCA / B.Sc. (Computer Science) / B.Sc. (IT) / B.Tech (CS/IT) or equivalent; or bachelor's degree with Mathematics / Statistics / Business Math / Quantitative Techniques / Computer Application / Information Technology as a subject at graduation or 10+2; candidates without Mathematics at 10+2 or graduation must complete a compulsory bridge course in Mathematics with semester 1. No minimum percentage printed.",
+    "mathsRequired": "Maths-type subject, or compulsory bridge course",
+    "minPercent": null,
+    "source": "https://iulonline.in/master-of-computer-application (eligibility 'Read more' panel)",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": { "list": [], "general": true, "note": "Highlights say 'wide range of electives and specializations' but none is named for the MCA", "source": "https://iulonline.in/master-of-computer-application", "accessed": "2026-12-03" },
+  "structure": { "semesters": 4, "credits": null, "project": "Semester 4: MCA 404 Major Project", "internship": "NOT PUBLISHED (decision: drop the line)", "source": "https://iulonline.in/master-of-computer-application" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Discrete Mathematics", "Fundamentals of Computer and C Programming", "Unix and Shell Programming", "Software Engineering", "Operating System", "Mathematical Methods (Bridge Course)", "Fundamentals of Computer and C Programming Lab", "Unix and Shell Programming Lab", "Operating System Lab"], "source": "https://iulonline.in/master-of-computer-application", "accessed": "2026-12-03" },
+    { "semester": 2, "subjects": ["Data Structure and Analysis of Algorithms", "Computer Networks", "Distributed System", "Database Management System", "Object Oriented Programming using Java", "Data Structure and Analysis of Algorithms (Lab)", "Database Management System (Lab)", "Object Oriented Programming using Java (Lab)"], "source": "https://iulonline.in/master-of-computer-application", "accessed": "2026-12-03" },
+    { "semester": 3, "subjects": ["Artificial Intelligence", "Machine Learning with Python Programming", "Web Technology", "Computer Graphics and Animation", "Cloud Computing", "Cyber Security", "Machine Learning with Python Programming Lab", "Web Technology Lab", "Computer Graphics Lab"], "source": "https://iulonline.in/master-of-computer-application", "accessed": "2026-12-03" },
+    { "semester": 4, "subjects": ["Green Computing and E-Waste Management", "Blockchain Computing", ".NET and C#", "Major Project", "Advanced Technology Lab (C# & Android)"], "source": "https://iulonline.in/master-of-computer-application", "accessed": "2026-12-03" }
+  ],
+  "learning": [
+    { "item": "Learning management portal (LMS) with e-content viewable on mobile", "source": "https://iulonline.in/master-of-computer-application" },
+    { "item": "Live interactive sessions and recorded video resources", "source": "https://iulonline.in/master-of-computer-application" },
+    { "item": "E-books, assignments, web resources, digital library, practice tests", "source": "https://iulonline.in/master-of-computer-application" },
+    { "item": "Four-quadrant approach: e-tutorial, e-content, web resources, self-assessment", "source": "https://iulonline.in/master-of-computer-application" }
+  ],
+  "examMode": { "value": "Online: 'Examinations will be conducted through the online mode.'", "source": "https://iulonline.in/master-of-computer-application (FAQ)", "accessed": "2026-12-03" },
+  "careerSupport": [
+    { "item": "Career counselling and placement guidance", "source": "https://iulonline.in/master-of-computer-application" },
+    { "item": "Industry readiness programme from the start of the final semester: webinars and career counselling by industry experts", "source": "https://iulonline.in/master-of-computer-application" }
+  ],
+  "careerRoles": { "value": "Software developer, computer system analyst, software engineer, database administrator, web developer, IT project manager and others (as stated by the university)", "source": "https://iulonline.in/master-of-computer-application" },
+  "deb": {
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      { "sr": "11304", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATION" },
+      { "sr": "4984", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATION" },
+      { "sr": "10307", "year": "2024-25", "session": "", "mode": "Online (Entitled)", "programme": "MASTER OF COMPUTER APPLICATION" }
+    ],
+    "onlineEntitled2026_27": true
+  },
+  "naac": "not checked (portal claims NAAC A+)",
+  "conflictsWithOurSite": [
+    { "field": "fee", "siteNow": "no MCA block; MCA hub falls back on MBA-led feeMin/feeMax 67500 (:3179-3180)", "official": "₹67,500 total (all inclusive); ₹17,000 semester fee", "source": "https://iulonline.in/master-of-computer-application" },
+    { "field": "eligibility", "siteNow": "lib/data.ts:3183 MBA rule (not printed on MCA pages by programmeEligibility)", "official": "CS/IT degree or Maths-type subject, or compulsory maths bridge course", "source": "https://iulonline.in/master-of-computer-application" }
+  ],
+  "questions": [],
+  "decisions": [
+    "Add programDetails.MCA sourced from the MCA page: fees '₹67,500' (university's own all-inclusive total), duration 2 Years, specs ['General'] or [] (no named specs), eligibility as printed",
+    "Exam mode FOUND (online): keep",
+    "Internship and employer lists NOT PUBLISHED: do not add",
+    "Guide-ready: yes"
+  ]
+}

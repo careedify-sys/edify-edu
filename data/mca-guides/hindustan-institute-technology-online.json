@@ -1,0 +1,170 @@
+{
+  "id": "hindustan-institute-technology-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/hindustan-institute-technology-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Hindustan's online MCA leans towards data from the first semester, which pairs algorithms in Python with statistics for computer science. Machine learning and data mining follow in semester 2, and DevOps and software testing in semester 3. Every semester has project work: a software design project first, then two project phases.",
+      "sources": [
+        "https://code.hindustanuniv.ac.in/mca/"
+      ]
+    },
+    "structure": {
+      "text": "The MCA runs for 2 years in four semesters, with four electives and a MOOC slot along the way.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://code.hindustanuniv.ac.in/mca/"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "Registration stays valid for 4 academic years",
+          "source": "https://code.hindustanuniv.ac.in/evaluation/"
+        },
+        {
+          "label": "Credits",
+          "value": "80",
+          "source": "https://code.hindustanuniv.ac.in/mca/"
+        },
+        {
+          "label": "Project",
+          "value": "Software Design Project in semesters 1 and 2, Project Phase-I in semester 3, Project Work Phase-II in semester 4",
+          "source": "https://code.hindustanuniv.ac.in/mca/"
+        },
+        {
+          "label": "Assessment",
+          "value": "Continuous internal assessment through online assignments and quizzes, plus an end-semester exam for each course",
+          "source": "https://code.hindustanuniv.ac.in/evaluation/"
+        }
+      ],
+      "sources": [
+        "https://code.hindustanuniv.ac.in/mca/",
+        "https://code.hindustanuniv.ac.in/evaluation/"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Advanced Data Structures & Algorithms using Python",
+          "Statistics for Computer Science",
+          "Database Technology",
+          "Object Oriented Programming Using JAVA",
+          "Computer Networks",
+          "Practical: Software Design Project"
+        ],
+        "source": "https://code.hindustanuniv.ac.in/mca/"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Web Design and Development",
+          "Data Warehousing and Data Mining",
+          "Machine Learning",
+          "Software Engineering",
+          "Elective-1 (Web analytics or Big Data Analytics)",
+          "Practical: Software Design Project",
+          "Practical: Web Programming Lab"
+        ],
+        "source": "https://code.hindustanuniv.ac.in/mca/"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Software Testing and Quality Assurance",
+          "DevOps",
+          "MOOC (Electives)",
+          "Elective-2 (R Programming or Big Data Analytics)",
+          "Elective-3 (Semantic Web or Data Visualization Techniques and Tools)",
+          "Practical: Presentation Skills and Academic writing",
+          "Project: Project Phase-I"
+        ],
+        "source": "https://code.hindustanuniv.ac.in/mca/"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Elective-4 (Data Classification Methods and Evaluation or Principles of Deep Learning)",
+          "Personality Development",
+          "Project: Project Work Phase-II"
+        ],
+        "source": "https://code.hindustanuniv.ac.in/mca/"
+      }
+    ],
+    "specialisations": [
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "source": "https://code.hindustanuniv.ac.in/mca/"
+      },
+      {
+        "name": "Computer Science and IT",
+        "specSlug": "computer-science-and-it",
+        "source": "https://code.hindustanuniv.ac.in/mca/"
+      },
+      {
+        "name": "Cyber Security and Cloud Computing",
+        "specSlug": "cyber-security-cloud-computing",
+        "source": "https://code.hindustanuniv.ac.in/mca/"
+      }
+    ],
+    "eligibility": {
+      "text": "A pass in BCA, a bachelor's degree in Computer Science Engineering or equivalent, or a B.Sc, B.Com or B.A. with Mathematics at 10+2 level or at graduation level, with additional bridge courses as per norms. You need at least 50% marks in the qualifying exam, or 45% for reserved categories.",
+      "source": "https://code.hindustanuniv.ac.in/mca/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want statistics, machine learning and data mining in the core, not only as electives.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You like building things over time. A project runs in every semester.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You hold a B.Sc, B.Com or B.A. and studied no maths at 10+2 or in your degree. This MCA asks for it.",
+          "basis": "eligibility"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The university names software engineer, data scientist, web designer, game programmer and business analyst as roles for MCA graduates. Its MCA page describes no placement service.",
+      "roles": [
+        "Software engineer",
+        "Data scientist",
+        "Web designer",
+        "Game programmer",
+        "Business analyst"
+      ],
+      "sources": [
+        "https://code.hindustanuniv.ac.in/mca/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths for the Hindustan online MCA?",
+        "a": "BCA and computer science engineering graduates qualify directly. With a B.Sc, B.Com or B.A., you need Mathematics at 10+2 or graduation level, with bridge courses as per norms.",
+        "source": "https://code.hindustanuniv.ac.in/mca/"
+      },
+      {
+        "q": "What is the minimum mark for the Hindustan online MCA?",
+        "a": "At least 50% in the qualifying exam, or 45% for reserved categories.",
+        "source": "https://code.hindustanuniv.ac.in/mca/"
+      },
+      {
+        "q": "How long can I take to finish the Hindustan online MCA?",
+        "a": "The course runs for 2 years, and your registration stays valid for 4 academic years.",
+        "source": "https://code.hindustanuniv.ac.in/evaluation/"
+      },
+      {
+        "q": "Is there a project in the Hindustan online MCA?",
+        "a": "Yes, in every semester. A software design project runs in semesters 1 and 2, then Project Phase-I and Project Work Phase-II in semesters 3 and 4.",
+        "source": "https://code.hindustanuniv.ac.in/mca/"
+      }
+    ]
+  }
+}

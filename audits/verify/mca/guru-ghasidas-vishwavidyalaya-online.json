@@ -1,0 +1,185 @@
+{
+  "id": "guru-ghasidas-vishwavidyalaya-online",
+  "name": "Guru Ghasidas Vishwavidyalaya (GGV), Bilaspur, CDOE Online",
+  "checkedOn": "2026-12-03",
+  "checker": "fact-checker (MCA chunk m01)",
+  "major": false,
+  "pageUrl": "https://www.ggu.ac.in/cdoe-programs",
+  "brochureUrl": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf",
+  "blocked": [
+    {
+      "url": "https://cdoe.ggu.ac.in/online-MCA-GGU/",
+      "why": "JavaScript-only page; static fetch returns no content"
+    }
+  ],
+  "siteRecord": "lib/data.ts:3615-3698 (MCA block :3651-3660; examMode :3626; eligibility :3633). No officialUrl, no profile JSON, no hub content JSON.",
+  "fee": {
+    "printed": null,
+    "perSemester": [
+      "Semester 1: 34700 INR (brochure: 33700 + 1000 Reg.)",
+      "Semester 2: 30500 INR",
+      "Semester 3: 31500 INR",
+      "Semester 4: 30500 INR"
+    ],
+    "variants": [
+      "Card header: Total Tuition Fees ₹147200.00 (conflicts)",
+      "Card table: Total Fees 127200 INR",
+      "Brochure July 2025: TOTAL 1,27,200"
+    ],
+    "source": "https://www.ggu.ac.in/cdoe-programs ; https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf",
+    "siteNow": "lib/data.ts:3653 \"₹1.3L\"",
+    "verdict": "DIFFERS",
+    "note": "Two official totals conflict: print per-semester only"
+  },
+  "duration": {
+    "value": "2 years (4 semesters)",
+    "max": null,
+    "source": "https://www.ggu.ac.in/cdoe-programs"
+  },
+  "eligibility": {
+    "value": "Agreed by both documents: bachelor's degree with minimum 50% aggregate; SC/ST/PwD candidates who passed the qualifying exam are eligible regardless of percentage (brochure)",
+    "conflict": {
+      "page": "Graduation in any Discipline with Min. 50% aggregate or equivalent; Max. age limit: 25 years",
+      "brochure": "B.Sc./B.Tech./BCA/Any Graduate (with pure and applied Sciences / relevant Engineering subject with Computer Science / IT as one subject) under 10+2+3 or 10+2+4, minimum 50%; No upper age limit"
+    },
+    "mathsRequired": "conflicting",
+    "minPercent": 50,
+    "relaxation": "SC/ST/PwD: pass",
+    "source": "https://www.ggu.ac.in/cdoe-programs ; https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf",
+    "siteNow": "lib/data.ts:3633 \"Graduation with 50% marks from recognized university\"",
+    "verdict": "UNCLEAR (decided)"
+  },
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf",
+    "siteNow": [
+      "General"
+    ],
+    "remove": [],
+    "officialMissing": []
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": "Total Course Credits-100 (as printed)",
+    "semesterCredits": {
+      "1": 26,
+      "2": 26,
+      "3": 26,
+      "4": 22
+    },
+    "project": "Minor Project Sem II and Sem III (3 credits each); Major Project Sem IV (22 credits)",
+    "internship": "NOT PUBLISHED",
+    "bridge": "Non-credit bridge course: Fundamentals of Computer Science; C programming",
+    "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "Operating System (4)",
+        "Artificial Intelligence (4)",
+        "Relational Data Base Management Systems (4)",
+        "Elective I (4): Advanced JAVA Programming / Probability and Statistics / Linux Operating System and Shell Programming",
+        "Elective II (4): Computer Network / Mobile Application Programming / V.B.Net Programming",
+        "RDBMS LAB (3)",
+        "LAB based on Elective I / II (3)"
+      ],
+      "note": "credits in brackets; syllabus effective from session 2020-21",
+      "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "Design and Analysis of Algorithm (4)",
+        "Software Engineering (4)",
+        "Optimization Techniques (4)",
+        "Elective III (4): E-Commerce / Cloud Computing / Neural networks and Deep Learning",
+        "Elective IV (4): Web Technology / Image Processing / Pattern Recognition",
+        "LAB based on III / IV (3)",
+        "Minor Project (3)"
+      ],
+      "note": "credits in brackets; syllabus effective from session 2020-21",
+      "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "Machine Learning (4)",
+        "Computer Graphics and Multimedia (4)",
+        "Data Mining and Data Warehousing (4)",
+        "Elective V (4): Big Data Analytics / Advanced Operating System / Data Science using Python",
+        "Elective VI (4): Compiler Design / Network Security / Parallel Processing",
+        "Lab based on V / VI (3)",
+        "Minor Project (3)"
+      ],
+      "note": "credits in brackets; syllabus effective from session 2020-21",
+      "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "Major Project (22)"
+      ],
+      "note": "credits in brackets; syllabus effective from session 2020-21",
+      "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "CDOE programmes are delivered through the SWAYAM platform",
+      "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf"
+    }
+  ],
+  "examMode": {
+    "value": "NOT PUBLISHED (decision: drop the line). Internal 30 / external 70 marks per theory course",
+    "source": "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf",
+    "searched": [
+      "https://www.ggu.ac.in/cdoe-programs",
+      "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf",
+      "https://www.ggu.ac.in/media/cdoe/program/syllabus/CDOE-MCA.pdf"
+    ],
+    "siteNow": "lib/data.ts:3626 \"Online\"",
+    "verdict": "NOT PUBLISHED"
+  },
+  "careerSupport": [
+    {
+      "claim": "University Training and Placement Cell (university-wide, not MCA-online specific)",
+      "source": "https://www.ggu.ac.in/media/GGV_-_Online_Admission_Brochure_-JULY_-_2025__1_compressed.pdf"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "12295",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "3540",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "4444",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      }
+    ],
+    "online202627": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (small university): print the per-semester figures as printed (Sem 1 Rs 34,700 including Rs 1,000 registration; Sem 2 Rs 30,500; Sem 3 Rs 31,500; Sem 4 Rs 30,500). No total, because two official totals conflict (R8). Replace ₹1.3L, which matches neither.",
+    "Eligibility: subject rule and age limit conflict between the page and the brochure, so neither is printed (R8). Print \"a bachelor's degree with at least 50% aggregate (SC/ST/PwD: pass)\", plus a line that the university states different subject requirements in two documents; check before applying.",
+    "Exam mode: not published. Drop \"Online\" (R1).",
+    "Guide-ready: yes (per-semester fee, duration, curriculum, projects, delivery platform)."
+  ]
+}

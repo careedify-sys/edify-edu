@@ -1,0 +1,189 @@
+{
+  "id": "srm-institute-science-technology-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/srm-institute-science-technology-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "SRMIST's online MCA has one core and three elective tracks: General Computer Applications, Generative AI, and Cyber Security and Forensics. Live classes run on weekends, with recorded lectures through the week. Each semester carries a Career Advancement paper until the semester 4 capstone project.",
+      "sources": [
+        "https://degrees.srmonline.in/online-mca-srm"
+      ]
+    },
+    "structure": {
+      "text": "The list below shows the core papers. Track courses start in semester 2 and fill most of semester 3, and SRMIST describes the curriculum as indicative and subject to updates.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://degrees.srmonline.in/online-mca-srm"
+        },
+        {
+          "label": "Elective tracks",
+          "value": "General Computer Applications, Generative AI, Cyber Security and Forensics",
+          "source": "https://degrees.srmonline.in/online-mca-srm"
+        },
+        {
+          "label": "Project",
+          "value": "Mini project in semester 3 and capstone project in semester 4",
+          "source": "https://degrees.srmonline.in/online-mca-srm"
+        }
+      ],
+      "sources": [
+        "https://degrees.srmonline.in/online-mca-srm"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Object-Oriented Programming in Java",
+          "Operating Systems",
+          "Database Technology",
+          "Software Engineering",
+          "Advanced Database Technology Lab",
+          "Java Programming Lab",
+          "Career Advancement - I"
+        ],
+        "source": "https://degrees.srmonline.in/online-mca-srm"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Programming using Python",
+          "Computer Communication",
+          "Modern Optimization Techniques",
+          "Data Analysis Using R",
+          "Python Programming Lab",
+          "Career Advancement - II"
+        ],
+        "source": "https://degrees.srmonline.in/online-mca-srm"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Design and Analysis of Algorithms",
+          "OOPS Virtual Lab",
+          "Mini Project",
+          "Career Advancement - III"
+        ],
+        "source": "https://degrees.srmonline.in/online-mca-srm"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Capstone Project"
+        ],
+        "source": "https://degrees.srmonline.in/online-mca-srm"
+      }
+    ],
+    "learning": {
+      "text": "Teaching splits between weekend live sessions and weekday recorded lectures.",
+      "items": [
+        {
+          "text": "Live sessions with experts on weekends, and pre-recorded lectures on weekdays.",
+          "source": "https://degrees.srmonline.in/online-mca-srm"
+        },
+        {
+          "text": "Weekend doubt clarification and practice on live datasets with a mentor.",
+          "source": "https://degrees.srmonline.in/online-mca-srm"
+        },
+        {
+          "text": "Taught by SRMIST faculty and industry professionals.",
+          "source": "https://degrees.srmonline.in/online-mca-srm"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "General Computer Applications",
+        "specSlug": "general",
+        "text": "Android application development in semester 2, then artificial intelligence, cloud computing and virtualization, software project management, and data warehouse and data mining in semester 3.",
+        "source": "https://degrees.srmonline.in/online-mca-srm"
+      },
+      {
+        "name": "Generative AI",
+        "specSlug": "generative-ai",
+        "text": "Fundamentals of generative AI in semester 2. Semester 3 covers generative AI and large language models, conversational AI for HR, advanced generative AI techniques and adaptive AI in predictive modelling.",
+        "source": "https://degrees.srmonline.in/online-mca-srm"
+      },
+      {
+        "name": "Cyber Security and Forensics",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Cyber security in semester 2, then cyber laws and ethics, cyber forensics, and security governance, risk and compliance in semester 3.",
+        "source": "https://degrees.srmonline.in/online-mca-srm"
+      }
+    ],
+    "eligibility": {
+      "text": "Any graduation degree (B.E., B.Tech., B.Sc., B.Com., B.A., B.Voc. or BCA), preferably with Mathematics or Statistics at 10+2 or graduation level, and at least 50% in the qualifying exam. Learners without a mathematics background must complete a bridge course. 10th and 12th from NIOS are accepted.",
+      "source": "https://degrees.srmonline.in/online-mca-srm"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You work weekdays. Live classes are on weekends and recorded lectures fill the week.",
+          "basis": "learning"
+        },
+        {
+          "text": "You want to specialise in generative AI. SRMIST runs a full track on it.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You did not study maths. A bridge course lets you in.",
+          "basis": "eligibility"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a fixed, final syllabus before you enrol. SRMIST calls its curriculum indicative.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "SRMIST offers an optional Online Career Service Track for MCA learners and names no employers on the programme page. Java, Python and R come first, and the Generative AI or Cyber Security and Forensics track adds a specialist direction.",
+      "roles": [
+        "Software developer",
+        "Data analyst",
+        "Machine learning engineer",
+        "Cybersecurity analyst",
+        "Cloud engineer"
+      ],
+      "support": [
+        {
+          "text": "An opt-in Online Career Service Track with up to 3 core job interview opportunities, assessments and employability skills training.",
+          "source": "https://degrees.srmonline.in/online-mca-srm"
+        },
+        {
+          "text": "Learners who do not opt in get one virtual job fair if academically eligible.",
+          "source": "https://degrees.srmonline.in/online-mca-srm"
+        }
+      ],
+      "sources": [
+        "https://degrees.srmonline.in/online-mca-srm"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the SRMIST online MCA without maths?",
+        "a": "Yes. Maths or Statistics at 10+2 or graduation is preferred, and learners without a mathematics background must complete a bridge course. You need at least 50% in the qualifying exam.",
+        "source": "https://degrees.srmonline.in/online-mca-srm"
+      },
+      {
+        "q": "What electives does the SRMIST online MCA offer?",
+        "a": "Three tracks: General Computer Applications, Generative AI, and Cyber Security and Forensics.",
+        "source": "https://degrees.srmonline.in/online-mca-srm"
+      },
+      {
+        "q": "When are the SRMIST online MCA live classes?",
+        "a": "On weekends. Pre-recorded lectures cover the weekdays.",
+        "source": "https://degrees.srmonline.in/online-mca-srm"
+      },
+      {
+        "q": "Is there a project in the SRMIST online MCA?",
+        "a": "Yes. A mini project sits in semester 3 and a capstone project in semester 4.",
+        "source": "https://degrees.srmonline.in/online-mca-srm"
+      }
+    ]
+  }
+}

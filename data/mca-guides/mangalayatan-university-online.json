@@ -1,0 +1,189 @@
+{
+  "id": "mangalayatan-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/mangalayatan-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Mangalayatan's online MCA is one general programme with no electives, so every student takes the same subjects. The second year leans on data work: machine learning, R, big data, deep learning and Python. If you stop after two semesters, you leave with a PGDCA.",
+      "sources": [
+        "https://www.muonline.ac.in/courses/mca"
+      ]
+    },
+    "structure": {
+      "text": "The programme runs for four semesters, with an early exit after the first year. A project closes semester 4.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://www.muonline.ac.in/courses/mca"
+        },
+        {
+          "label": "Exit option",
+          "value": "PGDCA after 2 semesters",
+          "source": "https://www.muonline.ac.in/courses/mca"
+        },
+        {
+          "label": "Project",
+          "value": "Project in semester 4",
+          "source": "https://www.muonline.ac.in/courses/mca"
+        }
+      ],
+      "sources": [
+        "https://www.muonline.ac.in/courses/mca"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Data Communication & Computer Networks",
+          "Computer Organization & Architecture",
+          "Professional Communication",
+          "Discrete Mathematics",
+          "Accountancy and Financial Management",
+          "Programming with C",
+          "Programming with C Lab"
+        ],
+        "source": "https://www.muonline.ac.in/courses/mca"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Web Programming",
+          "Advance Cyber Security",
+          "Management Information & system",
+          "Design & Analysis of Algorithm",
+          "Data Structure using C++",
+          "DAA and Web Programming Lab",
+          "Data Structure using C++ & Lab"
+        ],
+        "source": "https://www.muonline.ac.in/courses/mca"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Artificial Intelligence and Machine Learning",
+          "Data Science using R Programming",
+          "OOP’s Technologies and Java Programming",
+          "Advanced DBMS",
+          "Soft Computing Techniques",
+          "Java Programming Lab",
+          "Data Science using R Programming Lab"
+        ],
+        "source": "https://www.muonline.ac.in/courses/mca"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Big Data Analytics",
+          "Mobile Computing",
+          "Deep Learning",
+          "Cloud Computing and Internet of Things",
+          "Python Programming",
+          "Python Programming Lab",
+          "Project"
+        ],
+        "source": "https://www.muonline.ac.in/courses/mca"
+      }
+    ],
+    "learning": {
+      "text": "Lectures come live and recorded, and labs run online.",
+      "items": [
+        {
+          "text": "Recorded and live lectures.",
+          "source": "https://www.muonline.ac.in/courses/mca"
+        },
+        {
+          "text": "A learning management system for study material and updates.",
+          "source": "https://www.muonline.ac.in/courses/mca"
+        },
+        {
+          "text": "Virtual labs on a shared programming platform.",
+          "source": "https://www.muonline.ac.in/courses/mca"
+        }
+      ],
+      "sources": [
+        "https://www.muonline.ac.in/courses/mca"
+      ]
+    },
+    "examMode": {
+      "value": "Proctored online exams that you write from home",
+      "source": "https://www.muonline.ac.in/Documents/MU%20Online%20Brochure.pdf"
+    },
+    "eligibility": {
+      "text": "A pass in 10+2 from a recognised board, and a BCA or an equivalent graduation degree. Mangalayatan states no minimum mark.",
+      "source": "https://www.muonline.ac.in/courses/mca"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You already hold a BCA or an equivalent degree. That is the rule the university prints.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want a data-heavy second year, with R, big data, deep learning and Python.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want a fallback. You can leave with a PGDCA after two semesters.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want to choose a specialisation or electives. Every student takes the same subjects.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "Your degree is in commerce or arts with no computing. The page asks for a BCA or equivalent.",
+          "basis": "eligibility"
+        }
+      ]
+    },
+    "careers": {
+      "text": "With AI, R, big data, deep learning and Python in the second year, Mangalayatan's course list suits data work as well as development.",
+      "roles": [
+        "Software developer",
+        "Data analyst",
+        "Web developer",
+        "Mobile app developer",
+        "Database administrator"
+      ],
+      "support": [
+        {
+          "text": "Career guidance from industry experts for interview preparation.",
+          "source": "https://www.muonline.ac.in/courses/mca"
+        },
+        {
+          "text": "Placement assistance.",
+          "source": "https://www.muonline.ac.in/courses/mca"
+        }
+      ],
+      "sources": [
+        "https://www.muonline.ac.in/courses/mca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Who can apply for the Mangalayatan online MCA?",
+        "a": "You need a 10+2 pass from a recognised board and a BCA or an equivalent graduation degree. Mangalayatan gives no minimum percentage.",
+        "source": "https://www.muonline.ac.in/courses/mca"
+      },
+      {
+        "q": "Can I exit the Mangalayatan online MCA early?",
+        "a": "Yes. After two semesters you can leave with a PGDCA.",
+        "source": "https://www.muonline.ac.in/courses/mca"
+      },
+      {
+        "q": "Does the Mangalayatan online MCA have specialisations?",
+        "a": "No. It is one general programme, and every semester's subjects are fixed.",
+        "source": "https://www.muonline.ac.in/courses/mca"
+      },
+      {
+        "q": "Are the Mangalayatan online MCA exams held online?",
+        "a": "Yes. The university's brochure says exams are proctored online and written from home.",
+        "source": "https://www.muonline.ac.in/Documents/MU%20Online%20Brochure.pdf"
+      }
+    ]
+  }
+}

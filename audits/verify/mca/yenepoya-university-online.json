@@ -1,0 +1,79 @@
+{
+  "id": "yenepoya-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it",
+  "specPageUrls": {
+    "Computer Science and Information Technology": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it",
+    "Cloud Computing and Cyber Security": "https://onlineyenepoya.com/programs/online-mca-cloud-computing-and-cyber-security"
+  },
+  "brochureUrl": null,
+  "blocked": [ { "url": "Download Brochure button", "why": "lead form, not opened" } ],
+  "fee": {
+    "printed": "Domestic: Yearly Fee Plan ₹25,000; Total Fee Plan ₹50,000 (both specialisations)",
+    "variants": [
+      "International: Yearly $417; Total $833",
+      "One-time registration fee: ₹1,500",
+      "Examination fee per year: Indian ₹3,000; SAARC ₹3,000; International $50",
+      "Marketing line: EMI starting ₹3,210/month* (not a fee to print)"
+    ],
+    "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:2327 MCA.fees '₹50K'",
+    "verdict": "MATCH",
+    "note": "MAJOR: note only, no change. ₹50,000 excludes registration and exam fees."
+  },
+  "duration": { "value": "2 years", "max": null, "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Pass in an undergraduate (bachelor) programme of at least three years in any stream from a UGC recognised university, with a minimum aggregate of 50% or equivalent grade. 5% relaxation for SC/ST candidates. Final-semester bachelor's students may apply (provisional admission).",
+    "mathsRequired": false,
+    "minPercent": 50,
+    "relaxation": "5% for SC/ST",
+    "source": "https://onlineyenepoya.com/programs/online-mca-cloud-computing-and-cyber-security",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:2306 'Graduation with 50% marks from recognized university' (top-level fallback)",
+    "verdict": "DIFFERS (relaxation and final-semester route missing)"
+  },
+  "specialisations": { "list": ["Computer Science and Information Technology", "Cloud Computing and Cyber Security"], "general": false, "source": "https://onlineyenepoya.com/", "accessed": "2026-12-03", "siteNow": "lib/data.ts:2326 same two", "verdict": "MATCH" },
+  "structure": { "semesters": 4, "credits": null, "creditsNote": "FAQ says 80; CS-IT matrix shows 20/20/20/24; Cloud matrix 20 each. Conflict, not printed.", "project": "Semester 4 Project (Cloud page FAQ: final semester entirely project-focused)", "internship": "NOT PUBLISHED", "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it" },
+  "curriculum": [
+    { "semester": 1, "track": "Computer Science and Information Technology", "subjects": ["Fundamentals of C Programming", "Probability and Statistics", "Generative AI for App Development", "Database Management Systems", "HTML, CSS, and JavaScript for Web Development"], "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it" },
+    { "semester": 2, "track": "Computer Science and Information Technology", "subjects": ["Operating Systems", "Python Programming", "Data Structures and Algorithms", "Cloud Computing Foundations", "UI Development Using React"], "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it" },
+    { "semester": 3, "track": "Computer Science and Information Technology", "subjects": ["Software Testing and Quality Assurance", "Web Application Development and Deployment", "Machine Learning for Developers", "Java Programming", "Advanced Database Management Systems"], "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it" },
+    { "semester": 4, "track": "Computer Science and Information Technology", "subjects": ["Project"], "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it" }
+  ],
+  "trackHighlights": {
+    "Cloud Computing and Cyber Security": {
+      "items": ["Programming foundations (C, Python)", "Operating Systems, Networking, Linux, Windows Server", "AWS cloud administration and networking", "Microsoft Azure and hybrid cloud management", "Ethical hacking and penetration testing", "Cyber forensics and incident analysis", "SIEM and SOC operations using Splunk", "Capstone project in Semester IV"],
+      "note": "Course matrix on this page duplicates the CS-IT matrix; do not print a semester list for this track.",
+      "source": "https://onlineyenepoya.com/programs/online-mca-cloud-computing-and-cyber-security"
+    }
+  },
+  "learning": [
+    { "item": "24x7 LMS access to self-learning material, on any device", "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it" },
+    { "item": "Live vs pre-recorded classes: page states both ('Live Online Classes' badge; FAQ 'pre-recorded lectures'). Conflict, not printed.", "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it" }
+  ],
+  "examMode": { "value": "Online proctored examinations", "status": "FOUND", "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it" },
+  "careerSupport": [
+    { "item": "Career roles listed only (e.g. Software Developer, Cyber Security Analyst, Cloud Solutions Architect, DevOps Engineer). No placement service described.", "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it" }
+  ],
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 11173, "year": "2026-27", "session": "July", "mode": "Online(OL)", "program": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 3180, "year": "2025-26", "session": "", "mode": "Online(OL)", "program": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 3141, "year": "2024-25", "session": "", "mode": "Online (Entitled)", "program": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": { "status": "not checked" },
+  "guideReady": true,
+  "decisions": [
+    "Fee (MAJOR): note only; FIX-LOG note that ₹50K excludes ₹1,500 registration and ₹3,000/year exam fee.",
+    "Eligibility: add MCA-specific eligibility with SC/ST relaxation.",
+    "Specs: keep both; CS-IT semester list only.",
+    "Credits and live/recorded: conflict, not printed.",
+    "Internship line and topCompanies: drop."
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "manipal-academy-higher-education-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/manipal-academy-higher-education-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "MAHE's online MCA is aimed at working professionals: it asks for work experience, or a Statement of Purpose video from fresh graduates. The first three semesters are a shared core. The specialisation arrives only in semester 4, as three courses built on Microsoft Azure or GitHub certification topics.",
+      "sources": [
+        "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      ]
+    },
+    "structure": {
+      "text": "The programme carries 80 credits over four semesters. Semester 4 combines your specialisation courses with Project Work, and semesters 2 and 3 each include a Skill Lab.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "24 months, 4 semesters",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+        },
+        {
+          "label": "Credits",
+          "value": "80",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "4 years",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+        },
+        {
+          "label": "Project",
+          "value": "Project Work in semester 4",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+        },
+        {
+          "label": "Study time",
+          "value": "15 to 20 hours a week",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+        }
+      ],
+      "sources": [
+        "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Mathematics for Computing",
+          "Business Communication",
+          "Problem Solving using C",
+          "Operating Systems",
+          "Software Engineering"
+        ],
+        "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Database Management with Structured Query Language",
+          "Data Analytics and Visualization with Python",
+          "Object Oriented Programming with Java",
+          "Data Structures and Algorithms",
+          "Skill Lab - I"
+        ],
+        "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Computer Networks",
+          "Web Technologies",
+          "Machine Learning Methods",
+          "Data Visualization Using Tableau and Power BI",
+          "Research Methodology",
+          "Skill Lab - II"
+        ],
+        "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Entrepreneurship and Innovation",
+          "Project Work",
+          "Specialisation courses"
+        ],
+        "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      }
+    ],
+    "learning": {
+      "text": "Everything runs online, from enrolment and classes to projects and exams.",
+      "items": [
+        {
+          "text": "Fully online: enrolment, orientation, classes, assignments, projects and examinations.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+        },
+        {
+          "text": "Dedicated course mentors.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+        },
+        {
+          "text": "Round-the-clock student support.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+        }
+      ],
+      "sources": [
+        "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "specSlug": "artificial-intelligence-and-machine-learning",
+        "text": "Semester 4 courses: Introduction to AI in Azure (AI-901), Introduction to Microsoft Azure Data (DP-900) and Develop AI apps and agents on Azure (AI-103).",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      },
+      {
+        "name": "Cloud Computing",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Semester 4 courses: Introduction to Cloud Infrastructure (AZ-900), Introduction to Microsoft Azure Data (DP-900) and Microsoft Azure Administrator (AZ-104).",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      },
+      {
+        "name": "Cybersecurity",
+        "specSlug": "cybersecurity",
+        "text": "Semester 4 courses: Introduction to Microsoft Security, Compliance, and Identity (SC-900), Introduction to Cloud Infrastructure (AZ-900) and a course on Microsoft's security operations platform (SC-200).",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      },
+      {
+        "name": "Full Stack Development",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Semester 4 courses: GitHub Foundations (GH-900), GitHub Copilot (GH-300) and Develop AI Apps and Agents on Azure (AI-103).",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      }
+    ],
+    "examMode": {
+      "value": "End-term proctored online exam each semester",
+      "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+    },
+    "eligibility": {
+      "text": "A 10+2+3 bachelor's degree in Computer Science, Computer Applications or IT, or an equivalent, with at least 50% aggregate. Graduates of other disciplines must have studied mathematics at 10+2 or in their bachelor's, and they complete bridge courses. You also need work experience; fresh graduates submit a Statement of Purpose video instead.",
+      "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You already have a job and want an MCA that asks for work experience.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want Azure or GitHub certification topics inside the degree.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You can set aside 15 to 20 hours a week.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You did not study maths at 10+2 or in your degree and your degree is not in computing. MAHE asks for one of them.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want specialist subjects early. They come only in semester 4.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "MAHE's specialisation comes only in semester 4. Until then the core of Java, SQL, Python analytics and machine learning sets your base, and the specialisation then tilts you toward cloud, AI, security or full stack work.",
+      "roles": [
+        "Software developer",
+        "Full stack developer",
+        "Cloud engineer",
+        "Machine learning engineer",
+        "Cybersecurity analyst"
+      ],
+      "support": [
+        {
+          "text": "Live industry interaction sessions.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+        },
+        {
+          "text": "Recorded modules on communication, resume writing and professional etiquette.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+        },
+        {
+          "text": "An AI-powered placement portal with unlimited mock interviews.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+        },
+        {
+          "text": "Placement drives and job fairs.",
+          "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+        }
+      ],
+      "sources": [
+        "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need work experience for the MAHE online MCA?",
+        "a": "Work experience is required. Fresh graduates can apply by submitting a Statement of Purpose video.",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      },
+      {
+        "q": "Can a non-computer graduate join the MAHE online MCA?",
+        "a": "Yes, if you studied mathematics at 10+2 or in your bachelor's. You complete bridge courses and need at least 50% aggregate.",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      },
+      {
+        "q": "When do I start my specialisation in the MAHE online MCA?",
+        "a": "In semester 4. Each specialisation adds three courses there, beside Project Work and Entrepreneurship and Innovation.",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      },
+      {
+        "q": "Which specialisations does the MAHE online MCA offer?",
+        "a": "Four: AI and ML, Cloud Computing, Cybersecurity and Full Stack Development.",
+        "source": "https://www.onlinemanipal.com/online-mca-degree-working-professionals-mahe"
+      }
+    ]
+  }
+}

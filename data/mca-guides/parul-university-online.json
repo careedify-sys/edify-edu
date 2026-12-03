@@ -1,0 +1,183 @@
+{
+  "id": "parul-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/parul-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Parul University's online MCA has three specialisations: Cybersecurity & Forensic, Full Stack Web Development, and AI / Machine Learning. The core mixes Java, PHP, Python and cloud infrastructure, and every student also studies computer vision and cyber security in semester 3. Semester 4 is a single major project.",
+      "sources": [
+        "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf"
+      ]
+    },
+    "structure": {
+      "text": "Specialisation courses come in semesters 2 and 3, one and then two. Semester 3 adds a seminar and minor project, and semester 4 is the major project.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf"
+        },
+        {
+          "label": "Specialisation courses",
+          "value": "One in semester 2, two in semester 3",
+          "source": "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Seminar & Minor Project in semester 3; Major Project in semester 4",
+          "source": "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf"
+        }
+      ],
+      "sources": [
+        "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Fundamental of Programming",
+          "Advanced Database Management System",
+          "Operating System and Shell Programming",
+          "Java Programming",
+          "Data Structures and Algorithms",
+          "Professional Communication Skill"
+        ],
+        "source": "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Advanced Java Programming",
+          "Data Communications and Networking",
+          "Open-source Technology Using PHP",
+          "Advanced Software Engineering",
+          "Cloud Infrastructure and Services",
+          "Specialisation course I"
+        ],
+        "source": "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Python Programming",
+          "Computer Vision",
+          "Cyber Security",
+          "Seminar & Minor Project",
+          "Specialisation courses II and III"
+        ],
+        "source": "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Major Project"
+        ],
+        "source": "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf"
+      }
+    ],
+    "learning": {
+      "text": "Classes are live and recorded, on an LMS you can open at any hour.",
+      "items": [
+        {
+          "text": "Live and recorded sessions.",
+          "source": "https://paruluniversity.online/postgraduate/online-mca-program/"
+        },
+        {
+          "text": "An LMS with 24/7 access to recorded lectures, study material and discussion forums.",
+          "source": "https://paruluniversity.online/postgraduate/online-mca-program/"
+        }
+      ],
+      "sources": [
+        "https://paruluniversity.online/postgraduate/online-mca-program/"
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Cybersecurity & Forensic",
+        "text": "Information and Network Security in semester 2; Advanced Cryptography and Blockchain Security and Digital Forensics and Cyber Law in semester 3.",
+        "source": "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf"
+      },
+      {
+        "name": "Full Stack Web Development",
+        "text": "Advanced Web Development Framework using Laravel in semester 2; NoSQL MongoDB and Mern Stack Development in semester 3.",
+        "source": "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf"
+      },
+      {
+        "name": "Artificial Intelligence / Machine Learning",
+        "text": "Artificial Intelligence & Robotics in semester 2; Machine Learning and Deep Learning in semester 3.",
+        "source": "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf"
+      }
+    ],
+    "examMode": {
+      "value": "Online AI-proctored exams that you can take from anywhere; 70% end-semester and 30% continuous evaluation",
+      "source": "https://paruluniversity.online/wp-content/uploads/2025/08/FAQs.pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want full stack skills with Laravel, MongoDB and the MERN stack.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You would like to sit exams from anywhere instead of travelling to a centre.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You want a whole final semester for one major project.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You need exams at a physical centre. The university runs them in online mode only.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You want many specialist subjects. Each specialisation adds three courses.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Parul's three specialisations each lead somewhere different: Cybersecurity & Forensic toward security and forensics, Full Stack Web Development toward web work, and AI / Machine Learning toward ML roles.",
+      "roles": [
+        "Software developer",
+        "Full stack developer",
+        "Cybersecurity analyst",
+        "Digital forensics analyst",
+        "Machine learning engineer"
+      ],
+      "support": [
+        {
+          "text": "Dedicated placement assistance.",
+          "source": "https://paruluniversity.online/postgraduate/online-mca-program/"
+        },
+        {
+          "text": "Career development and competence building.",
+          "source": "https://paruluniversity.online/postgraduate/online-mca-program/"
+        }
+      ],
+      "sources": [
+        "https://paruluniversity.online/postgraduate/online-mca-program/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Are Parul online MCA exams held online?",
+        "a": "Yes, in online mode only. They are AI-proctored, and you can take them from anywhere.",
+        "source": "https://paruluniversity.online/wp-content/uploads/2025/08/FAQs.pdf"
+      },
+      {
+        "q": "Which specialisations does the Parul online MCA offer?",
+        "a": "Three: Cybersecurity & Forensic, Full Stack Web Development, and Artificial Intelligence / Machine Learning.",
+        "source": "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf"
+      },
+      {
+        "q": "Is there a project in the Parul online MCA?",
+        "a": "Yes. Semester 3 has a seminar and minor project, and semester 4 is a major project.",
+        "source": "https://paruluniversity.online/wp-content/uploads/2026/02/Final-MCA-Online.pdf"
+      }
+    ]
+  }
+}

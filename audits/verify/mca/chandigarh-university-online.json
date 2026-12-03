@@ -1,0 +1,101 @@
+{
+  "id": "chandigarh-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://www.onlinecu.in/online-mca.php",
+  "pageUrlNote": "CU Online portal; not linked from cuchd.in (record comment lib/data.ts:2958-2960)",
+  "brochureUrl": null,
+  "blocked": [],
+  "fee": {
+    "printed": "Online MCA Program Fee INR 1,75,000 (struck); After Early Bird Scholarship INR 1,31,250/-",
+    "variants": [
+      "List fee INR 1,75,000 (struck through)",
+      "After early bird scholarship INR 1,31,250",
+      "Annual payment INR 65,625 (page shows INR 1,31,250 / 2)",
+      "Semester payment INR 32,813 (page shows INR 1,31,250 / 4); header 'Fee Per Semester ₹ 32,813/-'",
+      "Book your seat by paying ₹10,000",
+      "Commented-out (not displayed) INR 1,20,000 in the HTML: ignored"
+    ],
+    "source": "https://www.onlinecu.in/online-mca.php",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:2972 programFees.mca 155000; :3042 '₹1.55L'; lib/content.ts:4183 metaDesc 'Rs. 155K total'",
+    "verdict": "DIFFERS",
+    "note": "MAJOR: note only, no change"
+  },
+  "duration": { "value": "2 years", "max": null, "source": "https://www.onlinecu.in/online-mca.php", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Passed BCA / B.Sc. (Computer Science) / B.Sc. (IT) / B.E. (CSE) / B.Tech. (CSE) / B.E. (IT) / B.Tech. (IT), or any graduation degree (e.g. B.E / B.Tech / B.Sc. / B.Com. / B.A / B.Voc) with Mathematics, Business Mathematics, Programming or Statistics at 10+2 level or at graduation level",
+    "mathsRequired": true,
+    "mathsNote": "Mathematics, Business Mathematics, Programming or Statistics at 10+2 or graduation",
+    "minPercent": null,
+    "source": "https://www.onlinecu.in/online-mca.php",
+    "accessed": "2026-12-03",
+    "siteNow": "no MCA eligibility; lib/data.ts:2993 is the MBA rule",
+    "verdict": "MISSING ON OUR SITE"
+  },
+  "specialisations": {
+    "list": ["Cloud Computing", "Full Stack Development", "Data Analytics", "Artificial Intelligence and Machine Learning", "Agentic AI"],
+    "general": false,
+    "ourSpecs": ["Cloud Computing", "Full Stack Development", "Data Analytics", "Artificial Intelligence and Machine Learning"],
+    "notOffered": [],
+    "officialMissingOnSite": ["Agentic AI"],
+    "source": "https://www.onlinecu.in/online-mca.php",
+    "accessed": "2026-12-03"
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": 80,
+    "creditsBySemester": { "1": 20, "2": 20, "3": 20, "4": 20 },
+    "project": "Semester 4 Capstone Project (Specialization-Based) (with Live Industry Project), 12 credits",
+    "internship": "Built-in internship/job opportunity and internship support, as stated",
+    "source": "https://www.onlinecu.in/online-mca.php"
+  },
+  "curriculum": [
+    { "semester": 1, "track": "all", "subjects": ["Advanced Database Management System", "Advanced Computer Networks", "Web Programming", "Python Programming", "Network Security and Cryptography"] },
+    { "semester": 2, "track": "all", "subjects": ["Advanced Internet Programming", "Design and Analysis of Algorithms", "Software Testing", "Web Application Development", "Cyber Security"] },
+    { "semester": 3, "track": "Cloud Computing", "subjects": ["Introduction to Cloud Computing", "Introduction to Amazon Web Services", "Introduction to Microsoft Azure services", "Cloud Programming", "Cloud Virtualization"] },
+    { "semester": 3, "track": "Full Stack Development", "subjects": ["HTML, CSS and Javascript", "User Interface, Experience, Design", "DevOps -1 (GIT, Jenkins, Docker)", "Software Architecture", "Prototyping"] },
+    { "semester": 3, "track": "Data Analytics", "subjects": ["Data Analytics Using Python", "SQL for Data Analytics", "Web Analytics", "Digital Media Analytics", "IOT and Data Analytics"] },
+    { "semester": 3, "track": "Artificial Intelligence and Machine Learning", "subjects": ["Machine Learning in Python", "Statistics and Python in Machine Learning", "Business Application of Machine Learning", "Deep Learning and NLP", "Web, Social Analytics and Visualization"] },
+    { "semester": 3, "track": "Agentic AI", "subjects": ["Advanced NLP & Language Model", "Agentic AI & Multi-Agent Systems", "RAG Systems & Knowledge Engineering", "Large Language Model Engineering", "AI for FinTech : fraud Detection, UPI/India Stack agents, DPDP Compliance"] },
+    { "semester": 4, "track": "Cloud Computing", "subjects": ["Introduction to Google Cloud services", "Introduction to IBM Cloud Services", "Capstone Project (Specialization-Based) (with Live Industry Project)"] },
+    { "semester": 4, "track": "Full Stack Development", "subjects": ["Web Services- Rest API, ReactJS, NodeJS Development", "DevOps-2 (Ansible, Puppet, Nagios)", "Capstone Project (Specialization-Based) (with Live Industry Project)"] },
+    { "semester": 4, "track": "Data Analytics", "subjects": ["Data Analytics using R", "Data Analytics for Decision Making", "Capstone Project (Specialization-Based) (with Live Industry Project)"] },
+    { "semester": 4, "track": "Artificial Intelligence and Machine Learning", "subjects": ["Big Data Hadoop", "AI for Enterprise", "Capstone Project (Specialization-Based) (with Live Industry Project)"] },
+    { "semester": 4, "track": "Agentic AI", "subjects": ["AI Governance, Ethics & Research Methods", "AI Product Management : Strategy, Road Mapping, Go-to-market", "Capstone Project (Specialization-Based) (with Live Industry Project)"] }
+  ],
+  "curriculumNote": "Each Semester 1-3 course is 4 credits; Semester 4 electives 4 credits each, capstone 12. Separate 'Programme Elective' lists under Sem II/III do not appear in the semester tables: not for print",
+  "curriculumSource": "https://www.onlinecu.in/online-mca.php",
+  "siteSyllabusDiff": "lib/content.ts:4177 AIML Sem 4 'Big data hadoop | IOT cloud and watson analytics | Major project' vs official 'Big Data Hadoop | AI for Enterprise | Capstone Project'; Sem 4 'Major Project' label on all tracks vs official capstone name",
+  "learning": {
+    "items": ["Learning Management System powered by UpGrad", "Interactive industry expert sessions", "24x7 learner support", "Harvard ManageMentor courses"],
+    "source": "https://www.onlinecu.in/online-mca.php",
+    "accessed": "2026-12-03"
+  },
+  "examMode": {
+    "value": null,
+    "printed": "On Demand Examination: students schedule the examination when they are ready. Online or centre not stated",
+    "source": "https://www.onlinecu.in/online-mca.php",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:2986 'Online'",
+    "verdict": "FIX (R1 neutral line)"
+  },
+  "careerSupport": {
+    "items": ["End-to-end placement support", "Internship support", "Resume writing workshops", "Mock interviews", "Career coaching sessions", "LinkedIn masterclass", "Access to a job portal"],
+    "source": "https://www.onlinecu.in/online-mca.php",
+    "accessed": "2026-12-03",
+    "notRecorded": "hiring-partner counts, alumni employer names, survey percentages"
+  },
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 11730, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Chandigarh University", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 13404, "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "name": "Chandigarh University", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 576, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Chandigarh University", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "guideReady": true
+}

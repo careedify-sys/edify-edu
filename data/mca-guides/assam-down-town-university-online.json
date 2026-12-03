@@ -1,0 +1,170 @@
+{
+  "id": "assam-down-town-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/assam-down-town-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Assam Down Town University's online MCA builds the second year around two projects: Project I in semester 3 and a 12-credit Project II in semester 4. The first year covers programming and data structures, Python, Java, algorithms, web technology and data visualisation. You choose Data Science or AI/ML in semester 3 and keep it to the end.",
+      "sources": [
+        "https://adtuonline.in/mca.html"
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 and 2 are common to everyone. Each of the last two semesters has one specialisation paper.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years (4 semesters)",
+          "source": "https://adtuonline.in/mca.html"
+        },
+        {
+          "label": "Projects",
+          "value": "Project I in semester 3 (6 credits) and Project II in semester 4 (12 credits)",
+          "source": "https://adtuonline.in/mca.html"
+        },
+        {
+          "label": "Specialisation",
+          "value": "Chosen in semester 3 and continued to the last semester",
+          "source": "https://adtuonline.in/mca.html"
+        }
+      ],
+      "sources": [
+        "https://adtuonline.in/mca.html"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Programming and Data Structures (With Lab)",
+          "Operating Systems",
+          "Computer Organization and Architecture",
+          "Fundamentals of Discrete Mathematics",
+          "Web Technology (With Lab)",
+          "Fundamentals of Probability and Statistics"
+        ],
+        "source": "https://adtuonline.in/mca.html"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Python Programming (With Lab)",
+          "Object Oriented Paradigm Using JAVA (With Lab)",
+          "Design and Analysis of Algorithms",
+          "Usability Design of Software Application",
+          "Data Visualization",
+          "Computer Network and Information Security"
+        ],
+        "source": "https://adtuonline.in/mca.html"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Database Management Systems (With Lab)",
+          "Introduction to Computer Graphics",
+          "Project I",
+          "Programme Elective I (specialisation)"
+        ],
+        "source": "https://adtuonline.in/mca.html"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Cloud Fundamentals",
+          "Computer Vision",
+          "Project II",
+          "Programme Elective II (specialisation)"
+        ],
+        "source": "https://adtuonline.in/mca.html"
+      }
+    ],
+    "learning": {
+      "items": [
+        {
+          "text": "Fully online, with live and recorded sessions.",
+          "source": "https://adtuonline.in/mca.html"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Data Science",
+        "specSlug": "data-science",
+        "text": "Introduction to Data Science in semester 3, then Business Analytics in semester 4.",
+        "source": "https://adtuonline.in/mca.html"
+      },
+      {
+        "name": "Artificial Intelligence and Machine Learning",
+        "specSlug": "artificial-intelligence-machine-learning",
+        "text": "Listed by the university as AI/ML. Fundamentals of AI/ML in semester 3, then Deep Learning and Neural Networks in semester 4.",
+        "source": "https://adtuonline.in/mca.html"
+      }
+    ],
+    "eligibility": {
+      "text": "A recognised bachelor's degree. The university prints no minimum percentage and no maths requirement for the MCA.",
+      "source": "https://adtuonline.in/faq.html",
+      "anyDisciplineAsPrinted": true
+    },
+    "examMode": {
+      "value": "Online end-semester exams through a secure, AI-enabled proctored system",
+      "source": "https://adtuonline.in/evaluation-system.html"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your degree is in any subject. Assam Down Town prints no maths requirement and no minimum percentage.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You like long project work. Two projects run across semesters 3 and 4.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a wide choice of specialisations. There are two, with one paper each in semesters 3 and 4.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You want to write exams at a centre. The end-semester exams are online and proctored.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Python, Java and database labs build a developer base, and computer vision in semester 4 leans toward machine learning work.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Data analyst",
+        "Machine learning engineer",
+        "Database administrator"
+      ],
+      "sources": [
+        "https://adtuonline.in/mca.html"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths for the Assam Down Town online MCA?",
+        "a": "No maths requirement is printed, and neither is a minimum percentage. You need a recognised bachelor's degree.",
+        "source": "https://adtuonline.in/faq.html"
+      },
+      {
+        "q": "When do I choose a specialisation in the Assam Down Town online MCA?",
+        "a": "In semester 3, and you stay with it to the last semester. The options are Data Science and AI/ML.",
+        "source": "https://adtuonline.in/mca.html"
+      },
+      {
+        "q": "How are Assam Down Town online MCA exams held?",
+        "a": "End-semester exams are online, through a secure, AI-enabled proctored system.",
+        "source": "https://adtuonline.in/evaluation-system.html"
+      },
+      {
+        "q": "How many projects does the Assam Down Town online MCA include?",
+        "a": "Two. Project I comes in semester 3 and Project II in semester 4.",
+        "source": "https://adtuonline.in/mca.html"
+      }
+    ]
+  }
+}

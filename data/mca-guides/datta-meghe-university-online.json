@@ -1,0 +1,172 @@
+{
+  "id": "datta-meghe-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/datta-meghe-university-online-online-mca-2026-12.md",
+  "officialDomains": [
+    "dmiheronline.edu.in"
+  ],
+  "sections": {
+    "overview": {
+      "text": "DMIHER packs its online MCA coursework into the first year. Semester 1 covers software engineering, UI frameworks and front-end development, and semester 2 moves to applied machine learning, R and deep learning. The second year is two pieces of applied work: an AI implementation capstone, then in-plant project work or a company internship.",
+      "sources": [
+        "https://www.dmiheronline.edu.in/master-of-computer-applications"
+      ]
+    },
+    "structure": {
+      "text": "Semester 2 has two elective pairs, such as reinforcement learning or enterprise applications. The final two semesters carry one item each.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 academic years, 4 semesters",
+          "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+        },
+        {
+          "label": "Semester 3",
+          "value": "AI implementation capstone",
+          "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+        },
+        {
+          "label": "Semester 4",
+          "value": "In-plant project work and seminar, or a company internship",
+          "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+        },
+        {
+          "label": "Medium",
+          "value": "English",
+          "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+        }
+      ],
+      "sources": [
+        "https://www.dmiheronline.edu.in/master-of-computer-applications"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Mathematical Logic Combination & Graph Theory",
+          "Advanced Software Engineering",
+          "UI Frameworks",
+          "Front End Development & Programming",
+          "GEC (Database Design Development)",
+          "SEC (Front End Development & Programming Lab)",
+          "SEC (Database Design Development Lab)",
+          "AECC (Business Communication)"
+        ],
+        "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Applied Machine Learning",
+          "Statistical Data Analytics with R",
+          "DSE (Reinforcement Learning | Develop Enterprise Application)",
+          "DSE (Deep Learning | Application integration)",
+          "GEC (Software Testing and Quality Assurance)",
+          "SEC (Machine Learning Lab)",
+          "SEC (R programming Lab)",
+          "AECC (Research Methodology with Writing Research Paper)"
+        ],
+        "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "AI implementation Capstone"
+        ],
+        "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "In plant Project Work and Seminar / Company Internship"
+        ],
+        "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+      }
+    ],
+    "learning": {
+      "text": "Teaching runs on an LMS with recorded and live classes.",
+      "items": [
+        {
+          "text": "Recorded lectures, live sessions, e-books, discussion forums and interactive assignments on an LMS.",
+          "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+        },
+        {
+          "text": "Medium of instruction is English.",
+          "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+        }
+      ]
+    },
+    "examMode": {
+      "value": "Online exams on a secure proctored system",
+      "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+    },
+    "eligibility": {
+      "text": "A BCA or a bachelor's degree in Computer Science Engineering or equivalent, or a B.Sc., B.Com. or B.A. with Mathematics at 10+2 or graduation level (with bridge courses). At least 50% in graduation (45% for reserved categories), and a pass in DMIHER-CET, MAH-MCA CET or a similar national or state entrance test. Final-year students may apply.",
+      "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want AI and machine learning from semester 2 onward.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want a full semester of company work. Semester 4 offers in-plant project work or a company internship.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You have not taken an MCA entrance test and do not plan to. DMIHER asks for one.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You prefer exams at a centre. DMIHER runs them online with proctoring.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "DMIHER lists career tracks for the MCA by role and names no employers. Front-end development in semester 1, then machine learning and R in semester 2, suit web development and data analysis.",
+      "roles": [
+        "Software developer",
+        "Full-stack developer",
+        "Data analyst",
+        "Systems analyst",
+        "Database administrator"
+      ],
+      "support": [
+        {
+          "text": "Career support and placement guidance for online learners: resume building, mock interviews and access to job opportunities.",
+          "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+        }
+      ],
+      "sources": [
+        "https://www.dmiheronline.edu.in/master-of-computer-applications"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can a B.Com graduate join the DMIHER online MCA?",
+        "a": "Yes, if you had Mathematics at 10+2 or in your degree. You take bridge courses and need at least 50% in graduation, or 45% in a reserved category.",
+        "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+      },
+      {
+        "q": "Is there an entrance test for the DMIHER online MCA?",
+        "a": "Yes. DMIHER asks for DMIHER-CET, MAH-MCA CET or a similar national or state entrance test.",
+        "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+      },
+      {
+        "q": "What happens in the second year of the DMIHER online MCA?",
+        "a": "Semester 3 is an AI implementation capstone. Semester 4 is in-plant project work and a seminar, or a company internship.",
+        "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+      },
+      {
+        "q": "Are DMIHER online MCA exams online?",
+        "a": "Yes. DMIHER conducts them online on a secure proctored system.",
+        "source": "https://www.dmiheronline.edu.in/master-of-computer-applications"
+      }
+    ]
+  }
+}

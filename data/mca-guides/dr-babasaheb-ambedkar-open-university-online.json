@@ -1,0 +1,163 @@
+{
+  "id": "dr-babasaheb-ambedkar-open-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/dr-babasaheb-ambedkar-open-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "BAOU's online MCA, run by its Centre for Online Education, spends three semesters on coursework and the fourth on one 24-credit internship cum industrial project. Each coursework semester ends with a Programming Skills paper, and the course list leans toward web and mobile development, with PHP, ASP.Net, Java and cross-platform mobile apps.",
+      "sources": [
+        "https://baouonline.edu.in/index.php/mca"
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 to 3 have six papers each. Semester 2 and semester 3 each include one elective chosen from five options.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "4 semesters",
+          "source": "https://baouonline.edu.in/index.php/mca"
+        },
+        {
+          "label": "Semester 4",
+          "value": "Internship cum Industrial Project, 24 credits",
+          "source": "https://baouonline.edu.in/index.php/mca"
+        },
+        {
+          "label": "Assessment",
+          "value": "Continuous evaluation through assignments 30%, term-end evaluation 70%",
+          "source": "https://baouonline.edu.in/index.php/mca"
+        }
+      ],
+      "sources": [
+        "https://baouonline.edu.in/index.php/mca"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Data Structure and Algorithms",
+          "Relational Database Management System",
+          "Web Development Technologies",
+          "Operating Systems",
+          "Software Engineering and Software Project Management",
+          "Programming Skills - I"
+        ],
+        "source": "https://baouonline.edu.in/index.php/mca"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Object Oriented Concepts and Programming",
+          "Web Application Development using PHP",
+          "Web Development Technologies with ASP.Net",
+          "Computer Networking",
+          "Elective-I, one of: Cloud Infrastructure and Services / Data Analytics using R / Big Data / Mobile Operating Systems / Applications and Network Security",
+          "Programming Skills - II"
+        ],
+        "source": "https://baouonline.edu.in/index.php/mca"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Object Oriented Unified Modeling",
+          "Problem Solving using Python",
+          "Cross Platform Mobile Application Development",
+          "Internet Programming with Java",
+          "Elective-II, one of: Principles of Cyber Security / Artificial Intelligence and Machine Learning / Components and Applications of Internet of Things / Digital Records and Cyber Forensics / Intellectual Property Rights in Cyberspace",
+          "Programming Skills - III"
+        ],
+        "source": "https://baouonline.edu.in/index.php/mca"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Internship cum Industrial Project"
+        ],
+        "source": "https://baouonline.edu.in/index.php/mca"
+      }
+    ],
+    "learning": {
+      "text": "Study is built on self-learning material, recorded lectures and online counselling.",
+      "items": [
+        {
+          "text": "Self-learning material and a syllabus published for each subject.",
+          "source": "https://baouonline.edu.in/index.php/mca"
+        },
+        {
+          "text": "Recorded video lectures for each subject, with some still marked coming soon.",
+          "source": "https://baouonline.edu.in/index.php/mca"
+        },
+        {
+          "text": "Online counselling sessions on a published schedule.",
+          "source": "https://baouonline.edu.in/index.php/mca"
+        },
+        {
+          "text": "Instructors reachable through discussion groups, bulletin boards, chat rooms, email or telephone.",
+          "source": "https://baouonline.edu.in/index.php/faqs"
+        }
+      ]
+    },
+    "eligibility": {
+      "text": "A BCA, a B.Sc in Computer Science or IT, a B.E or B.Tech in CSE or IT, or an equivalent degree. Any other graduate may apply, preferably with Mathematics at 10+2 or graduation level. You need at least 50% (45% for reserved categories). Without a Mathematics background, a bridge course is compulsory.",
+      "source": "https://baouonline.edu.in/index.php/mca"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You are a graduate without maths and can take a bridge course.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want a full semester of industry work. Semester 4 is an internship cum industrial project.",
+          "basis": "structure"
+        },
+        {
+          "text": "You want to build web and mobile apps. PHP, ASP.Net, Java and cross-platform mobile development are core papers.",
+          "basis": "syllabus"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want regular live lectures. BAOU leans on self-learning material, recorded video and scheduled counselling.",
+          "basis": "learning"
+        }
+      ]
+    },
+    "careers": {
+      "text": "BAOU's MCA page does not describe a career or placement service. With PHP, ASP.Net, Java and cross-platform mobile papers, the course is built for web and mobile development.",
+      "roles": [
+        "Web developer",
+        "Mobile app developer",
+        "Software developer",
+        "Database administrator",
+        "Systems analyst"
+      ],
+      "sources": [
+        "https://baouonline.edu.in/index.php/mca"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the BAOU online MCA without Mathematics?",
+        "a": "Yes. Any graduate may apply, preferably with Mathematics, and those without a Mathematics background must take a compulsory bridge course. You need at least 50%, or 45% in a reserved category.",
+        "source": "https://baouonline.edu.in/index.php/mca"
+      },
+      {
+        "q": "What is in the last semester of the BAOU online MCA?",
+        "a": "Semester 4 is a single internship cum industrial project worth 24 credits.",
+        "source": "https://baouonline.edu.in/index.php/mca"
+      },
+      {
+        "q": "How is the BAOU online MCA assessed?",
+        "a": "Assignments make up 30% through continuous evaluation, and the term-end evaluation makes up 70%. The MCA page does not state whether the term-end exam is online or at a centre.",
+        "source": "https://baouonline.edu.in/index.php/mca"
+      },
+      {
+        "q": "Does the BAOU online MCA have specialisations?",
+        "a": "No. You choose one elective in semester 2 and one in semester 3, each from five options.",
+        "source": "https://baouonline.edu.in/index.php/mca"
+      }
+    ]
+  }
+}

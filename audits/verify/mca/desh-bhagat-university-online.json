@@ -1,0 +1,171 @@
+{
+  "id": "desh-bhagat-university-online",
+  "name": "Desh Bhagat University (DBU) Online",
+  "checkedOn": "2026-12-03",
+  "checker": "fact-checker (MCA chunk m01)",
+  "major": false,
+  "pageUrl": "https://dbuonline.in/program/master-of-computer-applications-2/",
+  "brochureUrl": "https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf",
+  "blocked": [],
+  "siteRecord": "lib/data.ts:6224-6316 (programFees :6230 has no mca; MCA block :6281-6290; examMode :6256; eligibility :6262); data/university-profiles/desh-bhagat-university-online.json:139 programmes.MCA. No hub content JSON.",
+  "fee": {
+    "printed": "Program Fee INR 88,000; INR 22,000 per semester",
+    "variants": [
+      "Examination fee INR 1,500 per semester (programme page, brochure) vs Rs 1,000 per semester (specialisation pages): conflicting, not printed",
+      "One-time application fee INR 500 (brochure)"
+    ],
+    "source": "https://dbuonline.in/program/master-of-computer-applications-2/ ; https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf",
+    "siteNow": "lib/data.ts:6283 \"₹1.2L\"",
+    "verdict": "DIFFERS"
+  },
+  "duration": {
+    "value": "2 years / 4 semesters",
+    "max": null,
+    "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+  },
+  "eligibility": {
+    "value": "BCA or Bachelor's degree in Computer Science/Engineering or equivalent, or B.Sc./B.A./B.Com/BBA with Mathematics at 10+2 or graduation level (with an additional bridge course as per university norms)",
+    "mathsRequired": true,
+    "minPercent": null,
+    "minPercentNote": "Specialisation pages say minimum 45%; not on programme page or brochure",
+    "source": "https://dbuonline.in/program/master-of-computer-applications-2/ ; https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf",
+    "siteNow": "lib/data.ts:6262 \"Bachelor’s degree with at least 45% marks\"",
+    "verdict": "DIFFERS"
+  },
+  "specialisations": {
+    "list": [
+      "Cyber Security & Forensics",
+      "AI & Data Science"
+    ],
+    "general": false,
+    "source": "https://dbuonline.in/program/master-of-computer-applications-2/ ; https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf",
+    "siteNow": [
+      "Cyber Security",
+      "AI and Data Science"
+    ],
+    "remove": [],
+    "nameMap": {
+      "Cyber Security": "Cyber Security & Forensics"
+    },
+    "officialMissing": []
+  },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "project": "Capstone Project in Semesters 1, 2 and 3",
+    "internship": "Semester 4 Industrial Training",
+    "source": "https://dbuonline.in/program/master-of-computer-applications-2/"
+  },
+  "curriculum": [
+    {
+      "semester": 1,
+      "subjects": [
+        "MCAS-101OL Emerging Technologies",
+        "MCAS-102OL Emerging Technologies - Lab",
+        "MCAS-103OL Relational Database Management System",
+        "MCAS-104OL Relational Database Management System - Lab",
+        "MCAS-105OL Computer Oriented Numerical and Statistical Methods",
+        "MCAS-106OL Software Engineering",
+        "MCAS-107OL Capstone Project"
+      ],
+      "source": "https://dbuonline.in/program/master-of-computer-applications-2/",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 2,
+      "subjects": [
+        "MCAS-201OL C# Programming",
+        "MCAS-202OL C# Programming - Lab",
+        "MCAS-203OL Design and Analysis Of Algorithm",
+        "MCAS-204OL Design and Analysis Of Algorithm - Lab",
+        "MCAS-205OL Artificial Intelligence",
+        "MCAS-206OL Digital Marketing",
+        "MCAS-207OL Capstone Project",
+        "Elective-I: MCAC-209OL Data Warehousing and Data Mining"
+      ],
+      "source": "https://dbuonline.in/program/master-of-computer-applications-2/",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 3,
+      "subjects": [
+        "MCAS-301OL Java Programming",
+        "MCAS-302OL Java Programming - Lab",
+        "MCAS-303OL Python",
+        "MCAS-304OL Python - Lab",
+        "MCAS-305OL Big Data Analytics",
+        "MCAS-306OL Cloud Computing",
+        "MCAS-307OL Cloud Computing - Lab",
+        "MCAS-308OL Capstone Project",
+        "Elective-II (choose one): MCAC-309OL Internet of Things OR MCAC-310OL Machine Learning"
+      ],
+      "source": "https://dbuonline.in/program/master-of-computer-applications-2/",
+      "accessed": "2026-12-03"
+    },
+    {
+      "semester": 4,
+      "subjects": [
+        "MCAS-401OL Industrial Training"
+      ],
+      "source": "https://dbuonline.in/program/master-of-computer-applications-2/",
+      "accessed": "2026-12-03"
+    }
+  ],
+  "learning": [
+    {
+      "claim": "Academic delivery through an LMS with partial self-paced content: weekly modules, video repository, e-books / OER / DBU digital library, weekly case study discussions",
+      "source": "https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf"
+    },
+    {
+      "claim": "Weekly live interactive sessions by subject experts and live doubt-clearing sessions through the LMS",
+      "source": "https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf"
+    },
+    {
+      "claim": "Continuous handholding by mentors; 24x7 student support",
+      "source": "https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf"
+    }
+  ],
+  "examMode": {
+    "value": "Online exams with a flexible exam slot booking system",
+    "source": "https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf",
+    "siteNow": "lib/data.ts:6256 \"Online\"",
+    "verdict": "MATCH"
+  },
+  "careerSupport": [
+    {
+      "claim": "Placement assistance and student career support; resume enrichment with project-based learning",
+      "source": "https://dbuonline.in/wp-content/uploads/2026/11/DBU-ONLINE-BROCHURE-2027.pdf"
+    }
+  ],
+  "deb": {
+    "rows": [
+      {
+        "sr": "11380",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "4565",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "sr": "5012",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      }
+    ],
+    "online202627": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (small university): print Rs 88,000 programme fee (Rs 22,000 per semester), as printed by the programme page and brochure. Replace ₹1.2L, which has no source. Add programFees.mca only through the existing per-period/total mechanism; the printed figure is a programme total, so it may read as total.",
+    "Exam fee: Rs 1,500 vs Rs 1,000 per semester across official pages. Not printed (R8).",
+    "Eligibility: print the Mathematics rule from the programme page and brochure. The 45% floor appears only on the specialisation pages; print it labelled as stated on the university specialisation pages, or omit. Recommended: omit the % (the two primary documents do not state one).",
+    "Specs: keep both; rename display \"Cyber Security\" to the official \"Cyber Security & Forensics\" in guide text (URL unchanged).",
+    "Guide-ready: yes."
+  ]
+}

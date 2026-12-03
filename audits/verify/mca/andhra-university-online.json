@@ -1,0 +1,92 @@
+{
+  "id": "andhra-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca",
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca (Semester 2-4 tabs)", "why": "subjects not present in the served HTML" },
+    { "url": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca (Download Brochure)", "why": "button has no URL" }
+  ],
+  "fee": {
+    "printed": "Total ₹76,200 (programme ₹71,200 + application ₹1,000 + examination ₹4,000, as printed in the university's own table)",
+    "variants": [
+      "Program Fees: ₹17,800 per semester; Total ₹71,200",
+      "Application Fees: ₹1,000 (Semester 1)",
+      "Examination Fees: ₹1,000 per semester; Total ₹4,000",
+      "Table Total row: Sem 1 ₹19,800; Sem 2-4 ₹18,800 each; Total ₹76,200",
+      "Other fees where applicable: backlog exam ₹500 per paper; project/dissertation ₹400; degree certificate ₹1,200 + ₹200 per belated year; consolidated marks memo ₹600 + ₹100 per belated year",
+      "International: USD 904 (USD 226 per semester)",
+      "Scholarships and fee concessions are not available for this program at the moment"
+    ],
+    "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca",
+    "accessed": "2026-12-03",
+    "siteNow": "no MCA fee on the record (no programDetails.MCA, no programFees.mca); top-level feeMin/feeMax 60000-200000",
+    "verdict": "MISSING ON OUR SITE",
+    "note": "MAJOR: note only, no change"
+  },
+  "duration": { "value": "2 years (4 semesters)", "max": null, "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Passed BCA / Bachelor Degree in Computer Science Engineering or equivalent, or passed B.Sc / B.Com / BA with mathematics at 10+2 level or at graduation level (with additional bridge courses as per university norms), and at least 50% marks (45% for reserved category) in the qualifying exam",
+    "mathsRequired": true,
+    "minPercent": 50,
+    "reservedRelaxation": "45% for reserved category",
+    "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca",
+    "accessed": "2026-12-03",
+    "siteNow": "top-level lib/data.ts:4982 'Graduation with 50% marks' (MBA-style); profile programmes.MCA.eligibility truncated",
+    "verdict": "FIX"
+  },
+  "specialisations": { "list": [], "general": true, "ourSpecs": [], "notOffered": [], "officialMissingOnSite": [], "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca", "accessed": "2026-12-03" },
+  "structure": {
+    "semesters": 4,
+    "credits": null,
+    "project": "NOT PUBLISHED (only a project/dissertation fee line)",
+    "internship": "NOT PUBLISHED",
+    "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca"
+  },
+  "curriculum": [
+    { "semester": 1, "track": "all", "subjects": ["Operating Systems (4 credits)", "Computer Organization (4 credits)", "Data Warehousing & Data Mining (4 credits)", "Object Oriented Programming (4 credits)", "Artificial Intelligence (4 credits)"] }
+  ],
+  "curriculumNote": "Semesters 2-4 not present in the served page; do not print",
+  "curriculumSource": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca",
+  "learning": {
+    "items": [
+      "Delivered 100% online through the university's Learning Management System",
+      "Live interactive online sessions and pre-recorded lectures on the LMS",
+      "Tutorials and a Quick Learning Book",
+      "Digital textbook",
+      "Simulated case studies",
+      "Practice tests and assignments"
+    ],
+    "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca",
+    "accessed": "2026-12-03"
+  },
+  "examMode": {
+    "value": "Continuous evaluation 30% (two MCQ-based assignments per subject); semester-end exams 70%, conducted as online, proctored exams",
+    "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:4976 'Online'",
+    "verdict": "MATCH"
+  },
+  "careerSupport": {
+    "items": [
+      "Career guidance on career planning, industry trends and skill development",
+      "Placement guidance: opportunities, internships and placement guidance",
+      "The university states it cannot promise specific job offers or salaries"
+    ],
+    "source": "https://onlineausde.andhrauniversity.edu.in/programme-detail/mca",
+    "accessed": "2026-12-03"
+  },
+  "deb": {
+    "online2026_27": true,
+    "rows": [
+      { "srNo": 12277, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "Andhra University", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 11717, "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "name": "Andhra University", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "srNo": 483, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "Andhra University", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "guideReady": true
+}

@@ -1,0 +1,158 @@
+{
+  "id": "swami-rama-himalayan-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/swami-rama-himalayan-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Swami Rama Himalayan University's online MCA has a work-experience entry route: two years of work experience plus a bachelor's degree in any discipline. Its final semester also gives you a choice between project work and research work. Electives come in pairs, such as cryptocurrency and blockchain against optimisation techniques, or AI against cryptography.",
+      "sources": [
+        "https://srhuonline.com/mca-ol.html"
+      ]
+    },
+    "structure": {
+      "text": "Each semester carries 20 credits. Semesters 2 and 3 each include two discipline-specific elective pairs, and the whole of semester 4 is project or research work.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://srhuonline.com/mca-ol.html"
+        },
+        {
+          "label": "Credits per semester",
+          "value": "20",
+          "source": "https://srhuonline.com/mca-ol.html"
+        },
+        {
+          "label": "Semester 4",
+          "value": "Project Work or Research Work, 20 credits",
+          "source": "https://srhuonline.com/mca-ol.html"
+        }
+      ],
+      "sources": [
+        "https://srhuonline.com/mca-ol.html"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Advanced Data Structures",
+          "Discrete Mathematics",
+          "Advanced Computer Architecture",
+          "Data Communication and Computer Networks",
+          "Software Engineering & Project Management"
+        ],
+        "source": "https://srhuonline.com/mca-ol.html"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Advanced Data Base Management Systems",
+          "Advanced Java Programming",
+          "Advanced Operating Systems",
+          "Theory of Automata",
+          "Discipline Specific Elective-I: Cryptocurrency and Blockchain Technologies / Computer Based Optimization Techniques",
+          "Discipline Specific Elective-II: DevOps and Microservices / Social Network Analytics"
+        ],
+        "source": "https://srhuonline.com/mca-ol.html"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Design and Analysis of Algorithms",
+          "Compiler Design",
+          "Advanced Python Programming",
+          "Full Stack Development",
+          "Discipline Specific Elective-III: Cryptography / Artificial Intelligence",
+          "Discipline Specific Elective-IV: Data Visualization Techniques / Digital Forensics"
+        ],
+        "source": "https://srhuonline.com/mca-ol.html"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Project Work, or Research Work"
+        ],
+        "source": "https://srhuonline.com/mca-ol.html"
+      }
+    ],
+    "learning": {
+      "text": "The MCA runs online, and so does internal assessment.",
+      "items": [
+        {
+          "text": "Mode of learning: online.",
+          "source": "https://srhuonline.com/mca-ol.html"
+        },
+        {
+          "text": "All continuous internal assessments are conducted online.",
+          "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+        }
+      ]
+    },
+    "examMode": {
+      "value": "End-semester examinations with AI-assisted remote proctoring",
+      "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+    },
+    "eligibility": {
+      "text": "A BCA, B.Sc (Computer Science or IT), B.E or B.Tech (CSE or IT) or equivalent, or any graduation degree, preferably with Mathematics at 10+2 or graduation level, with at least 50% marks (45% for reserved categories). A second route takes at least 2 years of work experience and a bachelor's degree in any discipline, preferably with Mathematics at 10+2 or graduation level.",
+      "source": "https://srhuonline.com/mca-ol.html"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You have worked for two years or more and hold a degree in any discipline.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You lean toward research. Semester 4 can be research work instead of a project.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You are not comfortable with facial recognition and biometric checks. End-semester exams use AI-assisted remote proctoring.",
+          "basis": "examMode"
+        },
+        {
+          "text": "You want a specialisation on the degree. SRHU offers elective pairs instead, such as AI or cryptography.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "SRHU's programme page names career roles and no placement service. Full stack development in semester 3 and the DevOps and Microservices elective lean toward web and cloud work.",
+      "roles": [
+        "Software developer",
+        "Full-stack developer",
+        "Data analyst",
+        "Systems analyst",
+        "Cloud engineer"
+      ],
+      "sources": [
+        "https://srhuonline.com/mca-ol.html"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the SRHU online MCA on work experience?",
+        "a": "Yes. With at least 2 years of work experience, a bachelor's degree in any discipline qualifies, preferably with Mathematics at 10+2 or graduation level.",
+        "source": "https://srhuonline.com/mca-ol.html"
+      },
+      {
+        "q": "What marks do I need for the SRHU online MCA?",
+        "a": "At least 50% in the qualifying exam, or 45% for reserved categories.",
+        "source": "https://srhuonline.com/mca-ol.html"
+      },
+      {
+        "q": "How are SRHU online MCA exams conducted?",
+        "a": "End-semester exams use AI-assisted remote proctoring, and internal assessments are conducted online.",
+        "source": "https://srhuonline.com/Assesment-&-exam-regulation.html"
+      },
+      {
+        "q": "Is there a project in the SRHU online MCA?",
+        "a": "Semester 4 is either project work or research work, worth 20 credits.",
+        "source": "https://srhuonline.com/mca-ol.html"
+      }
+    ]
+  }
+}

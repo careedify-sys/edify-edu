@@ -1,0 +1,228 @@
+{
+  "id": "sharda-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/sharda-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Sharda's online MCA is built for people who already hold a BCA or a B.Sc. in computer science. It runs for 2 years over four semesters, with a shared first year of computing, Python, Java and machine learning foundations. You pick a track at the start of semester 3, and the course ends with a capstone project or professional portfolio.",
+      "sources": [
+        "https://shardaonline.ai/programs/sharda/mca/"
+      ]
+    },
+    "structure": {
+      "text": "Semesters 1 and 2 are common to all learners. In semesters 3 and 4 you take a small common core plus the courses of your chosen track.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://shardaonline.ai/programs/sharda/mca/"
+        },
+        {
+          "label": "Intakes",
+          "value": "January and July",
+          "source": "https://shardaonline.ai/programs/sharda/mca/"
+        },
+        {
+          "label": "Credits",
+          "value": "80 in total",
+          "source": "https://shardaonline.ai/programs/sharda/mca/"
+        },
+        {
+          "label": "Track choice",
+          "value": "At the start of semester 3",
+          "source": "https://shardaonline.ai/programs/sharda/mca/"
+        },
+        {
+          "label": "Project",
+          "value": "Capstone Project / Professional Portfolio in semester 4",
+          "source": "https://shardaonline.ai/programs/sharda/mca/"
+        }
+      ],
+      "sources": [
+        "https://shardaonline.ai/programs/sharda/mca/"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Database Management Systems & SQL",
+          "Computational Thinking & Problem Solving",
+          "Operating Systems (Unix & the Command Line)",
+          "Computer Systems, Digital Logic & Architecture",
+          "Mathematics for Computing: Logic, Statistics & Linear Algebra Essentials",
+          "Database Systems & SQL Lab",
+          "Computational Thinking & Problem Solving Lab",
+          "Operating Systems Lab"
+        ],
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Data Structures & Algorithmic Problem Solving",
+          "Application Development with Python",
+          "Applied Machine Learning & AI Foundations",
+          "Data Structures Lab",
+          "Application Development with Python Lab",
+          "Applied Machine Learning & AI Lab",
+          "Data Warehousing & Mining",
+          "Software Engineering, Agile & DevOps Practices",
+          "Aptitude, Logical Reasoning & Professional Skills",
+          "Object-Oriented Programming with Java"
+        ],
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Design & Analysis of Algorithms (with Lab)",
+          "Object-Oriented Modelling & Design Patterns (with Lab)",
+          "IT Project & Product Management"
+        ],
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Capstone Project / Professional Portfolio"
+        ],
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      }
+    ],
+    "learning": {
+      "text": "Study runs on a web platform and a mobile app, with labs that open in the browser.",
+      "items": [
+        {
+          "text": "A web platform with study material and digitised lectures.",
+          "source": "https://shardaonline.ai/programs/sharda/mca/"
+        },
+        {
+          "text": "Virtual labs in the browser, including a Docker sandbox, ML notebooks and a cyber range.",
+          "source": "https://shardaonline.ai/programs/sharda/mca/"
+        },
+        {
+          "text": "A progress dashboard, AI-generated quizzes and AI code review.",
+          "source": "https://shardaonline.ai/programs/sharda/mca/"
+        },
+        {
+          "text": "A mobile app with in-app coding, the timetable, attendance and class chat.",
+          "source": "https://shardaonline.ai/programs/sharda/mca/"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "AI & Generative AI",
+        "specSlug": "artificial-intelligence-machine-learning",
+        "text": null,
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      },
+      {
+        "name": "Data Science & Big Data",
+        "specSlug": "data-science",
+        "text": "Semester 3 brings Statistical Methods for Data-Driven Decisions, Business Intelligence and Predictive Analytics with Machine Learning. Semester 4 adds Data Engineering, Time Series Analytics and Cloud Data Platforms & DataOps.",
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      },
+      {
+        "name": "Cybersecurity",
+        "specSlug": "cybersecurity",
+        "text": "Semester 3 brings Network Security & Cryptography, Cyber Threat Intelligence and Cyber Security: Concept and Practices. Semester 4 adds Ethical Hacking & Vulnerability Assessment, Cloud Security and Digital Forensics & Privacy.",
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      },
+      {
+        "name": "MLOps & AI Engineering",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Covers Advanced Machine Learning, Model Deployment & Serving and Data Engineering for ML Systems, then model monitoring, Kubernetes and GenAI Ops.",
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      },
+      {
+        "name": "Full-Stack Development",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Covers mobile and cross-platform apps, frontend and backend engineering, then modern frameworks, AI-powered web apps and DevOps for full stack.",
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      },
+      {
+        "name": "Cloud Computing",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Covers cloud networking and security, containers and infrastructure as code, then cloud services, IoT and edge computing, and cloud-native microservices.",
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      }
+    ],
+    "eligibility": {
+      "text": "BCA / B.Sc. CS. The university prints no minimum percentage and no separate maths rule.",
+      "source": "https://shardaonline.ai/programs/sharda/mca/"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You hold a BCA or a B.Sc. in computer science and want to go further in the same field.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want hands-on labs, such as Docker and a cyber range, without installing anything yourself.",
+          "basis": "learning"
+        },
+        {
+          "text": "You want a year of shared foundations before you commit to a track.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "Your degree is a B.Com, a B.A or a non-computing B.Sc. The printed rule names only BCA and B.Sc CS.",
+          "basis": "eligibility"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Each track lines up with a kind of job: ML engineering, data, full stack, cloud or security. The shared first year of Python, Java, algorithms and DevOps practices covers developer roles whichever track you take.",
+      "roles": [
+        "Software developer",
+        "Machine learning engineer",
+        "Data engineer",
+        "Full stack developer",
+        "Cloud engineer",
+        "Cybersecurity analyst"
+      ],
+      "support": [
+        {
+          "text": "An AI interviewer for mock interviews and a resume builder.",
+          "source": "https://shardaonline.ai/programs/sharda/mca/"
+        },
+        {
+          "text": "Access to a placement counsellor.",
+          "source": "https://shardaonline.ai/programs/sharda/mca/"
+        }
+      ],
+      "sources": [
+        "https://shardaonline.ai/programs/sharda/mca/"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the Sharda online MCA with a B.Com or B.A.?",
+        "a": "The printed eligibility is BCA / B.Sc. CS. Ask the university before you apply if your degree is in another subject.",
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      },
+      {
+        "q": "When do I choose a track in the Sharda online MCA?",
+        "a": "At the start of semester 3. The first two semesters are common to everyone.",
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      },
+      {
+        "q": "Which tracks does the Sharda online MCA offer?",
+        "a": "The programme page publishes course lists for AI & Generative AI, MLOps & AI Engineering, Data Science & Big Data, Full-Stack Development, Cloud Computing and Cybersecurity.",
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      },
+      {
+        "q": "Does the Sharda online MCA end with a project?",
+        "a": "Yes. Semester 4 has a Capstone Project / Professional Portfolio.",
+        "source": "https://shardaonline.ai/programs/sharda/mca/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "id": "maharishi-markandeshwar-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/maharishi-markandeshwar-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "MMU's online MCA has no named specialisation. You fill four elective slots instead, each with three options, covering subjects like AI, cryptography, blockchain and IoT. The last semester splits in two: take one full industrial project, or stay in class for machine learning and PHP and do a second project.",
+      "sources": [
+        "https://online.mmumullana.org/assets/pdf/mca.pdf"
+      ]
+    },
+    "structure": {
+      "text": "Projects run through the whole course. Project-I sits in semester 2, an industry internship viva-voce in semester 3, and semester 4 ends with either an industrial project or Project-II.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+        },
+        {
+          "label": "Electives",
+          "value": "Four elective slots in semesters 3 and 4, three options each",
+          "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Project-I in semester 2; Industrial Project or Project-II in semester 4",
+          "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+        },
+        {
+          "label": "Internship",
+          "value": "Industry Internship Viva-Voce in semester 3",
+          "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+        }
+      ],
+      "sources": [
+        "https://online.mmumullana.org/assets/pdf/mca.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Data Structure using C++",
+          "Advanced Database Management System",
+          "Operating System",
+          "Software Engineering",
+          "Business Intelligence and its Applications",
+          "Data Structure using C++ Lab",
+          "Advanced Database Management System Lab",
+          "Seminar-I"
+        ],
+        "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Object Oriented Programming using Java",
+          "Web Technologies",
+          "Data Communication & Networking",
+          "Software Testing and Quality Assurance",
+          "Digital Marketing",
+          "Object Oriented Programming using Java Lab",
+          "Web Technologies Lab",
+          "Project-I"
+        ],
+        "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Programming with Python",
+          "Cloud Computing",
+          "Advanced Computer Architecture",
+          "Elective-I: Advanced Java Programming, Mobile Application Development or NoSQL Database",
+          "Elective-II: Artificial Intelligence, Software Project Management or Cryptography & Network Security",
+          "Programming with Python Lab",
+          "Cloud Computing Lab",
+          "Lab based on Elective-I",
+          "Industry Internship Viva-Voce"
+        ],
+        "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Route A: Industrial Project",
+          "Route B: Machine Learning",
+          "Route B: Open Source Technologies using PHP",
+          "Route B, Elective-III: Blockchain Technology, Computer Graphics or Design and Analysis of Algorithms",
+          "Route B, Elective-IV: Big Data, Data Mining and Warehousing or Internet of Things",
+          "Route B: Open Source Technologies using PHP Lab",
+          "Route B: Project-II",
+          "General Fitness & Professional Aptitude Viva-Voce"
+        ],
+        "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+      }
+    ],
+    "learning": {
+      "text": "Teaching mixes live sessions with recorded lectures, and each student gets a course mentor.",
+      "items": [
+        {
+          "text": "Live, interactive instructor-led sessions, with regular webinars and live classes.",
+          "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+        },
+        {
+          "text": "Pre-recorded audio-video lectures and e-content for reference.",
+          "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+        },
+        {
+          "text": "A dedicated course mentor for each student, and a discussion forum for peer interaction.",
+          "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+        },
+        {
+          "text": "Virtual labs and real-world projects for building a portfolio.",
+          "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+        }
+      ],
+      "sources": [
+        "https://online.mmumullana.org/assets/pdf/mca.pdf"
+      ]
+    },
+    "examMode": {
+      "value": "Computer-based online proctored exams, with AI-powered proctoring",
+      "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+    },
+    "eligibility": {
+      "text": "A BCA, a B.Sc in Computer Science or IT, a B.E or B.Tech in CSE or IT, or an equivalent degree. Graduates of other fields such as B.A, B.Com or B.Voc can also apply, preferably with Mathematics at 10+2 or graduation level. Students with no maths background take compulsory bridge courses, and the university prints no minimum percentage.",
+      "source": "https://online.mmumullana.org/view-program/online-master-of-computer-application"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You studied commerce or arts. MMU accepts other graduates and gives bridge courses to those without maths.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You would rather spend your last semester on one long industrial project than on more classes.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want to build your own mix of subjects. Four elective slots offer three options each.",
+          "basis": "structure"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want one specialisation name on your degree. MMU gives you four elective slots instead, with three options in each.",
+          "basis": "structure"
+        },
+        {
+          "text": "You want a paper exam in a hall. MMU's exams are computer-based and proctored online with AI.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Software testing and quality assurance in semester 2 and cloud computing in semester 3 add testing and cloud work to the usual developer and database routes.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Software tester",
+        "Database administrator",
+        "Cloud engineer"
+      ],
+      "support": [
+        {
+          "text": "Career assistance and virtual job fairs.",
+          "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+        },
+        {
+          "text": "Professional mentorship through webinars and expert talks.",
+          "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+        },
+        {
+          "text": "Help from student relationship managers.",
+          "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+        }
+      ],
+      "sources": [
+        "https://online.mmumullana.org/assets/pdf/mca.pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can I join the MMU online MCA without maths?",
+        "a": "Yes. Graduates without a maths background can apply, and they take compulsory bridge courses. Maths at 10+2 or graduation level is preferred, not required.",
+        "source": "https://online.mmumullana.org/view-program/online-master-of-computer-application"
+      },
+      {
+        "q": "Does the MMU online MCA include an internship?",
+        "a": "Semester 3 has an Industry Internship Viva-Voce. In semester 4 you can also choose a full Industrial Project instead of coursework.",
+        "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+      },
+      {
+        "q": "Are the MMU online MCA exams held online?",
+        "a": "Yes. Exams are computer-based and proctored online, with AI-powered proctoring.",
+        "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+      },
+      {
+        "q": "Does the MMU online MCA have specialisations?",
+        "a": "No named specialisation. You choose subjects in four elective slots, with three options in each.",
+        "source": "https://online.mmumullana.org/assets/pdf/mca.pdf"
+      }
+    ]
+  }
+}

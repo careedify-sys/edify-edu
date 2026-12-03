@@ -1,0 +1,66 @@
+{
+  "id": "swami-rama-himalayan-university-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://srhuonline.com/mca-ol.html",
+  "feePageUrl": "https://srhuonline.com/fee-structure.html",
+  "examRegulationUrl": "https://srhuonline.com/Assesment-&-exam-regulation.html",
+  "brochureUrl": null,
+  "blocked": [ { "url": "Download Brochure", "why": "lead form, not opened" } ],
+  "fee": {
+    "printed": "Total Regular Fee ₹ 69,000 (Indian students)",
+    "variants": [
+      "Per semester (Indian): Enrollment Fee ₹1,000 (Sem I only); Program Fee ₹15,000; Exam Fee ₹2,000; Total Semester Fee ₹18,000 (Sem I), ₹17,000 (Sem II-IV)",
+      "Fee page: Yearly Payment ₹67,000; One-Time Payment ₹65,000 (conflicts with summary table yearly ₹33,000 / regular ₹34,500): not printed",
+      "Supplementary Examination Fee ₹1,000 per course",
+      "MCA with Internship: Total Regular Fee ₹83,000 (₹7,000 apprenticeship fee in Sem I and Sem III); yearly ₹81,000; one-time ₹79,000",
+      "International: Course Fee $450/year, Exam Fee $50/year, Total $900; enrolment $15",
+      "SAARC and other Asian countries: Total ₹78,600; enrolment ₹1,000"
+    ],
+    "source": "https://srhuonline.com/fee-structure.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:11005 'Not published'; :10982-10983 feeMin/feeMax 0; page-content JSON redFlags[0] and fee FAQ say not published",
+    "verdict": "MISSING ON OUR SITE",
+    "note": "Small university: print ₹69,000 Total Regular Fee as printed; no discount plans"
+  },
+  "duration": { "value": "2 years, 4 semesters", "max": null, "source": "https://srhuonline.com/mca-ol.html", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "Passed BCA / B.Sc. (Computer Science) / B.Sc. (IT) / B.E. (CSE) / B.Tech. (CSE) / B.E. (IT) / B.Tech. (IT) or equivalent; OR any graduation degree (B.E./B.Tech./B.Sc./B.Com./B.A./B.Voc. etc.) preferably with Mathematics at 10+2 or graduation level; at least 50% marks (45% for reserved category) in the qualifying examination. Work-experience route: at least 2 years' work experience and a bachelor's degree in any discipline, preferably with Mathematics at 10+2 or graduation level.",
+    "mathsRequired": "preferred",
+    "minPercent": 50,
+    "relaxation": "45% for reserved category",
+    "source": "https://srhuonline.com/mca-ol.html",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:10985 MBA rule (CA/CS/ICWA/CMA route)",
+    "verdict": "DIFFERS (MBA-style rule)"
+  },
+  "specialisations": { "list": [], "general": true, "source": "https://srhuonline.com/mca-ol.html", "accessed": "2026-12-03", "siteNow": "lib/data.ts:11004 ['General']", "verdict": "MATCH" },
+  "structure": { "semesters": 4, "credits": null, "creditsNote": "Each semester table prints TOTAL 20 credits; no programme total printed", "project": "Semester 4: Project Work (OLMPW241) OR Research Work (OLMRD241), 20 credits", "internship": "Separate 'MCA with Internship' variant on the fee page", "source": "https://srhuonline.com/mca-ol.html" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["OLMCA111 Advanced Data Structures", "OLMCA112 Discrete Mathematics", "OLMCA113 Advanced Computer Architecture", "OLMCA114 Data Communication and Computer Networks", "OLMCA115 Software Engineering & Project Management"], "credits": 20 },
+    { "semester": 2, "subjects": ["OLMCA121 Advanced Data Base Management Systems", "OLMCA122 Advanced Java Programming", "OLMCA123 Advanced Operating Systems", "OLMCA124 Theory of Automata", "Discipline Specific Elective-I (OLMCE121 Cryptocurrency and Blockchain Technologies / OLMCE122 Computer Based Optimization Techniques)", "Discipline Specific Elective-II (OLMCE123 DevOps and Microservices / OLMCE124 Social Network Analytics)"], "credits": 20 },
+    { "semester": 3, "subjects": ["OLMCA231 Design and Analysis of Algorithms", "OLMCA232 Compiler Design", "OLMCA233 Advanced Python Programming", "OLMCA234 Full Stack Development", "Discipline Specific Elective-III (OLMCE231 Cryptography / OLMCE232 Artificial Intelligence)", "Discipline Specific Elective-IV (OLMCE233 Data Visualization Techniques / OLMCE234 Digital Forensics)"], "credits": 20 },
+    { "semester": 4, "subjects": ["OLMPW241 Project Work, or OLMRD241 Research Work"], "credits": 20 }
+  ],
+  "curriculumSource": "https://srhuonline.com/mca-ol.html",
+  "learning": [
+    { "item": "Mode of learning: online", "source": "https://srhuonline.com/mca-ol.html" },
+    { "item": "Continuous internal assessments are all conducted online", "source": "https://srhuonline.com/Assesment-&-exam-regulation.html" }
+  ],
+  "examMode": { "value": "End-semester examinations with AI-assisted remote proctoring (facial recognition and biometric verification; AI monitors video, audio and movement)", "status": "FOUND", "source": "https://srhuonline.com/Assesment-&-exam-regulation.html" },
+  "careerSupport": [ { "item": "Career roles listed only: Software Architect, Data Scientist, Systems Analyst, Cloud Solutions Engineer, IT Project Manager", "source": "https://srhuonline.com/mca-ol.html" } ],
+  "intake": { "value": "Admissions open for January Intake (2027)", "source": "https://srhuonline.com/mca-ol.html" },
+  "deb": {
+    "online2026_27": true,
+    "rows": [ { "srNo": 12012, "year": "2026-27", "session": "July", "mode": "Online(OL)", "program": "MASTER OF COMPUTER APPLICATIONS" } ],
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": { "status": "not checked" },
+  "guideReady": true,
+  "decisions": [
+    "Fee: print ₹69,000 Total Regular Fee as printed; no discount plans (conflict); fix JSON red flag and fee FAQ.",
+    "Eligibility: add MCA-specific printed rule; MCA pages must not show the MBA rule.",
+    "Exam: keep Online; AI-assisted remote proctoring as stated by the university."
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "id": "yenepoya-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/yenepoya-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Yenepoya offers its online MCA in two specialisations: Computer Science and Information Technology, and Cloud Computing and Cyber Security. The CS and IT track brings generative AI into semester 1 and React into semester 2. The final semester of both tracks is given over to a project.",
+      "sources": [
+        "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it",
+        "https://onlineyenepoya.com/programs/online-mca-cloud-computing-and-cyber-security"
+      ]
+    },
+    "structure": {
+      "text": "The semester list below is for the Computer Science and IT track. Semesters 1 to 3 have five subjects each.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years",
+          "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it"
+        },
+        {
+          "label": "Project",
+          "value": "Semester 4 is entirely project work",
+          "source": "https://onlineyenepoya.com/programs/online-mca-cloud-computing-and-cyber-security"
+        }
+      ],
+      "sources": [
+        "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Fundamentals of C Programming",
+          "Probability and Statistics",
+          "Generative AI for App Development",
+          "Database Management Systems",
+          "HTML, CSS, and JavaScript for Web Development"
+        ],
+        "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Operating Systems",
+          "Python Programming",
+          "Data Structures and Algorithms",
+          "Cloud Computing Foundations",
+          "UI Development Using React"
+        ],
+        "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Software Testing and Quality Assurance",
+          "Web Application Development and Deployment",
+          "Machine Learning for Developers",
+          "Java Programming",
+          "Advanced Database Management Systems"
+        ],
+        "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Project"
+        ],
+        "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it"
+      }
+    ],
+    "learning": {
+      "text": "Study material sits on an LMS you can open at any time.",
+      "items": [
+        {
+          "text": "Round-the-clock LMS access to self-learning material, on any device.",
+          "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Computer Science and Information Technology",
+        "specSlug": "computer-science-and-information-technology",
+        "text": "Covers C, Python, Java, React, databases, cloud foundations and machine learning for developers, ending with a semester 4 project.",
+        "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it"
+      },
+      {
+        "name": "Cloud Computing and Cyber Security",
+        "specSlug": "cloud-computing-and-cyber-security",
+        "text": "The programme page highlights AWS cloud administration, Microsoft Azure and hybrid cloud, ethical hacking, cyber forensics, and SIEM and SOC operations using Splunk. A capstone project closes semester 4.",
+        "source": "https://onlineyenepoya.com/programs/online-mca-cloud-computing-and-cyber-security"
+      }
+    ],
+    "examMode": {
+      "value": "Online proctored examinations",
+      "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it"
+    },
+    "eligibility": {
+      "text": "A bachelor's degree of at least three years in any stream from a UGC-recognised university, with at least 50% aggregate or an equivalent grade. SC and ST candidates get a 5% relaxation. Final-semester students may apply for provisional admission.",
+      "source": "https://onlineyenepoya.com/programs/online-mca-cloud-computing-and-cyber-security",
+      "anyDisciplineAsPrinted": true
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want to move into cloud and security work. One track covers AWS, Azure, ethical hacking and SOC operations.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "Your degree is in any stream. Yenepoya prints no maths requirement.",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You are in your final semester now. You can apply for provisional admission.",
+          "basis": "eligibility"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want to sit exams at a centre. Yenepoya runs online proctored exams.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "Yenepoya names career roles but no placement service for the MCA. The CS and IT track teaches React, Java and web deployment, and the other track covers cloud and cyber security.",
+      "roles": [
+        "Software developer",
+        "Full-stack developer",
+        "Cloud engineer",
+        "Cybersecurity analyst",
+        "DevOps engineer"
+      ],
+      "sources": [
+        "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths for the Yenepoya online MCA?",
+        "a": "Yenepoya prints no maths rule. You need a three-year bachelor's degree in any stream with at least 50% aggregate, with a 5% relaxation for SC and ST candidates.",
+        "source": "https://onlineyenepoya.com/programs/online-mca-cloud-computing-and-cyber-security"
+      },
+      {
+        "q": "Which specialisations does the Yenepoya online MCA offer?",
+        "a": "Two: Computer Science and Information Technology, and Cloud Computing and Cyber Security.",
+        "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it"
+      },
+      {
+        "q": "Are Yenepoya online MCA exams online?",
+        "a": "Yes. Yenepoya states that it conducts online proctored examinations.",
+        "source": "https://onlineyenepoya.com/programs/online-mca-computer-science-and-it"
+      },
+      {
+        "q": "What happens in the last semester of the Yenepoya online MCA?",
+        "a": "The final semester is entirely project work.",
+        "source": "https://onlineyenepoya.com/programs/online-mca-cloud-computing-and-cyber-security"
+      }
+    ]
+  }
+}

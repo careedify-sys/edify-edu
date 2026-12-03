@@ -1,0 +1,81 @@
+{
+  "id": "lovely-professional-university-online",
+  "checkedOn": "2026-12-03",
+  "major": true,
+  "pageUrl": "https://www.lpuonline.com/master-of-computer-application",
+  "brochureUrl": null,
+  "blocked": [
+    { "url": "https://www.lpuonline.com/master-of-computer-application (Lumpsum / One-Time Payment / EMI tabs)", "why": "values load on click; not in the rendered HTML" }
+  ],
+  "fee": {
+    "printed": "Semester: Actual Fee Rs. 40,000; Applicable Fee Rs. 32,400 per sem (Student Grant 20%; the 'valid until' date is blank)",
+    "variants": [
+      "Includes examination fee of 2000 per semester; excludes the initial non-refundable registration fee of 1000",
+      "Applies to applicants from India, Sri Lanka, Bhutan, Nepal, Bangladesh and Afghanistan",
+      "Lumpsum and one-time amounts not readable (click tabs)"
+    ],
+    "total": null,
+    "source": "https://www.lpuonline.com/master-of-computer-application",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:729 programFees.mca { fee: 117440, feeMax: 130000 }; :796 MCA.fees '₹1,17,440–₹1,30,000'; comment :719 says Rs 32,500 per semester",
+    "verdict": "DIFFERS",
+    "note": "MAJOR: note only, no change. Per-semester figure now Rs 32,400 (we hold Rs 32,500); one-time figure not re-read"
+  },
+  "duration": { "value": "2 years (4 semesters); 8-10 hours/week recommended", "max": null, "source": "https://www.lpuonline.com/master-of-computer-application", "accessed": "2026-12-03" },
+  "eligibility": {
+    "value": "BCA / B.Sc. (Computer Science) / B.Sc. (IT) / bachelor's in computer science engineering or equivalent; or any graduation with Computer Science as a subject for three years with Mathematics / Statistics / QT / Business Math at graduation or 10+2; or B.A. / B.Com. / B.Sc. (any graduation) with Mathematics at graduation or 10+2 (with additional bridge courses).",
+    "mathsRequired": true,
+    "minPercent": null,
+    "source": "https://www.lpuonline.com/master-of-computer-application (FAQ JSON-LD 'eligibility criteria for Online MCA?')",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {
+    "list": ["Machine Learning & AI", "Data Science", "Cybersecurity", "Full Stack Web Development", "AR/VR (Game Development)"],
+    "general": false,
+    "note": "Page says 'offers five specializations'; curriculum tracks titled 'MCA in ...' for the same five. Cloud Computing is a semester-2 core course, not a specialisation",
+    "source": "https://www.lpuonline.com/master-of-computer-application",
+    "accessed": "2026-12-03"
+  },
+  "structure": { "semesters": 4, "credits": 104, "project": "Semester 4 Project Work; semester 3 Seminar on Summer Training (or a GE course)", "internship": "NOT PUBLISHED as an internship (decision: drop the line)", "source": "https://www.lpuonline.com/master-of-computer-application (embedded programme data)" },
+  "curriculum": [
+    { "semester": 1, "subjects": ["Object Oriented Programming using C++", "Data Warehousing and Data Mining", "Linux and Shell Scripting", "Software Engineering Practices", "Data Communication and Networking", "Skill Enhancement Course I", "Fundamentals of Computer and C Programming", "Elementary Mathematics"], "source": "https://www.lpuonline.com/master-of-computer-application", "accessed": "2026-12-03" },
+    { "semester": 2, "subjects": ["Programming in Java", "Advanced Data Structures", "Introduction to Big Data", "Cloud Computing", "Mathematical Foundation for Computer Science", "Web Technologies", "Skill Enhancement Course II"], "source": "https://www.lpuonline.com/master-of-computer-application", "accessed": "2026-12-03" },
+    { "semester": 3, "subjects": ["Programming In Python", "Discipline Specific Elective I", "Discipline Specific Elective II", "Generic Elective I", "Generic Elective II", "Skill Enhancement Course III", "Seminar on Summer Training OR one course from GE basket 1 not already chosen"], "source": "https://www.lpuonline.com/master-of-computer-application", "accessed": "2026-12-03" },
+    { "semester": 4, "subjects": ["Skill Enhancement Course IV", "Discipline Specific Elective III", "Discipline Specific Elective IV", "Generic Elective III", "Generic Elective IV", "Project Work"], "source": "https://www.lpuonline.com/master-of-computer-application", "accessed": "2026-12-03" }
+  ],
+  "learning": [
+    { "item": "LIVE lectures by faculty on weekends, plus recorded video lectures", "source": "https://www.lpuonline.com/master-of-computer-application" },
+    { "item": "Master classes and guest lectures by industry experts", "source": "https://www.lpuonline.com/master-of-computer-application" },
+    { "item": "LMS with mobile app; virtual labs; tools such as Linux, Python, SQL, Oracle DB, Java, SPSS, GitHub", "source": "https://www.lpuonline.com/master-of-computer-application" },
+    { "item": "LinkedIn Learning access", "source": "https://www.lpuonline.com/master-of-computer-application" }
+  ],
+  "examMode": { "value": "Online: 'Flexible Online Exams'", "source": "https://www.lpuonline.com/master-of-computer-application", "accessed": "2026-12-03" },
+  "careerSupport": [
+    { "item": "Placement support and placement assistance ('Placements & Other Career Support')", "source": "https://www.lpuonline.com/master-of-computer-application" }
+  ],
+  "notRecorded": ["Recruiters logo strip", "Toppers/testimonials"],
+  "deb": {
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      { "sr": "12340", "year": "2026-27", "session": "July", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" },
+      { "sr": "13220", "year": "2026-27", "session": "July", "mode": "Open and Distance Learning (ODL)", "programme": "MASTER OF COMPUTER APPLICATION" },
+      { "sr": "2536", "year": "2025-26", "session": "", "mode": "Online(OL)", "programme": "MASTER OF COMPUTER APPLICATIONS" }
+    ],
+    "onlineEntitled2026_27": true
+  },
+  "naac": "not checked (portal claims NAAC A++, score 3.68)",
+  "conflictsWithOurSite": [
+    { "field": "fee", "siteNow": "lib/data.ts:729, :796 ₹1,17,440 to ₹1,30,000 (from ₹32,500/sem)", "official": "Rs 40,000 per sem list; Rs 32,400 per sem with 20% grant", "source": "https://www.lpuonline.com/master-of-computer-application" },
+    { "field": "specs", "siteNow": "lib/data.ts:795 includes 'Cloud Computing'", "official": "five specs, Cloud Computing not among them", "source": "https://www.lpuonline.com/master-of-computer-application" },
+    { "field": "topCompanies/internshipType", "siteNow": "lib/data.ts:800-801", "official": "NOT PUBLISHED (decision: drop the lines)", "source": "https://www.lpuonline.com/master-of-computer-application" }
+  ],
+  "questions": [],
+  "decisions": [
+    "Fee (MAJOR): note only. Portal per-semester Rs 32,400 (list Rs 40,000) vs our Rs 32,500 basis",
+    "Specs (R4): remove Cloud Computing, 301 its spec URL to the MCA hub; keep the other five",
+    "Eligibility: print the FAQ rule (programme-level), as the profile already does",
+    "Exam mode FOUND (online): keep",
+    "Guide-ready: yes"
+  ]
+}

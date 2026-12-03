@@ -1,0 +1,184 @@
+{
+  "id": "mohan-babu-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/mohan-babu-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Mohan Babu University's online MCA builds in a four-week internship in semester 3 and ends with a 10-credit capstone project. The 2025-26 course list puts cloud computing and cyber security in semester 1, blockchain and IoT in semester 2, and MERN stack, DevOps and generative AI prompt engineering in semester 3. Electives cover areas such as cybersecurity, software engineering, blockchain and DevOps.",
+      "sources": [
+        "https://mbuonline.asia/online-mca.html",
+        "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+      ]
+    },
+    "structure": {
+      "text": "Semester 3 is the heaviest, with ten courses including the internship. The internship can be in industry, a national laboratory or an academic institution, and ends with a report and presentation.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years",
+          "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+        },
+        {
+          "label": "Maximum duration",
+          "value": "4 years",
+          "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+        },
+        {
+          "label": "Internship",
+          "value": "Four-week internship in semester 3, 2 credits",
+          "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+        },
+        {
+          "label": "Project",
+          "value": "Capstone project in semester 4, 10 credits",
+          "source": "https://mbuonline.asia/online-mca.html"
+        }
+      ],
+      "sources": [
+        "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Computational Statistics",
+          "Computer Organization and Architecture",
+          "Python Essentials",
+          "Database Management Systems",
+          "Software Engineering",
+          "Cloud Computing",
+          "Essentials of Cyber Security"
+        ],
+        "source": "https://mbuonline.asia/online-mca.html"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Mathematical Foundations for Computer Applications",
+          "Data Mining",
+          "Computer Networks",
+          "Object Oriented Programming through Java",
+          "Business Analytics",
+          "Internet of Things",
+          "Blockchain Technologies"
+        ],
+        "source": "https://mbuonline.asia/online-mca.html"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Internship",
+          "Operating Systems",
+          "Data Structures and Algorithms with Python",
+          "Machine Learning",
+          "Natural Language Processing",
+          "MERN Stack Development",
+          "DevOps",
+          "Generative AI Tools and Prompt Engineering",
+          "Full Stack Web Development",
+          "Entrepreneurship and Innovation Management"
+        ],
+        "source": "https://mbuonline.asia/online-mca.html"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Natural Language Processing",
+          "Full Stack Web Development",
+          "Cyber Laws and Security",
+          "Capstone Project"
+        ],
+        "source": "https://mbuonline.asia/online-mca.html"
+      }
+    ],
+    "learning": {
+      "text": "Study runs on an LMS with recorded lectures, plus live sessions at weekends.",
+      "items": [
+        {
+          "text": "An LMS with AI-driven study tools, recorded lectures and coding exercises.",
+          "source": "https://mbuonline.asia/online-mca.html"
+        },
+        {
+          "text": "Live interactive sessions on weekends.",
+          "source": "https://mbuonline.asia/"
+        },
+        {
+          "text": "More than 400 hours of recorded video content.",
+          "source": "https://mbuonline.asia/"
+        }
+      ]
+    },
+    "examMode": {
+      "value": "One proctored online semester-end examination of 3 hours per course",
+      "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "You want work experience inside the degree. A four-week internship is part of semester 3.",
+          "basis": "structure"
+        },
+        {
+          "text": "You want current web stacks. MERN stack, DevOps and full stack web development all appear in the course list.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You work weekdays. Live sessions run on weekends.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want a light final year. Semester 3 alone lists ten courses.",
+          "basis": "syllabus"
+        }
+      ]
+    },
+    "careers": {
+      "text": "The brochure describes career and placement training for online learners and names no MCA employers. MERN stack, DevOps, cloud computing and machine learning papers suit full stack, DevOps and cloud jobs.",
+      "roles": [
+        "Full-stack developer",
+        "Software developer",
+        "DevOps engineer",
+        "Machine learning engineer",
+        "Cloud engineer"
+      ],
+      "support": [
+        {
+          "text": "Career guidance and counselling, and placement training in soft skills, aptitude, mock interviews and group discussions.",
+          "source": "https://mbuonline.asia/img/mbu_online.pdf"
+        },
+        {
+          "text": "Internship opportunities, resume and LinkedIn support, and alumni mentorship.",
+          "source": "https://mbuonline.asia/img/mbu_online.pdf"
+        }
+      ],
+      "sources": [
+        "https://mbuonline.asia/img/mbu_online.pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Is there an internship in the Mohan Babu online MCA?",
+        "a": "Yes. Semester 3 has a four-week internship worth 2 credits, in industry, a national laboratory or an academic institution.",
+        "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+      },
+      {
+        "q": "How are Mohan Babu online MCA exams held?",
+        "a": "Each course ends with one proctored online semester-end exam of 3 hours.",
+        "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+      },
+      {
+        "q": "How long can I take to finish the Mohan Babu online MCA?",
+        "a": "The minimum is 2 years and the maximum is 4 years.",
+        "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+      },
+      {
+        "q": "What are the eligibility rules for the Mohan Babu online MCA?",
+        "a": "The MCA page does not print them. The university's regulations say an admission committee sets the minimum qualification each year and notifies it on the website.",
+        "source": "https://www.mbu.asia/wp-content/uploads/2026/06/MBU-CDOE-Academic-Regulations-2025-26.pdf"
+      }
+    ]
+  }
+}

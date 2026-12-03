@@ -1,0 +1,126 @@
+{
+  "id": "st-aloysius-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/st-aloysius-university-online-online-mca-2026-12.md",
+  "officialDomains": [
+    "staloysiusonline.com"
+  ],
+  "sections": {
+    "overview": {
+      "text": "St Aloysius offers its online MCA in two specialisations, Computer Science & IT and Artificial Intelligence & Machine Learning. Each comes with or without an Applied AI layer, whose AI-integrated courses carry academic credit. The final semester is project work worth 16 credits.",
+      "sources": [
+        "https://staloysiusonline.com/programmes/mca",
+        "https://staloysiusonline.com/programmes/mca/mca-computer-science-it"
+      ]
+    },
+    "structure": {
+      "text": "St Aloysius publishes key learning areas for each specialisation, not a semester-by-semester list.",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "4 semesters",
+          "source": "https://staloysiusonline.com/programmes/mca"
+        },
+        {
+          "label": "Credits",
+          "value": "92",
+          "source": "https://staloysiusonline.com/programmes/mca"
+        },
+        {
+          "label": "Project",
+          "value": "Project work in the final semester, 16 credits",
+          "source": "https://staloysiusonline.com/programmes/mca/mca-computer-science-it"
+        }
+      ],
+      "sources": [
+        "https://staloysiusonline.com/programmes/mca"
+      ]
+    },
+    "learning": {
+      "text": "The MCA runs online, and the Applied AI variant adds credited AI courses and a flagship build challenge.",
+      "items": [
+        {
+          "text": "Mode: online.",
+          "source": "https://staloysiusonline.com/programmes/mca"
+        },
+        {
+          "text": "In the Applied AI variant, university-approved AI-integrated courses carry academic credits and appear on the transcript, with extra Centre of Excellence in AI & Applied Learning sessions.",
+          "source": "https://staloysiusonline.com/programmes/mca/mca-computer-science-it"
+        },
+        {
+          "text": "Applied AI flagship challenge: Computer Science & IT learners build a production-ready AI application prototype, and AI & ML learners develop an agentic AI application.",
+          "source": "https://staloysiusonline.com/programmes/mca/mca-artificial-intelligence-machine-learning"
+        }
+      ]
+    },
+    "specialisations": [
+      {
+        "name": "Computer Science & IT",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Key areas: advanced algorithms and data structures, Java and Python, database systems, full-stack development, cloud computing, AI and machine learning, and software engineering and testing.",
+        "source": "https://staloysiusonline.com/programmes/mca/mca-computer-science-it"
+      },
+      {
+        "name": "Artificial Intelligence & Machine Learning",
+        "specSlug": null,
+        "notOnSite": true,
+        "text": "Key areas: advanced data structures and algorithms, Java and Python, database technologies, AI and machine learning, cloud computing, full-stack development and agentic AI.",
+        "source": "https://staloysiusonline.com/programmes/mca/mca-artificial-intelligence-machine-learning"
+      }
+    ],
+    "fit": {
+      "suits": [
+        {
+          "text": "You want to specialise in AI and machine learning, including agentic AI.",
+          "basis": "specialisations"
+        },
+        {
+          "text": "You want AI courses that show on your transcript. The Applied AI variant gives them academic credit.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want to see a semester-wise subject list before you apply. St Aloysius publishes learning areas only.",
+          "basis": "structure"
+        }
+      ]
+    },
+    "careers": {
+      "text": "St Aloysius lists career pathways for each specialisation and does not describe a placement service. Computer Science & IT suits developer and cloud roles, and AI & Machine Learning suits ML and data science.",
+      "roles": [
+        "Software developer",
+        "Full-stack developer",
+        "Machine learning engineer",
+        "Data scientist",
+        "Cloud engineer"
+      ],
+      "sources": [
+        "https://staloysiusonline.com/programmes/mca/mca-computer-science-it"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "What specialisations does the St Aloysius online MCA offer?",
+        "a": "Two: Computer Science & IT, and Artificial Intelligence & Machine Learning. Each is offered with or without the Applied AI layer.",
+        "source": "https://staloysiusonline.com/programmes/mca"
+      },
+      {
+        "q": "How many credits is the St Aloysius online MCA?",
+        "a": "92 credits over 4 semesters.",
+        "source": "https://staloysiusonline.com/programmes/mca"
+      },
+      {
+        "q": "Is there a project in the St Aloysius online MCA?",
+        "a": "Yes. The final semester is project work worth 16 credits.",
+        "source": "https://staloysiusonline.com/programmes/mca/mca-computer-science-it"
+      },
+      {
+        "q": "What are the eligibility rules for the St Aloysius online MCA?",
+        "a": "The MCA page says only that admission is as per university admission criteria. Ask the university for the degree and marks rule before you apply.",
+        "source": "https://staloysiusonline.com/programmes/mca"
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "savitribai-phule-pune-university-online",
+  "name": "Savitribai Phule Pune University (SPPU)",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "chunk": "m03",
+  "pageUrl": "https://www.cdoe.sppuef.in/MCA-Online",
+  "brochureUrl": null,
+  "sourcesRead": "https://www.cdoe.sppuef.in/MCA-Online (rendered with Obscura `--obey-robots`), SPPU fee order PGS/2835 (Academic Year 2025-26) http://sppudocs.unipune.ac.in/sites/circulars/Admission%20Circulars/PGS-2835_04112025.PDF, admissions page https://unipune.ac.in/cdoe/admissionjuly2026.html",
+  "fee": {
+    "printed": null,
+    "conflict": [
+      "Portal: Fees Per Semester ₹39,720; Registration Fee ₹1,000",
+      "Fee order PGS/2835 (AY 2025-26): M.C.A. (OL) Sem-I Total Fee 40,100; Part-II Total Fee 39,100"
+    ],
+    "source": "https://www.cdoe.sppuef.in/MCA-Online ; http://sppudocs.unipune.ac.in/sites/circulars/Admission%20Circulars/PGS-2835_04112025.PDF",
+    "verdict": "DIFFERS: not printed (R8)",
+    "siteNow": "lib/data.ts:6640 \"₹1.6L\"",
+    "accessed": "2026-12-03"
+  },
+  "duration": {
+    "value": "24 months (2 years, 4 semesters)",
+    "max": null,
+    "source": "https://www.cdoe.sppuef.in/MCA-Online",
+    "accessed": "2026-12-03"
+  },
+  "eligibility": null,
+  "specialisations": {
+    "list": [],
+    "general": true,
+    "source": "https://www.cdoe.sppuef.in/MCA-Online",
+    "siteNow": "lib/data.ts:6639 [\"General\"]",
+    "verdict": "MATCH",
+    "accessed": "2026-12-03"
+  },
+  "curriculum": [],
+  "learning": [
+    "Online classes",
+    "Recorded lectures",
+    "Discussion forum",
+    "Web resources",
+    "Audio and PDF notes",
+    "Assessments or quizzes"
+  ],
+  "examMode": null,
+  "careerSupport": [],
+  "deb": {
+    "register": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03",
+    "rows": [
+      {
+        "srNo": "6355",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "11614",
+        "year": "2026-27",
+        "session": "July",
+        "mode": "Open and Distance Learning (ODL)"
+      },
+      {
+        "srNo": "1123",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Online(OL)"
+      },
+      {
+        "srNo": "224",
+        "year": "2025-26",
+        "session": "",
+        "mode": "Open and Distance Learning (ODL)"
+      },
+      {
+        "srNo": "10152",
+        "year": "2024-25",
+        "session": "",
+        "mode": "Online (Entitled)"
+      },
+      {
+        "srNo": "9701",
+        "year": "2024-25",
+        "session": "",
+        "mode": "ODL (Category-I)"
+      }
+    ],
+    "online2026_27": true
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (small uni): portal ₹39,720 per semester vs fee order Rs 40,100 (Sem-I) / Rs 39,100 (Part-II): two official figures conflict, so no MCA fee is printed (R8). Suppress ₹1.6L on MCA pages through the existing suppression path.",
+    "Eligibility and exam mode not published: drop both lines on MCA pages.",
+    "Specs: keep [\"General\"].",
+    "Guide: no (no subjects, no eligibility, fee in conflict).",
+    "No DEB gate: the 2026-27 OL row exists."
+  ]
+}

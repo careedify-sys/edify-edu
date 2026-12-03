@@ -1,0 +1,197 @@
+{
+  "id": "marwadi-university-online",
+  "checkedOn": "2026-12-03",
+  "verifySheet": "audits/verify/marwadi-university-online-online-mca-2026-12.md",
+  "sections": {
+    "overview": {
+      "text": "Marwadi University's online MCA puts three semesters of classes before a final semester given over to one industry-defined project, which the brochure calls an internship. Short MOOC courses on web frameworks and cloud computing sit inside the syllabus. You pick one elective in each of semesters 2 and 3, from four options each time.",
+      "sources": [
+        "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+      ]
+    },
+    "structure": {
+      "text": "Two mini projects come first, in semesters 2 and 3. Semester 4 has one subject only, the Industry Defined Project (Internship).",
+      "items": [
+        {
+          "label": "Duration",
+          "value": "2 years, 4 semesters",
+          "source": "https://marwadiuniversity.online/online-mca-degree-program/"
+        },
+        {
+          "label": "Credits by semester",
+          "value": "23, 24, 24 and 20",
+          "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+        },
+        {
+          "label": "Projects",
+          "value": "Mini Project 1 in semester 2, Mini Project 2 in semester 3",
+          "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+        },
+        {
+          "label": "Internship",
+          "value": "Industry Defined Project (Internship) in semester 4",
+          "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+        },
+        {
+          "label": "Medium",
+          "value": "English for teaching and exams",
+          "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+        }
+      ],
+      "sources": [
+        "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+      ]
+    },
+    "syllabus": [
+      {
+        "semester": 1,
+        "subjects": [
+          "Data Structure using C",
+          "Web Application Development using PHP",
+          "Object Oriented Programming using JAVA",
+          "Operating Systems",
+          "Relational Database Management System",
+          "Mooc - HTML / CSS / JS"
+        ],
+        "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+      },
+      {
+        "semester": 2,
+        "subjects": [
+          "Computer Networks",
+          "Python Programming",
+          "Mobile Programming",
+          "Mini Project - 1",
+          "Elective: NoSQL Databases, Image Processing, Data Analytics And Visualization or C# .NET",
+          "MOOC - Node / Angular / Express / React JS",
+          "Communication Skills"
+        ],
+        "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+      },
+      {
+        "semester": 3,
+        "subjects": [
+          "Software Engineering",
+          "Cryptography",
+          "Artificial Intelligence",
+          "Mini Project - 2",
+          "Elective: Big Data Tools, Machine Vision, Machine Learning or ASP .Net Programming",
+          "MOOC - Cloud Computing",
+          "Corporate Etiquettes"
+        ],
+        "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+      },
+      {
+        "semester": 4,
+        "subjects": [
+          "Industry Defined Project (Internship)"
+        ],
+        "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+      }
+    ],
+    "learning": {
+      "text": "Live classes run at weekends, and recordings stay open to you.",
+      "items": [
+        {
+          "text": "Live weekend classes for working professionals.",
+          "source": "https://marwadiuniversity.online/online-mca-degree-program/"
+        },
+        {
+          "text": "Unlimited access to recorded sessions and study material.",
+          "source": "https://marwadiuniversity.online/online-mca-degree-program/"
+        },
+        {
+          "text": "Videos, eBooks, quizzes and projects on the LMS.",
+          "source": "https://marwadiuniversity.online/online-mca-degree-program/"
+        }
+      ],
+      "sources": [
+        "https://marwadiuniversity.online/online-mca-degree-program/"
+      ]
+    },
+    "examMode": {
+      "value": "Online proctored exams on a schedule you choose",
+      "source": "https://marwadiuniversity.online/"
+    },
+    "eligibility": {
+      "text": "A 10+2+3 bachelor's degree from a recognised university, or an AIU-recognised equivalent, with at least 50% marks in graduation (45% for reserved categories). The university prints no maths or subject requirement.",
+      "source": "https://marwadiuniversity.online/online-mca-degree-program/",
+      "anyDisciplineAsPrinted": true
+    },
+    "fit": {
+      "suits": [
+        {
+          "text": "Your bachelor's is in a non-computing subject. Marwadi prints no maths or subject rule, only 50% marks (45% reserved).",
+          "basis": "eligibility"
+        },
+        {
+          "text": "You want a whole semester of industry project work before you finish.",
+          "basis": "structure"
+        },
+        {
+          "text": "You work on weekdays. Live classes run at weekends.",
+          "basis": "learning"
+        }
+      ],
+      "skip": [
+        {
+          "text": "You want more than two electives. Marwadi offers one in semester 2 and one in semester 3, each from four options.",
+          "basis": "syllabus"
+        },
+        {
+          "text": "You want fixed exam dates at a centre. Marwadi's exams are proctored online, on a schedule you choose.",
+          "basis": "examMode"
+        }
+      ]
+    },
+    "careers": {
+      "text": "PHP, Java, Python, mobile programming and MOOCs on Node, Angular and React point Marwadi's course toward web and mobile development.",
+      "roles": [
+        "Software developer",
+        "Web developer",
+        "Mobile app developer",
+        "Software tester",
+        "Data analyst"
+      ],
+      "support": [
+        {
+          "text": "Upskilling and certification.",
+          "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+        },
+        {
+          "text": "Employability skill assessment and industry interaction.",
+          "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+        },
+        {
+          "text": "Access to the university placement portal, plus placement drives and job fairs.",
+          "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+        }
+      ],
+      "sources": [
+        "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do I need maths for the Marwadi online MCA?",
+        "a": "No maths requirement is printed. You need a 10+2+3 bachelor's degree with at least 50% marks, or 45% for reserved categories.",
+        "source": "https://marwadiuniversity.online/online-mca-degree-program/"
+      },
+      {
+        "q": "Is there an internship in the Marwadi online MCA?",
+        "a": "Yes. Semester 4 is a single Industry Defined Project (Internship), after mini projects in semesters 2 and 3.",
+        "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+      },
+      {
+        "q": "Does the Marwadi online MCA have specialisations?",
+        "a": "No. It is a general MCA with one elective in each of semesters 2 and 3, chosen from four options.",
+        "source": "https://marwadiuniversity.online/wp-content/uploads/2026/07/MCA-Brochure.pdf"
+      },
+      {
+        "q": "When are live classes held in the Marwadi online MCA?",
+        "a": "At weekends. Recorded sessions stay available for you to watch at any time.",
+        "source": "https://marwadiuniversity.online/online-mca-degree-program/"
+      }
+    ]
+  }
+}

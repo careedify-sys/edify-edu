@@ -1,0 +1,73 @@
+{
+  "id": "university-of-mysore-online",
+  "checkedOn": "2026-12-03",
+  "major": false,
+  "pageUrl": "https://www.uni-mysore.in/online-mca-degree-program",
+  "brochureUrl": "https://www.uni-mysore.in/assets/PDFS/national/mysore-university-online-mca-brochure.pdf",
+  "syllabusUrl": "https://www.uni-mysore.in/syllabus/Master_of_Computer_Application.pdf",
+  "blocked": [
+    {"url": "https://uni-mysore.ac.in/", "why": "Not re-tested this run; the BCA check (2026-12-02) recorded a TLS failure. uni-mysore.in robots.txt allows these paths (only *.php disallowed)"}
+  ],
+  "fee": {
+    "printed": "Fees for students in India: INR 72,625.00. Fees section: 'Programme fee INR 72,625.00. Total fee for the whole programme.'",
+    "variants": [
+      "Brochure Fee Structure (INR, Indian nationals): Full Payment 72,625; Annual and Semi-Annual payment plans also printed (2 and 4 instalments). Instalment-to-column mapping is not clear in the extracted PDF text, so instalment amounts are not recorded",
+      "How to apply: 'There is no separate registration fee'",
+      "Page: 'The University reserves the right to revise fees'"
+    ],
+    "source": "https://www.uni-mysore.in/online-mca-degree-program",
+    "accessed": "2026-12-03",
+    "siteNow": "lib/data.ts:4068 MCA.fees 'Not published'; lib/data/page-content/university-of-mysore-online-mca.json:23 'does not publish a single confirmed fee' and :59 'not published on this page yet'",
+    "verdict": "MISSING ON OUR SITE",
+    "note": "Small university: fix allowed. Page and brochure agree on ₹72,625 and the page labels it the total for the whole programme"
+  },
+  "duration": {"value": "2 Years; two semesters a year, four semesters", "max": "4 years from the date of registration (FAQ)", "source": "https://www.uni-mysore.in/online-mca-degree-program", "accessed": "2026-12-03"},
+  "eligibility": {
+    "value": "Any one of: (1) a recognised BCA / Bachelor's Degree in Computer Science / Engineering or equivalent; (2) B.Sc. / B.Com / B.A. with Mathematics at 10+2 or graduation level, with additional bridge courses as per university norms; (3) a bachelor's in any field with Mathematics, Statistics, Computer Sciences, Applications, IT, Computer Maintenance, Quantitative Techniques, Business Mathematics, Business Statistics or Economics as an elective subject; (4) a bachelor's in any field with more than 6 months of IT experience, or a Diploma or Certificate programme in IT. Foreign: 15 years of formal education",
+    "mathsRequired": "route-dependent (see value)",
+    "minPercent": null,
+    "relaxation": null,
+    "faqVariant": "FAQ gives a shorter list (maths/statistics/CS/applications/business maths/statistics bachelor's, or BBA/B.Com/B.Sc Economics or any graduate with such an elective). It is a subset of the main rule, not a contradiction",
+    "source": "https://www.uni-mysore.in/online-mca-degree-program ; brochure",
+    "accessed": "2026-12-03"
+  },
+  "specialisations": {"list": [], "general": true, "siteNow": "lib/data.ts:4067 ['General']", "notOffered": [], "missing": [], "source": "https://www.uni-mysore.in/online-mca-degree-program", "note": "No specialisations printed; single MCA"},
+  "structure": {"semesters": 4, "credits": 84, "project": "Semester 4 'Project Work'", "internship": "not stated", "syllabusNote": "Syllabus PDF splits Semester I into Hardcore (Advanced Data Structures and Indexing; OOP with C++; Advanced DBMS) and Softcore (Java Programming; Linux Programming; E-Commerce and E-Governance) courses", "source": "https://www.uni-mysore.in/online-mca-degree-program ; https://www.uni-mysore.in/syllabus/Master_of_Computer_Application.pdf"},
+  "curriculum": [
+    {"semester": 1, "track": "all", "subjects": ["Advanced Data Structures and Indexing", "Object Oriented Programming with C++", "Advanced Database Management System", "Java Programming", "Linux Programming", "E-commerce and E-governance"]},
+    {"semester": 2, "track": "all", "subjects": ["Data Communication and Networks", "Artificial Intelligence", ".Net with C#", "Cloud Computing", "Data Mining and Data Warehousing", "Cryptography and Network Security"]},
+    {"semester": 3, "track": "all", "subjects": ["Advanced Software Engineering", "Python Programming", "Machine Learning", "Digital Image Processing", "Internet of Things"]},
+    {"semester": 4, "track": "all", "subjects": ["Project Work", "Communication Skills and Professional Management"]}
+  ],
+  "curriculumSource": "https://www.uni-mysore.in/online-mca-degree-program",
+  "learning": [
+    {"item": "Learning resources: e-book, self assessment, study guide, discussion forum, interactive videos, web resources", "source": "https://www.uni-mysore.in/online-mca-degree-program"},
+    {"item": "Study material: e-contents, e-tutorials (recorded lectures), web resources", "source": "https://www.uni-mysore.in/assets/PDFS/national/mysore-university-online-mca-brochure.pdf"},
+    {"item": "Batch start cycle: January and July. Exam cycles: January (April to September) and July (October to March)", "source": "https://www.uni-mysore.in/assets/PDFS/national/mysore-university-online-mca-brochure.pdf"}
+  ],
+  "examMode": {"value": "NOT PUBLISHED. FAQ says only that there is no set exam schedule and students appear at their convenience within the course duration", "source": "https://www.uni-mysore.in/online-mca-degree-program", "accessed": "2026-12-03"},
+  "careerSupport": [],
+  "careerNote": "No career-support service is described for the MCA. FAQ lists generic job titles only",
+  "deb": {
+    "rows": [
+      {"srNo": 11160, "year": "2026-27", "session": "July", "mode": "Online(OL)", "name": "University of Mysore", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 961, "year": "2025-26", "session": "", "mode": "Online(OL)", "name": "University of Mysore", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 7526, "year": "2024-25", "session": "", "mode": "Online (Entitled)", "name": "UNIVERSITY OF MYSORE", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 6823, "year": "2023-24", "session": "", "mode": "Online (Entitled)", "name": "UNIVERSITY OF MYSORE", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 728, "year": "2022-23", "session": "", "mode": "Online (Entitled)", "name": "UNIVERSITY OF MYSORE", "program": "MASTER OF COMPUTER APPLICATIONS"},
+      {"srNo": 6604, "year": "2021-22", "session": "", "mode": "Online (Entitled)", "name": "Mysore University", "program": "MASTER OF COMPUTER APPLICATIONS"}
+    ],
+    "onlineEntitled2026_27": true,
+    "source": "https://deb.ugc.ac.in/Home/HEI_Prog_List",
+    "accessed": "2026-12-03"
+  },
+  "naac": "not checked",
+  "decisions": [
+    "Fee (small uni): print ₹72,625 as the total programme fee, as stated by the university (page and brochure agree). Replace 'Not published' at lib/data.ts:4068 and rewrite the page-content red flag (:23) and fee FAQ (:59). No instalment amounts.",
+    "Eligibility: u.eligibility (lib/data.ts:4041) reads as any graduate. Give MCA pages the printed four-route rule. Page-content FAQ (:47) states only a maths/CS route: replace with the printed routes, including the IT-experience route.",
+    "Exam mode: not published. Drop the 'Online' exam line from MCA copy.",
+    "Specs ['General']: match. No change.",
+    "Internship line and employer list (lib/data.ts:4072-4073): not stated. Replace internship with 'Project Work in Semester 4'; drop employers.",
+    "Guide-ready: yes."
+  ]
+}
