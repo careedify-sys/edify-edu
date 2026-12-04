@@ -180,7 +180,9 @@ export function mockCampaignRepo(): CampaignRepo {
     },
     async removeRecipients(campaignId, ids) { const b = recips.length; recips = recips.filter(r => !(r.campaign_id === campaignId && r.state === 'queued' && ids.includes(r.contact_id))); return b - recips.length },
     async recipients(campaignId, state, offset, limit) {
-      const all = recips.filter(r => r.campaign_id === campaignId && (!state || r.state === state))
+      // Same rule as the Supabase repo: "failed" includes a send Meta accepted and failed later.
+      const all = recips.filter(r => r.campaign_id === campaignId && (!state || r.state === state
+        || (state === 'failed' && r.message_status === 'failed')))
       return { total: all.length, rows: all.slice(offset, offset + limit).map(({ campaign_id: _c, ...r }): RecipientRow => ({ ...r, phone: contacts.get(r.contact_id)?.phone ?? null })) }
     },
     async preview(id) { return preview(id) },

@@ -345,16 +345,22 @@ export function supabaseCampaignRepo(sb: Sb): CampaignRepo {
       return n
     },
     async recipients(campaignId, state, offset, limit) {
+      const msgEmbed = state === 'failed' ? 'wa_messages!inner(status,send_state,error_code)' : 'wa_messages(status,send_state,error_code)'
       let q = sb.from('wa_campaign_recipients')
-        .select('id,contact_id,state,skip_reason,error_code,claimed_at,finished_at,wa_contacts!inner(phone_e164),wa_messages(status)', { count: 'exact' })
+        .select('id,contact_id,state,skip_reason,error_code,claimed_at,finished_at,wa_contacts!inner(phone_e164),' + msgEmbed, { count: 'exact' })
         .eq('campaign_id', campaignId)
-      if (state) q = q.eq('state', state)
+      // "Failed" means Meta refused the send (state failed) or accepted it and
+      // failed it later by webhook (message status failed), as the stats count it.
+      if (state === 'failed') q = q.or('send_state.eq.failed,status.eq.failed', { referencedTable: 'wa_messages' })
+      else if (state) q = q.eq('state', state)
       const { data, error, count } = await q.order('id').range(offset, offset + limit - 1)
       if (error) fail('recipients', error)
       return {
         total: count ?? 0,
         rows: ((data ?? []) as any[]).map(r => ({
-          id: r.id, contact_id: r.contact_id, state: r.state, skip_reason: r.skip_reason, error_code: r.error_code,
+          id: r.id, contact_id: r.contact_id, state: r.state, skip_reason: r.skip_reason,
+          // A webhook failure stores Meta's code on the message, not the recipient.
+          error_code: r.error_code ?? one(r.wa_messages)?.error_code ?? null,
           claimed_at: r.claimed_at, finished_at: r.finished_at, phone: one(r.wa_contacts)?.phone_e164 ?? null, message_status: one(r.wa_messages)?.status ?? null,
         })),
       }

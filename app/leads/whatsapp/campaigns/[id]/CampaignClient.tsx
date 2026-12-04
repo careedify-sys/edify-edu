@@ -292,7 +292,7 @@ function RecipientTable({ v, picked, setPicked, filter, offset, reload, selectab
                 {selectable && <td className="pick">{r.state === 'queued' && <label><input type="checkbox" aria-label={`Select ${r.phone}`} checked={picked.has(r.contact_id)} onChange={e => { const on = e.target.checked; setPicked(prev => { const s = new Set(prev); if (on) s.add(r.contact_id); else s.delete(r.contact_id); return s }) }} /></label>}</td>}
                 <td className="num">{r.phone}</td>
                 <td>{r.opted_out ? <span className="bad">Opted out</span> : r.marketing === 'yes' ? <span className="ok">Yes</span> : r.marketing === 'no' ? <span className="bad">No</span> : <span className="muted">Unknown</span>}</td>
-                <td>{STATE_TEXT[r.state] ?? r.state}{r.skip_reason ? `: ${SKIP_TEXT[r.skip_reason] ?? r.skip_reason}` : ''}{r.error_code ? ` (error ${r.error_code})` : ''}</td>
+                <td>{r.state === 'accepted' && r.message_status === 'failed' ? 'Failed after sending' : STATE_TEXT[r.state] ?? r.state}{r.skip_reason ? `: ${SKIP_TEXT[r.skip_reason] ?? r.skip_reason}` : ''}{r.error_code ? ` (error ${r.error_code})` : ''}</td>
                 <td>{r.message_status ?? ''}</td>
                 <td className="small muted">{when(r.claimed_at)}</td>
               </tr>
