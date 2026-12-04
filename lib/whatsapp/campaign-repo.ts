@@ -350,8 +350,9 @@ export function supabaseCampaignRepo(sb: Sb): CampaignRepo {
         .select('id,contact_id,state,skip_reason,error_code,claimed_at,finished_at,wa_contacts!inner(phone_e164),' + msgEmbed, { count: 'exact' })
         .eq('campaign_id', campaignId)
       // "Failed" means Meta refused the send (state failed) or accepted it and
-      // failed it later by webhook (message status failed), as the stats count it.
-      if (state === 'failed') q = q.or('send_state.eq.failed,status.eq.failed', { referencedTable: 'wa_messages' })
+      // failed it later by webhook (state accepted, message status failed), exactly as
+      // wa_campaign_stats counts it. An unknown row stays under Unknown.
+      if (state === 'failed') q = q.in('state', ['failed', 'accepted']).or('send_state.eq.failed,status.eq.failed', { referencedTable: 'wa_messages' })
       else if (state) q = q.eq('state', state)
       const { data, error, count } = await q.order('id').range(offset, offset + limit - 1)
       if (error) fail('recipients', error)

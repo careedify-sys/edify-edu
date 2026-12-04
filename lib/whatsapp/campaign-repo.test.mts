@@ -52,7 +52,8 @@ await test('the Failed filter asks for refused sends and webhook failures', asyn
   const u = urls[0]
   assert.match(u, /wa_messages!inner\(status,send_state,error_code\)/)
   assert.match(u, /wa_messages\.or=\(send_state\.eq\.failed,status\.eq\.failed\)/)
-  assert.doesNotMatch(u, /[?&]state=eq\.failed/)
+  // An unknown row whose message failed stays under Unknown, as in wa_campaign_stats.
+  assert.match(u, /[?&]state=in\.\(failed,accepted\)/)
 })
 
 await test('other filters still match the recipient state only', async () => {
