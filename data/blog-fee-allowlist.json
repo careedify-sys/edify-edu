@@ -1405,6 +1405,366 @@
       "source": "Rishi, AI-visibility round 1 confirmed facts",
       "verified_date": "2026-11-13",
       "note": "NMIMS exam fee Rs 800 per subject per attempt and project fee Rs 800 per attempt. Not a programme fee, so it cannot resolve via getDisplayFee."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 96000,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Standard offer programme fee after scholarship (Rs 16,000 x 6 semesters). Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 16000,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Standard offer per-semester fee. Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 115000,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Pay After Placement offer programme fee after scholarship. Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 97750,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "PAP amount payable before placement. Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 17250,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "PAP amount deferred until placement. Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 500,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Application fee, non-refundable. Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 135000,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Regular (list) programme fee before scholarship. Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 39000,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Scholarship on the standard offer (1,35,000 - 96,000). Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 20000,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Scholarship on the PAP offer (1,35,000 - 1,15,000). Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 19000,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Derived: PAP total minus standard total (1,15,000 - 96,000). Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 1750,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Derived: PAP before-placement amount minus standard total (97,750 - 96,000). Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 16292,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "PAP per-semester instalment as printed by Shoolini. Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 97752,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Derived: 16,292 x 6, shown to explain the Rs 2 rounding gap in Shoolini's own figures. Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 2,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Derived: rounding gap between 97,752 and 97,750. Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 96500,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Derived total: standard fee plus Rs 500 application fee. Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 115500,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/bba.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Derived total: PAP fee plus Rs 500 application fee. Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bba-review",
+      "figure": 15000,
+      "university": "shoolini-university-online",
+      "programme": "BBA",
+      "source": "https://shoolini.online/Pay%20_after%20_placement_policy.pdf (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "PAP salary trigger, BBA: Rs 15,000 a month (PAP policy PDF), not a fee. Shoolini is a Rishi-maintained major: lib/data.ts BBA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 96000,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Standard offer programme fee after scholarship (Rs 16,000 x 6 semesters). Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 16000,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Standard offer per-semester fee. Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 115000,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Pay After Placement offer programme fee after scholarship. Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 97750,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "PAP amount payable before placement. Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 17250,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "PAP amount deferred until placement. Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 500,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Application fee, non-refundable. Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 135000,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Regular (list) programme fee before scholarship. Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 39000,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Scholarship on the standard offer (1,35,000 - 96,000). Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 20000,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Scholarship on the PAP offer (1,35,000 - 1,15,000). Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 19000,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Derived: PAP total minus standard total (1,15,000 - 96,000). Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 1750,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Derived: PAP before-placement amount minus standard total (97,750 - 96,000). Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 16292,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "PAP per-semester instalment as printed by Shoolini. Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 97752,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Derived: 16,292 x 6, shown to explain the Rs 2 rounding gap in Shoolini's own figures. Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 2,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Derived: rounding gap between 97,752 and 97,750. Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 96500,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Derived total: standard fee plus Rs 500 application fee. Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 115500,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/bca.php (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "Derived total: PAP fee plus Rs 500 application fee. Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "shoolini-university-online-bca-review",
+      "figure": 18000,
+      "university": "shoolini-university-online",
+      "programme": "BCA",
+      "source": "https://shoolini.online/Pay%20_after%20_placement_policy.pdf (official programme page and PAP policy, read 2026-12-09; audits/shoolini-bba-bca-facts-2026-12-09.md)",
+      "verified_date": "2026-12-09",
+      "note": "PAP salary trigger, BCA: Rs 18,000 a month (PAP policy PDF), not a fee. Shoolini is a Rishi-maintained major: lib/data.ts BCA fee is not changed (see QUESTIONS-FOR-RISHI), so this official figure cannot MATCH there."
+    },
+    {
+      "slug": "amity-online-mba-review-2026",
+      "figure": 207000,
+      "university": "amity-university-online",
+      "programme": "MBA",
+      "source": "https://amityonline.com/master-of-business-administration-online (audits/verify/amity-university-online-2026-11-18.md)",
+      "verified_date": "2026-11-18",
+      "note": "Standard-track one-time fee as published. Added 9 Dec 2026 when the Q92 hold ended."
+    },
+    {
+      "slug": "amity-online-mba-review-2026",
+      "figure": 302680,
+      "university": "amity-university-online",
+      "programme": "MBA",
+      "source": "https://amityonline.com/mba-dual-specialization (audits/verify/amity-university-online-2026-11-18.md)",
+      "verified_date": "2026-11-18",
+      "note": "Premium-track one-time fee as published. Added 9 Dec 2026 when the Q92 hold ended."
+    },
+    {
+      "slug": "amity-online-mba-review-2026",
+      "figure": 413000,
+      "university": "amity-university-online",
+      "programme": "MBA",
+      "source": "https://amityonline.com/mba-construction-project-management",
+      "verified_date": "2026-12-09",
+      "note": "Construction Project Management one-time fee, read on the official page 9 Dec 2026. Added 9 Dec 2026 when the Q92 hold ended."
+    },
+    {
+      "slug": "amity-online-mba-review-2026",
+      "figure": 156000,
+      "university": "manipal-university-jaipur-online",
+      "programme": "MBA",
+      "source": "https://www.onlinemanipal.com/online-mba-manipal-university-jaipur (audits/verify/manipal-university-jaipur-online-mba-2026-11-28.md)",
+      "verified_date": "2026-11-28",
+      "note": "Printed as Rs 1.56L, the rounded MUJ full-payment fee Rs 1,56,400 after 15%; scanner cannot attribute MUJ inside the Amity post. Added 9 Dec 2026 when the Q92 hold ended."
+    },
+    {
+      "slug": "chandigarh-university-online-mba-review",
+      "figure": 175125,
+      "university": "chandigarh-university-online",
+      "programme": "MBA",
+      "source": "CU online MBA fee page, supplied by Rishi 2026-11-04 (lib/data.ts feeBreakdown.mba; audits/verify/chandigarh-university-online-mba-2026-11-28.md)",
+      "verified_date": "2026-11-04",
+      "note": "MBA plan after 25% Early Bird; matches feeBreakdown modes but the scanner does not attribute the row. Added 9 Dec 2026 when the Q92 hold ended."
+    },
+    {
+      "slug": "chandigarh-university-online-mba-review",
+      "figure": 190400,
+      "university": "chandigarh-university-online",
+      "programme": "MBA",
+      "source": "CU online MBA fee page, supplied by Rishi 2026-11-04 (lib/data.ts feeBreakdown.mba; audits/verify/chandigarh-university-online-mba-2026-11-28.md)",
+      "verified_date": "2026-11-04",
+      "note": "Triple Industry Certified MBA plan after 20% Early Bird. Added 9 Dec 2026 when the Q92 hold ended."
     }
   ]
 }

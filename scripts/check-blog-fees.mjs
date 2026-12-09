@@ -43,10 +43,15 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
   // FREEZE_UNTIL in check-protected-pages.mjs and never pass 2026-12-05, and
   // every held slug must be a frozen slug. check-protected-pages runs its gate
   // on import, so its constants are read from the file text.
+  // 9 Dec 2026 (Q92, Rishi approved): these tie-checks only mean something
+  // while the hold is active. Once the hold has ended and the list is empty,
+  // every post faces the v4 rule, so the checks are skipped. A non-empty list
+  // still has to be exactly the 8 frozen posts.
+  const holdErr = []
+  if (EXEMPTION_HOLD_SLUGS.length > 0) {
   const pp = readFileSync(join(ROOT, 'scripts', 'check-protected-pages.mjs'), 'utf8')
   const fu = pp.match(/const FREEZE_UNTIL = '(\d{4}-\d{2}-\d{2})'/)
   const fsBlock = pp.match(/const FREEZE_SLUGS = \[([\s\S]*?)\]/)
-  const holdErr = []
   if (!fu || !fsBlock) holdErr.push('could not read FREEZE_UNTIL / FREEZE_SLUGS from scripts/check-protected-pages.mjs')
   else {
     const freezeSlugs = new Set([...fsBlock[1].matchAll(/'([^']+)'/g)].map(m => m[1]))
@@ -68,6 +73,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
     const same = (list) => list.length === FROZEN_8.length && FROZEN_8.every(s => list.includes(s))
     if (!same([...freezeSlugs])) holdErr.push('FREEZE_SLUGS is not exactly the 8 frozen posts')
     if (!same(EXEMPTION_HOLD_SLUGS) || new Set(EXEMPTION_HOLD_SLUGS).size !== EXEMPTION_HOLD_SLUGS.length) holdErr.push('EXEMPTION_HOLD_SLUGS is not exactly the 8 frozen posts')
+  }
   }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(EXEMPTION_HOLD_UNTIL) || EXEMPTION_HOLD_UNTIL > '2026-12-05') holdErr.push(`EXEMPTION_HOLD_UNTIL ${EXEMPTION_HOLD_UNTIL} is after 2026-12-05`)
   if (holdErr.length) {

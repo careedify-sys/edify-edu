@@ -1567,7 +1567,7 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
     eligibilityPct: 50,
     tagline: 'Shoolini says its online MBA was India\'s first with Pay-After-Placement. With it: ₹1,58,000, of which ₹1,34,300 is paid during the course and ₹23,700 after placement. Without it: ₹1,30,000.',
     description: 'UGC DEB approved online programs from Shoolini University – Shoolini Online (SCDOE). NAAC A+ accredited. Valid for corporate hiring and higher education across India.',
-    // B3 batch 2: the Pay-After-Placement line printed on BBA, BCA and other pages; it is an MBA offer, covered by highlights.byProgram.mba.
+    // B3 batch 2: the Pay-After-Placement line printed on BBA, BCA and other pages with MBA figures; it lives in highlights.byProgram.mba. 2026-12-09: Shoolini also offers PAP on BBA and BCA, with different figures (shoolini.online/bba.php, /bca.php).
     forWho: ['Working professionals wanting flexible MBA', 'fresh graduates targeting management careers'],
     notFor: ['Students wanting fully on-campus/classroom experience', 'those not comfortable with fully online self-paced learning', 'those below minimum marks eligibility'],
     programs: ['MBA', 'MCA', 'BBA', 'BCA', 'B.Com', 'MSc', 'MA'],
@@ -1603,7 +1603,8 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         duration: '3 Years',
         roles: ['Management Trainee', 'Sales Executive', 'Marketing Executive', 'HR Executive', 'Finance Associate', 'Business Development Executive'],
         avgSalary: '',
-        topCompanies: ['Accenture', 'Deloitte', 'Ericsson', 'ICICI Bank', 'KPMG', 'L&T', 'Mercer', 'Adani Group', 'Grant Thornton', 'L\'Oreal'],
+        // 2026-12-09: Shoolini shows only generic hiring-partner logos (shoolini.online/bba.php) and no online alumni employment data, so TopHirers must not say alumni joined them.
+        topCompanies: [],
         internshipType: 'Industry project and virtual internship',
         careerOutcome: 'UGC DEB approved BBA from Shoolini University, recognised for corporate hiring.',
       },
@@ -1613,8 +1614,9 @@ const UNIVERSITIES_RAW: (Omit<University, 'highlight'>)[] = [
         duration: '3 Years',
         roles: ['Software Developer', 'Python Developer', 'Web Developer', 'Data Analyst', 'AI/ML Engineer (junior)', 'Full Stack Developer'],
         avgSalary: '',
-        topCompanies: ['Accenture', 'Deloitte', 'Ericsson', 'ICICI Bank', 'KPMG', 'L&T', 'Mercer', 'Adani Group', 'Grant Thornton', 'L\'Oreal'],
-        internshipType: 'Industry project and virtual internship',
+        // 2026-12-09: generic hiring-partner logos only (shoolini.online/bca.php), no online alumni employment data. See the BBA note above.
+        topCompanies: [],
+        internshipType: 'Minor Project (Semester 5) and Major Project (Semester 6)',
         careerOutcome: 'UGC DEB approved BCA from Shoolini University, recognised for corporate hiring.',
       },
       'B.Com': {

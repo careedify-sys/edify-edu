@@ -569,5 +569,25 @@ export const BLOG_QUICK_FACTS: Record<string, { label: string; value: string; gr
     { label: 'Search trap',                    value: 'One spelling hides the others' },
     { label: 'Biggest practical constraint',   value: 'Rural connectivity' },
   ],
+  'shoolini-university-online-bba-review': [
+    { label: 'Duration', value: '3 years, 6 semesters' },
+    { label: 'Standard fee', value: '₹96,000 (₹16,000 x 6)' },
+    { label: 'PAP fee', value: '₹1,15,000 (₹97,750 + ₹17,250)' },
+    { label: 'Application fee', value: '₹500, non-refundable' },
+    { label: 'Eligibility', value: '10+2 any stream, 40%' },
+    { label: 'UGC-DEB', value: 'Online (OL), 2026-27 July' },
+    { label: 'NAAC', value: 'A+ (Cycle 2)' },
+    { label: 'NIRF 2025', value: 'University category, rank 69' },
+  ],
+  'shoolini-university-online-bca-review': [
+    { label: 'Duration', value: '3 years, 6 semesters' },
+    { label: 'Shoolini Online BCA standard fee', value: '₹96,000 (indicative)' },
+    { label: 'Shoolini Online BCA PAP fee', value: '₹1,15,000 (indicative)' },
+    { label: 'Application fee', value: '₹500, non-refundable' },
+    { label: 'Eligibility', value: '10+2 any stream, 40%' },
+    { label: 'Exams', value: 'Online, remote proctored' },
+    { label: 'NAAC', value: 'A+ (Cycle 2)' },
+    { label: 'NIRF 2025', value: 'University category, rank 69' },
+  ],
 }
 

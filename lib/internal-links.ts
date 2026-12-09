@@ -292,6 +292,24 @@ export const UNIVERSITY_PROGRAM_LINKS: Record<string, Partial<Record<string, Pro
         { slug: 'shoolini-online-mba-review', label: 'Shoolini Online MBA Review 2026: Pharma and Biotech' },
       ],
     },
+    // Added 2026-12-09 with the two review posts Rishi requested on 4 Dec. No
+    // keywordLink: the hubs keep their own titles and anchors unchanged.
+    bba: {
+      universityName: 'Shoolini University Online',
+      shortName: 'Shoolini',
+      programPage: '/universities/shoolini-university-online/bba',
+      blogs: [
+        { slug: 'shoolini-university-online-bba-review', label: 'Shoolini University Online BBA Review 2027' },
+      ],
+    },
+    bca: {
+      universityName: 'Shoolini University Online',
+      shortName: 'Shoolini',
+      programPage: '/universities/shoolini-university-online/bca',
+      blogs: [
+        { slug: 'shoolini-university-online-bca-review', label: 'Shoolini University Online BCA Review 2027' },
+      ],
+    },
   },
 
   // ── Added 2026-08-23 ──────────────────────────────────────────────────────

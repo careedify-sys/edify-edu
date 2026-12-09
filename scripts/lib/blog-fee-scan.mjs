@@ -334,16 +334,9 @@ function isRowHeaderNonFeeNarrow(label) {
 // not a weakening: their figures were already exempt before v4. After
 // EXEMPTION_HOLD_UNTIL, check-blog-fees fails while any slug is still listed.
 export const EXEMPTION_HOLD_UNTIL = '2026-12-05'
-export const EXEMPTION_HOLD_SLUGS = [
-  'is-manipal-university-jaipur-fake-or-legit-2026',
-  'chandigarh-university-online-mba-review',
-  'amity-online-mba-review-2026',
-  'smu-online-mba-review',
-  'ignou-online-mba-review-2026',
-  'symbiosis-online-mba-review-2026',
-  'jain-online-mba-review-2026',
-  'bits-pilani-online-mba-review-2026',
-]
+// Emptied 9 Dec 2026 (Q92): the hold ended on 5 Dec and the 8 posts' exposed
+// figures were fixed in the same change.
+export const EXEMPTION_HOLD_SLUGS = []
 const HOLD = new Set(EXEMPTION_HOLD_SLUGS)
 
 // A table row's first cell often labels the whole row ("Add-on Charges",

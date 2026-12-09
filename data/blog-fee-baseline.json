@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-09",
   "note": "Per-slug count of unverified blog fee figures (MISMATCH+SUPPRESSED+ORPHAN+UNRESOLVED). Ratchet blocks any per-slug increase and any figure in a new post. See scripts/check-blog-fees.mjs. Bumped 2026-08-07 for v2b extractor (tightened parenthetical + bucket-range rules; a few previously-MATCH rows now UNRESOLVED).",
-  "totalUnverified": 1672,
+  "totalUnverified": 1663,
   "perSlug": {
     "amity-online-mba-hr-worth-it": 2,
     "is-online-mba-worth-it-2026": 0,
@@ -77,7 +77,7 @@
     "jamia-hamdard-mba-2026": 3,
     "is-mba-post-graduation-india-2026": 3,
     "mba-course-duration-india-2026": 17,
-    "amity-online-mba-review-2026": 27,
+    "amity-online-mba-review-2026": 19,
     "phd-full-form-doctorate-meaning-india": 0,
     "cat-exam-syllabus-2026-complete-guide": 5,
     "best-computer-courses-after-12th-india-2026": 7,
@@ -129,7 +129,7 @@
     "best-online-mba-colleges-india-2026": 39,
     "is-online-mba-valid-india-2026": 2,
     "online-mba-with-placement-india-2026": 2,
-    "bits-pilani-online-mba-review-2026": 4,
+    "bits-pilani-online-mba-review-2026": 3,
     "imt-ghaziabad-online-mba-review-2026": 9,
     "jain-online-mba-review-2026": 11,
     "online-mba-hospital-healthcare-management-india-2026": 11,
@@ -190,7 +190,9 @@
     "srm-online-mba-2026": 0,
     "ugc-fee-refund-policy": 0,
     "online-degree-scholarships-india": 0,
-    "ignou-online-admission-guide": 0
+    "ignou-online-admission-guide": 0,
+    "shoolini-university-online-bba-review": 0,
+    "shoolini-university-online-bca-review": 0
   },
   "rebaselineNote": "2026-08-24: re-baselined after replacing placeholder fee ranges in lib/data.ts with exact owner-confirmed fees for 24 programme hubs. Wide junk ranges (e.g. 60K-200K) had been absorbing blog fee figures as MATCH; exact fees correctly reclassify them as payment-mode/list-price variants (e.g. NMIMS BBA semester plan 1,50,000 vs annual plan 1,41,000; Chandigarh BBA list 1,75,000 vs post-early-bird 1,31,250). No blog content was changed by that commit."
 }

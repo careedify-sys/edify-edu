@@ -1,5 +1,53 @@
 # Fix log
 
+## 2026-12-09 · Q92 resolved: blog-fee gate hold ended (Rishi approved in chat, 9 Dec)
+
+- **Why:** the discount-word exemption hold on 8 MBA reviews expired on 5 Dec, so check-blog-fees failed every commit on every branch. Emptying EXEMPTION_HOLD_SLUGS alone could not pass, because the gate also demanded the list be exactly the 8 frozen posts.
+- **Gate edit (tightens, not weakens):** scripts/check-blog-fees.mjs now runs the freeze tie-checks only while EXEMPTION_HOLD_SLUGS is non-empty. scripts/lib/blog-fee-scan.mjs empties the list, so all 8 posts face the v4 rule. Proved: re-adding one slug makes the gate fail.
+- **12 newly exposed figures in 4 posts:**
+  - Allowlisted with official sources (6): Amity ₹2,07,000 and ₹3,02,680 (verify sheet 18 Nov), Amity ₹4,13,000 (Construction Project Management, read on amityonline.com 9 Dec), MUJ ₹1.56L in the Amity post (1,56,400 verified 28 Nov), CU ₹1,75,125 and ₹1,90,400 (Rishi's CU fee page, 4 Nov).
+  - Removed because derived or unsourced (6): IGNOU "Rs 14,000 first semester" (IGNOU prints Rs 16,000); IGNOU ₹66,000 total in the Amity post (IGNOU publishes no total); LPU ₹1.61L and the ₹46,000 gap (LPU prints no such total); BITS post XLRI ₹14.4 lakh, IIM Bangalore ₹17-21 lakh and the ₹1.75-2.92 lakh range, plus the XLRI figure in its FAQ.
+- **Left alone:** the IGNOU review title still says ₹66,000. Titles are outside this gate; flagged for a later title decision.
+- **Result:** check-blog-fees passes (1672 -> 1663 unverified); every .husky/pre-commit gate passes.
+
+## 2026-12-09 · Shoolini Online BBA and BCA reviews (branch feat/shoolini-bba-bca-reviews, worktree ../edify-shoolini, NOT committed, NOT pushed)
+
+- **Why:** Rishi's scheduled task of 4 Dec asked for two reviews: /blog/shoolini-university-online-bba-review and /blog/shoolini-university-online-bca-review. **Content-freeze exception:** CLAUDE.md freezes new blog pages until 9 Jan 2027. Rishi named exactly these two URLs on 4 Dec, so they are treated as a named exception. The exception covers no other page. OPERATING-PLAN.md and QUESTIONS-FOR-RISHI.md had no newer instruction cancelling the task. No Shoolini BBA or BCA review existed before. The only Shoolini review is the MBA one, so these do not cannibalise an existing post; the SERP report rates the risk against the BBA/BCA hubs as moderate.
+- **Research:**
+  - Fact sheet: audits/shoolini-bba-bca-facts-2026-12-09.md, built from official sources only (shoolini.online pages and PDFs, deb.ugc.ac.in, the NAAC list).
+  - All six preliminary figures MATCH: 3 years/6 semesters; ₹96,000 (₹16,000 x 6); PAP ₹1,15,000 = ₹97,750 + ₹17,250; ₹500 application fee; 10+2 with 40%; two cycles a year.
+  - PAP covers BBA and BCA. The salary trigger is ₹15,000 a month (BBA) and ₹18,000 (BCA). The offer must come within 6 months of graduation, and declining a third shortlisted offer counts as placed.
+  - SERP gap report: audits/shoolini-bba-bca-serp-gap-2026-12-09.md.
+  - NIRF was not re-read on 9 Dec, because nirfindia.org returned 403. The 18 Nov reading stands: University category, rank 69.
+- **Founder box (b) changed from the brief's text.** The approved wording said students choose exam dates and time slots. The fact sheet found no official document that says so: only a university-set exam window and a date sheet. So the box now says exams are online with remote proctoring inside a published window, and tells students to confirm whether they can pick a date or slot. Boxes (a) and (c) carry only light copy edits.
+- **Posts:** both are inserted into lib/blog.ts, publishedAt 2026-12-09. Each has 10 unique internal links, 5 approved external sources, 3 founder boxes and 10 FAQs, and a BLOG_QUICK_FACTS entry. No student quotes: audits/reviews/INBOX.md has no Shoolini thread.
+- **Images:** on a Rishi request relayed by session "Shoolini Online BBA/BCA reviews", the hero/OG image is Shoolini's official cover (/images/university-covers/shoolini-university-online-1600.webp, credited "Shoolini University", origin official in lib/data/university-covers.json). A linked logo (150x50, fixed size) points to /universities/shoolini-university-online. To keep 10 unique links, one guide text link per post was unwrapped. The Pexels lookup was refused by the permission system, so the posts were never given a Pexels hero.
+- **Hub links:** lib/internal-links.ts gains shoolini bba and bca entries, so the BBA and BCA hubs list the reviews and the reviews link back. No keywordLink was added, so hub titles and anchors are unchanged. The university profile page has no blog-link mechanism, and adding one would be a template change, so the profile gets no direct link; the posts' logo link points to it.
+- **Data corrections (non-fee; Shoolini fees untouched per the major-university rule):**
+  - Shoolini BBA and BCA topCompanies: the 10-company list → []. TopHirers printed "alumni have joined these organisations", but Shoolini shows only generic hiring-partner logos.
+  - BCA internshipType → "Minor Project (Semester 5) and Major Project (Semester 6)". This field is not rendered.
+  - A stale comment that called PAP MBA-only.
+  - Fee differences are listed for Rishi in Q93.
+- **Twin run:** the scheduler fired this task twice (sessions 03:29Z and 03:30Z). The twin's site-engineer edited this worktree before it stopped on request: a BBA spec retirement with redirects, valid-urls, manifest, spec-allowlist, canonical map, eligibility and the profile JSON. That agent was killed mid-edit and none of its changes passed a gate, so all were reverted. The BBA spec cleanup is queued (below).
+- **Fee gate:** 34 allowlist entries in data/blog-fee-allowlist.json, with source and verified_date. They cover every official Shoolini figure, the derived ₹19,000 / ₹1,750 / ₹96,500 / ₹1,15,500 / ₹97,752 / ₹2, and the PAP salary triggers. They are needed because lib/data.ts cannot hold PAP and stores the BCA fee as "₹90K – ₹110K". A scanPost run gives 0 non-MATCH figures for both posts, and the peer fees MATCH.
+- **QA:** audits/qa/2026-12-09-shoolini-bba-bca-reviews-premerge.md FAILED the BCA post on four findings:
+  - H1: an AICTE handbook rule stated with no source;
+  - M1: the hub fee contradiction;
+  - M2: Class 10 maths advice;
+  - M3: an MCA conclusion that rested on H1.
+  All four are fixed, and the rerun PASSES (audits/qa/...-premerge-rerun.md). The remaining Lows are listed in that report.
+- **Gates:** tsc is clean. Every .husky/pre-commit gate passes except check-blog-fees, which fails for a reason that has nothing to do with these posts:
+  - The 5 Dec exemption hold expired, so the gate fails until EXEMPTION_HOLD_SLUGS is emptied.
+  - The gate also demands that the list be exactly the 8 frozen posts, so emptying it fails too.
+  - Making it pass needs an edit to the gate script, and the permission system refused that edit. This is CLAUDE.md stop condition (b), so the change is NOT committed or pushed. The question is in QUESTIONS-FOR-RISHI Q92.
+  - check-gsc-404s needed a copy of the gitignored audit-data/ in the worktree.
+- **Build:** local `npm run build` exit 0. Prebuild leaves CRLF-only changes in generated JSON (canonical-slugs, the programme allowlists, the manifest, valid-urls); they were restored and not staged.
+- **Queued (not done):**
+  - BBA specs: Retail Management and Entrepreneurship are not offered. Retiring them needs redirects. Digital Marketing, Direct Selling and Computer Science are missing, and adding them waits for the freeze to end.
+  - BCA: Cyber Security is missing (freeze).
+  - BBA hub: the forWho line says MBA, and an MBA-level eligibility leaks onto it.
+  - SERP gaps not covered: Q1, Q4, Q5, Q16, Q20.
+
 ## 2026-12-03 · MCA final pre-merge QA round 3, R3-F1 and R3-F2 (branch claude/mca-enrichment-54b5d0, local only, not pushed)
 
 - **R3-F1, Sri Siddhartha MCA roles (lib/data.ts programDetails.MCA.roles).** The profile FAQPage answer listed "Application Developer" and "IT Consultant", which came from the 4-role site template, not the university. The list is now the one the university prints on https://www.ssaheonline.com/mca.html (verify sheet row 10, checked 2026-12-03): Software Developer, Database Administrator, System Analyst, IT Project Manager, Data Scientist, Cloud Solutions Architect. Why: every fact on a mode-gated profile must trace to a FOUND row, the same class as round-1 F5 (Galgotias, GLS, Guru Kashi, Silver Oak). The other records that carry the template list are outside this fix and unchanged.

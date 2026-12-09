@@ -6390,7 +6390,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'ignou-online-mba-review-2026',
-    updatedAt: '2026-11-26',
+    updatedAt: '2026-12-09',
     // Sprint 1 revert: title/seoTitle/metaDescription reverted to pre-Sprint values
     // pending a separate A/B test. Cross-link callout at top of content field kept.
     title: 'IGNOU Online MBA Fees 2026: ₹66,000 and Review',
@@ -6487,7 +6487,7 @@ export const BLOG_POSTS: BlogPost[] = [
   <li><strong>January or July cycle:</strong> IGNOU has two annual intake windows.</li>
   <li><strong>Step 1:</strong> Visit ignou.ac.in. Register at IGNOU admission portal.</li>
   <li><strong>Step 2:</strong> Fill application form. Upload graduation certificate, marksheets, ID, photo, signature.</li>
-  <li><strong>Step 3:</strong> Pay registration fee Rs 300 plus first semester fee Rs 14,000 (total Rs 14,300).</li>
+  <li><strong>Step 3:</strong> Pay the registration fee and the first semester fee shown on IGNOU's MBA page.</li>
   <li><strong>Step 4:</strong> Receive admission confirmation plus study material plus exam centre allocation.</li>
   <li><strong>Step 5:</strong> Complete assignments before each semester-end exam window.</li>
   <li><strong>Step 6:</strong> Appear for semester-end exams at allocated centre (Delhi, Mumbai, Chennai, Kolkata, plus all major cities).</li>
@@ -23432,7 +23432,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'amity-online-mba-review-2026',
-    updatedAt: '2026-11-27',
+    updatedAt: '2026-12-09',
     // Sprint 1 revert: title/seoTitle/metaDescription reverted to pre-Sprint values
     // pending a separate A/B test. Cross-link callout at top of content field kept.
     title: 'Amity Online MBA Fees 2026: ₹2,07,000–₹2,25,000 and Review',
@@ -23659,7 +23659,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <p><strong>Verdict:</strong> MUJ for budget and Manipal brand recall. Amity for more specializations and international accreditation. Both are valid choices for working professionals.</p>
 
 <h2 id="amity-vs-lpu">Amity vs LPU Online MBA</h2>
-<p>Amity costs ₹2.07L while <a href="/blog/online-mba-lpu-review-2026" style="color:#2563eb">LPU (Lovely Professional University)</a> costs ₹1.61L with a 20% placement-linked grant. LPU's fee ceiling is lower, saving roughly ₹46,000. Amity has NIRF Management rank #49 while LPU is ranked #44 Management 2025; the gap is narrow and both are in the NIRF top 50 for Management.</p>
+<p>Amity costs ₹2.07L while <a href="/blog/online-mba-lpu-review-2026" style="color:#2563eb">LPU (Lovely Professional University)</a> offers a 20% Student Grant that brings its fee below Amity's. LPU prints the grant fee per semester, so check lpuonline.com for the current total. Amity has NIRF Management rank #49 while LPU is ranked #44 Management 2025; the gap is narrow and both are in the NIRF top 50 for Management.</p>
 <p>Both are UGC-DEB approved. Amity offers WASC+QAA international accreditation that LPU lacks. LPU has a larger campus student body which helps with alumni network in North India.</p>
 <p><strong>Verdict:</strong> LPU for tight budgets (₹46K savings). Amity for stronger NIRF, international accreditation, and ACCA integration.</p>
 
@@ -23669,7 +23669,7 @@ export const BLOG_POSTS: BlogPost[] = [
 <p><strong>Verdict:</strong> Chandigarh for industry certifications and lower fee. Amity for ACCA track and international recognition. If you want bundled certificates without paying extra, CU is hard to beat.</p>
 
 <h2 id="amity-vs-ignou">Amity vs IGNOU Online MBA</h2>
-<p>Amity costs ₹2.07L while <a href="/blog/ignou-online-mba-review-2026" style="color:#2563eb">IGNOU</a> costs ₹66,000, making IGNOU 68% cheaper. IGNOU is a central government university with unmatched affordability and NAAC A++ accreditation.</p>
+<p>Amity costs ₹2.07L while <a href="/blog/ignou-online-mba-review-2026" style="color:#2563eb">IGNOU</a> costs a fraction of that. IGNOU publishes only per-semester fees, so check its MBA page for the current figure. IGNOU is a central government university with unmatched affordability and NAAC A++ accreditation.</p>
 <p>Amity offers a structured LMS with live weekend classes, recorded lectures, and career services portal. IGNOU is self-paced with minimal live interaction and a 5-year flexibility window. Amity has WASC+QAA international accreditation. IGNOU has WES recognition for Canada immigration but lacks the structured online learning experience.</p>
 <p><strong>Verdict:</strong> IGNOU for pure affordability and government job eligibility. Amity for structured online experience and international career prospects. If budget is the hard constraint, IGNOU wins decisively.</p>
 
@@ -36850,7 +36850,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
   },
   {
     slug: 'bits-pilani-online-mba-review-2026',
-    updatedAt: '2026-11-28',
+    updatedAt: '2026-12-09',
     title: "BITS Pilani Online MBA Review 2026: WILP Fees & Honest Take",
     seoTitle: "BITS Pilani WILP Online MBA Review 2026: Is It Worth ₹3.12L?",
     metaDescription: "BITS Pilani WILP Online MBA 2026 review: ₹3.12L total fee. NAAC A++, NIRF #16 Overall 2025, 8 specs incl. FinTech, Analytics, Manufacturing.",
@@ -36872,7 +36872,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
       { q: "Is BITS Pilani WILP good for working professionals?", a: "Yes, BITS WILP is purpose-designed for working professionals. Live online classes are scheduled on weekends, with recorded sessions for missed classes. The programme integrates learning with current work through projects, case studies, and assignments based on workplace problems. Students can apply MBA concepts directly to their current jobs throughout the 2-year programme." },
       { q: "Can a BCom or BBA graduate apply to BITS WILP MBA?", a: "Generally no. BITS WILP eligibility heavily favours engineering and science backgrounds (BE, B.Tech, M.Sc, MCA). Commerce or BBA graduates typically do not meet the eligibility for most specialisations, though there may be exceptions for some intakes. Verify directly with BITS admissions before applying. Alternatives for commerce graduates: NMIMS, Amity, MAHE, JAIN, Symbiosis." },
       { q: "Does BITS Pilani WILP MBA require campus visits?", a: "BITS WILP is primarily online. Some specialisations may include optional or required short campus visits for project work or final-year dissertations, but the bulk of the programme (4 of 4 semesters of coursework) is delivered online via live weekend classes and recorded sessions. The Final Semester project is workplace-based, often not requiring campus visits." },
-      { q: "How does BITS WILP compare to XLRI Online MBA?", a: "BITS WILP at ₹3.12 lakh is roughly one-fifth the price of XLRI's ₹14.4 lakh PGDM. BITS suits engineers and tech professionals seeking technical-management hybrid roles. XLRI suits mid-career corporate professionals (3+ years experience) targeting senior leadership, especially in HR. BITS has stronger brand in IT, manufacturing, telecom; XLRI has stronger brand in HR, finance, and consulting at senior levels. Different audiences, different price points." },
+      { q: "How does BITS WILP compare to XLRI Online MBA?", a: "BITS WILP at ₹3.12 lakh costs far less than XLRI's executive PGDM. BITS suits engineers and tech professionals seeking technical-management hybrid roles. XLRI suits mid-career corporate professionals (3+ years experience) targeting senior leadership, especially in HR. BITS has stronger brand in IT, manufacturing, telecom; XLRI has stronger brand in HR, finance, and consulting at senior levels. Different audiences, different price points." },
       { q: "Is BITS Pilani WILP MBA worth it for non-engineers?", a: "Probably not. The 60% minimum eligibility and BE/B.Tech preference make admission very difficult for non-engineering applicants. Even if admitted, the technically-oriented curriculum may not align with non-engineering career goals. Non-engineers usually find better fit at NMIMS NGASCE, Amity Online, MAHE Online, JAIN Online, or Symbiosis SSODL. Talk to our counsellor for the latest details and check UGC-DEB before applying." },
       { q: "What is the placement after BITS Pilani WILP MBA?", a: "BITS WILP does not provide on-campus placement drives, the programme is designed for already-employed working professionals. What it provides: 1,40,000+ alumni network access in IT, manufacturing, telecom, pharma; career counselling; resume reviews; networking opportunities. Realistic outcomes: working professionals with 3-5 years prior experience typically see ₹3-7 LPA salary increments through promotions and lateral moves. Senior career trajectories can reach ₹20-40 LPA range over 3-5 years." },
       { q: "Does BITS Pilani WILP have NAAC accreditation?", a: "Yes. BITS Pilani holds NAAC A++ accreditation, the highest possible NAAC grade. The institute also ranks #16 in NIRF Overall 2025 and is a UGC-approved deemed-to-be university under Section 3 of the UGC Act. AICTE approval is also in place for the WILP programmes. Talk to our counsellor for the latest details and check UGC-DEB before applying." },
@@ -36893,7 +36893,7 @@ Total cost: INR 23,00,000 (fees alone). Plus opportunity cost. But median starti
 </ul>
 </div>
 
-<p>BITS Pilani Online MBA, branded as the Work Integrated Learning Programme (WILP), sits in a unique zone among Indian online MBAs: it's significantly more expensive than the standard online MBA tier (Amity, NMIMS, MAHE typically ₹1.75-2.92 lakh range) but dramatically cheaper than the elite executive tier (XLRI ₹14.4 lakh, IIM Bangalore Online ₹17-21 lakh). At ₹3.12 lakh, it occupies a middle premium zone alongside <a href="/blog/symbiosis-online-mba-review-2026">Symbiosis</a> SSODL (₹3.15-3.70 lakh), targeting working professionals who want a strong technical-management hybrid.</p>
+<p>BITS Pilani Online MBA, branded as the Work Integrated Learning Programme (WILP), sits in a unique zone among Indian online MBAs: it's significantly more expensive than the standard online MBA tier (Amity, NMIMS, MAHE) but far cheaper than the executive programmes at XLRI and IIM Bangalore. At ₹3.12 lakh, it occupies a middle premium zone alongside <a href="/blog/symbiosis-online-mba-review-2026">Symbiosis</a> SSODL (₹3.15-3.70 lakh), targeting working professionals who want a strong technical-management hybrid.</p>
 
 <p>What sets BITS WILP apart is its 45-year history of Work Integrated Learning. BITS introduced India's first integrated work-and-study management programme in 1979, four decades before "online MBA" became a marketing category. The 1,40,000+ alumni network is concentrated in IT, manufacturing, telecom, automotive, and pharma sectors, which gives the credential genuine sector-specific pull. Here's the honest review.</p>
 
@@ -52291,6 +52291,576 @@ Ask both for the total payable from enrolment to degree assuming you qualify for
 
 <p class="disclaimer"><em>Checked against JAIN Online's official pages and the UGC-DEB register on 6 November 2026. Admission steps, dates and fees can change each intake. Confirm them on onlinejain.com before you apply.</em></p>
     `,
+  },
+  {
+    slug: "shoolini-university-online-bba-review",
+    title: "Shoolini University Online BBA Review 2027",
+    h1Title: "Shoolini University Online BBA Review 2027: Fees, Pay After Placement and Exams",
+    seoTitle: "Shoolini Online BBA Review 2027: PAP vs Standard Fee",
+    metaDescription: "Shoolini Online BBA review 2027: ₹96,000 standard fee vs ₹1,15,000 PAP, UGC-DEB online entitlement, NAAC A+, exams, add-ons and what is not published.",
+    category: "Online BBA Programs",
+    tags: ["shoolini online bba","shoolini university online bba","shoolini online bba review","shoolini pay after placement","pay after placement bba","online bba india","shoolini bba fees"],
+    publishedAt: '2026-12-09',
+    readTime: 15,
+    targetKeyword: "shoolini online bba review",
+    relatedUniversities: ['shoolini-university-online'],
+    status: 'published',
+    heroImage: "/images/university-covers/shoolini-university-online-1600.webp",
+    heroImageAttribution: "Image: <a href=\"https://shooliniuniversity.com/\" target=\"_blank\" rel=\"noopener nofollow\">Shoolini University</a> (official website)",
+    heroImageAlt: "Shoolini University campus, from the university's official website.",
+    author: 'Rishi Kumar',
+    ctaTitle: "Compare Shoolini Online BBA with other UGC-DEB options",
+    ctaDesc: "edifyedu.in compares public UGC/NAAC/NIRF data, no paid rankings. Check fees, exam mode and recognition side by side before you pay.",
+    faqs: [
+      { q: "Is the Shoolini Online BBA UGC approved?", a: "Yes. The UGC-DEB register lists the Shoolini Bachelor of Business Administration in Online (OL) mode for the 2026-27 July session. The register shows no January 2026-27 row, so if you join a January batch, ask the university which entitlement covers it." },
+      { q: "What is the fee for the Shoolini Online BBA?", a: "The standard Shoolini Online BBA fee is ₹96,000 after scholarship, paid as ₹16,000 per semester for 6 semesters. The Pay After Placement Shoolini Online BBA fee is ₹1,15,000. A ₹500 non-refundable application fee applies to the Shoolini Online BBA. Fees are indicative, so verify on shoolini.online before paying." },
+      { q: "Is Pay After Placement cheaper than the standard Shoolini Online BBA fee?", a: "No. The PAP Shoolini Online BBA costs ₹1,15,000 against ₹96,000 for the standard offer, which is ₹19,000 more if the deferred fee becomes due. Even with no qualifying offer, the ₹97,750 paid during the PAP Shoolini Online BBA is ₹1,750 more than the whole standard fee." },
+      { q: "What salary triggers the deferred PAP fee for the BBA?", a: "For the Shoolini Online BBA, an offer of at least ₹15,000 a month, counting all emoluments, benefits and allowances, received within six months of graduation. Already-employed students face the higher of that figure or a 15-20% increment over their salary at enrolment." },
+      { q: "What happens under PAP if I do not get a job?", a: "The policy makes the deferred fee payable only on a qualifying offer within six months of graduation. It does not state in words that the fee is waived if no offer arrives, and it says the university does not guarantee placements. Ask for the no-offer outcome in writing." },
+      { q: "Can I switch between PAP and the standard offer?", a: "Yes, before the end of the third semester. The university calculates the applicable fees and its decision is final. Shoolini does not publish how it calculates the fee when you switch." },
+      { q: "Are Shoolini Online BBA exams held from home?", a: "Shoolini's current documents say end-term exams run online through its LMS with remote proctoring, within a university-set exam window. You verify your face and show an ID on webcam. The documents do not say you can choose your own date or time slot." },
+      { q: "Which specialisations does the Shoolini Online BBA offer?", a: "Six subject areas: Marketing Management, Human Resource Management, Financial Management, Digital Marketing, Direct Selling and Computer Science. You indicate your choice before the third year, and it is taught as one elective in semester 5 and three in semester 6." },
+      { q: "Does Shoolini publish placement data for online BBA students?", a: "No. Shoolini shows hiring-partner logos and a combined claim about a small group of online MBA and BCA learners, but nothing for the online BBA. Logos are not evidence that online BBA graduates were hired." },
+      { q: "Who can apply for the Shoolini Online BBA?", a: "Anyone with 10+2 in any discipline and at least 40% marks in the last qualifying exam. International applicants need 60%." },
+    ],
+    content: `<p style="font-size:13px;color:#64748b;margin-bottom:4px">Written by <strong>Rishi Kumar</strong> · Senior Education Researcher, edifyedu.in · Published 9 December 2026 · Fees last verified 9 December 2026 on shoolini.online</p>
+<p style="margin:12px 0 4px"><a href="/universities/shoolini-university-online" aria-label="Shoolini University Online profile on edifyedu.in"><img src="/logos/university_logos/shoolini-university-online-logo.svg" alt="Shoolini University Online logo" width="150" height="50" style="width:150px;height:50px;display:block" /></a></p>
+
+<p>The Shoolini University Online BBA is a three-year, six-semester degree from Shoolini University of Biotechnology and Management Sciences in Solan, Himachal Pradesh. Its distinctive feature is a Pay After Placement (PAP) fee option, which none of the peer programmes compared below publishes in edifyedu.in's records. That option is also the most misunderstood part of the programme.</p>
+
+<p>This review uses Shoolini's programme page, PAP policy, exam documents and syllabus, plus the UGC-DEB, NAAC and NIRF portals. Where Shoolini publishes nothing, we say so.</p>
+
+<div class="callout-key"><p><strong>Quick verdict.</strong> The Shoolini Online BBA is UGC-DEB entitled in Online mode for 2026-27, from a NAAC A+ university. The standard Shoolini Online BBA fee is ₹96,000 after scholarship. The PAP route costs more in total, not less, and it does not guarantee a job. Pick it for the structure and the free add-on, not for placement promises, and plan to build job skills on your own.</p></div>
+
+<h2>Shoolini Online BBA at a glance</h2>
+
+<div style="overflow-x:auto"><table>
+<thead><tr><th>Item</th><th>What Shoolini publishes</th></tr></thead>
+<tbody>
+<tr><td>Duration</td><td>3 years, 6 semesters, 20 credits each (120 credits)</td></tr>
+<tr><td>Eligibility</td><td>10+2 in any discipline with 40% marks (60% for international applicants)</td></tr>
+<tr><td>Mode</td><td>Online, with end-term exams run online through remote proctoring</td></tr>
+<tr><td>Standard offer</td><td>Shoolini Online BBA fee ₹96,000 after scholarship (₹16,000 per semester x 6)</td></tr>
+<tr><td>Pay After Placement offer</td><td>Shoolini Online BBA PAP fee ₹1,15,000 (₹97,750 before placement, ₹17,250 after)</td></tr>
+<tr><td>Application fee</td><td>Shoolini Online BBA application fee ₹500, non-refundable</td></tr>
+<tr><td>Subject areas</td><td>Six, listed in the syllabus section below</td></tr>
+<tr><td>Free add-on</td><td>Any one value-added programme, chosen in the first semester</td></tr>
+</tbody>
+</table></div>
+
+<p>The page shows an August 2026 start and a January 2027 banner marked "expired", while Shoolini's disclosures report two intakes a year. Ask which session is open.</p>
+
+<h2>Is the Shoolini Online BBA recognised?</h2>
+
+<h3>UGC-DEB entitlement</h3>
+<p>The UGC-DEB register lists Shoolini's Bachelor of Business Administration in Online (OL) mode for the 2026-27 July session. Earlier Online rows exist for 2022-23 through 2025-26. You can confirm this yourself on the <a href="https://deb.ugc.ac.in/Home/HEI_Prog_List" target="_blank" rel="noopener">UGC-DEB programme list</a> by filtering for the university and reading the mode column.</p>
+<p>The register shows no January row for 2026-27, even though Shoolini reports January-February admissions. If you join a January batch, ask the university to show you the entitlement that covers it. Our guide on <a href="/guides/how-to-check-ugc-deb-approval">how to check UGC-DEB approval</a> walks through the search.</p>
+
+<h3>NAAC</h3>
+<p>Shoolini holds NAAC A+ in Cycle 2, with a CGPA of 3.30, declared on 21 November 2024. NAAC prints a declaration date but no end date. Check the current status on the <a href="https://naac.gov.in/index.php/en/2-uncategorised/32-accreditation-status" target="_blank" rel="noopener">NAAC accreditation status page</a>.</p>
+
+<h3>NIRF</h3>
+<p>Shoolini holds NIRF 2025 University category, rank 69, as read on <a href="https://www.nirfindia.org/Rankings/2025/UniversityRanking.html" target="_blank" rel="noopener">nirfindia.org</a> on 18 November 2026. NIRF ranks the whole institution, so it says little about the online BBA itself.</p>
+
+<h2>Shoolini Online BBA fees: standard offer vs Pay After Placement</h2>
+
+<p>Shoolini prints a regular (list) fee of ₹1,35,000 for the Online BBA and then two offers that reduce it. Nobody pays the list price under either offer. The question is which offer suits you.</p>
+
+<div style="overflow-x:auto"><table>
+<thead><tr><th>Shoolini Online BBA offer</th><th>Scholarship</th><th>Programme fee</th><th>How you pay</th></tr></thead>
+<tbody>
+<tr><td>Offer 2: Standard BBA</td><td>₹39,000</td><td>₹96,000</td><td>₹16,000 per semester x 6</td></tr>
+<tr><td>Offer 1: Pay After Placement BBA</td><td>₹20,000</td><td>₹1,15,000</td><td>₹97,750 before placement, ₹17,250 after a qualifying offer</td></tr>
+</tbody>
+</table></div>
+
+<h3>The worked numbers</h3>
+<div class="emi-block">
+<p>Standard Shoolini Online BBA: ₹16,000 x 6 semesters = ₹96,000.</p>
+<p>PAP Shoolini Online BBA: ₹97,750 during the course + ₹17,250 after placement = ₹1,15,000.</p>
+<p>If the deferred fee becomes due, the PAP Shoolini Online BBA costs ₹19,000 more than the standard offer (₹1,15,000 minus ₹96,000).</p>
+<p>If no qualifying offer arrives, you have still paid ₹97,750 on the PAP Shoolini Online BBA, which is ₹1,750 more than the whole standard fee.</p>
+</div>
+<p>Shoolini prints the PAP Shoolini Online BBA instalment as ₹16,292 x 6, which is ₹97,752, a ₹2 rounding gap. The page headline also states a deferred percentage that does not match its own rupee split, so go by the rupee figures.</p>
+
+<h3>Total cost, including what is not published</h3>
+<p>Add the ₹500 non-refundable application fee and the standard Shoolini Online BBA comes to ₹96,500, while the PAP Shoolini Online BBA can reach ₹1,15,500. Shoolini publishes no charges for exams, reappear exams, the degree, convocation, migration or re-registration. Ask for these in writing, because they can change your real total.</p>
+
+<h3>Why other websites show different fees</h3>
+<p>Aggregator listings quote figures that look like campus fees, stale offers or per-year amounts. Shoolini's older disclosure documents also print BBA fees that match neither live offer. This review uses the live programme page, because that is what students are offered.</p>
+
+<div class="callout-warning"><p><strong>All fees here are indicative.</strong> Shoolini can change its offers at any time. Verify the current Shoolini Online BBA fee on the <a href="https://shoolini.online/bba.php" target="_blank" rel="noopener">official BBA page</a> before you pay anything, and keep a screenshot of the offer you accept.</p></div>
+
+<p>For the full fee table that edifyedu.in keeps for this programme, see the <a href="/universities/shoolini-university-online/bba">Shoolini Online BBA programme page</a>.</p>
+
+<h2>Scholarships</h2>
+<p>Both offers are scholarships off the list fee: the Shoolini Online BBA standard offer carries a ₹39,000 scholarship and the PAP offer carries ₹20,000. The page also mentions a merit scholarship for students who scored above 90% in Class 12. It prints no rupee value for that merit scholarship and does not say whether it combines with either offer.</p>
+<p>What this means for you: if you scored above 90%, ask admissions to put the merit amount and the final fee in writing before you pay. Do not assume it stacks.</p>
+
+<h2>EMI: what "no-interest" can really cost</h2>
+<p>Shoolini says "No-Interest EMI and loan options" apply to all payment options. It publishes no lender, amount, interest rate or processing fee, and a no-interest EMI can still carry a processing fee.</p>
+<p>Ask who the lender is, what interest rate and processing fee apply, and what the total repaid is. Compare that total with the upfront fee. Our <a href="/tools/emi-calculator">EMI calculator</a> shows the real total once you have the lender's numbers.</p>
+
+<h2>Refund policy</h2>
+<p>Shoolini links the UGC fee refund notice and its terms say refunds follow "the refund policy communicated at the time of admission". It publishes no Shoolini-specific refund schedule. The application fee is non-refundable, and the PAP policy says PAP fees, once paid, are non-refundable.</p>
+<p>Practical step: ask for the refund schedule in writing before your first semester payment, and keep it with your admission papers.</p>
+
+<h2>Pay After Placement for the BBA, in plain English</h2>
+<p>Shoolini's <a href="https://shoolini.online/Pay%20_after%20_placement_policy.pdf" target="_blank" rel="noopener">Pay After Placement policy</a> covers the MBA, BBA and BCA. For the BBA it says:</p>
+<ul>
+<li><strong>Salary trigger.</strong> For a BBA student, an offer of at least ₹15,000 a month, counting all emoluments, benefits and allowances.</li>
+<li><strong>Already working?</strong> The higher of that figure or a 15-20% increment over your salary at enrolment.</li>
+<li><strong>Six-month window.</strong> The fee is due on a qualifying offer within six months of graduation. An offer means your name is on the final selection list.</li>
+<li><strong>Third-offer rule.</strong> You may decline two shortlisted opportunities. Decline a third and you are treated as placed, so the fee becomes due.</li>
+<li><strong>Opting in or out.</strong> Allowed before the end of semester 3. The university calculates the fees and its decision is final.</li>
+<li><strong>No job.</strong> The policy does not state in words that the deferred fee is waived if no offer arrives.</li>
+<li><strong>Exits.</strong> PAP fees are non-refundable. Migration makes them "null and void". Cancelling makes completed semesters payable pro rata.</li>
+<li><strong>No guarantee.</strong> The university says it does not guarantee placements to all students and can amend the policy without notice.</li>
+</ul>
+<p>Clause 4.1 mentions a "minimum requirement" but holds only a drafting note, not an actual condition. Ask what attendance or marks rule applies to you.</p>
+
+<aside class="founder-note" style="border-left:4px solid #f97316;background:#f1f5f9;padding:16px 20px;margin:1.75rem 0;border-radius:0 10px 10px 0"><p style="margin:0 0 8px;font-weight:700;color:#0f172a">Founder's view</p><p style="margin:0 0 8px">For students who are just starting their careers and do not have any professional experience, Shoolini's Pay After Placement model is worth considering. Finding an entry-level job through an online degree at this fee range can be challenging, so structured placement assistance has value. However, PAP does not automatically guarantee a job. You still need to build relevant skills, prepare for interviews and demonstrate your capabilities. No university can make up for a complete lack of employable skills. If you choose PAP, actively use the university's career services rather than simply completing your degree and expecting a job at the end.</p><p style="margin:0;font-size:13px;color:#64748b">Rishi Kumar, Founder, edifyedu.in</p></aside>
+
+<h3>PAP or standard? A quick decision guide</h3>
+<ul>
+<li><strong>Choose standard</strong> if you want the lowest total. You pay less in every scenario.</li>
+<li><strong>Consider PAP</strong> if you are a fresher who wants the placement process to have a stake in your outcome, and you accept paying more.</li>
+<li><strong>Avoid PAP</strong> if you will keep your current job or are targeting government exams. The extra cost buys you little.</li>
+</ul>
+
+<h2>How exams work</h2>
+<p>Each course splits 30% internal assessment and 70% end-term exam. In the February 2026 session, end-term exams ran online through the LMS from 1 June to 20 July 2026, with results on 30 July.</p>
+<p>You verify your face at login, show an ID to the webcam and share your full screen. If your cursor leaves the screen, a warning follows that could close the exam. Shoolini publishes no question pattern, paper duration, missed-exam rule or exam fee.</p>
+
+<aside class="founder-note" style="border-left:4px solid #f97316;background:#f1f5f9;padding:16px 20px;margin:1.75rem 0;border-radius:0 10px 10px 0"><p style="margin:0 0 8px;font-weight:700;color:#0f172a">Founder's view</p><p style="margin:0 0 8px">Shoolini Online runs its end-term exams online with remote proctoring, inside an exam window the university publishes. That flexibility of location can help working professionals and students preparing for certifications or competitive exams alongside their degree. Check with the university whether you can pick your own date or time slot, because its published documents do not say so.</p><p style="margin:0;font-size:13px;color:#64748b">Rishi Kumar, Founder, edifyedu.in</p></aside>
+
+<p>What to do: test your laptop, webcam and internet before the first assessment, and ask for a sample paper early.</p>
+
+<h2>The learning experience</h2>
+<p>Shoolini delivers self-learning material and recorded video lectures through its LMS. Faculty answer questions in live sessions and on the LMS forum and chat, and Shoolini reports a round-the-clock help desk.</p>
+<p>Shoolini does not publish live-class frequency or timing, whether every class is recorded, or batch size. Its quality report sets a minimum 75% participation in online activities before the end-semester exam.</p>
+<p>The BBA page claims a third-year internship placement, but the 2025 credit scheme has no internship or project course. Confirm it before you count on it.</p>
+
+<h2>Value-added programmes: one free add-on</h2>
+<p>Shoolini pairs the degree with "any one" free value-added programme, picked in the first semester and included in the fee. The options:</p>
+<ul>
+<li><strong>Career Tigers Premium Access</strong>: interview prep, mock interviews and job matching. Suits freshers. The home page presents it both as a choice and as a bonus for all, so ask which applies.</li>
+<li><strong>Global Gateway</strong>: study-abroad pathways and admission support. Suits students planning a master's abroad.</li>
+<li><strong>Govt test prep</strong>: one of Banking, SSC or Railways, with mock tests and doubt sessions. Suits government-job aspirants.</li>
+<li><strong>UPSC or State PCS prep</strong>: recorded classes and a test series. Suits civil services aspirants.</li>
+<li><strong>Technical upskilling</strong>: one of Data Science, Python or Full Stack Development, self-paced. Suits students aiming at analytics roles.</li>
+</ul>
+
+<aside class="founder-note" style="border-left:4px solid #f97316;background:#f1f5f9;padding:16px 20px;margin:1.75rem 0;border-radius:0 10px 10px 0"><p style="margin:0 0 8px;font-weight:700;color:#0f172a">Founder's view</p><p style="margin:0 0 8px">Shoolini provides value-added learning opportunities alongside its online degrees. My suggestion is that students should actively use whichever offering aligns with their career goals. These opportunities have little value if you enrol and never participate in them. The real value of an online degree is not just the qualification but what you manage to build during those three years.</p><p style="margin:0;font-size:13px;color:#64748b">Rishi Kumar, Founder, edifyedu.in</p></aside>
+
+<h2>Placement reality for online BBA students</h2>
+<p>Shoolini publishes no placement data for online BBA students. Its quality report mentions 10 placed online learners from the MBA and BCA combined, with no base figure and nothing for the BBA. The same report says the university does not conduct job fairs.</p>
+<p>The BBA page shows "250+" hiring-partner logos. Logos are not evidence that online BBA graduates were hired there. Ask how many online BBA students were placed last year, out of how many.</p>
+
+<h2>Syllabus by semester</h2>
+<div style="overflow-x:auto"><table>
+<thead><tr><th>Semester</th><th>Courses (2025 credit scheme)</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Functional English-1, Principles of Management, Entrepreneurship, Creativity Decoded, open elective</td></tr>
+<tr><td>2</td><td>Functional English-2, Human Resource Management, Marketing Management, Consumer Behavior, open elective</td></tr>
+<tr><td>3</td><td>Acing the Interviews through AI, Financial Accounting, Marketing Research, Principles of Economics, open elective</td></tr>
+<tr><td>4</td><td>Business Statistics, Business Law, Financial Management, Organizational Behavior, open elective</td></tr>
+<tr><td>5</td><td>Taxation, Sales Management, Cost Accounting, one subject elective, open elective</td></tr>
+<tr><td>6</td><td>Insurance Products and Purpose, three subject electives, open elective</td></tr>
+</tbody>
+</table></div>
+<p>The core covers management, marketing, HR, accounting, economics, statistics, law and finance by the end of year two. Specialisation is thin by design: one subject elective in semester 5 and three in semester 6, chosen before the third year.</p>
+<p>The six subject areas are Marketing Management, Human Resource Management, Financial Management, Digital Marketing, Direct Selling and Computer Science. Entrepreneurship is a semester 1 core course, not a specialisation. Financial Management adds courses such as Corporate Accounting and Introduction to Financial Markets; Computer Science adds DBMS and AI for Business.</p>
+<p>What is missing: no credited project, no Excel or analytics course in the core, and no internship course. You will need to cover these yourself.</p>
+
+<h2>A 3-year skill roadmap</h2>
+<h3>Year 1: fundamentals, communication and Excel</h3>
+<p>Use the English courses to practise emails and short reports. Learn Excel properly: formulas, pivot tables and charts.</p>
+<h3>Year 2: specialisation skills, certifications and internships</h3>
+<p>Pick a direction. Marketing students learn digital marketing and a CRM tool, finance students financial modelling and Power BI. Apply for virtual internships from semester 3.</p>
+<h3>Year 3: portfolio, interview prep and applications</h3>
+<p>Build work samples: a campaign plan, a financial model or a dashboard. Practise interviews and start applications before final exams.</p>
+<p>Skills to build on your own: Excel, Power BI, communication, presentation, CRM, digital marketing, financial modelling and business analysis. A BBA alone is often not enough, because many applicants hold the same degree. Visible skills set you apart.</p>
+
+<h2>Who should choose it, and who should avoid it</h2>
+<p>The edifyedu.in editorial team sees a fit for students who want a recognised online BBA at a mid-range fee and will use the add-on and career services. It suits sales and business development, digital marketing, HR, finance, operations and MBA preparation. Our <a href="/blog/mba-vs-bba-which-is-better-2026">MBA vs BBA comparison</a> helps with the next step.</p>
+<p>Avoid it if you need verified placement data, want credited projects or internships, or mainly want the lowest fee.</p>
+<h3>Fresh Class 12 graduates</h3>
+<p>A reasonable choice if you can study on your own. Live sessions help, but self-discipline decides results.</p>
+<h3>Working professionals</h3>
+<p>Online exams and recorded lectures fit around a job. The standard offer usually beats PAP if you keep your role.</p>
+<h3>Government-exam aspirants</h3>
+<p>The test-prep add-on helps if you use it. Check each exam's own rules on online degrees.</p>
+
+<h2>Realistic job outcomes</h2>
+<p>Entry roles open to a BBA graduate include sales and business development executive, digital marketing executive, HR or recruitment associate, operations executive, accounts or finance assistant and customer success associate. Your skills and work samples will shape the role more than the degree name. We give no salary figures because Shoolini publishes none for online BBA graduates.</p>
+
+<h2>What to do from semester 1</h2>
+<ul>
+<li>Note every assessment date in week one.</li>
+<li>Choose your add-on with a goal and start it.</li>
+<li>Keep 75% participation from the start.</li>
+<li>Begin Excel in the first semester.</li>
+<li>On PAP, register with career services early and record every opportunity offered.</li>
+</ul>
+
+<h2>Strongest features</h2>
+<ul>
+<li>UGC-DEB Online entitlement for 2026-27 and NAAC A+ (Cycle 2).</li>
+<li>A clear per-semester fee schedule.</li>
+<li>A published PAP policy.</li>
+<li>One free add-on with real options.</li>
+<li>A published proctoring method and exam calendar.</li>
+</ul>
+
+<h2>Where it needs improvement</h2>
+<ul>
+<li>No online BBA placement data at all.</li>
+<li>No credited internship or project, despite the internship claim on the page.</li>
+<li>Live-class schedule, recordings and batch size are unpublished.</li>
+<li>PAP terms leave the no-job outcome unstated and contain a drafting note.</li>
+<li>Fee figures in older disclosures conflict with the live page.</li>
+</ul>
+
+<h2>What Shoolini does not publish</h2>
+<ul>
+<li>Any way to choose an exam date or time slot.</li>
+<li>Rescheduling rules for a missed exam, and fees for exams, reappears, degree, convocation, migration or re-registration.</li>
+<li>Question pattern and paper duration.</li>
+<li>Live-class frequency and timing, recording policy and replay window.</li>
+<li>Batch size or faculty-to-student ratio.</li>
+<li>Campus immersion for the BBA.</li>
+<li>A written PAP waiver if no qualifying offer arrives, any PAP attendance or marks condition, and the opt-out fee formula.</li>
+<li>EMI lender, monthly amount, interest and processing fee.</li>
+<li>A Shoolini-specific refund schedule.</li>
+<li>Online BBA placement data.</li>
+<li>A rupee value for the merit scholarship.</li>
+<li>A NAAC validity end date.</li>
+</ul>
+
+<h2>Questions to ask before paying</h2>
+<ol>
+<li>Which session is open now, and which UGC-DEB entitlement row covers it?</li>
+<li>What is my exact fee under each offer, and which instalment figure will my receipt show?</li>
+<li>What exam, reappear, degree and convocation fees apply, and does the merit scholarship combine with either offer?</li>
+<li>Who is the EMI lender, and what processing fee and total repayment apply?</li>
+<li>What is the written refund schedule?</li>
+<li>Under PAP, what happens with no qualifying offer, and what attendance or marks rule applies?</li>
+<li>How often are live classes held, and are all of them recorded?</li>
+<li>How many online BBA students were placed last year, out of how many?</li>
+<li>Is Career Tigers an extra or my one add-on, and is the internship credited?</li>
+</ol>
+
+<h2>How it compares with similar-fee online BBAs</h2>
+<div style="overflow-x:auto"><table>
+<thead><tr><th>University</th><th>Online BBA fee (indicative)</th><th>NAAC</th><th>What to verify</th></tr></thead>
+<tbody>
+<tr><td>Shoolini University Online</td><td>Shoolini Online BBA ₹96,000 standard; ₹1,15,000 PAP</td><td>A+</td><td>PAP terms, live-class schedule, online placement data</td></tr>
+<tr><td>Galgotias University Online</td><td>Galgotias Online BBA ₹77,200</td><td>A+</td><td>Exam mode, online placement data</td></tr>
+<tr><td>Sikkim Manipal University Online</td><td>Sikkim Manipal Online BBA ₹90,000</td><td>A+</td><td>Exam mode, online placement data</td></tr>
+<tr><td>JSS University Online</td><td>JSS Online BBA ₹90,000</td><td>A++</td><td>Exam mode, online placement data</td></tr>
+<tr><td>GLA University Online</td><td>GLA Online BBA ₹99,800</td><td>A+</td><td>Exam mode, online placement data</td></tr>
+<tr><td>Parul University Online</td><td>Parul Online BBA ₹1,10,000</td><td>A++</td><td>Exam mode, online placement data</td></tr>
+</tbody>
+</table></div>
+<p>These are indicative programme fee totals from edifyedu.in's records. Shoolini is the only one of these with a published pay-after-placement option in edifyedu.in's records. Grades and rankings describe the university, not a specific online programme, so compare syllabus and exams too. See the <a href="/universities/galgotias-university-online/bba">Galgotias Online BBA</a> and <a href="/universities/gla-university-online/bba">GLA Online BBA</a> pages, or read our <a href="/blog/shoolini-online-mba-review">Shoolini Online MBA review</a> for how PAP works at the postgraduate level.</p>
+
+<h2>Student feedback</h2>
+<p>edifyedu.in has not yet collected verifiable student feedback threads for this programme. We will add sourced quotes only when we have them. Until then, this review carries no testimonials.</p>
+
+<h2>Evidence-based verdict</h2>
+<p>The Shoolini Online BBA is a recognised online degree with a fair core syllabus, well-documented proctored exams and a useful free add-on. The standard Shoolini Online BBA fee of ₹96,000 suits most students better, because PAP costs more in every case and guarantees nothing.</p>
+<p>Its weak point is transparency: no online placement data, an unconfirmed internship and gaps in the PAP policy. Get answers in writing, and treat the degree as a base to build on.</p>
+
+<p class="disclaimer">edifyedu.in is fully independent. It is not affiliated with, commissioned by, or paid by any university, and it earns no referral commission from Shoolini. edifyedu.in compares public UGC/NAAC/NIRF data, no paid rankings.</p>
+
+<div class="cta-box"><p><strong>Still deciding?</strong> Put the Shoolini Online BBA side by side with other UGC-DEB entitled options, or ask us a question.</p><p><a href="/compare">Compare online BBA programmes</a> · <a href="/contact">Talk to edifyedu.in</a></p></div>
+
+<h2>Sources</h2>
+<ul>
+<li>Shoolini Online BBA page and Pay After Placement Policy, shoolini.online (read 9 December 2026)</li>
+<li>Shoolini mandatory disclosures: exam methodology, February 2026 academic calendar, CIQA Report OL 2025-26, Syllabus 2025, FAQ_BBA</li>
+<li>UGC-DEB programme register, deb.ugc.ac.in</li>
+<li>NAAC accreditation status list, naac.gov.in</li>
+<li>NIRF 2025 University rankings, nirfindia.org</li>
+</ul>`,
+  },
+  {
+    slug: "shoolini-university-online-bca-review",
+    title: "Shoolini University Online BCA Review 2027",
+    h1Title: "Shoolini University Online BCA Review 2027: Fees, Pay After Placement, Maths and Placements",
+    seoTitle: "Shoolini Online BCA Review 2027: Without Maths, PAP, Jobs",
+    metaDescription: "Shoolini Online BCA review: ₹96,000 standard vs ₹1,15,000 PAP, BCA without maths, proctored exams, syllabus and what Shoolini does not publish.",
+    category: "Online BCA Programs",
+    tags: ["shoolini online bca","shoolini university online bca","shoolini online bca review","shoolini pay after placement","online bca without maths","online bca review 2027","bca to mca"],
+    publishedAt: '2026-12-09',
+    readTime: 16,
+    targetKeyword: "shoolini online bca review",
+    relatedUniversities: ['shoolini-university-online'],
+    status: 'published',
+    heroImage: "/images/university-covers/shoolini-university-online-1600.webp",
+    heroImageAttribution: "Image: <a href=\"https://shooliniuniversity.com/\" target=\"_blank\" rel=\"noopener nofollow\">Shoolini University</a> (official website)",
+    heroImageAlt: "Shoolini University campus, from the university's official website.",
+    author: 'Rishi Kumar',
+    ctaTitle: "Compare Shoolini Online BCA with other UGC-DEB options",
+    ctaDesc: "edifyedu.in compares public UGC/NAAC/NIRF data, no paid rankings. Check fees, exam mode and recognition side by side before you pay.",
+    faqs: [
+      { q: "What is the fee for the Shoolini Online BCA?", a: "The standard Shoolini Online BCA fee is ₹96,000 (₹16,000 per semester for six semesters) after a ₹39,000 scholarship on a ₹1,35,000 regular fee. The Pay After Placement route costs ₹1,15,000. A ₹500 non-refundable application fee applies to both. These are indicative figures read on 9 December 2026; verify the current fee on shoolini.online before paying." },
+      { q: "Is Pay After Placement cheaper than the standard Shoolini Online BCA fee?", a: "No. The Shoolini Online BCA PAP route costs ₹1,15,000, which is ₹19,000 more than the ₹96,000 standard fee if the deferred ₹17,250 becomes due. Even with no qualifying offer, you pay ₹97,750 during the course, which is ₹1,750 more than the whole standard fee." },
+      { q: "What salary triggers the deferred PAP fee for the Shoolini Online BCA?", a: "For the Shoolini Online BCA, the deferred fee applies to an offer of at least ₹18,000 a month, including all emoluments, benefits and allowances, received within six months of graduation. If you already work, the trigger is the higher of that figure or a 15 to 20% raise over your salary at enrolment." },
+      { q: "Can I do the Shoolini Online BCA without maths in Class 12?", a: "Yes. Eligibility is 10+2 in any discipline with 40% marks, and Shoolini says non-mathematics students can join. Semester 1 does include a 4-credit Mathematics course, so revise Class 11 and 12 maths before you start." },
+      { q: "Can I do an MCA after the Shoolini Online BCA?", a: "Shoolini's own online MCA asks for a bridge course only from students without maths at 10+2 or undergraduate level. A Shoolini Online BCA graduate studies Mathematics in semester 1, so edifyedu.in reads that rule as met without a bridge course. That is our reading of the documents, so confirm with each MCA university you target." },
+      { q: "Is the Shoolini Online BCA UGC approved?", a: "Yes. The UGC-DEB register lists Shoolini for the BCA in Online (OL) mode for 2026-27, July session. The register shows no January 2026-27 row, so January joiners should ask admissions in writing which entitlement covers their batch. Shoolini is also NAAC A+ (Cycle 2) and holds NIRF 2025 University category, rank 69." },
+      { q: "Are Shoolini Online BCA exams held from home?", a: "Shoolini's current documents say end-term exams run online through its LMS with remote proctoring, inside a university-set exam window and date sheet. You need a webcam, an ID and full-screen sharing. Shoolini does not publish whether you can choose your own exam date or time slot." },
+      { q: "Which specialisations does the Shoolini Online BCA offer?", a: "Four subject areas: Artificial Intelligence and Machine Learning, Cyber Security, Full-Stack Development and Data Science. Each adds three courses in semesters 5 and 6, and the fee is the same for all four." },
+      { q: "Does Shoolini publish placement data for online BCA students?", a: "No. Shoolini publishes no placement figures for online BCA students on their own. Its quality report gives one combined claim for MBA and BCA learners, without a BCA count or a base. Hiring partner logos are not evidence of online BCA hiring." },
+      { q: "Is the Shoolini Online BCA worth it?", a: "It is a recognised online BCA with a clear fee table and a sound core syllabus. The standard route is the better value for most students because PAP costs more in every published scenario. Its value depends on the coding skills and projects you build alongside the course." },
+    ],
+    content: `<p style="font-size:13px;color:#64748b;margin-bottom:4px">Written by <strong>Rishi Kumar</strong> · Senior Education Researcher, edifyedu.in · Published 9 December 2026 · Fees last verified 9 December 2026 on shoolini.online</p>
+<p style="margin:12px 0 4px"><a href="/universities/shoolini-university-online" aria-label="Shoolini University Online profile on edifyedu.in"><img src="/logos/university_logos/shoolini-university-online-logo.svg" alt="Shoolini University Online logo" width="150" height="50" style="width:150px;height:50px;display:block" /></a></p>
+
+<div class="callout-key"><p><strong>Quick verdict.</strong> The Shoolini University Online BCA is a UGC-DEB entitled online degree from a NAAC A+ university, and its standard fee is ₹96,000 for six semesters (indicative). It suits a student who wants a recognised, mid-priced BCA and is ready to build coding skills alongside the syllabus.</p><p>The Pay After Placement option costs more than the standard fee, not less. Shoolini also publishes no placement data for online BCA students on their own. Choose it for the recognition, the syllabus and the price, not for a job promise.</p></div>
+
+<h2>Shoolini Online BCA at a glance</h2>
+<p>Every row comes from Shoolini's own documents or the regulator registers. We read them on 9 December 2026.</p>
+<div style="overflow-x:auto"><table>
+<thead><tr><th>Item</th><th>What Shoolini publishes</th></tr></thead>
+<tbody>
+<tr><td>Degree and mode</td><td>Bachelor of Computer Applications (BCA), online mode</td></tr>
+<tr><td>Duration</td><td>3 years, 6 semesters, 120 credits (20 per semester)</td></tr>
+<tr><td>Eligibility</td><td>10+2 in any discipline with 40% marks (60% for international applicants). No maths requirement</td></tr>
+<tr><td>Subject areas</td><td>Artificial Intelligence and Machine Learning; Cyber Security; Full-Stack Development; Data Science</td></tr>
+<tr><td>Shoolini Online BCA standard fee</td><td>₹96,000 (₹16,000 per semester x 6), indicative</td></tr>
+<tr><td>Shoolini Online BCA PAP fee</td><td>₹1,15,000 (₹97,750 before placement, ₹17,250 after), indicative</td></tr>
+<tr><td>Shoolini Online BCA application fee</td><td>₹500, non-refundable</td></tr>
+<tr><td>Exams</td><td>End-term exams online via the LMS with remote proctoring; 30% internal, 70% end-term</td></tr>
+<tr><td>Recognition</td><td>UGC-DEB Online (OL) 2026-27; NAAC A+ (Cycle 2); NIRF 2025 University category, rank 69</td></tr>
+<tr><td>Intake</td><td>Programme page shows an August 2026 start; its January 2027 banner is marked expired</td></tr>
+</tbody></table></div>
+<p>The intake banner and start date disagree, so ask admissions which session is open. Our <a href="/universities/shoolini-university-online/bca">Shoolini Online BCA fees and admission</a> page has the programme overview; check fees on shoolini.online, because edifyedu.in has not yet updated the fee shown there.</p>
+
+<h2>Is the Shoolini Online BCA recognised?</h2>
+<h3>UGC-DEB entitlement</h3>
+<p>The <a href="https://deb.ugc.ac.in/Home/HEI_Prog_List" target="_blank" rel="noopener">UGC-DEB programme register</a> lists Shoolini University of Biotechnology and Management Sciences for the Bachelor of Computer Applications in Online (OL) mode for 2026-27, July session (row 12373). Earlier online BCA rows exist for 2023-24 to 2025-26.</p>
+<p>One gap needs a check. Shoolini reports January to February admissions, but the register shows no January row for 2026-27. January joiners should ask admissions in writing which entitlement covers them. Our guide on <a href="/guides/how-to-check-ugc-deb-approval">how to check UGC-DEB approval</a> shows the register search.</p>
+<h3>NAAC and NIRF</h3>
+<p>Shoolini holds NAAC A+ (Cycle 2, CGPA 3.30, declared 21 November 2024) on the <a href="https://naac.gov.in/index.php/en/2-uncategorised/32-accreditation-status" target="_blank" rel="noopener">NAAC accreditation status list</a>, which prints no end date. In <a href="https://www.nirfindia.org/Rankings/2025/UniversityRanking.html" target="_blank" rel="noopener">NIRF 2025</a>, it holds University category, rank 69. Shoolini says QS and THE ranked it India's top private university in 2023-24, but edifyedu.in does not use those tables.</p>
+<p>Institutional rankings measure the whole university, mostly campus research and teaching, not one online programme.</p>
+
+<h2>Shoolini Online BCA fees: standard vs Pay After Placement</h2>
+<p>Shoolini lists a regular fee of ₹1,35,000 for the Shoolini Online BCA, then offers two discounted routes. Offer 2, the standard route, applies a ₹39,000 scholarship and brings the Shoolini Online BCA fee to ₹96,000, paid as ₹16,000 per semester for six semesters.</p>
+<p>Offer 1, Pay After Placement (PAP), applies a smaller ₹20,000 scholarship, so the Shoolini Online BCA PAP fee is ₹1,15,000. On the Shoolini Online BCA PAP route you pay ₹97,750 during the course and the last ₹17,250 only after a qualifying job offer. Shoolini prints the instalment as ₹16,292 x 6, which actually totals ₹97,752, a ₹2 rounding gap in its own figures.</p>
+<div style="overflow-x:auto"><table>
+<thead><tr><th>Shoolini Online BCA fee item</th><th>Standard (Offer 2)</th><th>PAP (Offer 1)</th></tr></thead>
+<tbody>
+<tr><td>Regular (list) fee</td><td>₹1,35,000</td><td>₹1,35,000</td></tr>
+<tr><td>Scholarship</td><td>₹39,000</td><td>₹20,000</td></tr>
+<tr><td>Programme fee after scholarship</td><td>₹96,000</td><td>₹1,15,000</td></tr>
+<tr><td>Per semester during the course</td><td>₹16,000 x 6</td><td>₹16,292 x 6</td></tr>
+<tr><td>Paid during the course</td><td>₹96,000</td><td>₹97,750</td></tr>
+<tr><td>Paid after a qualifying offer</td><td>Nothing</td><td>₹17,250</td></tr>
+<tr><td>Application fee (non-refundable)</td><td>₹500</td><td>₹500</td></tr>
+<tr><td>Total you can pay</td><td>₹96,500</td><td>Up to ₹1,15,500</td></tr>
+</tbody></table></div>
+<h3>The worked numbers</h3>
+<p>If the deferred fee becomes due, the Shoolini Online BCA PAP route costs ₹1,15,000, which is ₹19,000 more than the ₹96,000 standard fee. If no qualifying offer arrives, you still pay ₹97,750 under PAP, which is ₹1,750 more than the whole standard Shoolini Online BCA fee. On the published figures, PAP never costs less than the standard route.</p>
+<p>Add the ₹500 application fee and your Shoolini Online BCA total is ₹96,500 on the standard route and up to ₹1,15,500 on PAP. Shoolini does not publish charges for exams, reappear exams, the degree certificate, convocation, migration or re-registration, so ask whether any of these exist.</p>
+<h3>Why other websites show different numbers</h3>
+<p>Aggregator listings carry older or campus fees, and Shoolini's own disclosure documents print BCA figures that match neither live offer. Use the live programme page, because that is the offer students receive.</p>
+<div class="callout-warning"><p><strong>Verify before you pay.</strong> All fees here are indicative and were read on <a href="https://shoolini.online/bca.php" target="_blank" rel="noopener">the official Shoolini Online BCA page</a> on 9 December 2026. Shoolini can change them. Check the current fee on shoolini.online and get the offer in writing before paying anything.</p></div>
+<h3>Scholarships</h3>
+<p>Both offers already include their scholarship. Shoolini also mentions a merit scholarship for students above 90% in Class 12, but prints no rupee value and does not say whether it stacks with either offer. Get the final figure in writing.</p>
+<h3>EMI: what it really costs</h3>
+<p>Shoolini says no-interest EMI and loan options apply to all payment options, but names no lender, interest rate, processing fee or tenure. Ask for all four, add up what you will repay, and compare it with the upfront fee using our <a href="/tools/emi-calculator">EMI calculator</a>. Also ask whether the loan appears on your credit report.</p>
+<h3>Refund policy</h3>
+<p>Shoolini links the UGC fee refund notice and says refunds follow the policy "communicated at the time of admission". It publishes no schedule of its own, and PAP fees, once paid, are non-refundable. Ask for the refund rules in writing before paying.</p>
+
+<h2>Pay After Placement for the BCA, in plain English</h2>
+<p>The <a href="https://shoolini.online/Pay%20_after%20_placement_policy.pdf" target="_blank" rel="noopener">PAP policy</a> covers the MBA, BBA and BCA. You pay part of the fee to the university later, and only after a qualifying offer. The key clauses:</p>
+<ul>
+<li><strong>Salary trigger.</strong> For the Shoolini Online BCA, the deferred fee applies to an offer of at least ₹18,000 a month, counting all emoluments, benefits and allowances.</li>
+<li><strong>Six-month window.</strong> The offer must arrive within six months of graduation. An "offer" means your name on the final selection list.</li>
+<li><strong>Already working.</strong> The trigger becomes the higher of that threshold or a 15 to 20% raise over your salary at enrolment.</li>
+<li><strong>Third-offer rule.</strong> Decline a third shortlisted opportunity and Shoolini treats you as placed, so the fee becomes payable.</li>
+<li><strong>Dream Job.</strong> You may sit one more process after an offer, but the fee is still due on the first offer.</li>
+<li><strong>Opting in or out.</strong> You can switch before the end of semester 3. The university calculates the new fee, its decision is final, and the method is not published.</li>
+<li><strong>No job.</strong> The policy does not state in words that the fee is waived if no offer comes. Get that confirmed in writing.</li>
+<li><strong>Leaving early.</strong> Cancel enrolment and PAP fees for completed semesters are payable pro rata. Migrate and the PAP fees become "null and void", so ask what that means for money already paid.</li>
+<li><strong>No guarantee.</strong> The university states it does not guarantee placements to all students, and can amend the policy without notice.</li>
+</ul>
+<p>Clause 4.1 also mentions a minimum requirement but holds an unfinished drafting note instead of a condition. Ask whether any attendance or marks rule applies.</p>
+<aside class="founder-note" style="border-left:4px solid #f97316;background:#f1f5f9;padding:16px 20px;margin:1.75rem 0;border-radius:0 10px 10px 0"><p style="margin:0 0 8px;font-weight:700;color:#0f172a">Founder's view</p><p style="margin:0 0 8px">For students who are just starting their careers and do not have any professional experience, Shoolini's Pay After Placement model is worth considering. Finding an entry-level job through an online degree at this fee range can be challenging, so having structured placement assistance is valuable. However, PAP does not automatically guarantee a job. You still need to build relevant skills, prepare for interviews and demonstrate your capabilities. No university can compensate for a complete lack of employable skills. If you are choosing PAP, make sure you actively use the university's career services rather than simply completing your degree and expecting a job at the end.</p><p style="margin:0;font-size:13px;color:#64748b">Rishi Kumar, Founder, edifyedu.in</p></aside>
+<h3>PAP or standard? A decision guide</h3>
+<p>Both routes lead to the same degree. The edifyedu.in editorial team reads the choice this way.</p>
+<ul>
+<li><strong>Pick the standard route</strong> if you mainly want the degree. It costs less in every scenario Shoolini publishes.</li>
+<li><strong>Consider PAP</strong> if you are a fresher who wants structured placement assistance and accepts paying ₹19,000 more for the Shoolini Online BCA if placed.</li>
+<li><strong>Think twice if you already work.</strong> Your trigger becomes a raise over current pay, and you pay more during the course either way.</li>
+</ul>
+<p>The MBA has its own PAP figures and salary trigger. Our <a href="/blog/shoolini-online-mba-review">Shoolini Online MBA review</a> covers them.</p>
+
+<h2>How exams work</h2>
+<p>Shoolini's 2025-26 quality report and February 2026 calendar say end-term exams run online through the LMS with remote proctoring. A 2022 methodology document still mentions campus invigilation, so confirm the mode for your batch. Marks split 30% internal and 70% end-term.</p>
+<p>You verify your face at login, show an ID to the webcam, and share your webcam and full screen. If the cursor leaves the exam screen, a warning follows that can close the exam. For the February 2026 session, end-term exams ran from 1 June to 20 July 2026 on a published date sheet, with results on 30 July.</p>
+<p>Shoolini publishes no rule on choosing an exam slot, rescheduling, exam fees, passing marks or question format beyond a quiz-style portal. It states no laptop specification and does not say how coding is tested. Plan for a webcam, a stable connection and a quiet room.</p>
+<aside class="founder-note" style="border-left:4px solid #f97316;background:#f1f5f9;padding:16px 20px;margin:1.75rem 0;border-radius:0 10px 10px 0"><p style="margin:0 0 8px;font-weight:700;color:#0f172a">Founder's view</p><p style="margin:0 0 8px">Shoolini Online runs its end-term exams online with remote proctoring, inside an exam window the university publishes. That flexibility of location can help working professionals and students preparing for certifications or competitive exams alongside their degree. Check with the university whether you can pick your own date or time slot, because its published documents do not say so.</p><p style="margin:0;font-size:13px;color:#64748b">Rishi Kumar, Founder, edifyedu.in</p></aside>
+
+<h2>What learning looks like day to day</h2>
+<p>Shoolini delivers self-learning material and recorded video lectures through its LMS, plus live sessions and master classes. It does not publish how often live classes run, at what time, or whether every one is recorded. Faculty answer doubts in live sessions and on the LMS forum or chat, backed by a help desk and chatbot.</p>
+<p>Participation counts: the quality report sets a minimum of 75% participation in online activities, such as live lectures, quizzes and submissions, before the end-semester exam. Batch size is not published, but Shoolini reports 1,324 online BCA admissions in the July to August 2025 session alone. Ask how live sessions are split and how fast forum questions get answers.</p>
+<p>The course has a Minor Project in semester 5 and a Major Project in semester 6. It has no internship course and no published campus immersion.</p>
+
+<h2>Value-added programmes: one free add-on</h2>
+<p>Shoolini pairs the degree with any one free value add-on. You choose it in the first semester, and it is included in the course fee.</p>
+<ul>
+<li><strong>Career Tigers Premium Access:</strong> AI interview prep, mock interviews, certifications and job matching. Suits students aiming for a job straight after the degree. Shoolini's home page presents it both as a choice and as a bonus for everyone, so ask which applies.</li>
+<li><strong>Global Gateway:</strong> study abroad pathways and admission support, for students planning a master's abroad.</li>
+<li><strong>Government test prep:</strong> one of Banking, SSC or Railways, with mock tests and books, for government job aspirants.</li>
+<li><strong>UPSC or State PCS prep:</strong> recorded classes and a test series, for civil services aspirants.</li>
+<li><strong>Technical upskilling:</strong> one of Data Science, Python or Full Stack Development, self-paced. The BCA already covers these later, so this mainly gives you a head start in year 1.</li>
+</ul>
+<aside class="founder-note" style="border-left:4px solid #f97316;background:#f1f5f9;padding:16px 20px;margin:1.75rem 0;border-radius:0 10px 10px 0"><p style="margin:0 0 8px;font-weight:700;color:#0f172a">Founder's view</p><p style="margin:0 0 8px">Shoolini provides value-added learning opportunities alongside its online degrees. My suggestion is that students should actively use whichever offering aligns with their career goals. These opportunities have little value if you enrol and never participate in them. The real value of an online degree is not just the qualification but what you manage to build during those three years.</p><p style="margin:0;font-size:13px;color:#64748b">Rishi Kumar, Founder, edifyedu.in</p></aside>
+
+<h2>Placement reality for online BCA students</h2>
+<p>Shoolini publishes no placement figures for online BCA students on their own. Its 2025-26 quality report claims 10 learners from the MBA and BCA programmes combined were placed above a salary level it names, without a BCA count or a base. The same report says the university does not conduct job fairs.</p>
+<p>The programme page shows "250+" hiring partners with logos such as Accenture, Deloitte and KPMG. Logos name companies Shoolini lists as partners. They do not show that online BCA graduates were hired there.</p>
+<div class="callout-warning"><p><strong>Treat placement claims with care.</strong> No online BCA placement rate, batch size or employer list is published. Placement assistance is support, not guaranteed employment. Ask admissions for online BCA outcomes in writing, with the number of students in the batch.</p></div>
+
+<h2>BCA syllabus, semester by semester</h2>
+<p>This table follows Shoolini's 2025 syllabus file and credit scheme. Each semester carries 20 credits and one open elective.</p>
+<div style="overflow-x:auto"><table>
+<thead><tr><th>Semester</th><th>Core courses</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Functional English-1; Problem Solving with Programming; Mathematics; Creativity Decoded; open elective</td></tr>
+<tr><td>2</td><td>Entrepreneurship; Functional English-2; Data Structure with C; Web Technology; open elective</td></tr>
+<tr><td>3</td><td>Acing Interviews with AI; Operating System; Object-Oriented Programming with C++; Software Engineering; open elective</td></tr>
+<tr><td>4</td><td>Database Management System; Python Programming; Digital Marketing for Practitioners; Organizational Behavior; open elective</td></tr>
+<tr><td>5</td><td>Java Programming; Introduction to Cloud Computing; Subject Area Elective 1; Minor Project (4 credits); open elective</td></tr>
+<tr><td>6</td><td>Major Project (8 credits); Project Management; Subject Area Electives 2 and 3; open elective</td></tr>
+</tbody></table></div>
+<h3>The four subject areas</h3>
+<ul>
+<li><strong>Artificial Intelligence and Machine Learning:</strong> Artificial Intelligence (semester 5); Machine Learning and Deep Learning (semester 6).</li>
+<li><strong>Cyber Security:</strong> Introduction to Cyber Security (semester 5); Biometric Security and Ethical Hacking (semester 6).</li>
+<li><strong>Data Science:</strong> Data Handling and Visualization (semester 5); Information Security and Privacy, and Computing for Data Science (semester 6).</li>
+<li><strong>Full-Stack Development:</strong> MongoDB (semester 5); PHP Programming, and Development with Node and React JS (semester 6).</li>
+</ul>
+<p>Each subject area adds three final-year courses, and the fee is the same for all four. In the editorial team's view, Full-Stack has the most job-facing course titles, while Data Science oddly includes a security course.</p>
+<h3>What it covers and what is missing</h3>
+<p>You get C, C++, Python and Java, plus data structures, operating systems, DBMS, software engineering, web technology, cloud computing and 12 credits of projects. Going by course titles, there is no Git, no computer networks in the core, and nothing on APIs or deployment. Maths appears only in semester 1, and several slots go to communication and business courses.</p>
+
+<h2>Can you do the Shoolini Online BCA without maths?</h2>
+<p>Yes. Eligibility is 10+2 in any discipline with 40%, and Shoolini says non-mathematics students can join. The course is not maths-free, though: semester 1 has a 4-credit Mathematics course, so revise Class 11 and 12 maths first, mainly matrices, differentiation, integration and complex numbers.</p>
+<h3>BCA without maths and the MCA route</h3>
+<p>For MCA admission, the rule that matters is the one set by the MCA university you apply to, within AICTE and UGC norms. Shoolini's online MCA asks for a bachelor's with 50% and a bridge course for students without maths at 10+2 or undergraduate level.</p>
+<p>edifyedu.in reads this rule this way: a Shoolini Online BCA graduate has studied Mathematics at graduation level, so Shoolini's own MCA rule appears met without a bridge course. That is our reading, not a published statement, and Shoolini's quality report lists its MCA eligibility differently. Confirm with each MCA university you target, and read <a href="/blog/mca-after-bca-is-it-good-2026">whether an MCA after BCA is worth it</a>.</p>
+<h3>Never coded before?</h3>
+<p>Start before semester 1 with one language, ideally Python or C, and solve small problems daily. Recorded lectures move faster than most beginners expect.</p>
+
+<h2>A three-year skill roadmap</h2>
+<p>The syllabus gives you the base. The edifyedu.in editorial team suggests these steps to fill the gaps employers notice.</p>
+<ul>
+<li><strong>Year 1:</strong> programming basics, Git and GitHub, and weekly problem solving. Push every assignment to GitHub.</li>
+<li><strong>Year 2:</strong> development skills alongside DBMS and Python. Learn SQL well, build and call APIs, and finish two database projects.</li>
+<li><strong>Year 3:</strong> turn your projects into deployed portfolio pieces, learn one modern framework, find internships yourself and prepare for interviews.</li>
+</ul>
+<h3>What to do from semester 1</h3>
+<ol>
+<li>Pick your value add-on with a clear goal.</li>
+<li>Track your participation against the 75% rule.</li>
+<li>Learn Git, SQL and basic deployment outside the syllabus.</li>
+<li>Decide on PAP versus standard before semester 3 ends.</li>
+</ol>
+
+<h2>Who should choose it, and who should avoid it</h2>
+<h3>Fresh Class 12 graduates</h3>
+<p>It fits a student who wants a recognised BCA at a mid-range fee and can build a routine without classroom pressure. If you need a campus to stay motivated, a regular BCA may suit you better.</p>
+<h3>Working professionals</h3>
+<p>Online exams and recorded lectures help if you work. The 75% participation rule still applies, so check live session timings first.</p>
+<h3>Government exam aspirants</h3>
+<p>The government test prep and UPSC or State PCS add-ons help here. For government IT posts, read each recruitment notice for its rules on online degrees.</p>
+<p><strong>Avoid it if</strong> you want campus placement drives, an internship built into the course, or published placement outcomes before you commit. Those are the gaps this programme does not fill.</p>
+
+<h2>Realistic job outcomes</h2>
+<p>A BCA opens entry-level roles such as trainee developer, web developer, software tester, technical support engineer, junior data analyst, or junior security analyst with added certifications. The degree clears the eligibility filter. Your projects and interview preparation decide the offer, and many students add an MCA later.</p>
+
+<h2>Strongest features</h2>
+<ul>
+<li>UGC-DEB online entitlement for 2026-27, NAAC A+ and NIRF 2025 University category, rank 69.</li>
+<li>A clear two-offer fee table with exact semester instalments.</li>
+<li>Four programming languages and 12 credits of project work.</li>
+<li>A Cyber Security subject area that many listings miss.</li>
+<li>A free add-on for exam, study abroad or job preparation.</li>
+</ul>
+
+<h2>Where it needs improvement</h2>
+<ul>
+<li>No online BCA placement data, and a PAP policy with an unfinished drafting note.</li>
+<li>No published live class schedule, replay policy or batch size.</li>
+<li>No internship course, and no Git, APIs or deployment.</li>
+<li>Conflicting fee figures across Shoolini's own disclosure documents.</li>
+</ul>
+
+<h2>What Shoolini does not publish</h2>
+<ul>
+<li>Choice of exam date or time slot, and rescheduling rules.</li>
+<li>Exam, reappear, degree, convocation, migration or re-registration fees.</li>
+<li>Question types, exam duration and passing marks.</li>
+<li>Live class timing, recording policy, batch size and faculty ratio.</li>
+<li>Campus immersion for the BCA.</li>
+<li>A written PAP waiver when no offer arrives, any PAP attendance condition, and the fee after a switch.</li>
+<li>EMI lender, interest and processing charges.</li>
+<li>A Shoolini refund schedule.</li>
+<li>Online BCA placement data.</li>
+<li>A rupee value for the merit scholarship.</li>
+<li>A NAAC end date, and a January 2026-27 row on the UGC-DEB register.</li>
+</ul>
+
+<h2>Questions to ask before you pay</h2>
+<ol>
+<li>Which session is open, and which UGC-DEB entitlement covers my batch?</li>
+<li>What is my exact fee in writing, including any merit scholarship?</li>
+<li>Are there exam, reappear, degree or migration fees?</li>
+<li>Under PAP, is the deferred fee waived if no offer arrives within six months?</li>
+<li>Who is the EMI lender, and what are the interest and processing fee?</li>
+<li>What is the refund schedule if I withdraw in semester 1?</li>
+<li>When are live sessions held, and are they recorded?</li>
+<li>Can I choose my exam slot, and how is coding tested?</li>
+<li>How many online BCA students were placed last year, out of how many?</li>
+</ol>
+
+<h2>How it compares with similar-fee online BCAs</h2>
+<p>These indicative programme fee totals come from edifyedu.in's records. Check each official portal before deciding.</p>
+<div style="overflow-x:auto"><table>
+<thead><tr><th>University</th><th>Indicative BCA programme fee</th><th>NAAC</th><th>What to verify</th></tr></thead>
+<tbody>
+<tr><td>Shoolini University Online BCA</td><td>₹96,000 standard; ₹1,15,000 PAP</td><td>A+</td><td>PAP terms, exam slot choice, online placement data</td></tr>
+<tr><td>Marwadi University Online BCA</td><td>₹79,000</td><td>A+</td><td>Exam mode, online placement data</td></tr>
+<tr><td>Galgotias University Online BCA</td><td>₹83,200</td><td>A+</td><td>Exam mode, online placement data</td></tr>
+<tr><td>MATS University Online BCA</td><td>₹90,000</td><td>A+</td><td>Exam mode, online placement data</td></tr>
+<tr><td>GLA University Online BCA</td><td>₹99,800</td><td>A+</td><td>Exam mode, online placement data</td></tr>
+<tr><td>Parul University Online BCA</td><td>₹1,10,000</td><td>A++</td><td>Exam mode, online placement data</td></tr>
+</tbody></table></div>
+<p>Shoolini is the only one of these with a published pay-after-placement option in edifyedu.in's records. A higher NAAC grade or a ranking describes the institution, not the quality of its online BCA, so compare syllabus, exam rules and support as well. See the <a href="/universities/galgotias-university-online/bca">Galgotias Online BCA</a> and <a href="/universities/gla-university-online/bca">GLA Online BCA</a> pages for two of these side by side.</p>
+
+<h2>Student feedback</h2>
+<p>edifyedu.in has not yet collected verifiable student feedback threads for this programme. We will add sourced quotes only when we have them, and we do not publish testimonials.</p>
+
+<h2>Our verdict</h2>
+<p>The Shoolini Online BCA is a recognised online degree with a clear fee structure and a sound core syllabus. Its weak points are what it leaves unpublished: placement outcomes, live class schedules, exam slot rules and parts of the PAP contract.</p>
+<p>For most students the standard route is the better buy, because PAP costs more in every published scenario. Choose PAP only as a fresher who will use the placement support. Either way, build a GitHub portfolio from semester 1.</p>
+
+<h2>Commercial disclosure</h2>
+<p>edifyedu.in is fully independent. It is not affiliated with, commissioned by, or paid by any university, and it earns no referral commission from Shoolini. edifyedu.in compares public UGC/NAAC/NIRF data, no paid rankings.</p>
+
+<div class="cta-box"><p><strong>Still deciding between online BCAs?</strong></p><p>Ask a question about your situation or line up programmes side by side on fees, recognition and exam rules.</p><p><a href="/contact" class="ilink">Ask edifyedu.in a question</a> <a href="/compare" class="ilink">Compare online BCAs</a></p></div>
+
+<p><strong>Sources</strong></p>
+<ul>
+<li>Shoolini Online BCA page and Pay After Placement Policy, shoolini.online</li>
+<li>Shoolini mandatory disclosures: exam methodology, 2026 academic calendar, CIQA Report 2025-26, Syllabus 2025</li>
+<li>UGC-DEB register; NAAC status list; NIRF 2025</li>
+</ul>`,
   },
 ]
 
